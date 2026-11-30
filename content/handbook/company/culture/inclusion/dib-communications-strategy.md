@@ -2,11 +2,11 @@
 title: Diversity Inclusion & Belonging コミュニケーション戦略
 description: DIB Team がエンゲージメント、貢献、チームメンバーとのコラボレーションを実現するために GitLab とコミュニケーションを取る方法の詳細
 upstream_path: /handbook/company/culture/inclusion/dib-communications-strategy/
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-translated_at: "2026-11-01T05:15:22+00:00"
+upstream_sha: "47aaa9097bf954de99cc92d1eb6eaa15e3d199ea"
+translated_at: "2026-12-01T06:03:57+09:00"
 translator: claude
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-11-30T16:05:08+01:00"
 ---
 
 ### 目的 {#purpose}
@@ -20,11 +20,11 @@ DIB はコアバリューであり、パフォーマンスレビュー、中間�
 **DRI ・日程・コミュニケーション方法：**
 
 - **E-Group 向けコミュニケーション** -
-  - DRI: Sherida McCmullan
+  - DRI: 未定
   - 頻度: 四半期ごと
   - コミュニケーション方法:
 - **VP+ コミュニケーション** -
-  - DRI: Sherida McCMullan
+  - DRI: 未定
   - 頻度: 四半期ごと
   - コミュニケーション方法: VP ダイレクト月次コール
 - **Leadership DIB Council** -

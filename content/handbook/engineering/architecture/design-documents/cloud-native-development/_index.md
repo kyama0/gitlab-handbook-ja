@@ -9,11 +9,11 @@ owning-stage: "~devops::developer experience"
 participating-stages: []
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/cloud-native-development/
-upstream_sha: 0ee1352c26e468fa8032143d735391a793de7086
-translated_at: "2026-04-26T10:00:00Z"
+upstream_sha: 47aaa9097bf954de99cc92d1eb6eaa15e3d199ea
+translated_at: "2026-12-01T06:03:57+09:00"
 translator: claude
 stale: false
-lastmod: "2026-01-23T12:25:37-06:00"
+lastmod: "2026-11-24T10:24:53-06:00"
 ---
 
 <!-- Design Documents often contain forward-looking statements -->
@@ -75,6 +75,9 @@ GitLab での開発における繰り返しの問題源は、ユーザーのシ�
 - より高い安定性のために分離された環境でGDK サービスを実行する。
 - 本番環境ですでに使用されているクラウドネイティブ技術を採用する。
 - 迅速かつ効率的なコード変更とデバッグのためのedit モードで開発者エクスペリエンスを保持する。
+
+FY28（2027 年 2 月）から、エンジニアはエージェントを使ってコードを記述、テスト、改善し、新機能は原則としてモジュール型サービスとして開発します。
+edit モードとサービスモデルは、エージェント主導のワークフローと新しいモジュール型サービスを主要な利用形態としてサポートする必要があります。
 
 ### 非目標
 

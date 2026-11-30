@@ -2,11 +2,11 @@
 title: "Slack"
 description: "GitLab における Slack の利用とヒント"
 upstream_path: /handbook/tools-and-tips/slack/
-upstream_sha: "ab93800e4c241789ac67785899fa20ffa1eb0854"
-translated_at: "2026-11-05T12:14:25.983858+00:00"
+upstream_sha: "47aaa9097bf954de99cc92d1eb6eaa15e3d199ea"
+translated_at: "2026-12-01T06:03:57+09:00"
 translator: claude
 stale: false
-lastmod: "2026-11-04T13:17:02-05:00"
+lastmod: "2026-11-30T12:10:49+01:00"
 ---
 
 ## 概要 {#in-general}
@@ -255,14 +255,14 @@ GitLab テーマをセットアップするには、自分自身に次のメッ�
 
 ### Slack に新しいアプリを追加する必要がある場合 {#need-to-add-a-new-app-to-slack}
 
-GitLab はアプリのインストール能力を制限することを選択しており、ワークスペース向けに特定のアプリを承認または制限するプロセスがあります。Slack に新しいアプリを追加するには、[ベンダー承認 Issue](https://gitlab.com/gitlab-com/Finance-Division/procurement-team/procurement/-/issues/new?issuable_template=app_integrations)を作成する必要があります。すべての関係者によって承認されたら、アプリを Slack に追加する承認をリクエストしてください:
+GitLab はアプリのインストール能力を制限することを選択しており、ワークスペース向けに特定のアプリを承認または制限するプロセスがあります。Slack に新しいアプリを追加するには、[アプリケーション連携リクエスト](https://gitlab.com/gitlab-com/gl-security/corp/issue-tracker/-/work_items/new?description_template=application_integration_request)を作成する必要があります。すべての関係者によって承認されたら、アプリを Slack に追加する承認をリクエストしてください:
 
 1. 左サイドバーの Apps をクリックして Available Apps を見つけ、私たちのチームによって事前承認されていないことを確認してください。アプリディレクトリで事前承認済みアプリを見つけるには、左カラムの Categories の下にある Pre-Approved をクリックします。
 1. アプリが事前承認されていない場合、Add to Slack をクリックできます。
-1. リクエストの詳細について追加コンテキストを含むカスタムメッセージを追加し、ベンダー承認 Issue にリンクしてください。
+1. カスタムメッセージに申請の背景を詳しく記載し、アプリケーション連携リクエストへのリンクを添えてください。
 1. Submit をクリックします。リクエストがチームによってレビューされると、Slackbot からダイレクトメッセージを受け取ります。
 
-**これはレビューまたは承認されていない新しいアプリにのみ必要です。** リクエストが Slack でアプリケーションがどう動作するかについて新しいプロセスを追加したり既存のプロセスを更新したりすることである場合は、私たちの [Business Technology Change Management](https://internal.gitlab.com/handbook/IT/it-change-management/) プロセスを参照してください。
+**これはレビューまたは承認されていない新しいアプリにのみ必要です。** Slack でのアプリケーションの動作に関して、新しいプロセスを追加する場合や既存のプロセスを更新する場合は、[CorpSec Normal Change](https://gitlab.com/gitlab-com/gl-security/corp/issue-tracker/-/work_items/new?description_template=corpsec_normal_change) リクエストを作成してください。
 
 ## Slackbot {#slackbots}
 

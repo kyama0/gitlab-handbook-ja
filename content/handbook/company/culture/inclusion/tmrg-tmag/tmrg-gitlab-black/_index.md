@@ -2,11 +2,11 @@
 title: "TMRG - Black@GitLab"
 description: "TMRG Black@GitLab の概要"
 upstream_path: /handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-black/
-upstream_sha: 1e195b58b9f249ff10bd0e705106c320fee86141
-translated_at: "2026-05-14T22:00:00Z"
+upstream_sha: 47aaa9097bf954de99cc92d1eb6eaa15e3d199ea
+translated_at: "2026-12-01T06:03:57+09:00"
 translator: claude
 stale: false
-lastmod: "2026-04-30T16:57:54+00:00"
+lastmod: "2026-11-30T15:48:33Z"
 ---
 
 ![Black@GitLab Welcome](/images/company/culture/inclusion/tmrg-gitlab-black/Black-GitLab-SKO23.jpg)
@@ -37,11 +37,11 @@ lastmod: "2026-04-30T16:57:54+00:00"
 
 - [Darren Eastman](https://gitlab.com/darreneastman)
 - [Erran Carey](https://gitlab.com/erran)
-- [Madou Coulibaly](https://gitlab.com/madou)
+- [Richard Irving](https://gitlab.com/rirving1)
 
 ## エグゼクティブスポンサー
 
-- [Amie Bright](https://gitlab.com/amiebright)
+- [Cynthia Miller](https://gitlab.com/cynthiamiller)
 
 ## メンバー参加
 
