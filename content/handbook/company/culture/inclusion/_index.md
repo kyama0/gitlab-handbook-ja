@@ -2,11 +2,11 @@
 title: "多様性、インクルージョン、帰属意識"
 description: "多様性、インクルージョン、帰属意識は GitLab の成功に不可欠です。私たちはあらゆる方法で、私たちが行うすべてのことにそれを取り入れています。"
 upstream_path: "/handbook/company/culture/inclusion/"
-upstream_sha: "8fce82673398dbfad74c667e7b35eb75d101d55d"
-translated_at: "2026-11-14T08:59:32.041411+00:00"
+upstream_sha: "47aaa9097bf954de99cc92d1eb6eaa15e3d199ea"
+translated_at: "2026-12-01T06:03:57+09:00"
 translator: claude
 stale: false
-lastmod: "2026-11-09T09:39:43-05:00"
+lastmod: "2026-11-30T17:27:49+01:00"
 ---
 
 <!-- blank line -->
@@ -134,7 +134,6 @@ DIB Team は、私たちがチームメンバーの代表性として報告で�
 
 ## Diversity, Inclusion and Belonging Team {#diversity-inclusion-and-belonging-team}
 
-* [Sherida McMullan](https://gitlab.com/sheridam) - Vice President, Diversity, Inclusion and Belonging
 * Naomi Johnson - DIB Business Partner
 
 ## 価値観 {#values}

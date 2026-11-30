@@ -2,11 +2,11 @@
 title: "エンジニアリングインターンシップ"
 description: "採用につながるエンジニアリングインターンシッププログラムを確立します。"
 upstream_path: /handbook/company/working-groups/engineering-internship/
-upstream_sha: b4eeb07f0d5f46e2fc5f8572be1a2547261aed89
-translated_at: "2026-04-25T12:00:00Z"
+upstream_sha: 47aaa9097bf954de99cc92d1eb6eaa15e3d199ea
+translated_at: "2026-12-01T06:03:57+09:00"
 translator: claude
 stale: false
-lastmod: "2025-08-28T12:43:45-04:00"
+lastmod: "2026-11-30T16:21:02+01:00"
 ---
 
 ## 属性
@@ -58,8 +58,6 @@ FY24 以降の[エンジニアリングインターンシッププログラム](
 | エグゼクティブスポンサー  | Christopher Lefelhocz | VP of Development                    |
 | ファシリテーター        | Phil Calder          | Senior Engineering Manager            |
 | ファンクショナルリード    | Ursela Knezevic      | Director, R&D Recruiting              |
-| ファンクショナルリード    | Sherida McMullan     | VP, Diversity Inclusion, and Belonging |
-| ファンクショナルリード    | Giuliana Lucchesi    | Manager, People Business Partner      |
 | メンバー             | Darva Satcher        | Director of Engineering               |
 | メンバー             | Wayne Haber          | Director of Engineering               |
 | メンバー             | Thomas Woodham       | Senior Engineering Manager            |

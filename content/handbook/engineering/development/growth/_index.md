@@ -2,11 +2,11 @@
 title: Growth ステージ
 description: "Growth ステージは、プロダクトの変更と実験を通じて、GitLab の購入を妨げる要因を取り除く 1 つのチームです。"
 upstream_path: /handbook/engineering/development/growth/
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-translated_at: "2026-11-01T06:24:27+00:00"
+upstream_sha: 47aaa9097bf954de99cc92d1eb6eaa15e3d199ea
+translated_at: "2026-12-01T06:03:57+09:00"
 translator: claude
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-11-30T08:44:19-05:00"
 ---
 
 ## ミッション {#mission}
@@ -55,7 +55,7 @@ Growth の原則、指標、オーナーシップ、現在の優先事項につ�
 
 | ロール | 人 |
 |------|--------|
-| Product Managers | {{< member-by-name "Elyse Mallinger" >}} |
+| Product Managers | {{< member-by-name "Isabel Gan" >}} |
 | Product Designers | {{< member-by-name "Jesse Young" >}}, {{< member-by-name "Katie Macoy" >}} |
 
 ### チームとコミュニケーション {#teams--communication}
