@@ -2,9 +2,9 @@
 title: Product Designer のワークフロー
 description: "プロダクト開発プロセスの上流に位置する戦略的パートナーとして働く Product Designer のための、デザインプロセス、協働の実践、クラフトに関する包括的なガイド。"
 upstream_path: /handbook/upstream-studios/product-design/workflow/
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-lastmod: "2026-10-30T14:17:26-04:00"
-translated_at: "2026-11-01T07:20:25.811728+00:00"
+upstream_sha: "12c9c6e2b0f46bab342e8bf3c1762c9400af90df"
+lastmod: "2026-12-01T02:16:55Z"
+translated_at: "2026-12-02T06:06:39+09:00"
 translator: codex
 stale: false
 ---
@@ -24,7 +24,7 @@ Product Designer は、早期の協働、ユーザー中心の思考、継続的
 - **誰のために**デザインするのか、**何を**デザインするのか、**なぜ**デザインするのかを検証する
 - PM がこれを[ジョブ理論（JTBD）](/handbook/product/ux/jobs-to-be-done/)として明確に表現できるよう支援する。つまり、ユーザーが達成しようとしているジョブと、その周辺のコンテキストを理解する
 - エビデンスに基づかない「どのように」を実装するよう求められた場合は、PM が誰が、何を、なぜ、に焦点を戻し、最善の方法を協働して決定するよう促す
-- PM が [MVC](/handbook/product/product-principles/#the-minimal-valuable-change-mvc)の成功基準を定義するのを支援し、MVC の「必須」と、MVC ではない「望ましい」「あればよい」を優先順位付けする
+- PM が [MLP](/handbook/product/product-principles/#the-minimal-lovable-product-mlp)の成功基準を定義するのを支援し、MLP の「必須」と、MLP ではない「望ましい」「あればよい」を優先順位付けする
 
 これらの基準は、デザインのイテレーションと顧客からのフィードバックによって得られる新しいインサイトに基づき、変わる場合があることに注意してください。
 

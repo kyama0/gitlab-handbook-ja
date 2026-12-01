@@ -1,11 +1,11 @@
 ---
 title: GitLab を使った作業計画
 upstream_path: /handbook/product/product-processes/planning-with-gitlab/
-upstream_sha: e6de02eba910babdd302a4f920edec669cff51cf
-translated_at: "2026-08-15T06:20:45+09:00"
+upstream_sha: 12c9c6e2b0f46bab342e8bf3c1762c9400af90df
+translated_at: "2026-12-02T06:03:40+09:00"
 translator: claude
 stale: false
-lastmod: "2026-08-14T14:39:01+02:00"
+lastmod: "2026-12-01T02:16:55Z"
 ---
 
 私たちは GitLab を使って製品戦略をドキュメント化し、バックログを管理しています。このプロセスのカギとなるコンセプトは次のとおりです:
@@ -55,7 +55,7 @@ Issue コメントで誰かをメンションすると、メンションされ�
 
 機能 Issue は、機能の実装をサポートするおよび／またはユーザーエクスペリエンスの改善をもたらす作業を識別します。
 
-- Issue が [欠落している機能かバグか](/handbook/product/product-processes/planning-with-gitlab/#issues) を検討する際は、ほとんどの場合に役立つ一般的なガイダンスとして [MVC の定義](/handbook/product/product-principles/#the-minimal-valuable-change-mvc) と [完了の定義](https://docs.gitlab.com/development/contributing/merge_request_workflow/#definition-of-done) を参照してください。
+- Issue が [欠落している機能かバグか](/handbook/product/product-processes/planning-with-gitlab/#issues) を検討する際は、ほとんどの場合に役立つ一般的なガイダンスとして [MLP の定義](/handbook/product/product-principles/#the-minimal-lovable-product-mlp) と [完了の定義](https://docs.gitlab.com/development/contributing/merge_request_workflow/#definition-of-done) を参照してください。
 - 何かがそこにあると期待できるかどうか、または機能するかどうかについて疑問がある場合、それは欠落している機能です。
 - 私たちは機能を提供するためにイテレーションを行うので、人々が期待する機能がないことがよくあります。このため、「人々がこの機能が合理的に期待できる」というだけではバグにはなりません。
 - コードがユーザー向けの更新につながるかどうかに関わらず、機能の構築の一部であれば、そのようにラベル付けすべきです。

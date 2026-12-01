@@ -1,11 +1,11 @@
 ---
 title: "買収プロセス"
 upstream_path: /handbook/acquisitions/acquisition-process/
-upstream_sha: b559d288e5c91c61e45871e6c59356f8cd555a59
-translated_at: "2026-09-04T08:02:21+09:00"
+upstream_sha: 12c9c6e2b0f46bab342e8bf3c1762c9400af90df
+translated_at: "2026-12-02T06:06:39+09:00"
 translator: claude
 stale: false
-lastmod: "2026-08-27T23:30:57+02:00"
+lastmod: "2026-12-01T02:16:55Z"
 ---
 
 これは私たちの買収プロセスの詳細なビューです。買収アプローチについての詳細は[買収ハンドブック](/handbook/acquisitions/)をご覧ください。
@@ -34,7 +34,7 @@ lastmod: "2026-08-27T23:30:57+02:00"
     1. チーム、製品、財務、資金調達を含む会社概要
     1. GitLab のロードマップを加速させる可能性のある機能の議論
     1. 適切な場合は取引条件を含む GitLab 買収プロセスのレビュー（[買収ハンドブック](/handbook/acquisitions/)）
-    - 対象チームへ：このコールに先立って、私たちの[ロードマップ](https://about.gitlab.com/direction/)を確認し、あなたの現在および将来の製品機能のうち GitLab の製品カテゴリに実装できるものをまとめてください。GitLab 参加後の最初の月に [MVC](/handbook/product/product-principles/#the-minimal-valuable-change-mvc) リリース、その後毎月のリリースと迅速なイテレーションを考慮した、それらの機能のシンプルな統合タイムラインをまとめてください。
+    - 対象チームへ：このコールに先立って、私たちの[ロードマップ](https://about.gitlab.com/direction/)を確認し、あなたの現在および将来の製品機能のうち GitLab の製品カテゴリに実装できるものをまとめてください。GitLab 参加後の最初の月に [MLP](/handbook/product/product-principles/#the-minimal-lovable-product-mlp) リリース、その後毎月のリリースと迅速なイテレーションを考慮した、それらの機能のシンプルな統合タイムラインをまとめてください。
 1. GitLab の買収戦略に沿った企業（「クオリファイドパイプライン」）の初期買収レビューテンプレート（Corp Dev 共有ドライブの買収テンプレート配下 - GitLab 内部のみ）のコールサマリーを関連するプロダクトリードと共有します。
     - 新しいプライベート Slack チャンネル（形式：`#acq-company_name`）を作成し、内部 GitLab ドキュメント（「メイン買収ドキュメント」）をトピックに追加します。Chief Product Officer（CPO）と関連するプロダクトおよびエンジニアリングリーダーを追加して、機会の初期評価を支援します。
 1. プロダクトコール：[Product Champion](/handbook/acquisitions/acquisition-process/#acquisition-team)が適合の可能性を見て進めたい場合、製品とテクノロジーを詳しく調べるための初期 90 分のプロダクトコールを設定します。このコールには Product Champion が必ず参加し、コールに関連するステージリーダーと特定のプロダクトマネージャーも参加できます。[ステージリーダーとプロダクトマネージャー](/handbook/product/categories/#devops-stages)は、この評価の初期段階を念頭に置き、潜在的な買収が GitLab にどのように付加価値をもたらすかについて広い視野で考えるよう努めてください。コールのアジェンダは：

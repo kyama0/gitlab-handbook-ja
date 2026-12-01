@@ -1,11 +1,11 @@
 ---
 title: エンジニアリング原則
 upstream_path: "/handbook/engineering/development/principles/"
-upstream_sha: 3f489816f1fcde506cae1427b280d744ab382621
-translated_at: "2026-11-28T06:18:54+09:00"
+upstream_sha: 12c9c6e2b0f46bab342e8bf3c1762c9400af90df
+translated_at: "2026-12-02T06:05:19+09:00"
 translator: claude
 stale: false
-lastmod: "2026-11-24T10:24:22-06:00"
+lastmod: "2026-12-01T02:16:55Z"
 ---
 
 ## エンジニアリング原則 {#engineering-principles}
@@ -27,7 +27,7 @@ GitLab バリューは会社の進化を通じて私たちを導いてきまし�
 
 ## イテレーション {#iteration}
 
-私たちは常に自分自身にイテレーティブであることを求め、目標への直接的な道筋にある[最小価値変更](/handbook/product/product-principles/#the-minimal-valuable-change-mvc)を行います。
+私たちは常にイテレーションを重ね、目標達成に直結する[顧客に愛される最小限のプロダクト](/handbook/product/product-principles/#the-minimal-lovable-product-mlp)を作るよう努めます。
 
 複雑なイニシアチブでは、[アーキテクチャデザインワークフロー](/handbook/engineering/architecture/workflow/)を使用して目標を定義し、特定の取り組みのイテレーション計画を説明します。何かをどのようにイテレーションするかは、中長期的なビジョンによって異なる場合があります。イテレーションを可能な限り効率的で実用的なものにすることが目標です。
 

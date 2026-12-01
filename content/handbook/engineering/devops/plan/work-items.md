@@ -1,11 +1,11 @@
 ---
 title: "Plan:Work Items チーム"
 upstream_path: /handbook/engineering/devops/plan/work-items/
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-translated_at: "2026-11-01T06:13:43+00:00"
+upstream_sha: "12c9c6e2b0f46bab342e8bf3c1762c9400af90df"
+translated_at: "2026-12-02T06:05:19+09:00"
 translator: claude
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-01T02:16:55Z"
 ---
 
 ## Plan:Work Items チーム {#planwork-items-team}
@@ -64,9 +64,9 @@ Product Manager または Engineering Manager にメンションしてくださ�
 
 #### 機能開発作業の詳細化と整理 {#refining-and-organizing-feature-work}
 
-固定の連携担当者との認識合わせを促し、進捗を可視化し、ビジョンを一連の [MVC](/handbook/product/product-principles/#the-minimal-valuable-change-mvc)に分解するため、[`~workflow::planning breakdown`](/handbook/product-development/how-we-work/product-development-flow/#description-4)の段階で Product および UX と協力して、`~type::feature` の成果物を次の構造に詳細化・整理します。
+固定の連携担当者との認識合わせを促し、進捗を可視化し、ビジョンを一連の [MLP](/handbook/product/product-principles/#the-minimal-lovable-product-mlp)に分解するため、[`~workflow::planning breakdown`](/handbook/product-development/how-we-work/product-development-flow/#description-4)の段階で Product および UX と協力して、`~type::feature` の成果物を次の構造に詳細化・整理します。
 
-- 機能（エピック）- 対応するフィーチャーフラグをデフォルトで「on」にするために必要な、機能を縦に分割したすべての単位を含みます。機能エピックは、対応するリリース投稿項目の MR を作成する場所としても機能します。機能エピックの範囲は、[顧客価値を提供する最小限の機能](/handbook/product/product-principles/#the-minimal-valuable-change-mvc)に絞ってください。将来の拡張として予定している追加の範囲は、後続のエピックに記載してください。
+- 機能（エピック）- 対応するフィーチャーフラグをデフォルトで「on」にするために必要な、機能を縦に分割したすべての単位を含みます。機能エピックは、対応するリリース投稿項目の MR を作成する場所としても機能します。機能エピックの範囲は、[顧客価値を提供する最小限の機能](/handbook/product/product-principles/#the-minimal-lovable-product-mlp)に絞ってください。将来の拡張として予定している追加の範囲は、後続のエピックに記載してください。
   - スパイク（Issue）- 機能の実装に必要な工数を正確に見積もれない場合は、まずスパイクを実施します
   - UX（Issue）- 大規模な取り組みでは、UX が別の UX Issue を作成し、設計目標、設計の草案、設計に関する議論や批評、実装するものとして選ばれた設計方針の SSOT とします。[UX Issue の詳細](/handbook/upstream-studios/product-design/ux-themes/)を参照してください。
   - 機能を縦に分割した単位（Issue）- 1 つのマイルストーン内で完了でき、本番環境の `plan-stage` グループ内でテストおよび検証できる機能の一部です。

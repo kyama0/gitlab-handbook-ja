@@ -2,11 +2,11 @@
 title: "エンジニアリングワークフロー"
 description: "このドキュメントは GitLab Inc. において Issue を扱うすべての人のワークフローを説明します。"
 upstream_path: "/handbook/engineering/workflow/"
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-translated_at: "2026-11-01T17:05:09+00:00"
+upstream_sha: "12c9c6e2b0f46bab342e8bf3c1762c9400af90df"
+translated_at: "2026-12-02T06:05:19+09:00"
 translator: "claude"
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-01T02:16:55Z"
 ---
 
 このドキュメントは GitLab Inc. において Issue を扱うすべての人のワークフローを説明します。
@@ -476,7 +476,7 @@ GitLab で作業するとき（特に GitLab.org グループ）、できる限�
 
 ## 先送りされた UX {#deferred-ux}
 
-時には、合意された[MVC](/handbook/product/product-principles/#the-minimal-valuable-change-mvc)から逸脱する意図的な決定が下され、ユーザーエクスペリエンスが犠牲になります。これが起こると、Product Designer はフォローアップ Issue を作成し、`Deferred UX` でラベル付けして、後続のリリースで UX ギャップに対処します。
+時には、合意された[MLP](/handbook/product/product-principles/#the-minimal-lovable-product-mlp)から逸脱する意図的な決定が下され、ユーザーエクスペリエンスが犠牲になります。これが起こると、Product Designer はフォローアップ Issue を作成し、`Deferred UX` でラベル付けして、後続のリリースで UX ギャップに対処します。
 
 技術的負債と同じ理由で、私たちは先送りされた UX がコードベースよりも速く成長することを望みません。
 

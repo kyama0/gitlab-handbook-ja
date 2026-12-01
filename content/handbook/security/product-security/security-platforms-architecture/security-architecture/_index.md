@@ -2,11 +2,11 @@
 title: "Security Architecture"
 description: "Security Architects は GitLab Engineering の信頼されるセキュリティアドバイザーです。"
 upstream_path: /handbook/security/product-security/security-platforms-architecture/security-architecture/
-upstream_sha: "ab93800e4c241789ac67785899fa20ffa1eb0854"
-translated_at: "2026-11-05T12:32:39.105989+00:00"
+upstream_sha: "12c9c6e2b0f46bab342e8bf3c1762c9400af90df"
+translated_at: "2026-12-02T06:06:39+09:00"
 translator: claude
 stale: false
-lastmod: "2026-11-04T20:19:30+01:00"
+lastmod: "2026-12-01T02:16:55Z"
 ---
 
 ## チーム情報 {#team-information}
@@ -215,7 +215,7 @@ Application Security チームは、ソースコードのライフサイクル�
 
 - 複雑な障害モード、暗黙の動作、不要な機能を避ける
 - よく知られた、テスト済み、実証済みのコンポーネントを使用する
-- オーバーエンジニアリングを避け、代わりに [MVC](/handbook/product/product-principles/#the-minimal-valuable-change-mvc)を目指す
+- オーバーエンジニアリングを避け、代わりに [MLP](/handbook/product/product-principles/#the-minimal-lovable-product-mlp)を目指す
 
 #### 例 {#examples-3}
 

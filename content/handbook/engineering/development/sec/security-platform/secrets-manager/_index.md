@@ -2,9 +2,9 @@
 title: "Secrets Manager グループ"
 description: "Application チームと OpenBAO チームを扱う、GitLab Secrets Manager グループのハンドブックページ"
 upstream_path: /handbook/engineering/development/sec/security-platform/secrets-manager/
-upstream_sha: cc6de46eb0003927fce00d6bb2ac38cf31e1cffd
-lastmod: "2026-11-18T08:57:11-08:00"
-translated_at: "2026-11-19T06:12:11+09:00"
+upstream_sha: 12c9c6e2b0f46bab342e8bf3c1762c9400af90df
+lastmod: "2026-12-01T02:16:55Z"
+translated_at: "2026-12-02T06:05:19+09:00"
 translator: codex
 stale: false
 ---
@@ -133,7 +133,7 @@ Issue の重みを 1 日以内に判断できない場合は、詳細な調査�
 
 #### デザインと開発のコラボレーション
 
-Issue がデザイン提案を必要とする場合、私たちは[プロダクト開発フロー](/handbook/product-development/how-we-work/product-development-flow/)に従います。デザインと開発は最初から協働して、Issue が私たちの [MVC ガイドライン](/handbook/product/product-principles/#the-minimal-valuable-change-mvc)に従いつつ、価値と使いやすい体験を提供することを確保すべきです。
+Issue がデザイン提案を必要とする場合、私たちは[プロダクト開発フロー](/handbook/product-development/how-we-work/product-development-flow/)に従います。デザインと開発は最初から協働して、Issue が私たちの [MLP ガイドライン](/handbook/product/product-principles/#the-minimal-lovable-product-mlp)に従いつつ、価値と使いやすい体験を提供することを確保すべきです。
 
 SSOT を維持するため、デザインと開発には同じ Issue を使うべきです。これにより、両チームの重複作業が減ります。プロダクトデザイナーは [UX 完了の定義](https://docs.gitlab.com/development/contributing/merge_request_workflow/#definition-of-done) テンプレートを使って、Issue が製品開発フローのどこに位置するかを明確に示すべきです。これが実践されている例は https://gitlab.com/gitlab-org/gitlab/-/issues/33418/ です。
 

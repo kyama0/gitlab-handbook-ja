@@ -2,11 +2,11 @@
 title: プロダクトマネジメントの学習と能力開発
 description: "このページには、GitLab の Product Manager がスキルを構築するために活用できる社内外のリソースへのリンクを掲載しています。"
 upstream_path: /handbook/product/product-management/learning-and-development/
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-translated_at: "2026-11-01T15:04:09.297971+00:00"
+upstream_sha: "12c9c6e2b0f46bab342e8bf3c1762c9400af90df"
+translated_at: "2026-12-02T06:03:40+09:00"
 translator: codex
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-01T02:16:55Z"
 ---
 
 {{% include "includes/product/product-handbook-links.md" %}}
@@ -382,7 +382,7 @@ _お気に入りのリソースをここに貢献してください_
 #### クイックリードとビデオ {#quick-reads-and-videos-9}
 
 - GitLab におけるイテレーションとは？
-- [Minimal Valuable Change](/handbook/product/product-principles#the-minimal-valuable-change-mvc)とは？
+- [顧客に愛される最小限のプロダクト](/handbook/product/product-principles#the-minimal-lovable-product-mlp)とは？
 - [製品プロセス：イテレーション戦略](/handbook/product/product-processes/#iteration-strategies)
 - [Sid と Leif によるイテレーションについてのビデオ](https://www.youtube.com/watch?v=tPTweQlBS54) (24 分のビデオ)
 - [Product Leadership がイテレーションから学んだ事例について議論](https://www.youtube.com/watch?v=tPTweQlBS54) (19 分のビデオ)

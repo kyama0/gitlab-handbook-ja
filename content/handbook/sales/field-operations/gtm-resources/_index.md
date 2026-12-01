@@ -2,11 +2,11 @@
 title: "Go to Market"
 description: "オペレーション、手順、ドキュメント"
 upstream_path: /handbook/sales/field-operations/gtm-resources/
-upstream_sha: "7a2e264cb798305fd5c92b586ef9fe633a730244"
-translated_at: "2026-09-26T23:49:49.632104+00:00"
+upstream_sha: "12c9c6e2b0f46bab342e8bf3c1762c9400af90df"
+translated_at: "2026-12-02T06:06:39+09:00"
 translator: claude
 stale: false
-lastmod: "2026-09-24T21:34:11+02:00"
+lastmod: "2026-12-01T02:16:55Z"
 ---
 
 ---
@@ -52,8 +52,8 @@ lastmod: "2026-09-24T21:34:11+02:00"
 | Inquiry | インバウンドリクエストまたはアウトバウンドマーケティング活動への応答 |
 | IQM | Initial Qualifying Meeting |
 | LATAM | Latin America（中南米全域を含む） |
+| MLP | [Minimal Lovable Product（顧客に愛される最小限のプロダクト）](/handbook/product/product-principles/#the-minimal-lovable-product-mlp) |
 | MQL | Marketo Qualified Lead - 体系的な方法（デモグラフィック/ファーモグラフィック/行動リードスコアリングなど）で資格認定されたインクワイアリー |
-| MVC | [Minimal Valuable Change](/handbook/product/product-principles/#the-minimal-valuable-change-mvc)（Model View Controller ではない） |
 | NCSA | North, Central, South America（段階的に廃止予定のレガシーリージョン） |
 | NORAM | North America |
 | Qualified Lead | Business Development Rep または Sales Development Rep がクオリファイし、オポチュニティに変換し、Sales Representative に割り当てたリード（Stage `0-Pending Acceptance`） |
