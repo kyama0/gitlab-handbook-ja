@@ -3,11 +3,11 @@ title: "Brand Creative ハンドブック"
 description: "GitLab Brand Creative ハンドブック: "
 twitter_image: '/images/tweets/handbook-marketing.png'
 upstream_path: /handbook/marketing/brand-experience/brand-creative/
-upstream_sha: "ab93800e4c241789ac67785899fa20ffa1eb0854"
-translated_at: "2026-11-05T14:08:26.699638+00:00"
+upstream_sha: "12c9c6e2b0f46bab342e8bf3c1762c9400af90df"
+translated_at: "2026-12-02T06:06:39+09:00"
 translator: claude
 stale: false
-lastmod: "2026-11-04T20:19:30+01:00"
+lastmod: "2026-12-01T02:16:55Z"
 ---
 
 ## <i class="fas fa-bullhorn fa-fw"></i> GitLab Brand Creative ハンドブックへようこそ {#welcome-to-the-gitlab-brand-creative-handbook}
@@ -422,7 +422,7 @@ Canva の権限に応じて、`Template` > `Publish Template` を選択してフ
   - 注意: 検索バーの左側で現在「Brand Design TRIAGE Board」と表示されている場所のドロップダウンオプションを選択することで、誰もが個人化されたボードを見ることができます。
   - 注意: エピックは[エピックボード](https://gitlab.com/groups/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/-/epic_boards)で見ることができます。
 - **共同作業:** 各人の強みを活用してチームとして一緒に作業します。作業は通常、デザインスキルがリクエストに合うチームメンバーにトリアージされるか、または組み合わせた才能を使用してプロジェクトで一緒にコラボレーションします。
-- **小規模プロジェクト:** 小規模プロジェクトは通常、1 人のデザイナーに割り当てられ、2 週間以内に完了します。GitLab での迅速なターンアラウンドを考えると、私たちは小さなイテレーションで作業し、それを MVC（[最小有用変更](/handbook/product/product-principles/#the-minimal-valuable-change-mvc)）アプローチと呼びます。
+- **小規模プロジェクト:** 小規模プロジェクトは通常、1 人のデザイナーに割り当てられ、2 週間以内に完了します。GitLab での迅速なターンアラウンドを考えると、私たちは小さなイテレーションで作業し、それを MVC（[最小有用変更](/handbook/product/product-principles/#the-minimal-lovable-product-mlp)）アプローチと呼びます。
 - **中規模および大規模プロジェクト:** より大規模なプロジェクトについては、リクエストを評価してからタイムラインを提案します。ユニークなコンセプトを持つキャンペーンやプロジェクトでは、広いチームまたは割り当てられた担当者と、非同期またはクロスファンクショナルな通話でブレーンストーミングセッションを開始し、その後、コンセプトをステークホルダーに提案します。
 - **作業の共有:** 作業は早く頻繁に共有する必要があり、チームコールまたは私たちのプライベート `#brand-design-team` Slack チャンネルで非同期に共有します。ドラフトは通常、Issue の[デザインタブ](https://docs.gitlab.com/ee/user/project/issues/design_management.html)を使用するか、コメントのスクリーンショットとしてステークホルダーと非同期に共有されます。
 

@@ -3,11 +3,11 @@ title: "Michael 'dnsmichi' Friedrich README（Principal Developer Advocate）"
 description: "GitLab の Principal Developer Advocate である Michael 'dnsmichi' Friedrich とのコラボレーションについてご紹介します。"
 job: "Principal Developer Advocate"
 upstream_path: /handbook/marketing/readmes/michael-friedrich/
-upstream_sha: 8fce82673398dbfad74c667e7b35eb75d101d55d
-translated_at: "2026-11-14T08:38:42.466927+00:00"
+upstream_sha: 12c9c6e2b0f46bab342e8bf3c1762c9400af90df
+translated_at: "2026-12-02T06:06:39+09:00"
 translator: claude
 stale: false
-lastmod: "2026-11-11T19:41:08+01:00"
+lastmod: "2026-12-01T02:16:55Z"
 ---
 
 このページは、私がどのように働き、どう連絡を取り、どこで一番役に立てるかを理解してもらうためのものです。私は意図的に自分の弱さを見せ、フィードバックを受け入れる姿勢でいます。
@@ -184,7 +184,7 @@ lastmod: "2026-11-11T19:41:08+01:00"
 - **オーバーコミット。** 今でも「はい」と言いすぎることがあります。アイゼンハワーマトリックスを使い、時には「いいえ」と言ったり、スコープを下げたり、リダイレクトしたりします。「これをするために何をやめますか？」と尋ねて、優先順位付けを手伝ってください。
 - **率直さと情熱。** 私の熱意は強く感じられることがあります。提案を指示ではなく招待として枠組みすることに取り組んでいます。
 - **メール／DM の過負荷。** すべての DM やメールには対応できません。明確なコンテキストのある Issue が私に届く最良の方法です。期限のある用件なら、最初の行で伝えてください。たとえば、[2026-11-11 10am PT](/handbook/communication/#communicating-dates-and-time) までにフィードバックが必要です、と書いてください。
-- **完璧主義。** 「すべてを記述する」ドキュメントよりも[最小限の価値ある変更](/handbook/product/product-principles/#the-minimal-valuable-change-mvc)とイテレーションを好むよう、自分自身を訓練しています。
+- **完璧主義。** 「すべてを記述する」ドキュメントよりも[最小限の価値ある変更](/handbook/product/product-principles/#the-minimal-lovable-product-mlp)とイテレーションを好むよう、自分自身を訓練しています。
 
 ### 私の学び方 {#how-i-learn-best}
 

@@ -2,11 +2,11 @@
 title: 実験（Experimentation）
 description: "GitLab における実験の作成と実施に関する情報。"
 upstream_path: "/handbook/engineering/development/growth/experimentation/"
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-translated_at: "2026-11-01T08:21:11+00:00"
+upstream_sha: 12c9c6e2b0f46bab342e8bf3c1762c9400af90df
+translated_at: "2026-12-02T06:05:19+09:00"
 translator: claude
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-01T02:16:55Z"
 ---
 
 ### 実験（Experimentation） {#experimentation}
@@ -144,7 +144,7 @@ GitLab のすべてのことと同様に、実験は GitLab CREDIT 価値観、�
 これらの無効化または結論の出なかった実験はロールバックされるため、実験を可能な限り小さくイテレーティブに保つことに利点があります。
 
 これを念頭に置いて、最小実行可能実験（MVE）の開発を検討することに利点があります。
-[最小価値変更（MVC）](/handbook/product/product-principles/#the-minimal-valuable-change-mvc)の概念と同様に、MVE の目標は、テストする最小の仮説、その仮説をテストするための最もシンプルなデザイン、デザインの最速の実装、仮説を検証するために収集する最小限のデータなどを見つけることです。
+[顧客に愛される最小限のプロダクト（MLP）](/handbook/product/product-principles/#the-minimal-lovable-product-mlp)の概念と同様に、MVE の目標は、テストする最小の仮説、その仮説をテストするための最もシンプルなデザイン、デザインの最速の実装、仮説を検証するために収集する最小限のデータなどを見つけることです。
 
 では、MVE は実際にはどのようなものでしょうか？
 Matej Latin は彼のブログ記事「[小さな実験、大きな成果と学び](https://about.gitlab.com/blog/2021/04/07/small-experiments-significant-results-and-learnings/#do-non-admin-users-want-to-invite-their-team-members)」で、いわゆる[「painted door」テスト](https://crstanier.medium.com/a-product-managers-guide-to-painted-door-tests-a1a5de33b473)の例を共有しています。

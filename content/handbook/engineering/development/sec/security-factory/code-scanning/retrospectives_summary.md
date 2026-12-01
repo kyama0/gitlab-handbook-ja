@@ -1,11 +1,11 @@
 ---
 title: "レトロスペクティブサマリー"
 upstream_path: /handbook/engineering/development/sec/security-factory/code-scanning/retrospectives_summary/
-upstream_sha: c649549e971e74175edf1d5bc1190fcc86e359e6
-translated_at: "2026-08-14T08:52:00+09:00"
+upstream_sha: 12c9c6e2b0f46bab342e8bf3c1762c9400af90df
+translated_at: "2026-12-02T06:05:19+09:00"
 translator: codex
 stale: false
-lastmod: "2026-08-13T15:10:33+03:00"
+lastmod: "2026-12-01T02:16:55Z"
 ---
 
 ## レトロスペクティブ
@@ -30,7 +30,7 @@ lastmod: "2026-08-13T15:10:33+03:00"
 
 1. semgrep と sast-rules のリリースの複雑さを軽減するための[メンテナンスタスク](https://gitlab.com/gitlab-org/gitlab/-/issues/440373)を実施する。
 
-1. 実装計画に対して厳格なレビュープロセスを適用し、[MVC 原則](/handbook/product/product-principles/#the-minimal-valuable-change-mvc)をより頻繁に参照する。
+1. 実装計画に対して厳格なレビュープロセスを適用し、[MLP 原則](/handbook/product/product-principles/#the-minimal-lovable-product-mlp)をより頻繁に参照する。
 
 ### 17.1
 

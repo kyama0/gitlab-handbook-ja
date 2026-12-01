@@ -2,11 +2,11 @@
 title: "デザインコラボレーターのプレイブック"
 description: "このページは、同期および非同期のコラボレーションのためのメンタルモデルをすばやく参照するためのものです。"
 upstream_path: /handbook/product/ux/collaborators-playbook/
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-translated_at: "2026-11-01T06:36:19+00:00"
+upstream_sha: 12c9c6e2b0f46bab342e8bf3c1762c9400af90df
+translated_at: "2026-12-02T06:03:40+09:00"
 translator: codex
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-01T02:16:55Z"
 ---
 
 **何のためのもの？**
@@ -19,11 +19,11 @@ lastmod: "2026-10-30T14:17:26-04:00"
 
 ### 2 歩前進、1 歩後退のデザイン {#2-steps-forward-1-step-back-design}
 
-GitLab では[最小限の価値ある変更](/handbook/product/product-principles/#the-minimal-valuable-change-mvc)（MVC）を使ってリリースします。この文脈でのデザインは、大きな全体像と、そこに到達するためのステップの両方を考慮することが重要なため、新人にとってはしばしば混乱を招きます。この二項対立に対処するため、まず中期から長期のビジョンを考え、それから（愛されるかたちで）体験のスコープを縮小し、実装をより素早く行えるようにデザインします。言い換えれば、2 歩前進して 1 歩後退するようにデザインします。
+GitLab では[顧客に愛される最小限のプロダクト](/handbook/product/product-principles/#the-minimal-lovable-product-mlp)（MLP）を使ってリリースします。この文脈でのデザインは、大きな全体像と、そこに到達するためのステップの両方を考慮することが重要なため、新人にとってはしばしば混乱を招きます。この二項対立に対処するため、まず中期から長期のビジョンを考え、それから（愛されるかたちで）体験のスコープを縮小し、実装をより素早く行えるようにデザインします。言い換えれば、2 歩前進して 1 歩後退するようにデザインします。
 
 **アクション**
 
-- このモデルをチームで使い、ビジョンを一連の小さな（MVC）Issue に分解してください
+- このモデルをチームで使い、ビジョンを一連の小さな（MLP）Issue に分解してください
 
 ### 発散的思考と収束的思考 {#divergent--convergent-thinking}
 

@@ -1,11 +1,11 @@
 ---
 title: "Plan"
 upstream_path: /handbook/engineering/devops/plan/
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-translated_at: "2026-11-01T16:40:09.181479+00:00"
+upstream_sha: 12c9c6e2b0f46bab342e8bf3c1762c9400af90df
+translated_at: "2026-12-02T06:05:19+09:00"
 translator: codex
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-01T02:16:55Z"
 ---
 
 Plan チーム:
@@ -386,7 +386,7 @@ _UX Issue のウェイト付け_
 - 技術ファーストではなく、ユーザーファーストの考え方で作業します。
 - [Pajamas](https://design.gitlab.com/)は私たちのデザインシステムであり、ワークアイテムの取り組みを通じて導入される新しいパターンは、ユーザーが抱える実際の問題を解決し、ユーザーリサーチによって検証され、[Pajamas 貢献プロセス](https://design.gitlab.com/get-started/contributing/)に従う必要があります。
 - ユーザーエクスペリエンスには [Pajamas 原則](https://design.gitlab.com/get-started/principles/)に従います。
-- [プロダクト原則](/handbook/product/product-principles/#the-minimal-valuable-change-mvc)に記載されているように、MVC はユーザーに価値を提供し、バグがなく、高いユーザビリティを持つ体験です。
+- [プロダクト原則](/handbook/product/product-principles/#the-minimal-lovable-product-mlp)に記載されているように、MLP はユーザーに価値を提供し、バグがなく、高いユーザビリティを持つ体験です。
 
 #### アーキテクチャが機能する仕組み {#how-the-architecture-is-intended-to-work}
 
