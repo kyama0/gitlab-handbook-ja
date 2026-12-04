@@ -2,11 +2,11 @@
 title: "GitLab BV (ベルギー) 福利厚生"
 description: "ベルギー在住のチームメンバー向けの GitLab BV (ベルギー) 福利厚生。"
 upstream_path: /handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium/
-upstream_sha: 6236b6b556b62f5a236bd17cf28b3b604d551c92
-translated_at: "2026-09-15T06:05:12+09:00"
+upstream_sha: 60c7f7007a58d8b0eb5fd007c3d067ff879f02f8
+translated_at: "2026-12-04T22:00:55+09:00"
 translator: claude
 stale: false
-lastmod: "2026-09-13T04:09:59-04:00"
+lastmod: "2026-11-30T17:02:58-06:00"
 ---
 
 ## あなたをしっかりカバーします
@@ -182,7 +182,7 @@ total-rewards@gitlab.com までお問い合わせください
 - 30 日間の全額給与継続（在職年数に関係なく）
 - GitLab のグローバル病気休暇ポリシーと並行して実施
 - Workday で「Out Sick」として指定
-- 14 日以内の連続する病気は、医師の証明書で新しい病気を証明しない限り、1 つの期間としてカウント
+- 8 週間以内に再び病気になった場合は、まとめて 1 回の休職期間として扱います。ただし、新たな病気や事故による休職であることを診断書で証明できる場合を除きます（[FPS Employment](https://werk.belgie.be/nl/news/versterkt-terug-naar-werk-beleid-wat-verandert-er-vanaf-1-januari-2026)）
 
 </details>
 
@@ -193,7 +193,7 @@ total-rewards@gitlab.com までお問い合わせください
 
 **産休**
 
-- 合計 15 週間（出産前 6 週間、出産後 9 週間）
+- 産休は合計 15 週間です。出産予定日前に最大 6 週間（取得が義務付けられているのは最後の 1 週間のみ）、出産後に必ず 9 週間取得します。出産前に取得しなかった任意の週は、出産後に繰り越します。多胎出産の場合は合計 17 週間で、19 週間まで延長でき、出産予定日前に最大 8 週間取得できます（[FPS Employment](https://werk.belgie.be/nl/themas/feestdagen-en-verloven/moederschapsverlof)）
 - 在職期間 6 ヶ月以上のチームメンバー: 最大 16 週間まで給与の 100%
 - [GitLab 育児休職](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)と並行して実施
 - 開始日の 3 ヶ月前に Workday 経由でリクエスト

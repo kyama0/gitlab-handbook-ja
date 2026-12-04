@@ -2,11 +2,11 @@
 title: "GitLab LTD (UK) の福利厚生"
 description: "イギリスを拠点とするチームメンバー向けの GitLab LTD (UK) の福利厚生です。"
 upstream_path: "/handbook/total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk/"
-upstream_sha: 3640c397d2bcb6ef7ae2c76b0a6996a33b51592e
-translated_at: "2026-11-03T21:08:59.195795+00:00"
+upstream_sha: 60c7f7007a58d8b0eb5fd007c3d067ff879f02f8
+translated_at: "2026-12-04T22:00:55+09:00"
 translator: claude
 stale: false
-lastmod: "2026-11-02T16:53:56-08:00"
+lastmod: "2026-11-30T17:03:02-06:00"
 ---
 
 ## 私たちがあなたをサポートします {#weve-got-you-covered}
@@ -475,7 +475,8 @@ Willis Towers Watson は、GitLab GPPP の従業員福利厚生アドバイザ�
 <details markdown="1">
 <summary>休暇権利</summary>
 
-- 2026 年 4 月 6 日施行、Statutory Paternity Leave の適格性はチームメンバーの雇用初日から開始されます。以前の 26 週間の連続勤務の要件は廃止されました。
+- 2026 年 4 月 6 日以降、チームメンバーは入社初日から法定父親休暇を取得できます。休暇の取得には、従来の 26 週間の継続勤務要件は適用されません。
+- 法定父親休暇手当（Statutory Paternity Pay）を受け取るには、引き続き「資格週」（出産予定週の 15 週前）の末日までに GitLab での継続勤務期間が 26 週間以上であり、かつ税引前の平均収入が [gov.uk に掲載されている法定父親休暇手当の現行の最低収入基準](https://www.gov.uk/paternity-pay-leave/eligibility)を満たしている必要があります。
 - チームメンバーは Statutory Paternity Pay を最大 2 週間、または Shared Parental Leave を取る場合は最大 37 週間受け取ることができます
 - 適格チームメンバーは、最大 2 週間または Shared Parental Leave を取る場合は最大 37 週間にわたり、£194.32 またはチームメンバーの平均週収入の 90%（低い方）を受け取る権利があります
 - GitLab の強化されたポリシーは、最大 16 週間 100% の給与を提供します
@@ -519,8 +520,8 @@ Willis Towers Watson は、GitLab GPPP の従業員福利厚生アドバイザ�
 <summary>休暇権利</summary>
 
 - 赤ちゃんが新生児ケアを必要とする場合、最大 12 週間の追加休暇
-- チームメンバーは雇用主と少なくとも 26 週間の継続勤務を持ち、
-- 最低収入閾値を満たす必要があります（平均総週収入は少なくとも下限収入限度額と等しくなければなりません。2024〜25 年 4 月の場合、これは週 £123 です。）
+- 手当を受け取るには、同じ雇用主のもとで 26 週間以上継続して勤務し、
+- 最低収入基準を満たす必要があります（8 週間の税引前の平均週収が [gov.uk に掲載されている法定新生児ケア手当の現行の最低収入基準](https://www.gov.uk/neonatal-care-pay-leave/check-eligible)以上であること）。
 - 赤ちゃんが最初の 28 日以内に 7 日以上入院した場合に利用可能
 - 法定料金で支払い（標準料金は £194.32/週または平均週収入の 90% のうち低い方）、GitLab が 100% の給与までトップアップ
 
@@ -656,9 +657,10 @@ Justice of the Peace であるチームメンバーは、職務を遂行する�
 <details markdown="1">
 <summary>休暇権利</summary>
 
-2026 年 4 月 6 日施行、Statutory Sick Pay の適格性と支払いに 2 つの大きな変更が適用されます。
+2026 年 4 月 6 日から、法定傷病手当（SSP）の受給資格と支給に次の 2 点の変更が適用されます。
 
-- すべてのチームメンバーが雇用初日から SSP の対象となります。以前の Lower Earnings Limit（チームメンバーが資格を得るには週 GBP 125 以上を稼ぐ必要があった）は廃止されました。
+- SSP は病気で丸 1 日仕事を休んだ最初の日から支給されます。従来の無給の待機期間（3 日間）は廃止されました。
+- 最低収入基準が廃止され、チームメンバーは収入額にかかわらず SSP の対象となります。SSP の支給額は、[gov.uk に掲載されている現行の法定週額](https://www.gov.uk/statutory-sick-pay/what-youll-get)とチームメンバーの平均週収の 80% のうち、低い方です。
 - Statutory Sick Pay は最大 28 週間
 - [GitLab Sick Time](/handbook/people-group/time-off-and-absence/time-off-types/#sick-time) と同時実行
 

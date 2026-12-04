@@ -2,11 +2,11 @@
 title: "Go-To-Market 技術文書"
 description: "このページは、セールスシステムが取り組み、開発、デプロイしてきた主要プロジェクトと自動化に関連するすべての技術文書のための、主要な GitLab ハンドブックページです。各プロジェクトの技術的な作業を取り巻くハイレベルなビジネス概要と技術的な詳細を含みます。"
 upstream_path: /handbook/sales/field-operations/sales-systems/gtm-technical-documentation/
-upstream_sha: 68426776f854464b95a942162d83ddb29afbcf7d
-translated_at: "2026-09-04T14:44:07+09:00"
+upstream_sha: "60c7f7007a58d8b0eb5fd007c3d067ff879f02f8"
+translated_at: "2026-12-04T22:04:49+09:00"
 translator: claude
 stale: false
-lastmod: "2026-09-01T09:42:13-04:00"
+lastmod: "2026-12-01T09:22:39-05:00"
 ---
 
 ## この文書の使い方
@@ -924,31 +924,54 @@ Stub Renewal には、自動生成または事前入力されたクォートが*
 
 - [Email Alerts](https://gitlab.my.salesforce.com/01W?setupid=WorkflowEmails&fcf=00B61000001XPLx)
 
-### 遅延更新の通知と終了
+### 更新遅延の通知とクローズ {#late-renewals-notifications-and-closure}
 
-**サポートするビジネスプロセス:** セールスサイクル - [Late Renewal Notification & Auto Close Process](/handbook/sales/sales-renewal-process/#closed-lost-renewal-management)
-**概要:** セールスパイプラインをクリーンに保ち、失効するリスクのある更新商談の商談オーナー（およびマネージャー）に体系的に通知し、[Bookings Policy](/handbook/sales/field-operations/order-processing/#fy22-bookings-policy) に準拠していない遅い更新を自動的にクローズします。この自動化は、商談の Quote Start Date に基づいてすべての Open Renewal Opportunity に対してトリガーされます。この機能には例外プロセスも組み込まれています。これにより、Sales Ops はこの自動化への例外を受け入れることができ、Opportunity の Quote Start Date から `90` 日後まで Opportunity が自動的に Closed Lost されるウィンドウを延長します。これは、関連する Opportunity の `Exempt Late Renewal Automation` チェックボックスをチェックすることによって実現されます。
-このロジックは、アクション（フィールド更新）とアラートをトリガーする `OpportunityJob` に含まれています。これらのメールを受信する受信者は、Opportunity Owner、Opportunity Owner のマネージャー、Renewals Manager です。通知に合わせて特定のテンプレートが作成されています。`Admin Poke` フィールドへのフィールド更新は、`Troops` をトリガーして SAs（Primary Solution Architect）にメールアラートを送信するために使用されます。
+**対象の業務プロセス**：営業サイクルの[更新遅延の通知と自動クローズのプロセス](https://internal.gitlab.com/handbook/sales/go-to-market/renewals/#late-renewal-notification--auto-close-processes)
+**概要**：営業パイプラインを整理し、失効のおそれがある更新商談について商談オーナーとそのマネージャーに決まったタイミングで通知するため、毎晩（太平洋時間午後 10 時の予定）`OpportunityJob` を実行し、[ブッキングポリシー](/handbook/sales/field-operations/order-processing/#late-renewals)の条件から外れた更新商談を自動的にクローズします。ジョブは `Subscription_Renewal_Date__c` を基準に、オープンな更新商談を処理します。サブスクリプション更新日（Subscription Renewal Date）の 15 日後もオープンな商談は Closed Lost に変更されます。
+更新遅延の例外が承認された商談、または一時延長が設定された商談では、`Exempt_Late_Renewal_Automation__c` にチェックが入ります。この場合、ジョブは `Late_Renewal_Exception_Expiration_Date__c` を基準に、その翌日に商談をクローズします。
+メールは商談オーナーに送信し、そのマネージャーと ISR を CC に入れます。メールは活動として保存されません。各処理の実行記録は `ADMIN_Poke__c` に残ります。
 これらのメールアラート／受信者／アクションの更新をリクエストするには、SalesSystems Board の Systems Team Member がレビューして必要な更新を行うために [Issue](https://gitlab.com/gitlab-com/sales-team/field-operations/systems/-/issues/new) を作成してください。
 参考までに、自動化ロジックの設定表は以下のとおりです。
 
-| Open Renewal Opportunity のみ                                 | 使用される Email Template ID  | ロジック [Opportunity の Quote Date]  | フィールド更新      | メールアラート送信先                         | Troops アラート送信先 |
-|-------------------------------------------------------|--------------------|-------------------|-------------------------------------------|--------------|-------------|
-| 第 1 通知 - メールアラート - Quote Start Date の 15 日前                      | 00X4M00000121nCUAQ | Today = Quote Start Date - 15 日  | Admin Poke = 15 days prior lapsed renewal alert1 sent                                                                                                                                                                                       | Opportunity owner, RM, opp owner manager | SAs          |
-| 第 2 通知 - メールアラート - Quote Start Date 当日                    | 00X4M00000121nFUAQ | Today = Quote Start Date      | Admin Poke = on the day lapsed renewal alert2 sent                                                                                                                                                                                         | Opportunity owner, RM, opp owner manager | SAs          |
-| 第 3 通知 - メールアラート - Quote Start Date の 30 日後                      | 00X4M00000121nDUAQ | Today = Quote Start Date + 30 日  | Admin Poke = 30 days prior lapsed renewal alert3 sent                                                                                                                                                                                      | Opportunity owner, RM, opp owner manager | SAs          |
-| 最終通知 - メールアラート + Closed Lost 更新 - Quote Start Date の 46 日後 | 00X4M00000121nEUAQ | Today = Quote Start Date + 46 日    | Admin Poke = opp closed lapsed renewal alert4 sent,        Opportunity Stage = Closed Lost,                                 Closed Lost/Unqualified Reason = Other,               Closed Lost/Unqualified Details = Auto closed lapsed renewal | Opportunity owner, RM, opp owner manager | SAs          |
+| オープンな更新商談（`Exempt_Late_Renewal_Automation__c` = false） | メールテンプレート ID | 実行条件 | 項目の更新内容 | 通知メールの送信先 |
+|---|---|---|---|---|
+| 初回通知（メール）。サブスクリプション更新日の 15 日前 | 00X4M00000121nCUAQ | 当日 = サブスクリプション更新日 - 15 日 | Admin Poke = 15 days prior lapsed renewal alert1 sent | 商談オーナー（CC はそのマネージャーと ISR） |
+| 2 回目の通知（メール）。サブスクリプション更新日当日 | 00X4M00000121nFUAQ | 当日 = サブスクリプション更新日 | Admin Poke = on the day lapsed renewal alert2 sent | 商談オーナー（CC はそのマネージャーと ISR） |
+| 最終通知（メール）と Closed Lost への更新。サブスクリプション更新日の 15 日後 | 00X4M00000121nEUAQ | 当日 = サブスクリプション更新日 + 15 日 | Admin Poke = opp closed lapsed renewal alert4 sent、Opportunity Stage = 8-Closed Lost、Closed Lost/Unqualified Reason = Late Renewal - Web Store（Web Portal Purchase または Probably Web Direct にチェックがある場合）または Late Renewal - Sales Assist（その他の場合）、Closed Lost/Unqualified Details = Auto Closed Late Renewal | 商談オーナー（CC はそのマネージャーと ISR） |
 
-| 例外のある Renewal Opportunity のみ  | 使用される Email Template ID  | ロジック [Opportunity の Quote Date]  | フィールド更新      | メールアラート送信先 | Troops アラート送信先 |
-|---|---|---|---|---|---|
-| 第 1 通知 - メールアラート - Late Renewal Exception Expiration Date の 30 日前 | 00X8X000002aJxm | Today = Late Renewal Exception Expiration Date - 30 日  | Admin Poke = 30 days before late renewal exception expiration | Opportunity owner, RM, opp owner manager | N/A          |
-| 第 2 通知 - メールアラート - Late Renewal Exception Expiration Date の 15 日前 | 00X8X000002aJxr | Today = Late Renewal Exception Expiration Date - 15 | Admin Poke = 15 days before late renewal exception expiration | Opportunity owner, RM, opp owner manager | N/A          |
-| 最終通知 - メールアラート + Closed Lost 更新 - Late Renewal Exception Expiration Date 当日  | 00X8X000002aJxw | Today = Late Renewal Exception Expiration Date | Admin Poke = 0 days before late renewal exception expiration, opp closed, Opportunity Stage = Closed Lost, Closed Lost/Unqualified Reason = Other, Closed Lost/Unqualified Details = Auto closed lapsed renewal | Opportunity owner, RM, opp owner manager |  N/A         |
+| 例外が適用される更新商談（`Exempt_Late_Renewal_Automation__c` = true） | メールテンプレート ID | 実行条件 | 項目の更新内容 | 通知メールの送信先 |
+|---|---|---|---|---|
+| 初回通知（メール）。更新遅延の例外期限日の 30 日前 | 00X8X000002aJxm | 当日 = 例外期限日 - 30 日 | Admin Poke = 30 days before late renewal exception expiration | 商談オーナー（CC はそのマネージャーと ISR） |
+| 2 回目の通知（メール）。更新遅延の例外期限日の 15 日前 | 00X8X000002aJxr | 当日 = 例外期限日 - 15 日 | Admin Poke = 15 days before late renewal exception expiration | 商談オーナー（CC はそのマネージャーと ISR） |
+| 最終通知（メール）と Closed Lost への更新。更新遅延の例外期限日の翌日 | 00X8X000002aJxw | 当日 = 例外期限日 + 1 日 | Admin Poke = 0 days before late renewal exception expiration, opp closed。Stage、Closed Lost/Unqualified Reason、Closed Lost/Unqualified Details は通常のクローズと同じ値 | 商談オーナー（CC はそのマネージャーと ISR） |
+
+**適用除外**
+
+- Stage が 7-Closing の場合、Opportunity Category が `Contract Reset` または `Contract Reset/Ramp Deal` の場合、あるいは商談オーナーが権限セット `OpportunityJob_PermSet_ExcludeAutoClose` を持つ場合、その更新商談は自動クローズされません。通常の処理では、この場合も最終通知メールを送信し、`opp closed lapsed renewal alert4 sent` を記録します。例外適用時の処理では `0 days before late renewal exception expiration` を記録し、メールは送信しません。
+- 商談オーナーが権限セット `OpportunityJob_PermSet_ExcludeEmail` を持つ場合、ジョブはメールを送信せず、その更新商談に自動クローズを含む一切の更新を行いません。
+- ジョブが処理するのは上の表で指定した当日のみです。その日にジョブが実行されなかった場合や更新に失敗した場合、その商談の処理を後日の実行でやり直すことはありません。
+
+**Late Renewal Extension（例外）の申請**は、2026 年 7 月 15 日から利用できます（[#11708](https://gitlab.com/gitlab-com/sales-team/field-operations/systems/-/work_items/11708)）。
+
+- 更新商談から Request Support > Deal Desk > Opportunity Help > Late Renewal Extension を選んで申請します。Request Type が `Opportunity Help`、Sub Request Type が `Late Renewal Extension` のケースが作成されます。
+- `Case_Record_Triggered_Approval_Orchestration` が、カスタムメタデータ `Flow_Approval_Process_Config.Late_Renewal_Extension.Approver_Name` に設定された承認者（VP, Global Renewals）にケースを送ります。
+- 承認されると、`SUB_Late_Renewal_Exemption_Automation` が `Exempt_Late_Renewal_Automation__c` にチェックを入れ、`Late_Renewal_Exception_Expiration_Date__c` と Close Date を `Subscription_Renewal_Date__c` の 14 日後（再申請の場合は現在の例外期限日の 14 日後）に設定し、申請理由を `Close_Date_Push_Reason__c` に書き込んで、商談の Chatter に投稿します。更新に失敗した場合、ケースは Deal Desk のキューに移ります。
+- 例外が承認されても、顧客のライセンスは延長されません。ライセンス延長には、別途 [L&R 社内リクエスト](/handbook/support/internal-support/#internal-requests)が必要です。
+- [一時延長（Temporary Extension）](/handbook/product/groups/fulfillment/#temporary-renewal-extensions)でも `Exempt_Late_Renewal_Automation__c` にチェックが入り、`TF_OpportunityBeforeUpdate` が `Late_Renewal_Exception_Expiration_Date__c` を `Temporary_License_Extension_End_Date__c` と同じ日付に設定します。
+
+**Close Date の制御と延期の記録**は、2026 年 11 月 18 日から本番環境で稼働しています。
+
+- 入力規則 `Renewal_Close_Date_Past_Renewal_Date`（[#540](https://gitlab.com/gitlab-com/eta/business-systems/opportunity-to-quote/-/work_items/540)）は、オープンな更新商談の Close Date が `Subscription_Renewal_Date__c` より後の場合に保存をブロックします。`Exempt_Late_Renewal_Automation__c` にチェックがある場合は、`Late_Renewal_Exception_Expiration_Date__c` より後の日付をブロックします。新規レコード、クローズ済みの商談、Web Direct（`Web_Portal_Purchase__c`）、Stub Renewals、サブスクリプション更新日が未設定の商談には適用されません。`Universal_Validation_Exception` を持つユーザー、Finance、System Administrator、Integration の各ユーザー、および Control Switch によるバイパスも対象外です。
+- `Push_Counter__c`（[#560](https://gitlab.com/gitlab-com/eta/business-systems/opportunity-to-quote/-/work_items/560)）は、更新商談の Close Date が後ろに移動し、新しい日付が `Subscription_Renewal_Date__c` より後になると 1 増えます。`Close_Date_Push_Reason__c` には直近で承認された例外の理由を保持します。どちらの項目も読み取り専用で、自動処理だけが書き込みを行います。
 
 **ロジックの場所:**
 
 - [Email Templates](https://gitlab.my.salesforce.com/00X?setupid=CommunicationTemplatesEmail&retURL=%2Fui%2Fsetup%2FSetup%3Fsetupid%3DCommunicationTemplates)
-- [OpportunityJob.cls](https://gitlab.com/gitlab-com/sales-team/field-operations/salesforce-src/-/blob/master/force-app/main/default/classes/OpportunityJob.cls)
+- [OpportunityJob.cls](https://gitlab.com/gitlab-com/sales-team/field-operations/salesforce-src/-/blob/master/unpackaged/main/default/classes/OpportunityJob.cls)
+- カスタムメタデータ `GLApexClassVariable__mdt` の `OpportunityJob_*` レコード（ジョブが使用するメールテンプレートと権限セットの ID）
+- フロー：`Case_Record_Triggered_Approval_Orchestration`、`SUB_Late_Renewal_Exemption_Automation`、`TF_OpportunityBeforeUpdate`
+- 入力規則：`Opportunity.Renewal_Close_Date_Past_Renewal_Date`
+- Apex：`TA_Opportunity_setFieldsOnOpp_BI_BU`（`Push_Counter__c`）
 
 ### 商談 New Logo トラッキング（Comp/Clari）
 

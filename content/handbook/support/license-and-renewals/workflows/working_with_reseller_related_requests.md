@@ -3,11 +3,11 @@ title: リセラー関連のリクエストへの対応
 category: General
 description: リセラーが関わるリクエストの対応方法に関するガイドです。
 upstream_path: /handbook/support/license-and-renewals/workflows/working_with_reseller_related_requests/
-upstream_sha: 9da08370100b76603b2eb82901592f9d21c9766c
-translated_at: "2026-05-08T11:18:50Z"
+upstream_sha: "60c7f7007a58d8b0eb5fd007c3d067ff879f02f8"
+translated_at: "2026-12-04T22:08:33+09:00"
 translator: claude
 stale: false
-lastmod: "2025-06-16T14:19:42-07:00"
+lastmod: "2026-12-03T15:15:28-05:00"
 ---
 
 ## 概要
@@ -19,7 +19,7 @@ lastmod: "2025-06-16T14:19:42-07:00"
 
 リセラー経由で顧客が購入した場合、私たちは WebDirect や Sales Assisted での購入とは異なるワークフローに従います。リセラー経由の購入については以下に注意してください。
 
-1. 顧客は customersDot にアクセスできますが、サブスクリプションを [いかなる方法でも変更することはできず](https://docs.gitlab.com/subscriptions/customers_portal/#customers-that-purchased-through-a-reseller)、請求書を表示することもできません。
+1. 顧客は CustomersDot にアクセスできますが、[サブスクリプションは一切変更できず](https://docs.gitlab.com/subscriptions/billing_account/#subscription-purchased-through-a-reseller)、請求書も表示できません。
 1. 追加、変更、更新はリセラーを経由する必要があります。
 
 **Note: ユーザーはポータルや GitLab.com グループ上で「サブスクリプションは read-only である」という警告メッセージを目にすることがあります。これはサブスクリプションを直接変更できないことを示すだけで、サブスクリプション自体の機能には一切影響しません**
@@ -55,7 +55,7 @@ Note: エンドユーザーの SFDC アカウントでも Partners セクショ�
 
 リセラーパートナーがエンドユーザーの連絡先情報を更新する必要がある場合（ライセンスを誰が受け取るべきか）、以下のいずれかの方法を取ります。
 
-- 現在の Sold-To コンタクトに [Add subscription management contact workflow](/handbook/support/license-and-renewals/workflows/customersdot/associating_purchases#add-subscription-management-contact-workflow) のワークフローに従ってサポートチケットを起票してもらう
+- 現在の Sold-To 連絡先に、[サブスクリプション管理連絡先を追加する手順](/handbook/support/license-and-renewals/workflows/customersdot/associating_purchases#add-subscription-management-contact)に従ってサポートチケットを開いてもらいます
 - リセラーパートナーは、エンドユーザーを代行して連絡先変更を依頼する場合、サブスクリプション請求書のコピーを **必ず** 添付する必要があります
 
 ### リセラー顧客から直接更新したい旨のリクエスト
@@ -64,9 +64,13 @@ Note: エンドユーザーの SFDC アカウントでも Partners セクショ�
 
 リセラー経由で購入した顧客が別のアカウントで新規購入を行うことを決めた場合、そのサブスクリプションは更新ではなく新規購入となります。したがって、生成されるライセンスには以前のサブスクリプションのカウントは含まれません。チケットを進めるには [troubleshooting license upload errors](/handbook/support/license-and-renewals/workflows/self-managed/troubleshoot_license_upload_issues) ワークフローに従ってください。
 
+### GCP Marketplace ライセンスの概要 {#gcp-marketplace-license-overview}
+
+顧客は [GCP Marketplace で GitLab サブスクリプションを購入](https://about.gitlab.com/cloud-partner-marketplaces/)できます。この場合、GCP でサブスクリプション料金を月払いまたは年払いにできます。サブスクリプションを変更するには、GCP で手続きするか、[GitLab Sales チームに依頼](/handbook/support/license-and-renewals/workflows/working_with_sales/#a-reseller-or-reseller-customer-wants-to-change-their-subscription-or-ask-a-question)してください。
+
 ### その他のリセラーワークフロー
 
 - [購入の関連付け - 所有権の確認](/handbook/support/license-and-renewals/workflows/customersdot/associating_purchases#ownership-verification)
-- [Pass to Sales - リセラー除外申請](/handbook/support/license-and-renewals/workflows/self-managed/cloud-licensing#2-are-reseller-purchases-considered-the-same-as-sales-assisted-if-a-customer-purchased-after-2022-07-07-and-needs-a-legacy-license-should-we-send-them-to-their-account-manager-to-go-through-the-exemption-process-or-do-we-treat-them-the-same-as-web-direct-and-give-them-a-legacy-license-file-no-questions-asked)
+- [Sales への引き継ぎ：リセラーの適用除外申請](/handbook/support/license-and-renewals/workflows/self-managed/cloud-licensing#2-which-workflow-applies-for-reseller-purchases)
 - [Pass to Sales - リセラーのサブスクリプション変更や質問](/handbook/support/license-and-renewals/workflows/working_with_sales#a-reseller-or-reseller-customer-wants-to-change-their-subscription-or-ask-a-question)
 - [Not-for-Resale (NFR) プログラムとポリシー](/handbook/resellers/channel-working-with-gitlab/#not-for-resale-nfr-program-and-policy)

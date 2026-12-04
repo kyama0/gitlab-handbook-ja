@@ -2,11 +2,11 @@
 title: GitLab サポートとの連携
 description: GitLab チームメンバーが GitLab サポートと連携する方法とサポートに連絡する最善の方法。
 upstream_path: /handbook/support/internal-support/
-upstream_sha: "8fce82673398dbfad74c667e7b35eb75d101d55d"
-translated_at: "2026-11-14T08:25:05+00:00"
+upstream_sha: "60c7f7007a58d8b0eb5fd007c3d067ff879f02f8"
+translated_at: "2026-12-04T22:04:49+09:00"
 translator: claude
 stale: false
-lastmod: "2026-11-12T16:52:36-05:00"
+lastmod: "2026-12-03T12:57:44-08:00"
 ---
 
 ## 概要 {#overview}
@@ -25,7 +25,7 @@ lastmod: "2026-11-12T16:52:36-05:00"
 | 顧客がチケットを開けない（または閉じられる）  | 顧客が [サポート連絡先](https://about.gitlab.com/support/managing-support-contacts/#managing-contacts)であることを確認します。あるいは、[Zendesk にログインできない](#if-a-customer-cannot-login-to-gitlab-support-zendesk--customer-portal)のかもしれません。  |
 | 顧客がチケットについて質問している | Light Agent アカウントで Zendesk のチケットステータスを確認します。アサインされている Support Engineer に連絡するか、顧客の質問を社内ノートとして追加します。必要に応じて [Support Ticket Attention Request（STAR）](#i-want-to-escalate-a-ticket)を開けます。チケットがない場合は、[新しく開きます](#requesting-support-for-customers)。|
 | 顧客が [緊急事態](https://about.gitlab.com/support/definitions/#Definitions%20of%20Support%20Impact)に遭遇している！ | サポート対象の顧客が緊急サポートを依頼する必要がある場合、まず [緊急サポートの利用方法](https://about.gitlab.com/support/#how-to-trigger-emergency-support)に記載されているサポートポータルフォームから行うべきです。フォームが利用できない、または顧客が連絡できない場合は、**新しい** [メール](https://internal.gitlab.com/handbook/support/workflows/raising-an-emergency)（社内）を送ることもできます。問題がサポートの緊急事態の定義に該当しない場合は、[STAR](#i-want-to-escalate-a-ticket)を開くことができます。 |
-| 顧客にサブスクリプション/ライセンスの問題がある  | [顧客とのチケット](#requesting-support-for-customers)が不可能な場合は、[社内リクエスト](#internal-requests)を開いてください。  |
+| 顧客にサブスクリプションやライセンスの問題がある  | まず[リクエストの担当窓口](#who-owns-my-license-or-renewal-request)を確認してください。見積もり、注文、延長、0 ドルのサブスクリプションは、SFDC の **Request Support** から Deal Desk / Sales Support に依頼します。Support はライセンスの再送や、承認済みのライセンスやサブスクリプションを利用できない問題に対応します。顧客に[チケットを開いて](#requesting-support-for-customers)もらってください。顧客がチケットを開けない場合は、[L&R 社内リクエスト](#internal-requests)を開いてください。 |
 
 これは網羅的なリストではありません。サポートチームが対応すると思われるその他のものについては、目次を確認するか、このページを検索してください。
 
@@ -53,7 +53,7 @@ GitLab サポートの Slack チャンネルは、GitLab サポートのさま�
 
 1. 顧客を **GitLab サポートポータル** に案内する際、[サポート連絡先として追加されている](https://about.gitlab.com/support/managing-support-contacts/) ことを確認するように知らせてください。そうしないと、チケットが自動的にクローズされる可能性があります（ライセンスと更新のチケットを除く）。これに関連して、顧客の同僚もサポートチケットを送信できるようにしたい場合、管理対象連絡先のリストも提供する必要があります。顧客は [連絡先の管理](https://about.gitlab.com/support/managing-support-contacts/)の手順に従ってサポート連絡先を追加または管理できます。有効なサポートポータルアカウントを持つことを顧客に促すことで、サポートプロセスが合理化され、顧客と私たちのサポートチームの双方にとってよりスムーズな体験が保証されることに注意してください。
 
-1. ライセンス、サブスクリプション、更新、トライアル、トライアル延長、一時ライセンスなどの調整を依頼するには、[L&R 社内リクエストを開く](#internal-requests) ことができます（[詳細は下記](#internal-requests)）。
+1. 承認済みのライセンスやサブスクリプションを利用できず（アクティベーションコードでエラーが出る、サブスクリプションをネームスペースに関連付けられない、購入後にクレジット、シート、Duo が反映されない、ライセンスが届かないなど）、顧客がチケットを開けない場合は、[L&R 社内リクエストを開いてください](#internal-requests)。販売済みの契約内容の変更、延長、再発行は Deal Desk / Sales Support が担当します。[ライセンスや更新に関するリクエストの担当窓口](#who-owns-my-license-or-renewal-request)を参照してください。
     - **注:** 顧客がすでにライセンス/サブスクリプションを所有しており、それを適用する際にエラーが発生している場合は、顧客が直接私たちにサポートチケットを開くのが最善です。
     - **注:** フォームを送信するには、[Zendesk Light Agent アカウント](#requesting-a-zendesk-light-agent-account)が必要です。すべての GitLab チームメンバーがリクエストできます。このアカウントにより、チームメンバーは Zendesk で顧客チケットを表示し、サポートチームにメモを残すこともできます。
 
@@ -152,6 +152,30 @@ GitLab チームメンバーが GitLab.com の Ultimate ライセンスを希望
 
 **ご注意ください**: これはマーケティングや営業関連の連絡用ではありません。このチャンネルは、GitLab SaaS の使用に影響する可能性のある重要事項に関するユーザーとのコミュニケーション専用です。
 
+### ライセンスや更新に関するリクエストの担当窓口 {#who-owns-my-license-or-renewal-request}
+
+Support には見積もり、注文、更新、延長を承認する権限がありません。
+L&R 社内リクエストを開く前に、次の点を確認してください。**誰かの判断や承認が必要ですか？
+それとも、すでに承認されたものを使えるようにする必要がありますか？**
+
+| リクエストの内容 | 担当窓口 | 依頼方法 |
+| ------ | ------ | ------ |
+| **取引上の判断**。見積もり、注文、延長、0 ドルまたは一時的なサブスクリプション、トゥルーアップや精算の免除、返金、自動更新の変更など、Revenue または Sales の承認が必要な事項 | Deal Desk / Sales Support | SFDC の商談 → **Request Support**。必要に応じて Deal Desk が Revenue に承認を依頼します。更新の遅延が 21 日以内であれば、まず更新商談のセルフサービスの一時延長を利用してください |
+| **販売内容の訂正**。注文の製品、シート数、契約期間、連絡先に誤りがある場合 | Deal Desk / Order Management（Sales Support） | SFDC の **Request Support**。注文を訂正すると、そこからライセンスが再発行されます |
+| **販売済みライセンスなどの再送**。顧客にライセンスやアクティベーションコードが届いていない場合 | L&R Support | まず[納品証明を確認](#obtaining-proof-of-delivery-for-a-subscription)してください。正しい連絡先にメールを送ったのに届いていない場合は、[L&R 社内リクエスト](#internal-requests)を開き、*Resend existing license* を選択してください。Support が送信できるのは[登録済みのサブスクリプション連絡先](https://docs.gitlab.com/subscriptions/billing_account/#subscription-and-billing-contacts)宛てのみです。ライセンスの連絡先に誤りがある場合は、販売内容の訂正を依頼してください |
+| **承認済みのライセンスやサブスクリプションを利用できるようにする対応**。アクティベーションコードが拒否されるかエラーが出る、サブスクリプションをネームスペースに関連付けられない、購入後にクレジット、シート、Duo が表示されない、グループが Free にダウングレードされた、同期に失敗した場合 | L&R Support | 顧客に[チケットを開いて](#requesting-support-for-customers)もらってください。顧客がチケットを開けない場合は、[L&R 社内リクエスト](#internal-requests)を開き、注文または Deal Desk のケースへのリンクを添えてください |
+| **パートナーまたは OEM のライセンス**（例：IBM） | Partner Operations | Support ではなく Partner Operations に依頼してください |
+
+注文に誤りがあり、*かつ*顧客がライセンスをアクティベートできないなど、両方に該当する場合は、
+まず Deal Desk に連絡してください。Support が対応できるのは、注文の訂正後です。
+
+**Deal Desk が「Late Renewal Extension」を承認しても、ライセンスは延長されません。** 承認で変わるのは
+商談のクローズ日です。延長が実際に発行されるまで、顧客のアクセス期間は変わりません。
+承認後は次の手順に従ってください。
+
+1. 更新商談から [SFDC のライセンス一時延長ツール](/handbook/product/groups/fulfillment/#creating-an-extension-from-sfdc)を利用してください。アクセス期間をサブスクリプション終了日の 21 日後まで延長できます。利用は更新期間ごとに 1 回限りで、終了日の 15 日前から 13 日後まで利用できます。
+1. L&R 社内リクエストを開くのは、すでに 21 日間の延長を利用した、利用期間外である、ツールがエラーを返すなど、ツールで対応できない場合**のみ**です。Deal Desk のケースへのリンクを添え、SFDC のツールを使用できなかった理由を記載してください。
+
 ### 社内リクエスト {#internal-requests}
 
 社内リクエスト（IR）には通常 2 つのタイプがあります。
@@ -206,7 +230,6 @@ GitLab チームメンバーが GitLab.com の Ultimate ライセンスを希望
   - 営業への連絡依頼
   - 請求/AR への引き渡し
   - 最大シート数のリセット
-  - Order Management チケット
   - Cloud Licensing の適用除外、ライセンスの再送、ライセンスの転送
     - 顧客が完全にブロックされている、または以前のライセンスが完全に期限切れの場合を除く
   - トライアル（開始 / 延長）
@@ -226,6 +249,8 @@ GitLab チームメンバーが GitLab.com の Ultimate ライセンスを希望
 
 <details><summary markdown='span'>クリックして詳細を表示</summary>
 
+以下の選択肢は、承認済みのライセンスやサブスクリプションを利用できるようにする場合や、再送する場合に使用します。見積もり、注文変更、[標準の延長](/handbook/product/groups/fulfillment/#creating-an-extension-from-sfdc)、あるいは何らかの事前承認が必要な場合は、Deal Desk / Sales Support が担当し、Support はそちらを案内します（[ライセンスや更新に関するリクエストの担当窓口](#who-owns-my-license-or-renewal-request)を参照してください）。
+
 一般的なシナリオと適切なオプションのリストは、以下のセクションで詳しく説明します。一部のシナリオには有用なウォークスルー YouTube 動画が含まれています。例えば `Extend an (almost) expired subscription` と `Strict Cloud licensing exemption request` ですが、動画を視聴するには GitLab unfiltered アカウントが必要であることに注意してください。
 
 > - **注**: サポートは新しいトライアルを開始できません。必要な場合は、*ユーザーにまず通常のトライアルを開始してもらいます*。
@@ -239,9 +264,11 @@ GitLab チームメンバーが GitLab.com の Ultimate ライセンスを希望
 
 顧客が私たちと契約しており、（ほぼ）期限切れの場合に使用してください。実際のサブスクリプションを延長することはできないことに注意してください。代わりに、ネームスペースに対するトライアルを作成し、それを延長に使用します。詳細なコンテキストについては [トライアルに含まれるものと除外されるもの](https://about.gitlab.com/free-trial/#what-is-included-in-my-free-trial-what-is-excluded) ページを確認してください。
 
+**申請する前に**、まず [SFDC からの一時延長](/handbook/product/groups/fulfillment/#creating-an-extension-from-sfdc)を試してください。このリクエストを使うのは、今期すでにツールを使った、利用期間（終了日の 15 日前から 13 日後まで）の範囲外である、エラーが返る、ツールを実行する更新商談がないなど、ツールで対応できない場合に限ります。Deal Desk のケースへのリンクを添え、ツールを使えない理由を記載してください。
+
 ### 不正確なサブスクリプション情報を調査する {#investigate-incorrect-subscription-info}
 
-顧客が私たちと契約しており、サブスクリプション情報に何か誤りがある場合に使用してください。これには以下の問題が含まれます: トゥルーアップ、サブスクリプションの不一致、サブスクリプションをグループ/ネームスペースに適用できない、現在のシート使用数。
+顧客が私たちと契約しており、サブスクリプション情報に誤りがある場合に使用してください。対象には、トゥルーアップの計算誤り（免除は Deal Desk に依頼します）、サブスクリプションの不一致、グループやネームスペースにサブスクリプションを適用できない問題、現在のシート使用数の誤りが含まれます。
 
 ### QSR の最大シート数をリセット {#reset-max-seats-for-qsr}
 
@@ -275,14 +302,15 @@ GitLab.com のグループでトライアルが開始されていることを確
 
 顧客がライセンスを所有しており、（ほぼ）期限切れの場合に使用してください。実際のライセンスを延長することはできないことに注意してください。代わりに、顧客にトライアルライセンスを作成し、それを延長に使用します。次の動画 [期限切れ間近のサブスクリプションの延長期間をさらに延長する方法（Self-Managed）](https://www.youtube.com/watch?v=g8k8PAUY2pM)は `Extend an (almost) expired subscription` リクエストを正しく送信する方法を示しています。
 
+**申請する前に**、まず [SFDC からの一時延長](/handbook/product/groups/fulfillment/#creating-an-extension-from-sfdc)を試してください。このリクエストを使うのは、今期すでにツールを使った、利用期間（終了日の 15 日前から 13 日後まで）の範囲外である、エラーが返る、ツールを実行する更新商談がないなど、ツールで対応できない場合に限ります。Deal Desk のケースへのリンクを添え、ツールを使えない理由を記載してください。
+
 ### 既存ライセンスをライセンス上のメールに再送する {#resend-existing-license-to-the-email-on-the-license}
 
-顧客が私たちから有料ライセンスを受け取るべきだったのに受け取っていない場合に使用してください。ライセンスはライセンス内の連絡先にのみ再送できることに注意してください。
-このリクエストを提出する前に [納品証明を確認](#obtaining-proof-of-delivery-for-a-subscription) してください。
+顧客に届くはずの有料ライセンスが届いていない場合に使用してください。申請前に[納品証明を確認](#obtaining-proof-of-delivery-for-a-subscription)してください。Support が再送できるのは、見積書の「Sold To」または[有効なサブスクリプション連絡先](https://docs.gitlab.com/subscriptions/billing_account/#subscription-and-billing-contacts)宛てのみです。ライセンスのメールが誤った連絡先に送られた場合は、再送ではなく、Deal Desk / Order Management に注文の訂正を依頼してください。
 
 ### 既存ライセンスをライセンス上にないメールに転送する {#forward-existing-license-to-an-email-not-on-the-license}
 
-別のユーザーにライセンスを送信するよう依頼するために使用します。アカウントオーナー以外にライセンスを送信することはできないことに注意してください。他の人に送信するには、連絡先変更プロセスを進めるために、顧客にチケットを提出してもらってください。一時ライセンスについては例外を設けることができます。
+別のユーザーにライセンスを送るよう依頼する場合に使用します。Support が有料ライセンスを送信できるのは、見積書の「Sold To」または[有効なサブスクリプション連絡先](https://docs.gitlab.com/subscriptions/billing_account/#subscription-and-billing-contacts)宛てのみです。顧客の連絡先が変わった場合は、連絡先変更の手続きを進められるよう、顧客にチケットの提出を依頼してください。注文に記載された連絡先に誤りがある場合は、Deal Desk / Order Management が訂正を担当します。一時ライセンスについては例外を認めることがあります。
 
 ### 複数年ライセンスの生成が必要 {#multi-year-license-needs-to-be-generated}
 
@@ -311,10 +339,6 @@ SCL の適用除外のために使用します。次の動画 [Cloud License Exe
 顧客が（ほぼ）期限切れのトライアルを使用している場合に使用してください。
 
 ## その他 {#other}
-
-### Order Management {#order-management}
-
-Order Management のリクエストに使用します。リクエストしているライセンス情報が Salesforce のオポチュニティと一致しない場合、サポートはシートやトゥルーアップを免除できないため、ライセンスを生成できない可能性が高いことに注意してください。コンテキストフィールドにリクエストされたアクションの概要を必ず含めてください。
 
 ### Hacker One レポーターライセンス {#hacker-one-reporter-license}
 
@@ -426,6 +450,8 @@ Infrastructure チームが GitLab.com の管理者であり、製品の調整�
 [見込み顧客向けの無償サポート](/handbook/support/priority_prospects/)を参照してください。
 
 ### 顧客が GitLab.com サブスクリプションの適用に困っている {#my-customer-is-having-trouble-applying-their-gitlabcom-subscription}
+
+このリクエストは Support が担当します。[ライセンスや更新に関するリクエストの担当窓口](#who-owns-my-license-or-renewal-request)を参照してください。
 
 顧客は購入プロセス中に問題に遭遇したか、グループにサブスクリプションを適用する方法を知らない可能性が高いです。次のドキュメントは、GitLab.com にサブスクライブし、GitLab.com アカウントを [CustomersDot](https://customers.gitlab.com)にリンクし、そのサブスクリプションをグループに適用する方法を説明しています。
 

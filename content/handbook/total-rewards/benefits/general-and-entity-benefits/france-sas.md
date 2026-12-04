@@ -2,9 +2,9 @@
 title: "GitLab France S.A.S."
 description: "フランス在住のチームメンバー向けの GitLab France S.A.S. 福利厚生。"
 upstream_path: /handbook/total-rewards/benefits/general-and-entity-benefits/france-sas/
-upstream_sha: 6236b6b556b62f5a236bd17cf28b3b604d551c92
-lastmod: "2026-09-13T04:09:59-04:00"
-translated_at: "2026-09-15T06:06:55+09:00"
+upstream_sha: 60c7f7007a58d8b0eb5fd007c3d067ff879f02f8
+lastmod: "2026-12-01T17:56:18-06:00"
+translated_at: "2026-12-04T22:00:55+09:00"
 translator: claude
 stale: false
 ---
@@ -350,7 +350,7 @@ Workday で時間を追跡する必要があります
 
 - 最大 6 か月の病気休暇 (対象資格に基づいて延長可能)
 - GitLab は社会保障を補填して、最初の 25 営業日について給与の 100% を支給
-- 25 日経過後: 日給の 50% (最大 €50.58/日) の社会保障給付
+- 25 日経過後は、[現行の法定日額上限（Service-Public）](https://www.service-public.gouv.fr/particuliers/vosdroits/F3053)の範囲内で、社会保障給付として日給の 50% が支給されます
 - [現在の病気休暇ポリシーをレビューする](https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/your-rights-country-country/france_en)
 
 </details>

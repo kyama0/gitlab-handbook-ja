@@ -2,9 +2,9 @@
 title: "GitLab Ireland Ltd"
 description: "アイルランドのチームメンバー向けの GitLab の福利厚生を見つけよう"
 upstream_path: /handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/
-upstream_sha: "cc6de46eb0003927fce00d6bb2ac38cf31e1cffd"
-lastmod: "2026-11-12T15:26:14-05:00"
-translated_at: "2026-11-18T21:21:32+00:00"
+upstream_sha: 60c7f7007a58d8b0eb5fd007c3d067ff879f02f8
+lastmod: "2026-11-30T16:58:11-06:00"
+translated_at: "2026-12-04T22:00:55+09:00"
 translator: claude
 stale: false
 ---
@@ -269,7 +269,7 @@ GitLab は法定要件を超える包括的な出産休暇サポートを提供�
 <summary>GitLab のサポート</summary>
 
 - 最大 16 週間の給与 100%（国の給付の上乗せを含む）  
-- 国の出産給付: €262/週（PRSI の対象）  
+- 国の出産給付（PRSI の要件が適用されます）の週額は、[gov.ie の最新の支給額](https://www.gov.ie/en/department-of-social-protection/services/maternity-benefit/#rate-of-payment)を参照してください  
 - 休暇の全期間を通じたサポート
 
 </details>  
@@ -301,7 +301,7 @@ GitLab は法定要件を超える包括的な出産休暇サポートを提供�
 <summary>GitLab のサポート</summary>
 
 - 最大 16 週間の給与 100%（国の給付の上乗せを含む）  
-- 国の養子縁組給付: €262/週（PRSI の対象）
+- 国の養子縁組給付（PRSI の要件が適用されます）の週額は、[gov.ie の最新の支給額](https://www.gov.ie/en/department-of-social-protection/services/adoptive-benefit/#rate-of-payment)を参照してください
 
 </details>  
 
@@ -331,7 +331,7 @@ GitLab は法定要件を超える包括的な出産休暇サポートを提供�
 <summary>休暇の権利</summary>
 
 - 最初の 6 ヶ月以内に連続した 2 週間  
-- 国の父親給付: €262/週（PRSI の対象）  
+- 国の父親給付（PRSI の要件が適用されます）の週額は、[gov.ie の最新の支給額](https://www.gov.ie/en/department-of-social-protection/services/paternity-benefit/#rate-of-payment)を参照してください  
 - GitLab が給与 100% まで上乗せする
 
 </details>  

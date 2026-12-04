@@ -19394,11 +19394,11 @@
     },
     "content/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium.md": {
       "path": "content/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium.md",
-      "upstream_sha": "6236b6b556b62f5a236bd17cf28b3b604d551c92",
-      "translated_at": "2026-09-15T06:05:12+09:00",
-      "model": "codex",
-      "input_hash": "7e14fd4925393d3e7f11ab139f582226e49aaff9ce6969d5e3dea3f42d27dda5",
-      "upstream_committed_at": "2026-09-13T04:09:59-04:00"
+      "upstream_sha": "60c7f7007a58d8b0eb5fd007c3d067ff879f02f8",
+      "translated_at": "2026-12-04T22:00:55+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "4c63e11e3a898cad1a5a7e9ee4ef60175a090de06fe86453076f0c2fdcb927db",
+      "upstream_committed_at": "2026-11-30T17:02:58-06:00"
     },
     "content/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-finland.md": {
       "path": "content/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-finland.md",
@@ -19434,11 +19434,11 @@
     },
     "content/handbook/total-rewards/benefits/general-and-entity-benefits/france-sas.md": {
       "path": "content/handbook/total-rewards/benefits/general-and-entity-benefits/france-sas.md",
-      "upstream_sha": "6236b6b556b62f5a236bd17cf28b3b604d551c92",
-      "translated_at": "2026-09-15T06:06:55+09:00",
-      "model": "codex",
-      "input_hash": "cb95f4989f1bda4f6a49f72000638461906fd344092b590f0185b40823d32437",
-      "upstream_committed_at": "2026-09-13T04:09:59-04:00"
+      "upstream_sha": "60c7f7007a58d8b0eb5fd007c3d067ff879f02f8",
+      "translated_at": "2026-12-04T22:00:55+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "c6cfed4522adf0d933a5788c500a34d00ffa9c515ec8a68bbdc941b431e955c4",
+      "upstream_committed_at": "2026-12-01T17:56:18-06:00"
     },
     "content/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-gk.md": {
       "path": "content/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-gk.md",
@@ -19450,11 +19450,11 @@
     },
     "content/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd.md": {
       "path": "content/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd.md",
-      "upstream_sha": "cc6de46eb0003927fce00d6bb2ac38cf31e1cffd",
-      "translated_at": "2026-11-18T21:21:32+00:00",
-      "model": "gpt-6.2-sol",
-      "input_hash": "9c00555d1267d09f41884c3b61a8b8aadc8d78e476a6c44d432cc68f5578a937",
-      "upstream_committed_at": "2026-11-12T15:26:14-05:00"
+      "upstream_sha": "60c7f7007a58d8b0eb5fd007c3d067ff879f02f8",
+      "translated_at": "2026-12-04T22:00:55+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "dcec122bf65b80cf5394ca10566048f4c2625130d67e2bef32d77fc148af0f11",
+      "upstream_committed_at": "2026-11-30T16:58:11-06:00"
     },
     "content/handbook/total-rewards/benefits/general-and-entity-benefits/global-expansion.md": {
       "path": "content/handbook/total-rewards/benefits/general-and-entity-benefits/global-expansion.md",
@@ -19482,11 +19482,11 @@
     },
     "content/handbook/total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md": {
       "path": "content/handbook/total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md",
-      "upstream_sha": "3640c397d2bcb6ef7ae2c76b0a6996a33b51592e",
-      "upstream_committed_at": "2026-11-02T16:53:56-08:00",
-      "translated_at": "2026-11-03T21:08:59.195795+00:00",
-      "model": "codex",
-      "input_hash": "f5ace28cfafbac3faa2e62e86e65ebfe4002aa20509ef5ad28fe359c8e205cac"
+      "upstream_sha": "60c7f7007a58d8b0eb5fd007c3d067ff879f02f8",
+      "upstream_committed_at": "2026-11-30T17:03:02-06:00",
+      "translated_at": "2026-12-04T22:00:55+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "6b397fb2d585298c4915065da44865d5b0267903523097fdb57b8dbbc18e16d3"
     },
     "content/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia.md": {
       "path": "content/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia.md",
@@ -19954,11 +19954,11 @@
     },
     "content/handbook/support/license-and-renewals/workflows/self-managed/license_for_weekend_emergencies.md": {
       "path": "content/handbook/support/license-and-renewals/workflows/self-managed/license_for_weekend_emergencies.md",
-      "upstream_sha": "bd4ec993fb708237c42096d728863f50647c9fe2",
-      "translated_at": "2026-11-12T21:05:07.949965+00:00",
-      "model": "codex",
-      "input_hash": "3b03b3ad4c2c882f743d1260ed69796895d5cc1629fcc9855d1fd681ab880f85",
-      "upstream_committed_at": "2026-11-12T14:58:17-05:00"
+      "upstream_sha": "60c7f7007a58d8b0eb5fd007c3d067ff879f02f8",
+      "translated_at": "2026-12-04T22:08:33+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "b878a35d5fb11fb280fbe1f76ae022e8490fa1d2c493947ebaa3c140981a3d52",
+      "upstream_committed_at": "2026-12-03T09:25:03-04:00"
     },
     "content/handbook/support/license-and-renewals/workflows/self-managed/opt-out_service-usage-data.md": {
       "path": "content/handbook/support/license-and-renewals/workflows/self-managed/opt-out_service-usage-data.md",
@@ -20002,11 +20002,11 @@
     },
     "content/handbook/support/license-and-renewals/workflows/working_with_reseller_related_requests.md": {
       "path": "content/handbook/support/license-and-renewals/workflows/working_with_reseller_related_requests.md",
-      "upstream_sha": "9da08370100b76603b2eb82901592f9d21c9766c",
-      "translated_at": "2026-05-08T11:18:50Z",
-      "model": "claude-opus-4-7",
-      "input_hash": "a1edee9acaa438e851ca16969a5f465ae205d2dcb1c021ca24e40d4783e71e88",
-      "upstream_committed_at": "2025-06-16T14:19:42-07:00"
+      "upstream_sha": "60c7f7007a58d8b0eb5fd007c3d067ff879f02f8",
+      "translated_at": "2026-12-04T22:08:33+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "ff02eb2ef93f95e0aeb30346c3cc8dcbc7c2dbdcd2fc9520b746e3f288338aad",
+      "upstream_committed_at": "2026-12-03T15:15:28-05:00"
     },
     "content/handbook/support/license-and-renewals/workflows/working_with_sales.md": {
       "path": "content/handbook/support/license-and-renewals/workflows/working_with_sales.md",
@@ -21810,11 +21810,11 @@
     },
     "content/handbook/support/internal-support/_index.md": {
       "path": "content/handbook/support/internal-support/_index.md",
-      "upstream_sha": "8fce82673398dbfad74c667e7b35eb75d101d55d",
-      "translated_at": "2026-11-14T08:25:05+00:00",
-      "model": "codex",
-      "input_hash": "47e05af637d7347b1a2748aa967f85de821a3db69fd953f8f17c9190be4b9fa6",
-      "upstream_committed_at": "2026-11-12T16:52:36-05:00"
+      "upstream_sha": "60c7f7007a58d8b0eb5fd007c3d067ff879f02f8",
+      "translated_at": "2026-12-04T22:04:49+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "7f108c4b7bd89a2f638623c6a0a633129eea6fa0fd3ef0dac0b30373bad18a9f",
+      "upstream_committed_at": "2026-12-03T12:57:44-08:00"
     },
     "content/handbook/support/internal-support/support-ticket-attention-requests.md": {
       "path": "content/handbook/support/internal-support/support-ticket-attention-requests.md",
@@ -27898,11 +27898,11 @@
     },
     "content/handbook/sales/field-operations/order-processing.md": {
       "path": "content/handbook/sales/field-operations/order-processing.md",
-      "upstream_sha": "ddc319726d9e3f1cfd7f88faf4798bf31af6bf10",
-      "upstream_committed_at": "2026-10-19T18:59:08+11:00",
-      "translated_at": "2026-10-20T11:46:36.673195+00:00",
-      "model": "codex",
-      "input_hash": "427950b0e1ec7262199eb50be52cb4498986b7edd0e8d04c9870f74a25691db0"
+      "upstream_sha": "60c7f7007a58d8b0eb5fd007c3d067ff879f02f8",
+      "upstream_committed_at": "2026-12-01T09:22:39-05:00",
+      "translated_at": "2026-12-04T22:04:49+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "5a1f859f8d9489799d57861693e6e77b9a60f07b40e3715c0bfe77d3b7a351ca"
     },
     "content/handbook/sales/field-operations/release-schedule.md": {
       "path": "content/handbook/sales/field-operations/release-schedule.md",
@@ -28002,11 +28002,11 @@
     },
     "content/handbook/sales/field-operations/sales-systems/gtm-technical-documentation/_index.md": {
       "path": "content/handbook/sales/field-operations/sales-systems/gtm-technical-documentation/_index.md",
-      "upstream_sha": "68426776f854464b95a942162d83ddb29afbcf7d",
-      "translated_at": "2026-09-04T14:44:07+09:00",
-      "model": "codex",
-      "input_hash": "8a2a0cd3d47b30f172d093c939161e6ac710f245cc94df678110532feb809cdb",
-      "upstream_committed_at": "2026-09-01T09:42:13-04:00"
+      "upstream_sha": "60c7f7007a58d8b0eb5fd007c3d067ff879f02f8",
+      "translated_at": "2026-12-04T22:04:49+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "19a9bad14fc4df13e674a80a0b47056f341db3fd9b6f85cc4c441e0fb8d9d578",
+      "upstream_committed_at": "2026-12-01T09:22:39-05:00"
     },
     "content/handbook/sales/field-operations/sales-systems/gtm-technical-documentation/incent.md": {
       "path": "content/handbook/sales/field-operations/sales-systems/gtm-technical-documentation/incent.md",
@@ -30362,11 +30362,11 @@
     },
     "content/handbook/product/groups/fulfillment/_index.md": {
       "path": "content/handbook/product/groups/fulfillment/_index.md",
-      "upstream_sha": "cc6de46eb0003927fce00d6bb2ac38cf31e1cffd",
-      "translated_at": "2026-11-18T21:21:32+00:00",
-      "model": "gpt-6.2-sol",
-      "input_hash": "8fec5229d98aecdff4a3f8e8a60b3c5e3c86238a379f7bf7b7a501792a39bf6b",
-      "upstream_committed_at": "2026-11-18T10:19:37-05:00"
+      "upstream_sha": "60c7f7007a58d8b0eb5fd007c3d067ff879f02f8",
+      "translated_at": "2026-12-04T22:08:33+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "eb8a726a747a8ff600a31b74268671706c1a0b9e8f59028c7faa37913263a025",
+      "upstream_committed_at": "2026-12-01T18:38:58-05:00"
     },
     "content/handbook/product/groups/fulfillment/direction/fulfillment_platform.md": {
       "path": "content/handbook/product/groups/fulfillment/direction/fulfillment_platform.md",
@@ -40114,11 +40114,11 @@
     },
     "content/handbook/sales/field-operations/vat-id-legal-entity-validation.md": {
       "path": "content/handbook/sales/field-operations/vat-id-legal-entity-validation.md",
-      "upstream_sha": "52419353ea755a1ac823553385f8636ff2fcde17",
-      "upstream_committed_at": "2026-10-28T10:16:47-04:00",
-      "translated_at": "2026-11-01T08:44:52.736278+00:00",
-      "model": "codex",
-      "input_hash": "6b24f01df14103460476c108f9d186cbf3142ccdafd125931ecf5df763a77223"
+      "upstream_sha": "60c7f7007a58d8b0eb5fd007c3d067ff879f02f8",
+      "upstream_committed_at": "2026-12-02T09:21:16-05:00",
+      "translated_at": "2026-12-04T22:08:33+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "351fd866753162c51d0285328f23e5438903e599b9e060afb2ea84304c215761"
     },
     "content/handbook/engineering/infrastructure-platforms/developer-experience/development-health/_index.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/development-health/_index.md",

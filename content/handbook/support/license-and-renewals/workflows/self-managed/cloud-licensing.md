@@ -144,7 +144,9 @@ Offline と Legacy のどちらを提供すべきかは、顧客の具体的な�
 - Offline ライセンスは、レガシーライセンスよりも GitLab に好まれます。これは、顧客がより簡単に利用データを提供できるためです。これらは、エアギャップ環境やインターネットに接続していないインスタンスのため Cloud License を使用できない顧客に最適です。ただし、Offline Cloud License を使用するには顧客が 15.0 以上である必要があります。
 - レガシーライセンスは、顧客が GitLab バージョン 14.1 以上にアップグレードしたくない、またはできない場合、または Subscription Data の共有を懸念している場合に送信できます。
 
-#### 2. リセラー購入にはどのワークフローが適用されますか？ {#2-are-reseller-purchases-considered-the-same-as-sales-assisted-if-a-customer-purchased-after-2022-07-07-and-needs-a-legacy-license-should-we-send-them-to-their-account-manager-to-go-through-the-exemption-process-or-do-we-treat-them-the-same-as-web-direct-and-give-them-a-legacy-license-file-no-questions-asked}
+<a id="2-are-reseller-purchases-considered-the-same-as-sales-assisted-if-a-customer-purchased-after-2022-07-07-and-needs-a-legacy-license-should-we-send-them-to-their-account-manager-to-go-through-the-exemption-process-or-do-we-treat-them-the-same-as-web-direct-and-give-them-a-legacy-license-file-no-questions-asked"></a>
+
+#### 2. リセラー購入にはどのワークフローが適用されますか？ {#2-which-workflow-applies-for-reseller-purchases}
 
 例：2022-07-07 以降に顧客が購入し、レガシーライセンスを必要としている場合、除外プロセスを進めるためアカウントマネージャーに紹介すべきか、それとも web-direct と同様に扱い、何も尋ねずにレガシーライセンスファイルを提供すべきか？
 
