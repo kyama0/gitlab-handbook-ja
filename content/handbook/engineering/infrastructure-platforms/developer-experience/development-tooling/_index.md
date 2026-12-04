@@ -2,11 +2,11 @@
 title: "Development Tooling チーム"
 description: "Development Tooling チームは、Theseus を通じて GitLab でのモジュール型サービス開発を可能にします"
 upstream_path: /handbook/engineering/infrastructure-platforms/developer-experience/development-tooling/
-upstream_sha: ddc319726d9e3f1cfd7f88faf4798bf31af6bf10
-translated_at: "2026-10-20T10:43:24Z"
+upstream_sha: 75f4d1c53f36d399155837ac3b381b21e6a1b486
+translated_at: "2026-12-04T23:38:36+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-20T11:20:57+02:00"
+lastmod: "2026-12-02T16:28:12-06:00"
 ---
 
 ## ミッション
@@ -97,7 +97,7 @@ Caproni の採用状況は、[Caproni ダッシュボード](https://dashboards.
 
 ## 私たちの働き方
 
-私たちは AMER と EMEA の地域に地理的に分散しており、デフォルトで非同期で作業します。
+私たちのチームメンバーは AMER と EMEA の各地に分散しています。チーム内では同期的に協働し、他のチームとは非同期で作業します。
 
 ### ミーティング
 

@@ -2,11 +2,11 @@
 title: "Developer Experience"
 description: "Developer Experience セクションは、すべてのチームが高品質な変更をリリースできるよう、開発者体験の向上に取り組んでいます"
 upstream_path: "/handbook/engineering/infrastructure-platforms/developer-experience/"
-upstream_sha: 8fce82673398dbfad74c667e7b35eb75d101d55d
-translated_at: "2026-11-14T08:41:43+00:00"
+upstream_sha: 75f4d1c53f36d399155837ac3b381b21e6a1b486
+translated_at: "2026-12-04T23:32:11+00:00"
 translator: codex
 stale: false
-lastmod: "2026-11-13T11:13:25+01:00"
+lastmod: "2026-12-01T14:23:17Z"
 ---
 
 ## ミッション
@@ -130,12 +130,16 @@ graph TD
     click AP "/handbook/engineering/infrastructure-platforms/developer-experience/api"
     DE --> DH[Development Health]
     click DH "/handbook/engineering/infrastructure-platforms/developer-experience/development-health"
-    DE --> DI[Deployment Interfaces]
-    click DI "/handbook/engineering/infrastructure-platforms/developer-experience/deployment-interfaces"
     DE --> DT[Development Tooling]
     click DT "/handbook/engineering/infrastructure-platforms/developer-experience/development-tooling"
-    DE --> PE[Performance Enablement]
-    click PE "/handbook/engineering/infrastructure-platforms/developer-experience/performance-enablement"
+    DE --> PlatformEnablement[Platform Enablement]
+    click PlatformEnablement "/handbook/engineering/infrastructure-platforms/developer-experience/platform-enablement"
+    PlatformEnablement --> DeploymentEnvironments[Deployment Environments]
+    click DeploymentEnvironments "/handbook/engineering/infrastructure-platforms/developer-experience/platform-enablement/deployment-environments"
+    PlatformEnablement --> DI[Deployment Interfaces]
+    click DI "/handbook/engineering/infrastructure-platforms/developer-experience/platform-enablement/deployment-interfaces"
+    PlatformEnablement --> PE[Performance Enablement]
+    click PE "/handbook/engineering/infrastructure-platforms/developer-experience/platform-enablement/performance-enablement"
     DE --> AL[Application Lifecycle]
     click AL "/handbook/engineering/infrastructure-platforms/developer-experience/application-lifecycle"
     AL --> LM[Lifecycle Management]
@@ -166,23 +170,17 @@ graph TD
 
 {{< team-by-manager-slug manager="pjphillips" department="DevEx Development Health Team" >}}
 
-#### Deployment Interfaces
-
-次のメンバーが [Deployment Interfaces グループ](deployment-interfaces)に所属しています：
-
-{{< team-by-manager-slug manager="mkomor1" team="Deployment Interfaces(.*)" >}}
-
 #### Development Tooling
 
 次のメンバーが [Development Tooling グループ](development-tooling)に所属しています:
 
 {{< team-by-manager-slug "skodali3" >}}
 
-#### Performance Enablement
+#### Platform Enablement
 
-次のメンバーが [Performance Enablement グループ](performance-enablement)に所属しています:
+次のメンバーが [Platform Enablement グループ](platform-enablement)に所属しています。
 
-{{< team-by-manager-slug manager="mkomor1" team="Performance Enablement(.*)" >}}
+{{< team-by-manager-slug manager="mkomor1" team="(Deployment Environments|Deployment Interfaces|Performance Enablement)(.*)" >}}
 
 #### Application Lifecycle
 

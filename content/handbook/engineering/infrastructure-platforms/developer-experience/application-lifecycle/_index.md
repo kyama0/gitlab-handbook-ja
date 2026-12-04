@@ -2,9 +2,9 @@
 title: "Developer Experience: Application Lifecycle"
 description: "Application Lifecycle チームは、標準化されたツール、リファレンスアーキテクチャ、オペレーショナルエクセレンスのフレームワークを通じて、あらゆる規模の GitLab 環境をオペレーターがデプロイし、維持できるようにします。私たちは、GitLab デプロイのためのデプロイインフラストラクチャと運用ツールを提供します。"
 upstream_path: "/handbook/engineering/infrastructure-platforms/developer-experience/application-lifecycle/"
-upstream_sha: "be228760349beb5ac063e32579ee6507e09f8b6e"
-lastmod: "2026-11-24T16:46:19+01:00"
-translated_at: "2026-11-24T21:09:35+00:00"
+upstream_sha: "75f4d1c53f36d399155837ac3b381b21e6a1b486"
+lastmod: "2026-12-03T23:57:32Z"
+translated_at: "2026-12-04T23:40:23+00:00"
 translator: "codex"
 stale: false
 ---
@@ -51,13 +51,27 @@ Application Lifecycle チームは、異なる環境で GitLab を確実にイ�
 
 Product Manager: [Martin Brümmer](https://gitlab.com/mbruemmer)
 
+機能別チームのメンバーは次のとおりです。
+
+### Lifecycle Management
+
+{{< team-by-manager-slug manager="cjwilburn" team="Application Lifecycle:Lifecycle Management" >}}
+
+### Instance Configuration
+
+{{< team-by-manager-slug manager="cjwilburn" team="Application Lifecycle:Instance Configuration" >}}
+
+### Platform Readiness
+
+{{< team-by-manager-slug manager="cjwilburn" team="Application Lifecycle:Platform Readiness" >}}
+
 ## 主な責任 {#core-responsibilities}
 
 ### デプロイツールの開発 {#deployment-tooling-development}
 
 - **Omnibus の統合:** Build チームとのデプロイメカニズムの共同開発
 - **GitLab Charts（Helm）:** 包括的な設定オプションを備えた、Kubernetes の主要なデプロイ方法
-- **GitLab Operator:** OpenShift と標準の Kubernetes に GitLab をデプロイするための Kubernetes オペレーター（新しいバージョンを開発中）
+- **GitLab Operator:** OpenShift と標準の Kubernetes に GitLab をデプロイするための Kubernetes オペレーター
 - **GitLab Environment Toolkit（GET）:** インフラストラクチャのプロビジョニングと設定の自動化
 - **Reference Architectures:** デプロイパターン、サイジングのガイダンス、アーキテクチャ仕様
 
@@ -91,10 +105,9 @@ Kubernetes に GitLab をデプロイする主要な方法であり、次の機�
 
 **リポジトリ:** [gitlab-org/cloud-native/gitlab-operator](https://gitlab.com/gitlab-org/cloud-native/gitlab-operator)
 
-現在は限定提供中であり、置き換えが計画されています。
+現在は限定提供中です。
 
 - Kubernetes ネイティブのライフサイクル管理（限定的な範囲）
-- [新しいオペレーターバージョン](https://gitlab.com/gitlab-org/cloud-native/operator)に置き換え中
 - 本番 Kubernetes デプロイ向けの GitLab Charts に現在は注力
 
 ### GitLab Environment Toolkit（GET） {#gitlab-environment-toolkit-get}
@@ -125,7 +138,8 @@ Reference Architectures に従ってスケーリングされた GitLab 環境を
 - **#g_application_lifecycle** - 議論とリクエストのためのメインチームチャンネル
 - **#gitlab_environment_toolkit** - GET に関する議論と質問  
 - **#reference-architectures** - Reference Architecture に関する議論とリクエスト
-- チームハンドル: `@gitlab-org/software-delivery/operate`
+- チームハンドル: `@gitlab-org/quality/application-lifecycle`
+- Slack ハンドル: `@application-lifecycle`
 
 ### サポートへの支援リクエスト {#support-requests-for-help}
 

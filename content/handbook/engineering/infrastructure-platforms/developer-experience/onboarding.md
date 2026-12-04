@@ -2,11 +2,11 @@
 title: "Developer Experience オンボーディング"
 description: "新しい Developer Experience セクションメンバーとしてオンボーディングするためのガイドライン"
 upstream_path: /handbook/engineering/infrastructure-platforms/developer-experience/onboarding/
-upstream_sha: "3dfe7f05ed4a09b9eb0c0f24cd7eb7f1ac83404d"
-translated_at: "2026-11-12T14:20:07+00:00"
+upstream_sha: "75f4d1c53f36d399155837ac3b381b21e6a1b486"
+translated_at: "2026-12-04T23:38:36+00:00"
 translator: codex
 stale: false
-lastmod: "2026-11-11T16:12:39+01:00"
+lastmod: "2026-11-24T10:24:40-06:00"
 ---
 
 ここに記載されている手順は、People Ops がチームメンバーの初日に割り当てるオンボーディング Issue に加えて行うものです。
@@ -15,6 +15,10 @@ Developer Experience 内の一部のチームには、チーム固有のオン�
 
 ## 一般リソース
 
+* AI エージェントを使った開発
+  * [Developer Experience における AI の活用](/handbook/engineering/infrastructure-platforms/developer-experience/ai/)ではツール、ガイドライン、ワークフローを紹介しています。FY28（2027 年 2 月）からは、すべてのエンジニアがコードの作成、テスト、改善にエージェントを使います。早めにエージェント用のツールをセットアップし、最初に取り組む Issue から活用してください。
+  * [活用のヒント](/handbook/engineering/infrastructure-platforms/developer-experience/ai/top-tips/)では、日々のエンジニアリング業務に役立つ実践的な AI ワークフローを紹介しています。
+  * 社内の Software Factory はすべての R&D チームが採用します。業務に慣れる段階から使い、随時バグを報告し、フィードバックやマージリクエストを提出してください。
 * 私たちのテストインフラについて
   * [テスト標準とスタイルガイドライン](https://docs.gitlab.com/ee/development/testing_guide/index.html)
   * [エンドツーエンドテストの仕組み](https://docs.gitlab.com/ee/development/testing_guide/end_to_end/)
@@ -38,7 +42,7 @@ Developer Experience 内の一部のチームには、チーム固有のオン�
   * Main - Slack チャンネル [#e2e-run-master](https://gitlab.slack.com/archives/CNV2N29DM)
   * Performance - Slack チャンネル [#ref-arch-performance-tests](https://gitlab.slack.com/archives/CH8J9EG49)
 
-### Slack チャンネル
+### Slack チャンネル {#slack-channels}
 
 以下の内部 Slack チャンネルへの参加が役立つ可能性があります。
 
@@ -48,7 +52,7 @@ Developer Experience 内の一部のチームには、チーム固有のオン�
 * 会社全体
   * [#engineering-fyi](https://gitlab.enterprise.slack.com/archives/CJWA4E9UG) - エンジニアリング全体に関係するお知らせ
   * [#product](https://gitlab.slack.com/messages/C0NFPSFA8) - 製品チームのメンバーを観察し交流する
-  * [#development](https://gitlab.slack.com/messages/C02PF508L) - マスターブロークン、環境の問題、その他の開発関連のステータス項目を把握する
+  * [#development](https://gitlab.slack.com/messages/C02PF508L) - master ブランチの不具合、環境の問題、その他の開発状況を把握する
   * [#is-this-known](https://gitlab.slack.com/messages/CETG54GQ0) - Canary の障害やバグに関する情報を見つける
   * [#questions](https://gitlab.slack.com/messages/C0AR2KW4B) - 質問をしたり、他の [GitLab チームメンバー](/handbook/communication/top-misused-terms/)の質問（と回答）を見る
   * [#thanks](https://gitlab.slack.com/messages/C038E3Q6L) - [GitLab チームメンバー](/handbook/communication/top-misused-terms/)が行う素晴らしい仕事への感謝を伝え、見る
@@ -58,7 +62,7 @@ Developer Experience 内の一部のチームには、チーム固有のオン�
 
 ### エンゲージメント象限
 
-エンゲージメント象限は、あなたとあなたの直属の部下が現在の仕事についてどのように感じているかを評価するのに役立つように設計されています。
+エンゲージメント象限は、直属のメンバーが今の仕事をどう感じているかを、マネージャーと本人が一緒に確認するためのものです。
 これはパフォーマンス評価ツールとして意図されておらず、会話のフレームを設定するための自己内省メカニズムです。
 
 ![engagement-quadrant.png](/images/engineering/infrastructure/test-platform/onboarding/engagement-quadrant.png)

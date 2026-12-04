@@ -11970,11 +11970,11 @@
     },
     "content/handbook/engineering/infrastructure-platforms/_index.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/_index.md",
-      "upstream_sha": "52419353ea755a1ac823553385f8636ff2fcde17",
-      "translated_at": "2026-11-01T14:42:54.581550+00:00",
-      "model": "codex",
-      "input_hash": "e54cf2f844c6d691d14fa0677f3daba5effff900ba7a8e176126b89b7182ab9b",
-      "upstream_committed_at": "2026-10-30T14:17:26-04:00"
+      "upstream_sha": "75f4d1c53f36d399155837ac3b381b21e6a1b486",
+      "translated_at": "2026-12-04T23:32:11+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "73dfbed33a3b59b6dfb741d2cf2e6ea66780e2375b73da552eba468deac095fb",
+      "upstream_committed_at": "2026-12-03T20:11:04-08:00"
     },
     "content/handbook/engineering/infrastructure-platforms/ai_usage_principles.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/ai_usage_principles.md",
@@ -11994,11 +11994,11 @@
     },
     "content/handbook/engineering/infrastructure-platforms/andrew-newdigate.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/andrew-newdigate.md",
-      "upstream_sha": "2c77a1f5b8c8a80cb7b5151ff11cfad84f98bfbb",
-      "translated_at": "2026-10-10T06:53:00+00:00",
-      "model": "codex",
-      "input_hash": "028acd9fee5301b24c4369ada694ead36e94c97a43698b981f2412a2d98a3591",
-      "upstream_committed_at": "2026-10-07T16:27:45+02:00"
+      "upstream_sha": "75f4d1c53f36d399155837ac3b381b21e6a1b486",
+      "translated_at": "2026-12-04T23:32:11+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "fea71743e88dd219f07cff60f57ea2cda7e37953e42a6f1ad783f28ae643fae9",
+      "upstream_committed_at": "2026-12-01T14:23:17Z"
     },
     "content/handbook/engineering/infrastructure-platforms/capacity-planning.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/capacity-planning.md",
@@ -12146,27 +12146,27 @@
     },
     "content/handbook/engineering/infrastructure-platforms/developer-experience/_index.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/_index.md",
-      "upstream_sha": "8fce82673398dbfad74c667e7b35eb75d101d55d",
-      "translated_at": "2026-11-14T08:41:43+00:00",
-      "model": "codex",
-      "input_hash": "db002a543e6bd5839cfa337af57fc4811542b9edc78beea1be10a92a9dcffaf6",
-      "upstream_committed_at": "2026-11-13T11:13:25+01:00"
+      "upstream_sha": "75f4d1c53f36d399155837ac3b381b21e6a1b486",
+      "translated_at": "2026-12-04T23:32:11+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "e6c2bd7d057f35a271e2d276f5d2a6aeea7799e4b528742ef7e08459ffe11057",
+      "upstream_committed_at": "2026-12-01T14:23:17Z"
     },
     "content/handbook/engineering/infrastructure-platforms/developer-experience/ai/_index.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/ai/_index.md",
-      "upstream_sha": "6a459a3ca969603754a3b5133342edb804d3012c",
-      "translated_at": "2026-04-28T16:51:32Z",
-      "model": "claude-sonnet-4-6",
-      "input_hash": "796f0c4a289fae1cdacf08e772081405249cb94e0cfcb6c2b1f73a36fe33db3f",
-      "upstream_committed_at": "2026-03-16T10:18:38+00:00"
+      "upstream_sha": "75f4d1c53f36d399155837ac3b381b21e6a1b486",
+      "translated_at": "2026-12-04T23:40:23+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "9bf6e65d059bdf6cf87439acae0df1abdea568e8acf8150f1d8aba657f62675b",
+      "upstream_committed_at": "2026-12-02T09:58:49-06:00"
     },
     "content/handbook/engineering/infrastructure-platforms/developer-experience/ai/top-tips.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/ai/top-tips.md",
-      "upstream_sha": "6a459a3ca969603754a3b5133342edb804d3012c",
-      "translated_at": "2026-04-28T16:51:32Z",
-      "model": "claude-sonnet-4-6",
-      "input_hash": "7e98e7f4bb49d5905082858eb5a508ce12e824589b3fb263103778ef17cf3d04",
-      "upstream_committed_at": "2026-03-09T09:57:21+00:00"
+      "upstream_sha": "75f4d1c53f36d399155837ac3b381b21e6a1b486",
+      "translated_at": "2026-12-04T23:40:23+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "7f0599e49fa5e561330967cbe3ce393a5be8a6198dbbba9fdced547cfeb9b2a9",
+      "upstream_committed_at": "2026-11-24T10:24:18-06:00"
     },
     "content/handbook/engineering/infrastructure-platforms/developer-experience/api/_index.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/api/_index.md",
@@ -12178,19 +12178,19 @@
     },
     "content/handbook/engineering/infrastructure-platforms/developer-experience/bug-prioritization.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/bug-prioritization.md",
-      "upstream_sha": "eff3a749f8927544a08073e8f660283a5d80478b",
-      "translated_at": "2026-05-22T12:00:00Z",
-      "model": "claude-opus-4-7",
-      "input_hash": "9ba92101883d6fc3ac1133fda6e7c6210431d9f22b19e5511b5b7ee467d1c3e7",
-      "upstream_committed_at": "2026-05-22T14:47:44+02:00"
+      "upstream_sha": "75f4d1c53f36d399155837ac3b381b21e6a1b486",
+      "translated_at": "2026-12-04T23:38:36+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "dd1b0358718e16ced1dd3d0d9848398ed789fdf11998a82ad2b8ef1028d48571",
+      "upstream_committed_at": "2026-12-02T09:58:44-06:00"
     },
     "content/handbook/engineering/infrastructure-platforms/developer-experience/custom-tooling-and-dogfooding.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/custom-tooling-and-dogfooding.md",
-      "upstream_sha": "3640c397d2bcb6ef7ae2c76b0a6996a33b51592e",
-      "upstream_committed_at": "2026-11-03T10:14:54+01:00",
-      "translated_at": "2026-11-03T21:11:48.175692+00:00",
-      "model": "codex",
-      "input_hash": "a7fda65ae8fcb59d096e4191fd36f95d7bd28ce623946466c2b7b28fa261490c"
+      "upstream_sha": "75f4d1c53f36d399155837ac3b381b21e6a1b486",
+      "upstream_committed_at": "2026-12-02T16:14:43-06:00",
+      "translated_at": "2026-12-04T23:38:36+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "3373d2b8033ac12a31fc9804d2910fc020243b2c8b0d5e3c9903de689886c538"
     },
     "content/handbook/engineering/infrastructure-platforms/developer-experience/dashboards.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/dashboards.md",
@@ -12266,11 +12266,11 @@
     },
     "content/handbook/engineering/infrastructure-platforms/developer-experience/development-tooling/_index.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/development-tooling/_index.md",
-      "upstream_sha": "ddc319726d9e3f1cfd7f88faf4798bf31af6bf10",
-      "translated_at": "2026-10-20T10:43:24Z",
-      "model": "codex",
-      "input_hash": "d36fcbc030cd63794a300fc2c2e968542c45fae3ada5b35d4138fd200c84424d",
-      "upstream_committed_at": "2026-10-20T11:20:57+02:00"
+      "upstream_sha": "75f4d1c53f36d399155837ac3b381b21e6a1b486",
+      "translated_at": "2026-12-04T23:38:36+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "2fe0d04fb2a69464ce899b9eb2b352bb30fe005228070d90feaaa8bf4b4c9ce0",
+      "upstream_committed_at": "2026-12-02T16:28:12-06:00"
     },
     "content/handbook/engineering/infrastructure-platforms/developer-experience/engineering-metrics-datastore.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/engineering-metrics-datastore.md",
@@ -12306,11 +12306,11 @@
     },
     "content/handbook/engineering/infrastructure-platforms/developer-experience/onboarding.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/onboarding.md",
-      "upstream_sha": "3dfe7f05ed4a09b9eb0c0f24cd7eb7f1ac83404d",
-      "translated_at": "2026-11-12T14:20:07+00:00",
-      "model": "codex",
-      "input_hash": "124500a0b8e6f775dc9ca2de401e3ab8ab0cf744f449dbacab44ef2245d3fda8",
-      "upstream_committed_at": "2026-11-11T16:12:39+01:00"
+      "upstream_sha": "75f4d1c53f36d399155837ac3b381b21e6a1b486",
+      "translated_at": "2026-12-04T23:38:36+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "cc8d67d6c69a637a3e3d19018c8f1d49fe412ed90163e7e243c5214cdf1442bc",
+      "upstream_committed_at": "2026-11-24T10:24:40-06:00"
     },
     "content/handbook/engineering/infrastructure-platforms/developer-experience/performance-enablement/_index.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/performance-enablement/_index.md",
@@ -28842,11 +28842,11 @@
     },
     "content/handbook/product-development/how-we-work/issue-triage.md": {
       "path": "content/handbook/product-development/how-we-work/issue-triage.md",
-      "upstream_sha": "be228760349beb5ac063e32579ee6507e09f8b6e",
-      "translated_at": "2026-11-24T21:06:28+00:00",
-      "model": "gpt-6.2-sol",
-      "input_hash": "8b7eda03286d68bc594348a3360d4318fd3fc52f214f2f612cf699ffc668823d",
-      "upstream_committed_at": "2026-11-24T16:46:19+01:00"
+      "upstream_sha": "75f4d1c53f36d399155837ac3b381b21e6a1b486",
+      "translated_at": "2026-12-04T23:32:11+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "338fd14d924a1b4b4471bc5fe978e74d2bb38c09d33729dad40ff88a6c9616f5",
+      "upstream_committed_at": "2026-12-01T14:23:17Z"
     },
     "content/handbook/product-development/how-we-work/roles-and-responsibilities/_index.md": {
       "path": "content/handbook/product-development/how-we-work/roles-and-responsibilities/_index.md",
@@ -37010,11 +37010,11 @@
     },
     "content/handbook/engineering/infrastructure-platforms/developer-experience/application-lifecycle/_index.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/application-lifecycle/_index.md",
-      "upstream_sha": "be228760349beb5ac063e32579ee6507e09f8b6e",
-      "translated_at": "2026-11-24T21:09:35+00:00",
-      "model": "gpt-6.2-sol",
-      "input_hash": "f27e728ecfdfd8887756a35bd3493f1416ec9c0819cbc05e7b0b74d9f0d047ff",
-      "upstream_committed_at": "2026-11-24T16:46:19+01:00"
+      "upstream_sha": "75f4d1c53f36d399155837ac3b381b21e6a1b486",
+      "translated_at": "2026-12-04T23:40:23+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "5d56b45056f6a26c336fab987b9aa3b9ad0a4d044f600aa8c4867c363d774365",
+      "upstream_committed_at": "2026-12-03T23:57:32Z"
     },
     "content/handbook/engineering/infrastructure-platforms/developer-experience/application-lifecycle/instance-configuration.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/application-lifecycle/instance-configuration.md",
@@ -37026,11 +37026,11 @@
     },
     "content/handbook/engineering/infrastructure-platforms/developer-experience/application-lifecycle/lifecycle-management.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/application-lifecycle/lifecycle-management.md",
-      "upstream_sha": "be228760349beb5ac063e32579ee6507e09f8b6e",
-      "translated_at": "2026-11-24T21:09:35+00:00",
-      "model": "gpt-6.2-sol",
-      "input_hash": "f96b6afbeb0071b732e8e99463a31418d79003850f0eb9e19f095f8df799c97e",
-      "upstream_committed_at": "2026-11-24T16:46:19+01:00"
+      "upstream_sha": "75f4d1c53f36d399155837ac3b381b21e6a1b486",
+      "translated_at": "2026-12-04T23:40:23+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "5dd64023c7fbd584b4e328dfad2a0640d1fce8c7d04fa2971fe90b02b2b66be8",
+      "upstream_committed_at": "2026-12-03T23:57:32Z"
     },
     "content/handbook/engineering/infrastructure-platforms/developer-experience/application-lifecycle/platform-readiness.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/application-lifecycle/platform-readiness.md",
@@ -37042,11 +37042,11 @@
     },
     "content/handbook/engineering/infrastructure-platforms/developer-experience/application-lifecycle/workflow.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/application-lifecycle/workflow.md",
-      "upstream_sha": "bc76a1a59f8b471f304263e712307581bdc7d128",
-      "translated_at": "2026-09-04T22:10:05+09:00",
-      "model": "codex",
-      "input_hash": "fd69ac4f448ed592afa18e2945ecf8a8b6cae4df034f82ea1a8c0f70e36e143f",
-      "upstream_committed_at": "2026-08-21T10:31:23+10:00"
+      "upstream_sha": "75f4d1c53f36d399155837ac3b381b21e6a1b486",
+      "translated_at": "2026-12-04T23:40:23+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "39eee8e1beec30acd490d7b8ba76836a9f501ec7d64bbdbb3f4bceaa206e7e82",
+      "upstream_committed_at": "2026-12-03T23:57:32Z"
     },
     "content/handbook/engineering/infrastructure-platforms/developer-experience/development-analytics/test-health.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/development-analytics/test-health.md",
@@ -40122,11 +40122,11 @@
     },
     "content/handbook/engineering/infrastructure-platforms/developer-experience/development-health/_index.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/development-health/_index.md",
-      "upstream_sha": "3dfe7f05ed4a09b9eb0c0f24cd7eb7f1ac83404d",
-      "translated_at": "2026-11-12T14:20:07+00:00",
-      "model": "codex",
-      "input_hash": "0eeba82c6510c512a3fb60d1c1a14012b490bf8e07b2fce3649740225e276890",
-      "upstream_committed_at": "2026-11-11T14:57:41+01:00"
+      "upstream_sha": "75f4d1c53f36d399155837ac3b381b21e6a1b486",
+      "translated_at": "2026-12-04T23:38:36+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "433362123602c4262f0ae96ba2bc170eaa61b1075ae8edd2baa389fdddc74a96",
+      "upstream_committed_at": "2026-12-03T11:47:35Z"
     },
     "content/handbook/engineering/infrastructure-platforms/developer-experience/development-health/test-health.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/development-health/test-health.md",
@@ -41503,6 +41503,38 @@
       "model": "gpt-6.2-astra",
       "input_hash": "afa98d01abe4ac5e4ef717bfff7f5c150f66d4f3ea69cc5e034b6d864a612168",
       "upstream_committed_at": "2026-11-30T20:16:00Z"
+    },
+    "content/handbook/engineering/infrastructure-platforms/developer-experience/platform-enablement/_index.md": {
+      "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/platform-enablement/_index.md",
+      "upstream_sha": "75f4d1c53f36d399155837ac3b381b21e6a1b486",
+      "upstream_committed_at": "2026-12-01T14:23:17Z",
+      "translated_at": "2026-12-04T23:36:33+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "34aad3715338edb74d8d70ef25f3431fc890899f51cec590bea9936b18b0ddce"
+    },
+    "content/handbook/engineering/infrastructure-platforms/developer-experience/platform-enablement/deployment-environments.md": {
+      "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/platform-enablement/deployment-environments.md",
+      "upstream_sha": "75f4d1c53f36d399155837ac3b381b21e6a1b486",
+      "upstream_committed_at": "2026-12-01T14:23:17Z",
+      "translated_at": "2026-12-04T23:36:33+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "53b87a2e3fea3b5a9698787ccacce77d3e0dee2e6dbf1744155c674d871a994c"
+    },
+    "content/handbook/engineering/infrastructure-platforms/developer-experience/platform-enablement/deployment-interfaces.md": {
+      "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/platform-enablement/deployment-interfaces.md",
+      "upstream_sha": "75f4d1c53f36d399155837ac3b381b21e6a1b486",
+      "upstream_committed_at": "2026-12-01T14:23:17Z",
+      "translated_at": "2026-12-04T23:36:33+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "908d50370e586919b2fcf27bcff74fc2e26864e6af753a7a6c879bb0b4aa2c8a"
+    },
+    "content/handbook/engineering/infrastructure-platforms/developer-experience/platform-enablement/performance-enablement.md": {
+      "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/platform-enablement/performance-enablement.md",
+      "upstream_sha": "75f4d1c53f36d399155837ac3b381b21e6a1b486",
+      "upstream_committed_at": "2026-12-01T14:23:17Z",
+      "translated_at": "2026-12-04T23:36:33+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "ae33a60c4fc825f1db3ea376aaca78c97b98898b46bbaf5e92211e13b8caba99"
     }
   }
 }

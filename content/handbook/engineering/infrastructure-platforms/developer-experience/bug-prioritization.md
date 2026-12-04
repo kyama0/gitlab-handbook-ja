@@ -2,9 +2,9 @@
 title: "バグの優先順位付け"
 description: "このページでは、クロスファンクショナルな優先順位付けプロセスの一環として品質エンジニアリングサブ部門が行うバグの優先順位付けプロセスについて説明します。"
 upstream_path: /handbook/engineering/infrastructure-platforms/developer-experience/bug-prioritization/
-upstream_sha: eff3a749f8927544a08073e8f660283a5d80478b
-lastmod: "2026-05-22T14:47:44+02:00"
-translated_at: "2026-05-22T12:00:00Z"
+upstream_sha: 75f4d1c53f36d399155837ac3b381b21e6a1b486
+lastmod: "2026-12-02T09:58:44-06:00"
+translated_at: "2026-12-04T23:38:36+00:00"
 translator: claude
 stale: false
 ---
@@ -20,10 +20,10 @@ stale: false
 [Product Development Timeline](/handbook/engineering/workflow/#product-development-timeline) に定義されているとおり、優先順位付けには特定のデッドラインがあります。月 `M` の [リリース日](/handbook/engineering/releases/) に出荷されるマイルストーン `m` を想定すると次のようになります。
 
 - マイルストーン開始の 19 日前の月曜日まで:
-  - 各グループのプロダクトマネージャーに対し、優先順位付けされた `type::bug` Issue のリストを記載したバグ優先順位付けトリアージレポートが作成されます。
+  - 各グループの Engineering Manager と Product Manager に向けて、優先順位付けされた `type::bug` Issue のリストを記載したバグ優先順位付けトリアージレポートが作成されます。
 - マイルストーン開始の 12 日前の月曜日まで:
   - 各カウンターパートグループの quad（PM、EM、UX、Quality）が、次のマイルストーンに含める Issue について議論します。
-  - プロダクトマネージャーは quad からの優先順位付けの入力を考慮し、次のマイルストーンの Issue 計画を作成します。
+  - Engineering Manager は、優先順位に関する quad からの意見を踏まえ、次のマイルストーンで取り組む Issue の計画を立てます。
 
 ## バグ優先順位付けトリアージレポート
 
@@ -74,7 +74,7 @@ Issue がアサインされる相手を変更するには、上記のファイ�
 | Avg MRs per milestone (6mo)                     | 過去 6 か月間のマイルストーンあたりの平均オープン MR 数。                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | Bugs MRs merged per bug issue closed (6mo)      | 過去 6 か月間で、クローズされたバグ Issue 1 件あたりにマージされたバグ MR の数。                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 
-### 優先順位付けのガイドライン
+### 優先順位付けのガイドライン {#prioritization-guidelines}
 
 どのバグを優先するかを決める際に、以下の観点を考慮すると役立ちます。
 
@@ -93,6 +93,8 @@ Issue がアサインされる相手を変更するには、上記のファイ�
 - すでに将来のマイルストーンにアサインされていない（エスカレーションが必要な場合を除く）
 - 現在ブロックされていない
 - グループの現在の機能作業やロードマップと整合している（例: `feature A` が将来のマイルストーンで更新される間に、`feature A` に関連するバグをまとめて修正する方が効率的な場合がある）
+
+R&D では、バグ修正を含む品質向上の作業を最優先とし、新機能の開発よりも優先します。グループが両方に取り組む余裕がない場合は、品質基準を維持し、重大なバグや SLO の期限を過ぎたバグへの対応を先送りせずに、新機能の開発範囲を縮小します。
 
 また、以下の [製品の優先順位付けフレームワーク](/handbook/product/product-processes/#prioritization) と整合するよう意思決定することも目指します。
 

@@ -2,9 +2,9 @@
 title: "Developer Experience: Application Lifecycle / Lifecycle Management"
 description: "GitLab Helm チャート、プラットフォームチャート、GitLab Operator、Bridge など、GitLab デプロイのライフサイクルツールを担当します。"
 upstream_path: "/handbook/engineering/infrastructure-platforms/developer-experience/application-lifecycle/lifecycle-management/"
-upstream_sha: "be228760349beb5ac063e32579ee6507e09f8b6e"
-lastmod: "2026-11-24T16:46:19+01:00"
-translated_at: "2026-11-24T21:09:35+00:00"
+upstream_sha: "75f4d1c53f36d399155837ac3b381b21e6a1b486"
+lastmod: "2026-12-03T23:57:32Z"
+translated_at: "2026-12-04T23:40:23+00:00"
 translator: codex
 stale: false
 ---
@@ -24,7 +24,7 @@ GitLab Helm Charts、GitLab Operator、クラウドネイティブのコンテ�
 ### Kubernetes デプロイツール {#kubernetes-deployment-tooling}
 
 - **GitLab Charts（Helm）:** Kubernetes 上に GitLab をデプロイする主要な方法です。リポジトリ: [gitlab-org/charts/gitlab](https://gitlab.com/gitlab-org/charts/gitlab)。ドキュメント: [docs.gitlab.com/charts](https://docs.gitlab.com/charts/)。
-- **GitLab Operator:** OpenShift と標準的な Kubernetes 上での GitLab の Kubernetes ネイティブなライフサイクル管理です。現在の Operator は限定提供中で、[新しいバージョンの Operator](https://gitlab.com/gitlab-org/cloud-native/operator)を開発しています。リポジトリ: [gitlab-org/cloud-native/gitlab-operator](https://gitlab.com/gitlab-org/cloud-native/gitlab-operator)。
+- **GitLab Operator:** OpenShift と標準的な Kubernetes 上での GitLab の Kubernetes ネイティブなライフサイクル管理です。現在の Operator は限定提供中です。リポジトリ: [gitlab-org/cloud-native/gitlab-operator](https://gitlab.com/gitlab-org/cloud-native/gitlab-operator)。
 - **プラットフォームチャート:** GitLab のデプロイが依存するプラットフォームの依存関係に対応する Helm チャートで、[gitlab-org/cloud-native/charts](https://gitlab.com/gitlab-org/cloud-native/charts) 配下で維持されています（例: OpenBao、Zoekt、ingress-nginx）。
 - **Bridge:** 管理者が YAML を書かずに Kubernetes 上の GitLab をインストールし、管理できる、GitLab Operator 上の Web UI です。Bridge は開発中です。
 - **Cloud Native GitLab（CNG）イメージ:** GitLab Charts、プラットフォームチャート、Operator がデプロイするコンテナイメージです。
