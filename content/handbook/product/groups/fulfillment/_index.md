@@ -2,11 +2,11 @@
 title: Fulfillment ガイド
 description: "Fulfillment サブ部署は、ユーザー購入プロセスに影響を与えるシステム間のインフラストラクチャに責任を持ちます。"
 upstream_path: /handbook/product/groups/fulfillment/
-upstream_sha: cc6de46eb0003927fce00d6bb2ac38cf31e1cffd
-translated_at: "2026-11-18T21:21:32+00:00"
+upstream_sha: "60c7f7007a58d8b0eb5fd007c3d067ff879f02f8"
+translated_at: "2026-12-04T22:08:33+09:00"
 translator: claude
 stale: false
-lastmod: "2026-11-18T10:19:37-05:00"
+lastmod: "2026-12-01T18:38:58-05:00"
 ---
 
 ## 主要な Fulfillment ドキュメントリンク {#key-fulfillment-documentation-links}
@@ -79,7 +79,7 @@ lastmod: "2026-11-18T10:19:37-05:00"
 - これらは、顧客が評価を完了するために延長された期間または追加のシート数を必要とする、非標準的なトライアルです。
 - セールス支援トライアルは、顧客向けのセルフサーブフローでは利用できない製品/プランを試したい顧客にも提供されます (例: オフラインまたはエアギャップの顧客 (SM) がセルフホスト機能を試したい、Duo with Amazon Q、Dedicated など)。
 - ほとんどのセールス支援トライアルは、$0 の見積もりと Deal desk および Revenue チームからの承認を必要とします
-- GitLab Duo Agent Platform (DAP) や GitLab Orbit などの使用量課金（クレジットベース）製品では、$0 の見積もりの代わりにトライアルクレジットを通じてセールス支援トライアルを提供します。[クレジットベース製品のセールス支援トライアル](#sales-assisted-trials-for-credit-based-products)を参照してください。
+- GitLab Duo Agent Platform（DAP）、GitLab Orbit、Dedicated Hosted Runners などの使用量課金（クレジットベース）製品では、$0 の見積もりの代わりにトライアルクレジットを通じてセールス支援トライアルを提供します。[クレジットベース製品のセールス支援トライアル](#sales-assisted-trials-for-credit-based-products)を参照してください。
 
 | トライアル | デプロイメントタイプ | 支援タイプ | 期間 | トライアル作成 | 制限 |
 | ------------------- | --------------- | --------------- | -------- | ------------------ | ------------ |
@@ -103,12 +103,14 @@ lastmod: "2026-11-18T10:19:37-05:00"
 
 ## クレジットベース製品のセールス支援トライアル {#sales-assisted-trials-for-credit-based-products}
 
-使用量課金製品のトライアルは、$0 の見積もりではなく、CustomersDot のサブスクリプションレベルのトライアルクレジットウォレットを通じて行います。各製品には独自のウォレットカテゴリ、クレジット数、承認区分がありますが、すべての製品で同じリクエストおよびプロビジョニングフローに従います:
+使用量課金製品のトライアルには、0 ドルの見積もりの代わりに、CustomersDot でサブスクリプションごとに用意するトライアルクレジットウォレットを使います。ウォレットのカテゴリ、クレジット数、承認区分は製品によって異なります。申請とプロビジョニングには、次の共通手順を使います。
 
 1. アカウントチームが、製品の Issue テンプレートを使用して [gitlab-org/fulfillment/meta](https://gitlab.com/gitlab-org/fulfillment/meta)にトライアルクレジットリクエスト Issue を作成し、[トライアルクレジットリクエスト用 Slack チャンネル](https://gitlab.enterprise.slack.com/archives/C0AC0TF748N)のワークフローを通じて承認を申請します。
 1. 承認は製品のクレジット区分に従います（各製品のセクションを参照）。承認者のサインオフが必要な区分では、Slack 承認のスクリーンショットを Issue に追加します。
 1. SA manager（または Fulfillment チーム）が、[CustomersDot Admin](https://customers.gitlab.com/admin/)の **Sales** > **Bonus Trial Wallets** から、**Add Credits** フォームで製品のウォレットを選択してクレジットをプロビジョニングします。サブスクリプションのない Security Sprint トライアルの場合は、トライアル自体を選択します（[Security Sprint：有料サブスクリプションのないトライアルへのクレジット付与](#security-sprint-granting-credits-to-a-trial-without-a-paid-subscription)を参照）。
 1. CustomersDot は製品のトライアルウォレットにクレジットを作成し、承認リンクとクレジットを追加したウォレットを含む監査イベントを記録して、サブスクリプションの `SoldTo` 連絡先に製品のトライアル確認メールを送信します。
+
+Dedicated Hosted Runners は手順 1 と 2 の例外です。DHR product manager がリクエスト Issue にコメントして承認します。Slack ワークフローも承認区分もありません。[Dedicated Hosted Runners のセールス支援トライアル](#dedicated-hosted-runners-sales-assisted-trials)を参照してください。
 
 この方式の対象製品:
 
@@ -116,6 +118,7 @@ lastmod: "2026-11-18T10:19:37-05:00"
 | ------- | --------------- | ---------------- | ---------------------------- | ------- |
 | GitLab Duo Agent Platform (DAP) | `bonus_trial` | 30 日 | 1,000 クレジットまでは自動承認。それ以上は DAP 承認マトリクスに従う | [DAP ボーナストライアルクレジット](#dap-bonus-trial-credits) |
 | GitLab Orbit | `orbit_trial` | 30 日 | 500 から 10,000 クレジット。すべてのトライアルは 500 から開始 | [Orbit のセールス支援トライアル](#orbit-sales-assisted-trials) |
+| Dedicated Hosted Runners（DHR） | `hosted_runners_trial` | 30 日 | 1,000、2,500、5,000 クレジットのいずれか。DHR product manager が顧客の CI 使用量に基づいて決定 | [Dedicated Hosted Runners のセールス支援トライアル](#dedicated-hosted-runners-sales-assisted-trials) |
 
 ### CustomersDot Admin での製品トライアルウォレットの仕組み {#how-product-trial-wallets-work-in-customersdot-admin}
 
@@ -154,6 +157,61 @@ Orbit のセールス支援トライアルは、500 から 10,000 クレジッ�
 1. [Orbit トライアルクレジットリクエストテンプレート](https://gitlab.com/gitlab-org/fulfillment/meta/-/blob/master/.gitlab/issue_templates/orbit_trial_credit_requests.md)を使用して gitlab-org/fulfillment/meta にトライアルクレジットリクエスト Issue を作成し、上記の区分に従って承認を申請します。
 1. 承認後、SA manager が CustomersDot Admin の **Add Credits** フォームで `orbit_trial` ウォレットを選択し、リクエスト Issue を承認リンクとしてクレジットをプロビジョニングします。
 1. サブスクリプションの `SoldTo` 連絡先に Orbit トライアル確認メールが届きます。トライアル中は、有効期限の接近、残高の低下（付与されたクレジットの 10% 以下）、トライアル期限切れの通知もアカウントに届きます。
+
+### Dedicated Hosted Runners のセールス支援トライアル {#dedicated-hosted-runners-sales-assisted-trials}
+
+Dedicated Hosted Runners（DHR）では、`hosted_runners_trial` ウォレットにトライアルクレジットを付与し、30 日間のトライアルを提供します。現在、GitLab Dedicated の顧客が自分で申し込む手段はないため、すべての DHR トライアルでこのセールス支援の手順を使います。
+
+DHR の承認手順は DAP や Orbit よりも簡単です。対象となる Dedicated の顧客は少数のため、承認者は DHR product manager（Kyurim Rhee、`@k.rhee`）のみです。Slack ワークフローやその他の承認区分はありません。誰が申請し、誰が承認し、誰がクレジットを追加したかは、リクエスト Issue に記録します。
+
+画面を使った手順の説明は、社内資料「[DHR トライアルクレジットの営業向け手順](https://docs.google.com/presentation/d/1L9sg2wm8CDr-QuztsQv_dtEYP7j13ucXtpY8uisiOKk/edit)」にあります。
+
+> `hosted_runners_trial` ウォレットは、CustomersDot の本番環境で DHR トライアルが有効になると、**Add Credits** フォームに表示されます。それまでは他のウォレットだけが表示されます。
+
+#### DHR トライアルの対象条件 {#who-qualifies-for-a-dhr-trial}
+
+- 顧客が有効な GitLab Dedicated サブスクリプションを保有していること。GitLab.com と Self-Managed のサブスクリプションは対象外です。
+- 顧客が GitLab Credits または Flex を利用しているか、いずれかに移行中であること。トライアルクレジットを使い切ってもホステッド Runner のジョブは停止しないため、課金に関わる条件です。[トライアルクレジットを使い切った場合](#when-trial-credits-run-out)を参照してください。
+- トライアルの申請 1 件につきリクエスト Issue を 1 件作成します。後日クレジットを追加する場合は、別のリクエスト Issue を作成してください。
+
+#### DHR のクレジット数 {#dhr-credit-amounts}
+
+DHR product manager が顧客の現在の CI 使用量を調べ、付与するクレジット数を決定します。アカウントチームが使用量を提示する必要はありません。
+
+| 現在の CI 使用量（月あたりの分数） | トライアルクレジット数 | コンピューティング時間（分） |
+| ------------------------------------ | ------------- | --------------- |
+| 50 万まで | 1,000 | 20,000 |
+| 50 万から 250 万まで | 2,500 | 50,000 |
+| 250 万超 | 5,000 | 100,000 |
+
+#### DHR トライアルの申請 {#requesting-a-dhr-trial}
+
+1. Account Executive が [DHR トライアルクレジットのリクエストテンプレート](https://gitlab.com/gitlab-org/fulfillment/meta/-/blob/master/.gitlab/issue_templates/dhr_trial_credit_requests.md)を使って、gitlab-org/fulfillment/meta にリクエスト Issue を作成します。Issue には、Dedicated サブスクリプション名、DHR の Salesforce 商談、希望するクレジット数、クレジットを追加する SA manager を記載します。テンプレートによって、Issue は DHR product manager に割り当てられます。
+1. DHR product manager が、承認または却下の結果と、承認したクレジット数を Issue に返信します。承認されるクレジット数が申請数と異なる場合もあります。
+1. Issue に承認コメントが付いたら、そのアカウントの SA manager が CustomersDot Admin の **Sales** > **Bonus Trial Wallets** > **Add Credits** からクレジットを追加します。
+   - **Subscription name** には、Issue に記載された Dedicated サブスクリプションを入力します。**Trial** は空欄にしてください。
+   - **Approval link** には、リクエスト Issue へのリンクを入力します。
+   - **Wallet** では `hosted_runners_trial` を選択します。デフォルトの `bonus_trial` のままにしないでください。
+   - **Credit amount** には、DHR product manager が承認したクレジット数を入力します。
+   - **Expiration date** では、30 日間の有効期間を選択します。
+1. SA manager が追加したクレジット数と追加日を Issue にコメントし、Issue をクローズします。
+1. サブスクリプションの `SoldTo` 連絡先に Hosted Runners のトライアル確認メールが届きます。
+
+後日、顧客が追加のクレジットを必要とする場合は、新しいリクエスト Issue を作成してください。追加分も同じトライアルウォレットに入ります。
+
+#### トライアルクレジットを使い切った場合 {#when-trial-credits-run-out}
+
+トライアルクレジットを使い切った場合や 30 日間のトライアルが終了した場合も、ホステッド Runner のジョブは停止しません。それ以降の使用量の扱いは、顧客の契約状況によって異なります。
+
+- **GitLab Credits または Flex を利用中の場合**、サブスクリプション自体のクレジットが使用量に応じて消費されます。
+- **GitLab Credits も Flex もまだ利用していない場合**、使用量はサブスクリプションの超過分として記録され、顧客がオンデマンド利用条件に同意した時点で請求されます。
+
+想定外の請求を避けるには、次の点に注意してください。
+
+- GitLab Credits または Flex に移行する予定がない顧客には、トライアルを申請しないでください。
+- 顧客がジョブを実行する準備が整ってからクレジットを追加してください。
+- クレジットを使い切った後もジョブは実行され続けることを、最初に顧客に伝えてください。
+- 顧客がクレジットを使い切りそうな場合は、残高がなくなる前に新しい Issue で追加を申請してください。
 
 ## DAP ボーナストライアルクレジット {#dap-bonus-trial-credits}
 
@@ -199,7 +257,7 @@ CustomersDot はプロビジョニング時に適格性を検証します。サ�
 1. **Add Credits** タブを選択してプロビジョニングフォームを開き、必須フィールドを入力します:
    - **Subscription name**: クレジットをプロビジョニングするサブスクリプション（例：`A-S00330622`）。サブスクリプションのない Security Sprint トライアルの場合は空欄にし、**Trial** フィールドを使います。[Security Sprint：有料サブスクリプションのないトライアルへのクレジット付与](#security-sprint-granting-credits-to-a-trial-without-a-paid-subscription)を参照してください。
    - **Approval link**: GitLab.com のトライアルクレジットリクエスト Issue のリンク。フォームは GitLab.com の Issue URL であることを検証します。
-   - **Wallet**: トライアルを行う製品のウォレットを選択します。DAP トライアルの場合はデフォルトの `bonus_trial` のままにします。Orbit トライアルの場合は `orbit_trial` を選択します。[ウォレットの選択](#choosing-the-wallet)を参照してください。
+   - **Wallet**: トライアルを行う製品のウォレットを選択します。DAP トライアルの場合はデフォルトの `bonus_trial` のままにします。Orbit トライアルの場合は `orbit_trial` を選択します。Dedicated Hosted Runners のトライアルでは `hosted_runners_trial` を選択します。[ウォレットの選択](#choosing-the-wallet)を参照してください。
    - **Credit amount**: 0 より大きい整数。
    - **Expiration date**: 期限切れオプションを選択します (下記参照)。
    - **Additional notes** (オプション、最大 500 文字)。
@@ -213,6 +271,7 @@ CustomersDot はプロビジョニング時に適格性を検証します。サ�
 | ------- | ---------------- | ---------------------- | -------------- |
 | GitLab Duo Agent Platform (DAP) | `bonus_trial`（デフォルト） | 使用量課金製品が共通して消費できる共有プール | ボーナストライアルクレジットのプロビジョニング通知 |
 | GitLab Orbit | `orbit_trial` | Orbit の使用量のみ。評価予算が関係のない使用量に費やされないよう分離 | Orbit トライアル確認、および Salesforce 統合バウチャー |
+| Dedicated Hosted Runners（DHR） | `hosted_runners_trial` | GitLab Dedicated 上のホステッド Runner の使用量のみ | Hosted Runners トライアルの確認メール |
 
 製品ごとに、サブスクリプションあたり 1 つのトライアルウォレットがあり、セルフサーブとセールス支援のチャネルで共有します。どちらかのチャネルから最初にクレジットを追加すると、ウォレットが作成されます。その後ウォレットにトップアップできるのは Sales のみです。セルフサーブトライアルはクレジットを 1 回だけ付与するため、ウォレットの作成後は常にセールス支援フローを通じてトップアップします。
 

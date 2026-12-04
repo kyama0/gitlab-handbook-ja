@@ -3,11 +3,11 @@ title: 週末の緊急事態 - セルフマネージドライセンスリクエ�
 description: "セルフマネージドの週末ライセンス緊急事態に対するサポートプロセス"
 category: GitLab Self-Managed licenses
 upstream_path: /handbook/support/license-and-renewals/workflows/self-managed/license_for_weekend_emergencies/
-upstream_sha: bd4ec993fb708237c42096d728863f50647c9fe2
-translated_at: "2026-11-12T21:05:07.949965+00:00"
+upstream_sha: "60c7f7007a58d8b0eb5fd007c3d067ff879f02f8"
+translated_at: "2026-12-04T22:08:33+09:00"
 translator: claude
 stale: false
-lastmod: "2026-11-12T14:58:17-05:00"
+lastmod: "2026-12-03T09:25:03-04:00"
 ---
 
 ## 概要
@@ -38,7 +38,7 @@ lastmod: "2026-11-12T14:58:17-05:00"
 1. 顧客に以下のスクリーンショットを依頼します。
 
     - Admin Area -> Overview -> Dashboard
-    - Admin Area -> License のライセンスページ（新しいバージョンでは subscription と表示される場合があります）
+    - Admin Area -> Subscription のサブスクリプションページ（古いバージョンでは License と表示される場合があります）
 1. スクリーンショットをチケットに追加します。
 
 ### Step 2: トライアルライセンスを生成する

@@ -2,11 +2,11 @@
 title: "販売注文の処理"
 description: "このページは、アカウントとオポチュニティの作成から、クォート構成、承認、ブッキング要件、最終的な取引のクロージャまでの、見積もりから入金までのプロセスを概説します。"
 upstream_path: /handbook/sales/field-operations/order-processing/
-upstream_sha: "ddc319726d9e3f1cfd7f88faf4798bf31af6bf10"
-translated_at: "2026-10-20T11:46:36.673195+00:00"
+upstream_sha: "60c7f7007a58d8b0eb5fd007c3d067ff879f02f8"
+translated_at: "2026-12-04T22:04:49+09:00"
 translator: claude
 stale: false
-lastmod: "2026-10-19T18:59:08+11:00"
+lastmod: "2026-12-01T09:22:39-05:00"
 ---
 
 **販売注文の処理ページへようこそ！**
@@ -1379,7 +1379,7 @@ graph LR;
 
 - 更新が *サブスクリプション更新日（更新日） から 15 日以内*に達成された場合、オポチュニティは承認提出日に Closed Won となります。
 - **更新が サブスクリプション更新日（更新日） から 15 日以内に達成されない場合、Renewal オポチュニティは Closed Lost にする必要があります。**
-  - 15 日間の更新遅延ポリシーをシステムが自動的にサポートする方法の詳細については、ハンドブックの [更新遅延の通知と自動クローズのプロセス](https://internal.gitlab.com/handbook/sales/go-to-market/renewals/#late-renewal-notification--auto-close-process)セクションを参照してください。
+  - 15 日間の更新遅延ポリシーに基づく自動処理については、ハンドブックの[更新遅延の通知と自動クローズのプロセス](https://internal.gitlab.com/handbook/sales/go-to-market/renewals/#late-renewal-notification--auto-close-processes)を参照してください。
 - 更新が *更新日から 15 日より後、ただし更新日から 180 日未満*で達成された場合:
   - 更新は新しく作成された更新オポチュニティに記録されるべきです。更新は [New Subscription クォート](/handbook/sales/field-operations/sales-operations/deal-desk/#new-subscription-quote)を使用してクォートされるべきです。
   - 元の Closed Lost オポチュニティはそのまま残ります。元の値の逆の値で 2 番目の Closed Lost オポチュニティが作成およびクローズされ、元の Closed Lost オポチュニティを効果的にキャンセルします。この新しい Closed Lost オポチュニティは、新しい Closed Won 更新オポチュニティと同じクローズ日を持ちます。
@@ -1388,16 +1388,21 @@ graph LR;
 
 **例外:**
 
-- **更新遅延ポリシー** への例外は、**SFDC Chatter で文書化され、以下の詳細を含める必要があります**:
-  - 更新遅延の猶予延長 / 早期ブッキングを求めているアカウント/オポチュニティに関する関連詳細
-  - なぜ例外が必要か（正当化）
-  - ビジネスへの影響（Net ARR または Renewal ARR 損失）
-  - [取引承認マトリックス](https://docs.google.com/document/d/1-CH-uH_zr0qaVaV1QbmVZ1rF669DsaUeq9w-q1QiKPE/edit?tab=t.0#bookmark=kix.ra5sw4kbvcct)に従う **Sales VP からの承認**
-  - 予想される（修正された）更新のクローズ日
+- **更新遅延ポリシー**の例外は、Salesforce の更新商談から **Request Support > Deal Desk > Opportunity Help > Late Renewal Extension** を選択して申請します。申請に記録する項目は次のとおりです。
+  - 例外の理由（Approvals Were Delayed、Contact Issue、Budgetary Constraint、Unresponsive Customer、Competitive Evaluation、Delayed Purchase Order のいずれか）
+  - 例外が必要な具体的な根拠
+  - 更新商談のクローズ予定日
+  - 商談、取引先、解約予測、Net ARR、ATR（これらは自動入力されます）
 
-- 上記のすべてが文書化されたら、[Sales Operations が適切なアクションを取る](https://internal.gitlab.com/handbook/sales/sales-operations/#late-renewal-exception-process)ように、関連オポチュニティで Deal Desk のケースを作成するための社内サポートをリクエストして、オポチュニティを自動クローズから除外してください。
+- 申請は VP, Global Renewals に送られます。承認されると、商談は通常の自動クローズの対象から外れ、Late Renewal Exception Expiration Date と Close Date がサブスクリプション更新日の 14 日後に変更されます。再申請の場合は、現在の例外期限日の 14 日後です。
 
-- システムが更新遅延の例外を自動的にサポートする方法の詳細については、ハンドブックの [更新遅延の通知と自動クローズのプロセス](https://internal.gitlab.com/handbook/sales/go-to-market/renewals/#steps-to-request-an-exception)セクションを参照してください。
+- 例外が承認されても、顧客のライセンスは延長されません。猶予期間後もアクセスが必要な場合は、商談オーナーが別途 [L&R 社内リクエスト](/handbook/support/internal-support/#internal-requests)を提出する必要があります。
+
+- 更新商談の Close Date は、サブスクリプション更新日より後には設定できません。例外が承認された場合は、Late Renewal Exception Expiration Date が上限です。さらに先の日付に変更するには、Late Renewal Extension を申請してください。
+
+- 更新商談から[一時延長（Temporary Extension）](/handbook/product/groups/fulfillment/#temporary-renewal-extensions)を作成した場合も、延長終了日までその商談は通常の自動クローズの対象から外れます。
+
+- システムが更新遅延の例外を処理する方法については、ハンドブックの[更新遅延の通知と自動クローズのプロセス](https://internal.gitlab.com/handbook/sales/go-to-market/renewals/#steps-to-request-an-exception)を参照してください。
 
 - **ブッキングポリシー** への例外は、**SFDC Chatter で文書化され、以下の詳細を含める必要があります**:
   - 早期ブッキングを求めているアカウント/オポチュニティに関する関連詳細
