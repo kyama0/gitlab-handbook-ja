@@ -2,9 +2,9 @@
 title: "Application Lifecycle チームのワークフロー"
 description: "Application Lifecycle チームが作業を進める方法の概要です。"
 upstream_path: "/handbook/engineering/infrastructure-platforms/developer-experience/application-lifecycle/workflow/"
-upstream_sha: "bc76a1a59f8b471f304263e712307581bdc7d128"
-lastmod: "2026-08-21T10:31:23+10:00"
-translated_at: "2026-09-04T22:10:05+09:00"
+upstream_sha: "75f4d1c53f36d399155837ac3b381b21e6a1b486"
+lastmod: "2026-12-03T23:57:32Z"
+translated_at: "2026-12-04T23:40:23+00:00"
 translator: "codex"
 stale: false
 ---
@@ -379,7 +379,7 @@ graph LR
 
 [GitLab 製品開発フロー](/handbook/product-development/how-we-work/product-development-flow/#workflow-summary)のラベルに加えて、エピック、Issue、マージリクエスト（項目）には、常に適用する追加の**必須**ラベルがあります。
 
-- `group::Application Lifecycle` - 私たちに固有の項目、または私たちが作成した項目。
+- `group::application lifecycle` - 私たちに固有の項目、または私たちが作成した項目。
 
 また、特定の状況で追加の**必須**ラベルがあります。
 

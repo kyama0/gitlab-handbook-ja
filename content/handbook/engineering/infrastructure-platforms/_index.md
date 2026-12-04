@@ -2,9 +2,9 @@
 title: "Infrastructure Platforms"
 description: "Infrastructure Platforms 部門は GitLab SaaS プラットフォームおよびサポートサービスの可用性、信頼性、パフォーマンス、スケーラビリティに責任を持ちます"
 upstream_path: "/handbook/engineering/infrastructure-platforms/"
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-lastmod: "2026-10-30T14:17:26-04:00"
-translated_at: "2026-11-01T14:42:54.581550+00:00"
+upstream_sha: "75f4d1c53f36d399155837ac3b381b21e6a1b486"
+lastmod: "2026-12-03T20:11:04-08:00"
+translated_at: "2026-12-04T23:32:11+00:00"
 translator: codex
 stale: false
 ---
@@ -12,6 +12,8 @@ stale: false
 ## ミッション {#mission}
 
 Infrastructure Platforms として、私たちのミッションは、高可用性・信頼性・高性能・スケーラブルなインフラソリューションを構築し、総所有コストを最低限に抑えながら、GitLab が SaaS および Self-Managed プラットフォーム全体で単一の DevSecOps プラットフォームを提供できるようにすることです。
+
+信頼性の確保はチーム間で分担します。GitLab の Act 2 の研究開発原則では、機能開発チームがサービスの構築、デプロイ、運用を担います。その責任は最初のコミットから本番環境での安定稼働まで及び、[オンコール対応](/handbook/engineering/infrastructure-platforms/incident-management/on-call/)も含まれます。Infrastructure Platforms は、これらのサービスを支える共通のインフラとプラットフォームを担当します。私たちの Site Reliability Engineer は、インフラ、自動化、信頼性エンジニアリングに加え、プロダクトチームがサービスのオーナーとしての役割を果たせるようにするためのプラクティスに注力します。
 
 ## ビジョン {#vision}
 
@@ -68,8 +70,10 @@ flowchart LR
 
     DE --> DT[Development Tooling]
     click DT "/handbook/engineering/infrastructure-platforms/developer-experience/development-tooling/"
-    DE --> PER[Performance Enablement]
-    click PER "/handbook/engineering/infrastructure-platforms/developer-experience/performance-enablement/"
+    DE --> PlatformEnablement[Platform Enablement]
+    click PlatformEnablement "/handbook/engineering/infrastructure-platforms/developer-experience/platform-enablement/"
+    DE --> AL[Application Lifecycle]
+    click AL "/handbook/engineering/infrastructure-platforms/developer-experience/application-lifecycle/"
 
     GD --> E[Environment Automation]
     click E "/handbook/engineering/infrastructure-platforms/gitlab-dedicated/environment-automation/"
@@ -80,8 +84,6 @@ flowchart LR
 
     SD --> B[Build]
     click B "/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/"
-    SD --> Operate
-    click Operate "/handbook/engineering/infrastructure-platforms/gitlab-delivery/operate/"
     SD --> R[Release and Deploy]
     click R "/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/"
 
@@ -145,7 +147,8 @@ Infrastructure は、短期 (1 年)、中期 (2 年)、長期 (3 年) のプロ�
 テクニカルロードマップは [プロダクトロードマップ](https://about.gitlab.com/direction/)に基づいており、
 プロダクトが「何を」(顧客のニーズ) および「なぜ」(ビジネス戦略) を提供します。
 そしてエンジニアが「どのように」(技術的実装) を決定し、
-Engineering Manager は「いつ」(スケジューリング) を計画します。
+Engineering Manager は「いつ」（スケジュール）と、それに伴うデリバリーのプログラム管理に責任を持ちます。
+具体的には、作業順序を決め、チーム間の依存関係とリスクを管理し、進捗を報告します。
 この包括的なロードマップは、持続可能な方法で高品質で完全な機能を構築することを重視しています。
 
 テクニカルロードマップには 3 つの重要な目的があります。
@@ -278,6 +281,8 @@ Sr. Director of Infrastructure の Marin Jankovski は、組織に参加した�
 
 各ステージの Engineering Leads は、Product Managers とともに、グループの進捗状況を評価し、プロジェクトの最新情報を共有し、ブロッカーを解決し、勝利を祝うために、毎週進捗レビューを開催します。さらに、Director of Product と Senior Director of Infrastructure Platforms は、これらのグループレベルのミーティングのサマリーを確認する、より高いレベルのリーダーシップレビューを実施します。
 
+Engineering Manager は自分のチームのデリバリーに関するプログラム管理を担い、各プロジェクトの進捗、リスク、依存関係に関する情報を最新の状態に保ちます。下記のスケジュールに記載された Sr. EM または Director が、各グループの Engineering Lead を務めます。Engineering Lead はグループのレビューを進行し、グループ全体のサマリーに責任を持ちます。Product Manager はレビューに参加し、プロダクトの背景や優先事項を説明します。
+
 **週次スケジュール**
 
 - 水曜日 (またはチームに設定されている日に応じて): 各エピック DRI が [進捗の更新についてメンションするノート](/handbook/engineering/infrastructure-platforms/project-management/#status-updates-on-project-epics)を受け取ります。更新は短くし、以下を含めます:
@@ -286,12 +291,12 @@ Sr. Director of Infrastructure の Marin Jankovski は、組織に参加した�
   - 行われた新しい重要な決定
 - 完了したプロジェクトは、[エピックの説明にクロージングサマリーのハイライト](/handbook/engineering/infrastructure-platforms/project-management/#when-a-project-is-finished)を含めます。エピックはオープンのままにし、In Progress ラベルを付けます。これらのエピックは Grand Review でクローズされます。
 - 木曜日: グループレベルのレビューが実施され、[Infrastructure Platforms トップレベルエピック](https://gitlab.com/groups/gitlab-com/-/epics/2115)にスレッドとして追加されます ([例](https://gitlab.com/groups/gitlab-com/-/epics/2115#note_2197983622)を参照)
-  - Data Access: Data Access Acting Sr. EM と Group PM が運営
-  - Tenant Scale: Tenant Scale Sr. EM と Group PM が運営
-  - Production Engineering: Production Engineering Sr. EM と Group PM が運営
-  - Software Delivery: Software Delivery Acting Sr. EM と Group PM が運営
-  - Developer Experience: Developer Experience Director と Product Managers のローテーションが運営
-  - Dedicated: Dedicated Director と Group PM が運営
+  - Data Access：Data Access Acting Sr. EM が進行し、Group PM がプロダクトの背景を説明します
+  - Tenant Scale：Tenant Scale Sr. EM が進行し、Group PM がプロダクトの背景を説明します
+  - Production Engineering：Production Engineering Sr. EM が進行し、Group PM がプロダクトの背景を説明します
+  - Software Delivery：Software Delivery Acting Sr. EM が進行し、Group PM がプロダクトの背景を説明します
+  - Developer Experience：Developer Experience Director が進行し、Product Manager が交代でプロダクトの背景を説明します
+  - Dedicated：Dedicated Director が進行し、Group PM がプロダクトの背景を説明します
 - 金曜日: リーダーシップレビュー。Sr. Director of Infrastructure Platforms と Director of Product Infrastructure Platforms が運営。[Infrastructure Platforms トップレベルエピック](https://gitlab.com/groups/gitlab-com/-/epics/2115)にスレッドとして追加されたグループレベルのサマリーをレビューし、その後、包括的なプロジェクトカバレッジを確保するために特定のグループの深掘りを実施。
 - 金曜日: グループレベルとリーダーシップレベルのレビューが一緒に #infrastructure_platforms にリリースされます
 

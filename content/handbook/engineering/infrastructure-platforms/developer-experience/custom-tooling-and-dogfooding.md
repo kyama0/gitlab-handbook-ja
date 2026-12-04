@@ -2,11 +2,11 @@
 title: "カスタムツールとドッグフーディング"
 description: "Developer Experience のカスタムツールとドッグフーディングのプラクティス"
 upstream_path: "/handbook/engineering/infrastructure-platforms/developer-experience/custom-tooling-and-dogfooding/"
-upstream_sha: 3640c397d2bcb6ef7ae2c76b0a6996a33b51592e
-translated_at: "2026-11-03T21:11:48.175692+00:00"
+upstream_sha: 75f4d1c53f36d399155837ac3b381b21e6a1b486
+translated_at: "2026-12-04T23:38:36+00:00"
 translator: claude
 stale: false
-lastmod: "2026-11-03T10:14:54+01:00"
+lastmod: "2026-12-02T16:14:43-06:00"
 ---
 
 GitLab はドッグフーディングを広範に実践しています。Developer Experience ステージは GitLab の機能ギャップを埋めるためにカスタムツールを構築し、内部ニーズと製品開発の間に貴重なフィードバックループを生み出しています。
@@ -21,6 +21,8 @@ GitLab はドッグフーディングを広範に実践しています。Develop
 - カスタムデータが製品データになり、可視化でデフォルトで利用可能
 - カスタムソリューションの維持に伴う技術的負債の削減
 - すべての改善が顧客と内部チームの両方にメリットをもたらす
+
+社内の Software Factory にも、同じカスタマーゼロの考え方を適用します。すべての R&D チームが Software Factory を採用し、使いながらバグを報告し、フィードバックやマージリクエストを提出します。私たちは、別々に運用するよりも Software Factory に組み込むのが適切なカスタムツールを探します。
 
 ## 現在のカスタムツール {#current-custom-tooling}
 
@@ -43,7 +45,7 @@ GitLab はドッグフーディングを広範に実践しています。Develop
 
 | ツール | 目的 | リポジトリ | ステータス | 製品としての可能性 |
 |------|---------|------------|--------|-------------------|
-| **GitLab Roulette** | ドメインの専門知識、可用性、ワークロードを考慮したインテリジェントなレビュアー割り当てシステム | [gitlab-roulette](https://gitlab-org.gitlab.io/gitlab-roulette/) | アクティブ | 高 — コア開発者ワークフローの改善 |
+| **GitLab Roulette** | ドメインの専門知識、対応可能な時間、ワークロードを考慮したインテリジェントなレビュアー割り当てシステム。[リスクベースのコードレビュー](/handbook/engineering/workflow/code-review/)では、人によるレビューが必要な変更に重点を置きます | [gitlab-roulette](https://gitlab-org.gitlab.io/gitlab-roulette/) | アクティブ | 高 — コア開発者ワークフローの改善 |
 | **GitLab Danger Files** | 標準化された CI ベースのコードレビュー自動化とポリシー適用 | [gitlab-dangerfiles](https://gitlab.com/gitlab-org/ruby/gems/gitlab-dangerfiles) | アクティブ | 高 — 高度なマージリクエスト自動化を実証 |
 | **Renovate Bot** | GitLab プロジェクト全体の自動化された依存関係管理 | [renovate-gitlab-bot](https://gitlab.com/gitlab-org/frontend/renovate-gitlab-bot) | アクティブ | 高 — 複数のチームが類似のソリューションを構築、明確な製品ニーズ |
 

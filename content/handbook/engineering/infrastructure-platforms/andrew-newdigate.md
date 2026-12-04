@@ -2,11 +2,11 @@
 title: 'Engineering Fellow, Infrastructure - Andrew Newdigate'
 description: "Engineering Fellow, Infrastructure は Platforms Engineering の一員として、すべてのデプロイ先へ GitLab を一貫して提供するための組織全体のエンジニアリング活動を主導します。"
 upstream_path: /handbook/engineering/infrastructure-platforms/andrew-newdigate/
-upstream_sha: 2c77a1f5b8c8a80cb7b5151ff11cfad84f98bfbb
-translated_at: "2026-10-10T06:53:00+00:00"
+upstream_sha: 75f4d1c53f36d399155837ac3b381b21e6a1b486
+translated_at: "2026-12-04T23:32:11+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-07T16:27:45+02:00"
+lastmod: "2026-12-01T14:23:17Z"
 ---
 
 ![xkcd #670：わあ、1 ... ええと ... あたり 200 ドル未満だなんて、お買い得だ！](https://imgs.xkcd.com/comics/spinal_tap_amps.png)
@@ -42,7 +42,7 @@ GitLab が 2017 年に Gitter を買収し、それを機に入社しました�
 * **モジュール化されたコンポーネントと Theseus プラットフォームのビジョン**：GitLab は単一のコードベースを GitLab.com、Cells、Dedicated、Self-Managed に提供しています。
   [Theseus プラットフォームのビジョン](/handbook/engineering/architecture/design-documents/theseus_platform_vision/)は、これらすべてのデプロイ先に
   コンポーネントを提供するための共通のアーキテクチャ上の契約を定義します。アプリケーションは必要なものを宣言し、各プラットフォームがその実装を提供します。
-* **デプロイインターフェース**：[Deployment Interfaces](/handbook/engineering/infrastructure-platforms/developer-experience/deployment-interfaces/) チームと協力して、
+* **デプロイインターフェース**：[Deployment Interfaces](/handbook/engineering/infrastructure-platforms/developer-experience/platform-enablement/deployment-interfaces/) チームと協力して、
   [Runway](/handbook/engineering/architecture/design-documents/runway/)と [Fairway](https://gitlab.com/gitlab-com/gl-infra/platform/runway/fairway)、
   およびこれらと[コンポーネントのオーナーシップモデル](/handbook/engineering/infrastructure-platforms/production/component-ownership-model/)との関係に取り組んでいます。
 * **プラットフォームの標準化**：共有 CI コンポーネント、プロジェクトテンプレート、[`common-ci-tasks`](https://gitlab.com/gitlab-com/gl-infra/common-ci-tasks)、

@@ -2,11 +2,11 @@
 title: "Development Health グループ"
 description: "Developer Experience セクション配下の Development Health グループ"
 upstream_path: "/handbook/engineering/infrastructure-platforms/developer-experience/development-health/"
-upstream_sha: "3dfe7f05ed4a09b9eb0c0f24cd7eb7f1ac83404d"
-translated_at: "2026-11-12T14:20:07+00:00"
+upstream_sha: "75f4d1c53f36d399155837ac3b381b21e6a1b486"
+translated_at: "2026-12-04T23:38:36+00:00"
 translator: codex
 stale: false
-lastmod: "2026-11-11T14:57:41+01:00"
+lastmod: "2026-12-03T11:47:35Z"
 ---
 
 ## 戦略 {#strategy}
@@ -25,13 +25,15 @@ SDLC 全体の開発健全性シグナルを明らかにし、そのシグナル
 
 GitLab Engineering 向けの SDLC シグナルレイヤー全体を担い、モノリスと Modular Components の両方を対象とします。開発健全性データを製品に取り込み、ユーザー、AI エージェント、ダッシュボードで利用できるようにします。エンジニアから VP レベルまでのスコアカードを提供します。
 
+私たちは、CI の健全性（ジョブの失敗原因の詳細な分類など）、マージリクエストに関する指標（サイクルタイム、マージ 1 回あたりの CI 実行時間（分）など）、テスト実行の詳細（所要時間、結果の不安定さなど）について、豊富なデータソースと可観測性、アラート機能を提供し、関係するチームを支援します。
+
 #### Customer Zero から製品への展開 {#customer-zero---product-influence}
 
 GitLab Engineering に組み込まれた社内ラボとして運用します。開発健全性のギャップを特定し、それを表面化するための軽量なシグナルまたは計測を構築して、モノリスと Modular Components の両方にわたる実際の Engineering 作業でその価値を検証します。その後、製品チームと連携してそのシグナルを GitLab にネイティブに組み込み、カスタム計測なしですべての顧客が利用できるようにします。
 
 #### ツールの維持管理 {#tooling-stewardship}
 
-Triage Ops、Roulette、Dangerfiles、EP Infrastructure など、GitLab エンジニアリングが依存するツールを維持します。カスタムツールを並行して運用するのではなく、段階的に製品へ移行します。現在人間またはスクリプトが行っている L1 自動化作業は、AI エージェントが引き継ぎます。
+Triage Ops、Roulette、Dangerfiles、EP Infrastructure など、GitLab エンジニアリングが依存するツールを維持します。[リスクベースのコードレビュー](/handbook/engineering/workflow/code-review/)への移行に伴い、リスクの低い変更は人によるレビューを経ずにマージされます。Roulette は、引き続き人によるレビューが必要な中リスク・高リスクの変更をレビュアーに割り当てることに重点を置きます。カスタムツールを並行して運用するのではなく、段階的に製品へ移行します。現在人間またはスクリプトが行っている L1 自動化作業は、AI エージェントが引き継ぎます。
 
 ## ロードマップ {#roadmap}
 
@@ -77,7 +79,7 @@ Triage Ops、Roulette、Dangerfiles、EP Infrastructure など、GitLab エン�
 flowchart LR
     DH[Development Health Team]
 
-    DH --> MRCT[MR Cycle Time Improvement]
+    DH --> MRCT[CI Health Insights]
     DH --> Tools[Tooling Maintenance]
 
     MRCT --> Analytics[Analytics & Observability]

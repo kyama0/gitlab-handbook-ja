@@ -361,6 +361,10 @@
 /handbook/marketing/developer-relations/engineering/how-we-report/ /handbook/marketing/developer-relations/engineering/reporting/ 301
 /handbook/marketing/developer-relations/engineering/metrics/ /handbook/marketing/developer-relations/engineering/reporting/ 301
 
+# Deployment Interfaces and Performance Enablement moved under Platform Enablement - remove 2027-02-22
+/handbook/engineering/infrastructure-platforms/developer-experience/deployment-interfaces/ /handbook/engineering/infrastructure-platforms/developer-experience/platform-enablement/deployment-interfaces/ 301
+/handbook/engineering/infrastructure-platforms/developer-experience/performance-enablement/ /handbook/engineering/infrastructure-platforms/developer-experience/platform-enablement/performance-enablement/ 301
+
 # Performance Indicators and Operations moved to upstream-studios - remove 2027-07-01
 /handbook/product/ux/performance-indicators/ /handbook/upstream-studios/performance-indicators/ 301
 /handbook/product/ux/performance-indicators/* /handbook/upstream-studios/performance-indicators/:splat 301
