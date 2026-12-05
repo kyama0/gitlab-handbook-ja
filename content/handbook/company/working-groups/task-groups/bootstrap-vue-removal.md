@@ -2,11 +2,11 @@
 title: "BootstrapVue 削除グループ"
 description: "BootstrapVue 削除タスクグループの属性、目標、役割と責任についての詳細はこちら。"
 upstream_path: /handbook/company/working-groups/task-groups/bootstrap-vue-removal/
-upstream_sha: cc6de46eb0003927fce00d6bb2ac38cf31e1cffd
-translated_at: "2026-11-18T21:08:04+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:58:19+00:00"
 translator: claude
 stale: false
-lastmod: "2026-11-18T11:35:43+01:00"
+lastmod: "2026-12-04T15:59:14+01:00"
 ---
 
 ## 属性
@@ -14,39 +14,40 @@ lastmod: "2026-11-18T11:35:43+01:00"
 | プロパティ | 値 |
 | --------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
 | 作成日 | 2024-09-10 |
-| 目標終了日 | ~~2025-08-31~~ 2026-11-30 |
-| 現在のステータス | 進行中 - アクティブなマイグレーション |
+| 目標終了日 | ~~2025-08-31~~ ~~2026-11-30~~ 2027-03-31 |
+| 現在のステータス | 進行中 - Design System チームを支援するため活動期間を延長 |
 | Slack | [#tg_bootstrapvue_removal](https://gitlab.enterprise.slack.com/archives/C07LB4P1FST)（社内からのみアクセス可能） |
 | Google Doc | [アジェンダドキュメント](https://docs.google.com/document/d/1L1-4evYtCATuAYam1ZJOrgBcGZIg0jA1P20gtBfWTsI)（社内からのみアクセス可能） |
 | Zoom 録画 | [録画](https://drive.google.com/drive/folders/1sHgSixs41YgTN7hnklP7oosWtPLOxWGm)（社内からのみアクセス可能） |
 
 ## 現在のステータス
 
+> **ステータス更新（2026 年 12 月）**：タスクグループは当初の担当範囲の作業を完了しました。`GlFormGroup` は 11 月に移行し、`GlTabs` と `GlTab` の変更は 2026 年 12 月 3 日にマージしました。リポジトリに同梱している BootstrapVue のフォルダーは、2024 年 6 月には約 225,500 行のコードがありましたが、現在は約 41,400 行です。GitLab UI で同梱版 BootstrapVue をインポートしている箇所も 50 から 13 に減りました（[BootstrapVue 削除トラッカー](https://bootstrap-vue-removal-tracker-e25ba4.gitlab.io/#/history_loc)を参照）。
+>
+> BootstrapVue の削除はまだ完了していません。残っているのは Design System チームが引き受けたコンポーネントで、いずれも規模が特に大きいものです。その移行を支援するため、タスクグループの活動を **2027 年 3 月 31 日**まで延長します。タスクグループと Design System チームの間であらかじめ作業を割り振ることはせず、余力のある人が次の作業を引き受け、[#tg_bootstrapvue_removal](https://gitlab.enterprise.slack.com/archives/C07LB4P1FST) で調整します。
+>
 > **ステータス更新（2026 年 11 月）**: ボタン、リンク、および `GlFormGroup` を除くすべてのフォームコンポーネントの移行が完了しました。残るコンポーネントは `GlFormGroup`、`GlTabs`、`GlTab` の 3 つです。進捗は[作業アイテム &16231](https://gitlab.com/groups/gitlab-org/-/work_items/16231)で追跡しています。
 >
 > **ステータス更新（2026 年 4 月）**: Design System チームが最も複雑なコンポーネントを担当することで、スコープが縮小されました。タスクグループは現在、コンポーネントごとに残りのコンポーネントを移行することに集中しており、新しい目標終了日は 2026 年 11 月 30 日です。タスクグループは単一の調整機関として継続します。[チームからのフィードバック](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/18107#note_3041079557)の後、コンセンサスは明確でした: コンポーネントの移行間には重複が多すぎて小さなグループに分割できず、実際のブロッカーはスコープや計画ではなく時間の配分でした。
 
-### 縮小されたスコープ {#reduced-scope}
+### 残りの作業 {#remaining-work}
 
-[Design System チームが最も複雑なコンポーネントを担当](https://gitlab.com/gitlab-org/gitlab/-/issues/589623)することで、タスクグループのスコープが大幅に縮小されました。タスクグループは当初、約 15 のコンポーネント、つまりすべてのフォームコンポーネント（2 つのレイアウトコンポーネントを含む）、タブ、リンク、ボタンに集中していました。
+残りの作業は[作業アイテム &16231](https://gitlab.com/groups/gitlab-org/-/work_items/16231)で追跡しています。各作業の担当者と進捗は、このページではなく個々の作業アイテムで確認してください。残っているコンポーネントは次のとおりです。
 
-残りのコンポーネント：
+- **ポップオーバー**：`GlPopover`
+- **ドロップダウン**：非推奨の `GlDropdown` とその子コンポーネント
+- **テーブル**：`GlTable`、`GlTableLite`
+- **モーダル**：`GlModal`、`GlModalDirective`
 
-- `GlFormGroup`: [design.gitlab.com#2250](https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/work_items/2250)
-- `GlTabs`: [design.gitlab.com#2240](https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/work_items/2240)
-- `GlTab`: [design.gitlab.com#2241](https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/work_items/2241)
+これらの移行が完了したら、同梱版のディレクトリを削除します（[design.gitlab.com#2300](https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/work_items/2300)）。
 
 完了したコンポーネント：
 
 - **ボタン**: `GlButton`, `GlButtonGroup`
 - **リンク**: `GlLink`, `GlBadge`, `GlBreadcrumbItem`, `GlDisclosureDropdownItem`
-- **フォーム**: `GlForm`, `GlFormInput`, `GlFormInputGroup`, `GlInputGroupText`, `GlFormSelect`, `GlFormCheckbox`, `GlFormCheckboxGroup`, `GlFormRadio`, `GlFormRadioGroup`, `GlFormTextarea`
-
-タスクグループが処理すべき残りのディレクティブはありません（モーダルとツールチップのディレクティブは Design System チームが担当しています）。
-
-### 次のフェーズ {#next-phase}
-
-タスクグループが残りのコンポーネントの作業を終えても、Design System チームは担当するコンポーネント（たとえばモーダル、テーブル、ポップオーバー、ドロップダウン）の作業を続けている可能性があります。その場合は、このタスクグループの目標終了日を更新し、Design System チームによる残りのコンポーネントの移行を支援します。
+- **フォーム**：`GlForm`、`GlFormGroup`、`GlFormInput`、`GlFormInputGroup`、`GlInputGroupText`、`GlFormSelect`、`GlFormCheckbox`、`GlFormCheckboxGroup`、`GlFormRadio`、`GlFormRadioGroup`、`GlFormTextarea`
+- **タブ**：`GlTabs`、`GlTab`
+- **トーストとツールチップ**（Design System チーム）：`GlToast`、`GlTooltip`、`GlTooltipDirective`
 
 ### マイグレーションアプローチ
 
@@ -94,7 +95,7 @@ BootstrapVue は過去には適していましたが、現在は移行を検討�
 
 ## 終了基準 {#exit-criteria}
 
-> **注**: 以下の終了基準は完全なスコープを表しています。[Design System チーム](https://gitlab.com/gitlab-org/gitlab/-/issues/589623)は最も複雑なコンポーネント（トースト、ツールチップ、ポップオーバー、ドロップダウン、モーダル、テーブル）を担当しています。タスクグループは[残りのコンポーネント](#reduced-scope)に集中しています。
+> **注**: 以下の終了基準は完全なスコープを表しています。[Design System チーム](https://gitlab.com/gitlab-org/gitlab/-/issues/589623)は最も複雑なコンポーネント（トースト、ツールチップ、ポップオーバー、ドロップダウン、モーダル、テーブル）を引き受けました。タスクグループは 2027 年 3 月 31 日まで、Design System チームの[残りの作業](#remaining-work)を支援します。
 
 1. `/src/vendor/bootstrapvue` から未使用のファイルを削除: [Epic &13075](https://gitlab.com/groups/gitlab-org/-/epics/13075)。
 2. ドキュメントを更新してアクセス可能にする: [Issue #2754](https://gitlab.com/gitlab-org/gitlab-ui/-/issues/2754)。

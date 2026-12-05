@@ -2,11 +2,11 @@
 title: Import グループ
 description: Import グループはマイグレーションを支援します。
 upstream_path: /handbook/engineering/devops/create/import/
-upstream_sha: "c376e869c4e8737e946fb52ff739963c44730e6d"
-translated_at: "2026-11-26T08:13:28+09:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:48:27+00:00"
 translator: claude
 stale: false
-lastmod: "2026-11-25T11:38:13+11:00"
+lastmod: "2026-12-03T13:23:10-05:00"
 ---
 
 ## 概要 {#about}
@@ -97,7 +97,6 @@ Create ステージの[クロスチーム計画とリファインメント](/han
 Import グループでは、Issue がそれらのガイドラインに加え、以下の Import 固有の要件を満たした場合にリファインメント済みとみなされます。
 
 - 重み付け（`type::bugs` の場合は任意）
-- 別のエンジニアによるピアレビュー（重み 1 の Issue の場合は任意）。レビュー済みであることを示すため、レビュアーはコメントを残すか、Issue を `Ready for development` に移動できます
 - `Ready for development` ステータス
 
 **バグの準備状態**
@@ -268,21 +267,11 @@ Import 機能の変更は、しばしばトラフィックの多いコードパ�
    使用してください。
 1. その期間の後、フィーチャーフラグを削除してフラグロールアウトプロセスを完了します。
 
-### リリース中 {#during-a-release}
-
-- Kickoff 後に Issue がリリースに導入される場合、計画外の作業を考慮するために同じ量の重みを取り除く必要があります。
-- Issue は見積もりが行われ、重みが付けられる前に開発を開始すべきではありません。
-- 15 日までに、エンジニアリングのマージリクエストはマージされているべきです。言い換えれば、15 日以降にマージされたコードはリリースに含まれないと想定します。これにより、リリースを最終化し、関連する[リリースポスト](https://docs.gitlab.com/development/documentation/release_notes/)を 17 日までにマージする時間が確保されます。（これは [13.11 から開始された実験](https://gitlab.com/gitlab-org/manage/general-discussion/-/issues/17330)です。）
-
 ### リリースポスト {#release-posts}
 
-より詳細に発表する必要がある Issue については、その Issue を使用してリリースポストを自動的に作成できます。
-Issue に取り組む際、計画段階でも、設計・開発中でも、
-[リリースノートライターエージェント](https://gitlab.com/components/agents-and-flows/release-notes-writer)
-を使用して、リリースポストを作成し、関連するすべての人に通知できます。
+詳しく告知したい Issue がある場合は、その Issue からリリースポストを作成できます。計画段階でも設計・開発中でも、Issue で `@ai-release-notes-writer-gitlab-org` をメンションし、リリースノートの作成を依頼してください。[Release Notes エージェント](https://gitlab.com/components/agents-and-flows/release-notes-writer)がレビュー用の下書きを投稿します。その後、作成を依頼すると、リリースポストのマージリクエストを開きます。
 
-Issue にリリースポストを持たせたくない場合は、その Issue に
-リリースノートのセクションがないこと、または `release post item::` ラベルを使用しないことを確認してください。
+エージェントは依頼があったときだけ動作するため、デフォルトでは Issue のリリースポストは作成されません。
 
 ### 概念実証 MR {#proof-of-concept-mrs}
 

@@ -2,16 +2,18 @@
 title: "Runner"
 description: "GitLab Runner チームページ。"
 upstream_path: /handbook/engineering/devops/runner/
-upstream_sha: eb9c7122b4259a2111ed65628e5384768922a597
-translated_at: "2026-05-06T10:00:00Z"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:51:07+00:00"
 translator: claude
 stale: false
-lastmod: "2026-02-09T20:42:10+00:00"
+lastmod: "2026-12-03T15:30:58-05:00"
 ---
 
 ## ビジョン
 
-2025 年までに、GitLab Runner に関して私たちが掲げるビジョンは、大規模環境でのセットアップと日常運用がほぼゼロフリクションな体験になることです。
+GitLab Runner について私たちが目指すのは、大規模な環境でも、ほとんど手間をかけずに Runner をセットアップして日々運用できるようにすることです。
+
+[Environment Service](/handbook/engineering/architecture/design-documents/environment_service/) は GitLab プラットフォームの基本構成要素です。GitLab Runner は、Environment Service でワークロードを実行するための計算リソースを提供します。
 
 ## ミッション
 
@@ -51,9 +53,9 @@ Slack
 
 カウンターパートの包括的なリストについては、[Runner プロダクトカテゴリー](/handbook/product/categories/#runner-group)を参照してください。
 
-## 技術ビジョン
+## 技術ビジョン {#technical-vision}
 
-Runner Core および CI Functions Platform チームの優先事項と技術ロードマップは、[Runner technical vision](/handbook/engineering/architecture/design-documents/runner_technical_vision/) によって導かれています。これは、GitLab Runner があらゆる規模での CI/CD ワークロードを容易にインストール・設定・実行できるよう進化していくためのアーキテクチャ設計図です。
+Runner Core および CI Functions Platform チームの優先事項と技術ロードマップは、[Runner の技術ビジョン](/handbook/engineering/architecture/design-documents/runner_technical_vision/) によって導かれています。これは、GitLab Runner があらゆる規模での CI/CD ワークロードを容易にインストール・設定・実行できるよう進化していくためのアーキテクチャ設計図です。
 
 ## 私たちの働き方
 
@@ -61,14 +63,37 @@ Runner Core および CI Functions Platform チームの優先事項と技術ロ
 
 私たちのチームは、いくつかの重要な要因に基づいて作業の優先順位付けとスケジュールを行うという明確なコミットメントを維持しています（優先度順）。
 
-- **強制優先付け Issue**（infradev、セキュリティ、可用性）は最優先としてただちにリソースを割り当てます
+- **優先対応が必須の Issue**（infradev、セキュリティ、可用性）には最優先で、ただちにリソースを割り当てます。私たちが担当するサービスがエラーバジェットを使い切った場合、バジェット内に戻るまで機能開発を停止します
 - **重大なバグ解決** によって品質と信頼性を維持します
-- **戦略的方向性に沿った機能** で長期ビジョンを推進します
-- **技術的負債の削減** によって持続的な開発速度を確保します
+- **プラットフォームの基本構成要素となる機能**を開発し、[Runner の技術ビジョン](#technical-vision)の実現を進めるとともに、Environment Service に計算リソースを提供する GitLab Runner の役割を強化します
+- **技術的負債の削減**によって持続可能な開発速度を保ちます。不安定なパイプラインを修正するための作業時間にも予算を確保します
 - **メンテナンス活動** でシステムの健全性を保ちます
 - **コミュニティコントリビューション** によりユーザーへ価値を届け、コントリビューターのエンゲージメントをサポートします
 
 このフレームワークにより、リソース配分の意思決定を導き、GitLab Runner の信頼性、セキュリティ、継続的な進化において最も重要なものに集中できるようにします。
+
+### エージェントを活用した開発 {#agentic-development}
+
+私たちはエージェントを使って開発することを基本としています。
+
+- すべてのエンジニアは、コードを手で編集する代わりにエージェントを使ってコードを作成、テスト、改善します。提案を求めるだけでなく、時間のかかるタスク（たとえば、内容を整理した Issue への対応、テストスイートの作成、複数の Runner プロジェクトにまたがる依存関係のアップグレード）を丸ごとエージェントに任せます。
+- エージェントに指示を出すエンジニアが、その変更の品質、セキュリティ、信頼性、ロールアウトに引き続き責任を持ちます。
+- EM もエージェントを使ってプロダクトのコードを改善し、エンジニアリングのデリバリー計画に責任を持ちます。
+
+エージェントを使って作業するとき、チームでは次のリソースを活用します。
+
+- [AI 支援開発プレイブック](/handbook/engineering/workflow/ai-assisted-development/)は R&D 共通の枠組みで、エージェントの自律性のレベル、ハーネス、効率化の手法を扱います。
+- [`AGENTS.md`](https://gitlab.com/gitlab-org/gitlab-runner/-/blob/main/AGENTS.md) は `gitlab-runner` プロジェクトにあり、コードベースの構成とコーディング規約をエージェントに伝えます。
+- releases プロジェクトの [`release-manager` スキル](https://gitlab.com/gitlab-org/ci-cd/runner-tools/releases/-/tree/main/.claude/skills/release-manager)は、機能フリーズ、月次リリース、バックポート、パッチリリース、fleeting プラグインのリリースの各作業でリリースマネージャーを支援します。このスキルが状況を確認して各手順を提案し、リリースマネージャーがすべてのリリース操作を確認します。
+- [Issue トリアージツール](https://gitlab.com/gitlab-org/ci-cd/runner-tools/issue-triager)は、重大度が未設定の新しいバグ報告を評価し、重大度と優先度のラベルを付けます。[Runner Core のバグトリアージ判断表](/handbook/engineering/devops/runner/runner-core/bug-triage-matrix/)のルールに該当する場合は、クローズを提案します。人が付けたラベルは変更しません。
+
+### サービスの運用責任
+
+各チームは、自らリリースするものに最初のコミットから本番運用まで責任を持つ体制に移行しています。これには、自ら運用するサービスのオンコール対応も含まれます。
+
+- チームはコードに加え、自分たちが担当するコンポーネントの品質、セキュリティ、信頼性、運用性にも責任を持ちます。
+- 私たちが自らデプロイするサービスでは、段階的なロールアウト、フィーチャーフラグ、自動ロールバックを使います。
+- サービスの運用は私たちが担当し、SRE はインフラストラクチャ、自動化、信頼性エンジニアリングの面で私たちと協力します。
 
 ## 共有責任
 
@@ -84,7 +109,9 @@ Runner Core グループと CI Functions Platform グループは自律的に運
 
 各マイルストーンで、[team-tasks プロジェクト](https://gitlab.com/gitlab-com/runner-group/team-tasks/-/issues?sort=created_date&state=opened&first_page_size=100)に Issue が自動作成され、そのイテレーションのリリースマネージャーとして 1 名のエンジニアが割り当てられます。この自動化は [team-tasks-release-rotation プロジェクト](https://gitlab.com/gitlab-org/ci-cd/runner-tools/team-tasks-release-rotation)で管理されています。
 
-生成された各 Issue には、リリースプロセスを完了するための詳細な手順が含まれています。割り当てられたチームメンバーが担当期間中にオフィスを離れる予定の場合は、代替を見つける責任があります。
+生成された各 Issue には、リリースプロセスを完了するための詳細な手順が含まれています。担当期間中に休暇などで勤務できない予定がある場合は、本人が代わりの担当者を探します。
+
+リリースマネージャーはエージェントを使ってリリース手順を実行し、その結果を検証します。まだ手作業が必要な手順はすべて自動化の候補とし、リリースマネージャーがそのための Issue を作成します。
 
 ### メンテナンスローテーション
 
@@ -104,6 +131,8 @@ Runner チームには、サポート、トリアージ、コミュニティへ�
 |   **🛟 Support & Security Responder 🚒**     |    入ってくるセキュリティ脆弱性とサポート依頼の監視、ラベル付け、対応を行う責任があります。セキュリティレビュープロセスの詳細は、チームリソースページで確認できます。    |
 |     **🥷 Merge Marauder 🏴‍☠️**    |    コミュニティコントリビューターからのマージリクエストがタイムリーに対応されるよう確認する責任があります。    |
 |     **💬 Community Contribution Triager 📌**    |    新しいコミュニティコントリビューションの初期トリアージを担当します。    |
+
+当番業務ではエージェントを使うことを第一とします。エージェントを使って、バグのトリアージとラベル付け、サポート依頼とセキュリティ報告の調査、コミュニティからのコントリビューションのレビューとその後の対応を進めてください。判断と回答には、引き続き当番のチームメンバーが責任を持ちます。
 
 #### あなたのアサインメントを確認する
 

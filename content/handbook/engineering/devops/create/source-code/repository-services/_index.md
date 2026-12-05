@@ -2,9 +2,9 @@
 title: "Create:Repository Services チーム"
 description: GitLab のリポジトリ領域を担当し、Gitaly チームの基本機能の上にアクセスレイヤーを構築する、常設の Source Code チーム。
 upstream_path: /handbook/engineering/devops/create/source-code/repository-services/
-upstream_sha: 2de6fd8dc3b16760e36ce5d9b9fbfcd697d431d8
-lastmod: "2026-10-20T10:12:47-04:00"
-translated_at: "2026-10-20T21:00:28Z"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-04T17:10:09Z"
+translated_at: "2026-12-05T09:48:27+00:00"
 stale: false
 translator: codex
 ---
@@ -53,7 +53,7 @@ Technical Writer：Brendan Lynch（他の Source Code チームと兼任）。
 - **計画。** 19.6 から、毎月 [gitlab-org/create-stage](https://gitlab.com/gitlab-org/create-stage/-/issues)に `Repository Services <MILESTONE> Planning` というタイトルの計画用 Issue を生成します。以下のボードで計画します。
 - **振り返り。** [async-retrospectives](https://gitlab.com/gitlab-org/async-retrospectives)が、他の Source Code チームと共有する [gl-retrospectives/create-stage/source-code](https://gitlab.com/gl-retrospectives/create-stage/source-code)に私たちの振り返りを生成します。今後、専用のプロジェクトを設ける可能性があります。
 - **Gitaly との情報共有。** 私たちは Gitaly の基本機能の上に構築するため、Gitaly チームと定期的に情報を共有します。要件を Gitaly に伝える方法は引き続き合意に向けて調整中で、ここに文書化する予定です。
-- **機能カテゴリとエラーバジェット。** まだ割り当てられていません。Source Code の単一の機能カテゴリである `source_code_management` は、分割されるまで Source Code のその他の領域を担当するチームが担当します。分割と、それに伴うエラーバジェットは、[設立準備の Issue](https://gitlab.com/gitlab-org/create-stage/-/work_items/13314)で追跡します。
+- **機能カテゴリとエラーバジェット。** まだ割り当てられていません。Source Code の単一の機能カテゴリである `source_code_management` は、分割されるまで Source Code のその他の領域を担当するチームが担当します。分割と、それに伴うエラーバジェットは、[設立準備の Issue](https://gitlab.com/gitlab-org/create-stage/-/work_items/13314)で追跡します。分割が完了したら、チームは自分たちのサービスについて、最初のコミットから本番環境での稼働まで、オンコールも含めて責任を持ちます。
 
 ## ボード {#boards}
 

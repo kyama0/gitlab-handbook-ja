@@ -1,11 +1,11 @@
 ---
 title: "アーキテクチャ"
 upstream_path: /handbook/engineering/architecture/
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-translated_at: "2026-11-01T04:36:39+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:58:19+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-03T21:56:53+01:00"
 ---
 
 ## スケールにおける複雑さ {#complexity-at-scale}
@@ -36,6 +36,12 @@ GitLab において **アーキテクチャ** はコラボラティブなプロ�
 ### 成果物: ロードマップと設計ドキュメント {#artifacts-roadmaps-and-design-documents}
 
 私たちは **結果** と具体的な成果を目指します。これは **ロードマップ** と **設計ドキュメント** を伴います。**ロードマップ** は多くの **設計ドキュメント** を集約するドキュメントです。
+
+設計ドキュメントとそれに付随する仕様は、AI エージェントが作業の背景を理解するための資料でもあります。バージョン管理のもとで長期にわたり最新の状態に保つことで、エージェントは、個人の頭の中にしかない知識に頼らず、担当する領域の境界や契約、そこで下された決定を確認できます。
+
+### モジュール型サービスを基本とする {#modular-services-by-default}
+
+[すべての新機能はモジュール型サービスとして構築します](/handbook/engineering/development/principles/#build-new-features-as-modular-services)。モノリスで行うのは、バグ修正、既存機能の改善、信頼性やスケーラビリティの向上、コストの最適化、モダナイゼーション、お客様にとって不可欠な作業に限ります。新しいサービスは [Theseus](design-documents/theseus_platform_vision/) 上に構築し、既存のコードは [Rails モノリスの分割](design-documents/modular_monolith/)を通じてモノリスの外に移します。
 
 ### プラクティスとしてのアーキテクチャは全員の責任 {#architecture-as-a-practice-is-everyones-responsibility}
 

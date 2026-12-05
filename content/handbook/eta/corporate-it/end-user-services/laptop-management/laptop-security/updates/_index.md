@@ -3,9 +3,9 @@ title: "ラップトップソフトウェアアップデート"
 aliases:
   - /handbook/security/corporate/end-user-services/laptop-management/laptop-security/updates/
 upstream_path: /handbook/eta/corporate-it/end-user-services/laptop-management/laptop-security/updates/
-upstream_sha: "c75ccd81af7d76262c8cb188bf7e7e2a7f838894"
-lastmod: "2026-07-28T15:04:15+01:00"
-translated_at: "2026-07-31T07:32:14+09:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-01T12:49:05-06:00"
+translated_at: "2026-12-05T10:00:55+00:00"
 translator: codex
 stale: false
 ---
@@ -16,7 +16,7 @@ stale: false
 
 ## 想定されること
 
-新しい macOS バージョンがリリースされると、まず Security ベータテスターによって検証され、その後フリートに展開されます。Mac に届くと、標準のアップデート通知を受け取り、期限までにインストールを完了するため再起動する必要があります。自分に都合のよい時間に早めにインストールすることが、常によりスムーズな体験につながります。
+macOS の新しいバージョンは、リリース後にまず [CorpSec のベータテスター](/handbook/security/security-change-management-procedure/#corpsec---rollout-of-mass-deployments)が検証し、その後、社内の Mac に順次配信されます。自分の Mac に通常のアップデート通知が届いたら、期限までに再起動してインストールを完了してください。都合のよい時間に早めにインストールするとスムーズです。
 
 ソフトウェアアップデートには 30 〜 60 分かかることを見込んでください。再起動前に作業を保存し、アプリケーションウィンドウを閉じられるため、勤務日の終わりまたは週の終わりに行うのが最も簡単です。
 

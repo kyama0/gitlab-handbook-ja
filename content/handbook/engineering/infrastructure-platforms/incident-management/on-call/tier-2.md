@@ -1,11 +1,11 @@
 ---
 title: オンコールプロセスとポリシー - Tier 2
 upstream_path: /handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/
-upstream_sha: "be228760349beb5ac063e32579ee6507e09f8b6e"
-translated_at: "2026-11-24T21:09:35+00:00"
+upstream_sha: "2acb6a36f5913874b3efaee9e3cfab167323ea96"
+translated_at: "2026-12-05T09:32:34+00:00"
 translator: codex
 stale: false
-lastmod: "2026-11-24T10:06:49+13:00"
+lastmod: "2026-12-03T19:17:19-08:00"
 ---
 
 Tier 2 ローテーションは、サポートのためにチームメンバーをページするかを人間が判断するオンコールローテーションを指します。
@@ -14,7 +14,7 @@ Tier 2 ローテーションは、サポートのためにチームメンバー�
 
 Tier-2 SME On-Call プログラムは、専門的なサポートの第二層を確立することで、インシデント対応を強化します。Subject Matter Experts (SME) は、複雑なインシデントをより速く解決し、MTTR (Mean Time To Recover) を改善し、サービスの信頼性に対するオーナーシップと説明責任を高めるためのドメイン固有の知識を提供します。
 
-Tier 2 チームは、[Tier 1 への移行プロセス](./tier-2-path-to-tier-1.md)に従って Tier 1 へ進みます。
+Tier 2 は、チームがサービスの運用責任を引き受けるまでの中間段階です。GitLab の Act 2 R&D 原則では、機能開発チームが最初のコミットから本番環境での安定稼働まで、オンコールを含めて自分たちのサービスに責任を持ちます。そのため、原則としてサービスを所有するチームが [Tier 1 ローテーション](./tier-1.md#tier-1-for-service-teams-steoc)に入り、そのサービスに一次対応します。Tier 2 のチームは、[Tier 1 への移行手順](./tier-2-path-to-tier-1.md)に従って Tier 1 に進みます。担当チームがまだ呼び出しを引き継いでいないサービスについて専門家に連絡する場合や、呼び出されたチームの外部に専門知識を求める場合は、引き続き Tier 2 を利用します。
 
 ## Tier 2 にエスカレーションするタイミング {#when-to-escalate-to-tier-2}
 
@@ -324,7 +324,7 @@ Pilot プログラムは、24x5 カバレッジで通常の労働時間をカバ
 
 ## 特定の Subject Matter Experts のセットが Tier 2 ローテーションを形成する必要があるかを判断する方法 {#how-to-determine-if-we-need-a-specific-set-of-subject-matter-experts-to-form-a-tier-2-rotation}
 
-1. Component Owner Model を通じて到着する新しい機能またはサービスは、最低 6 か月間 24x5 Tier 2 SME を持つべきです。
+1. Component Owner Model を通じて導入する新しい機能やサービスは、開発したチームがオンコールを担当してください。原則として、本番稼働後は担当チームが [Tier 1 ローテーション](./tier-1.md#tier-1-for-service-teams-steoc)に入り、サービスのアラートに対応します。直接呼び出しを受ける準備がまだ整っていない場合でも、最低限 24x5 の Tier 2 SME ローテーションを用意し、[Tier 1 への移行手順](./tier-2-path-to-tier-1.md)に沿った計画を立ててください。
 2. 重大度に関係なく、多くのインシデントを生成する機能またはサービス。
 3. 頻繁なインシデントが評判の損失を引き起こす機能またはサービス。
 4. インシデントからの平均回復時間が一貫して高い機能またはサービス。

@@ -1,17 +1,19 @@
 ---
 title: "主要抽象化"
 upstream_path: /handbook/engineering/architecture/abstractions/
-upstream_sha: f656f02435661ffa63fe51e9b75469265e9ed794
-translated_at: "2026-11-05T21:10:02.024055+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:58:19+00:00"
 translator: claude
 stale: false
-lastmod: "2026-11-05T10:43:29+01:00"
+lastmod: "2026-12-04T12:04:03-08:00"
 ---
 
 
 ## 概要 {#overview}
 
 主要抽象化（Key Abstractions、別名 Key Primitives）は、GitLab のエンジニアリング組織全体で使用が承認された基盤技術、パターン、コンポーネントです。主要抽象化が一度承認されると、エンジニアはその機能を必要とする実装を行う際に、必ずこれを使用しなければなりません。
+
+主要抽象化と [GitLab プラットフォームの基本構成要素](#gitlab-platform-primitives)は、新しく開発を行う際の標準的な構成要素です。新機能は、個別に代替手段を作るのではなく、これらの構成要素を組み合わせ、[Theseus プラットフォーム](/handbook/engineering/architecture/design-documents/theseus_platform_vision/)上のモジュール型サービスとして構築します（[Rails モノリスの分割](/handbook/engineering/architecture/design-documents/modular_monolith/)も参照してください）。
 
 ## ガバナンス {#governance}
 
@@ -53,6 +55,23 @@ Architecture Board は以下をレビュー・承認します:
 
 すべての graduated 主要抽象化には、指定されたオーナーが必要です。
 
+## GitLab プラットフォームの基本構成要素 {#gitlab-platform-primitives}
+
+GitLab プラットフォームの基本構成要素は、プロダクトチームが自分たちで実装し直すことなく利用できる、プラットフォーム共通の機能です。GitLab のチーム、お客様、パートナーが同じ公開 API を通じて利用できるように作られています。新機能で以下のいずれかが必要な場合は、その構成要素が利用可能になり次第、それを使って構築できるよう計画してください。
+
+| 基本構成要素 | 担当 |
+|-----------|-------|
+| [**Eventing**](/handbook/engineering/architecture/design-documents/gitlab_events_platform/) | Events Platform |
+| **Catalog** | 未定 |
+| [**Environment Service**](/handbook/engineering/architecture/design-documents/environment_service/) | Runner Core |
+| **Policy Engine** | Policy Engine |
+| [**AutoFlow**](/handbook/engineering/architecture/design-documents/autoflow/) | Workflow Engine |
+| **Trigger** | 未定 |
+| [**Secrets Manager**](/handbook/engineering/architecture/design-documents/secret_manager/) | Secrets Manager (Application) |
+| [**WorkItem**](/handbook/engineering/architecture/design-documents/work_items/) | Plan: Work Items |
+
+Environment Service の実行に必要な計算リソースは GitLab Runner が提供します。Secrets Manager は現在すでにプロダクトとして提供されており、WorkItem は基本構成要素としてすでに存在しています。それぞれを担当するのは表に示したグループです。
+
 ## 承認済み主要抽象化 {#approved-key-abstractions}
 
 | 抽象化 | カテゴリ | 説明 | オーナー |
@@ -70,7 +89,7 @@ Architecture Board は以下をレビュー・承認します:
 | **Elasticsearch/OpenSearch** | データ＆ストレージ | 自然言語検索 | |
 | **GitLab Zoekt** | データ＆ストレージ | コード検索 | |
 | [**NATS**](candidate/nats/) | メッセージング＆処理 | 高スループットのイベントストリーミング向けメッセージバス | 非常に高いスループットと永続化メッセージに使用します。 |
-| [**Sidekiq**](candidate/sidekiq/) | メッセージング＆処理 | バックグラウンド処理 | バックグラウンドジョブのデフォルト選択肢。 |
+| [**Sidekiq**](candidate/sidekiq/) | メッセージング＆処理 | バックグラウンド処理 | Rails モノリス内のバックグラウンドジョブでの標準の選択肢。 |
 | **Active Context** | 検索＆AI | セマンティック検索（埋め込み） | |
 | [**Rust, Go, Ruby, Python**](candidate/backend_languages/) | 言語＆フレームワーク | LabKit サポート付きバックエンド言語 | 新しいコードでは Rust が第 1、Go が第 2 の選択肢です。Ruby と Python は新しい作業には推奨されません。 |
 | **VueJS, JavaScript, TypeScript** | 言語＆フレームワーク | フロントエンド技術 | |
@@ -108,3 +127,4 @@ Architecture Board は以下をレビュー・承認します:
 
 - [Architecture Workflow](/handbook/engineering/architecture/workflow/)
 - [Scalability Practice](/handbook/engineering/architecture/practice/scalability/)
+- [Theseus プラットフォームのビジョン](/handbook/engineering/architecture/design-documents/theseus_platform_vision/)

@@ -1,14 +1,18 @@
 ---
 title: オンコールプロセスとポリシー - Tier 1
 upstream_path: "/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-1/"
-upstream_sha: 68426776f854464b95a942162d83ddb29afbcf7d
-lastmod: "2026-08-18T13:13:35Z"
-translated_at: "2026-09-04T12:16:50+09:00"
+upstream_sha: "2acb6a36f5913874b3efaee9e3cfab167323ea96"
+lastmod: "2026-12-03T19:17:19-08:00"
+translated_at: "2026-12-05T09:32:34+00:00"
 translator: claude
 stale: false
 ---
 
 Tier 1 ローテーションとは、自動化されたシステムからのページに対応するオンコールローテーションを指します。
+
+GitLab の Act 2 R&D 原則では、機能開発チームが最初のコミットから本番環境での安定稼働まで、オンコールを含めて自分たちのサービスに責任を持ちます。原則として、サービスを所有するチームが [Service Team Engineer On Call（STEOC）](#tier-1-for-service-teams-steoc)として Tier 1 ローテーションを担当し、そのサービスのアラートに対応します。Site Reliability Engineering（SRE）は、インフラストラクチャ、自動化、信頼性エンジニアリングに加え、プロダクトチームが自らサービスを確実に運用できるよう支援するための実践に注力します。SRE EOC は共有インフラストラクチャとプラットフォームサービスの一次対応者です。呼び出しに応答がない場合や担当者がいない時間帯には代わりに対応し、サービスチームのエスカレーション先にもなります。
+
+チームは[Tier 2 から Tier 1 への移行手順](./tier-2-path-to-tier-1.md)に従い、サービスごとに Tier 1 に移行します。担当チームがサービスの呼び出しを引き継ぐまでは、引き続き SRE EOC がそのサービスのアラートに一次対応します。
 
 ## アクティブな Tier 1 ローテーション
 
@@ -16,10 +20,12 @@ Tier 1 ローテーションとは、自動化されたシステムからのペ�
 
 - ローテーションリーダー: Sarah Walker
 - カバレッジ: 24x7
-- スケジュール: [schedule](https://app.incident.io/gitlab/on-call/schedules/01K5YWAGZ7YCQGAG7ATQ9XQWHW)
+- スケジュール: [スケジュール](https://app.incident.io/gitlab/on-call/schedules/01K5YWAGZ7YCQGAG7ATQ9XQWHW)
 - Slack: [#eoc-general](https://gitlab.enterprise.slack.com/archives/C07G9CP5XRR)
 
 #### 責任範囲
+
+SRE EOC は、共有インフラストラクチャやプラットフォームサービスのアラート、担当チームがまだ Tier 1 ローテーションに入っていないサービスのアラートで呼び出されます。サービスチームが呼び出しに応答しなかった場合や、担当者がいない時間帯にも、代わりに呼び出されます。
 
 インシデント管理の責任に加えて、EOC は別のチームが所有していない本番環境のサポートに必要な時間的制約のある割り込み作業も担当します。これには以下が含まれます:
 
@@ -39,23 +45,23 @@ Tier 1 ローテーションとは、自動化されたシステムからのペ�
 
 - ローテーションリーダー: Florbela Viegas
 - カバレッジ: 24x7
-- スケジュール: [schedule](https://gitlab.pagerduty.com/schedules#PE57MNA)
+- スケジュール: [スケジュール](https://gitlab.pagerduty.com/schedules#PE57MNA)
 
 ### GitLab Dedicated PubSec
 
 - ローテーションリーダー: Florbela Viegas
 - カバレッジ: 24x7
-- スケジュール: [schedule](https://gitlab.pagerduty.com/schedules#PRP4EC1)
+- スケジュール: [スケジュール](https://gitlab.pagerduty.com/schedules#PRP4EC1)
 
 ### インシデントマネージャー（IMOC）
 
 - ローテーションリーダー: Devin Sylva
 - カバレッジ: 24x7
-- スケジュール: [schedule](https://app.incident.io/gitlab/on-call/schedules/01K77XZFD7X7E3W8T6GDVMKAFF)
+- スケジュール: [スケジュール](https://app.incident.io/gitlab/on-call/schedules/01K77XZFD7X7E3W8T6GDVMKAFF)
 
 ## サービスチーム向け Tier 1（STEOC） {#tier-1-for-service-teams-steoc}
 
-サービスチームは、所有するサービスのアラートに対して呼び出されます。これにより MTTR を短縮し、コードのオーナーシップを確保します。
+サービスチームは、所有するサービスのアラートに対して呼び出されます。これにより MTTR を短縮し、コードのオーナーシップを確保します。これが機能開発チームの標準的なオンコール体制です。サービスを所有するすべてのチームには、そのサービスの一次対応を担うか、一次対応への移行を進めることが期待されます。[Tier 2](./tier-2.md) ローテーションを担当するチームは、[Tier 2 から Tier 1 への移行手順](./tier-2-path-to-tier-1.md)に従って Tier 1 に移行し、呼び出しを引き継いだ時点で以下の一覧に加わります。
 
 チームは、呼び出し対象として明示的に設定され、そのチームが所有する `Service` ラベルを持つアラートについて呼び出されます。応答されなかった呼び出しの最初のフォールバックとして、EOC がエスカレーションチェーンに含まれます。
 
@@ -76,7 +82,7 @@ Tier 1 ローテーションを担当するサービスチームは、次の責�
 
 - ローテーションリーダー: Kam Kyrala
 - カバレッジ: 24x5
-- スケジュール: [Runners Platform on-call schedule](https://app.incident.io/gitlab/on-call/schedules/01K7HNBCW9EN2MMS4SHAJ5B2WF)
+- スケジュール: [Runners Platform のオンコールスケジュール](https://app.incident.io/gitlab/on-call/schedules/01K7HNBCW9EN2MMS4SHAJ5B2WF)
 
 #### 詳細情報
 

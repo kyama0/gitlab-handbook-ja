@@ -2,11 +2,11 @@
 title: Growth ステージ
 description: "Growth ステージは、プロダクトの変更と実験を通じて、GitLab の購入を妨げる要因を取り除く 1 つのチームです。"
 upstream_path: /handbook/engineering/development/growth/
-upstream_sha: 47aaa9097bf954de99cc92d1eb6eaa15e3d199ea
-translated_at: "2026-12-01T06:03:57+09:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:56:04+00:00"
 translator: claude
 stale: false
-lastmod: "2026-11-30T08:44:19-05:00"
+lastmod: "2026-12-04T16:23:17-05:00"
 ---
 
 ## ミッション {#mission}
@@ -38,6 +38,10 @@ Growth の原則、指標、オーナーシップ、現在の優先事項につ�
 バリューに沿って、イテレーションとコラボレーションに焦点を当て、開発部門のカウンターパートが管理するプロダクトの領域と協力して取り組んでいます。
 
 プロダクトチームが優先する Issue に取り組み、GitLab.com での[実験](/handbook/engineering/development/growth/experimentation/)も実施しています。Growth は 1 つのロードマップを持つ 1 つのチームであり、エンジニアはロードマップで最も優先順位の高い業務に割り当てられます。Growth のエンジニアは Fullstack Engineers です。Growth はフロントエンドとバックエンドの両方のスキルセットを必要としますが、小規模なチームとしてチームメンバーの効率を最適化するため、Fullstack のロールを採用しています。
+
+FY28 から、すべてのエンジニアはコードを手で編集する代わりに、エージェントを使ってコードを作成、テスト、改善します。時間のかかるタスクも最初から最後までエージェントに任せます。Software Factory の導入が進むのに合わせて、これをエージェントと開発を進める標準の方法とします。Engineering Manager（EM）もエージェントを使ってプロダクトのコードを改善します。
+
+全員がプロダクトの作り手です。Product Manager（PM）は、チームで共有し長期にわたって更新していく仕様をもとに、動作するプロトタイプとプロダクト要件定義書（PRD）を提供します。EM はエンジニアリングのデリバリーに関するプログラム管理に責任を持ちます。Designer はプロトタイプを発展させ、他のツールで UI の成果物を作る代わりに、本番コードのビジュアルコンポーネントに責任を持ちます。
 
 ## Growth リーダーシップとチーム {#growth-leadership--teams}
 

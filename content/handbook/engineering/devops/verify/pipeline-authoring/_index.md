@@ -2,11 +2,11 @@
 title: "Verify:Pipeline Authoring グループ"
 description: "Pipeline Authoring グループの GitLab チームページ"
 upstream_path: "/handbook/engineering/devops/verify/pipeline-authoring/"
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-translated_at: "2026-11-01T08:35:16+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:54:50+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-04T13:13:18-08:00"
 ---
 
 ## 有用なリンク {#useful-links}
@@ -59,6 +59,10 @@ lastmod: "2026-10-30T14:17:26-04:00"
 - 追加機能は[こちら](/handbook/product/categories/features/#pipeline-authoring)
 
 ## テクニカルロードマップ {#technical-roadmap}
+
+{{% alert title="注記" color="primary" %}}
+このロードマップは FY25 と FY26 が対象で、参考資料として残しています。
+{{% /alert %}}
 
 `FY25 の残り`
 
@@ -158,7 +162,7 @@ GitLab でのパイプライン作成は、CI/CD システムとそのさまざ�
 
 | ミーティングタイトル | 頻度 | DRI | 内容 |
 |---------------|------|------|------|
-| チーム週次シンク * | 毎週 | 全員 | チームに関するすべてについて議論し、ミーティングは毎週タイムゾーンを変えて開催 |
+| チーム週次シンク * | 毎週 | 全員 | チームに関するあらゆることを話し合う |
 | デザインディスカッション | 隔週 | UX | Engineering からのコラボレーションまたはフィードバックが必要な現在のデザイン作業をレビュー |
 | テクニカルディスカッション | 隔週 | エンジニア | 現在の作業とチームメンバーが互いに質問したいことを議論 |
 
@@ -180,7 +184,7 @@ UX、Product Manager、Engineering Manager は週次ミーティングで、ク�
 
 Issue は、マイルストーンに割り当てる前に洗練され、重み付けされます。将来のマイルストーンの作業計画に `candidate::` スコープラベルを使用します。このラベルにより、`workflow::design` と `workflow::ready for development` ラベルが適用されている Issue を計画しているものとしてフィルタリングでき、Product、Engineering、UX が非同期で Issue を洗練させることができます。重み付けはまた、将来のマイルストーンで Issue がスケジュールされる方法に関してキャパシティ計画に役立ちます。
 
-マイルストーン計画プロセスの一部として[計画 Issue](https://gitlab.com/gitlab-org/ci-cd/pipeline-authoring/-/blob/master/.gitlab/issue_templates/Planning_issue_PA.md)を作成し、[ワークフローボード](https://gitlab.com/gitlab-org/gitlab/-/boards/5726606?label_name[]=group%3A%3Apipeline%20authoring&milestone_title=Started)が現在と今後の作業の情報の単一ソース（[SSOT](https://docs.gitlab.com/ee/development/documentation/styleguide/#documentation-is-the-single-source-of-truth-ssot)）です。Product が Engineering、UX、Technical Writers の意見を受けて作業の優先順位付けの DRI です。計画 Issue は質問とチームキャパシティについて議論するために使用されます。各マイルストーンの開始前に、計画 Issue で特定された Issue がそのマイルストーンに割り当てられ、エンジニアは[ワークフローボード](https://gitlab.com/gitlab-org/gitlab/-/boards/5726606?label_name[]=group%3A%3Apipeline%20authoring&milestone_title=Started)の `workflow::ready for development` 列の最上位から優先順位付けされた Issue を自分に割り当てることができます。
+マイルストーン計画プロセスの一部として[計画 Issue](https://gitlab.com/gitlab-org/ci-cd/pipeline-authoring/-/blob/master/.gitlab/issue_templates/Planning_issue_PA.md)を作成し、[ワークフローボード](https://gitlab.com/gitlab-org/gitlab/-/boards/5726606?label_name[]=group%3A%3Apipeline%20authoring&milestone_title=Started)が現在と今後の作業の情報の単一ソース（[SSOT](https://docs.gitlab.com/ee/development/documentation/styleguide/#documentation-is-the-single-source-of-truth-ssot)）です。Product は作業の優先順位付けの DRI として、Engineering、UX、Technical Writer の意見を取り入れます。Engineering Manager は、マイルストーン計画を含め、チームのデリバリー管理に責任を持ちます。計画 Issue は質問とチームキャパシティについて議論するために使用されます。各マイルストーンの開始前に、計画 Issue で特定された Issue がそのマイルストーンに割り当てられ、エンジニアは[ワークフローボード](https://gitlab.com/gitlab-org/gitlab/-/boards/5726606?label_name[]=group%3A%3Apipeline%20authoring&milestone_title=Started)の `workflow::ready for development` 列の先頭から優先順位に沿って Issue を自分に割り当てられます。エンジニアはエージェントとともに開発を進めます。コードの作成、テスト、改善にエージェントを使い、時間のかかるタスクも、可能な場合は最初から最後まで任せます。
 
 #### 洗練が必要な Issue を見つける {#finding-issues-that-need-refinement}
 
@@ -245,7 +249,7 @@ CI 構文は進化し続けています。すべてのキーワードを無期�
 GitLab は CI/CD 設定にバージョンシステムを持っていません。そのため、廃止の意図をユーザーに十分に伝え、プロジェクトへの影響を軽減するために必要な予防措置を講じることが重要です。キーワードの廃止はリスクがあります。なぜなら、それを使用しているすべてのパイプラインが壊れ、場合によってはユーザーがパイプラインで使用しているキーワードに気づいていないことがあるためです。以下に説明する廃止プロセスは、CI/CD キーワードの削除に関わるリスクを軽減するための追加手順を持つ[機能の廃止と削除](https://docs.gitlab.com/ee/development/deprecation_guidelines/)プロセスに似ています。
 
 1. 廃止通知 - 構文の削除は破壊的変更をもたらします。廃止プロセスで概説しているように、コミュニティと顧客に通知する必要があります。これは毎月のリリースポストに廃止通知を含めることを意味します。
-1. キーワード使用状況の追跡 - キーワード使用状況の追跡はできるだけ早く開始すべきです。これはユーザーへの影響、タイミング、必要な労力を推定するのに役立つ必須ステップです。ユーザーが多くキーワードを使用するほど、それを削除するのにより多くの時間がかかります（'type' キーワードの[削除](https://gitlab.com/gitlab-org/gitlab-foss/-/merge_requests/9766)から[廃止](https://gitlab.com/gitlab-org/gitlab/-/issues/346823)まで 4 年以上かかりました）。
+1. キーワード使用状況の追跡 - キーワード使用状況の追跡はできるだけ早く開始すべきです。これはユーザーへの影響、タイミング、必要な労力を推定するのに役立つ必須ステップです。そのキーワードを使うユーザーが多いほど、削除に時間がかかります（'type' キーワードの[削除](https://gitlab.com/gitlab-org/gitlab-foss/-/merge_requests/9766)から[廃止](https://gitlab.com/gitlab-org/gitlab/-/issues/346823)までにかかった期間は 4 年を超えました）。
 1. アプリ内警告 - パイプラインで廃止予定のキーワードを使用しているユーザーに、削除の計画をアプリ内通知で提供します。顧客は廃止予定のキーワードを使用するパイプラインの各実行時に通知を受け取ります。警告は次の場所に表示されます:
    - パイプラインページとログで実行時に。
    - パイプラインの作成中にパイプラインエディタで。
@@ -259,7 +263,7 @@ GitLab は CI/CD 設定にバージョンシステムを持っていません。
 
 解決する問題が十分に理解され、実装前にソリューションが十分に定義・検証されていることを確保するために、[プロダクト開発フロー](/handbook/product-development/how-we-work/product-development-flow/)に従います。
 
-UX カウンターパートは SSOT デザインの DRI であり、MR でのエンハンスメントディスカッションを作成・リンクされた Issue での後続の取り組みに移す権利があります。
+Product Designer は、チームのプロダクト戦略全体について Product Manager と緊密に連携します。デザインの方向性を主導し、チームとともにプロトタイプを作成し、デザインパートナーへのインタビューにも協力します。Designer は、MR で出た改善の議論をフォローアップの Issue に移すことができます。役割の詳細は、[Product Manager](/handbook/product/product-management/product-manager-role/) と [Product Design](/handbook/upstream-studios/product-design/) のページを参照してください。
 
 ワークフローラベルを使用して Issue の状態を効率的に伝えます。これらのラベルを使用することで、チーム間の協力が可能になり、Issue の現在の状態が伝わります。洗練されているがスケジュールされていない（バックログにある）Issue には `workflow::scheduling` ラベルを適用する必要があります。
 

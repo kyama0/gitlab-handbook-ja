@@ -2,11 +2,11 @@
 title: US Public Sector Services チーム
 description: GitLab Dedicated for Government を構築・運用する Dedicated Public Sector Compliance と Dedicated Public Sector Features の両チーム
 upstream_path: /handbook/engineering/infrastructure-platforms/gitlab-dedicated/us-public-sector-services/
-upstream_sha: "ab93800e4c241789ac67785899fa20ffa1eb0854"
-translated_at: "2026-11-05T15:07:19.941804+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:38:22+00:00"
 translator: claude
 stale: false
-lastmod: "2026-11-03T17:29:55-07:00"
+lastmod: "2026-12-03T13:01:01-07:00"
 ---
 ## 概要 {#summary}
 
@@ -209,7 +209,9 @@ US Public Sector Services（US PubSec）は、[Dedicated Group](/handbook/engine
 
 ### ミーティング {#meetings}
 
-私たちは、Issue トラッカーで非同期に作業することを優先します。チームには次の定例コールもあります：
+私たちはチーム内では同期的に、他のチームとは非同期で仕事を進めます。Engineering Manager、エンジニア、協働する Product Manager は、各自のタイムゾーンで勤務時間が 3 時間重なります。この時間をペア作業、設計の議論、お互いの作業を妨げる問題の迅速な解消に使います。他のチームとは、私たちの [Issue トラッカー](#issue-trackers)で非同期にやり取りします。
+
+次の定例ミーティングを行います。
 
 - `Team call`：チームメンバーが日々必要とする情報を共有し、同期的な会話が必要なプロジェクト項目を議論します
 - 各エンジニアと Engineering Manager の 1-1
@@ -223,8 +225,17 @@ US Public Sector Services（US PubSec）は、[Dedicated Group](/handbook/engine
 [GitLab グループ](https://docs.gitlab.com/ee/user/group/#groups)を使用して、US PubSec プロジェクトに取り組むチームメンバーを整理します：
 
 1. `@gitlab-dedicated/uspubsec` は US PubSec のすべての常任チームメンバーを含み、オンボーディング時に追加されます。チーム全体に関係する情報の場合にのみ、このグループにメンションしてください。
-1. `@gitlab-dedicated/uspubsec/reviewers` は、常任チームメンバー、外部請負業者、他チームから一時的に参加しているチームメンバー、その他のマージ権限を持たない人のためのグループです。たとえば `/assign_reviewer @gitlab-dedicated/uspubsec/reviewers` を使用して、このグループに初期レビューを依頼してください。
-1. `@gitlab-dedicated/uspubsec/maintainers` は、常任チームメンバーのみのためのグループです。[CODEOWNERS 承認ルール](https://docs.gitlab.com/ee/user/project/codeowners/#code-owners)を通じてマージ権限を持ちます。チームメンバーは、[Dedicated Maintainer Training](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#maintainer-training)を完了した後、`reviewers` から `maintainers` へ移行します。
+1. `@gitlab-dedicated/uspubsec/reviewers` には、外部の契約スタッフや他チームから一時的に参加しているメンバーを含め、US PubSec の変更をレビューする全員が属します。たとえば `/assign_reviewer @gitlab-dedicated/uspubsec/reviewers` を使って、このグループにレビューを依頼してください。
+1. `@gitlab-dedicated/uspubsec/maintainers` は、コンプライアンス要件で変更を承認できる人が限定されているプロジェクトにおいて、[CODEOWNERS の承認ルール](https://docs.gitlab.com/ee/user/project/codeowners/#code-owners)を通じてマージ権限を持ちます。[コードレビュー](#code-review)を参照してください。
+
+### コードレビュー {#code-review}
+
+私たちは、コードの実行場所に応じて R&D のリスクベースのコードレビューモデルを適用します。
+
+- **GitLab Dedicated for Government の認可境界内で実行されないコード**（例：Dedicated の共有ツール、ドキュメント、内部の自動化）には、Act 2 の標準リスク区分を適用します。低リスクの変更は Duo の指摘に対応してチェックを通過した後に自動マージされます。中リスクの変更には 1 人のレビュアーが、高リスクの変更には独立した 2 人目のレビュアーが必要です。CODEOWNERS の条件を満たすエンジニアは誰でもレビューできます。
+- **認可境界内にデプロイする変更：** コンプライアンスに基づく変更管理プロセスに従ってレビューします。このプロセスでは変更の重要度を Act 2 のリスク区分に対応付け、作成者以外の人によるレビューを必須としています。これらの変更には自動マージを使用しません。詳細は社内ハンドブックの[変更管理](https://internal.gitlab.com/handbook/engineering/infrastructure/platforms/gitlab-dedicated/us-public-sector-services/procedures/change-management/)手順に記載されています。
+
+どちらにも R&D のレビュー時間の目標を適用し、認可境界内の変更も含めて 24 時間以内のレビュー完了を目指します。
 
 ### プロジェクト管理 {#project-management}
 

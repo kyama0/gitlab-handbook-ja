@@ -2,11 +2,11 @@
 title: 大規模イニシアチブのエンジニアリング DRI
 description: "Growth チーム内の複雑なワークストリームとエピックの管理"
 upstream_path: "/handbook/engineering/development/growth/engineering_dri/"
-upstream_sha: "3480299851f7e2243d4f08b75dac452f89929636"
-translated_at: "2026-04-28T05:15:25Z"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:56:04+00:00"
 translator: claude
 stale: false
-lastmod: "2025-11-25T21:39:25+00:00"
+lastmod: "2026-12-03T17:07:17-05:00"
 ---
 
 ## 大規模イニシアチブのエンジニアリング DRI
@@ -23,6 +23,8 @@ lastmod: "2025-11-25T21:39:25+00:00"
 これらの大規模イニシアチブに専任の <abbr title="Directly Responsible Individual">DRI</abbr> を置くことで、複雑なエンジニアリング取り組みの開発ライフサイクル全体を通じて、焦点を絞ったリーダーシップ、明確な説明責任、効果的な調整を確保します。
 
 ### ロールの責任
+
+<abbr title="Directly Responsible Individual">DRI</abbr> は組織の枠を越え、課題への取り組みから顧客による導入、本番環境での安定稼働まで、顧客が得る成果に責任を持ちます。依存関係の管理と、必要に応じたエスカレーションも担当します。
 
 *進捗のコミュニケーションとヘルスステータスの管理*
 

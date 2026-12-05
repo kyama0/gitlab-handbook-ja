@@ -2,9 +2,9 @@
 title: "キャンペーンとプログラム"
 description: "キャンペーンは、マーケティング施策の取り組みを追跡するために使用します"
 upstream_path: /handbook/marketing/marketing-operations/campaigns-and-programs/
-upstream_sha: "be228760349beb5ac063e32579ee6507e09f8b6e"
-lastmod: "2026-11-23T15:39:11-07:00"
-translated_at: "2026-11-24T21:06:28+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-04T09:49:57Z"
+translated_at: "2026-12-05T10:07:00+00:00"
 translator: codex
 stale: false
 ---
@@ -227,6 +227,14 @@ Brilliant はプログラムステータスの更新を通じてパッケージ�
 #### 有料ソーシャル広告 {#paid-social}
 
 **Bizible:** このプログラムは、ソーシャル関連の Campaign（例: LinkedIn キャンペーン）によって取り込まれたリードとプログラムを格納するために指定されており、_オフライン_ チャネルとして追跡されます。オフラインチャネルのタッチポイントは、AMM（旧 Bizible）の Campaign 同期ルールによって作成されます。これは[このスプレッドシート](https://docs.google.com/spreadsheets/d/1xR2Q7YKskfNaxclnfGOkK8Vi739zdKypQ6GgF9MLG58/edit#gid=92970564)で確認できます。
+
+**X Lead Gen Form の例外**：通常、Paid Social プログラムはタッチポイントを作成しませんが、X Lead Gen Form プログラムは例外です。このプログラムでは、Campaign Sync の代わりに `Marketo Program Membership` を基にした Adobe Marketo Measure のルールでタッチポイントを生成します。Marketo Program Membership レコードが次のルールを満たすプログラムに関連付けられると、タッチポイントが作成されます。
+
+- プログラムの絞り込み条件は、Program.name に `Social_X_` が含まれることです。
+- タッチポイントの日付には `ProgramMembership.membershipDate` の値が入ります。
+- タッチポイントは Paid Social チャネルの X サブチャネルに割り当てられます。
+
+プログラム名の例は `2026_Social_X_AMER_APAC` です。
 
 | メンバーステータス | 定義 | 成功 |
 | ------------- | ---------- | ------- |

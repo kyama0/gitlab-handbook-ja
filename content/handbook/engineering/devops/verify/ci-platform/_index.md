@@ -2,11 +2,11 @@
 title: "Verify:CI Platform グループ"
 description: "GitLab Verify:CI Platform グループのハンドブックページ"
 upstream_path: "/handbook/engineering/devops/verify/ci-platform/"
-upstream_sha: "1065c86ab1ba75adefbb07560d726608885e6d4e"
-translated_at: "2026-04-28T14:02:31Z"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:54:50+00:00"
 translator: claude
 stale: false
-lastmod: "2026-01-14T21:41:15+00:00"
+lastmod: "2026-12-04T21:16:04-08:00"
 ---
 
 ## ビジョン
@@ -25,11 +25,9 @@ lastmod: "2026-01-14T21:41:15+00:00"
 
 ## チームメンバー
 
-以下の人々が Verify:CI Platform グループの正規メンバーです:
+次のチームメンバーが Verify:CI Platform グループに常時所属しています。
 
-
-<p class="my-3 text-sm text-gray-600 italic">チームメンバー情報は <a href="https://handbook.gitlab.com/handbook/engineering/devops/verify/ci-platform/#team-members" rel="external noopener">原文 (英語)</a> を参照してください。</p>
-
+{{< team-by-manager-role role="Engineering Manager(.*)Verify:CI Platform" >}}
 
 ## 有用なリンク
 
@@ -49,7 +47,7 @@ CI Platform には CI スケーリング専任のプロダクトカウンター�
 
 - マイルストーン中盤にゴール設定で開始
 - 計画 Issue での非同期ディスカッションを含む
-- マイルストーン開始前に[ウェイト](#issue-ウェイト付けガイドライン)の割り当てを含むすべての Issue を確定
+- マイルストーン開始前に[ウェイト](#issue-weighting-guidelines)の割り当てを含むすべての Issue を確定
 
 エンジニアリングマネージャーの責務:
 
@@ -69,6 +67,8 @@ CI Platform には CI スケーリング専任のプロダクトカウンター�
 
 インストルメンテーションは、すべての機能に対して影響と効果を測定するための重要な要件です。これにより採用を検証し、データ駆動の意思決定ができます。
 
+エンジニアはエージェントとともに開発を進め、コードの作成、テスト、改善にエージェントを使います。時間のかかるタスクを任せるかどうかは、エンジニアが状況に応じて判断します。
+
 ### Issue 管理
 
 #### ワークフロー
@@ -76,15 +76,15 @@ CI Platform には CI スケーリング専任のプロダクトカウンター�
 Issue ステータスフィールドを使用して Issue の現在の状態を記録します。
 
 - **New/Start（新規/開始）**: 作成されたばかりの Issue
-- **Problem Validation（問題の検証）**: 取り組みたいが明確な提案や実装詳細がない機能やバグ（[要洗練](#問題の検証--洗練)）
+- **Problem Validation（問題の検証）**: 取り組みたいが明確な提案や実装詳細がない機能やバグ（[要洗練](#problem-validation--refinement)）
 - **Blocked（ブロック）**: 他の Issue の完了を必要とする Issue
-- **Ready for development（開発準備完了）**: 明確な提案があり、[ウェイト](#issue-ウェイト付けガイドライン)が設定されている Issue
+- **Ready for development（開発準備完了）**: 明確な提案があり、[ウェイト](#issue-weighting-guidelines)が設定されている Issue
 - **In dev（開発中）**: 作業が開始され、現在進行中
 - **In review（レビュー中）**: 関連するすべての MR がレビュープロセス中
 - **Verification（検証）**: すべての MR がマージされ、プレ/ステージング/本番で検証待ち
 - **Complete（完了）**: すべてが検証され、Issue をクローズできる
 
-#### Issue ウェイト付けガイドライン
+#### Issue ウェイト付けガイドライン {#issue-weighting-guidelines}
 
 | ウェイト | 説明 | 信頼度 |
 | ------ | ----------- | -----------------|
@@ -111,7 +111,7 @@ Issue ステータスフィールドを使用して Issue の現在の状態を�
 **ヘルプを求める:**
 ドメイン知識が不足している場合は、関連する専門知識を持つチームメンバーに質問してください。複雑さの高い Issue については、常に第二の意見を求めてください。
 
-#### 問題の検証 / 洗練
+#### 問題の検証 / 洗練 {#problem-validation--refinement}
 
 Issue が `Problem Validation` 状態で現在のマイルストーンの一部である場合、目標は次のマイルストーンで開発準備完了にすることです。例えば、Issue #123 の状態がマイルストーン 18.4 で `Problem Validation` の場合、マイルストーンの終わりまでに洗練が完了しているべきです。18.5 では `Ready for development` であるべきです。
 
@@ -120,12 +120,12 @@ Issue が `Problem Validation` 状態で現在のマイルストーンの一部�
 1. 説明が正確かどうかをレビューし、提案/解決策が開発準備できているかを確認します
    1. Issue が準備できていない場合は、マイルストーン中に要件を明確にする時間をスケジュールします
    1. 必要に応じて、Issue を小さなサブ Issue に分解するか、問題をさらに調査するためのスパイク Issue を作成します
-1. 適切な[ウェイト](#issue-ウェイト付けガイドライン)を割り当てます
+1. 適切な[ウェイト](#issue-weighting-guidelines)を割り当てます
 1. ステータスを `Ready for development` に設定します
 
 #### 非同期ステータスの更新
 
-**なぜ行うか:** グローバルに分散したチームでは、非同期更新が私たちの強みです - 異なるタイムゾーンのチームメイトがあなたの作業に繋がり続け、引き継ぎの準備をし、必要な時に助けられるようにします。
+**目的**は、チームメンバーが互いの作業状況を把握し、引き継ぎに備え、必要に応じてすぐに手伝えるようにすることです。
 
 **いつ:** 毎週金曜日正午 GMT まで（または重要な変更が発生した場合はより頻繁に）担当 Issue を更新してください。これにより全員が可視性を持ち、必要に応じて翌週の計画を調整するのに十分な時間を確保します。
 
@@ -204,7 +204,7 @@ Slack と統合した [Geekbot](https://geekbot.com/) を使用して、チー�
 
 #### 非同期アジェンダ付き週次チームシンク
 
-利用可能なチームメンバーのために週次同期ミーティングを開催しています。分散した性質を考慮して、[Google Doc アジェンダ（内部）](https://docs.google.com/document/d/1JsS4kVu8X8LtFva35StlNfabWfgZTd0tl3I8-w7hJwE/edit#heading=h.kvc0p7nyngz5)を通じた非同期コラボレーションを強く奨励しています。Slackbot は毎週アジェンダの確認とコントリビューションのリマインダーを送信します。
+チームの同期ミーティングは隔週で開催し、[Google ドキュメントのアジェンダ（社内向け）](https://docs.google.com/document/d/1JsS4kVu8X8LtFva35StlNfabWfgZTd0tl3I8-w7hJwE/edit#heading=h.kvc0p7nyngz5)を共同で使います。Slackbot は毎週、アジェンダの確認と追記を促すリマインダーを送ります。
 
 #### 月次レトロスペクティブ
 
@@ -228,7 +228,7 @@ Slack と統合した [Geekbot](https://geekbot.com/) を使用して、チー�
 
 #### カテゴリラベル
 
-CI Scaling グループは以下のフィーチャーカテゴリをサポートしています:
+CI Scaling グループは以下の機能カテゴリをサポートしています。
 
 | ラベル                 | |  | | |
 | ----------------------| -------| ----|------------| ---|

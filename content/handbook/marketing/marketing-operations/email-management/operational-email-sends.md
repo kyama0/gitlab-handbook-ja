@@ -1,38 +1,38 @@
 ---
 title: "運用メール送信"
-description: "Marketing Operations チームは Lifecyle Marketing チームと密接に連携しており、ときには non-demand generation メールの配信を担当することがあります。"
+description: "Marketing Operations チームは Lifecyle Marketing チームと密接に連携しており、ときには デマンドジェネレーションを目的としないメールの配信を担当することがあります。"
 upstream_path: /handbook/marketing/marketing-operations/email-management/operational-email-sends/
-upstream_sha: eb9c7122b4259a2111ed65628e5384768922a597
-translated_at: "2026-04-30T00:00:00Z"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T10:04:08+00:00"
 translator: claude
 stale: false
-lastmod: "2025-04-04T15:37:12-07:00"
+lastmod: "2026-12-04T09:49:57Z"
 ---
 
 ## 概要
 
 ページは作成中
-Marketing Operations チームは Lifecyle Marketing チームと密接に連携しており、ときには non-demand generation メールの配信を担当することがあります。これらのメールは多くの異なる目的を持ち、必ずしも `operational` とは限りません (定義)。
+Marketing Operations チームは Lifecyle Marketing チームと密接に連携しており、ときには デマンドジェネレーションを目的としないメールの配信を担当することがあります。これらのメールは多くの異なる目的を持ち、必ずしも `operational` とは限りません (定義)。
 
 ### Issue テンプレート
 
 - セキュリティリリース通知
-- [一般的な non-demand generation テンプレート](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new?issuable_template=request-operational-email) (製品アップデート、サブプロセッサーアップデート、顧客通知)
-- 緊急またはインシデントは [別のプロセスとテンプレート](/handbook/marketing/emergency-response/#marketing-emergency-response) に従ってください
+- [デマンドジェネレーションを目的としないメールの汎用テンプレート](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new?issuable_template=request-operational-email) (製品アップデート、サブプロセッサーアップデート、顧客通知)
+- 緊急時やインシデント発生時は、[専用の手順とテンプレート](/handbook/marketing/emergency-response/#customer-or-user-communications-and-emergency-email-sends)を使ってください。
 
 これらの Issue テンプレートは `marketing` メールとは異なり、独自のチェックリストが適用されます。SLA は最終素材から送信まで 5 営業日ですが、最終納品物がない場合でも、送信が必要だとわかった時点でできるだけ早く Issue を提出してください。複雑性により SLA が延びる可能性があります。顧客向けメールを送信するときに考慮すべき [役立つヒント](/handbook/marketing/marketing-operations/email-management/operational-email-sends/#customer-or-user-comms-email-including-breaking-changes) があります。マーケティングメールが必要な場合は、[lifecycle チーム](/handbook/marketing/lifecycle-marketing/#issue-templates) と連携してください。
 
-Marketing Ops はリストの抽出を担当しません。Marketing Strategy and Analytics チームまたは適切なデータエンジニアに [リストリクエスト Issue](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new?issuable_template=request-target-list) を作成する必要があります。
+インシデントや製品に関するメールの配信リストは、Marketing Ops では抽出しません。Enterprise Data チームに[リストの抽出を依頼する Issue](https://gitlab.com/gitlab-data/enterprise-analytics/-/issues/new)を作成してください。
 
 ## 一般的なメールタイプ
 
 ### セキュリティインシデント
 
-これらのメールは非常に重要かつ緊急で、配信のための異なる順序のオペレーションに従うため、[このページ](/handbook/marketing/emergency-response/#marketing-emergency-response) の情報に従ってください。
+セキュリティインシデントのメールは重要度と緊急性が高く、通常とは異なる順序で配信を進めます。[顧客やユーザーへの連絡と緊急メールの配信手順](/handbook/marketing/emergency-response/#customer-or-user-communications-and-emergency-email-sends)に従ってください。
 
-### セキュリティパッチメール
+### セキュリティパッチメール {#security-patch-emails}
 
-これらのメールは、パッチリリースにセキュリティ関連の更新があるとき、または重要なパッチが適用されたときに送信されます。パッチリリースは通常、月に 2 回行われます。
+パッチリリースにセキュリティ関連の更新が含まれる場合、または重大な問題に対するパッチが適用された場合に、このメールを配信します。パッチリリースは通常、月に 2 回です。配信リストはすでに Marketo にあります。
 
 EMEA の業務時間中にリリースがある場合は、対応を準備できるよう事前にお知らせください。計画外で緊急の場合は、[こちらに定義された対応マトリックス](/handbook/marketing/emergency-response/#coverage-matrix) に従ってください。
 
@@ -73,9 +73,9 @@ Marketing Ops の責務:
 |{{my.utm-content}}|utm_content=June+05+2023||
 |{{my.utm-medium-source-campaign}}|utm_medium=email&utm_source=marketo&utm_campaign=security+release+email|編集不要 - 事前入力済み|
 
-### サブプロセッサーアップデート
+### サブプロセッサーアップデート {#sub-processor-updates}
 
-サブプロセッサーには、人々が登録できる独自のリストがあり、Legal がメールプロセスを開始します。フォームと処理キャンペーンは、メール送信とは別の Marketo エリアにあります。
+サブプロセッサーに関する更新通知には専用の購読リストがあり、Legal がメール配信の手続きを開始します。フォームと処理キャンペーンは、Marketo 内でメール配信とは別の場所にあります。配信リストも Marketo にあります。
 
 #### Marketing Operations のデプロイ手順
 
@@ -85,7 +85,9 @@ Marketing Ops の責務:
 4. Legal リクエスト者にサンプルを送付
 5. 確認を得たら配信デプロイ。
 
-### 破壊的変更を含む顧客またはユーザー通信メール
+### 顧客やユーザーへの通知メール（破壊的変更を含む） {#customer-or-user-comms-email-including-breaking-changes}
+
+これらのメールは、さまざまなチームが配信を担当したり支援したりするため、このセクションは現在も執筆中です。
 
 提供されている製品やサービスの変更について特定のグループの人々に通知するためのメール (例: 製品アップデート、サポートポータルの変更、EOA)。このセクションは、製品またはセキュリティの問題やリスクを通知するすべての顧客通信に使用してください。
 
@@ -100,7 +102,7 @@ Marketing Ops の責務:
 
 1. Marketo の [テンプレート](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/EBP7320A1) からクローン
 2. リクエスト者から送られた追加のリストをアップロード
-     - 大規模な送信の場合は、ロード前にチェックリストに従う
+     - 大規模な配信では、リストを読み込む前に[チェックリスト](/handbook/marketing/emergency-response/#marketing-operations-set-up)に従ってください。
      - 新しいリードのために適切な処理キャンペーンを設定し、リードステータス、ソースなどを設定 (テンプレートに従う)
 3. 最終コピーが提供されたらメールを構築
 4. リクエスト者と他の必要な承認者/レビュアーにサンプルを送付

@@ -2,11 +2,11 @@
 title: "Create ステージ: タレントアセスメント"
 description: このページは、全社的なガイダンスに従ってタレントアセスメントを実施する方法について、チームメンバーが明確な全体像を持てるよう、関連情報を記録しています。
 upstream_path: /handbook/engineering/devops/create/talent-assessments/
-upstream_sha: 81a617744130f76604f641d4483828edd0d60d2f
-translated_at: "2026-04-28T11:23:44Z"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:48:27+00:00"
 translator: claude
 stale: false
-lastmod: "2025-12-05T19:47:34+00:00"
+lastmod: "2026-12-04T12:56:51Z"
 ---
 
 ## タレントアセスメント
@@ -25,10 +25,10 @@ lastmod: "2025-12-05T19:47:34+00:00"
 
 これらの一部は Tableau ダッシュボードで追跡され、その他はマネージャーが手動で評価します。
 
-* MR レート
-* レビューレート
+* マージされたマージリクエスト
+* 実施したコードレビュー
 * ビジネス成果
-* メンテナーとしてのプロジェクト数
+* 時間のかかるタスクを丸ごと任せることを含むエージェントの活用状況
 * 実施したインタビューの数
 * メンタリング活動
 * セキュリティ Issue の修正/貢献

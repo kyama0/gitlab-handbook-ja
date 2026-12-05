@@ -4,11 +4,11 @@ description: >-
   このページでは、Verify:Pipeline Authoring グループで使用する
   フロントエンドアーキテクチャプロセスをドキュメント化します。
 upstream_path: "/handbook/engineering/devops/verify/pipeline-authoring/frontend-architecture/"
-upstream_sha: "1065c86ab1ba75adefbb07560d726608885e6d4e"
-translated_at: "2026-04-28T14:02:31Z"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:54:50+00:00"
 translator: claude
 stale: false
-lastmod: "2025-12-05T19:47:34+00:00"
+lastmod: "2026-12-04T12:41:58-08:00"
 ---
 
 ## 概要
@@ -55,6 +55,7 @@ _他のチームはこのようなアーキテクチャプロセスを持って�
 
 #### すべてのアーキテクチャの基本的な仮定
 
+- 新しいセクションと機能では、モジュール化されたサービスを使うことを基本とします。新しいフロントエンドを構築する際は、[マイクロフロントエンドプラットフォーム](/handbook/engineering/architecture/design-documents/mfe_platform/)と [Theseus プラットフォームのビジョン](/handbook/engineering/architecture/design-documents/theseus_platform_vision/)を参照してください。
 - 部門レベルのガイドラインと[チームリソースページ](/handbook/engineering/devops/verify/pipeline-authoring/team-resources/)で概説されている両方のガイドラインに従います。
 - データフェッチとステート管理のニーズには Apollo と GraphQL を使用します。
 - 現在のデータ構造と同一のデータ構造を使用することが、可能な限り良い計画です。フロントエンドではかなりの量のデータを処理しますが、そのデータのわずかな変化に対処するためにその処理に例外を追加することは最善に避けられます。
@@ -69,4 +70,4 @@ _他のチームはこのようなアーキテクチャプロセスを持って�
 
 ### どのくらいの時間がかかりますか？
 
-プロセスは 1 週間から 1 マイルストーンの間に終わるべきです。プロジェクトが 1 マイルストーン以上かかる場合は、スパイクが必要かもしれません。
+プロセスは 1 週間から 1 マイルストーンの間に終わるべきです。プロジェクトの規模が大きく、1 マイルストーンを超えそうな場合は、スパイクが必要かもしれません。

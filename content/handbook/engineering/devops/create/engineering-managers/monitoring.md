@@ -1,16 +1,18 @@
 ---
 title: モニタリング
 upstream_path: /handbook/engineering/devops/create/engineering-managers/monitoring/
-upstream_sha: 81a617744130f76604f641d4483828edd0d60d2f
-translated_at: "2026-04-28T10:21:26Z"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:46:45+00:00"
 translator: claude
 stale: false
-lastmod: "2025-12-05T19:47:34+00:00"
+lastmod: "2026-12-04T17:09:51Z"
 ---
 
 ## どのように進捗を監視するか？
 
 Create ステージは、ログを非同期レトロスペクティブの一種として使用します。改善に焦点を当てているメトリクスがある場合、そのメトリクスに関連する行動のログを取るという追加ステップを踏みます。メトリクスを見て、**「この数字の背後にあるストーリーは何か？」**と自問します。
+
+私たちはチーム単位で測定します。ログに記録された個々の事例は、チームの働き方を理解するために使います。チームのスループットとレビューのサイクルタイムを、レビューは 24 時間以内といったチームの処理能力の基準と照らし合わせます。Tableau を利用できるチームメンバーは、[ダッシュボード](/handbook/engineering/devops/create/#dashboards)でマージリクエスト率とレビュー時間を確認できます。これらのダッシュボードは[生産性を追跡する方法](/handbook/engineering/devops/create/#how-we-track-productivity)に記載されています。Tableau へのアクセス権がない場合は、マネージャーに相談してください。
 
 ## ストーリーはトレンドにつながる
 

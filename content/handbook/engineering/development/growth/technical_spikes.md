@@ -2,11 +2,11 @@
 title: 技術的探求（「スパイク」）ガイドライン
 description: "Growth チーム内の調査および技術的探求業務のガイドライン"
 upstream_path: "/handbook/engineering/development/growth/technical_spikes/"
-upstream_sha: "3480299851f7e2243d4f08b75dac452f89929636"
-translated_at: "2026-04-28T05:15:25Z"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:56:04+00:00"
 translator: claude
 stale: false
-lastmod: "2025-11-18T12:30:48+00:00"
+lastmod: "2026-12-03T17:07:17-05:00"
 ---
 
 ## 技術的探求（「スパイク」）ガイドライン
@@ -17,20 +17,20 @@ lastmod: "2025-11-18T12:30:48+00:00"
 
 ```mermaid
 flowchart TD
-A[技術スパイク作成] --> B[エンジニアが自己割り当て]
-B --> C[PM と期限を設定]
-C --> D[要件のレビューと明確化]
-D --> E[調査アプローチのドキュメント化]
-E --> F[調査期間]
-F --> G[進捗と発見事項のドキュメント化]
-G --> H[サマリーと推奨事項の提供]
-H --> I{技術的実現可能性?}
-I -->|実現不可能| J[説明とともに Issue をクローズ]
-I -->|実現可能| K{スコープサイズ?}
-K -->|小スコープ| L[実装 Issue に転換]
-K -->|大スコープ| M[エピックに昇格して実装 Issue を作成]
-L --> N[workflow::solution validation に移動]
-M --> O[エピックがワークフロープロセスに入る]
+A[Technical Spike Created] --> B[Engineer Assigns Self]
+B --> C[Set Due Date with PM]
+C --> D[Review & Clarify Requirements]
+D --> E[Document Investigation Approach]
+E --> F[Investigation Period]
+F --> G[Document Progress & Findings]
+G --> H[Provide Summary & Recommendations]
+H --> I{Technical Feasibility?}
+I -->|Not Feasible| J[Close Issue with Explanation]
+I -->|Feasible| K{Scope Size?}
+K -->|Small Scope| L[Convert to Implementation Issue]
+K -->|Large Scope| M[Promote to Epic & Create Implementation Issues]
+L --> N[Move to workflow::solution validation]
+M --> O[Epic enters workflow process]
 ```
 
 **インプット**
@@ -44,6 +44,7 @@ M --> O[エピックがワークフロープロセスに入る]
 
 **技術スパイク調査期間中**
 
+- 可能であれば、スパイクの調査全体またはその一部を AI エージェントに任せます。
 - 非同期コラボレーションモデルをサポートし、インクルーシブな環境を維持するために、詳細なメモで進捗をドキュメント化します。
 - スパイクの期間またはスコープに影響する可能性のある発見を担当 PM と共有します。
 - 期限が近づいてさらに時間が必要な場合は、担当 PM と積極的に次のステップをディスカッションします。
@@ -64,4 +65,4 @@ M --> O[エピックがワークフロープロセスに入る]
 
 3. **複数 Issue 実装の場合:** スパイクをエピックに昇格させ、業務を分解するために必要な実装 Issue を作成します。スパイクを実施したエンジニアとして、これらの実装 Issue を作成する責任があります。
 
-成果 2 と 3 については、後の `workflow` ステージに再入力した際に実装をサポートするのに十分な技術的詳細がドキュメント化されていることを確認します。
+成果 2 と 3 では、Issue やエピックが再び `workflow` の後続段階に進んだときに実装できるよう、十分な技術情報を記録しておきます。

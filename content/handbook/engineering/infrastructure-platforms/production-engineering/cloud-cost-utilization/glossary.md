@@ -2,9 +2,9 @@
 title: "FinOps 用語集"
 description: "Cloud Cost Utilization チームが FinOps の機会、クラウドコストデータ、コスト配分、コスト帰属に使用する用語の定義"
 upstream_path: "/handbook/engineering/infrastructure-platforms/production-engineering/cloud-cost-utilization/glossary/"
-upstream_sha: "be228760349beb5ac063e32579ee6507e09f8b6e"
-lastmod: "2026-11-24T16:49:11+01:00"
-translated_at: "2026-11-24T21:09:35+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-04T19:44:07+10:00"
+translated_at: "2026-12-05T09:36:40+00:00"
 translator: codex
 stale: false
 ---
@@ -143,7 +143,7 @@ Production Engineering が所有する BigQuery データウェアハウスで�
 
 ### サービスカタログ {#service-catalog}
 
-GitLab.com のサービス、その所有者、チームの一覧です。[runbooks リポジトリ](https://gitlab.com/gitlab-com/runbooks/-/blob/master/services/service-catalog.yml)で管理し、Engineering Portal に表示します。
+GitLab.com のサービス、その所有者、チームの一覧です。[runbooks リポジトリ](https://gitlab.com/gitlab-com/runbooks/-/blob/master/services/service-catalog.yml)で管理し、Backstage - The Engineering Portal に表示します。
 
 ### 未配分コスト {#unallocated-cost}
 

@@ -2,9 +2,9 @@
 title: Sales Development
 description: "このページの目的は、Sales Development 組織のハンドブック上のホームページとして機能することです。"
 upstream_path: /handbook/sales/sales-development/
-upstream_sha: "8fce82673398dbfad74c667e7b35eb75d101d55d"
-lastmod: "2026-11-12T10:20:33-05:00"
-translated_at: "2026-11-14T08:32:30+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-01T12:20:46Z"
+translated_at: "2026-12-05T10:07:00+00:00"
 translator: claude
 stale: false
 ---
@@ -460,13 +460,13 @@ High Priority のリードは、SFDC の **B1 priority view** に自動的に表
 | -------- | ------------- | -------------------- | ----- |
 | AMER スペイン語 | Kenia Rodriguez | ✅ | — |
 | AMER ポルトガル語 | Leo Viera | ✅ | — |
-| EMEA スペイン語 | Amalio Cordero | ✅ | — |
+| EMEA スペイン語 | Leti Vargas | ✅ | — |
 | EMEA ポルトガル語 | Tati Fernandez | ❌ | — |
 | オランダ語 | Nikki Middeljans | ❌ | — |
 | フランス語 | JB Boulay | ✅ | 絵文字なし。「Hello [Last Name]」を使用 |
 | ドイツ語 | Sarah Bouchtaoui | ✅ | 非常にフォーマル。絵文字なし |
 | インドネシア語 | Aletha Alfarania | ❌ | — |
-| イタリア語 | Francesca Gianfiglio | ✅ | — |
+| イタリア語 | 未定 | ✅ | — |
 | 日本語 | Eri Nitani | ✅ | — |
 | 韓国語 | Kayla Ko | ❌ | — |
 | 中国語 (TW) | Aletha Alfarania | ❌ | — |

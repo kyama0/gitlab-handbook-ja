@@ -2,11 +2,11 @@
 title: "Verify:Pipeline Execution グループ"
 description: "Pipeline Execution グループの GitLab チームページです。"
 upstream_path: /handbook/engineering/devops/verify/pipeline-execution/
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-translated_at: "2026-11-01T16:57:21+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:54:50+00:00"
 translator: codex
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-04T21:14:48-08:00"
 ---
 
 このチームは [Verify](/handbook/product/categories/#verify-stage) DevOps ステージにマッピングされており、Continuous Integration [ユースケース](/handbook/marketing/product-and-technical-marketing/product-and-solution-marketing/usecase-gtm/ci/)をサポートしています。
@@ -223,6 +223,8 @@ Pipeline Execution グループのドメインに含まれないもの:
 
 [Pipeline Execution Workflow ボード](https://gitlab.com/groups/gitlab-org/-/boards/1372896)は、現在および今後の作業の信頼できる情報源です。
 
+エンジニアはエージェントとともに開発を進めます。コードの作成、テスト、改善にエージェントを使い、時間のかかるタスクも、可能な場合は最初から最後まで任せます。
+
 ### 計画外の作業 {#unplanned-work}
 
 Pipeline Execution には、明示的な SLO にひもづき、迅速なトリアージと解決が必要な、計画外かつリアクティブな作業の特別なワークストリームがいくつかあります:
@@ -383,7 +385,7 @@ DRI が Issue を選択する際、Issue に自分自身をアサインし、Iss
 具体的には、これは私たちの作業が以下の順序で優先順位付けされることを意味します。
 
 - `workflow::verification` または `workflow::production` のコードに対する検証
-- `workflow::in review` の Issue でのコードレビューの実施
+- `workflow::in review` の Issue について、[コードレビューガイドライン](https://docs.gitlab.com/development/code_review/)で求められるコードレビューを実施する
 - 該当する場合、`workflow::blocked` または `workflow::in dev` のメンバーのブロック解除
 - 現在のマイルストーンで重み付けが必要な Issue について [`~needs weight` ボード](https://gitlab.com/groups/gitlab-org/-/boards/4178322)を確認
 - その後、`workflow::ready for development` カラムの上から選ぶ
@@ -534,9 +536,9 @@ Pipeline Execution グループは以下に説明されるプロダクトマー�
 
 機能的で有用な高品質な製品を作成するため、Engineering、PM、Product Designer は緊密に協力し、方法論を組み合わせ、製品開発プロセス全体を通じて頻繁につながります。また、`workflow::design` を使って、提案されたソリューションをめぐる可能な複雑さ、課題、ブロッカーを議論します。
 
-Product Designer は、ユーザー向け Issue の製品開発で重要な役割を果たします。Engineering と Product Manager と協力して、機能のためのユーザー体験を設計します。設計ソリューションが提案され、合意され、検証されたら、Engineering の [DRI](/handbook/people-group/directly-responsible-individuals/)が、Issue が計画されたマイルストーン中にその設計と機能を実装することにアサインされます。
+Product Designer は、ユーザー向けの Issue に取り組む際、プロダクト開発で重要な役割を果たします。動作するプロトタイプを出発点として、Engineering や Product Manager とともに機能のユーザー体験を設計し、自ら本番コードとしてリリースするビジュアルコンポーネントに責任を持ちます。設計案が提案され、合意と検証が済んだら、Engineering の [DRI](/handbook/people-group/directly-responsible-individuals/)が、その Issue を計画したマイルストーンで機能の実装を担当します。Product Manager と Product Designer に期待することは、[Product Manager の役割](/handbook/product/product-management/product-manager-role/)と [Product Design](/handbook/upstream-studios/product-design/) のページを参照してください。
 
-[コードレビューガイドライン](https://docs.gitlab.com/ee/development/code_review.html#approval-guidelines)に従うことは、ユーザー向けの変更を伴うすべての MR が Product Designer によってレビューされることを確実にすることを意味します。UX レビューは、品質を維持しながら速度への影響を減らすため、可能な限り [デザイナーレビューガイドライン](/handbook/upstream-studios/product-design/workflow/mr-reviews/)に近い形で従う必要があります。
+[コードレビューガイドライン](https://docs.gitlab.com/development/code_review/)でユーザー向けの変更に UX レビューが必要とされる場合は、品質を維持しながら開発速度への影響を抑えられるよう、できる限り[デザイナーレビューガイドライン](/handbook/upstream-studios/product-design/workflow/mr-reviews/)に沿ってレビューします。
 
 #### インクルーシブ開発 {#inclusive-development}
 
@@ -565,7 +567,7 @@ Product Designer は、ユーザー向け Issue の製品開発で重要な役�
 
 最短時間で最良の結果を達成するため、以下の手順に従います。
 
-1. ユーザーリサーチやお客様のフィードバックがユーザーニーズを特定し、そのニーズを満たすためのいくつかのアイデアを生成した後、Product Designer は、これらのアイデアを設計提案に移動するプロセスを推進し、PM と Engineering チームを早く頻繁に巻き込みます。MVC が開発フェーズに移動できるようになる前に、設計ワークフローのどのステップを完了する必要があるかについての洞察をカウンターパートに提供するために、[UX Definition of Done](https://docs.gitlab.com/development/contributing/merge_request_workflow/#definition-of-done)を参照できます。
+1. ユーザーリサーチやお客様のフィードバックからユーザーのニーズが明らかになり、それを満たすアイデアがいくつか出たら、Product Designer がそれらを動作するプロトタイプにする作業を主導します。早い段階から、繰り返し PM や Engineering チームと協力します。MVC が開発フェーズに進むまでにデザインワークフローのどの手順を完了する必要があるかをカウンターパートが把握するには、[UX の完了の定義](https://docs.gitlab.com/development/contributing/merge_request_workflow/#definition-of-done)を参照できます。
 1. 提案されたソリューションへの私たちの自信に応じて、これらのプロトタイプをユーザーテストにかけて、元の問題を解決するかどうか検証する場合があります。
 1. エンジニア、Product Designer、EM、PM は、ソリューションのスコープとチームの経験に基づいて、最初にどのアプローチに取り組むかを決定するために、複数の可能なエンジニアリングアプローチを比較対照できます。
 1. ソリューションが検証され、チームが必要な労力を明確に理解したら、大きなソリューションをより小さな Issue に分解する時間です。これは通常、`workflow::planning breakdown` フェーズで行われ、チーム全体 (PM、エンジニア、Product Designer、QA、Technical Writer) がプロセスに関わります。チームは緊密に協力して、もっとも技術的に実現可能で最小の機能セットを見つけ、初期のお客様に価値を提供し、将来の製品開発のためのフィードバックを提供します。助けが必要な場合はイテレーション戦略を確認してください。
@@ -575,9 +577,9 @@ Product Designer は、ユーザー向け Issue の製品開発で重要な役�
 
 #### UX、Product、Engineering の間でのクランチタイムを避ける {#avoiding-crunch-times-between-ux-product-and-engineering}
 
-- 理想的には、Product Management と Product Designer は、構築前に問題定義とソリューションが十分に検証されていることを確認するために、Engineering の提案より 3 か月先に作業することを目指します。詳細は [検証トラック](/handbook/product-development/how-we-work/product-development-flow/#validation-track)を参照してください。これにより、より大きなアイデアを事前に思いつき、Engineering とさらに協力してそれをより小さなイテレーションに分解できます。理想的には、これは実装マイルストーンが始まる前に完了する必要があります。
+- Product Management と Product Designer は、実装に着手する前に動作するプロトタイプで問題の定義と解決策を検証し、Engineering とともにそのプロトタイプを発展させます。詳しくは[検証トラック](/handbook/product-development/how-we-work/product-development-flow/#validation-track)を参照してください。これにより早い段階で全体の構想を描き、Engineering と協力して小さなイテレーションに分割できます。
 - Product Designer、PM、Engineering は、検証トラックの [設計フェーズ](/handbook/product-development/how-we-work/product-development-flow/#validation-phase-4-design)を使って複雑さについて話し、課題を議論し、ブロッカーを発見します。私たち全員が合意したら、それを [ソリューション検証フェーズ](/handbook/product-development/how-we-work/product-development-flow/#validation-phase-5-solution-validation)に移動できます。
-- 設計ソリューションの技術的実現可能性を理解・調査するのに 1 週間以上かかっている場合、ワークフローラベルを `~workflow::blocked` に更新し、技術的議論が解決されるまでアサインを Engineering DRI に変更します。議論がより長く続くことが予想され、設計ソリューションが意図したマイルストーンで提供される可能性が低くなる場合は、現在の Issue をブロックする議論のための [スパイク Issue](/handbook/engineering/devops/verify/pipeline-execution/#spikes)の作成を検討してください。
+- 設計ソリューションの技術的実現可能性の把握と調査にかかっている期間が 1 週間を超えた場合、ワークフローラベルを `~workflow::blocked` に更新し、技術的議論が解決されるまでアサインを Engineering DRI に変更します。議論がより長く続くことが予想され、設計ソリューションが意図したマイルストーンで提供される可能性が低くなる場合は、現在の Issue をブロックする議論のための [スパイク Issue](/handbook/engineering/devops/verify/pipeline-execution/#spikes)の作成を検討してください。
 - エンジニアと Product Designer は、計画外の変更を避けるために、[Build トラック](/handbook/product-development/how-we-work/product-development-flow/#build-track)を通じて連絡を取り合い、頻繁にアラインする必要があります。
 
 ### コミュニティマージリクエストでの広範なコミュニティとのコラボレーション {#collaborating-with-the-wider-community-on-community-merge-requests}
@@ -596,7 +598,6 @@ Engineering DRI は、当初合意された内容と異なる予期しない動�
 
 ### E2E テスト {#e2e-tests}
 
-可能な場合は常に、エンジニアは新しい機能やバグ修正と一緒にすべての関連テストを追加する必要があります。
 新しい機能やバグ修正と一緒に、エンジニアがすべての関連テスト (単体、コンポーネント、統合、または E2E) を追加することは常に必要です。
 ただし、E2E テストの作成では、複数の理由でこれを体系的に適用できないことを認識しています。このセクションでは、私たちが痛みなく効率的にテストを提供するために働く方法のいくつかをリストします。
 
@@ -613,7 +614,7 @@ Engineering DRI は、当初合意された内容と異なる予期しない動�
 
 #### E2E テストは並行して書かれる {#e2e-tests-are-written-in-parallel}
 
-新しい機能を書くとき、新しい E2E スペックを書く必要がある場合があります。Pipeline Execution では、フロントエンドとバックエンドの MR を分けるのを好むのと同じように、別々の MR で E2E テストを追加することを好みます。Quad プランニング中、その別々の MR が機能を出荷するために必要かどうかを判断することが不可欠です。私たちはすべての新機能にフィーチャーフラグを使うため、別々の MR で作業し、チームが機能が本番使用に十分なカバレッジを持っていると感じたときにフラグをオンにすることはとても簡単です。したがって、典型的なフルスタック機能には、複数のバックエンド MR、その後フロントエンド MR、最後に E2E テスト MR が含まれる可能性があります。
+各 MR には、追加する動作のテストを含めます。その機能に必要な E2E スペックも対象です。機能と並行して書けるよう、リリースに必要な E2E スペックを計画時に特定することが不可欠です。そのため、一般的なフルスタック機能は複数のバックエンド MR とフロントエンド MR にまたがり、それぞれの MR が対応するテストを含む場合があります。
 
 #### 仕事のための最適な人 {#best-person-for-the-job}
 
@@ -631,21 +632,6 @@ E2E テストのカバレッジやテスト戦略に関するガイダンスに�
 
 テストは必要な作業の一部であるため、Issue をマイルストーンにアサインするときに E2E テストを考慮する必要があります。
 チームのどのエンジニアにも必要な E2E テストを書くキャパシティがない場合は、[Developer Experience](/handbook/engineering/infrastructure-platforms/developer-experience/)チームと協力してガイダンスを得てください。
-
-#### 追加のテストカバレッジが必要なバグ修正 {#bug-fixes-that-require-additional-test-coverage}
-
-バグを修正するとき、私たちは理想的には、将来このバグが再発するのをキャッチして防ぐテストを書きたいと考えています。
-ただし、書く必要のあるスペック (単体、統合、または E2E テスト) が、できるだけ早くマージする必要のあるコード変更の一部である場合 (例: 時間に敏感な解決が必要)、修正を最初にマージし、その後にスペックを書く Issue を作成して、MR のマージをブロックしないようにする方が好ましいです。この例は、ルールではなく例外と見なされる必要があります。
-
-#### スペック用のフォローアップ Issue の作成 {#creating-follow-up-issues-for-specs}
-
-テスト用のフォローアップ Issue を作成するとき、それらがバックログの山の上に座らないことを確実にする必要があります。
-テストは必須であり、そのように優先順位付けされる必要があります。
-必要なテスト用のフォローアップ Issue を作成するとき:
-
-- 次のマイルストーンに Issue をアサインし、取り組むためのスペースを作ることを確認してください。
-- 機能をテストするために必要なすべてのコンテキストを説明に追加してください。例: それがどこにあるか、どのように機能するか、どのように設定するかなど。
-- すぐに DRI をアサインし、Product Manager が Issue と必要な作業を認識できるよう cc してください。
 
 ### バグ {#bugs}
 

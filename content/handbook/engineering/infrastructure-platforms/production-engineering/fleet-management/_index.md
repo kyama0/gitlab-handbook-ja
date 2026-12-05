@@ -2,18 +2,18 @@
 title: "Fleet Management チーム"
 description: "Fleet Management チームは、GitLab の本番環境を支えるコア Kubernetes クラスター、VM、標準化された OS イメージ、主要な Infrastructure-as-Code プラットフォームを含む基盤インフラストラクチャをプロビジョニングし、セキュリティを確保し、保守します。"
 upstream_path: "/handbook/engineering/infrastructure-platforms/production-engineering/fleet-management/"
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-translated_at: "2026-11-01T05:15:22+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:36:40+00:00"
 translator: codex
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-04T19:52:44+10:00"
 ---
 
 Production Engineering の中で、Fleet Management チームは GitLab のコアインフラストラクチャ管理ユニットとして機能します。私たちは、コア Kubernetes クラスター、仮想マシン、標準化された OS イメージ、シークレット管理を含む基盤をプロビジョニング、スケール、セキュア化します。低レベルのコンピュートレイヤーを所有することで、社内のお客様が摩擦なく自分たちのサービスの構築とデプロイに完全に集中できるようにします。
 
 ## ミッション {#mission}
 
-私たちのミッションは、安全でスムーズかつスケーラブルなコアインフラストラクチャを提供することで、GitLab の各チームが自信を持ってサービスを構築し、デプロイできるようにすることです。
+私たちのミッションは、GitLab の各チームに、安全でスケーラブルなコアインフラストラクチャと、最初のコミットから本番環境での安定稼働まで自分たちのサービスに責任を持つために必要な自動化の仕組みや実践方法を提供することです。
 
 ## 所有範囲と責任 {#ownership-and-responsibilities}
 
@@ -29,7 +29,7 @@ Fleet Management チームは次に注力します。
 
 ## 支援を受ける {#getting-assistance}
 
-- **Slack:** `[#g_fleet_management](https://gitlab.enterprise.slack.com/archives/C0ACE4T2R6W)`
+- **Slack:** [#g_fleet_management](https://gitlab.enterprise.slack.com/archives/C0ACE4T2R6W)
 
 ## よく使うリンク {#common-links}
 
@@ -37,7 +37,7 @@ Fleet Management チームは次に注力します。
 |--------------------------------|---------------------------------------------------------------------------------------------------|
 | **ワークフロー**               | [Infrastructure Platforms Project Management](/handbook/engineering/infrastructure-platforms/project-management/) |
 | **GitLab.com**                 | `@gitlab-org/production-engineering/fleet-management` |
-| **チーム Slack チャンネル**    | `[#g_fleet_management](https://gitlab.enterprise.slack.com/archives/C0ACE4T2R6W)` - チームチャンネル |
+| **チーム Slack チャンネル**    | [#g_fleet_management](https://gitlab.enterprise.slack.com/archives/C0ACE4T2R6W) - チームチャンネル |
 
 ## チームメンバー {#team-members}
 
@@ -45,21 +45,31 @@ Fleet Management チームは次に注力します。
 
 ## 私たちの働き方 {#how-we-work}
 
-私たちは、より広い [Infrastructure Platforms section](/handbook/engineering/infrastructure-platforms/project-management/)のプロセスに従い、GitLab の価値観に沿って働くことを基本としています。新しく定義されたチームとして、私たちはワークフローを積極的に確立し、イテレーションしています。
+私たちは [Infrastructure Platforms 全体のプロセス](/handbook/engineering/infrastructure-platforms/project-management/)に従い、GitLab の価値観に沿って仕事を進めることを基本としています。
 
 ### ラベル {#labels}
 
-- `~"Fleet::Requests"` - チーム外から来る受信リクエスト用。
-- `~"Fleet::KTLO"` - 日常運用を維持するための（KTLO）Issue と定常保守用。
-- `~"Fleet::Project Work"` - 計画済みエピックおよびロードマップイニシアチブの一部である Issue 用。
-- `~"Fleet::Meta"` - チームプロセス（レトロスペクティブ、計画など）に関連する Issue 用。
+Fleet Management のラベルはすべて、GitLab.com の `gl-infra` グループにあります。作業の追跡に ops.gitlab.net は使用しません。
+
+Production Engineering 全体で作業状況を把握するため、次の部門ラベルを使用してください。
+
+- すべてのエピックと Issue に `group::Fleet Management`、`section::production engineering`、`devops::production_engineering` を付けます。
+- `workflow-infra::` で現在のステータスを示します。
+- すべてのエピックに `infra-category::` を付け、`KTLO`、`Tech Debt`、`Customer Innovation`、`Internal Innovation` のいずれかを指定します。
+
+チーム内の計画には、次のチームラベルを使用します。
+
+- `fleet::` は作業領域を示します。`access-auth`、`capacity-management`、`security-patching`、`dependency-automation`、`dr-failover`、`ops-gitlab-instance`、`vault`、`charts`、`reliability`、`ci-tooling`、`os-images`、`terraform-modules`、`iac-infra`、`gitops-k8s` のいずれかを指定します。
+- `Fleet::` は作業の種類を示します。`KTLO`、`Meta`、`Project Work`、`Requests` のいずれかを指定します。
+- `fleet-roadmap::` はチームのロードマップ上の区分を示します。`committed`、`likely`、`exploratory`、`backlog` のいずれかを指定します。
+
+Fleet Management に支援を依頼するには、プロジェクトにかかわらず、対象の Issue に `Fleet::Requests` と `group::Fleet Management` を付けてください。
 
 ### ミーティングと儀式 {#meetings-and-rituals}
 
-- **週次チーム同期:** APAC、EMEA、AMER にまたがるグローバルに分散したチームに対応するため、3 週間のローテーションスケジュールに従います。毎週 2 つの地域が重なる 45 分の同期を行い、チームのつながり、参加できない地域からの非同期キャッチアップ、プロセスのイテレーション、Show & Tell セッションを扱います。参加できないメンバーには、共有アジェンダドキュメントを通じて非同期で参加することが推奨されます。
-- **グループレビュー:** Production Engineering グループレビューの前に認識をそろえるため、毎週水曜日にプロジェクトのステータスを非同期でレビューします。
+- **週次チームミーティング:** チームは毎週 60 分のミーティングを開き、新しい infradev Issue のトリアージも行います。
 - **レトロスペクティブ:** 私たちのプロセスを振り返り、継続的改善の文化を促進するため、チームレベルのレトロスペクティブ Issue を定期的に作成します。
-- **オンコール:** ほとんどのチームメンバーは、私たちが所有するインフラストラクチャの信頼性へのコミットメントの一環として、オンコールローテーションに参加します。
+- **オンコール:** 私たちが所有するインフラストラクチャの信頼性を維持するため、すべてのチームメンバーがオンコールの当番に加わります。
 
 ### Infradev ワークフロー {#infradev-workflow}
 

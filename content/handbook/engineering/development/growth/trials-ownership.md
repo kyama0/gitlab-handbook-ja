@@ -2,9 +2,9 @@
 title: トライアルのオーナーシップとコラボレーションのフレームワーク
 description: "Growth と Fulfillment/Monetization にまたがるトライアル業務の概念的なオーナーシップモデルと意思決定フレームワーク"
 upstream_path: /handbook/engineering/development/growth/trials-ownership/
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-lastmod: "2026-10-30T14:17:26-04:00"
-translated_at: "2026-11-01T14:21:31+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-03T13:30:52-05:00"
+translated_at: "2026-12-05T09:56:04+00:00"
 translator: codex
 stale: false
 ---
@@ -219,9 +219,9 @@ Growth と Fulfillment/Monetization の各チームは、以下を通じて定�
 
 ### コードレビュープロセス {#code-review-process}
 
-1. CustomersDot のすべての変更には、コードベースオーナーである Fulfillment/Monetization のメンテナーによるレビューが必要
+1. GitLab の SOX コンプライアンスで求められる[コードレビュー](https://gitlab.com/gitlab-com/rnd-compliance/-/wikis/IT-General-Controls/CDot-GitLab-Project#cdotpc2-change-approval)の要件に従う。現時点では、CustomersDot の変更には、コードベースオーナーである Fulfillment/Monetization のメンテナーによるレビューが必要
 2. Growth のエンジニアは、影響を受ける領域に詳しい Fulfillment/Monetization のチームメンバーにレビューをリクエストする必要がある
-3. Fulfillment/Monetization は迅速なレビュー（標準的な変更では 2 営業日以内）を約束する
+3. Fulfillment/Monetization は迅速なレビュー（標準的な変更は営業日の 24 時間以内）を約束する
 4. 緊急の変更では、レビューを迅速化するため [#s_fulfillment](https://gitlab.slack.com/channels/s_fulfillment)で調整する
 
 ## 実例 {#worked-examples}

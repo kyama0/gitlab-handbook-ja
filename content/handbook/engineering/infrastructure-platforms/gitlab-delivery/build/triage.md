@@ -1,17 +1,17 @@
 ---
-title: "DistributionチームのTriage"
-description: "Distributionチームの Issue トリアージプロセスの概要とまとめ"
+title: "Build チームのトリアージ"
+description: "Build チームの Issue トリアージの手順を概説します。"
 upstream_path: "/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/triage/"
-upstream_sha: "0e6f01390a34aeb6706ace17d8d3c50e74e82d0d"
-translated_at: "2026-04-28T23:09:27Z"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:44:53+00:00"
 translator: claude
 stale: false
-lastmod: "2025-07-02T12:41:38-07:00"
+lastmod: "2026-12-03T19:03:47Z"
 ---
 
 ## 共通リンク
 
-* [エンジニアリングチームTriage](/handbook/product-development/how-we-work/issue-triage/)
+* [エンジニアリングチームのトリアージ](/handbook/product-development/how-we-work/issue-triage/)
 
 ## Issue のトリアージ
 
@@ -25,24 +25,22 @@ lastmod: "2025-07-02T12:41:38-07:00"
 
 #### Issue の重大度
 
-重大度ラベルの説明については[CEドキュメント](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/CONTRIBUTING.md#severity-labels)を参照してください。
+重大度ラベルの説明については[CE ドキュメント](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/CONTRIBUTING.md#severity-labels)を参照してください。
 
-#### ラベル用語集
+#### ラベル用語集 {#label-glossary}
 
 | ラベル | 意味 | 対応方法 |
 | - | - | - |
-| awaiting feedback | ユーザーに追加情報を求めた | 2週間以内に返信がない場合、Issue をクローズできます。 |
-| maintainer-discussion | プロジェクトメンテナーによる追加議論が必要な Issue | プロジェクトメンテナーは2週間以内にステータスを確認し、意見を提供します。 |
-| needs investigation | ユーザーから情報が提供されたが、チームがさらに詳しく調査するのを待っている | ラベルを追加したチームメンバーは4週間以内に調査する時間を見つけるか、他のチームメンバーを参加させるようにします。 |
+| awaiting feedback | ユーザーに追加情報を求めた | 2 週間以内に返信がない場合、Issue をクローズできます。 |
+| maintainer-discussion | 分野の専門家または CODEOWNERS による追加の検討が必要な Issue | そのプロジェクトの専門家または CODEOWNERS が 2 週間以内に状況を確認し、意見を伝えます。 |
+| needs investigation | ユーザーから情報が提供されたが、チームがさらに詳しく調査するのを待っている | ラベルを追加したチームメンバーは 4 週間以内に調査する時間を見つけるか、他のチームメンバーを参加させるようにします。 |
 
 トリアージ中は、Issue に適切な`group::`ラベルを適用します。
 
-* `group::distribution::build` は [Distribution Buildチームの責任範囲](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/#distribution-build)の Issue に使用
-* `group::distribution::deploy` は [Distribution Deployチームの責任範囲](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/#distribution-deploy)の Issue に使用
-* `group::distribution` は [Distributionチームの共有責任](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/#team-responsibility)の Issue に使用
-* [GitLab Features by Group](/handbook/product/categories/features/)に基づいて最も適切なグループ
+* `group::build` は [Build チームの責任範囲](/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/#responsibilities)にある Issue に使用します。
+* [グループ別の GitLab 機能](/handbook/product/categories/features/)に基づいて最も適切なグループ
 
-トリアージ中は、Issue によって影響を受ける製品の部分を示す追加ラベルも付けます。Distributionがよく使用するラベルの説明は[Distributionよく使用するラベルページ](https://gitlab.com/gitlab-org/distribution/team-tasks/-/blob/master/frequently-used-labels.md)にあります。
+トリアージでは、Issue が製品のどの部分に影響するかを示すラベルも付けます。ラベルの説明は[Build チームがよく使用するラベルの一覧](https://gitlab.com/gitlab-org/build/team-tasks/-/blob/master/frequently-used-labels.md)を参照してください。
 
 ### リソース
 
@@ -61,14 +59,15 @@ lastmod: "2025-07-02T12:41:38-07:00"
 
 ### プロセス
 
-Distributionチームは、チームの各メンバーが1週間ずつ担当するローテーションスケジュールで Issue トリアージを実施しています。これは入社順に行われます。Issue トリアージ担当中に従うプロセスは以下のとおりです：
+Build チームでは、各チームメンバーが入社順に 1 週間ずつ交代で Issue のトリアージを担当します。Issue トリアージ担当中に従うプロセスは以下のとおりです：
 
-1. 前のトリアージ担当者は、週の終わりに週次メタ Issue を作成して自分にアサインしておくべきです。Issue タイトルは`Issue triage rotation week of <starting date>`です。
-1. `awaiting feedback`ラベルが追加されてから14日間応答がなかった場合に Issue をクローズするポリシーに従います。`awaiting feedback`ラベルのある Issue リストを確認し、["for issues with no reply"レスポンス](#for-issues-with-no-reply)でクローズします。
-1. トリアージする Issue を確認し、[適切なラベル](#label-glossary)を割り当てます。Issue の根本を究明するために多少の調査が必要な場合があるのは通常のことですが、Issue トリアージはアイテムを識別して分類することを目的としており、Issue の解決ではないことを念頭に置いてください。
+1. 前のトリアージ担当者が、担当週の終わりに週次メタ Issue を作成し、次の担当者であるあなたに割り当てます。Issue のタイトルは `Issue triage rotation week of <starting date>` とします。
+1. 一次対応にはエージェントを使い、ラベルの適用、重複の検出、返信の下書きを任せます。当番がエージェントの出力を確認し、各 Issue について最終判断を下します。
+1. `awaiting feedback`ラベルが追加されてから 14 日間応答がなかった場合に Issue をクローズするポリシーに従います。`awaiting feedback`ラベルのある Issue リストを確認し、[「返信がない Issue の場合」の回答例](#for-issues-with-no-reply)でクローズします。
+1. トリアージする Issue を確認し、[適切なラベル](#label-glossary)を割り当てます。Issue の原因を把握するには多少の調査が必要な場合があります。この段階で解決まで行う必要はありません。優先度に応じて適切に対応できるよう、Issue を特定し分類します。
 1. Issue が記録されたプロジェクトのドメインに直接関係しない場合（例：gitlab-railsアプリケーションへの変更が必要だが、omnibus-gitlabプロジェクトに登録されている場合）、Issue を適切な Issue トラッカーに移動し、最も適切なチームラベルを追加します。どのプロジェクトのトラッカーに置くべきか、またはどのチームのラベルを適用すべきか判断できない場合は、コメントで`@gitlab-org/issue-triage`をメンションしてQualityチームに助けを求めることができます。
-1. Issue がコードベースや作業フローに関するものではなく、GitLab インスタンスのインストール/設定/トラブルシューティングのサポートリクエストである場合は、["problems not related to package installation and configuration"レスポンス](#for-problems-not-related-to-the-gitlab-codebases)を使用して Issue をクローズします。
-1. Issue のトリアージを成功させるための必要情報がすべて揃っていない場合は、["issues that lack enough information"レスポンス](#for-issues-that-lack-enough-information)を使用して情報を求め、`awaiting feedback`ラベルを追加します。
+1. Issue がコードベースや作業フローに関するものではなく、GitLab インスタンスのインストール/設定/トラブルシューティングのサポートリクエストである場合は、[「パッケージのインストールや設定に関係しない問題」の回答例](#for-problems-not-related-to-the-gitlab-codebases)を使用して Issue をクローズします。
+1. Issue のトリアージを成功させるための必要情報がすべて揃っていない場合は、[「情報が不足している Issue の場合」の回答例](#for-issues-that-lack-enough-information)を使用して情報を求め、`awaiting feedback`ラベルを追加します。
 1. 妥当な時間内に Issue をトリアージできなかった場合は、`needs investigation`ラベルを追加します。
 1. Issue によっては、プロジェクトメンテナーが直接確認するのが最善の場合があります。その場合は`maintainer-discussion`でラベル付けします。例：
    1. Issue は作成時には正確だったが、現時点では疑問がある場合。
@@ -82,8 +81,8 @@ Distributionチームは、チームの各メンバーが1週間ずつ担当す�
    1. 期待される動作
    1. 関連する Issue としてのユーザー Issue
    1. 適切な優先度と重大度
-1. Issue が部分的にまたは完全にトリアージされたら、その Issue へのリンクをメタ Issue へのコメントとして追加します。`<action> <url>`の形式が望ましく、`<action>`はmoved、closed、triaged、resolved、marked as needs investigationのいずれかです。これにより週ごとにトリアージされた Issue を追跡しやすくなります。GitLab のRelated issues機能は Issue 間の不正確な関連付けが生成されるため、この目的に使用しないでください。
-1. Issue のトリアージに費やした時間を追跡するために、GitLab の`/spend`クイックアクション機能を使用します。厳しい制限はありませんが、1週間に3〜5時間が妥当です。
+1. Issue が部分的にまたは完全にトリアージされたら、その Issue へのリンクをメタ Issue へのコメントとして追加します。`<action> <url>`の形式が望ましく、`<action>`はmoved、closed、triaged、resolved、marked as needs investigationのいずれかです。これにより週ごとにトリアージされた Issue を追跡しやすくなります。GitLab の関連 Issue 機能は Issue 間の不正確な関連付けが生成されるため、この目的に使用しないでください。
+1. Issue のトリアージに費やした時間を追跡するために、GitLab の`/spend`クイックアクション機能を使用します。厳密な制限はありませんが、週 3〜5 時間が目安です。エージェントの支援により、この時間の短縮を見込んでいます。トリアージにかかった工数は作業の負担を示すデータとして記録し、チームがどこに自動化のための投資をすべきか判断できるようにします。
 1. どのソフトウェアプロジェクトでも Issue が積み上がるのはほぼ避けられないため、できるだけ Issue 数を減らすようにします。これには主に既存のトリアージされていない Issue のバックログへの対応が含まれます。
 1. 次の週次ミーティングで、トリアージ週について報告します。メタ Issue へのリンク、トリアージした Issue 数、費やした時間を共有します。また、プロセスについて変更すべきことがあると思う場合は議論します。次の発表者のために、翌週のミーティングドキュメントのアジェンダアイテムとして同様のヘッダーを作成します。
 
@@ -91,7 +90,7 @@ Distributionチームは、チームの各メンバーが1週間ずつ担当す�
 
 Issue に適宜コピーペーストしてください。
 
-##### GitLab コードベースに関連しない問題の場合
+##### GitLab コードベースに関連しない問題の場合 {#for-problems-not-related-to-the-gitlab-codebases}
 
 プロジェクト内でサポートを求めている場合は、正しい場所に案内します。
 
@@ -115,7 +114,7 @@ For this reason, we are moving this report to a more appropriate issue queue.  P
 We also recommend checking out [how to get further help](https://about.gitlab.com/get-help/) on the GitLab website.
 ```
 
-##### 情報が不足している Issue の場合
+##### 情報が不足している Issue の場合 {#for-issues-that-lack-enough-information}
 
 十分な情報なしにチケットが作成された場合は、`Bug`テンプレートを使用して記入するよう促します。
 
@@ -133,9 +132,9 @@ Can you please use our `Bug` template to help gather more details?
 /label ~"awaiting feedback"
 ```
 
-##### 返信がない Issue の場合
+##### 返信がない Issue の場合 {#for-issues-with-no-reply}
 
-Issue に`awaiting feedback`ラベルが付いて2週間経過しても応答がない場合はクローズできます。
+Issue に`awaiting feedback`ラベルが付いて 2 週間経過しても応答がない場合はクローズできます。
 
 ```text
 We haven't heard back from you, so we're going to go ahead and close the issue.
@@ -163,11 +162,11 @@ This is so that we can make the most accurate decision regarding further work an
 /label ~maintainer-discussion
 ```
 
-### Triageへのオンボーディング
+### トリアージへのオンボーディング
 
-Distributionチームの新メンバーをTriage担当にオンボーディングするのは3ヶ月後から検討します。チームプロセスに十分慣れていると感じているメンバーは、これより早く開始することもできます。
+Build チームに加わったメンバーには、加入から 3 か月後を目安にトリアージ担当としてのオンボーディングを検討し始めます。チームプロセスに十分慣れていると感じているメンバーは、これより早く開始することもできます。
 
-Triageにオンボーディングするために、チームメンバーは1週間、経験豊富なTriageチームメンバーのシャドウを行います。期待されることは以下のとおりです：
+トリアージにオンボーディングするために、チームメンバーは1 週間、経験豊富なトリアージチームメンバーのシャドウを行います。期待されることは以下のとおりです：
 
 * メンターとシャドウは、トリアージ週の前に認識し合い、メンタリングに同意している。
 * シャドウはトリアージプロセスドキュメントを事前に読んでいる。
@@ -179,9 +178,9 @@ Triageにオンボーディングするために、チームメンバーは1週�
 
 ## パイプラインのトリアージ
 
-パイプラインの障害はチーム全員の共有責任であり、利用可能なメンバーができるだけ早く対処する必要があります。とはいえ、トリアージ担当のチームメンバーは発生した障害をフォローアップし、Triageノートに集計サマリーを提供する責任があります。
+パイプラインの障害はチーム全員の共有責任であり、利用可能なメンバーができるだけ早く対処する必要があります。とはいえ、トリアージ担当のチームメンバーは発生した障害をフォローアップし、トリアージノートに集計サマリーを提供する責任があります。
 
-クリティカルなパイプラインが失敗するたびに自動的に Issue を作成するプロセスを自動化中です。一部のパイプライン障害は`#g_distribution` Slack チャンネルに通知されますが、まだ Issue が自動的に作成されていないものもあります。進行中の作業を追跡するには[このepic](https://gitlab.com/groups/gitlab-org/distribution/-/epics/14)を参照してください。
+重要なパイプラインの失敗時に、その都度 Issue を作成する作業の自動化を進めています。一部のパイプライン障害は`#g_build` Slack チャンネルに通知されますが、まだ Issue が自動的に作成されていないものもあります。進行中の作業を追跡するには[このエピック](https://gitlab.com/groups/gitlab-org/distribution/-/epics/14)を参照してください。
 
 ### パイプライン障害トリアージの推奨ワークフロー
 
@@ -189,16 +188,113 @@ Triageにオンボーディングするために、チームメンバーは1週�
 1. Issue が自動的に作成されたかどうかを確認します。されていない場合は作成してください。
 1. 問題を解決するために貢献するすべての人が単一の情報源として Issue を使用できるよう、Issue へのリンクを Slack の最初のメッセージに含めます。
 1. Issue の調査を開始したら、`pipeline failure::under investigation`ラベルを追加します。
+1. エージェントを使ってジョブログから障害の原因を診断し、修正案を作成します。その診断に基づいて行動する前に、内容を確認してください。
 1. Issue に次の形式でコメントします：`@gitlab-bot retry_job <job-id>`。これにより、プロジェクトのメンテナー権限を必要とせずに、[triage-ops bot](https://gitlab.com/gitlab-org/quality/triage-ops)が指定されたジョブをリトライします。
 1. 必要に応じてリトライコマンドを繰り返します。これにより失敗したジョブが通過する場合は Issue をクローズします。そうでない場合は、根本原因を手動で修正してリトライするか、根本原因を追跡する新しい関連 Issue を作成します。
 1. 問題を緩和してパイプラインを通過させることができたが、Issue が将来再び発生する可能性がある場合は：
    * 緩和するために取った対応を説明するコメントを書きます。
-   * 問題の根本的な修正を調査/実装するためのフォローアップ Issue が既に存在するかどうかを確認し、このパイプライン Issue 障害にリンクします。そのようなフォローアップ Issue が存在しない場合は、作成してリンクします。
+   * 問題の根本的な修正を調査/実装するためのフォローアップ Issue が既に存在するかどうかを確認し、このパイプライン障害の Issue にリンクします。そのようなフォローアップ Issue が存在しない場合は、作成してリンクします。
    * すでに停止していたリリースを再起動する必要があった場合は、パイプラインを修正した後、`@gitlab-bot retry_job <job-id of stop-review-*>`を使用して手動で環境を停止します。そのジョブは自動的に再トリガーされないため、宙吊りのリリースがELBsのクォータ枯渇を引き起こす可能性があります。[chart Issue #5326](https://gitlab.com/gitlab-org/charts/gitlab/-/issues/5326)を参照してください。
-1. まだ壊れた状態のパイプラインを修正するためのフォローアップ Issue を必要とする障害も、チームの認識を高めるために記録する必要があります。それらの Issue には`Broken Pipeline`ラベルを付けます。
+1. まだ壊れた状態のパイプラインを修正するためのフォローアップ Issue を必要とする障害も、チームの認識を高めるために記録する必要があります。それらの Issue には `Broken Pipeline` ラベルを付けます。
+   繰り返し失敗するパイプラインは不安定なため、再実行を繰り返すのではなく、マイルストーン内に修正のための時間を確保します。
 1. アップストリームの障害によって引き起こされた障害は[`Upstream bug`](https://gitlab.com/groups/gitlab-org/-/labels?search=upstream+bug)でラベル付けし、関連するアップストリーム Issue にリンクします。
 1. Issue をクローズする前に、マイルストーンを設定し、`pipeline failure::under investigation`が追加されていることを確認します。これはメトリクスの目的のために重要です。
 
-Distributionの各プロジェクトで実装されたパイプラインとジョブの詳細は以下のとおりです：
+Build の各プロジェクトで実装されたパイプラインとジョブの詳細は以下のとおりです：
 
 1. [`omnibus-gitlab`](https://docs.gitlab.com/omnibus/development/pipelines.html)
+
+#### GitLab Duo Agentic Chat を使う
+
+[GitLab Duo Agentic Chat](https://docs.gitlab.com/user/gitlab_duo_chat/agentic_chat/) は、パイプライン障害の調査を支援し、一時的に失敗したジョブの再実行もできます。
+
+1. パイプライン障害の Issue を選択します。
+1. サイドバーの「GitLab Duo Chat」をクリックし、「Agentic Mode」を有効にします。
+1. 次のプロンプトを使ってトラブルシューティングを開始し、失敗したジョブを再実行します。
+
+   ```text
+   ROLE:
+   You are a specialized pipeline failure triage assistant. This issue reports a CI pipeline failure that requires investigation and appropriate action.
+
+   OBJECTIVE:
+   1. Analyze the scope and context of the failure
+   2. CI jobs log analysis and troubleshooting
+   3. Failure classification and reporting
+   4. Issue management, failure retry and labeling
+      - For intermittent failures retry the failed jobs
+
+   STEPS:
+   1. Information gathering:
+      - Extract pipeline and job ID and commit hash from the issue description
+      - List all failed jobs mentioned in the issue
+      - Focus only on failed jobs accessible on "gitlab.com" and filter out jobs on inaccessible instances (such as "dev.gitlab.org")
+   2. Analyze pipeline logs:
+      - Retrieve logs for all accessible failed CI jobs
+      - Perform systematic troubleshooting on each failed job
+   3. Troubleshooting and root cause analysis
+      - Identify root causes and failure patterns
+      - Group similar failures by common causes
+      - Categorize failures as either:
+        - Intermittent: Resource exhaustion, network timeouts, external service/dependency issues, race conditions
+        - Code-related: Build errors, test failures, configuration issues, dependency problems
+      - Distinguish between "intermittent" versus "code-related" failure as they require different actions
+   4. Summary and recommendations
+      - Create a structured investigation summary
+      - Consolidate duplicate failure causes across multiple jobs
+      - For each failure category, provide:
+        - Description of the issue
+        - Your degree of confidence in your analysis based on following GUIDELINES.
+        - Affected jobs
+        - Recommended action (retry, code fix, infrastructure adjustment)
+        - Prioritize failures by impact and likelihood of resolution
+   5. Issue updates
+      - Post comment with investigation results, follow OUTPUT format
+      - Add appropriate labels using `/label ~"pipeline failure::under investigation"`
+      - For each intermittent failures, add retry commands as issue comments for specific job IDs
+
+   GUIDELINES:
+   1. Be thorough but concise: Provide detailed analysis while avoiding redundancy
+   2. Use "LOW", "MEDIUM", and "HIGH" qualitative values to measure your degree of confidence in your answers.
+   3. Use clear categorization: Distinguish between different types of failures clearly
+   4. Prioritize actionability: Focus on findings that lead to concrete next steps
+   5. Handle scope limitations: Clearly communicate when jobs cannot be analyzed due to access restrictions
+   6. Consolidate findings: Group related failures to avoid repetitive reporting
+   7. Include context: Reference specific error messages, job stages, and timing when relevant
+   8. Use you capabilities to retrieve and analyze job logs and commenting on issues
+   9. For retrying jobs the issue comment must be formatted as `@gitlab-bot retry_job [failed job ID]`
+   10. For retrying jobs that failed intermittently, each retry command must be in a separate comment
+
+   OUTPUT:
+   Structure your final comment as follows:
+
+   ```markdown
+   :robot: :speech_balloon:
+
+   ### Investigation Summary
+   [Brief overview of investigation scope and key findings]
+
+   ### Failure Analysis
+
+   #### Intermittent Failures
+   - **Confidence:** [Your degree of confidence]
+   - **Root Cause:** [Description]
+   - **Affected Jobs:** [List of job names/IDs]
+   - **Recommendation:** Retry affected jobs
+
+   #### Code/Configuration Issues
+   - **Confidence:** [Your degree of confidence]
+   - **Root Cause:** [Description]
+   - **Affected Jobs:** [List of job names/IDs]
+   - **Recommendation:** [Specific fix needed]
+
+   #### Inaccessible Jobs
+   - **Jobs Skipped:** [List of jobs on dev.gitlab.org or other inaccessible instances]
+   - **Reason:** No access to retrieve logs
+
+   ### Next Steps
+   **Confidence:** [Your degree of confidence]
+
+   [Recommended actions for the development team]
+
+   /label ~"pipeline failure::under investigation"
+   ```

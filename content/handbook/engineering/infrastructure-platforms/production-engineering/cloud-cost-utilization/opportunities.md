@@ -2,9 +2,9 @@
 title: "FinOps の機会"
 description: "GitLab 全体で FinOps の機会を追跡する方法：ライフサイクルのステージ、担当者、ラベル、ステータスノート"
 upstream_path: "/handbook/engineering/infrastructure-platforms/production-engineering/cloud-cost-utilization/opportunities/"
-upstream_sha: "be228760349beb5ac063e32579ee6507e09f8b6e"
-lastmod: "2026-11-24T16:49:11+01:00"
-translated_at: "2026-11-24T21:09:35+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-01T20:18:41+01:00"
+translated_at: "2026-12-05T09:36:40+00:00"
 translator: codex
 stale: false
 ---
@@ -237,7 +237,4 @@ Issue の説明では、金額を記載せずに機会を説明します。
 
 ## 機会を確認できる場所 {#where-to-see-opportunities}
 
-FY27 Q4 には、Engineering Portal のサービスページやチームページなどで、リーダーシップやチームが FinOps の機会をより把握しやすくする取り組みを進めています。[Backstage の FinOps の機会に関するエピック](https://gitlab.com/groups/gitlab-com/gl-infra/finops/-/work_items/136)を参照してください。
-
-- Issue ボード：[gitlab-com](https://gitlab.com/groups/gitlab-com/-/boards/11673784) と [gitlab-org](https://gitlab.com/groups/gitlab-org/-/boards/11673799) です。未完了の Issue のみを表示します。
-- Teamdeck：[FinOps の機会ペイン](https://gitlab-com.gitlab.io/gl-infra/finops/teamdeck/opportunities)（社内用）は、未完了とクローズ済みの Issue を、ステージ別に履歴とともに表示します。
+FY27 Q4 は、リーダーシップと各チームが FinOps の機会をより把握しやすくする取り組みを進めています。開発の進捗は、[Backstage の FinOps の機会に関するエピック](https://gitlab.com/groups/gitlab-com/gl-infra/finops/-/work_items/136)で確認できます。現在の機会の一覧は [Engineering Portal](https://portal.gitlab.net/finops/opportunities/list)（GitLab チームメンバー限定）で確認してください。一覧にはクローズ済みの機会も含まれ、ステージ、チーム、サービス、期日で絞り込めます。また、[gitlab-com](https://gitlab.com/groups/gitlab-com/-/boards/11673784) と [gitlab-org](https://gitlab.com/groups/gitlab-org/-/boards/11673799) の Issue ボードでは、未完了の Issue のみを確認できます。

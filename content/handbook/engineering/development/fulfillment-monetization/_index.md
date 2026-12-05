@@ -2,9 +2,9 @@
 title: Fulfillment と Monetization の業務の進め方
 description: "Fulfillment セクションと Monetization セクションに共通する、プロジェクト管理プロセス、Stable Counterpart、チャンネル。"
 upstream_path: "/handbook/engineering/development/fulfillment-monetization/"
-upstream_sha: dae94b0752e749cce0ad81e818ba66cae5ba4a11
-lastmod: "2026-10-19T18:59:08+11:00"
-translated_at: "2026-10-19T10:15:57Z"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-04T16:23:17-05:00"
+translated_at: "2026-12-05T09:56:04+00:00"
 stale: false
 translator: codex
 ---
@@ -52,7 +52,7 @@ translator: codex
 
 ### 計画 {#planning}
 
-[プロダクト開発タイムライン](/handbook/engineering/workflow/#product-development-timeline)に従い、月次のマイルストーンで計画します。各グループには、優先順位を付けた Issue とキャパシティを記載する[計画 Issue](https://gitlab.com/gitlab-org/fulfillment/meta/-/work_items/?sort=priority_desc&state=opened&label_name%5B%5D=Planning%20Issue&first_page_size=100)があります。26 日頃に PM と EM が候補の Issue をレビューし、ウェイトを付けます。1 日までにスコープを確定します。
+[プロダクト開発タイムライン](/handbook/engineering/workflow/#product-development-timeline)に従い、月次のマイルストーンで計画します。各グループには、優先順位を付けた Issue とキャパシティを記載する[計画 Issue](https://gitlab.com/gitlab-org/fulfillment/meta/-/work_items/?sort=priority_desc&state=opened&label_name%5B%5D=Planning%20Issue&first_page_size=100)があります。26 日頃に Product Manager（PM）と Engineering Manager（EM）が候補の Issue をレビューし、ウェイトを付けます。1 日までにスコープを確定します。
 
 エンジニアは、最初に `Deliverable` の Issue に取り組み、その後、マイルストーンに残っている Issue の上位から選びます。定期的な運用業務（監視ローテーション、トリアージ）は、キャパシティに算入するため、ウェイトを付けた Issue として計画します。
 
@@ -78,6 +78,12 @@ translator: codex
 | 13 | 依存関係と不明確な要件を伴う大きな変更です。実施を確約する前に分割してください。 |
 
 私たちは[予測可能性よりも開発速度](/handbook/engineering/development/principles/#velocity)を重視しますが、業務が部門横断にわたるため、80% の予測可能性を目指します。確信が持てない場合は、多めに見積もるか、[スパイク](/handbook/product/product-processes/#spikes)と実装の Issue に分割します。見積もりが変わった場合はすぐに修正し、PM に伝えてください。
+
+### エージェントを活用したソフトウェア開発 {#agentic-software-development}
+
+FY28 から、エンジニアはコードを手で編集する代わりに、エージェントを使ってコードを作成、テスト、改善します。時間のかかるタスクも最初から最後までエージェントに任せます。Engineering Manager もエージェントを使ってプロダクトのコードを改善します。
+
+全員がプロダクトの作り手です。PM は、チームで共有し長期にわたって更新していく仕様をもとに、動作するプロトタイプとプロダクト要件定義書（PRD）を提供します。デリバリーのプログラム管理は EM に移管します。Designer はプロトタイプを提供し、他のツールで UI の成果物を作る代わりに、本番コードのビジュアルコンポーネントに責任を持ちます。
 
 ### 毎週の非同期 Issue 更新 {#weekly-async-issue-updates}
 
@@ -106,7 +112,7 @@ Product Designers は [Product Design のワークフロー](/handbook/upstream-
 
 ### 振り返り {#retrospectives}
 
-月次の[非同期の振り返り](/handbook/engineering/careers/management/group-retrospectives/)を、8 日以降に [gl-retrospectives/fulfillment](https://gitlab.com/gl-retrospectives/fulfillment/issues/)で行い、その後、26 日頃にタイムゾーンを持ち回りにして、録画する同期ディスカッションを行います。グループは、特定の Issue やエピックについて、四半期ごとの[イテレーションの振り返り](/handbook/engineering/workflow/iteration/)を行うこともできます。
+月次の[非同期の振り返り](/handbook/engineering/careers/management/group-retrospectives/)を、毎月 9 日以降に [gl-retrospectives/fulfillment](https://gitlab.com/gl-retrospectives/fulfillment/issues/)で行い、その後、26 日頃にタイムゾーンを持ち回りにして、録画する同期ディスカッションを行います。グループは、特定の Issue やエピックについて、四半期ごとの[イテレーションの振り返り](/handbook/engineering/workflow/iteration/)を行うこともできます。
 
 ## オンボーディングと交流 {#onboarding-and-social}
 

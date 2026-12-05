@@ -2,9 +2,9 @@
 title: Tenant Scale グループ
 description: Tenant Scale グループに関する情報
 upstream_path: "/handbook/engineering/infrastructure-platforms/tenant-scale/"
-upstream_sha: 8fce82673398dbfad74c667e7b35eb75d101d55d
-lastmod: "2026-11-12T10:46:57+01:00"
-translated_at: "2026-11-14T08:41:43+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-04T16:16:14+01:00"
+translated_at: "2026-12-05T09:38:22+00:00"
 translator: claude
 stale: false
 ---
@@ -55,7 +55,3 @@ GitLab の次世代マルチテナント、水平スケーラブルな SaaS プ�
 ## ヘルプ要請
 
 Tenant Scale グループへのヘルプ要請プロセスがあります。[プロセス](request-for-help.md)を参照してください。
-
-## オペレーティングシステム
-
-グループ Tenant Scale の[オペレーティングシステム](./operating-system)は、一貫性があり効果的で摩擦の少ないエンジニアリング管理プラクティスのためのチームの中心的なフレームワークとして機能します。

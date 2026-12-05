@@ -2,11 +2,11 @@
 title: "Create:Code Review グループ"
 description: Create:Code Review グループは、Create ステージの Code Review グループに属するすべてのプロダクトカテゴリを担当しています。
 upstream_path: /handbook/engineering/devops/create/code-review/
-upstream_sha: 47aaa9097bf954de99cc92d1eb6eaa15e3d199ea
-translated_at: "2026-12-01T06:03:57+09:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:46:45+00:00"
 translator: claude
 stale: false
-lastmod: "2026-11-30T06:04:47+01:00"
+lastmod: "2026-12-02T17:50:51Z"
 ---
 
 Create:Code Review グループは、[DevOps ライフサイクル](/handbook/product/categories/#devops-stages)の [Create ステージ](/handbook/product/categories/#create-stage)の [Code Review グループ](/handbook/product/categories/#code-review-group)に属するプロダクトカテゴリのすべての側面を担当しています。
@@ -16,26 +16,11 @@ Create:Code Review グループは、[DevOps ライフサイクル](/handbook/pr
 ### サブ部門固有のページ
 
 - [バックエンド](/handbook/engineering/devops/create/code-review/backend/)
-- [フロントエンド](/handbook/engineering/devops/create/code-review/frontend/)
 
 ### カテゴリパフォーマンス指標
 
 - [コードレビューカテゴリ MAU](https://internal.gitlab.com/handbook/company/performance-indicators/product/dev-section/#createcode-review---category-mau---unique-users-using-merge-requests)（内部のみ）
 - [Editor Extension カテゴリ MAU](https://internal.gitlab.com/handbook/company/performance-indicators/product/dev-section/#createcode-review---editor-extension---category-mau)（内部のみ）
-
-## 作業 {#work}
-
-### 作業方法 {#how-we-work}
-
-一般的に、私たちは標準の GitLab [エンジニアリングワークフロー](/handbook/engineering/workflow/)を使用しています。Create:Code Review チームに連絡するには、関連プロジェクト（通常は [GitLab](https://gitlab.com/gitlab-org/gitlab)）に Issue を作成し、`~"group::code review"` ラベルと他の適切なラベル（`~devops::create`、`~section::dev`）を追加するのが最善です。その後、上記のリストの関連するプロダクトマネージャーおよび/またはエンジニアリングマネージャーに自由に ping してください。
-
-より緊急なアイテムには、Slack の [#g_create_code_review](https://gitlab.slack.com/archives/g_create_code-review) を使用してください。
-
-[カテゴリごとにサポートする機能はこちら。](/handbook/product/categories/features/#code-review)
-
-### ワークフローラベル
-
-{{% engineering/workflow-labels "group::code review" %}}
 
 ## ミーティング
 
@@ -57,7 +42,7 @@ Create:Code Review グループは、[DevOps ライフサイクル](/handbook/pr
 
 {{% include "includes/engineering/create-async-standup.md" %}}
 
-チームメンバーが 2 番目の質問に関連して言及された場合、成果物の Issue またはマージリクエストへのリンクを投稿することを奨励します。これにより他のチームメンバーが他の人が何に取り組んでいるかを理解でき、将来的に同様のものに遭遇した場合に良い参照ポイントを持てます。
+2 番目の質問への回答で成果物の Issue やマージリクエストに触れたら、そのリンクも投稿することを推奨します。これにより他のチームメンバーが他の人が何に取り組んでいるかを理解でき、将来的に同様のものに遭遇した場合に良い参照ポイントを持てます。
 
 ### 振り返り
 
@@ -102,7 +87,7 @@ PM 以外の安定したカウンターパートと必要に応じて密接に�
 これらの領域でマージリクエストを作成する前に、自分が変更に責任を持てるか確認してください。
 
 - **変更に責任を持てる場合。** AI ツールを使ったかどうかにかかわらず、差分を自分で説明し、レビューでの質問に答えられます（[自分自身として伝える](/handbook/engineering/infrastructure-platforms/ai_usage_principles/#communicate-as-yourself)を参照）。レビューを依頼する前に修正を検証してください。マージリクエストの説明では、実装の詳細を繰り返すのではなく、その変更がどのような問題を解決するのかを説明し、修正をどのように検証したかを記載してください。変更が大規模または複雑な場合や、私たちの機能の動作が変わる場合は、ドラフトとして作成し、レビュー可能にする前にグループと進め方について合意してください。Issue で相談することもできます。
-- **変更に責任を持てない場合。** [作業方法](#how-we-work)に記載のとおり、代わりに `~"group::code review"` ラベルを付けた Issue を作成してください。問題の再現手順を記載し、エージェントが修正案を作成していれば、そのリンクを添えてください。私たちは通常の作業と同様に計画に組み込むため、レビューよりも時間がかかります。
+- **変更に責任を持てない場合。** [作業方法](/handbook/engineering/ai/ai-coding/code-review/#how-we-work)に記載のとおり、代わりに `~"group::code review"` ラベルを付けた Issue を作成してください。問題の再現手順を記載し、エージェントが修正案を作成していれば、そのリンクを添えてください。私たちは通常の作業と同様に計画に組み込むため、レビューよりも時間がかかります。
 
 インシデントや `master` の不具合への対応など、優先度の高い修正は、この手続きの完了を待つ必要はありません。作成者がその領域に不慣れな場合でも、修正が正しく機能するようにグループが支援します。
 
@@ -113,7 +98,7 @@ PM 以外の安定したカウンターパートと必要に応じて密接に�
 Code Review グループはサポートチームによってオープンされた[ヘルプリクエスト（RFH）](https://gitlab.com/gitlab-com/request-for-help)への対応に責任があります。
 これらのリクエストは通常、顧客が直面している問題を解決するためのものです。
 
-重要でないサポートリクエストが Slack 経由で届いた場合は、より良い透明性と効率的な追跡・解決のために、グループの RFH（[テンプレートリンク](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-CodeReview)）をオープンするよう報告者に案内してください。
+簡単には対応できないサポート依頼が Slack 経由で届いた場合は、グループ宛ての RFH を[テンプレート](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-CodeReview)から作成するよう依頼者に案内してください。対応状況を共有しやすくなり、追跡と解決を効率的に進められます。
 
 RFH ワークフロー:
 
