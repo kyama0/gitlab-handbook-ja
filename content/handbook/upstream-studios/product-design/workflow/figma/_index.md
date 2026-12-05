@@ -2,24 +2,26 @@
 title: Product Designer のデザインツール
 description: "Product Designer のためのデザインツールに関する情報。"
 upstream_path: /handbook/upstream-studios/product-design/workflow/figma/
-upstream_sha: 4684d72f27f3401d3ae72a26d72ae46eaeaab929
-lastmod: "2026-10-14T14:35:19-07:00"
-translated_at: "2026-10-17T21:06:41Z"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-03T12:47:46-06:00"
+translated_at: "2026-12-05T17:01:26+09:00"
 translator: codex
 stale: false
 ---
+
+Product Designer はエンジニアとともに本番コードを実装し、出荷します（[Product Design のワークフロー](/handbook/upstream-studios/product-design/workflow/)の「実装と出荷」を参照）。[コラボレーションモデル](/handbook/upstream-studios/product-design/workflow/collaboration-model/)、[AI の活用](/handbook/upstream-studios/how-we-work/ai-usage/)、[コード変更の手順ガイド](/handbook/product/ux/ux-resources/designers-step-by-step-guide-to-make-code-changes/)を参照してください。Figma と FigJam はその周辺の作業を支えます。
 
 ## Figma と FigJam
 
 **注: 特に明記がない限り、このセクションの `Figma` に関する情報は `FigJam` にも適用されます。**
 
-主なデザインツールは [Figma](https://www.figma.com/) です。UX Department の product designer または product design manager には、Professional Figma ライセンスと Figma の GitLab チームへのアクセス権があります。オンボーディング中に GitLab のメールアカウント宛てに送られる招待を承諾する以外に、必要なことはありません。
+私たちは、初期の探索、多様なコンセプト案の検討、図の作成に [Figma](https://www.figma.com/) を使います。プロダクトデザインの主な成果物は Figma で作るものではなく、ソリューションを形にした、動作するプロトタイプと本番コードです。UX 部門の Product Designer と Product Design Manager には、Figma の Professional ライセンスと、Figma 上の GitLab チームへのアクセス権があります。オンボーディング中に GitLab のメールアカウントに届く招待を承諾するだけで利用できます。
 
 GitLab の他のメンバーは、ファイル URL を共有するか、メールで直接招待するとファイルにアクセスできます。ただし、付与する権限は「閲覧可」のみにしてください。「編集可」の権限を持つ人は有料シートとみなされ、承認が必要です。「閲覧可」の権限があるユーザーも、デザインファイルにコメントし、検査できます。
 
 チームメンバーを FigJam ボードでの協働に招待する場合は、[オープンセッション](https://help.figma.com/hc/en-us/articles/4410786053911-Invite-visitors-to-an-open-session)を開始します。この機能により、ボードでオープンセッションが有効化され、ボードへのリンクを共有すると、FigJam ライセンスの有無にかかわらずチームメンバーが編集アクセスを得られます。オープンセッションは 1 回につき **24 時間** のみ実行されます。複数日にわたってチームメンバーがファイルを編集できるようにするには、毎日オープンセッションを再開する必要があります。
 
-FigJam ボードの情報を安全に保つことに懸念がある場合は、[パスワード保護](https://help.figma.com/hc/en-us/articles/5726720100247-Add-password-protection-to-files)を追加できます。これにより、オープンセッションが有効なときにボードを編集できるのは、パスワードを持つ人だけになります。
+FigJam ボードでの情報共有が SAFE に準拠しているか不安な場合は、[パスワード保護](https://help.figma.com/hc/en-us/articles/5726720100247-Add-password-protection-to-files)を追加できます。これにより、オープンセッションが有効なときにボードを編集できるのは、パスワードを持つ人だけになります。
 
 GitLab には公開 Figma プロフィールがあり、誰でも私たちが公開したファイルを複製またはリミックスできます。GitLab チームセクションの Community タブでプロフィールを表示するか、https://www.figma.com/@GitLab にアクセスしてください。
 

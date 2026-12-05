@@ -2,9 +2,9 @@
 title: UX リソース
 description: "Upstream Studios の一部である Product Design、UX Research、Technical Writing、Design System の各 UX チームメンバー向けのリソースとツール。"
 upstream_path: /handbook/product/ux/ux-resources/
-upstream_sha: cc6de46eb0003927fce00d6bb2ac38cf31e1cffd
-lastmod: "2026-11-18T08:57:11-08:00"
-translated_at: "2026-11-18T21:13:27+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-03T12:47:46-06:00"
+translated_at: "2026-12-05T17:05:39+09:00"
 translator: codex
 stale: false
 ---
@@ -15,10 +15,10 @@ stale: false
 
 ### ワークフローとオペレーション
 
-- [プロダクトデザイナーのワークフロー](/handbook/upstream-studios/product-design/workflow/) - 日々のデザインプロセスとコラボレーション
-- [プロダクトデザインオペレーション](/handbook/upstream-studios/product-design/operations/) - Issue 管理、ラベリング、スケジューリング
-- [UX リサーチャーのワークフロー](/handbook/upstream-studios/experience-research/)
-- [テクニカルライティングのワークフロー](/handbook/marketing/product-and-technical-marketing/technical-writing/)
+- [Product Designer のワークフロー](/handbook/upstream-studios/product-design/workflow/) - 日々のデザインプロセスとコラボレーション
+- [Product Design Operations](/handbook/upstream-studios/product-design/operations/) - Issue 管理、ラベリング、スケジューリング
+- [UX Researcher のワークフロー](/handbook/upstream-studios/experience-research/)
+- [Technical Writing のワークフロー](/handbook/marketing/product-and-technical-marketing/technical-writing/)
 - [UX オペレーション](/handbook/upstream-studios/operations/) - 人員計画、調達、ラベル、カレンダー
 
 ### デザインシステム
@@ -44,7 +44,7 @@ stale: false
 
 ### UX Research Library
 
-[UX Research Library](https://uxr-library.com) には、GitLab の UX リサーチャーが実施したすべてのリサーチが含まれています。AI チャットを通じてインサイトを見つけたい場合は、左ナビの Research Agent を確認してください。（GitLab FTE 内部リンク）
+[UX Research Library](https://uxr-library.com) には、GitLab の UX Researcher が実施したすべてのリサーチが含まれています。AI チャットを通じてインサイトを見つけたい場合は、左ナビの Research Agent を確認してください。（GitLab FTE 内部リンク）
 
 ### Jobs to Be Done (JTBD)
 
@@ -62,9 +62,13 @@ stale: false
 
 ### ツール
 
+#### GDK、Caproni、コーディングエージェント {#gdk-caproni-and-coding-agents}
+
+Product Designer はエンジニアと一緒に実装します（[Product Design のワークフロー](/handbook/upstream-studios/product-design/workflow/)の「実装と出荷」を参照）。[GitLab Development Kit（GDK）](https://gitlab-org.gitlab.io/gitlab-development-kit/) または [Caproni](https://gitlab-org.gitlab.io/caproni/gitlab/) で GitLab をローカルで実行し、Claude Code などのコーディングエージェントに作業させます。タスクを丸ごと任せ、成果物をレビューしてください。[コード変更の手順ガイド](/handbook/product/ux/ux-resources/designers-step-by-step-guide-to-make-code-changes/)では、ローカルの変更からマージリクエストまでの流れを説明しています。
+
 #### Figma
 
-私たちはデザインとプロトタイピングに [Figma](https://www.figma.com/design/) を使用します。[Pajamas UI kit](https://www.figma.com/file/qEddyqCrI7kPSBjGmwkZzQ/Pajamas-UI-Kit) には、GitLab のデザインシステムである [Pajamas](https://design.gitlab.com/) のデザインアセット、コンポーネント、スタイルが含まれています。さらに、デザイナーがデザインファイルを GitLab の Issue に直接アップロードできる [Figma プラグイン](https://www.figma.com/community/plugin/860845891704482356/GitLab)も利用できます。すべてのプロダクトデザイナーはオンボーディング中に Figma へのアクセスを受け取るはずです。必要なアクセスがない場合は、マネージャーに連絡してください。プロダクトデザイナーではないが閲覧アクセス（コメントを残す機能を含む）が欲しい場合は、無料の Figma アカウントを作成し、ステージグループのデザイナーに該当ファイルへのリンクを依頼してください。
+私たちは、初期の探索や多様なコンセプト案の検討に [Figma](https://www.figma.com/design/) を使います。デザインの主な成果物は、ソリューションを形にした、動作するプロトタイプと本番コードです。[Pajamas UI Kit](https://www.figma.com/file/qEddyqCrI7kPSBjGmwkZzQ/Pajamas-UI-Kit)には、GitLab のデザインシステムである [Pajamas](https://design.gitlab.com/) のデザインアセット、コンポーネント、スタイルが含まれています。すべての Product Designer がオンボーディング中に Figma へのアクセス権を付与されます。必要なアクセス権がない場合は Lumos で申請してください。
 
 Figma の管理者とそのロールのスコープは以下のように定義されています。
 
@@ -79,11 +83,11 @@ Figma の管理者とそのロールのスコープは以下のように定義�
 
 私たちは、デザインフィードバックの収集、ワークフローのマッピング、ブレインストーミング、アフィニティマッピング、その他ビジュアルでホワイトボードのようなワークスペースが必要なあらゆる場面で [Figjam](https://www.figma.com/figjam/) を使用します。
 
-UX 部門の全員とすべてのプロダクトマネージャーは、新しい Figjam ボードを作成できる Figma アカウントを取得できます。Figma アカウントを持たないチームメンバーからフィードバックを得るために Figjam ボードを共有したい場合は、共有ダイアログから匿名リンクを送信できます。
+UX 部門の全員とすべての Product Manager は、新しい Figjam ボードを作成できる Figma アカウントを取得できます。Figma アカウントを持たないチームメンバーからフィードバックを得るために Figjam ボードを共有したい場合は、共有ダイアログから匿名リンクを送信できます。
 
 #### AI ツール
 
-いつ AI を使うか、ベストプラクティス、避けるべきこと、AI をヘルパーとして使いながらユーザーを中心に保つ方法について学ぶには、[AI の使用](/handbook/upstream-studios/how-we-work/ai-usage/)を参照してください。
+タスクを丸ごとエージェントに委任する方法、プロトタイプや本番コードを一緒に構築する方法、避けるべきこと、ユーザーを中心に据え続ける方法については、[AI の活用](/handbook/upstream-studios/how-we-work/ai-usage/)を参照してください。
 
 #### Dovetail
 
@@ -99,8 +103,8 @@ UX 部門の全員とすべてのプロダクトマネージャーは、新し�
 
 ### チュートリアル
 
-- [プロダクトデザイナー向けの技術チュートリアル](https://www.youtube.com/playlist?list=PL05JrBw4t0Kq-bYO9jCJaN45BBpzWSLAQ) - ベストプラクティスの動画プレイリスト
-- [コード変更を行うためのステップバイステップガイド](/handbook/product/ux/ux-resources/designers-step-by-step-guide-to-make-code-changes/)
+- [Product Designer 向けの技術チュートリアル](https://www.youtube.com/playlist?list=PL05JrBw4t0Kq-bYO9jCJaN45BBpzWSLAQ) - ベストプラクティスの動画プレイリスト
+- [コード変更の手順ガイド](/handbook/product/ux/ux-resources/designers-step-by-step-guide-to-make-code-changes/) - コーディングエージェントを使い、ローカルの変更から本番コードのマージリクエストを作成するまで
 
 ### YouTube チャンネル
 

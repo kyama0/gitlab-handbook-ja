@@ -1,11 +1,11 @@
 ---
 title: "Data Team プログラム"
 upstream_path: /handbook/enterprise-data/organization/programs/
-upstream_sha: "ab93800e4c241789ac67785899fa20ffa1eb0854"
-translated_at: "2026-11-05T14:38:43.466178+00:00"
+upstream_sha: "2acb6a36f5913874b3efaee9e3cfab167323ea96"
+translated_at: "2026-12-05T08:19:01+00:00"
 translator: claude
 stale: false
-lastmod: "2026-11-04T20:19:30+01:00"
+lastmod: "2026-12-04T18:49:25+01:00"
 ---
 
 ## <i class="far fa-paper-plane"></i>はじめに {#introduction}
@@ -25,12 +25,12 @@ lastmod: "2026-11-04T20:19:30+01:00"
 GitLab にオンボーディングし、Engineer、Analyst、または Developer としてデータプログラムで作業する場合は、以下の手順に従ってください。
 
 1. [GitLab Data Analytics](https://gitlab.com/gitlab-data/analytics/-/issues)で `Data Onboarding` テンプレートを使用して新しい Issue を開いてください。
-1. Issue にわかりやすい名前を付けてください: `あなたの名前 - Data Onboarding`
+1. Issue にわかりやすい名前を付けてください: `Your Name - Data Onboarding`
 1. 関連コンテンツを追加・削除するために Manager に Issue を割り当ててください
 
 ## <i class="far fa-newspaper"></i> データ PoV（Proof of Value）ガイド {#data-proof-of-value-guide}
 
-Data Team は、[データプラットフォーム](/handbook/enterprise-data/platform)または幅広い[テクノロジースタック](/handbook/business-technology/tech-stack-applications/)への追加を検討しているすべての新技術に対して、Proof of Value 評価（PoV）を実施します。このガイドは、PoV を効率的に実施し、優れた結果を得るための参考としてご活用ください。
+Data Team は、[データプラットフォーム](/handbook/enterprise-data/platform)または幅広い[Tech Stack](/handbook/business-technology/tech-stack-applications/)への追加を検討しているすべての新技術に対して、Proof of Value 評価（PoV）を実施します。このガイドは、PoV を効率的に実施し、優れた結果を得るための参考としてご活用ください。
 
 ### フェーズ 1: 価値の算出と要件の定義 {#phase-1-calculate-value-and-define-requirements}
 
@@ -70,7 +70,7 @@ Data Team は、[データプラットフォーム](/handbook/enterprise-data/pl
 
 ### フェーズ 6: まとめ {#phase-6-wrap-up}
 
-`未定義`
+`To Be Defined`
 
 ## <i class="far fa-newspaper"></i> データガイドと関連リソース {#data-guides-and-related-resources}
 
@@ -79,7 +79,7 @@ Data Team は、[データプラットフォーム](/handbook/enterprise-data/pl
 | [データカタログ](/handbook/enterprise-data/data-governance/data-catalog/) | ダッシュボード、データセット、分析プロジェクトのカタログ |
 | [Product Managers 向けデータ](/handbook/enterprise-data/organization/programs/data-for-product-managers/) | Product Managers を支援するための情報 |
 | [プロダクト分析向けデータ](/handbook/product/groups/product-analysis/) | Product Analysts を支援するための情報 |
-| [Analytics Instrumentation Group](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/) | Analytics Instrumentation チームに関する情報 |
+| [Analytics Instrumentation Group](/handbook/engineering/gitlab-brain/event-platform/analytics-instrumentation/) | Analytics Instrumentation チームに関する情報 |
 | [Marketing Analysts 向けデータ](/handbook/enterprise-data/marketing-analytics/) | Marketing Analysts を支援するための情報 |
 | [Sales Analysts 向けデータ](/handbook/sales/field-operations/sales-strategy/) | Sales Analysts を支援するための情報 |
 | [データトリアージ](/handbook/enterprise-data/how-we-work/triage/) | 分析用のデータプラットフォームの可用性を確保するための日次プロセス |

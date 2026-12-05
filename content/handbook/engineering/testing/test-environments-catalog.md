@@ -1,11 +1,11 @@
 ---
 title: "GitLab テスト環境カタログ"
 upstream_path: "/handbook/engineering/testing/test-environments-catalog/"
-upstream_sha: "a15c0bfc1dd89fbbe4aff8969605eb60ab63f1ca"
-translated_at: "2026-07-16T21:18:58Z"
+upstream_sha: "2acb6a36f5913874b3efaee9e3cfab167323ea96"
+translated_at: "2026-12-05T08:28:20+00:00"
 translator: codex
 stale: false
-lastmod: "2026-07-16T17:32:44-03:00"
+lastmod: "2026-12-03T23:57:32Z"
 ---
 
 このページは .com、セルフマネージド、Dedicated プラットフォーム向けに GitLab で利用可能なテスト環境のカタログを提供します。
@@ -427,7 +427,7 @@ Dedicated インフラ変更向けのエフェメラル環境。E2E スモーク
 
 | タイプ | ステータス | プラットフォーム | URL | オーナー/DRI | プロジェクト | Cells | アクセス |
 |------|--------|----------|-----|-----------|---------|-------|--------|
-| エフェメラル | N/A | Kubernetes（Cloud Native） | N/A（エフェメラル） | `group::operate` | [GitLab Charts](https://gitlab.com/gitlab-org/charts/gitlab) | 無効 | CI で自動 |
+| エフェメラル | N/A | Kubernetes（Cloud Native） | N/A（エフェメラル） | `group::application lifecycle` | [GitLab Charts](https://gitlab.com/gitlab-org/charts/gitlab) | 無効 | CI で自動 |
 
 **目的:** Helm chart 検証
 
@@ -441,7 +441,7 @@ Dedicated インフラ変更向けのエフェメラル環境。E2E スモーク
 
 | タイプ | ステータス | プラットフォーム | URL | オーナー/DRI | プロジェクト | Cells | アクセス |
 |------|--------|----------|-----|-----------|---------|-------|--------|
-| エフェメラル | N/A | OpenShift | N/A（エフェメラル） | `group::operate` | [GitLab Operator](https://gitlab.com/gitlab-org/cloud-native/gitlab-operator) | 無効 | CI で自動 |
+| エフェメラル | N/A | OpenShift | N/A（エフェメラル） | `group::application lifecycle` | [GitLab Operator](https://gitlab.com/gitlab-org/cloud-native/gitlab-operator) | 無効 | CI で自動 |
 
 **目的:** OpenShift および Kubernetes クラスターでの GitLab Operator 検証
 

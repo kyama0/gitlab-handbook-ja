@@ -1,9 +1,9 @@
 ---
 title: GitLab リリース
 upstream_path: /handbook/engineering/releases/
-upstream_sha: 6eef8dbb6a0d15167aa5378f476b04cd38b78675
-lastmod: "2026-07-02T17:44:09-06:00"
-translated_at: "2026-07-10T07:06:25+09:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-03T19:15:13Z"
+translated_at: "2026-12-05T08:23:24+00:00"
 translator: claude
 stale: false
 ---
@@ -14,9 +14,11 @@ stale: false
 
 GitLab には 3 つの異なるリリースタイプがあります:
 
-1. **[マンスリーリリース](/handbook/engineering/releases/monthly-releases/)**: 毎月第 3 木曜日に公開される GitLab バージョン（XX.YY.0）で、[GitLab.com へのデプロイ](/handbook/engineering/deployments-and-releases/deployments/)が成功した新機能、バグ修正、パフォーマンス改善を含みます。
+1. **[マンスリーリリース](/handbook/engineering/releases/monthly-releases/)**: 毎月第 3 木曜日に公開される GitLab バージョン（XX.YY.0）で、[GitLab.com へのデプロイ](/handbook/engineering/deployments-and-releases/deployments/)に成功した新機能、バグ修正、パフォーマンス改善を含みます。Self-Managed と Dedicated では、GitLab.com で安定稼働しているコードからスナップショットを作成し、毎月リリースする方式への移行を進めています。
 1. **[パッチリリース](/handbook/engineering/releases/patch-releases/)**: [メンテナンス対象バージョン](https://docs.gitlab.com/policy/maintenance/#maintained-versions)向けのバグ修正とセキュリティ更新で、月に 2 回公開されます。
 1. **[内部リリース](/handbook/engineering/releases/internal-releases/)**: [是正 SLA](/handbook/security/product-security/vulnerability-management/sla/) 内で GitLab Dedicated に高重大度の修正を提供するためのプライベートリリース。
+
+新機能は原則としてモジュール化されたサービスとして構築し、担当チームが GitLab.com に個別にデプロイします。各サービスについては、スナップショットの作成時点で GitLab.com で安定稼働しているバージョンを月次リリースに含める予定です。
 
 ## リリースポリシー {#release-policy}
 
@@ -92,7 +94,8 @@ GitLab は[セマンティックバージョニング](https://semver.org/)に�
 
 | チーム | 責任 |
 |------|----------------|
-| [Release Team](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/) | デプロイ、プロセス調整、ポリシー準拠リリースの実行 |
+| [Release Team](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/) | モノリスのデプロイとリリース用ツールの管理、ポリシーに準拠したリリースの実行 |
+| 機能チーム | 担当するモジュール化されたサービスのデプロイと運用 |
 | Infrastructure | 環境の更新 |
 | Security | 脆弱性の修正と開示の調整 |
 | Product | 機能の準備状況、機能が期限を逃したときの遅延のオーナーシップ |
@@ -114,8 +117,9 @@ GitLab は[セマンティックバージョニング](https://semver.org/)に�
 * **メンテナンス対象バージョン**: [メンテナンスポリシー](https://docs.gitlab.com/policy/maintenance/#maintained-versions)の対象となる GitLab バージョン。
 * **[バックポート](/handbook/engineering/releases/backports/)**: 最近のバージョンからのバグまたはセキュリティ修正で、古いバージョンに適用されるもの。
 * **[安定版ブランチ](/handbook/engineering/releases/stable_branches/)**: 顧客に提供される GitLab リリースパッケージのソース。
-* **[自動デプロイ](/handbook/engineering/deployments-and-releases/deployments/)**: アプリケーションの変更を GitLab.com にデプロイする GitLab プロセス。
-* **[リリースマネージャー](/handbook/engineering/releases/release-managers/)**: GitLab リリースと GitLab.com へのデプロイの DRI。
+* **スナップショットリリース**：GitLab.com で安定稼働しているコードから作成する Self-Managed と Dedicated 向けの月次リリースです。GitLab は月次リリースをこの方式に移行しつつあります。
+* **[自動デプロイ](/handbook/engineering/deployments-and-releases/deployments/)**: GitLab.com のモノリスに加えた変更を GitLab.com にデプロイするための GitLab のプロセスです（モジュール化されたサービスは担当チームがデプロイします）。
+* **[リリースマネージャー](/handbook/engineering/releases/release-managers/)**: GitLab のリリースと GitLab.com のモノリスのデプロイを担当する DRI。
 
 ## リソース {#resources}
 

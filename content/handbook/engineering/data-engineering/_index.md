@@ -2,9 +2,9 @@
 title: "Data Engineering and Monetization"
 description: "あらゆる展開モデルで GitLab をスケールし、インテリジェントなマネタイゼーションを実現する、運用・分析両面の統合データ基盤を構築します。"
 upstream_path: /handbook/engineering/data-engineering/
-upstream_sha: "e8a5a866cb11056dc11bec53f53747ceddafc748"
-lastmod: "2026-10-05T12:56:44-07:00"
-translated_at: "2026-10-08T21:04:47+00:00"
+upstream_sha: "2acb6a36f5913874b3efaee9e3cfab167323ea96"
+lastmod: "2026-12-04T18:49:25+01:00"
+translated_at: "2026-12-05T08:21:20+00:00"
 translator: claude
 stale: false
 ---
@@ -24,18 +24,20 @@ flowchart LR
     DEAM[Data Engineering and Monetization]
     click DEAM "/handbook/engineering/data-engineering/"
 
-    DEAM --> AN[Analytics]
-    click AN "/handbook/engineering/data-engineering/analytics"
+    DEAM --> AN[GitLab Brain]
+    click AN "/handbook/engineering/gitlab-brain/"
     DEAM --> MON[Monetization]
     DEAM --> DE[Database Excellence]
     click DE "/handbook/engineering/data-engineering/database-excellence/"
 
-    AN --> AI[Analytics Instrumentation]
-    click AI "/handbook/engineering/data-engineering/analytics/analytics-instrumentation"
-    AN --> Optimize
-    click Optimize "/handbook/engineering/data-engineering/analytics/optimize"
-    AN --> PI[Platform Insights]
-    click PI "/handbook/engineering/data-engineering/analytics/platform-insights"
+    AN --> EP[Event Platform]
+    click EP "/handbook/engineering/gitlab-brain/event-platform/"
+    AN --> DI[Data Infrastructure]
+    click DI "/handbook/engineering/gitlab-brain/data-infrastructure/"
+    AN --> SR[Search & Retrieval]
+    click SR "/handbook/engineering/gitlab-brain/search/"
+    AN --> INT[GitLab Intelligence]
+    click INT "/handbook/engineering/gitlab-brain/intelligence/"
 
     MON --> Growth
     click Growth "/handbook/engineering/development/growth"

@@ -2,9 +2,9 @@
 title: "Self-Managed Database チーム"
 description: "Self-Managed Database チームは、Self-Managed のお客様にデータベースの状態を把握する手段、より高速なデータベースマイグレーション、アップグレードにかかる時間の予測を提供します。"
 upstream_path: /handbook/engineering/data-engineering/database-excellence/self-managed-database/
-upstream_sha: cc6de46eb0003927fce00d6bb2ac38cf31e1cffd
-lastmod: "2026-11-19T08:22:09+13:00"
-translated_at: "2026-11-18T21:24:36+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-04T14:29:19+13:00"
+translated_at: "2026-12-05T08:21:20+00:00"
 translator: codex
 stale: false
 ---
@@ -15,7 +15,7 @@ Self-Managed Database チームは、[Database Health](/handbook/engineering/dat
 
 ### データベースの状態の可視化 {#database-state-visibility}
 
-私たちは、Self-Managed の管理者がデータベースの状態を把握できるようにし、安心してアップグレードし、アップグレードの間もデータベースの健全性を維持できるようにします。アップグレード前には、データベース、そのオブジェクト、設定の整合性をチェックします。アップグレードの間には、データベースのパフォーマンスと動作をチェックします。データベースの健全性と各問題の重大度を、管理者とサポートがプロダクト内の 1 か所で確認できるようにします。問題の検出は、私たちが責任を持って提供するものです。可能な場合は、見つかった問題を解決できるように管理者を案内するか、自動的に修正します。その結果、アップグレードの失敗、データベースのインシデント、データベース関連のサポートチケットが減少します。
+私たちは、Self-Managed の管理者がデータベースの状態を把握できるようにし、安心してアップグレードし、次のアップグレードまでの通常運用中もデータベースの健全性を維持できるようにします。アップグレード前には、データベース、そのオブジェクト、設定の整合性をチェックします。アップグレードと次のアップグレードの間は、データベースのパフォーマンスと動作をチェックします。データベースの健全性と各問題の重大度を、管理者とサポートがプロダクト内の 1 か所で確認できるようにします。問題の検出は、私たちが責任を持って提供するものです。可能な場合は、見つかった問題を解決できるように管理者を案内するか、自動的に修正します。その結果、アップグレードの失敗、データベースのインシデント、データベース関連のサポートチケットが減少します。
 
 ### マイグレーションのテスト {#migration-testing}
 
@@ -46,14 +46,16 @@ Self-Managed Database チームは、[Database Health](/handbook/engineering/dat
 - 私たちは各月次マイルストーンの開始前に計画を立てます。
 - 私たちは毎週チェックインを行い、チーム内で最新情報を共有します。
 
+Engineering Manager（EM）は、チームの成果を予定どおり届けるためのプログラム管理を担います。EM は大きな課題を実行可能な作業に分け、各作業の担当者、受け入れ基準、提供日を明確にします。Product Manager（PM）は、プロダクトの定義、顧客との対話、プロダクトの利用がどこまで広がったかという成果に責任を持ちます。
+
 ### ワークフロー {#workflow}
 
 [プロダクト開発フロー](/handbook/product-development/how-we-work/product-development-flow/#workflow-summary)の以下のビルドステージラベルを使用します。
 
 | ラベル | 用途 |
 | --- | --- |
-| `~"workflow::planning breakdown"` | エンジニアが Issue を分解して[見積もり](#estimation)できる状態になったとき、Product Manager（PM）が付けます。 |
-| `~"workflow::ready for development"` | Issue の分解とスケジュール設定が完了したとき、Engineering Manager（EM）または PM が付けます。 |
+| `~"workflow::planning breakdown"` | エンジニアが Issue を分解して[見積もり](#estimation)できる状態になったとき、EM が付けます。 |
+| `~"workflow::ready for development"` | Issue の分解とスケジュール設定が完了したとき、EM が付けます。 |
 | `~"workflow::in dev"` | ドキュメント作成を含め、Issue の作業を開始したとき、エンジニアが付けます。 |
 | `~"workflow::in review"` | Issue に関連するすべての MR がレビュー中になったとき、エンジニアが付けます。 |
 | `~"workflow::verification"` | MR がマージされ、変更をステージングまたは本番環境で検証する必要があるとき、エンジニアが付けます。 |
@@ -62,17 +64,17 @@ Self-Managed Database チームは、[Database Health](/handbook/engineering/dat
 
 ### マイルストーンの計画とタイムライン {#milestone-planning-and-timeline}
 
-私たちは[プロダクト開発のタイムライン](/handbook/engineering/workflow/#product-development-timeline)に従います。私たちの成果を [GitLab Self-Managed のリリースサイクル](https://about.gitlab.com/upcoming-releases/)に沿ってリリースするためです。現在のマイルストーンの最後の 2 週間で、次のマイルストーンを計画します。次のマイルストーンが始まると、開発を開始します。
+私たちは[プロダクト開発のタイムライン](/handbook/engineering/workflow/#product-development-timeline)に従います。Self-Managed のリリースは、GitLab.com の安定したコードから毎月作成するスナップショットです。そのため、私たちの変更はまず GitLab.com に反映され、次の[月次リリース](/handbook/engineering/releases/monthly-releases/)で Self-Managed のお客様に届きます。これら 2 つのプロセスの関係は、[デプロイとリリース](/handbook/engineering/deployments-and-releases/)のページで説明しています。現在のマイルストーンの最後の 2 週間で、次のマイルストーンを計画します。次のマイルストーンが始まると、開発を開始します。
 
 #### 計画と分解のフェーズ {#planning-and-breakdown-phase}
 
 このフェーズは、現在のマイルストーンが終わる 2 週間前に始まります。
 
 1. 初期計画
-    1. PM: マイルストーン計画の Issue を作成し、マイルストーンの目標とテーマを追加します。
-    1. PM: プロダクトの Issue を追加し、優先順位を付けます。
-    1. EM: エンジニアリングの Issue と優先度の高いバグを追加し、優先順位を付けます。
-    1. EM と PM: 計画 Issue に記載された Issue だけがマイルストーンに含まれていることを確認します。
+    1. EM：PM の意見を取り入れてマイルストーン計画の Issue を作成し、マイルストーンの目標とテーマを記載します。
+    1. PM：プロダクトの Issue に優先順位を付けます。
+    1. EM：エンジニアリングの Issue と優先度の高いバグを追加して優先順位を付け、PM が優先順位を付けたプロダクトの Issue も追加します。
+    1. EM：計画 Issue に記載された Issue だけがマイルストーンに含まれていることを確認します。EM と PM は対象範囲について合意します。
 1. 分解とウェイトの設定
     1. EM: 設定から 6 か月を超えたウェイトを削除し、ウェイトが未設定の Issue を `~"workflow::planning breakdown"` に移動します。
     1. エンジニア: 解決策の提案がなければ追加し、自分の[見積もり](#estimation)を追加し、質問し、ブロッカーへのリンクを追加し、必要に応じて Issue を分解します。
@@ -97,6 +99,16 @@ Self-Managed Database チームは、[Database Health](/handbook/engineering/dat
 #### 期限 {#due-dates}
 
 私たちは、提供予定時期をステークホルダーに伝えるために、Issue に期限を追加することがあります。期限はチームにプレッシャーをかけるものではありません。また、イテレーションに時間の上限を設けるためにも期限を使用します。たとえば、期限を 1 か月ではなく 1 週間にすると、より小さなイテレーションを見いだすのに役立ちます。
+
+### エージェントを活用した開発 {#agentic-development}
+
+私たちは[エージェントを活用した開発](/handbook/engineering/development/principles/#develop-with-agents)の方針に従います。FY28（2027 年 2 月）から、すべてのエンジニアはコードを手作業で編集する代わりに、エージェントを使ってコードを書き、テストし、改善します。
+
+- エンジニアは、時間のかかる作業をひとまとまりにしてエージェントに委任します。成果、制約、受け入れ基準を定め、次の確認時点までは逐一指示せずにエージェントに作業を任せます。
+- エンジニアは、エージェントが書いたコードも含め、リリースするすべてのものの設計、品質、セキュリティ、信頼性に責任を持ち続けます。
+- EM はエージェントを使ってコードベースを監査し、バグ修正、リファクタリング、テストなどのプロダクトコードの改善を、レビューとマージまで進めます。EM はエージェントを活用する作業手順をエンジニアに指導し、作業の妨げを取り除きます。
+- すべての変更で、該当する自動チェックを通過する必要があります。パイプラインが成功し、セキュリティスキャンで問題が検出されず、変更行のテストカバレッジが 100% に近く、新しい動作の機能テストが通っていることが条件です。
+- GitLab がリスクベースのレビューに移行する中、私たちは[コードレビューガイドライン](/handbook/engineering/workflow/code-review/)に従います。データベーススキーマの変更はリスクが高いため、独立した 2 人目の人間のレビュアーが必要です。これは、[Database Architecture](/handbook/engineering/data-engineering/database-excellence/database-architecture/) チームが調整するデータベースレビューに加えて必要になります。
 
 ### 見積もり {#estimation}
 

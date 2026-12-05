@@ -3,9 +3,9 @@ title: "エンジニアリングのエラーバジェット"
 description: "エラーバジェットは、1 四半期内にサービスの信頼性をどこまで低下させてもよいかを定める、明確で客観的な指標を提供します。"
 translator: claude
 upstream_path: "/handbook/engineering/error-budgets/"
-upstream_sha: d717b9da633f2989a0b1854384a69a0c31bae680
-lastmod: "2026-11-06T14:28:38+01:00"
-translated_at: "2026-11-07T00:30:58.726577+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-04T12:53:36-08:00"
+translated_at: "2026-12-05T08:21:20+00:00"
 stale: false
 ---
 
@@ -23,7 +23,7 @@ Google の SRE ブックは全般的に推奨される読み物です。[「エ�
 
 これも私たちが目指す目標です。同時に、同じ成熟度に到達するには、私たち固有の状況、成熟度、追加の要件を考慮する必要があることも認識しています。私たちの**初期のアプローチ**では、エラーバジェットの SLO を、可用性に関する既存のアプローチに直接結びつけます。
 
-今後のエラーバジェットのイテレーションでは、リスク許容度と機能開発の速度のバランスを取るうえでの Product Manager の重要性をさらに高めていきます。上記の開発者と SRE の間の明確な合意は、各サービスまたは製品領域に適切な測定基準と目標を設定することで実現します。最終的には、新機能への取り組みの重要性と、ユーザーが継続的にサービスに抱く期待のバランスを取ります。
+チームは、自分たちが提供するサービスについて、最初のコミットから本番運用、オンコール対応まで責任を持ちます。チームはエラーバジェットを使って、許容できるリスクと機能開発の速度のバランスを取ります。バジェットを使い切ったら、信頼性が回復するまで機能開発を停止します。上記の開発者と SRE の間の明確な合意は、各サービスまたは製品領域に適切な測定基準と目標を設定することで実現します。最終的には、新機能への取り組みの重要性と、ユーザーが継続的にサービスに抱く期待のバランスを取ります。
 
 ## エラーバジェットの構成要素は何ですか？ {#what-are-the-components-of-error-budgets}
 
@@ -234,18 +234,16 @@ Apdex とエラー率については、[GitLab.com のサービス可用性ペ�
 |**月次消費（28 日間）**               |**対応**|
 |------------------------------  |----------|
 | <= 20 分                   | 消費状況を把握してください - 追加の対応は不要です。 |
-| > 20 分                   | [信頼性/可用性の改善](/handbook/product/product-processes/#prioritization)に取り組むことを約束し、機能開発は二次的なものとします。 |
+| > 20 分                   | チームは機能開発を一時停止し、次の月次エラーバジェットレポートで消費がバジェット内に収まったことを確認できるまで、[信頼性と可用性の改善](/handbook/product/product-processes/#prioritization)に取り組みます。 |
 
-月次消費が 3 か月連続で割り当てられたバジェットを超える機能カテゴリには、機能開発に追加の制限を設ける場合があります。
+割り当てられたバジェットを月次消費が 3 か月連続で超えた機能カテゴリは、[Engineering Allocation ミーティングでのエラーバジェット](#error-budgets-in-the-engineering-allocation-meeting)に記載のとおり、会議の議題に加えて話し合います。
 
 #### 異なるエラーバジェットを持つステージグループ {#stage-groups-with-different-error-budgets}
 
-現在の契約は、99.95% の可用性と、月次 20 分のエラーバジェットです。ただし、次のグループでは、ビジネスニーズに応じて一時的にバジェットを調整しています。
+現在の契約は、99.95% の可用性と、月次 20 分のエラーバジェットです。ビジネス上の必要に応じて、グループのバジェットを一時的に調整できます。対象のグループは次の表に掲載します。現在、該当するグループはありません。
 
 |**ステージグループ**   | **月次消費（28 日間）** | **ビジネス上の理由** | **レビュー日**|
 |------------------|---------------------|---------------------|---------------------|
-| Runtime: Organizations | 99.79% | グループが長期的なスケーラビリティの作業（Protocells/Organizations）に注力するとともに、次の API バージョンでの導入が必要な変更を調整できるようにするためです。[この MR](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/108039)に記載しています | 2026-10-31（または合計トラフィックシェアが 5% を超えた場合） |
-| Verify: Pipeline Execution | 99.9% | 顧客所有の runner のキューイングが、グループのエラーバジェット消費の 50-60% を占めています。この一時的な例外は、[runbooks#221](https://gitlab.com/gitlab-com/runbooks/-/issues/221)のメトリクス除外を実装するまで有効です。 | 2026-09-30 |
 
 **例外**
 
@@ -297,10 +295,10 @@ Improvement` と `group::` のラベルを付けてください。
 
 | 役割 | K/PI | 目標 | 現在の追跡状況 |
 | --- | --- | --- | --- |
-| Product Management | [エラーバジェットの消費を管理する](https://10az.online.tableau.com/#/site/gitlab/views/Draft-ErrorBudgetDashboard/ErrorBudgetOverviewDashboard) | 28 日間で 20 分（99.95% の可用性に相当） | 完了 - Sisense で追跡 |
+| 担当チーム（Engineering Manager） | [エラーバジェットの消費を管理する](https://10az.online.tableau.com/#/site/gitlab/views/Draft-ErrorBudgetDashboard/ErrorBudgetOverviewDashboard) | 28 日間で 20 分（99.95% の可用性に相当） | 完了 - Sisense で追跡 |
 | Infrastructure | [エラーバジェットの分数と可用性目標を設定する](https://internal.gitlab.com/handbook/company/performance-indicators/product/saas-platforms-section/#gitlabcom-availability-slo) | 99.95%（28 日間で 20 分のエラーバジェット） | 完了 - Grafana で追跡 |
 
-- [Engineering Allocation](/handbook/product/product-processes/#prioritization-framework)があるグループでは、エラーバジェット消費を管理する責任は、Product Management チームではなく開発チームにあります。
+- 機能カテゴリを担当するチームは、Engineering Manager のもとでエラーバジェットの消費を管理します。Product Manager は消費状況を把握し、機能開発が停止したときはロードマップ上の作業の優先順位を見直すのを支援します。
 
 ## 現状と今後の方針 {#current-state-and-future-intent}
 

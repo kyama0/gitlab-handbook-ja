@@ -2,11 +2,11 @@
 title: プロダクトステージリソースのクラッシュコース
 description: 各プロダクトステージの最も重要な Product Analytics 関連リソースの概要
 upstream_path: /handbook/product/groups/product-analysis/crash-course/
-upstream_sha: b559d288e5c91c61e45871e6c59356f8cd555a59
-translated_at: "2026-09-04T07:56:05+09:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T08:19:01+00:00"
 translator: claude
 stale: false
-lastmod: "2026-08-27T23:30:57+02:00"
+lastmod: "2026-12-04T11:39:43Z"
 ---
 
 ## このページの目的
@@ -387,7 +387,7 @@ Dynamic Analysis Metrics の一見重複しているように見えるチャー�
 
 **主要ハンドブックページ**
 
-[Software Supply Chain Security ステージの主要ハンドブックページ](/handbook/engineering/development/sec/software-supply-chain-security/)
+[Security Platform ステージの主要ハンドブックページ](/handbook/engineering/development/sec/security-platform/)
 
 **Slack チャンネル**
 
@@ -397,7 +397,7 @@ Dynamic Analysis Metrics の一見重複しているように見えるチャー�
 
 [Software Supply Chain Security チームメンバーと協力するためのハンドブックページ](/handbook/product/categories/#software-supply-chain-security-stage)
 
-[Software Supply Chain Security エンジニアリングチームメンバーと協力するための Software Supply Chain Security ハンドブックページセクション](/handbook/engineering/development/sec/software-supply-chain-security/)
+[協力を依頼できるエンジニアリングチームメンバーを探すための Security Platform ステージのページ内セクション](/handbook/engineering/development/sec/security-platform/#teams)
 
 </details>
 

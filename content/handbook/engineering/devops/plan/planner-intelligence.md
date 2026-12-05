@@ -1,11 +1,11 @@
 ---
 title: Plan:Planner Intelligence エンジニアリングチーム
 upstream_path: /handbook/engineering/devops/plan/planner-intelligence/
-upstream_sha: 83366dfb077be6f6e05ce2b9af0b0e40f01b3458
-translated_at: "2026-10-19T21:04:57+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T08:29:50+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-19T15:33:10+02:00"
+lastmod: "2026-12-04T12:54:13Z"
 ---
 
 ## Plan:Planner Intelligence チーム
@@ -45,6 +45,8 @@ Engineering Manager はマイルストーンの開始時に以下のラベルを
 | `~Stretch` | 届けることにコミットはしていませんが、進捗を試みます |
 
 解決できる自信がない場合はトップの項目を取らなくても構いませんが、`#g_planner-intelligence` に投稿してください。
+
+エンジニアはエージェントとともに開発を進めます。エージェントを使ってコードを書き、テストし、改善し、可能な場合は時間のかかるタスクを最初から最後までエージェントに任せます。
 
 ### キャパシティ
 
@@ -132,7 +134,7 @@ DRI はこのミーティングを待つのではなく、[ワークフローラ
 
 #### プランニングミーティング（月次）
 
-プランニングミーティングはマイルストーン開始前に月に 1 回開催されます。Product Manager がスケジュールの DRI です。
+計画ミーティングは月に 1 回、マイルストーンの開始前に開催します。Engineering Manager はチームのデリバリー管理を担い、このミーティングの日程調整の DRI を務めます。
 
 エンジニアの出席はオプションですが、参加は必須です。ミーティングにはアジェンダがあり、録画されます。以下のどれかまたはすべてが含まれる場合があります：
 
@@ -190,7 +192,7 @@ Issue の適切なラベル付けは、チームができる作業とやって�
 
 この情報の主要な情報源は `~workflow::*` ラベルとヘルスステータスです。
 
-しかし、Issue が `~"workflow::in dev"`、`~"workflow::in review"` または `~"workflow::verification"` で 1 週間以上費やす場合、DRI は
+しかし、Issue が `~"workflow::in dev"`、`~"workflow::in review"` または `~"workflow::verification"` のいずれかの状態に 1 週間を超えてとどまる場合、DRI は
 ["Knowledge - async update" コメントテンプレート](https://gitlab.com/groups/gitlab-org/-/comment_templates/1000436)を使って Issue に非同期更新を残します。
 
 非同期更新が必要な Issue を追跡するには、以下の GLQL クエリを使用できます：

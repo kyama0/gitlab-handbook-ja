@@ -1,11 +1,11 @@
 ---
 title: "ステーブルブランチ"
 upstream_path: "/handbook/engineering/releases/stable_branches/"
-upstream_sha: 3640c397d2bcb6ef7ae2c76b0a6996a33b51592e
-translated_at: "2026-11-03T21:11:48.175692+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T08:23:24+00:00"
 translator: claude
 stale: false
-lastmod: "2026-11-03T10:14:54+01:00"
+lastmod: "2026-12-03T19:13:01Z"
 ---
 
 ## 概要 {#overview}
@@ -31,7 +31,8 @@ lastmod: "2026-11-03T10:14:54+01:00"
 ## 特性 {#characteristics}
 
 - ステーブルブランチの権限は、[メンテナンスポリシー](https://docs.gitlab.com/policy/maintenance/)に基づきます。
-[メンテナンス対象バージョン](https://docs.gitlab.com/policy/maintenance/#maintained-versions)に関連付けられたステーブルブランチでは GitLab メンテナーがマージできますが、古いステーブルブランチでは Release Managers のみに制限されます。
+[メンテナンス対象バージョン](https://docs.gitlab.com/policy/maintenance/#maintained-versions)に対応するステーブルブランチでは、CODEOWNERS に基づく資格を持つエンジニアが、リスクベースのレビューを経てマージできます（セキュリティ修正のバックポートは引き続き高リスクのため、独立した 2 人目のレビュアーが必要です）。古いステーブルブランチにマージできるのは Release Managers だけです。
+SOX の適用対象となるプロジェクトには、既存の承認要件が引き続き適用されます。
 - セキュリティ修正と[リリース環境](https://gitlab.com/gitlab-com/gl-infra/release-environments)を考慮し、security リポジトリがステーブルブランチの SSOT となります。
 - ステーブルブランチのテストは canonical リポジトリと security リポジトリで同じです。ただし、GitLab security リポジトリでのみ利用できるリリース環境は例外です。
 

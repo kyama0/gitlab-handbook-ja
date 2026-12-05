@@ -1,19 +1,20 @@
 ---
 title: "デプロイメントとリリース"
 upstream_path: /handbook/engineering/deployments-and-releases/
-upstream_sha: "7d467b8ae210e5b3bb843857cd3639cbc27af386"
-translated_at: "2026-06-02T00:00:00Z"
+upstream_sha: "2acb6a36f5913874b3efaee9e3cfab167323ea96"
+translated_at: "2026-12-05T08:23:24+00:00"
 translator: "claude"
 stale: false
-lastmod: "2026-06-02T14:47:42-06:00"
+lastmod: "2026-12-03T19:16:53Z"
 ---
 
 ## 概要と用語
 
-このページでは、ユーザーへの変更デリバリーに使用されるデプロイメントとリリースのアプローチを説明します。全体的なプロセスは 2 つの重要な部分で構成されています。
+このページでは、変更をユーザーに届けるためのデプロイとリリースの方法を説明します。プロセス全体は大きく 3 つに分かれます。
 
-1. **月次セルフマネージドリリース**: GitLab バージョン（XX.YY.0）が[毎月公開](https://gitlab.com/gitlab-org/release/docs/blob/master/general/monthly/process.md)されます。この月次リリースから、[計画済みパッチ](/handbook/engineering/releases/patch-releases/)が月 2 回スケジュールされ、[計画外の重要なパッチ](/handbook/engineering/releases/patch-releases/#patch-release-types)が必要に応じて作成されます。
-2. **GitLab.com デプロイメント**: [マスターブランチから作成されたブランチ](https://www.youtube.com/watch?v=_G-EWRpCAz4)を定期的な間隔でデプロイする継続的デリバリープロセス。
+1. **Self-Managed と Dedicated 向けの月次リリース**: GitLab バージョン（XX.YY.0）が[毎月公開](https://gitlab.com/gitlab-org/release/docs/blob/master/general/monthly/process.md)されます。Self-Managed と Dedicated では、GitLab.com で安定稼働しているコードからスナップショットを作成し、毎月リリースする方式への移行を進めています。この月次リリースから、[計画済みパッチ](/handbook/engineering/releases/patch-releases/)が月 2 回スケジュールされ、[計画外の重要なパッチ](/handbook/engineering/releases/patch-releases/#patch-release-types)が必要に応じて作成されます。
+2. **GitLab.com デプロイメント**: [マスターブランチから作成されたブランチ](https://www.youtube.com/watch?v=_G-EWRpCAz4)を定期的にデプロイする継続的デリバリーのプロセスです。
+3. **モジュール化されたサービスのデプロイ**：新機能は原則としてモジュール化されたサービスとして構築します。担当チームは、自動ロールバック、段階的なロールアウト、フィーチャーフラグを使い、各サービスを 1 日に何度も個別にデプロイします。
 
 個々のプロセスの詳細および使用方法については、GitLab.com の変更に関する[デプロイメントページ](/handbook/engineering/deployments-and-releases/deployments)と、セルフマネージドユーザー向けの変更に関する[リリースページ](/handbook/engineering/releases/)をご覧ください。
 
@@ -33,7 +34,7 @@ lastmod: "2026-06-02T14:47:42-06:00"
 
 - [図のソース](https://docs.google.com/presentation/d/1YRjA1dYCXNXp06VltDYlik1MdFyzUvaeXKk69mMPcA4/edit?usp=sharing)
 
-1. エンジニアが機能またはバグ修正を作成。変更はメンテナーによってレビューされます
+1. エンジニアが機能を開発するかバグを修正します。変更のレビュー方法はリスクに応じて決まります。低リスクの変更は、Duo のレビュー指摘への対応を終え、必須チェックをすべて通過すると自動的にマージされます。中リスクの変更には人間のレビュアーが 1 人、高リスクの変更には独立した 2 人目のレビュアーが必要です。SOX の適用対象となるプロジェクトには、既存の承認要件が引き続き適用されます。
 1. 検証済みの変更がデフォルトブランチにマージされます
 1. スケジュールされたパイプラインがすべての新しい変更を GitLab.com へのデプロイ用「自動デプロイパッケージ」にパッケージ化します。パッケージは[指定された時間](/handbook/engineering/deployments-and-releases/deployments/#gitlabcom-deployments-process)に毎日複数回作成されます
 1. デプロイメントが許可されている場合、自動デプロイパイプラインが開始されます。本番環境変更ロック、不健全な環境、または他の進行中のデプロイメントがデプロイメントを妨げる可能性があります
@@ -44,9 +45,9 @@ lastmod: "2026-06-02T14:47:42-06:00"
 
 プロセスの詳細については[デプロイメントページ](/handbook/engineering/deployments-and-releases/deployments/)および[リリースページ](/handbook/engineering/releases/)をご覧ください
 
-## リリースマネージャー
+## リリースマネージャー {#release-managers}
 
-デプロイメントとリリースプロセスの全体的な調整と運用は、リリースマネージャーの責任です。
+GitLab.com のモノリスの自動デプロイと、月次リリースおよびパッチリリースについては、リリースマネージャーが全体の調整と運用を担います。モジュール化されたサービスは担当チームがデプロイします。
 
 現在のリリースマネージャーについては、GitLab の[リリースマネージャースケジュール](/handbook/engineering/releases/release-managers/)をご確認ください。
 
@@ -61,7 +62,7 @@ lastmod: "2026-06-02T14:47:42-06:00"
 
 リクエストをエスカレーションする必要がある場合は、[リリース管理エスカレーションプロセス](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/#release-management-escalation)を使用してください。
 
-### 週次デリバリーメトリクスレビュー
+### 週次デリバリーメトリクスレビュー {#weekly-delivery-metrics-review}
 
 毎週、現在のリリースマネージャーが EMEA/AMER Delivery 週次同期（[YouTube プレイリスト](https://www.youtube.com/playlist?list=PL05JrBw4t0KoPzC03-4yXuJEWdUo7VZfX)）で主要なデリバリーグループメトリクスを確認します。目標は最近のデプロイメントとリリースの経験を共有し、グループがツールとプロセスを改善する方法を特定することです。
 
@@ -116,8 +117,8 @@ lastmod: "2026-06-02T14:47:42-06:00"
        Dedicated は主に GitLab Environment Toolkit（GET）ハイブリッドを使用します。
        GET は、アプリケーションサービスに Omnibus（Gitaly 向け）とクラウドネイティブチャート（CNG）を使用します。可能な場合は、Postgres（RDS、CloudSQL）、Redis（ElastiCache、MemoryStore）、Kubernetes（EKS、GKE）などのクラウドマネージドサービスが優先されます。
 
-       GitLab.com とは異なり、Dedicated のオペレーターは GitLab 管理コンソールやその他の GitLab アプリケーションへの直接アクセス権を持っていません。
-       これらのテナントは大規模での運用を想定しているため、機能フラグや設定オプションなど、テナントごとの設定オプションは最小限に抑えられています。
+       GitLab.com とは異なり、Dedicated のオペレーターは GitLab 管理コンソールを利用できず、ほかの方法で GitLab アプリケーションに直接アクセスすることもできません。
+       これらのテナントは大規模での運用を想定しているため、フィーチャーフラグや設定オプションなど、テナントごとの設定オプションは最小限に抑えられています。
 
         1. **Commercial** `~deployment-type:saas-dedicated-comm`
 

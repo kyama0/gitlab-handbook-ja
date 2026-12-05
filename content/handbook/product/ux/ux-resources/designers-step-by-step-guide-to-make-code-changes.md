@@ -2,18 +2,28 @@
 title: "コード変更を行うためのステップバイステップガイド"
 description: "GitLab のメインコードベースにコード変更を加えるためのステップバイステップガイドです。ある程度の技術知識を持つ方が手順に沿って進められるチュートリアルです。"
 upstream_path: /handbook/product/ux/ux-resources/designers-step-by-step-guide-to-make-code-changes/
-upstream_sha: 37ce9f1fc6cb7cd8a0a8cf470c0de27d2cb53329
-lastmod: "2026-10-20T14:59:33+02:00"
-translated_at: "2026-10-25T21:02:30Z"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-03T12:47:46-06:00"
+translated_at: "2026-12-05T17:05:39+09:00"
 translator: claude
 stale: false
 ---
 
 ## このガイドについて {#what-is-this}
 
-これは、GitLab のメインコードベースにコード変更を加えるためのステップバイステップガイドです。テキストの変更など、小さな UI の変更を通じて GitLab に貢献したい、ある程度の技術知識を持つ方が、手順に沿って進められるチュートリアルです。こうした変更は、GitLab の UI の一貫性を高める有意義な貢献になります。
+このガイドでは、GitLab のメインのコードベースを変更する手順を説明します。Product Designer の役割には、本番コードのマージリクエストを出荷することが含まれます（[Product Design のワークフロー](/handbook/upstream-studios/product-design/workflow/)の「実装と出荷」を参照）。GitLab をローカルで実行し、変更を加え、動作を確認してマージリクエストを作成するまで、一連の流れをたどります。
 
-こうした変更は GitLab プロジェクトに価値を加える優れた方法です。また、GitLab のコードベースに慣れ、将来さらに有意義な変更を行いたい方にとって、最初の MR に適しています。
+例には UI の文言変更を使います。各手順で何をしているかが分かりやすく、初めてのマージリクエストに適しているからです。より大きなコンポーネントの変更、レイアウトの変更、インタラクションの変更にも同じ流れを適用できます。
+
+## コーディングエージェントとの作業 {#working-with-a-coding-agent}
+
+このガイドの作業には、Claude Code などのコーディングエージェントを使ってください。承認済みのツールは [AI の活用](/handbook/upstream-studios/how-we-work/ai-usage/)を参照してください。
+
+- **タスクを丸ごと任せます。** Issue、期待する動作、関係する Pajamas コンポーネント、対象となる状態をエージェントに伝えます。該当ファイルの特定、変更の実装、テストの更新や追加、翻訳ファイルの再生成、パイプラインの成功までを依頼します。
+- **結果を自分で確認します。** 差分をレビューした後、実行中の GDK または Caproni 環境で、確認したいすべての状態について変更を検証します。
+- **マージリクエストに責任を持ちます。** 作成者はあなたです。レビューのフィードバックに対応し、追加の変更にはエージェントを使います。
+
+以下では内部で行われる手順を説明します。エージェントの作業を理解し、確認し、方向付けるために役立ててください。
 
 このガイドは、[`@jj-ramirez`](https://gitlab.com/jj-ramirez)による[こちらの動画チュートリアル](https://www.youtube.com/watch?v=AEv3XFw0xJQ)に基づいています。
 
@@ -28,7 +38,7 @@ stale: false
 
 **注:** GDK をインストールすると、`gitlab-development-kit` フォルダが作成されます（これはデフォルト名で、インストール中に名前を変更した場合は異なることがあります）。その中に、GitLab プロジェクトの全ファイルを含む、動作する `gitlab` フォルダがあります。GDK を正しくインストールしていれば、両方のフォルダが存在し、中身を確認できるはずです。
 
-このチュートリアルではコードエディターとして Visual Studio Code を使うため、こちらもインストールする必要があります。最新バージョンの Visual Studio Code は、以下のページからダウンロードできます。
+コーディングエージェント（[AI の活用](/handbook/upstream-studios/how-we-work/ai-usage/)を参照）と、変更をレビューするためのコードエディターも必要です。このチュートリアルで使う Visual Studio Code は、次のページからダウンロードできます。
 
 - [Visual Studio Code](https://code.visualstudio.com/Download)
 

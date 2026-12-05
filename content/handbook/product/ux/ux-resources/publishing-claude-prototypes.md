@@ -2,16 +2,16 @@
 title: "Claude プロトタイプを GitLab Pages に公開する"
 description: "GitLab Pages を使ってインタラクティブな Claude プロトタイプをライブの Web サイトとしてデプロイし、共有やユーザビリティテストに使う方法。"
 upstream_path: /handbook/product/ux/ux-resources/publishing-claude-prototypes/
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-translated_at: "2026-11-01T05:08:55+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T17:05:39+09:00"
 translator: claude
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-03T12:50:38-06:00"
 ---
 
 GitLab のチームメンバーは、プロトタイピングに Claude を試しており、その生成物に感銘を受けています。インタラクティブなチャート、ソート可能なテーブル、フィルタリング、ポップオーバー、さらにはシミュレートされた GitLab Duo Chat パネルまで。しかし、プロトタイプが完成すると、こんな疑問が生じます: それを誰かと実際にどう共有すればよいでしょうか? Figma や Figma Make であれば、共有可能なリンクを生成してステークホルダーに送信できます。Claude の場合、プロトタイプは Claude のインターフェイス内に存在し、URL を送る簡単な方法がありません。
 
-私たちの何人かが同じ問題に直面し、[GitLab Pages](https://docs.gitlab.com/user/project/pages/)が退屈なソリューションとして機能することがわかりました。このガイドでは、Claude プロトタイプを誰でもアクセスできるライブの Web サイトとしてデプロイする方法を順を追って説明します。
+私たちの何人かが同じ問題に直面し、[GitLab Pages](https://docs.gitlab.com/user/project/pages/)というシンプルで実績のある解決策が見つかりました。このガイドでは、Claude プロトタイプを誰でもアクセスできるライブの Web サイトとしてデプロイする方法を順を追って説明します。
 
 ## なぜ GitLab Pages なのか {#why-gitlab-pages}
 
@@ -90,6 +90,10 @@ pages:
 **更新は速い。** GitLab でファイルを編集し、コミットすると、パイプラインが自動的に再デプロイされます。通常、2 分以内にライブになります。
 
 **既存プロトタイプのフォーク。** 同僚があなたのユースケースに合うプロトタイプを構築している場合、ゼロから始めるのではなく、そのプロジェクトをフォークして適応できます。
+
+## プロトタイプから本番へ {#from-prototype-to-production}
+
+Pages でホストするプロトタイプは、素早く学びを得るためのものです。デザインの作業はそこで終わりません。検証後に作り直すことなく、最小限の手戻りでプロダクトのコードベースの本番コードへと発展させられるよう、最初から [Pajamas](https://design.gitlab.com) のコンポーネントを使ってプロトタイプを作ります。変更のマージリクエストを作成し、プロトタイプを通じて決まったことは、プロトタイプだけに残さず、その機能について長期にわたって共有する仕様に記録してください。本番コードの MR を作成するための環境のセットアップについては、[マージリクエストの変更をプレビューする](/handbook/upstream-studios/product-design/workflow/mr-reviews/preview-mr/)を参照してください。
 
 ## Product Design チームからの例 {#examples-from-the-product-design-team}
 

@@ -3,16 +3,16 @@ title: UX 部門の学習と開発
 description: >-
   このページには、GitLab の UX 部門のメンバーがスキルを構築するために使用できる内部および外部リソースへのリンクが含まれています。
 upstream_path: /handbook/product/ux/learning-and-development/
-upstream_sha: 35c2295ab7e9139fbe16bd8b69e1712d0ef14206
-translated_at: "2026-09-03T23:52:33+09:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T17:05:39+09:00"
 translator: claude
 stale: false
-lastmod: "2026-08-27T23:30:57+02:00"
+lastmod: "2026-12-03T12:50:38-06:00"
 ---
 
 GitLab の UX 部門の学習と開発へようこそ！しばらくの間、ここでコンテンツを自由に探索してください。このコンテンツを GitLab Learn に追加した時点で、このページを更新します。
 
-このページのリソースは、プロダクトデザイナー、リサーチャー、テクニカルライター、およびそのマネージャーが自分のペースで探索、学習、成長することを支援することを目的としています。私たちは、さまざまなスキルレベル、さまざまな深さ／コミットメントレベルにわたるコンテンツを集めることを目指しています。UX 部門の方々には、GitLab および全体としてのキャリアで成功する旅を促進するために、ここのリソースに取り組むことが推奨されます。
+このページのリソースは、Product Designer、リサーチャー、テクニカルライター、およびそのマネージャーが自分のペースで探索、学習、成長することを支援することを目的としています。私たちは、さまざまなスキルレベル、さまざまな深さ／コミットメントレベルにわたるコンテンツを集めることを目指しています。UX 部門の方々には、GitLab および全体としてのキャリアで成功する旅を促進するために、ここのリソースに取り組むことが推奨されます。
 
 ここのほとんどのリソースは無料ですが、有料コンテンツについては [GitLab の経費精算ポリシーに従って精算可能です](/handbook/finance/spending-company-money/)。
 
@@ -38,6 +38,16 @@ GitLab は、外部リソースにアクセスしてキャリアを開発する�
 
 - [Making User Experience Happen as a Team](https://www.linkedin.com/learning/making-user-experience-happen-as-a-team)
 - [Interaction Design: Flow](https://www.linkedin.com/learning/interaction-design-flow)
+
+## コードによる実装 {#building-in-code}
+
+Product Designer はエンジニアと一緒に実装します。両者が合意したプロトタイプをもとに本番コードを作ります。デザイナーはコンポーネントの見た目の実装に責任を持ち、UI の修正、実験、コンポーネントを本番コードの MR で出荷します（[Product Design のワークフロー](/handbook/upstream-studios/product-design/workflow/)の「実装と出荷」を参照）。コーディングエージェントの活用も含め、こうしたスキルを身につけるには、次のリソースを使ってください。
+
+- [AI を使ったデザインのガイド](/handbook/upstream-studios/product-design/workflow/ai-design/)
+- [AI の活用](/handbook/upstream-studios/how-we-work/ai-usage/)
+- [Claude のプロトタイプを GitLab Pages で公開する](/handbook/product/ux/ux-resources/publishing-claude-prototypes/)
+- [マージリクエストの変更をプレビューする](/handbook/upstream-studios/product-design/workflow/mr-reviews/preview-mr/) - 本番コードのマージリクエストのレビューや作成に使うローカル環境をセットアップする
+- [Pajamas Design System](/handbook/upstream-studios/design-expression/design-system/) - 本番コードで共有コンポーネントに貢献し、発展させる
 
 ## デザイン戦略
 
@@ -68,7 +78,7 @@ GitLab は、外部リソースにアクセスしてキャリアを開発する�
 
 ### ハンドブックリンク
 
-- [プロダクトマネージャー向けのディスカバリーリソース](/handbook/product/product-management/learning-and-development/)
+- [Product Manager 向けのディスカバリーリソース](/handbook/product/product-management/learning-and-development/)
 
 ### LinkedIn Learning
 
@@ -84,7 +94,7 @@ GitLab は、外部リソースにアクセスしてキャリアを開発する�
 
 ### ハンドブックリンク
 
-- [プロダクトマネージャー向けの JTBD リソース](/handbook/product/product-management/learning-and-development/)
+- [Product Manager 向けの JTBD リソース](/handbook/product/product-management/learning-and-development/)
 
 ### 書籍
 
@@ -155,7 +165,7 @@ GitLab は、外部リソースにアクセスしてキャリアを開発する�
 ### Unfiltered ビデオ
 
 - GitLab Design Talks: [Rayana Verissimo がキャリア開発とデザインリーダーシップについて話す](https://youtu.be/Wgw8biVyay0)
-- GitLab Design Talks: [Lorie Whitaker が Staff UX リサーチャーの役割について話す](https://youtu.be/GoriQSbQqNA)
+- GitLab Design Talks: [Lorie Whitaker が Staff UX Researcher の役割について話す](https://youtu.be/GoriQSbQqNA)
 - GitLab Design talks: [Marcel van Remmerden がキャリア開発とデザインリーダーシップについて話す](https://youtu.be/B9SBZPeT6do)
 - GitLab Design talks: [Pedro Moreira da Silva が UX での IC キャリアパスのナビゲーションについて話す](https://youtu.be/wN_CFsPL08M)
 
@@ -197,7 +207,7 @@ GitLab は、外部リソースにアクセスしてキャリアを開発する�
 
 ### ハンドブックリンク
 
-- [Product Management の学習と開発](/handbook/product/product-management/learning-and-development/) - GitLab のプロダクトマネージャーがスキルを構築するために使用できる内部および外部リソースの包括的なリスト。
+- [Product Management の学習と開発](/handbook/product/product-management/learning-and-development/) - GitLab の Product Manager がスキルを構築するために使用できる内部および外部リソースの包括的なリスト。
 
 ### ブッククラブ
 

@@ -2,9 +2,9 @@
 title: "Product Design Manager のワークフロー"
 description: "プロダクト開発プロセスの上流に位置する戦略的パートナーとしてデザイナーを率いる Product Design Manager のための、戦略的ワークフロー。"
 upstream_path: /handbook/upstream-studios/product-design/product-design-manager/
-upstream_sha: 50ee631c98005b47a0caea9d46e4ba5cfc62891a
-lastmod: "2026-07-22T13:37:37-03:00"
-translated_at: "2026-07-23T06:07:21+09:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-03T12:47:46-06:00"
+translated_at: "2026-12-05T16:59:31+09:00"
 translator: codex
 stale: false
 ---
@@ -20,10 +20,24 @@ Product Design Manager は、[Product Design](/handbook/upstream-studios/product
 **主な実践:**
 
 - **ビジョン業務のための余地を作る:** デザイナーが実行だけでなく、探索、実験、戦略的思考に時間を割けるようにする
-- **デザインの判断権限を支援する:** エンジニアリングが始まる前に、デザイナーが「いいえ」または「このようではない」と言う必要があるときに支える
+- **デザインに関する判断権限を支える:** プロトタイプ、レビュー、自分のマージリクエストのいずれであっても、デザイナーが「採用できない」「このやり方では進められない」と伝える必要があるときは、その判断を支持する
 - **早期関与を促す:** デザイナーが最初から Interlock 計画に参加できるよう、PM リーダーシップと協働する
 - **デザイナー間のつながりを築く:** ステージ横断の協働とピアフィードバックを通じて、デザイナー同士の関係を強化する
 - **データに基づいて品質を擁護する:** デザイナーが成功基準を定義し、品質の線を守るのを支援する
+
+## 実装を担うデザイナーのコーチング {#coaching-designers-as-builders}
+
+Product Designer はエンジニアと一緒に実装します。Product Design Manager は、実装に関する役割上の期待（[Product Design のワークフロー](/handbook/upstream-studios/product-design/workflow/)の「実装と出荷」を参照）に応えることと、長期にわたって同じ仕様を使い、Product Management や Engineering と協働することの両方についてデザイナーを指導し、その達成に責任を持ってもらいます。
+
+デザイナーがこうしたスキルを身につける際は、GDK や Caproni のセットアップ、エージェント用ツール、レビューへのアクセスなどの障害を取り除けるよう支援してください。マージリクエスト数は AI の活用状況を示す指標の 1 つです。
+
+## 採用とメンタリング {#hiring-and-mentoring}
+
+個人の成果を評価する際には、全員についてメンタリングへの貢献を、面接担当者に指定された人については面接への貢献も考慮します。期待することを明確にし、その業務に時間を割り当て、パフォーマンスや成長についての定期的な対話で貢献を振り返ってください。どの役職でも[採用基準](/handbook/upstream-studios/product-design/hiring-product-designers/#hiring-bar)を守り、採用目標を達成するために基準を下げることはしません。
+
+## チーム構成 {#team-composition}
+
+新しく加わる Product Designer は、一緒に働く Engineering Manager、エンジニア、Product Manager との時差が 3 時間以内になるように配置します。既存のチームは段階的に移行します（[チームのタイムゾーン](/handbook/upstream-studios/operations/#team-time-zones)を参照）。
 
 ## チームスキルマトリックス
 

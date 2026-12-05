@@ -3,9 +3,9 @@ title: "優先事項トラッカーガイド"
 description: "Search and Data Platform の優先事項トラッカーをタブごとに説明するガイドです。Two-pager、具体例を交えた各行の列の説明、作業可能量の計算、計画確定前に各行が満たすべきチェック項目、チェックで検出するアンチパターン、よくある質問への回答を扱います。「四半期計画」ページと併せて参照してください。"
 date: 2026-10-05
 upstream_path: "/handbook/engineering/data-engineering/priorities-tracker/"
-upstream_sha: "e8a5a866cb11056dc11bec53f53747ceddafc748"
-lastmod: "2026-10-05T13:04:47-07:00"
-translated_at: "2026-10-08T21:11:23+00:00"
+upstream_sha: "2acb6a36f5913874b3efaee9e3cfab167323ea96"
+lastmod: "2026-12-04T18:49:25+01:00"
+translated_at: "2026-12-05T08:21:20+00:00"
 translator: codex
 stale: false
 ---
@@ -55,6 +55,7 @@ Priorities タブの各行には、4 つの列グループがあります。EM �
 - 中止判断のシグナルは「[こうなった] 場合、私たちは [こうする]」と記述します。確認期限は、それを確認する日です。期限を過ぎると、EM が新たな期限を設定して続行するか、入れ替えるか、優先順位を下げるかを決定するまで、行に警告が表示されます。
 - 依存先には、計画内に存在する行 ID、Search and Data Platform 外のチームの場合は `EXT: [team] — [what]`、または `None` を記載します。提供側のチームが氏名と日付を記入して引き受けます。
 - 確約項目の行には、実際の作業を追跡するエピックへのリンクを記載します。
+- 組織の重点施策は R&D の優先度区分に従って順位を付けます。Foundational 1、Revenue 1、Strategic 1 が最優先です。
 
 **Track（追跡）。** Current value（現在値）、Status（ステータス）、Last update（最終更新日）、日付付きの記録を新しい順に並べた Change log（変更ログ）。
 

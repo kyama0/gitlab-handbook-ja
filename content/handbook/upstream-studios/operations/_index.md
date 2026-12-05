@@ -3,11 +3,11 @@ title: Upstream Studios のオペレーション
 description: >-
   ヘッドカウント計画、調達、ラベル、チームプロセスを含む、Upstream Studios のチームメンバー向けの運用ガイダンス。
 upstream_path: /handbook/upstream-studios/operations/
-upstream_sha: "cc6de46eb0003927fce00d6bb2ac38cf31e1cffd"
-translated_at: "2026-11-18T21:24:36+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T17:01:26+09:00"
 translator: codex
 stale: false
-lastmod: "2026-11-18T08:57:11-08:00"
+lastmod: "2026-12-03T12:47:46-06:00"
 ---
 
 このページには、GitLab の Upstream Studios で働くための運用情報が記載されています。
@@ -16,12 +16,18 @@ lastmod: "2026-11-18T08:57:11-08:00"
 
 Upstream Studios のチームメンバーは、Product Management と Engineering の固定のカウンターパートと協力します。連携の形は職種や業務の種類によって異なります。
 
+### チームのタイムゾーン {#team-time-zones}
+
+私たちはチーム内では同期的に、チーム間では非同期で協働します。各 Engineering Manager、直属のエンジニア、一緒に働く Product Manager と Product Designer は、互いの時差が 3 時間以内になるようにします。新規採用には今からこの配置方針を適用します。既存のチームは採用や配置の調整を通じて段階的に移行し、FY28 Q2 末にかけて着実に進めていくことが期待されます。Engineering、Product、Design の Director 以上は対象外です。
+
 ### Product Design {#product-design}
 
 Product Designer は、主に次の 2 つのモデルのいずれかで働きます。
 
 - **ステージグループアライメント:** ステージグループに割り当てられたデザイナーは、特定の製品領域について専任の PM および Engineering チームと協業します
 - **プロジェクトベースの業務:** デザイナーは、複数のグループにまたがる、または独立して運営される横断的なプラットフォームイニシアチブ（Design System、ナビゲーション、戦略的プロジェクト）に取り組みます
+
+どちらのモデルでも Product Designer が実装を担い、合意したプロトタイプをもとに Engineering と一緒に本番コードを作ります（[Product Design のワークフロー](/handbook/upstream-studios/product-design/workflow/)の「実装と出荷」を参照）。
 
 ステージアライン型ロールの計画比率:
 
@@ -70,6 +76,8 @@ GitLab では、ラベルを使用して作業を分類、優先順位付け、�
   - `workflow::problem validation`
   - `workflow::design`
   - `workflow::solution validation`
+
+  デザインの作業は `workflow::design` で終わるわけではありません。合意したプロトタイプを本番コードに実装する間も、デザイナーはエンジニアとの共同作業を続けます。
 - **Pajamas コンポーネントライフサイクルラベル** は、[Pajamas](https://design.gitlab.com) コンポーネントを作成・更新するために使用される scoped ラベルです。ラベルの使用ガイドラインは [Pajamas コンポーネントライフサイクルドキュメント](https://design.gitlab.com/get-started/lifecycle/)を参照してください。
 - [**UX problem validation** ラベル](https://gitlab.com/groups/gitlab-org/-/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=UX%20problem%20validation): Issue が、ユーザーに関連する問題であることを検証するために UX 作業を必要としていることを示します。このラベルは Product Development Flow のスコープ付きラベルに加えて使用し、検証の取り組みを継続的に追跡します。
 - [**UX solution validation** ラベル](https://gitlab.com/groups/gitlab-org/-/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=UX%20solution%20validation): Issue が、提案された解決策が技術的に実行可能でユーザーニーズを満たしていることを検証するためのタスクを必要としていることを示します。このラベルは Product Development Flow のスコープ付きラベルに加えて使用し、検証の取り組みを継続的に追跡します。
@@ -107,4 +115,4 @@ GitLab では、ラベルを使用して作業を分類、優先順位付け、�
 
 ## レトロスペクティブ {#retrospectives}
 
-Upstream Studios が直面する具体的な課題を理解するために、各マイルストーン終了後に非同期 UX レトロスペクティブを実施しています。このレトロは、[ux-retrospectives](https://gitlab.com/gl-retrospectives/ux-retrospectives/issues) プロジェクトで最近のリリース用に作成された新しい Issue を通じて実施されます。目標は、うまくいったこと、うまくいかなかったこと、改善できることを評価することです。
+Upstream Studios が直面する具体的な課題を把握するために、各マイルストーンの終了後に非同期で UX のふりかえりを行います。直近のリリースを対象に、[ux-retrospectives](https://gitlab.com/gl-retrospectives/ux-retrospectives/issues) プロジェクトに新しい Issue を作成して実施します。目的は、うまくいったこと、うまくいかなかったこと、改善できる点を評価することです。チームの作業を遅らせるプロセスがあれば、ふりかえりを待たずに直接解決するか、マネージャーに相談してください。

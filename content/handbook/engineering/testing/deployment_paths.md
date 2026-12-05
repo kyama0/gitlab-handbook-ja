@@ -1,11 +1,11 @@
 ---
 title: "デプロイワークフロー"
 upstream_path: /handbook/engineering/testing/deployment_paths/
-upstream_sha: "322e725aa43e37884fdc7aeb27f1e822a696a656"
-translated_at: "2026-10-22T21:09:46Z"
+upstream_sha: "2acb6a36f5913874b3efaee9e3cfab167323ea96"
+translated_at: "2026-12-05T08:28:20+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-21T10:21:07-06:00"
+lastmod: "2026-11-24T10:24:26-06:00"
 ---
 
 ## GitLab のデプロイワークフロー {#gitlab-deployment-workflow}
@@ -17,7 +17,7 @@ graph TB
     subgraph "Developer Workflow"
         A[Developer commits to feature branch] --> B[Create Merge Request]
         B --> C[CI/CD Pipeline runs]
-        C --> D[Code Review & Approval]
+        C --> D["Risk-based code review"]
         D --> E[Merge to default branch]
     end
     
@@ -70,6 +70,10 @@ graph TB
     style AC fill:#2ca02c
     style H fill:#9467bd
 ```
+
+**リスクベースのコードレビュー**のステップでは、[コードレビューガイドライン](/handbook/engineering/workflow/code-review/)に従います。低リスクの変更は必須チェックをすべて通過したら自動的にマージし、中リスクと高リスクの変更は人間がレビューする方式へ移行を進めています。
+
+この図は GitLab モノリスのデプロイ経路を示しています。モジュール化されたサービスは、各担当チームが個別にデプロイします。段階的なロールアウト、フィーチャーフラグ、自動ロールバックを使い、モジュール化されたサービスを 1 日に何度もデプロイする方式へ移行を進めています。
 
 ## デプロイ後のマイグレーション {#post-deployment-migrations}
 
