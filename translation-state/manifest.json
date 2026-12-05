@@ -21554,11 +21554,11 @@
     },
     "content/handbook/upstream-studios/_index.md": {
       "path": "content/handbook/upstream-studios/_index.md",
-      "upstream_sha": "4aea490fd6276e4dc6a9fba4f36820790b265fe9",
-      "translated_at": "2026-09-03T21:26:54+09:00",
-      "model": "codex",
-      "input_hash": "28b0b05bd1d14f93b62f9573e8c1d4632ceeab5f7b2fcce2976a67b4d01da4a1",
-      "upstream_committed_at": "2026-08-27T23:30:57+02:00"
+      "upstream_sha": "218be56e3af6271bf83b5e3eaf3d42f1f057a320",
+      "translated_at": "2026-12-05T10:32:35+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "56da576c6cbee7da5d814d388a9532b266d5a51326e568d2c6e67d1b5f7e6674",
+      "upstream_committed_at": "2026-12-03T12:47:46-06:00"
     },
     "content/handbook/upstream-studios/vision-strategy/_index.md": {
       "path": "content/handbook/upstream-studios/vision-strategy/_index.md",
@@ -28970,11 +28970,11 @@
     },
     "content/handbook/product/ux/user-journeys.md": {
       "path": "content/handbook/product/ux/user-journeys.md",
-      "upstream_sha": "1e195b58b9f249ff10bd0e705106c320fee86141",
-      "translated_at": "2026-05-13T00:00:00Z",
-      "model": "claude-opus-4-7",
-      "input_hash": "1437e7847859f745ea9b79f703bf3bfb5c9e2391dc2b03fc596c297ef1df822f",
-      "upstream_committed_at": "2025-07-30T16:39:52+10:00"
+      "upstream_sha": "218be56e3af6271bf83b5e3eaf3d42f1f057a320",
+      "translated_at": "2026-12-05T10:37:25+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "05a615041ed2a004c909f90b204502a2ea58fa243ca2a5280743472f4dd90ed7",
+      "upstream_committed_at": "2026-12-03T12:47:46-06:00"
     },
     "content/handbook/product/ux/ux-forum.md": {
       "path": "content/handbook/product/ux/ux-forum.md",
@@ -32410,11 +32410,11 @@
     },
     "content/handbook/upstream-studios/research-operations/_index.md": {
       "path": "content/handbook/upstream-studios/research-operations/_index.md",
-      "upstream_sha": "8451bcaa23ef826bedc5422c87ee89de121dd85b",
-      "translated_at": "2026-07-14T06:10:50+09:00",
-      "model": "codex",
-      "input_hash": "77393288175283621095c19f2d071a05b521d5491e7e1298bd790d47646c1cb8",
-      "upstream_committed_at": "2026-07-13T19:21:22+01:00"
+      "upstream_sha": "218be56e3af6271bf83b5e3eaf3d42f1f057a320",
+      "translated_at": "2026-12-05T10:32:35+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "136d3171e7501d56c846440284634632ac8ea8e5a1be48336681e0c817ccb981",
+      "upstream_committed_at": "2026-12-03T12:50:38-06:00"
     },
     "content/handbook/upstream-studios/research-operations/experience-research-participation.md": {
       "path": "content/handbook/upstream-studios/research-operations/experience-research-participation.md",
@@ -32562,11 +32562,11 @@
     },
     "content/handbook/upstream-studios/experience-research/_index.md": {
       "path": "content/handbook/upstream-studios/experience-research/_index.md",
-      "upstream_sha": "cc6de46eb0003927fce00d6bb2ac38cf31e1cffd",
-      "translated_at": "2026-11-19T06:22:23+09:00",
-      "model": "gpt-6.2-sol",
-      "input_hash": "8c2669ca510a84d7124d1ec244a200f831ae477a540f4415a9d498119e680338",
-      "upstream_committed_at": "2026-11-18T08:57:11-08:00"
+      "upstream_sha": "218be56e3af6271bf83b5e3eaf3d42f1f057a320",
+      "translated_at": "2026-12-05T10:34:30+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "a2e4751d735a9e22e285b3f71b986833ddfac69bb84a5ed6e373056dea877847",
+      "upstream_committed_at": "2026-12-03T12:47:46-06:00"
     },
     "content/handbook/upstream-studios/experience-research/analyzing-research-data.md": {
       "path": "content/handbook/upstream-studios/experience-research/analyzing-research-data.md",
@@ -32610,11 +32610,11 @@
     },
     "content/handbook/upstream-studios/experience-research/community-contributions-for-actionable-insights/index.md": {
       "path": "content/handbook/upstream-studios/experience-research/community-contributions-for-actionable-insights/index.md",
-      "upstream_sha": "a15c0bfc1dd89fbbe4aff8969605eb60ab63f1ca",
-      "translated_at": "2026-07-17T07:07:05+09:00",
-      "model": "codex",
-      "input_hash": "4aca2f5afab1a9ce8bbde24fe7685b5809ee0d5cde3a41197543543a2fa119fc",
-      "upstream_committed_at": "2026-07-16T17:32:42-03:00"
+      "upstream_sha": "218be56e3af6271bf83b5e3eaf3d42f1f057a320",
+      "translated_at": "2026-12-05T10:37:25+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "8a5137712f94e3bace82b183006d1aee6b5a2b8bec4011efb17bbfb3a6f78a3b",
+      "upstream_committed_at": "2026-12-03T12:50:38-06:00"
     },
     "content/handbook/upstream-studios/experience-research/comparative-testing-for-navigation.md": {
       "path": "content/handbook/upstream-studios/experience-research/comparative-testing-for-navigation.md",
@@ -32722,19 +32722,19 @@
     },
     "content/handbook/upstream-studios/experience-research/how-uxr-team-operates/index.md": {
       "path": "content/handbook/upstream-studios/experience-research/how-uxr-team-operates/index.md",
-      "upstream_sha": "a15c0bfc1dd89fbbe4aff8969605eb60ab63f1ca",
-      "translated_at": "2026-07-17T07:18:26+09:00",
-      "model": "codex",
-      "input_hash": "d1262b66a604bc4181449ebe8624da538ac271a795c620c2a9e486993c0e3566",
-      "upstream_committed_at": "2026-07-16T17:32:42-03:00"
+      "upstream_sha": "218be56e3af6271bf83b5e3eaf3d42f1f057a320",
+      "translated_at": "2026-12-05T10:34:30+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "244edd38bff9feb9bd25f30466db09acb6941517a3ff4613c2401e45d5301380",
+      "upstream_committed_at": "2026-12-03T12:47:46-06:00"
     },
     "content/handbook/upstream-studios/experience-research/interview-carousel.md": {
       "path": "content/handbook/upstream-studios/experience-research/interview-carousel.md",
-      "upstream_sha": "a15c0bfc1dd89fbbe4aff8969605eb60ab63f1ca",
-      "translated_at": "2026-07-17T07:18:26+09:00",
-      "model": "codex",
-      "input_hash": "e98ed3cb7065081eef1e0144f4aad1895eca6504fc4af833e6196abdfb807451",
-      "upstream_committed_at": "2026-07-16T17:32:42-03:00"
+      "upstream_sha": "218be56e3af6271bf83b5e3eaf3d42f1f057a320",
+      "translated_at": "2026-12-05T10:36:02+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "cff09472341735d702f77a863a07b125cab2a5b8156e76cdffba340394b010f3",
+      "upstream_committed_at": "2026-12-03T12:50:38-06:00"
     },
     "content/handbook/upstream-studios/experience-research/kano-model/index.md": {
       "path": "content/handbook/upstream-studios/experience-research/kano-model/index.md",
@@ -32786,11 +32786,11 @@
     },
     "content/handbook/upstream-studios/experience-research/rapid-validations.md": {
       "path": "content/handbook/upstream-studios/experience-research/rapid-validations.md",
-      "upstream_sha": "a15c0bfc1dd89fbbe4aff8969605eb60ab63f1ca",
-      "translated_at": "2026-07-17T07:37:26+09:00",
-      "model": "codex",
-      "input_hash": "05a5860a80c332d4210480b288a3feb409d27f8f819d9eb03884bd608468e3b1",
-      "upstream_committed_at": "2026-07-16T17:32:42-03:00"
+      "upstream_sha": "218be56e3af6271bf83b5e3eaf3d42f1f057a320",
+      "translated_at": "2026-12-05T10:36:02+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "e9a48f135a6e0f707179d26eb6b6efe368bd2bb6c9c8d126a7d3b10e3aa97f65",
+      "upstream_committed_at": "2026-12-03T12:50:38-06:00"
     },
     "content/handbook/upstream-studios/experience-research/recruiting-participants/_index.md": {
       "path": "content/handbook/upstream-studios/experience-research/recruiting-participants/_index.md",
@@ -32818,11 +32818,11 @@
     },
     "content/handbook/upstream-studios/experience-research/research-in-the-ai-space/index.md": {
       "path": "content/handbook/upstream-studios/experience-research/research-in-the-ai-space/index.md",
-      "upstream_sha": "a15c0bfc1dd89fbbe4aff8969605eb60ab63f1ca",
-      "translated_at": "2026-07-17T07:37:26+09:00",
-      "model": "codex",
-      "input_hash": "f97b1563c78252470f258b7a9276b4b250112e2a0a87126bf53bf507b2dcab89",
-      "upstream_committed_at": "2026-07-16T17:32:42-03:00"
+      "upstream_sha": "218be56e3af6271bf83b5e3eaf3d42f1f057a320",
+      "translated_at": "2026-12-05T10:37:25+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "0e821b649c4167e674b9a3adc07e98359bc5e15442897e515a34d253fad6b2d6",
+      "upstream_committed_at": "2026-12-03T12:50:38-06:00"
     },
     "content/handbook/upstream-studios/experience-research/research-insights/index.md": {
       "path": "content/handbook/upstream-studios/experience-research/research-insights/index.md",
@@ -32850,19 +32850,19 @@
     },
     "content/handbook/upstream-studios/experience-research/research-prioritization/index.md": {
       "path": "content/handbook/upstream-studios/experience-research/research-prioritization/index.md",
-      "upstream_sha": "a15c0bfc1dd89fbbe4aff8969605eb60ab63f1ca",
-      "translated_at": "2026-07-17T08:00:00+09:00",
-      "model": "codex",
-      "input_hash": "cc7ed8a5b819b2a73330632f14baa861f9078618853054f9aad66814f992c2c7",
-      "upstream_committed_at": "2026-07-16T17:32:44-03:00"
+      "upstream_sha": "218be56e3af6271bf83b5e3eaf3d42f1f057a320",
+      "translated_at": "2026-12-05T10:34:30+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "28dd6f39b3f9e34ac25986fcf07501d748946a7cb98f58bb09775992d8738222",
+      "upstream_committed_at": "2026-12-03T12:47:46-06:00"
     },
     "content/handbook/upstream-studios/experience-research/research-shadowing.md": {
       "path": "content/handbook/upstream-studios/experience-research/research-shadowing.md",
-      "upstream_sha": "a15c0bfc1dd89fbbe4aff8969605eb60ab63f1ca",
-      "translated_at": "2026-07-17T08:00:00+09:00",
-      "model": "codex",
-      "input_hash": "c6538bfd98635f2f7250c5743e70869625f75f762b0acc402f9a8d563c587aea",
-      "upstream_committed_at": "2026-07-16T17:32:44-03:00"
+      "upstream_sha": "218be56e3af6271bf83b5e3eaf3d42f1f057a320",
+      "translated_at": "2026-12-05T10:37:25+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "8bab37b2cb82eb64a9597c9d36a220a4ba532e1e47bbcee14a82d94b6a1c1c21",
+      "upstream_committed_at": "2026-12-03T12:50:38-06:00"
     },
     "content/handbook/upstream-studios/experience-research/research-tools.md": {
       "path": "content/handbook/upstream-studios/experience-research/research-tools.md",
@@ -32882,35 +32882,35 @@
     },
     "content/handbook/upstream-studios/experience-research/rite/index.md": {
       "path": "content/handbook/upstream-studios/experience-research/rite/index.md",
-      "upstream_sha": "a15c0bfc1dd89fbbe4aff8969605eb60ab63f1ca",
-      "translated_at": "2026-07-17T08:00:00+09:00",
-      "model": "codex",
-      "input_hash": "2e6730d2980d13e83dbc7dcc8a9c0fbbb1d531d0bb25d959717e83485339fedd",
-      "upstream_committed_at": "2026-07-16T17:32:44-03:00"
+      "upstream_sha": "218be56e3af6271bf83b5e3eaf3d42f1f057a320",
+      "translated_at": "2026-12-05T10:36:02+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "b090c9b04311f6caad745bbaf97e30bbe522499bc40bc56884f216db84474e45",
+      "upstream_committed_at": "2026-12-03T12:50:38-06:00"
     },
     "content/handbook/upstream-studios/experience-research/service-design.md": {
       "path": "content/handbook/upstream-studios/experience-research/service-design.md",
-      "upstream_sha": "a15c0bfc1dd89fbbe4aff8969605eb60ab63f1ca",
-      "translated_at": "2026-07-17T08:00:00+09:00",
-      "model": "codex",
-      "input_hash": "6626dd270c7905d57265b64f3b5e95cf84432d03f55252e1cb3b3d562296d567",
-      "upstream_committed_at": "2026-07-16T17:32:44-03:00"
+      "upstream_sha": "218be56e3af6271bf83b5e3eaf3d42f1f057a320",
+      "translated_at": "2026-12-05T10:37:25+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "0db04c3a7f0ec7574787172062985df5e1fdc3717c1280bc2aa838558f604680",
+      "upstream_committed_at": "2026-12-03T12:50:38-06:00"
     },
     "content/handbook/upstream-studios/experience-research/solution-validation-and-methods.md": {
       "path": "content/handbook/upstream-studios/experience-research/solution-validation-and-methods.md",
-      "upstream_sha": "7a2e264cb798305fd5c92b586ef9fe633a730244",
-      "translated_at": "2026-09-26T23:49:49.632104+00:00",
-      "model": "codex",
-      "input_hash": "2ece9b6425e6982b02ea0eb60718a43bad397ea878c6fd669cddaadb308387c3",
-      "upstream_committed_at": "2026-09-24T21:34:11+02:00"
+      "upstream_sha": "218be56e3af6271bf83b5e3eaf3d42f1f057a320",
+      "translated_at": "2026-12-05T10:36:02+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "293eb8850a7ad91aac8774aa5d7fdbc2396e2edb2226826e468085c4f3384d02",
+      "upstream_committed_at": "2026-12-03T12:50:38-06:00"
     },
     "content/handbook/upstream-studios/experience-research/strategic-research-at-gitlab/_index.md": {
       "path": "content/handbook/upstream-studios/experience-research/strategic-research-at-gitlab/_index.md",
-      "upstream_sha": "4aea490fd6276e4dc6a9fba4f36820790b265fe9",
-      "translated_at": "2026-09-03T21:26:54+09:00",
-      "model": "codex",
-      "input_hash": "0a43c44c8c6cee716c50280d3cb151855be1bb0589b4f3dfa1aca87c92a1c2c8",
-      "upstream_committed_at": "2026-08-27T23:30:57+02:00"
+      "upstream_sha": "218be56e3af6271bf83b5e3eaf3d42f1f057a320",
+      "translated_at": "2026-12-05T10:34:30+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "60590d0be0f991a964470ac3b6c3c994d3e19bef3263e9164d5c30eb61eb0ac7",
+      "upstream_committed_at": "2026-12-03T12:50:38-06:00"
     },
     "content/handbook/upstream-studios/experience-research/strategic-research-at-gitlab/gitlab-adoption-research-program.md": {
       "path": "content/handbook/upstream-studios/experience-research/strategic-research-at-gitlab/gitlab-adoption-research-program.md",
@@ -33098,11 +33098,11 @@
     },
     "content/handbook/upstream-studios/experience-research/problem-validation-single-stage-group.md": {
       "path": "content/handbook/upstream-studios/experience-research/problem-validation-single-stage-group.md",
-      "upstream_sha": "a15c0bfc1dd89fbbe4aff8969605eb60ab63f1ca",
-      "translated_at": "2026-07-17T09:05:00+09:00",
-      "model": "codex",
-      "input_hash": "b9a567c8a9dfbe7921a519ec25f1f7f074911c9d1e86f0ae30b0a8b170a772da",
-      "upstream_committed_at": "2026-07-16T17:32:42-03:00"
+      "upstream_sha": "218be56e3af6271bf83b5e3eaf3d42f1f057a320",
+      "translated_at": "2026-12-05T10:36:02+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "e496fb8dd90d17ab59a9b297053c1a2823bad121283d5deed77f865e9bf99549",
+      "upstream_committed_at": "2026-12-03T12:50:38-06:00"
     },
     "content/handbook/upstream-studios/experience-research/writing-usability-testing-script.md": {
       "path": "content/handbook/upstream-studios/experience-research/writing-usability-testing-script.md",
@@ -33122,11 +33122,11 @@
     },
     "content/handbook/upstream-studios/experience-research/when-to-conduct-ux-research/index.md": {
       "path": "content/handbook/upstream-studios/experience-research/when-to-conduct-ux-research/index.md",
-      "upstream_sha": "d92acb119be844b83eb2f76de26d722afea570c3",
-      "translated_at": "2026-07-21T06:21:42+09:00",
-      "model": "codex",
-      "input_hash": "bd103e1ba81f459bbf9b3001f50b77ab9883f452faeb3698c4a5851f31a7b383",
-      "upstream_committed_at": "2026-07-20T13:03:25-03:00"
+      "upstream_sha": "218be56e3af6271bf83b5e3eaf3d42f1f057a320",
+      "translated_at": "2026-12-05T10:36:02+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "b75735d598be02d86e4031166ab22ca9bf139d754c538b85948e3bb61255778a",
+      "upstream_committed_at": "2026-12-03T12:47:46-06:00"
     },
     "content/handbook/eta/css/resources/coding-standards.md": {
       "path": "content/handbook/eta/css/resources/coding-standards.md",
@@ -33954,19 +33954,19 @@
     },
     "content/handbook/upstream-studios/product-design/_index.md": {
       "path": "content/handbook/upstream-studios/product-design/_index.md",
-      "upstream_sha": "52419353ea755a1ac823553385f8636ff2fcde17",
-      "translated_at": "2026-10-31T21:04:19.033086+00:00",
-      "model": "codex",
-      "input_hash": "dcb553b12b261617f87c5298b9560b97ebe4fb93a5326c0adec1c06c9a0fe21f",
-      "upstream_committed_at": "2026-10-30T14:17:26-04:00"
+      "upstream_sha": "218be56e3af6271bf83b5e3eaf3d42f1f057a320",
+      "translated_at": "2026-12-05T10:32:35+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "7ad9c7e8dd8d0235407fcc42b5a91e0f6ab52c3d217646b1d5a86c09f274c19f",
+      "upstream_committed_at": "2026-12-03T12:46:55-06:00"
     },
     "content/handbook/upstream-studios/product-design/workflow/_index.md": {
       "path": "content/handbook/upstream-studios/product-design/workflow/_index.md",
-      "upstream_sha": "12c9c6e2b0f46bab342e8bf3c1762c9400af90df",
-      "upstream_committed_at": "2026-12-01T02:16:55Z",
-      "translated_at": "2026-12-02T06:06:39+09:00",
+      "upstream_sha": "218be56e3af6271bf83b5e3eaf3d42f1f057a320",
+      "upstream_committed_at": "2026-12-03T12:46:55-06:00",
+      "translated_at": "2026-12-05T10:32:35+09:00",
       "model": "gpt-6.2-astra",
-      "input_hash": "68b8ab75b45c0c0672800fdc6c9b7d2c1f00ef84fbdb67781141934ce210c1fc"
+      "input_hash": "9e91ced2a76eb6f5b46bb26df5e824d3fda9426033ee5b68481eae397b90ef2c"
     },
     "content/handbook/upstream-studios/product-design/workflow/ai-design.md": {
       "path": "content/handbook/upstream-studios/product-design/workflow/ai-design.md",

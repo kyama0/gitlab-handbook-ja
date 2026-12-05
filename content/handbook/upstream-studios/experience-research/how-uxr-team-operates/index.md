@@ -2,28 +2,24 @@
 title: "Experience Research の運用方法"
 description: "チーム構成、作業モデル、リソース配分など"
 upstream_path: /handbook/upstream-studios/experience-research/how-uxr-team-operates/
-upstream_sha: a15c0bfc1dd89fbbe4aff8969605eb60ab63f1ca
-lastmod: "2026-07-16T17:32:42-03:00"
-translated_at: "2026-07-17T07:18:26+09:00"
+upstream_sha: 218be56e3af6271bf83b5e3eaf3d42f1f057a320
+lastmod: "2026-12-03T12:47:46-06:00"
+translated_at: "2026-12-05T10:34:30+09:00"
 translator: codex
 stale: false
 ---
 
 ## チーム構成 {#team-structure}
 
-UX リサーチチームは、[UX Researchers](/handbook/upstream-studios/experience-research/)、Service Designers、[UX Research Operations Coordinators](/handbook/upstream-studios/research-operations/)で構成されています。
+UX リサーチチームは、[UX Researchers](/handbook/upstream-studios/experience-research/)、[Service Designers](/handbook/upstream-studios/experience-research/service-design/)、[UX Research Operations Coordinators](/handbook/upstream-studios/research-operations/)で構成されています。
 
-- UX Researchers は担当するステージグループ内で働き、そこで自身で UX リサーチを実施し、チームが実施するリサーチ活動に助言します。
+- UX Researcher はプロダクトスタジオまたは中央集約チームに所属し、自ら UX リサーチを実施するとともに、チームが行うリサーチにも助言します。
 - Service Designers はステージとグループを横断して働き、GitLab 全体のエンドツーエンドのユーザージャーニーを改善するために、ユーザーリサーチとデザインを行います。
 - UX Research Operations Coordinators は、参加者リクルーティングプロセスと、リサーチオペレーションに関するすべてを担います。
 
 ### 私たちの作業モデル {#our-working-model}
 
-私たちはハイブリッドマトリックス構造を採用しており、Heads of UX Research はそれぞれ複数のプロダクトドメインを監督し、そのプロダクトドメイン内で各種ステージのリサーチを担う 5-7 人の UX Researchers と Service Designers を支援します。
-
-Heads of Research は、プロダクトドメインのリサーチビジョンと戦略を監督し、チームにメンタリングを提供して障害を取り除きながら、職能横断的な取り組みを調整します。UX Researchers と Service Designers は、各自のプロダクト領域で、戦略的思考と戦術的な実行の両方を主導します。
-
-このバランスの取れたアプローチは、明確な説明責任とともに深いドメイン専門知識を可能にし、つながりのあるプロダクトドメイン全体で、専門知識と協働的な調整を通じたイノベーションを促進します。
+UX Researcher と Service Designer は、各自のプロダクト領域で戦略を練ることと具体策を実行することの両方を主導します。これにより、担当領域の専門知識を深めながら、誰が責任を持つかを明確にできます。
 
 #### チームメイトペアリング {#teammate-pairing}
 
@@ -33,15 +29,7 @@ UX Researcher か Service Designer かを問わず、チームメンバーは[�
 
 ### チームメンバーの割り当て方法 {#how-team-members-are-assigned}
 
-| ドメイン | UX Research の責任者 | プロダクト領域と UX Researchers |
-|------|------|------|
-| **AI** | [Karen Li](https://gitlab.com/karenyli) | **AI Powered** [Nicholas Hertz](https://gitlab.com/NickHertz) <br> **Duo Pro & Nano** [Nicholas Hertz](https://gitlab.com/NickHertz) <br> **Duo Enterprise** [Erika Feldman](https://gitlab.com/enf) <br> **Agent Foundations** [Erika Feldman](https://gitlab.com/enf), [Nicholas Hertz](https://gitlab.com/NickHertz)|
-| **Core DevSecOps Workflows** | [Jessica Kane](https://gitlab.com/jlkane) | **Create** [Ben Leduc-Mills](https://gitlab.com/leducmills) <br> **Verify** [Erika Feldman](https://gitlab.com/enf) <br> **Plan** [Danika Teverovsky](https://gitlab.com/dteverovsky) |
-| **Monetization & Analytics** | [Jessica Kane](https://gitlab.com/jlkane) | **Growth** [Anne Lasch](https://gitlab.com/alasch), [Bindu Upadhyay](https://gitlab.com/binduupadhyay) <br> **Fulfillment** [Anne Lasch](https://gitlab.com/alasch) <br> **Optimize** [Danika Teverovsky](https://gitlab.com/dteverovsky) <br> **Foundations** [Thaina Tavares](https://gitlab.com/thaina.t) |
-| **Platforms** | [Jessica Kane](https://gitlab.com/jlkane) | **SaaS Platforms**  [Will Leidheiser](https://gitlab.com/wleidheiser) <br> **Systems** [Will Leidheiser](https://gitlab.com/wleidheiser) |
-| **Security and Compliance** | [Karen Li](https://gitlab.com/karenyli) | **Security Risk Management** [Nikki Shechtman](https://gitlab.com/nshechtmann) |
-| **GitLab Docs Site** | [Karen Li](https://gitlab.com/karenyli) | ローテーションで担当 |
-| **Research Operations** | [Karen Li](https://gitlab.com/karenyli) | [Caitlin Faughnan](https://gitlab.com/cfaughnan) <br> [Mariana Cardinali](https://gitlab.com/marianacardinali) |
+チームの構成と現在の担当については、[Upstream Studios の Experience Research](/handbook/upstream-studios/experience-research/#how-we-are-structured)を参照してください。
 
 ## UX Researchers の働き方 {#how-ux-researchers-work}
 
@@ -54,23 +42,21 @@ UX Researchers は、リサーチの実施を支援できる方法を積極的�
 
 ### 取り組む内容 {#what-we-work-on}
 
-GitLab のほかの部門と同様に、私たちは[Product Development Timeline](/handbook/engineering/workflow/#product-development-timeline)に従い、マイルストーンを使用して作業のスケジュールを設定します。マイルストーンは毎月変更されます（[今後のマイルストーンの日程を確認する](https://gitlab.com/groups/gitlab-org/-/milestones)）。
+私たちはリサーチの日程を毎月のマイルストーンで決めず、支援先のチームのペースに合わせて働きます。チームが必要なときに結果を使えるよう、リサーチが判断材料となる意思決定のタイミングに合わせて実施します。
 
-私たちは、ステージグループ内で行われるリサーチプロジェクト全体に時間を効果的に配分するのに役立つ[優先順位付けプロセス](/handbook/upstream-studios/experience-research/research-prioritization/)に従います。
+私たちは、R&D の優先区分（Foundational、Revenue、Strategic）に照らしてリサーチの順位を決める[優先順位付けプロセス](/handbook/upstream-studios/experience-research/research-prioritization/)に従い、スタジオやチームの各リサーチプロジェクトに時間を効果的に配分します。
+
+また、[複数の戦略的な取り組み](/handbook/upstream-studios/experience-research/#what-we-own)を担い、特に重要な局面での意思決定を支えるデータやインサイトをチームに提供します。
 
 #### 時間の使い方 {#how-we-spend-our-time}
 
-UX Researchers には、時間の使い方について次のガイダンスがあります:
+UX Researcher は次の 3 種類の仕事に取り組みます。時間の配分は固定せず、所属するスタジオやチームの優先事項に応じて調整します。
 
-- **[<10% Solution Validation](/handbook/upstream-studios/experience-research/solution-validation-and-methods/)** - これは、リサーチャーの時間の 10% 未満を、Product Designers と Product Design Managers による Solution Validation リサーチの支援に割り当てることを意味します。GitLab では、Solution Validation リサーチは Product Designers が主導し、Product Design Managers が支援します。場合によっては、Product Design Managers が、助言やフィードバックを得るために、Solution Validation リサーチに関する問い合わせを UX Researchers へエスカレーションする必要があるかもしれません。
+- **[ソリューション検証](/handbook/upstream-studios/experience-research/solution-validation-and-methods/)** - ソリューション検証は Product Designer が主導します。また、Product Designer は毎週、プラットフォーム全体で[ゴールデンジャーニーと非典型的なユーザージャーニー](/handbook/product/ux/user-journeys/)をテストします。リサーチャーは検証についてデザイナーに助言し、後から覆すのに大きなコストがかかる意思決定や、多くのユーザーに影響する意思決定には直接関わります。Product Manager と Product Designer は、ソリューション検証のリサーチを計画・実施する際に[検証フェーズ 5](/handbook/product-development/how-we-work/product-development-flow/#validation-phase-5-solution-validation)の手順に従います。
 
-  - 容量に余裕があれば、UX Researchers は Solution Validation リサーチの実施を支援できます。
+- **[問題検証](/handbook/upstream-studios/experience-research/problem-validation-and-methods/)** - Product Manager は毎月少なくとも 10 回、顧客とミーティングを行います。リサーチャーは、こうした対話から Product Manager が一貫した形で比較可能な知見を得られるよう支援します。主要なプロジェクトでは一般提供前にカスタマーゼロとともに検証できるよう支援し（[Product Design のワークフロー](/handbook/upstream-studios/product-design/workflow/)の「実装と出荷」を参照）、判断の影響が大きい場合は問題検証をさらに掘り下げます。
 
-Product Managers と Product Designers は、Solution Validation リサーチを計画・実行する際に、[Validation phase 5](/handbook/product-development/how-we-work/product-development-flow/#validation-phase-5-solution-validation)の手順に従います。
-
-- **[~60% Problem Validation](/handbook/upstream-studios/experience-research/problem-validation-and-methods/)** - リサーチャーは、時間の半分以上を Product Managers とともに Problem Validation リサーチに取り組むことに費やします。長期的な目標は、トレーニングとメンタリングに時間を投資することです。
-
-- **[~30% 基盤リサーチ](/handbook/upstream-studios/experience-research/foundational-research/)** - 理想的には、リサーチャー 1 人あたり、四半期ごとに大規模なプロジェクトを 1 件行います。これらは、問題についてほとんど、またはまったく情報が得られていない場合に、混合研究法のリサーチデザインをよく使用して行う、問題検証の一種です。例:
+- **[基盤リサーチ](/handbook/upstream-studios/experience-research/foundational-research/)** - 理想的には、リサーチャー 1 人あたり、四半期ごとに大規模なプロジェクトを 1 件行います。これは、その問題についてほとんど、またはまったく情報がない場合に行う問題検証の一種で、多くの場合、複数の手法を組み合わせてリサーチを設計します。
 
 基盤リサーチを実施する 4 つの注目すべき利点:
 
@@ -81,7 +67,7 @@ Product Managers と Product Designers は、Solution Validation リサーチを
 
 ### 作業の品質を維持する方法 {#how-we-uphold-the-quality-of-our-work}
 
-UX Researchers は、Product および／または Design と密接に協働しながら、頻繁に自らリサーチプロジェクトを主導します。 これが起こる場合、UX Researchers は次のリサーチ成果物についてピアレビューのプロセスに参加します:
+UX Researcher は Product や Design の一方または両方と密に協働し、自らリサーチプロジェクトを主導することがよくあります。その場合、UX Researcher は次のリサーチ成果物のピアレビューに参加します。
 
 - 参加者スクリーナー
 - テスト計画
@@ -114,7 +100,7 @@ UX Research のピアレビュープロセスは、非同期で、すべての U
 1. **編集** - UX Researcher はフィードバックを確認し、質問をフォローアップして、必要な調整を行います。
 1. **完了としてマーク** - 完了したら、元の投稿に緑色のチェックマーク絵文字のリアクションを付け、ピアレビューの依頼が完了してクローズされたことを示します。
 
-UX Researchers は、作成した参加者スクリーナー、テスト計画、最終レポートについて、全員がピアレビューに参加する必要があります。また、UX Researchers には、ピアレビューのプロセスを通じて提出されたものをレビューしてピアを支援することが強く推奨されます。
+UX Researchers は、作成した参加者スクリーナー、テスト計画、最終レポートについて、全員がピアレビューに参加する必要があります。ピアレビューのために調査を滞らせることはありません。また、UX Researchers には、ピアレビューのプロセスを通じて提出されたものをレビューしてピアを支援することが強く推奨されます。
 
 ピアからの提案を非同期でレビューする際は、提案をクローズするときに注記や説明を提供することがベストプラクティスです。これは、提案に関する決定の根拠を説明し、提案を完結させるために行います。
 

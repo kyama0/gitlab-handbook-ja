@@ -2,9 +2,9 @@
 title: "Upstream Studios の Experience Research"
 description: "私たちは Brand から Product まで、何を構築し、どのように位置づけるかに情報を与えるエンドツーエンドのインサイトを提供し、すべての段階の意思決定を形作ります。"
 upstream_path: /handbook/upstream-studios/experience-research/
-upstream_sha: cc6de46eb0003927fce00d6bb2ac38cf31e1cffd
-lastmod: "2026-11-18T08:57:11-08:00"
-translated_at: "2026-11-19T06:22:23+09:00"
+upstream_sha: 218be56e3af6271bf83b5e3eaf3d42f1f057a320
+lastmod: "2026-12-03T12:47:46-06:00"
+translated_at: "2026-12-05T10:34:30+09:00"
 translator: codex
 stale: false
 ---
@@ -45,10 +45,19 @@ ExR チームは [Karen Li](https://gitlab.com/karenyli)がリードしていま
 この優先事項を決めるために、**2 レベルのフレームワーク**を使用します。
 
 - **ExR レベルでは**、次を尋ねます。取り消すコストが高く、多くの人に影響するか? そうであれば、私たちが担います。
-- **チームレベルでは**、2 つのものがいずれも条件を満たす場合、[同じ優先順位計算ツール](https://docs.google.com/spreadsheets/d/1wMwaU5uOy5UHbBEMD2eEeCdDjaR7bUJMt22OYCT4ZQo/edit?gid=0#gid=0)（内部アクセスのみ）を使用して、差別化、成長、維持により優先順位を付けます。
+- **チームレベルでは**、2 つの案件がどちらも条件を満たす場合、各リサーチが支援する意思決定は R&D のどの優先区分（Foundational、Revenue、Strategic）に寄与するかを基準に、優先順位を決めます。リクエストの順位の決め方は、[リサーチの優先順位付け](/handbook/upstream-studios/experience-research/research-prioritization/)を参照してください。
+  - 同じ区分内で優先順位を決めるときは、[同じ優先順位計算ツール](https://docs.google.com/spreadsheets/d/1wMwaU5uOy5UHbBEMD2eEeCdDjaR7bUJMt22OYCT4ZQo/edit?gid=0#gid=0)（社内アクセスのみ）を使い、差別化、成長、維持を判断基準にします。
   - *差別化: 市場にある他のものと GitLab を差別化するもの。*
   - *成長: 一次的な成果を伸ばし、コンバージョン / 採用を促進するもの。*
   - *維持: 持続可能な利用とロイヤルティを促進するもの。*
+
+### 顧客との対話と検証を支援する {#support-customer-conversations-and-validation}
+
+Product Manager は毎月少なくとも 10 回、顧客とミーティングを行います。主要なプロジェクトでは一般提供前にカスタマーゼロとともに価値を実証します。また、Product Designer は毎週、プラットフォーム全体でゴールデンジャーニーと非典型的なユーザージャーニーをテストします（[Product Design のワークフロー](/handbook/upstream-studios/product-design/workflow/)の「実装と出荷」を参照）。ExR はこの 3 つすべてを支援します。
+
+- Product Manager が顧客とのミーティングから一貫した形で比較可能な知見を得られるよう支援し、得られた知見が Research Library に確実に反映されるようにします。
+- 主要なプロジェクトでは、取り組みが実際に通用するかを一般提供前に判断できるよう、カスタマーゼロやデザインパートナーとの検証の進め方を一緒に組み立てます。
+- Product Designer が動くプロトタイプやユーザージャーニーを検証できるよう支援し、後から覆すのに大きなコストがかかる意思決定には直接関わります。
 
 ### 全体的な Service Design {#holistic-service-design}
 
@@ -83,7 +92,7 @@ Service Designer は、全体的な体験の概要を維持するため Upstream
 
 ## AI の使用方法 {#how-we-use-ai}
 
-私たちは、人間だけができること、つまり考えること、判断すること、リサーチ対象の人々に近い状態を保つことに集中できるよう、私たちを遅らせる作業を AI に任せます。品質を犠牲にせず、プラクティスで使用する AI ツールとスキルを採用、評価、調整し、これらの学びを他の Research DRI に伝えることで、[AI ガイダンス](/handbook/upstream-studios/how-we-work/ai-usage/)に沿って AI を使用します。
+私たちは、人間だけができること、つまり考えること、判断すること、リサーチを通じて支援する人々に近い状態を保つことに集中できるよう、私たちを遅らせる作業を AI に任せます。品質を犠牲にせず、プラクティスで使用する AI ツールとスキルを採用、評価、調整し、これらの学びを他の Research DRI に伝えることで、[AI ガイダンス](/handbook/upstream-studios/how-we-work/ai-usage/)に沿って AI を使用します。
 
 **リサーチ、サービスデザイン、リサーチオペレーションのための AI:** 参加者のリクルーティングから競合分析の実施、エンドツーエンドジャーニーの構築まで、すべてのプロセスで AI スキルとエージェントを構築し、使用します。私たちの仕事はすべての出力を監視することではなく、ガードレールを設定し、品質をゲートすることです。リサーチャーは、行動に移すのに十分な品質かどうかを最終的に判断する者としてループに留まります。
 
