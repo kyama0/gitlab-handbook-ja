@@ -1,9 +1,9 @@
 ---
 title: "Analytics Section"
 upstream_path: /handbook/product/groups/analytics/
-upstream_sha: 0505a0f5a670366af5dd620eb2b9f12ebd7a79fe
-lastmod: 2026-06-12T15:50:01-05:00
-translated_at: "2026-06-12T21:17:57Z"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-04T18:49:25+01:00"
+translated_at: "2026-12-05T08:19:01+00:00"
 translator: claude
 stale: false
 ---
@@ -29,7 +29,7 @@ stale: false
 このセクションは、Engineering と Product という 2 つの主要な部門にまたがるチームのグループによって担われています。これらの部門のチームとチームメンバーは、以下にリンクした独自のハンドブックページを持っています。
 
 - Engineering
-  - [Analytics Instrumentation](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/)
+  - [Analytics Instrumentation](/handbook/engineering/gitlab-brain/event-platform/analytics-instrumentation/)
   - Product Analytics
   - [Developer Experience](/handbook/engineering/infrastructure-platforms/developer-experience/)
 - Product
@@ -102,7 +102,7 @@ Analytics Section 内の異なるグループが Analytics Stack の異なる機
 
 #### 期待されること
 
-エンジニアリングマネージャー、エンジニア、プロダクトマネージャーが、自分のチームの運営方法やレトロスペクティブの実施方法について、ステージの振り返り、学んだ教訓、ベストプラクティスを共有するドキュメントに貢献することが期待されます。これらの振り返り、学んだ教訓、ベストプラクティスは、グループのハンドブックページのコンテンツという形で共有することが望ましいです。
+Engineering Manager、エンジニア、Product Manager が、自分のチームの運営方法やレトロスペクティブの実施方法について、ステージの振り返り、学んだ教訓、ベストプラクティスを共有するドキュメントに貢献することが期待されます。これらの振り返り、学んだ教訓、ベストプラクティスは、グループのハンドブックページのコンテンツという形で共有することが望ましいです。
 
 #### モデレーター
 

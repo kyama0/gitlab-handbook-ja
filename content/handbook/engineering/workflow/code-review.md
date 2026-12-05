@@ -1,19 +1,42 @@
 ---
 title: コードレビューガイドライン
-description: "コードレビューはすべてのマージリクエストで必須です。コードレビューガイドラインに慣れ、それに従ってください。"
+description: "GitLab でのマージリクエストのレビュー方法を説明します。リスクベースのレビュー、レビュアーとメンテナの役割、レビューの対応時間を扱います。"
 upstream_path: "/handbook/engineering/workflow/code-review/"
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-translated_at: "2026-11-01T16:23:16+00:00"
+upstream_sha: "2acb6a36f5913874b3efaee9e3cfab167323ea96"
+translated_at: "2026-12-05T08:25:50+00:00"
 translator: codex
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-03T12:46:55-06:00"
 ---
 
 ## 概要 {#overview}
 
-コードレビューはすべてのマージリクエストで必須です。[コードレビューガイドライン](https://docs.gitlab.com/ee/development/code_review.html)に慣れ、それに従ってください。
+各マージリクエストは、[リスクベースのレビュー](#risk-based-review)に従って、リスクに応じたレビューを受けます。[コードレビューガイドライン](https://docs.gitlab.com/ee/development/code_review.html)を理解し、それに従ってください。
 
 これらのガイドラインは、あなたまたはコミュニティメンバーのマージリクエストを誰がレビュー、承認、マージする必要があるかも説明しています。また、チームメンバーが順守すべき[レビュー応答 SLO](#review-response-slo)についても説明しています。
+
+## リスクベースのレビュー {#risk-based-review}
+
+私たちは、SOX やその他のコンプライアンス統制の対象外のコードについて、リスクベースのコードレビューへの移行を進めています。マージリクエストに必要なレビューは、変更のリスクに応じて決まります。
+
+| リスク | 必要なレビュー |
+| ---- | ------------- |
+| 低 | 人間によるレビューは不要です。GitLab Duo の指摘に対応し、必須チェックをすべて通過すると、変更がマージされます。 |
+| 中 | 人間のレビュアーが 1 人必要です。変更を書いたエージェントに指示を出したエンジニアも、そのレビュアーを務められるようにする方針です。[エージェントによるレビューの要件](#maintainer)が更新されるまでは、自分で書いた変更やエージェントに指示して書かせた変更を自分で承認することはできません。 |
+| 高 | 独立した 2 人目の人間のレビュアーが必要です。高リスクの変更には、データベーススキーマの変更と、認証、認可、請求、シークレット、顧客データ、公開 API の契約に関する重大な変更が含まれます。 |
+
+すべてのリスク区分で、次のチェックを通過する必要があります。
+
+- パイプラインが成功していること。
+- セキュリティスキャンで問題が見つからないこと。
+- 変更行のテストカバレッジが 100% に近いこと。
+- 新しい動作の機能テストが通っていること。
+
+SOX やその他のコンプライアンス統制の対象となる変更には、所定のレビューと承認が引き続き必要です。[メンテナ](#maintainer)のセクションで常に人間の承認が必要とされている変更にも、引き続きその承認が必要です。
+
+現在、[MR Risk Labeler](../architecture/non-linear-productivity/mr-risk-labeler.md) は `gitlab-org/gitlab` とその他の導入済みプロジェクトで、マージリクエストのリスクを低、中、高に分類しています。これらのプロジェクトでは、低リスクの変更はすでに人間のレビューを経ずにマージできます。安全性を示す実績が積み上がるにつれて、低リスクとして扱える変更の範囲と、この方式を導入するプロジェクトを増やしていきます。このページの別の箇所にある要件が上記のモデルと異なる場合、その要件が更新されるまでは、そこに記載されている要件が適用されます。
+
+この変更の一環として、[コードオーナー](#code-owner-approvals)として変更を承認する資格を、すべてのエンジニアに広げています。また、[レビューのサイクルタイム](#review-turnaround-time)を 24 時間以内にすることを目指しています。
 
 ## 価値観 {#values}
 
@@ -27,7 +50,7 @@ GitLab のすべてのエンジニアは、同僚やコミュニティ貢献者�
 
 [Merge Request Coach](/job-description-library/expert/merge-request-coach/)になることで、コミュニティ貢献者がマージリクエストを準備するのを助けることもできます。
 
-すべてのエンジニアがマージリクエストをレビューできますが、受け入れられるのはメンテナのみです。メンテナは、以下の要件に従って、承認のためのレビューを独立したレビューエージェントに委任できます。
+すべてのエンジニアがマージリクエストをレビューできますが、[リスクベースのレビュー](#risk-based-review)に従って人間の承認を経ずにマージされる低リスクの変更を除き、受け入れられるのはメンテナだけです。メンテナは、以下の要件に従って、承認のためのレビューを独立したレビューエージェントに委任できます。
 
 ### PTO の前にレビューアサインメントを管理する {#managing-review-assignments-before-pto}
 
@@ -105,8 +128,10 @@ Senior+ エンジニアにとって、マネージャーまたは Team Member Re
 | ----------- | --------- |
 | Intermediate Engineers | メンテナシップはオプション |
 | 既存の Senior+ Engineer | まだメンテナでない既存の Senior+ エンジニアは、チームの生産性とモチベーションを支援するため、トレイニープログラムの完了を奨励されます。トレイニープログラムの完了タイムフレームは決まっていません。 |
-| 新規採用の Senior+ | オンボーディング中、新規採用の Senior+ エンジニアはレビュアーの代わりにトレイニーメンテナになるよう依頼されます。オンボーディング完了から 12 か月以内にメンテナシップが完了することを期待します。 |
+| 新規採用の Senior+ | オンボーディング中、新規採用の Senior+ エンジニアはトレイニーメンテナになるよう依頼されます。オンボーディング完了から 12 か月以内にメンテナシップが完了することを期待します。 |
 | Senior への昇進 | Senior 役職に移るエンジニアは、昇進前にすでにメンテナになっていることを期待します。 |
+
+[コードオーナー](#code-owner-approvals)として変更を承認する資格が[リスクベースのレビュー](#risk-based-review)のもとですべてのエンジニアに広がると、変更を承認する資格を得る主な手段は、メンテナになることではなくなります。それに合わせて、これらの期待事項、[メンテナになるためのプロセス](#how-to-become-a-project-maintainer)、[メンテナ比率](#maintainer-ratios)の目標を見直します。それまでは、ここに記載されている内容が適用されます。
 
 ### レビュアー／メンテナとの面会 {#meeting-the-reviewermaintainer}
 
@@ -116,7 +141,7 @@ Senior+ エンジニアにとって、マネージャーまたは Team Member Re
 
 **これは特にバックエンド、フロントエンド、データベースのメンテナに適用されます。他の領域（ドキュメントなど）には、以下に文書化された別のプロセスがあるかもしれません。**
 
-メンテナシップを考える前に、まず貢献者である必要があります。トレイニーメンテナプロセスでレビュアーになる前に、プロジェクトに少なくとも数件の機能またはメンテナンスの貢献を行う必要があります。これらの貢献は、プロジェクト独自のドメインと設計を理解できるほど十分に複雑である必要があります。
+メンテナシップを考える前に、まず貢献者である必要があります。トレイニーメンテナになる前に、プロジェクトに少なくとも数件の機能またはメンテナンスの貢献を行う必要があります。これらの貢献は、プロジェクト独自のドメインと設計を理解できるほど十分に複雑である必要があります。
 
 #### メンテナシップのチェックインとメンターシップ {#maintainership-check-ins-and-mentorship}
 
@@ -218,7 +243,7 @@ Senior+ エンジニアにとって、マネージャーまたは Team Member Re
 
 [`design.gitlab.com`](https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com)または [`gitlab-svgs`](https://gitlab.com/gitlab-org/gitlab-svgs)
 
-- [メンテナになる方法](/handbook/upstream-studios/design-expression/design-system/design-review/#how-to-become-a-maintainer)を理解する。
+- [Pajamas におけるメンテナの役割](/handbook/upstream-studios/design-expression/design-system/design-review/#maintainer)を理解する。
 - すべてのデザイナーは [`gitlab-design`](https://gitlab.com/gitlab-org/gitlab-design)プロジェクトのメンテナです。`gitlab` および `gitlab-ui` プロジェクトの UI（`.scss`）のメンテナになることに関心がある場合は、[エンジニアリングレビューワークフロー](/handbook/engineering/workflow/code-review)に従ってください。
 - 十分な MR をレビューでき、多様な種類が含まれるようにするのはあなた次第です。チーム内でさらにレビュー対象を探すことも、`#upstream-studios` や `#g_pajamas-design-system` Slack チャンネルでレビューを依頼することもできます。トレーニングを進めるのに十分な MR を受け取っていない場合は、能動的に Pajamas への自分自身の改善に取り組んでください。これは、プロダクトの全体的な理解と品質の高い貢献を示し、進捗を後押しするのに役立ちます。メンテナはあなたを導く準備ができています。
 - あなたのレビューは、レビュアーの責任に加えてメンテナの責任もカバーすることを目指すべきです。Design Maintainers は、使いやすさに影響を与え、既存のユーザー体験をイテレートする MR、および／またはデザインガイドライン、標準、パターンの使用を含む MR に焦点を当てるべきです。あなたの承認は、マージ準備ができていると考えていることを意味します。
@@ -323,6 +348,8 @@ Senior+ エンジニアにとって、マネージャーまたは Team Member Re
 レビュアーは誰でも、マネージャーによっていつでもメンテナになることが推奨される可能性がありますが、メンテナになりたいレビュアーは、メンテナマインドセットに入り、メンテナからのフィードバックから学ぶため、各レビューでいくつかの基本的なステップに従う必要があります。
 
 マージリクエストを作成し、[チームメンバーエントリー](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master/data/team_members/person)で `project-name: trainee_maintainer` として役割を示します。マージのため MR をマネージャーにアサインします。
+
+`gitlab` プロジェクトにはバックエンド、データベース、フロントエンドのレビュアーロールがなく、`ai-gateway` プロジェクトには `reviewer` ロールがありません。これらのプロジェクトでは、トレイニーメンテナのロールを追加し、`trainee_maintainer_since` に当日の日付を記入してください。記入例は[チームメンバーデータの README](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/team_members/person/README.md#trainee-maintainer-since)にあります。メンテナになるときは、同じマージリクエストでそのロールの日付を削除してください。対応するロールのない日付が残っていると、チームデータのリントチェックが失敗するためです。
 
 各レビューの後、レビュアーはなぜマージリクエストがマージ準備ができていると考えるかをまとめるべきです:
 
@@ -433,14 +460,14 @@ Senior+ エンジニアにとって、マネージャーまたは Team Member Re
 - メインの GitLab プロジェクトで使われていないプログラミング言語の場合は、プロジェクト固有の言語トレーニングを完了する（例: [golang トレーニング](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/.gitlab/issue_templates/golang_training.md)）。
 - プロジェクト固有のリリースプロセス（存在する場合）をレビューする。
 - `[project or team]` Slack チャンネルに参加する。
-- マージリクエストを作成し、[チームメンバーエントリー](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master/data/team_members/person)で `project-name: trainee_maintainer` として役割を示します。マージのため MR をマネージャーにアサインします。
+- マージリクエストを作成し、[チームメンバーエントリー](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master/data/team_members/person)で `project-name: trainee_maintainer` として役割を示します。マージのため MR をマネージャーにアサインします。開始日を `trainee_maintainer_since` に記入することもできます。[チームメンバーデータの README](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/team_members/person/README.md#trainee-maintainer-since)に記入例があります。
 - *オプション:* 利用可能であれば、練習用 MR でシミュレートしたレビューを実行する。
 - *オプション:* MR のピアレビューを行う。
 - *オプション:* メンテナになるのを手伝う既存のメンテナに連絡する([メンテナになる方法](/handbook/engineering/workflow/code-review/#reviewer-mentorship-program))。
 
 ### メンテナ比率 {#maintainer-ratios}
 
-私たちは、フロントエンドとバックエンドの両方で、エンジニア : メンテナ比率を 6 未満に保つことを目指しています。これは Engineer : Maintainer Ratio ダッシュボードで追跡しています:
+私たちは、フロントエンドとバックエンドの両方で、エンジニア : メンテナ比率を 6 未満に保つことを目指しています。この目標はメンテナが主な承認者である間は適用され、コードオーナーとして変更を承認する資格がすべてのエンジニアに広がるのに合わせて見直します。比率は Engineer : Maintainer Ratio ダッシュボードで追跡しています:
 
 https://10az.online.tableau.com/t/gitlab/views/DraftEngineerMaintainerRatio/EngineerMaintainerRatio_1
 
@@ -569,6 +596,8 @@ SLO 値はマージリクエストの作成者によって異なります:
 
 - GitLab チームメンバーから: `Review-response` SLO < 2 営業日
 
+各プロジェクトが[リスクベースのレビュー](#risk-based-review)を導入していく中で、私たちはレビューのサイクルタイムを 24 時間以内にすることを目指しています。
+
 `Review-response` SLO の時間枠内にマージリクエストをレビューできないと思う場合は、コメントでできるだけ早く（レビューリクエストを最初に受け取ってから 36 時間以内まで）作成者に知らせ、他のレビュアーまたはメンテナを探すのを手伝うようにしてください。これにより、作成者はブロックを解除して、自分の仕事を素早く進められます。レビュアーから自分を外してください。
 
 レビュアーは、いくつかの他の絵文字を使用してステータスを伝えることもできます。これらの他のステータスの詳細については、開発者ドキュメントの [コードレビュー](https://docs.gitlab.com/ee/development/code_review.html#reviewer-roulette)ページを参照してください。
@@ -586,6 +615,8 @@ MR の作成者として、`Review-response` SLO を満たせず、アサイン�
 ## コードオーナー承認 {#code-owner-approvals}
 
 一部の GitLab プロジェクトでは、特定のファイルパスとタイプに対する承認を管理するために、GitLab の [CODEOWNERS ファイル機能](https://docs.gitlab.com/ee/user/project/codeowners/)を使用しています。
+
+[リスクベースのレビュー](#risk-based-review)の一環として、コードオーナーとして変更を承認する資格を、すべてのエンジニアに広げています。
 
 `gitlab-org/gitlab` プロジェクトでは、職務分掌のベストプラクティスに従うために、
 [CODEOWNERS 承認](https://docs.gitlab.com/development/development_processes/#codeowners)と

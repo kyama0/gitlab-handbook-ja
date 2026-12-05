@@ -1,16 +1,16 @@
 ---
 title: "デプロイメント"
 upstream_path: /handbook/engineering/deployments-and-releases/deployments/
-upstream_sha: "322e725aa43e37884fdc7aeb27f1e822a696a656"
-translated_at: "2026-10-22T21:12:48Z"
+upstream_sha: "2acb6a36f5913874b3efaee9e3cfab167323ea96"
+translated_at: "2026-12-05T08:23:24+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-22T22:19:59+02:00"
+lastmod: "2026-12-03T19:16:19Z"
 ---
 
 ## 概要と用語 {#overview-and-terminology}
 
-このページでは、GitLab.com へのアプリケーション変更のデプロイに関わる個々のステップを説明します。デプロイメントプロセスの遵守方法についてのガイダンスも記載されています。デプロイメントとリリースアプローチ全体の高レベルなビューについては、[デプロイメントとリリースのハンドブックページ](/handbook/engineering/deployments-and-releases/)をご覧ください。
+このページでは、アプリケーションの変更を GitLab.com にデプロイする各手順と、その手順に従う方法を説明します。デプロイとリリースの全体像は、[デプロイメントとリリースのハンドブックページ](/handbook/engineering/deployments-and-releases/)をご覧ください。ここで説明するのは、GitLab.com のモノリスの自動デプロイです。モジュール化されたサービスは担当チームが個別にデプロイします。詳しくは、[モジュール化されたサービスのデプロイ](#modular-service-deployments)をご覧ください。
 
 ### Release Manager による自動デプロイのツアー {#a-tour-of-auto-deploy-with-a-release-manager}
 
@@ -99,7 +99,7 @@ Release Managers がデプロイ後マイグレーションパイプラインを
 
 ### デプロイメントロールバック {#deployment-rollbacks}
 
-ロールバックはインシデントを軽減するための迅速かつ安全な方法です。以前のパッケージにロールバックすることでインシデントの原因を取り除きますが、修正がマージされ、パッケージ化され、デプロイ準備が整うまで以降のすべてのデプロイメントがブロックされます。リリースプロセスへの潜在的な混乱があるため、ロールバックを実行する権限を持つのは[Release Managers](/handbook/engineering/deployments-and-releases/#release-managers)のみです。
+ロールバックはインシデントを軽減するための迅速かつ安全な方法です。以前のパッケージにロールバックすることでインシデントの原因を取り除きますが、修正がマージされ、パッケージ化され、デプロイ準備が整うまで以降のすべてのデプロイメントがブロックされます。リリースプロセスへの潜在的な混乱があるため、GitLab.com のモノリスをロールバックする権限を持つのは [Release Managers](/handbook/engineering/deployments-and-releases/#release-managers) のみです。モジュール化されたサービスでは自動ロールバックを使用し、担当チーム自身もサービスをロールバックできます（[モジュール化されたサービスのデプロイ](#modular-service-deployments)を参照）。
 
 ロールバックを決定する前に考慮すべき要素:
 
@@ -107,7 +107,7 @@ Release Managers がデプロイ後マイグレーションパイプラインを
 1. インシデントはフィーチャーフラグで緩和できますか？多くの新しい変更にはフィーチャーフラグが含まれています。フィーチャーフラグを特定してオフにすることが通常最も速い緩和策です。
 1. パッケージには数百の変更が含まれている可能性があり、ロールバックするとすべてが取り消され、特に月次リリース期限が近い場合は複数のチームに影響を与える可能性があることに注意してください。
 
-ロールバックが引き起こす混乱のレベルのため、通常は S1 または S2 インシデントの場合にのみロールバックをオプションとして検討します。インシデント緩和オプションの評価に関するより詳細な情報は[インシデントランブック](https://gitlab.com/gitlab-org/release/docs/-/blob/master/runbooks/incident.md)にあります。
+モノリスのロールバックは影響が大きいため、通常、ロールバックを検討するのは S1 または S2 のインシデントに限られます。インシデント緩和オプションの評価に関するより詳細な情報は[インシデントランブック](https://gitlab.com/gitlab-org/release/docs/-/blob/master/runbooks/incident.md)にあります。
 
 ロールバックを進めることを決定した場合、Release Managers は[ロールバックランブック](https://gitlab.com/gitlab-org/release/docs/-/blob/master/runbooks/rollback-a-deployment.md#overview)に従ってください。
 
@@ -163,6 +163,18 @@ Gitaly と Praefect は GitLab Rails バージョンへの依存関係がある�
 1. [ステージングカナリー（gstg-cny）、ステージング（gstg）、本番カナリー（gprd-cny）、本番（gprd）を対象とするブロッキング（`smoke` および `reliable`）の自動エンドツーエンドテストの失敗](/handbook/engineering/testing/end-to-end-pipeline-monitoring/)
 
 Release Managers は [EOC](/handbook/engineering/infrastructure-platforms/incident-management/#incident-response-roles) からの意見を得て、ブロックを上書きしてデプロイメントを継続することを決定できます。
+
+モジュール化されたサービスがエラーバジェットを使い切った場合、そのサービスの機能のデプロイはバジェットが回復するまで停止します（[モジュール化されたサービスのデプロイ](#modular-service-deployments)を参照）。
+
+## モジュール化されたサービスのデプロイ {#modular-service-deployments}
+
+新機能は原則としてモジュール化されたサービスとして構築します。これらのサービスは、前述のモノリスの自動デプロイとは別の手順でデプロイします。
+
+- 担当チームは、SRE と Delivery が共通で提供する標準の仕組みを基に独自のパイプラインを構築し、それを使ってサービスをデプロイします。
+- 各チームは段階的なロールアウトとフィーチャーフラグを使い、サービスを 1 日に何度も個別にデプロイします。
+- ヘルスチェックが失敗すると、自動ロールバックによってデプロイが取り消されます。担当チームは Release Managers を介さずに自分たちのサービスをロールバックすることもできます。
+- 担当チームは最初のコミットから本番運用まで、サービスのオンコール対応を担います。
+- デプロイの可否はエラーバジェットで決まります。サービスがエラーバジェットを使い切ったら、そのサービスの機能のデプロイを停止し、バジェットが回復するまでチームは信頼性の改善に集中します。
 
 ## 重要なラベル {#labels-of-importance}
 

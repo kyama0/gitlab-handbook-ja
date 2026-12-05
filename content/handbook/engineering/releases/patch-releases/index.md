@@ -1,9 +1,9 @@
 ---
 title: "パッチリリース"
 upstream_path: /handbook/engineering/releases/patch-releases/
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-lastmod: "2026-10-30T14:06:41-06:00"
-translated_at: "2026-11-01T08:53:47+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-03T19:13:32Z"
+translated_at: "2026-12-05T08:23:24+00:00"
 translator: claude
 stale: false
 ---
@@ -147,10 +147,10 @@ RCA を完了しなければなりません。それ以外の場合、RCA は任
 - **ステップ 1a: バグ修正の準備** - [メンテナンス対象バージョン](https://docs.gitlab.com/policy/maintenance/#maintained-versions)にバグ修正をバックポートするマージリクエストが GitLab エンジニアによって準備されます:
   - マージリクエストは、バグ修正が品質基準を満たすことを保証するために、test-on-omnibus パイプラインを通じてエンドツーエンドテストを実行します。
   - test-on-omnibus パイプラインが失敗した場合、[Developer Experience](/handbook/engineering/infrastructure-platforms/developer-experience/) チームによるレビューが必要です。
-  - マージリクエストは、[メンテナンス対象バージョン](https://docs.gitlab.com/policy/maintenance/#maintained-versions)に関連付けられた stable ブランチで GitLab メンテナーによってマージされます。
+  - マージリクエストは、[メンテナンス対象バージョン](https://docs.gitlab.com/policy/maintenance/#maintained-versions)に対応するステーブルブランチで、リスクベースのレビューに従い、承認資格を持つ CODEOWNER が承認してマージします。メンテナンス対象のステーブルブランチへのバックポートは、少なくとも中リスク（レビュアー 1 人）に該当します。SOX の適用対象となるプロジェクトには、既存の承認要件が引き続き適用されます。
 - **ステップ 1b: 脆弱性修正の準備** - エンジニアは関連する [Security リポジトリ](https://gitlab.com/gitlab-org/security)で脆弱性を修正します。修正は、以下を含む[セキュリティ実装 Issue](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/security/terminology.md)がある場合にのみ完了とみなされます:
   - すべてのステップが完了したことを示すために、すべてのチェックボックスがチェックされている。
-  - デフォルトブランチを対象とした、PSIRT チームメンバーと Maintainer が承認した MR。
+  - デフォルトブランチを対象とし、PSIRT チームメンバーと独立したエンジニアリングレビュアーの両方が承認した MR（セキュリティ修正は常に高リスクです）。
   - 各対象バージョンのバックポート MR。ほとんどの場合、これはサポートされている各バージョンをカバーするために 4 つの MR を意味します。各 MR はパイプラインが通過し、必要な承認があり、処理のためにリリースボットにアサインされていなければなりません。
   - `~"security-target"` ラベルが適用されている。これにより、Issue が自動的にレビューされ、準備ができていればセキュリティトラッキング Issue にリンクされます。
 

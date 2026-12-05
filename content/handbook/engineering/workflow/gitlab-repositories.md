@@ -1,11 +1,11 @@
 ---
 title: GitLab リポジトリ
 upstream_path: /handbook/engineering/workflow/gitlab-repositories/
-upstream_sha: c75ccd81af7d76262c8cb188bf7e7e2a7f838894
-translated_at: "2026-07-31T08:13:25+09:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T08:25:50+00:00"
 translator: codex
 stale: false
-lastmod: "2026-07-28T15:04:15+01:00"
+lastmod: "2026-12-02T16:27:29-06:00"
 ---
 
 GitLab は多くのサブプロジェクトで構成されています。GitLab プロジェクトの厳選されたリストは [GitLab エンジニアリングプロジェクト](/handbook/engineering/projects/)ページで確認できます。
@@ -14,11 +14,11 @@ GitLab は多くのサブプロジェクトで構成されています。GitLab 
 
 このページの目的は、組織内で GitLab リポジトリを作成・管理するための包括的なガイダンスを提供することです。すべての GitLab プロジェクトが一貫したセキュリティ、ガバナンス、運用要件に準拠するよう、標準化された手順とベストプラクティスを定めています。これらのガイドラインに従うことで、チームはリポジトリを適切に構造化し、適切なアクセス制御を実装し、必須の CI/CD 設定を構成し、コードベースとより広い GitLab エコシステムを保護するセキュリティ対策を組み込むことができます。
 
-## 新しいプロジェクトの作成
+## 新しいプロジェクトの作成 {#creating-a-new-project}
 
 新しいプロジェクトを作成する際は、以下のステップに従ってください:
 
-1. [ドッグフーディング](/handbook/engineering/development/principles/#dogfooding)に関する私たちのスタンスを読んで理解してください。私たちのような人々のためのツールを構築する製品開発組織の一員として、GitLab プロジェクトに機能やツールを追加することがデフォルトです。これは労力が 2〜5 倍かかる場合でも同様です。それでも GitLab 外にプロジェクトを作成する必要があると感じる場合は、このプロセスに従って[決定を記録](/handbook/product/product-processes/dogfooding-for-r-d/)してください。
+1. [ドッグフーディング](/handbook/engineering/development/principles/#dogfooding)に対する私たちの考え方を確認してください。私たちは自分たちのような人々が使うツールを開発する組織です。そのため、機能やツールは原則として GitLab 製品の中に組み込みます。たとえ 2〜5 倍の手間がかかっても同じです。新機能はすべてモジュール化されたサービスとして構築するため、GitLab の一部となるサービスの新規プロジェクトを作成するのは想定された進め方であり、ドッグフーディングの例外には該当しません。それでも GitLab の外部にツールを作成する必要がある場合は、この手順に従って[決定を記録](/handbook/product/product-processes/dogfooding-for-r-d/)してください。
 1. プロジェクトが以下のサブグループ配下にあることを確認してください:
    * アプリケーションに関連するものには [`gitlab-org`](https://gitlab.com/gitlab-org)
    * 厳密に会社関連のものには [`gitlab-com`](https://gitlab.com/gitlab-com)
@@ -41,8 +41,8 @@ GitLab は多くのサブプロジェクトで構成されています。GitLab 
     * [すべてのスレッドが解決された場合のみマージ](https://docs.gitlab.com/ee/user/discussions/index.html#only-allow-merge-requests-to-be-merged-if-all-threads-are-resolved)
 1. 可能であれば、プロジェクトで以下の[パイプライン設定を有効](https://docs.gitlab.com/ee/ci/pipelines/settings.html)にしてください:
     * [保留中のパイプラインを自動キャンセル](https://docs.gitlab.com/ee/ci/pipelines/settings.html#auto-cancel-pending-pipelines)
-1. プロジェクトには、[MR 承認ルールと保護ブランチ設定の最小ベースライン設定](/handbook/security/policies_and_standards/gitlab_projects_baseline_requirements/)が必要です。
-1. プロジェクトには[`ユーザーがアクセスをリクエストできる`設定を無効化](https://docs.gitlab.com/ee/user/project/members/index.html#prevent-users-from-requesting-access-to-a-project)して、意図しない外部アクセスの付与を防ぎます。
+1. プロジェクトには、[MR 承認ルールと保護ブランチ設定の最小ベースライン設定](/handbook/security/policies_and_standards/gitlab_projects_baseline_requirements/)が必要です。このベースラインの範囲内で、[リスクベースのコードレビューモデル](/handbook/engineering/workflow/code-review/)に合わせて承認ルールを設定してください。作成者以外から 1 件の承認を得るというベースライン要件は、引き続き適用されます。低リスクの変更では、[コードレビューガイドライン](/handbook/engineering/workflow/code-review/#maintainer)の要件を満たせば、独立したレビューエージェントがその承認を行えます。SOX やその他のコンプライアンス要件の対象となる変更には、所定の人間によるレビューと承認が引き続き必要です。
+1. プロジェクトでは [`Users can request access` 設定を無効化](https://docs.gitlab.com/ee/user/project/members/index.html#prevent-users-from-requesting-access-to-a-project)して、意図しない外部アクセスの付与を防ぎます。
 1. 必要に応じて、[デフォルトの CI/CD 設定をセットアップ](#cicd-configuration)してください。
 1. プロジェクトが顧客に出荷される作業の一部である場合、[エンジニアリングプロダクティビティメトリクス](/handbook/product/groups/product-analysis/engineering/metrics/#productivity-engineering-metrics)に従ってそのファイルへの MR を開き、[projects_part_of_product.csv](https://gitlab.com/gitlab-data/analytics/blob/master/transform%2Fsnowflake-dbt%2Fdata%2Fprojects_part_of_product.csv) に追加してください。このデータは、[セキュリティ属性](https://docs.gitlab.com/user/application_security/attributes/)を使用してセキュリティ目的でプロジェクトを分類するために使用されます。詳細については、[GitLab セキュリティプロジェクト分類](/handbook/security/product-security/security-platforms-architecture/application-security/classification.md)を参照してください。
 1. 適切な[セキュリティスキャナー](https://docs.gitlab.com/ee/user/application_security/)を有効にしてください。

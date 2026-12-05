@@ -1,11 +1,11 @@
 ---
 title: アナリティクスインストルメンテーションガイド
 upstream_path: /handbook/product/product-processes/analytics-instrumentation-guide/
-upstream_sha: 1e195b58b9f249ff10bd0e705106c320fee86141
-translated_at: "2026-05-13T12:00:00Z"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T08:19:01+00:00"
 translator: claude
 stale: false
-lastmod: "2025-08-18T10:18:01-07:00"
+lastmod: "2026-12-04T18:49:25+01:00"
 ---
 
 ## アナリティクスインストルメンテーションの概要
@@ -37,6 +37,6 @@ GitLab では、より良い製品を作るために役立てる目的で製品�
 | [プライバシーポリシー](https://about.gitlab.com/privacy/) | 当社が収集するデータとその取り扱い方法について概説したプライバシーポリシー |
 | [Product Usage Data プライバシーポリシー](/handbook/legal/privacy/customer-product-usage-information/) | 当社が収集する製品利用データとその取り扱い方法について概説したプライバシーポリシー |
 | [Analytics Instrumentation 方針](https://about.gitlab.com/direction/monitor/analytics-instrumentation/) | GitLab における Analytics Instrumentation のロードマップ |
-| [Analytics Instrumentation 開発プロセス](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/) | Analytics Instrumentation グループの開発プロセス |
+| [Analytics Instrumentation 開発プロセス](/handbook/engineering/gitlab-brain/event-platform/analytics-instrumentation/) | Analytics Instrumentation グループの開発プロセス |
 
 _2024-05-16: 最終更新_

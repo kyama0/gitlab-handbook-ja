@@ -1,11 +1,11 @@
 ---
 title: "Plan:Work Items チーム"
 upstream_path: /handbook/engineering/devops/plan/work-items/
-upstream_sha: "12c9c6e2b0f46bab342e8bf3c1762c9400af90df"
-translated_at: "2026-12-02T06:05:19+09:00"
+upstream_sha: "2acb6a36f5913874b3efaee9e3cfab167323ea96"
+translated_at: "2026-12-05T08:29:50+00:00"
 translator: claude
 stale: false
-lastmod: "2026-12-01T02:16:55Z"
+lastmod: "2026-12-04T12:55:09Z"
 ---
 
 ## Plan:Work Items チーム {#planwork-items-team}
@@ -36,7 +36,9 @@ Technical Writer は Brendan Lynch です。UX に関する質問は、Plan ス�
 Plan ステージのページには、[ステージとしての働き方](/handbook/engineering/devops/plan/)が記載されています。
 
 特にバックエンドチームでは、GitLab 標準の
-[エンジニアリングワークフロー](/handbook/engineering/workflow/)を使用します。Plan:Work Items チームに連絡するには、
+[エンジニアリングワークフロー](/handbook/engineering/workflow/)を使用し、マージリクエストでは
+[コードレビューガイドライン](https://docs.gitlab.com/development/code_review/)に従います。エンジニアはエージェントとともに開発を進め、
+コードの作成、テスト、改善に活用します。可能な場合は時間のかかるタスクを最初から最後までエージェントに任せます。Plan:Work Items チームに連絡するには、
 関連するプロジェクト
 （通常は [GitLab](https://gitlab.com/gitlab-org/gitlab)）で Issue を作成し、~"group::work items" ラベルと
 その他の適切なラベルを追加してください。その後、上記に記載された該当する
@@ -68,11 +70,11 @@ Product Manager または Engineering Manager にメンションしてくださ�
 
 - 機能（エピック）- 対応するフィーチャーフラグをデフォルトで「on」にするために必要な、機能を縦に分割したすべての単位を含みます。機能エピックは、対応するリリース投稿項目の MR を作成する場所としても機能します。機能エピックの範囲は、[顧客価値を提供する最小限の機能](/handbook/product/product-principles/#the-minimal-lovable-product-mlp)に絞ってください。将来の拡張として予定している追加の範囲は、後続のエピックに記載してください。
   - スパイク（Issue）- 機能の実装に必要な工数を正確に見積もれない場合は、まずスパイクを実施します
-  - UX（Issue）- 大規模な取り組みでは、UX が別の UX Issue を作成し、設計目標、設計の草案、設計に関する議論や批評、実装するものとして選ばれた設計方針の SSOT とします。[UX Issue の詳細](/handbook/upstream-studios/product-design/ux-themes/)を参照してください。
+  - UX（Issue - *任意*）- 大規模な取り組みでは、デザインに関する議論や批評を別の UX Issue に記録できます。採用したデザイン方針についての信頼できる情報源は、動作するプロトタイプと本番コードです。Product Designer は、自分が本番コードとしてリリースする視覚的なコンポーネントに責任を持ちます。[UX Issue の詳細](/handbook/upstream-studios/product-design/ux-themes/)を参照してください。
   - 機能を縦に分割した単位（Issue）- 1 つのマイルストーン内で完了でき、本番環境の `plan-stage` グループ内でテストおよび検証できる機能の一部です。
     - エンジニアリングタスク（タスク - *任意*）- 機能を縦に分割した単位を提供するために完了する必要がある、1 つ以上のエンジニアリングタスクです。タスクの範囲は通常、1 つの MR に対応するようにしてください。
 
-`~workflow::planning breakdown` フェーズ中に、すべての Issue にウェイトを付ける必要があります。これにより、機能エピックを「適切なサイズに調整する」際に、Product および UX と効率的かつ効果的に協力できます。すべての Issue を、製品の特定領域で提案しているより広い改善内容を記した親エピックに関連付けることを推奨します。目指すのは、範囲をできる限り小さくし、イテレーションの余地を最大化し、提供に向けた全体の進捗を容易に追跡できるようにしながら、意味のある価値を提供し、顧客に過度な「変更疲れ」を与えないことです。
+`~workflow::planning breakdown` の段階では、すべての Issue にウェイトを付ける必要があります。また、動作するプロトタイプを出発点として Product や UX と協力し、機能エピックの規模を調整します。すべての Issue を、製品の特定領域で提案している改善の全体像を記した親エピックに関連付けることを推奨します。目標は、意味のある価値を届け、お客様に過度な「変更疲れ」を与えずに、範囲をできる限り小さくし、イテレーションの余地を最大化して、提供までの進捗を追いやすくすることです。Product Manager と Product Designer に期待される役割については、[Product Manager の役割](/handbook/product/product-management/product-manager-role/)と [Product Design](/handbook/upstream-studios/product-design/) のページを参照してください。
 
 ### バックエンドとフロントエンドの連携 {#collaboration-between-backend-and-frontend}
 

@@ -1,18 +1,23 @@
 ---
-title: "Plan フロントエンドエンジニアインターンシップ"
+title: "Plan Frontend Engineer インターンシップ"
+description: "2019 年に始まった Plan Frontend Engineer インターンシップの実施内容を、参考資料として記録したページです。"
 upstream_path: /handbook/engineering/devops/plan/internship/
-upstream_sha: e6de02eba910babdd302a4f920edec669cff51cf
-translated_at: "2026-08-15T06:47:00+09:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T08:29:50+00:00"
 translator: claude
 stale: false
-lastmod: "2026-08-14T14:39:01+02:00"
+lastmod: "2026-12-04T10:02:20Z"
 ---
+
+{{% alert title="注記" color="primary" %}}
+このインターンシッププログラムは終了しました。どのように運営されていたかを示す記録として、このページを参考用に残しています。
+{{% /alert %}}
 
 ## 概要
 
-Plan フロントエンドチームのインターンシップは、2019年末に開始した[エンジニアリングインターンシッププログラム](/handbook/hiring/)の成果です。このプログラムの最終的な目標は、エントリーレベルの候補者を[ジュニアエンジニア](/job-description-library/engineering/development/frontend/associate/)の要件を満たす個人貢献者（IC）に育成することです。
+Plan フロントエンドチームのインターンシップは、2019 年末に開始した[エンジニアリングインターンシップの試験プログラム](/handbook/hiring/)の成果です。このプログラムの最終的な目標は、エントリーレベルの候補者を[Junior Engineer](/job-description-library/engineering/development/frontend/associate/)の要件を満たす個人貢献者（IC）に育成することです。
 
-## 最初の30日間
+## 最初の 30 日間
 
 インターンシッププログラムの目標は、こちらのエピックにまとめられています: [https://gitlab.com/groups/gitlab-com/-/epics/614](https://gitlab.com/groups/gitlab-com/-/epics/614)
 
@@ -20,18 +25,18 @@ Plan フロントエンドチームのインターンシップは、2019年末�
 
 このプログラムを成功させるために、役割と責任はインターンシッププログラムの参加者に対して透明である必要があります。プログラムの主な役割には以下が含まれます:
 
-- [フロントエンドエンジニアリングマネージャー](/job-description-library/engineering/development/management/engineering-manager/) - マネージャー
-- [フロントエンドエンジニア](/job-description-library/engineering/development/frontend/) - メンター
+- [Frontend Engineering Manager](/job-description-library/engineering/development/management/engineering-manager/) - マネージャー
+- [Frontend Engineer](/job-description-library/engineering/development/frontend/) - メンター
 - インターン - 参加者
 
 ## 責任
 
 ### マネージャーの責任
 
-**最初の1週間:**
+**最初の 1 週間:**
 
-- エンジニアリングマネージャーとメンターによるインターンシップキックオフミーティング
-- 小さな Issue のバックログを作成し、メンター、エンジニアリングマネージャー、インターンにアサインする
+- Engineering Manager とメンターによるインターンシップキックオフミーティング
+- 小さな Issue のバックログを作成し、メンター、Engineering Manager、インターンにアサインする
 - 1on1 をスケジュールする
 - さまざまなチームプロセスを説明する
 - インターンのためにさまざまなチームメンバーとのコーヒーチャットをセットアップする
@@ -66,14 +71,14 @@ Plan フロントエンドチームのインターンシップは、2019年末�
 
 インターンにはプライマリメンターがいますが、これらの責任は他のチームメンバーに委任できます。
 
-**最初の1週間:**
+**最初の 1 週間:**
 
-- エンジニアリングマネージャーとメンターによるインターンシップキックオフミーティング
-- 小さな Issue のバックログを作成し、メンター、エンジニアリングマネージャー、インターンにアサインする
+- Engineering Manager とメンターによるインターンシップキックオフミーティング
+- 小さな Issue のバックログを作成し、メンター、Engineering Manager、インターンにアサインする
 - ウェルカムミーティングをスケジュールする
 - 週次の同期ミーティングをスケジュールする
 
-**2週目:**
+**2 週目:**
 
 - インターンと共に開発プロセスを最初から最後まで説明する
 - インターンにアサインされた最初の Issue を説明する
@@ -85,7 +90,7 @@ Plan フロントエンドチームのインターンシップは、2019年末�
 
 **毎週:**
 
-- 少なくとも1回のペアプログラミングセッションに参加する
+- 少なくとも 1 回のペアプログラミングセッションに参加する
 - 週次ミーティング:
   - アジェンダ:
     - 未解決の質問を議論する
@@ -100,18 +105,18 @@ Plan フロントエンドチームのインターンシップは、2019年末�
 
 ### インターンの責任
 
-**最初の1週間:**
+**最初の 1 週間:**
 
-- オンボーディング Issue の最初の1週間の項目を完了する
+- オンボーディング Issue の最初の 1 週間の項目を完了する
 - ハンドブックの Plan ページをレビューする
   - [Plan ステージページ](https://about.gitlab.com/stages-devops-lifecycle/plan/)
 - インターンシップの日々の活動に従う
 - 長期プロジェクトをレビューする
-- エンジニアリングマネージャーと協力して目標分析を完了する
+- Engineering Manager と協力して目標分析を完了する
 
 **毎週:**
 
-- 1on1 の前にエンジニアリングマネージャーとの 1on1 アジェンダを記入する
+- 1on1 の前に Engineering Manager との 1on1 アジェンダを記入する
 - 週の作業に優先順位をつけ、Google カレンダーに追加する
 - 業務時間内に行われるチームミーティングや活動に参加する
 - さまざまな GitLab チームメンバーとのコーヒーチャットに参加する

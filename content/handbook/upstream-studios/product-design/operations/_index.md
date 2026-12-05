@@ -3,9 +3,9 @@ title: プロダクトデザインオペレーション
 description: >-
   "Issue 管理、チーム運営、管理プロセスを含む、Product Designer および Product Design Manager 向けの運用ガイダンス。"
 upstream_path: /handbook/upstream-studios/product-design/operations/
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-lastmod: "2026-10-30T14:17:26-04:00"
-translated_at: "2026-10-31T21:04:19.033086+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-03T12:46:55-06:00"
+translated_at: "2026-12-05T16:59:31+09:00"
 translator: codex
 stale: false
 ---
@@ -62,27 +62,29 @@ Issue は必要に応じてこれらのラベル間を移動します。すべ�
 - **`workflow::scheduling`**: ソリューションを PM および/または EM がスケジュールする必要があります。[担当 Product Manager](/handbook/product/categories/#devops-stages)にメンションし、割り当てられたエンジニアと連絡を取ります
 - **`workflow::ready for development`**: Issue は現在のマイルストーンでの実装を意図しており、エンジニアはソリューションに納得しています
 
-**Build フェーズへの早すぎる移動の取り扱い:**
+**品質基準を満たさないまま出荷を求められた場合:**
 
-デザインの DRI として、私たちは品質の線を守ります。Product Manager が、UX 基準を満たす前に Issue を Build フェーズに移動するよう依頼することがあります。そのような場合、フォローオン Issue を作成し、かつ/または `Deferred UX` ラベルを適用して、プロダクトが UX 要件を満たしておらず即座のイテレーションが必要であることを示します。
+デザインの DRI として、私たちは品質基準を守ります。期限が厳しいときは、基準を下げずに、トリオでよく検討して作業範囲を決めてください。それでも要件を満たさない箇所が残ったままリリースした場合は、フォローアップの MR で修正するか、後続の Issue の作成や `Deferred UX` ラベルの適用（またはその両方）で、プロダクトが UX 要件を満たしておらず、すぐにイテレーションが必要であることを示してください。
 
 ## ソリューションの提供 {#delivering-your-solution}
 
+Product Designer は、エンジニアと一緒にソリューションを実装して届けます（[実装と出荷](/handbook/upstream-studios/product-design/workflow/#build-and-ship)を参照）。
+
 ### Issue の説明を更新する {#update-the-issue-description}
 
-作業が完了し、フィードバックに対応したら、Issue の説明（SSOT）を「Solution」セクションで更新します。これは、何をどのように実施すべきかの参照点となるべきです。
+方向性を検証し、フィードバックに対応したら、Issue の説明（SSOT）に「Solution」セクションを設けて更新します。ここが、何をどのように実装するかの参照先となり、人もエージェントもここに記した情報に基づいて実装します。
 
-### デザインを含める {#include-your-design}
+### 動作するソフトウェアにリンクする {#link-to-working-software}
 
-「Solution」セクションにデザインを追加します。小さなデザインの場合、モックアップで十分かもしれません。より詳細な変更では、Figma ファイルへのリンクを含めてください。
+「Solution」セクションに、動作するプロトタイプと、ソリューションを実装する MR を追加します。小さな変更なら MR だけで十分です。静的なモックアップは選択肢を探るのに役立ちますが、参照先となるのは別途作成した UI 成果物ではなく、プロトタイプとリリースしたコードです。
 
-### デザインハンドオフのチェックリストを使用する {#use-the-design-handoff-checklist}
+### UI を実装して出荷する {#build-and-ship-the-ui}
 
-[デザインハンドオフのチェックリスト](https://docs.gitlab.com/development/contributing/design/#handoff)に従って、すべてのデザイン仕様が文書化され、エンジニアが成功できる準備が整っていることを確認します。
+合意したプロトタイプをもとに、エンジニアと一緒にソリューションを本番コードで実装します。出荷前に[デザインと UI の変更に関するチェックリスト](https://docs.gitlab.com/development/contributing/design/#checklist)を使用してください。
 
-### 協働ツールを活用する {#leverage-collaboration-tools}
+### オープンにフィードバックを集める {#gather-feedback-in-the-open}
 
-Figma の協働ツールを活用して、チームからフィードバックを集め、ディスカッションを進めます。
+プロトタイプ、レビューアプリ、MR をチームに共有し、実際に作業している場所でフィードバックを集め、議論を進めます。
 
 ### 新しい UX パラダイムを慎重に検討する {#consider-new-ux-paradigms-carefully}
 
@@ -97,7 +99,7 @@ Figma の協働ツールを活用して、チームからフィードバック�
 
 ### 機能のスコープを縮小する {#scope-down-features}
 
-- レビューをより簡単かつ効率的にするため、エンジニアに機能を複数のマージリクエストに分割するよう促す
+- 自分が作成するものも含め、機能を小さなマージリクエストに分割し、変更ごとのリスクを下げ、レビューとマージを速める
 - 部分的な変更をマージすることの UX への影響を考慮する。部分的な変更が UX に悪影響を及ぼす場合は、フィーチャーブランチまたはフラグを使用して、完全なスコープがまとめて出荷されるようにする
 
 ### 最終目標を伝える {#communicate-end-goals}
@@ -117,7 +119,7 @@ Figma の協働ツールを活用して、チームからフィードバック�
 - 自分のプロダクト領域の Issue を購読し、定期的にレビューする
 - 適切な優先順位付けを確実にするため、プランニングミーティングに積極的に貢献する
 - アクティブな Issue に割り当てられ、購読されたままにする
-- 関連する MR をフォローし、発生する追加の UX 問題に対処する
+- 関連する MR をフォローし、新たに判明した UX の問題は自分でフォローアップの MR を作成して修正する
 
 ## デザインが確定した後のフォローアップ {#follow-up-after-design-is-finalized}
 
@@ -161,20 +163,14 @@ Product Categories ページなどでチームメンバーがサポートして�
 4. 任意のエディタータイプを選択する
 5. 更新する人を見つけ、変更を加え、コミット/MR を作成して、そこから MR プロセスに従う
 
-**チームメンバーの更新（UX MR Reviewer Roulette からの削除または追加など）:**
+**チームメンバーの詳細を更新する:**
 
 1. www-gitlab-com プロジェクト > Repository > Files - Documentation に移動する
 2. `data/team_members/person/product` ディレクトリに移動する
 3. チームメンバーのファーストネームの頭文字に応じたアルファベットのフォルダを見つける
 4. その人の `.yml` ファイルをクリックする
 5. 任意のエディタータイプを選択する
-6. UX MR Reviewer Roulette ボットから削除する場合:
-   - `projects:` セクションの下にある `gitlab: reviewer UX` 行を削除する
-   - コミット/MR を作成して、そこから MR プロセスに従う
-7. UX MR Reviewer Roulette ボットに追加する場合:
-   - チームメンバーが削除された元の MR を元に戻すか、上記の手順に従ってその人の `.yml` ファイルを再度見つける
-   - `projects:` セクションの下に `gitlab: reviewer UX` 行を戻す
-   - コミット/MR を作成して、そこから MR プロセスに従う
+6. 必要な変更を加え、コミットまたは MR を作成し、以降は MR のプロセスに従う
 
 **トリアージレポート:**
 

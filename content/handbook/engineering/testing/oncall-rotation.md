@@ -3,11 +3,11 @@ title: Developer Experience オンコールローテーション
 description: >-
   Developer Experience は、EM が主導するインシデント管理オンコールローテーションを運営しています。パイプライントリアージは機能チームが所有し、中央集約型の DevEx Pipeline DRI ローテーションは廃止されました。
 upstream_path: /handbook/engineering/testing/oncall-rotation/
-upstream_sha: "f469f09c3347a37927c75866af3d2611a5421062"
-translated_at: "2026-07-15T21:34:06Z"
+upstream_sha: "2acb6a36f5913874b3efaee9e3cfab167323ea96"
+translated_at: "2026-12-05T08:28:20+00:00"
 translator: codex
 stale: false
-lastmod: "2026-07-15T17:51:54+00:00"
+lastmod: "2026-12-03T19:17:19-08:00"
 ---
 
 ## パイプライントリアージは機能チームが所有します
@@ -27,11 +27,13 @@ Developer Experience は共有テスト環境を所有し、計画されたア�
 
 ## Developer Experience サブ部門のインシデント管理オンコールローテーション
 
-EM はインシデントの監視、対応、軽減の責任を共有してください。
+機能チームは、自チームのパイプライン障害のトリアージを含め、自分たちのサービスのオンコール対応を担います。このローテーションを設けても、その責任は機能チームにあります。Developer Experience はこのローテーションを通じて、チームが対応できるよう支援し、エスカレーションを受け付けます。対象となるのは、Developer Experience が担当する共有ツールやインフラストラクチャが関わるインシデントと、担当チームが Developer Experience の専門知識を必要とする場合です。
+
+EM は、Developer Experience が担当するツールやインフラストラクチャに関わるインシデントの監視、対応、影響軽減と、Developer Experience にエスカレーションしたチームの支援を分担してください。
 Developer Experience サブ部門のオンコールは、GitLab の通常の業務時間外の作業を含みません。週末と[Family and Friends Days](/handbook/company/family-and-friends-day/)も除外されます。
 現在のイテレーションでは、インシデント管理活動は各チームメンバーの勤務時間中に行われます。
 
-### 責任
+### 責任 {#responsibility}
 
 - Engineering Manager は Slack チャンネル `#incidents` に参加していることを確認してください。
 - Engineering Manager はインシデント管理チャンネルの監視、追跡、直接支援、委任、そして Developer Experience サブ部門内のインシデントの認知向上を適切に支援してください。

@@ -1,9 +1,9 @@
 ---
 title: Plan:Planning Views エンジニアリングチーム
 upstream_path: /handbook/engineering/devops/plan/planning-views/
-upstream_sha: 2de6fd8dc3b16760e36ce5d9b9fbfcd697d431d8
-lastmod: "2026-10-20T15:14:04+02:00"
-translated_at: "2026-10-20T21:00:28Z"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-04T12:57:20Z"
+translated_at: "2026-12-05T08:29:50+00:00"
 translator: codex
 stale: false
 ---
@@ -30,11 +30,11 @@ GitLab の [Planning Views](/handbook/product/categories/#planning-views-group) 
 
 ## 生産性の測定方法 {#how-we-measure-productivity}
 
-私たちは、休暇を考慮して調整したエンジニア 1 人あたりの MR 率、レビュー収支、マージまでの時間を、28 日間の移動期間で追跡します。定義、目標、ダッシュボードは、[チームの生産性の測定方法](/handbook/engineering/devops/measuring-productivity/)に記載しています。
+チームの MR 率、レビュー収支、マージまでの時間を、直近 28 日間の移動期間で追跡します。エンジニア 1 人あたりの値に換算し、休暇を考慮して調整します。これらはチームの作業能力を測る指標であり、個人の業績評価には使いません。受け入れた変更 1 件あたりのコストも考慮し、人の作業工数、AI とインフラストラクチャの費用、遅延コストを含めます。定義、目標、ダッシュボードは、[チームの生産性の測定方法](/handbook/engineering/devops/measuring-productivity/)に記載しています。
 
 ## 私たちの働き方
 
-未定 — チームのプラクティスが固まり次第、ここに文書化します。それまでは、ステージ全体のプラクティスについて [Plan ステージのページ](/handbook/engineering/devops/plan/)を参照してください。
+ステージ全体での進め方は、[Plan ステージのページ](/handbook/engineering/devops/plan/)を参照してください。
 
 ## 役立つリンク
 

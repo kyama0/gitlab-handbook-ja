@@ -2,11 +2,11 @@
 title: "デザインコラボレーターのプレイブック"
 description: "このページは、同期および非同期のコラボレーションのためのメンタルモデルをすばやく参照するためのものです。"
 upstream_path: /handbook/product/ux/collaborators-playbook/
-upstream_sha: 12c9c6e2b0f46bab342e8bf3c1762c9400af90df
-translated_at: "2026-12-02T06:03:40+09:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T17:03:02+09:00"
 translator: codex
 stale: false
-lastmod: "2026-12-01T02:16:55Z"
+lastmod: "2026-12-03T12:50:38-06:00"
 ---
 
 **何のためのもの？**
@@ -57,7 +57,7 @@ GitLab では[顧客に愛される最小限のプロダクト](/handbook/produc
 
 - 「[抽象化のはしごを上り下りする](https://medium.com/@tombarrett/up-and-down-the-ladder-of-abstraction-cb73533be751)」を読んでください
 - 抽象化のはしごを登るために「[5 Why エクササイズ](https://toolbox.hyperisland.com/the-5-whys)」を使ってください
-- 抽象化のはしごを降りるためにスケッチやプロトタイプを使ってください
+- 抽象化のはしごを降りるために、スケッチや動作するプロトタイプを使ってください
 
 ## リソース {#resources}
 
@@ -88,3 +88,5 @@ GitLab では[顧客に愛される最小限のプロダクト](/handbook/produc
 デザインの方向性を決め、チームに同期で質問する場を与えたい場合は、「何でも聞いてください」スタイルのミーティングが役立ちます。このタイプのセッションを実施する際は、ミーティングの前にデザインの方向性を共有して、全員にレビューする機会を与え、最良のフィードバックを集められるようにしてください。
 
 あるいは、よくある[混乱](https://www.figma.com/board/1ikV7tqYaPV1g4gvWr4QbQ/AI-Settings-discussion-2024-04-25?node-id=0-1&t=47R6xGzEbcaJhx8g-1)の領域や、提案の[技術的実現可能性](https://www.figma.com/board/WATUtNyV1Vlsz9DIVOMDER/Measure-AI-accuracy?node-id=0-1&t=4rChZf7wyE7d6zn0-1)についてフィードバックがほしい場合は、チームがレビューする非同期ボードをまとめておくと、こうした会話を始める良い方法になります。
+
+どのエクササイズを選んでも、その成果をボードに残すだけで終わらせず、次の作業に生かしてください。チームが実際に操作でき、本番コードへと発展させられるプロトタイプについてフィードバックを求めます。エンジニア、Product Manager、コーディングエージェントが同じ情報に基づいて作業できるよう、決定事項を、その機能について長期にわたって共有する仕様に記録してください。

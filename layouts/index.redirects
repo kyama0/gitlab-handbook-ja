@@ -365,6 +365,29 @@
 /handbook/engineering/infrastructure-platforms/developer-experience/deployment-interfaces/ /handbook/engineering/infrastructure-platforms/developer-experience/platform-enablement/deployment-interfaces/ 301
 /handbook/engineering/infrastructure-platforms/developer-experience/performance-enablement/ /handbook/engineering/infrastructure-platforms/developer-experience/platform-enablement/performance-enablement/ 301
 
+# Analytics Stage groups folded into the GitLab Brain section, group pages merged into stage pages - remove 2027-03-02
+/handbook/engineering/data-engineering/analytics/optimize/ /handbook/engineering/gitlab-brain/intelligence/how-we-work/ 301
+/handbook/engineering/data-engineering/analytics/platform-insights/ /handbook/engineering/gitlab-brain/data-infrastructure/ 301
+/handbook/engineering/data-engineering/analytics/ /handbook/engineering/gitlab-brain/ 301
+/handbook/engineering/data-engineering/analytics/analytics-instrumentation/ /handbook/engineering/gitlab-brain/event-platform/analytics-instrumentation/ 301
+/handbook/engineering/data-engineering/analytics/analytics-instrumentation/infrastructure/ /handbook/engineering/gitlab-brain/event-platform/analytics-instrumentation/infrastructure/ 301
+/handbook/engineering/data-engineering/analytics/analytics-instrumentation/monitoring_troubleshooting/ /handbook/engineering/gitlab-brain/event-platform/analytics-instrumentation/monitoring_troubleshooting/ 301
+/handbook/engineering/data-engineering/analytics/analytics-instrumentation/reference/agents-and-flows/ /handbook/engineering/gitlab-brain/event-platform/analytics-instrumentation/reference/agents-and-flows/ 301
+/handbook/engineering/data-engineering/analytics/analytics-instrumentation/technical-blueprint/ /handbook/engineering/gitlab-brain/event-platform/analytics-instrumentation/ 301
+/handbook/engineering/data-engineering/analytics/analytics-instrumentation/technical-blueprint/current-state/ /handbook/engineering/gitlab-brain/event-platform/analytics-instrumentation/ 301
+/handbook/engineering/data-engineering/analytics/analytics-instrumentation/technical-blueprint/current-state/adoption/ /handbook/engineering/gitlab-brain/event-platform/analytics-instrumentation/ 301
+/handbook/engineering/data-engineering/analytics/analytics-instrumentation/technical-blueprint/current-state/internal-events-data-flows/ /handbook/engineering/gitlab-brain/event-platform/analytics-instrumentation/internal-events-data-flows/ 301
+/handbook/engineering/data-engineering/analytics/analytics-instrumentation/technical-blueprint/current-state/service-ping-data-flows/ /handbook/engineering/gitlab-brain/event-platform/analytics-instrumentation/service-ping-data-flows/ 301
+/handbook/engineering/gitlab-brain/intelligence/query-and-semantics/ /handbook/engineering/gitlab-brain/intelligence/ 301
+/handbook/engineering/gitlab-brain/intelligence/software-intelligence-ui/ /handbook/engineering/gitlab-brain/intelligence/ 301
+/handbook/engineering/gitlab-brain/intelligence/data-intelligence-agent/ /handbook/engineering/gitlab-brain/intelligence/ 301
+/handbook/engineering/gitlab-brain/event-platform/ingestion-and-streaming/ /handbook/engineering/gitlab-brain/event-platform/ 301
+/handbook/engineering/gitlab-brain/event-platform/data-contracts/ /handbook/engineering/gitlab-brain/event-platform/ 301
+/handbook/engineering/gitlab-brain/data-infrastructure/data-storage/ /handbook/engineering/gitlab-brain/data-infrastructure/ 301
+/handbook/engineering/gitlab-brain/data-infrastructure/message-queue-and-replication/ /handbook/engineering/gitlab-brain/data-infrastructure/ 301
+/handbook/engineering/gitlab-brain/search/experience/ /handbook/engineering/gitlab-brain/search/ 301
+/handbook/engineering/gitlab-brain/search/indexes/ /handbook/engineering/gitlab-brain/search/ 301
+
 # Performance Indicators and Operations moved to upstream-studios - remove 2027-07-01
 /handbook/product/ux/performance-indicators/ /handbook/upstream-studios/performance-indicators/ 301
 /handbook/product/ux/performance-indicators/* /handbook/upstream-studios/performance-indicators/:splat 301

@@ -53,7 +53,7 @@ Tier 1 ローテーションとは、自動化されたシステムからのペ�
 - カバレッジ: 24x7
 - スケジュール: [schedule](https://app.incident.io/gitlab/on-call/schedules/01K77XZFD7X7E3W8T6GDVMKAFF)
 
-## サービスチーム向け Tier 1（STEOC）
+## サービスチーム向け Tier 1（STEOC） {#tier-1-for-service-teams-steoc}
 
 サービスチームは、所有するサービスのアラートに対して呼び出されます。これにより MTTR を短縮し、コードのオーナーシップを確保します。
 

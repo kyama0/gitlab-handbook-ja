@@ -1,16 +1,16 @@
 ---
 title: "マンスリーリリース"
 upstream_path: /handbook/engineering/releases/monthly-releases/
-upstream_sha: "83366dfb077be6f6e05ce2b9af0b0e40f01b3458"
-translated_at: "2026-10-19T22:30:34+00:00"
+upstream_sha: "2acb6a36f5913874b3efaee9e3cfab167323ea96"
+translated_at: "2026-12-05T08:23:24+00:00"
 translator: "claude"
 stale: false
-lastmod: "2026-10-15T14:01:05Z"
+lastmod: "2026-12-03T19:36:58Z"
 ---
 
 ## マンスリーリリースポリシー
 
-マンスリーリリースは、セルフマネージドのお客様に新機能、バグ修正、パフォーマンス改善を提供するための手段です。[パッチリリース](/handbook/engineering/releases/patch-releases/)や[内部リリース](/handbook/engineering/releases/internal-releases/)とは異なり、マンスリーリリースには新しい機能を含めることができます。
+マンスリーリリースは、Self-Managed と Dedicated のお客様に新機能、バグ修正、パフォーマンス改善を提供するための手段です。[パッチリリース](/handbook/engineering/releases/patch-releases/)や[内部リリース](/handbook/engineering/releases/internal-releases/)とは異なり、マンスリーリリースには新しい機能を含めることができます。
 
 所有権、例外プロセス、エスカレーションパスを含む一般的なリリースポリシーのフレームワークについては、[リリースポリシー](/handbook/engineering/releases/#release-policy)セクションを参照してください。
 
@@ -18,9 +18,9 @@ lastmod: "2026-10-15T14:01:05Z"
 **プロダクトチームおよびマーケティングチームへ：** イベント、アナウンス、機能リリースは [マンスリーリリーススケジュール](/handbook/engineering/releases/monthly-releases/#monthly-release-schedule)に沿って行う必要があります。機能はマンスリーリリースでのみリリースされます — パッチリリースおよび内部リリースには新機能は含まれません。機能がマンスリーの締切に間に合わなかった場合は、ステークホルダーに遅延を伝えてください。次のマンスリーリリースがその機能をリリースするための適切な手段です。[期限を逃した場合のオーナーシップ](/handbook/engineering/releases/#ownership-when-deadlines-are-missed)を参照してください。
 {{< /alert >}}
 
-## マンスリーリリースの概要
+## マンスリーリリースの概要 {#monthly-release-overview}
 
-マンスリーリリースは、[GitLab.com への多数のデプロイ](/handbook/engineering/deployments-and-releases/deployments/)からの変更を含む [semver](https://semver.org)バージョン管理されたパッケージです。したがって GitLab.com のユーザーは、セルフマネージドのインストールのユーザーよりも早く機能とバグ修正を受け取ります。
+マンスリーリリースは、成功した多数の [GitLab.com へのデプロイ](/handbook/engineering/deployments-and-releases/deployments/) で導入された変更を含む、[semver](https://semver.org) に従ってバージョン付けされたパッケージです。したがって GitLab.com のユーザーは、Self-Managed や Dedicated のユーザーよりも早く機能とバグ修正を利用できます。Self-Managed と Dedicated では、GitLab.com で安定稼働しているコードからスナップショットを作成し、毎月リリースする方式への移行を進めています。
 
 [デプロイとリリースのページ](/handbook/engineering/deployments-and-releases/)では、2 つのプロセスがどのように連携して機能するかを詳しく説明しています。
 
@@ -232,6 +232,8 @@ MR がリリースに含まれるためには、以下が必要です。
 1. デフォルトブランチに **マージ** されている
 2. GitLab.com 本番環境に正常に **デプロイ** されている
 3. ロールバックされずに **デプロイされ続けている**
+
+独立してデプロイするモジュール化されたサービスの変更にも、同様のルールが適用される見込みです。スナップショットの作成時点で GitLab.com の本番環境で安定稼働しているサービスのバージョンを月次リリースに含めます。
 
 MR のリアルタイムステータスについては、[利用可能なツール](#how-can-i-determine-if-my-merge-request-will-make-it-into-the-monthly-release)を使用してください。
 

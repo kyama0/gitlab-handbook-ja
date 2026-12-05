@@ -2,11 +2,11 @@
 title: マージリクエストの変更をプレビューする
 description: "マージリクエスト（MR）の変更をレビュー、テスト、または貢献するためにプレビューする方法。"
 upstream_path: /handbook/upstream-studios/product-design/workflow/mr-reviews/preview-mr/
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-translated_at: "2026-10-31T21:04:19.033086+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T17:01:26+09:00"
 translator: codex
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-03T12:50:38-06:00"
 ---
 
 ## 概要 {#overview}
@@ -38,11 +38,11 @@ lastmod: "2026-10-30T14:17:26-04:00"
 
 ### コントリビューション {#contributing}
 
-Product Designers は Git と DevOps のフローに関する一般的な知識を持つべきです。GitLab をライブ環境で使用し、小さな貢献を行うことで、以下を身に付けられます。
+Product Designer は本番コードのマージリクエストを出荷し、月に少なくとも 5 件を出荷できるよう段階的に増やします（[Product Design のワークフロー](/handbook/upstream-studios/product-design/workflow/)の「実装と出荷」を参照）。変更の作成とテストにはコーディングエージェントをよく使います。これを可能にするのがローカル環境です。動作環境で GitLab を使い、直接貢献することで、次のことを身につけられます。
 
 - ユーザーワークフローへの共感。
 - プロダクトの理解。
-- 小さな改善を直接行うスキル（UI コピー、コンポーネント移行など）。
+- UI の文言やコンポーネントの移行から、検証済みのプロトタイプを本番の機能へと発展させることまで、改善を自分で実装して出荷するスキル。
 
 ### GDK {#gdk}
 

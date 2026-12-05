@@ -2,26 +2,39 @@
 title: マージリクエストレビュー
 description: "Product Designers がマージリクエスト（MR）をレビューする際のガイドライン。UX レビューまたは Product Design MR レビューとも呼ばれます。"
 upstream_path: /handbook/upstream-studios/product-design/workflow/mr-reviews/
-upstream_sha: cc6de46eb0003927fce00d6bb2ac38cf31e1cffd
-translated_at: "2026-11-19T06:22:23+09:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T17:01:26+09:00"
 translator: codex
 stale: false
-lastmod: "2026-11-18T08:57:11-08:00"
+lastmod: "2026-12-03T12:46:55-06:00"
 ---
 
 ## 要件 {#requirements}
 
-**Product Designers は、ユーザーに見える変更を含む MR をレビューし、承認する必要があります。** [承認ガイドライン](https://docs.gitlab.com/development/code_review/#approval-guidelines)によれば、ユーザーに見える変更とは、（どんなに些細であっても）視覚的な変更と、スクリーンリーダーのアナウンスに影響する DOM レンダリングの変更の両方を含みます。
+私たちはリスクに応じてレビューを行います。人によるレビューの要件は、変更のリスクによって決まります。
 
-UX に影響するバックエンドの変更（パフォーマンス、リストの並び替えなど）が含まれる MR は、ユーザーに見えるものでない限りレビューを必要としません。
+- **低リスクの変更**は、GitLab Duo のレビュー指摘に対応し、必須の自動チェックにすべて合格すると、自動的にマージされます。
+- **中リスクの変更**には人によるレビューが 1 件必要です。変更を書いたエージェントに指示を出したエンジニアがレビューしてもかまいません。
+- **高リスクの変更**には、独立した 2 人目のレビュアーが必要です。データベーススキーマの変更や、認証、請求、シークレット、顧客データ、公開 API の契約への重大な変更などが該当します。
 
-自分のステージグループ内のすべての MR を把握し、UX に潜在的に影響する可能性があるかどうかについてエンジニアとコミュニケーションを取ってください。一見 UX に関係なさそうな MR も含めて、どの MR をレビューすべきかは自分の判断で決めてください。
+SOX コンプライアンスの適用範囲にある変更では、引き続き所定の承認が必要です。Pajamas への各区分の適用については、Design System のレビュープロセスにある[リスクに応じたレビュー](/handbook/upstream-studios/design-expression/design-system/design-review/#risk-based-review)を参照してください。
 
-私たちは MR に対する分野の専門家を割り当てるために GitLab Roulette を使用しています。詳細は [MR レビューの割り当て方法](#how-to-assign-mr-reviews)を参照してください。
+自分のステージグループの MR を把握し、UX に影響し得る点をエンジニアと共有してください。一見 UX に関係なさそうな MR も含めて、どの MR をレビューするかは自分で判断します。
+
+### デザイナーが MR を作成する {#designers-author-mrs}
+
+Product Designer はレビューに加えて MR の作成も行います。期待されることについては、[実装と出荷](/handbook/upstream-studios/product-design/workflow/#build-and-ship)を参照してください。
+
+MR を作成する際は次の点を守ってください。
+
+- レビューしやすく、安全に出荷できるよう、変更を小さくまとめます。
+- 説明、テスト方法、関連する Issue へのリンク、*変更前*と*変更後*のスクリーンショットまたは動画を含めます。
+- 準備完了とする前に、[動作環境で変更をプレビュー](/handbook/upstream-studios/product-design/workflow/mr-reviews/preview-mr)し、[デザインと UI の変更に関するチェックリスト](https://docs.gitlab.com/development/contributing/design/#checklist)で確認します。
+- [コードレビューガイドライン](https://docs.gitlab.com/development/code_review/)に従い、レビュー、承認、マージまで進めます。
 
 ### メリット {#benefits}
 
-プロダクトエリアや変更に精通していることで、designer は以下が可能になります。
+MR を作成する場合もレビューする場合も、対象のプロダクト領域と変更内容をよく知っておくことで、デザイナーは次のことができます。
 
 - ローカルテストのための仕様を効率的にセットアップする。
 - 変更の根拠と背景を理解する。
@@ -34,27 +47,27 @@ UX に影響するバックエンドの変更（パフォーマンス、リス�
 
 ### ステージグループの MR {#stage-group-mrs}
 
-[GitLab Roulette](https://gitlab-org.gitlab.io/gitlab-roulette/)がステージグループの MR に designer を割り当てます。デザイン DRI がこれらの MR のレビュアーとして機能します。あるステージグループに designer がいない場合、キャパシティ上の問題により MR レビューには対応できません。
+ステージグループの MR にデザインレビューが必要な場合は、デザインの DRI がレビューします。[GitLab Roulette](https://gitlab-org.gitlab.io/gitlab-roulette/)が適任のデザイナーを提案します。ステージグループにデザイナーがいない場合は、キャパシティの制約から MR レビューに対応できません。
 
 ### コミュニティコントリビューション {#community-contributions}
 
-コミュニティから提出された MR は、影響を受けるグループのデザイン DRI に割り当てられます。グループに designer がいない場合は、[代替レビュアー](https://gitlab.com/gitlab-org/ruby/gems/gitlab-dangerfiles/-/blob/master/lib/danger/plugins/roulette.rb?ref_type=heads#L130)がレビューします。GitLab Roulette は適切な designer を自動的に提案し、`#ux-community-contributions` チャンネルに Slack メッセージを生成します。
+コミュニティから提出された MR でデザインレビューが必要なものは、影響を受けるグループのデザイン DRI に割り当てます。そのグループにデザイナーがいない場合は、[代替レビュアー](https://gitlab.com/gitlab-org/ruby/gems/gitlab-dangerfiles/-/blob/master/lib/danger/plugins/roulette.rb?ref_type=heads#L130)がレビューします。
 
 ## 作業量と応答時間 {#workload-and-response-times}
 
-MR レビュー依頼は[Product Designers の最優先事項](/handbook/upstream-studios/product-design/workflow/capacity-management/#priorities)です。私たちの[レビュー応答のサービスレベル目標](/handbook/engineering/workflow/code-review/#review-response-slo)に従って応答してください。
+レビューを依頼した人はその対応を待っているため、依頼されたレビューは[必ず取り組むべき優先事項](/handbook/upstream-studios/product-design/workflow/capacity-management/#priorities)の 1 つです。[レビュー応答のサービスレベル目標](/handbook/engineering/workflow/code-review/#review-response-slo)に従って応答してください。
 
-MR レビューを他のタスクとバランスを取るのは難しい場合があります。中断を避けるために、MR をレビューするための時間を毎日確保してください（例： 1 日 30 分または 1 時間）。レビューに苦戦している場合は、MR の作成者と[期待値を調整](/handbook/engineering/workflow/code-review/#managing-expectation)し、今後の休暇も考慮してキャパシティを見直してください。必要であれば、マネージャーと協力して MR を再割り当てしてください。
+他の作業を中断せずに済むよう、MR をレビューする時間を毎日確保してください（たとえば 1 日 30 分または 1 時間）。対応が難しい場合は、MR の作成者と[期待値を調整](/handbook/engineering/workflow/code-review/#managing-expectation)し、今後の休暇も考慮してキャパシティを見直してください。必要であれば、マネージャーと協力して MR を再割り当てしてください。
 
 ### MR レビュー作業量のモニタリング {#monitoring-mr-review-workload}
 
-MR で過負荷になっている場合は、すぐにマネージャーに知らせてください。チーム内の別の designer や、#ux_coworking Slack チャンネルで支援を依頼してください。Product Design Managers は、これらの発生をエスカレートしてモニタリングし、より広範な傾向を示しているかどうかを判断する必要があります。
+MR で過負荷になっている場合は、すぐにマネージャーに知らせてください。チーム内の別のデザイナーや、#ux_coworking Slack チャンネルで支援を依頼してください。Product Design Managers は、これらの発生をエスカレートしてモニタリングし、より広範な傾向を示しているかどうかを判断する必要があります。
 
 [GitLab Review Workload Dashboard](https://gitlab-org.gitlab.io/gitlab-roulette/?sortKey=stats.avg30&order=-1&hourFormat24=true&visible=reviewer%7CUX)と[Product Design MR レビューボリューム](/handbook/upstream-studios/performance-indicators/)を使用して MR レビューの分配状況をモニタリングしてください。
 
 ## レビュー {#reviewing}
 
-[コードレビューガイドライン](https://docs.gitlab.com/development/code_review/)（全文を読むこと）に従ってください。これらのガイドラインの例外は以下に記載されています。
+レビューを依頼されたら、[コードレビューガイドライン](https://docs.gitlab.com/development/code_review/)をすべて読み、それに従ってください。例外は以下で説明します。ユーザー体験に注目し、自動化でカバーできている項目の確認は必須の自動チェックに任せてください。
 
 ### MR を理解する {#understand-the-mr}
 
@@ -65,7 +78,7 @@ MR の説明に以下が含まれていることを確認してください。
 - 関連 Issue へのリンク。
 - *変更前* と *変更後* のスクリーンショット／動画（適切な場合）。
 
-`~"UX"` ラベル付きでデザイン DRI や提案されたデザインがない MR の場合、変更に関する可能な限り多くの背景情報を集めてください。影響を受けるプロダクトエリアが不明な場合は、他の designer や design manager を巻き込んでください。
+`~"UX"` ラベル付きでデザイン DRI や提案されたデザインがない MR の場合、変更に関する可能な限り多くの背景情報を集めてください。影響を受けるプロダクトエリアが不明な場合は、他のデザイナーやデザインマネージャーを巻き込んでください。
 
 ### MR をプレビューする {#preview-the-mr}
 
@@ -82,7 +95,7 @@ MR の説明に以下が含まれていることを確認してください。
   - CE と EE エディションを切り替えることもできます： [CE インスタンスをシミュレートする方法](https://docs.gitlab.com/development/ee_features/#simulate-a-ce-instance-when-unlicensed)。
 - **パイプライン関連機能と Runner 機能**: パイプラインを実行するために runner を作成または有効化します。[GDK で runner を作成](https://gitlab-org.gitlab.io/gitlab-development-kit/howto/runner/)してください。
 - **コンプライアンス**: ストリームの送信先 URL を使用して[監査イベントストリーミング](https://docs.gitlab.com/administration/audit_event_streaming/)をテストするには、[Pipedream](https://pipedream.com/)で一時的な宛先を生成してください。
-- **Fulfillment**: Fulfillment Product Designers のみが CustomersDot の MR をレビューする必要があります。
+- **Fulfillment**: CustomersDot の MR のレビューは Fulfillment の Product Designer のみが担当します。
   - [CustomersDot をローカルでセットアップする](https://gitlab.com/gitlab-org/customers-gitlab-com/-/tree/main#setup)。実用的でない場合は、MR の説明にあるスクリーンショットや動画をレビューするか、エンジニアとデモの調整を行ってください。複雑な変更の場合は、変更をフィーチャーフラグの背後に保持し、マージ後にステージングでレビューしてください。
 - **Geo**: 2 つの **GDK** を Geo のプライマリサイトとセカンダリサイトとしてインストールおよび設定します。
   - [簡単なインストール](https://gitlab-org.gitlab.io/gitlab-development-kit/howto/geo/)。
@@ -175,7 +188,7 @@ MR の説明に以下が含まれていることを確認してください。
   - 懸念事項がある場合は、以下を検討してください。
     - 元に戻すのではなく、イテレーションする。
     - 自分の背景を共有し、適応を求めることでコラボレーションのために教育する。
-    - [プランニングチームメンバー](/handbook/product-development/how-we-work/roles-and-responsibilities/#its-a-team-effort)、design manager、または他の designer からのセカンドオピニオンを求める。
+    - [プランニングチームメンバー](/handbook/product-development/how-we-work/roles-and-responsibilities/#its-a-team-effort)、デザインマネージャー、または他のデザイナーからのセカンドオピニオンを求める。
     - 懸念事項に対応するためにフォローアップ Issue を作成する。
     - 対応が必要な項目のリストを含む Issue を作成して、機能の完全リリースをブロックする（[例](https://gitlab.com/gitlab-org/gitlab/-/issues/398152)）。
 
@@ -195,6 +208,6 @@ MR の説明に以下が含まれていることを確認してください。
 - MR がすべての要件を満たしていると確信したら、マージリクエストウィジェットの「Approve」ボタンをクリックして[承認](https://docs.gitlab.com/development/code_review/#getting-your-merge-request-reviewed-approved-and-merged)してください。
 - 引き渡しについては、[レビュアーの責任](https://docs.gitlab.com/development/code_review/#the-responsibility-of-the-reviewer)ガイドラインに従ってください。
 
-## パフォーマンス指標 {#performance-indicator}
+## 貢献の測定 {#measuring-contribution}
 
-[Product Design マージリクエスト（MR）レビューボリューム](/handbook/upstream-studios/performance-indicators/)は、UX 部門の主要パフォーマンス指標（KPI）として追跡されています。
+Product Designer は MR のレビューと作成の両方を通じて本番環境に貢献します。MR のレビュー件数や自分で作成した MR の件数を含め、どれか 1 つの指標だけでパフォーマンスの評価は決まりません。部門の取り組みをどのように把握しているかは、[Upstream Studios のパフォーマンス指標](/handbook/upstream-studios/performance-indicators/)を参照してください。

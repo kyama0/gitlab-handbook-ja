@@ -3,9 +3,9 @@ title: Upstream Forum
 description: >-
   Upstream Forum は、UX チームメンバーが作業を共有し、議論するための定期的なミーティングです。
 upstream_path: /handbook/product/ux/upstream-forum/
-upstream_sha: 3640c397d2bcb6ef7ae2c76b0a6996a33b51592e
-lastmod: "2026-11-02T13:54:59-06:00"
-translated_at: "2026-11-03T21:08:59.195795+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-03T12:50:38-06:00"
+translated_at: "2026-12-05T17:03:02+09:00"
 translator: codex
 stale: false
 ---
@@ -64,7 +64,7 @@ stale: false
 成功するフォーラムには、以下の側面があります。
 
 - **インフォーマル**:
-    専用のスライドやアセットの作成は避けます。ただし、プロトタイプ、一連のモックアップ、プロセス図、ジャーニーマップ、数枚のスライドなど、何が最も効果的かは自身で最善の判断をしてください。
+    専用のスライドや資料はできるだけ作らず、動作するプロトタイプ、本番コードのマージリクエストで出荷した変更、一連のモックアップ、プロセス図、ジャーニーマップ、数枚のスライドなどから、最も効果的なものを自分で判断して選びます。動作するプロトタイプや出荷済みの変更があるときは、静止画で示すよりも、実際に動かして見せてください。
     Upstream Forum は、凝ったストーリーテリングではなく、作業をインフォーマルに共有し、議論するためのものです。
 - **ちょうどよい洗練度**:
     恥を感じるレベルを低くすることを目指し、できるだけ洗練度を抑えて作業を共有してください。
@@ -104,7 +104,7 @@ stale: false
   - MVC に向けてどのようにイテレートした／する予定か？
 - ソリューションのイテレーションを対象者に順を追って説明します。
   - 自分らしく、作業のストーリーを伝えます。
-  - 新しいものを作成するのではなく、既存のモックアップとフローを使用します。
+  - 新しく作り起こすよりも、動作するプロトタイプ、出荷済みのマージリクエスト、モックアップ、フローなど、すでにあるものを使います。
 - ディスカッションを促します。
   - これはほかのチームとどのように重複し、役立つ可能性があるか？
   - 現在の課題、次のステップ、未解決の質問は何か？
@@ -117,7 +117,7 @@ stale: false
 - [画面を共有するとき](/handbook/eta/corporate-it/end-user-services/supported-apps/zoom/zoom-tips/#how-to-share-a-presentation-in-zoom)は、対象者が細部を確認できるよう、フルスクリーン表示を検討します。
   - macOS で UI を表示／非表示にする便利な Figma キーボードショートカット: `⌘\` または `⌘.`。
 - ストーリー内のテキストの最小フォントサイズを、誰もが容易に読める大きさにします。
-- Issue、エピック、Figma ファイル、FigJam ボード、録画など、ストーリーに関連するものへの[リンクを提供します](/handbook/eta/corporate-it/end-user-services/supported-apps/zoom/zoom-tips/#provide-links-rather-than-sharing-while-you-present-or-edit)。リンクはアジェンダドキュメントに記載します。
+- アジェンダのドキュメントに、Issue、エピック、マージリクエスト、プロトタイプ、Figma ファイル、FigJam ボード、録画など、発表内容に関連するものへの[リンクを載せます](/handbook/eta/corporate-it/end-user-services/supported-apps/zoom/zoom-tips/#provide-links-rather-than-sharing-while-you-present-or-edit)。
 - Figma ファイルや Issue から直接共有するときは、事前に説明する内容のアウトラインを用意し、言及するポイントの詳細をいくつか書き込むことを検討します。話す際のガイドとして使えば、話がより直線的になり、対象者が理解しやすくなります。
 - インターネット接続が制限されている場合は、Zoom のカメラ映像を停止するか、[こちらのヒント](https://www.canr.msu.edu/od/educational-technology/tips-zoom-slow-connection)を試してください。
 - ストーリーの各セクションが終わった後に、質問を共有するよう参加者に依頼します。

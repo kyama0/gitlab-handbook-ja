@@ -2,11 +2,11 @@
 title: "データチームのインシデント管理"
 description: "インシデント管理では、インシデントの定義、作成、解決、およびコミュニケーション手順を取り扱います。目標は、ビジネス運用への計画外の混乱を迅速に検知・対応・解決するための体系的なプロセスを確立し、影響を最小化して通常のサービスをできるだけ速やかに復旧することです。エンタープライズデータプラットフォームの管理・セキュリティ・ガバナンスに関連するコンテンツも含みます。"
 upstream_path: "/handbook/enterprise-data/data-governance/incident-management/"
-upstream_sha: "0e6f01390a34aeb6706ace17d8d3c50e74e82d0d"
-translated_at: "2026-04-29T00:00:00Z"
+upstream_sha: "2acb6a36f5913874b3efaee9e3cfab167323ea96"
+translated_at: "2026-12-05T08:19:01+00:00"
 translator: claude
 stale: false
-lastmod: "2026-01-23T09:33:09+01:00"
+lastmod: "2026-12-04T18:49:25+01:00"
 ---
 
 ## インシデント管理が重要な理由
@@ -123,7 +123,7 @@ lastmod: "2026-01-23T09:33:09+01:00"
 
 コミュニケーション
 
-* DRI は、利用可能になり次第、予想される解決タイムラインを含む定期的なステータス更新をインシデントチャンネルで提供する必要があります。
+* DRI はインシデントチャンネルで定期的に状況を報告し、解決時期の見込みが判明したら、その情報も含める必要があります。
 
 クローズ
 以下を確認した**後で**速やかにインシデントをクローズします。
@@ -151,4 +151,4 @@ lastmod: "2026-01-23T09:33:09+01:00"
 リソース
 
 * インシデント割り当てに適切な DRI を見つけるには、コードオーナーシップについてこの [CODEOWNERS ファイル](https://gitlab.com/gitlab-data/analytics/-/blob/master/CODEOWNERS)を参照してください。
-* Analytics Instrumentation org のメンバーは、参考として[モニタリングとトラブルシューティングガイド](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/monitoring_troubleshooting/)を確認できます。
+* Analytics Instrumentation のメンバーは、必要に応じて[モニタリングとトラブルシューティングガイド](/handbook/engineering/gitlab-brain/event-platform/analytics-instrumentation/monitoring_troubleshooting/)を確認できます。

@@ -2,9 +2,9 @@
 title: "Plan:Spec-Driven Development Engineering チーム"
 description: "Plan:Spec-Driven Development グループのエンジニアリングチームのページ。"
 upstream_path: /handbook/engineering/devops/plan/spec-driven-development/
-upstream_sha: 2de6fd8dc3b16760e36ce5d9b9fbfcd697d431d8
-lastmod: "2026-10-20T13:32:50-04:00"
-translated_at: "2026-10-20T21:00:28Z"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-04T10:02:12Z"
+translated_at: "2026-12-05T08:29:50+00:00"
 translator: codex
 stale: false
 ---
@@ -57,6 +57,10 @@ Spec-Driven Development グループのビジョンは Intent-to-Code です。�
 - [下流の利用者](/handbook/engineering/architecture/design-documents/spec_driven_development/downstream_consumers/)：Duo Developer が計画をどのように使用するか。Duo Review による検証は先送りされています。
 - [ワークアイテムとマージリクエストの関係](/handbook/engineering/architecture/design-documents/spec_driven_development/wi_mr_relationship/)：SDD に必要な双方向リンク。
 - [テストとフィードバック](/handbook/engineering/architecture/design-documents/spec_driven_development/#testing-and-feedback)：ドッグフーディングと利用状況の測定。
+
+### 導入と一般提供 {#adoption-and-general-availability}
+
+ドッグフーディングだけでは十分ではありません。SDD の一般提供（GA）を始める前に、カスタマーゼロを名指しで特定し、支払いの意思があるデザインパートナーを確保する必要があります。導入状況は[利用状況の指標](https://gitlab.com/gitlab-org/gitlab/-/work_items/631308)で測ります。また、受け入れた変更 1 件あたりのコストとして、人の作業工数、AI とインフラストラクチャの費用、遅延コストも考慮します。
 
 ### チームメンバー {#team-members}
 

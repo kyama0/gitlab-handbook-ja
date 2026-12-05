@@ -1,11 +1,11 @@
 ---
 title: "フレーキーテスト"
 upstream_path: /handbook/engineering/testing/flaky-tests/
-upstream_sha: "60e1e842aebbbe87a0eecbd25b42d9650d13ed6a"
-translated_at: "2026-10-06T22:28:57+00:00"
+upstream_sha: "2acb6a36f5913874b3efaee9e3cfab167323ea96"
+translated_at: "2026-12-05T08:28:20+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-05T13:20:55-07:00"
+lastmod: "2026-12-02T16:30:02-06:00"
 ---
 
 ## はじめに
@@ -22,7 +22,7 @@ lastmod: "2026-10-05T13:20:55-07:00"
 
 ## トップフレーキーテストファイルのレポート
 
-GitLab はカスタムツールを使用して、CI/CD パイプラインをブロックする最も影響の大きいフレーキーテストファイルを自動的に特定してレポートします。[ci-alerts 自動化](https://gitlab.com/gitlab-org/quality/analytics/ci-alerts)はパイプライン失敗を繰り返し引き起こすテストファイルの Issue を作成し、それらがエンジニアリングマネージャーにトリアージされて解決のために割り当てられます。
+GitLab はカスタムツールを使用して、CI/CD パイプラインをブロックする最も影響の大きいフレーキーテストファイルを自動的に特定してレポートします。[ci-alerts 自動化](https://gitlab.com/gitlab-org/quality/analytics/ci-alerts)はパイプライン失敗を繰り返し引き起こすテストファイルの Issue を作成します。作成された Issue はトリアージを経て、解決を担当する Engineering Manager に割り当てられます。
 
 **すべてのトップフレーキーテストファイル Issue を表示:** [automation:top-flaky-test-file ラベル](https://gitlab.com/gitlab-org/quality/test-failure-issues/-/work_items?sort=created_date&state=opened&label_name%5B%5D=automation%3Atop-flaky-test-file&not%5Blabel_name%5D%5B%5D=quarantine&not%5Blabel_name%5D%5B%5D=flaky-test%3A%3Afalse-positive&first_page_size=20)
 
@@ -46,7 +46,7 @@ ci-alerts システムは ClickHouse からのテスト失敗データを分析�
 
 ### トリアージプロセス
 
-自動化によって作成された Issue は Development Health チームによってトリアージされ、責任あるエンジニアリングマネージャーに振り分けられます。完全なトリアージワークフローは[ci-alerts TRIAGE.md](https://gitlab.com/gitlab-org/quality/analytics/ci-alerts/-/blob/main/TRIAGE.md)に文書化されています。
+自動化によって作成された Issue は Development Health チームによってトリアージされ、解決を担当する Engineering Manager に割り当てられます。完全なトリアージワークフローは[ci-alerts TRIAGE.md](https://gitlab.com/gitlab-org/quality/analytics/ci-alerts/-/blob/main/TRIAGE.md)に文書化されています。
 
 **主なステップ:**
 
@@ -67,7 +67,7 @@ ci-alerts システムは ClickHouse からのテスト失敗データを分析�
 
 エンジニアリングマネージャーは、すぐに対応できる IC にフレーキーテスト Issue をアサインします。IC として対応可能で、自チームの未アサイン Issue を見つけた場合は、すぐに引き受けて開発を開始してください。フレーキーテスト Issue にアサインされたら、現在の作業を中断し、その日のうちにテストを修正することが期待されます。
 
-これらの Issue を直ちに解決するため、失敗したテストを担当する他のメンバーの修正レビューも、現在の作業を中断して行ってください。**これは同期的な作業です。** 関係者に直接連絡し、コードを直ちにレビューして承認を得て、変更をマージします。
+これらの Issue を直ちに解決するため、失敗したテストを担当する他のメンバーから修正のレビューを依頼された場合も、今の作業を中断して対応してください。**これは同期的に進める作業です。** 関係者に直接連絡して修正に必要なレビューをすぐに済ませ、変更をマージしてください。テストだけを修正した変更が[コードレビューガイドライン](../../workflow/code-review/)に定める低リスクのマージ条件をすべて満たす場合は、人間のレビュアーを待たずにマージできます。
 
 修正の作成とマージにはエージェントを最大限活用してください。GitLab プロジェクトで他のすべての開発をブロックしている状況を解消するには、スピードが重要です！
 
@@ -75,7 +75,7 @@ ci-alerts システムは ClickHouse からのテスト失敗データを分析�
 
 1. フレーキーテスト Issue がステータス **New** でオープンされ、担当する EM にアサインされます。
 2. IC が Issue を引き受けるか、EM によってアサインされます。Issue とすべてのサブタスクには直ちに取り組み、現在のマイルストーンに設定して、**In Development** に移動する必要があります。
-3. これらの MR のレビューフェーズは非常に短くする必要があります。アサインされた IC は、修正をマージするため、少なくとももう 1 人の開発者と直接、同期的に作業する必要があります。
+3. これらの MR のレビューはごく短時間で済ませてください。人間のレビューが必要な修正の場合、担当する IC は少なくとも他の開発者 1 人と直接、同期的に作業してマージしてください。
 4. エンジニアの 1 日が終わっても変更が残っている場合、アサインされたエンジニアは、別のタイムゾーンの担当者に作業を引き継ぎ、その担当者がアサインされて作業を継続できるようにする責任があります。これらの Issue と MR を夜間に対応されないまま放置しないでください。
 5. テストが他の開発者をブロックしなくなるだけの修正が行われたら、フレーキーテストファイル Issue を **Verification** に移動する必要があります。
 6. 失敗がない状態が **3 日間** 続くと、DevEx フレーキーテスト自動化によって Issue がクローズされます。
@@ -83,8 +83,6 @@ ci-alerts システムは ClickHouse からのテスト失敗データを分析�
 #### 緊急度ティアと応答タイムライン {#urgency-tiers-and-response-timelines}
 
 チームには、フレーキーテストファイルが特定されてから 24 時間以内に修正を提供することが求められます。24 時間を超えると、Issue は Severity 3 の本番インシデントにエスカレーションされ、インシデント後レビュープロセスが必要になります。
-
-+Severity 3 で X（TBD）時間が経過すると、インシデントは Severity 2 にエスカレーションされます。
 
 これらのタイムラインは、修正できない場合にテストをいつ隔離すべきかのガイドとなります。隔離手順と技術的な実装については、[隔離プロセス（ハンドブック）](../quarantine-process/)および[テストの隔離（開発者ドキュメント）](https://docs.gitlab.com/development/testing_guide/quarantining_tests/)を参照してください。
 

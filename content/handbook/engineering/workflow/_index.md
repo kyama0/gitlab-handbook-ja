@@ -2,11 +2,11 @@
 title: "エンジニアリングワークフロー"
 description: "このドキュメントは GitLab Inc. において Issue を扱うすべての人のワークフローを説明します。"
 upstream_path: "/handbook/engineering/workflow/"
-upstream_sha: "12c9c6e2b0f46bab342e8bf3c1762c9400af90df"
-translated_at: "2026-12-02T06:05:19+09:00"
+upstream_sha: "2acb6a36f5913874b3efaee9e3cfab167323ea96"
+translated_at: "2026-12-05T08:25:50+00:00"
 translator: "claude"
 stale: false
-lastmod: "2026-12-01T02:16:55Z"
+lastmod: "2026-12-02T15:57:38-06:00"
 ---
 
 このドキュメントは GitLab Inc. において Issue を扱うすべての人のワークフローを説明します。
@@ -229,8 +229,10 @@ GitLab でセキュリティ Issue を見つけた場合は、関連する Secur
    - Issue に `workflow::in dev` ラベルを追加します。
    - Issue 内の **Create merge request** ボタンをクリックしてマージリクエスト (MR) を作成します。これにより、Issue のラベル、マイルストーン、タイトルを持つ MR が作成されます。また、作成されたばかりの MR が Issue に関連付けられます。
    - MR を自分にアサインします。
+   - エージェントを使ってコードを書き、テストし、改善します。可能な場合は、時間のかかる作業をひとまとまりにして委任します。[AI 支援開発プレイブック](ai-assisted-development.md)を参照してください。FY28（2027 年 2 月）からは、すべてのエンジニアがコードを手作業で編集する代わりに、この方法で開発することが期待されます。
    - 準備が整い、GitLab の[完了の定義](https://docs.gitlab.com/ee/development/contributing/merge_request_workflow.html#definition-of-done)を満たし、パイプラインが成功するまで MR に取り組みます。
    - 説明を編集し、**Remove the Draft: prefix from the title** ボタンをクリックします。
+   - [リスクベースのレビュー](code-review.md#risk-based-review)に従い、変更のリスクに応じたレビューを受けます。この方式に対応するプロジェクトでは、低リスクの変更は GitLab Duo の指摘に対応し、必須チェックをすべて通過すれば、人間のレビューを経ずにマージできます。それ以外の場合は以下の手順に進みます。
    - [Reviewer Roulette](https://docs.gitlab.com/ee/development/code_review.html#reviewer-roulette)からの推奨レビュアーにアサインします。フロントエンド、バックエンド、データベースなど複数のカテゴリのレビュアーがいる場合は、すべてアサインします。あるいは、特にレビューが必要な人にアサインします。アサインするときに、コメントで @ メンションし、レビューを依頼します。
    - （オプション）自分を MR からアサイン解除します。MR を自分にアサインしたままの方が、GitLab ナビゲーションバーの組み込みの MR ボタン／通知アイコンを使って、自分が責任を持つ MR を追跡しやすい人もいます。
    - Issue のワークフローラベルを `workflow::in review` に変更します。複数の人が Issue に取り組んでいる、または複数のワークフローラベルが適用される可能性がある場合は、Issue を分割することを検討します。それ以外は、デフォルトで完了から最も遠いワークフローラベルにします。
@@ -330,7 +332,7 @@ GitLab.com には、広範な[モニタリング](https://dashboards.gitlab.com/
 
 GitLab Inc は、取り組む特定の Issue を選別する必要があります。新しいことに取り組むキャパシティに限りがあります。したがって、Issue を慎重にスケジュールする必要があります。
 
-Product Manager は、それぞれの[プロダクト領域](/handbook/product/categories/#devops-stages)内のすべての Issue（機能、バグ、技術的負債を含む）のスケジューリングに責任を持ちます。Product Manager だけが[優先順位付け](/handbook/product/product-processes/cross-functional-prioritization/)を決定しますが、他の人も PM の決定に影響を与えるよう奨励されます。UX Lead、Engineering Leads は、物事が時間どおりに完了するよう人々を割り当てる責任を持ちます。Product Manager はこれらの活動には責任を*持ちません*。Product Manager はプロジェクトマネージャーではありません。
+Product Manager は、それぞれの[プロダクト領域](/handbook/product/categories/#devops-stages)内のすべての Issue（機能、バグ、技術的負債を含む）のスケジューリングに責任を持ちます。Product Manager が[優先順位付け](/handbook/product/product-processes/cross-functional-prioritization/)を決定しますが、他のメンバーも PM の判断に意見を寄せることが奨励されます。UX Lead、Engineering Leads は、物事が時間どおりに完了するよう人々を割り当てる責任を持ちます。Product Manager はこれらの活動には責任を*持ちません*。Product Manager はプロジェクトマネージャーではありません。エンジニアリングの成果を届けるためのプログラム管理は、Engineering Manager に移管を進めています。
 
 方向性 Issue は、各リリースの大きな、優先順位付けされた新機能です。リリースあたりの数は限られており、他の重要な Issue、バグ修正などに取り組むキャパシティを十分に持てるようにしています。
 
@@ -503,9 +505,11 @@ UI の仕上げ Issue は、既存のユーザーインターフェースに対�
 
 ## マージリクエストの動向の監視 {#monitor-merge-request-trends}
 
-オープンマージリクエストは時々アイドル状態（1 か月以上人間によって更新されない）になります。月に 1 回、Engineering Manager は自分のグループのすべての（非 WIP/Draft の）MR を含む[`Merge requests requiring attention triage issue`](/handbook/engineering/infrastructure-platforms/developer-experience/triage-operations/#group-level-merge-requests-that-may-need-attention)を受け取り、これを使って何かアクションが必要か（たとえば作成者／レビュアー／メンテナに軽く催促するなど）を判断します。これにより、マージリクエストが合理的な時間内にマージされるのを助け、これは社内 Tableau ダッシュボードの Open MR Review Time (OMRT) と Open MR Age (OMA) のパフォーマンスインジケータで追跡されます。
+オープンマージリクエストは時々アイドル状態（最後に人間が更新してから 1 か月を超えた状態）になります。月に 1 回、Engineering Manager は自分のグループのすべての（非 WIP/Draft の）MR を含む[`Merge requests requiring attention triage issue`](/handbook/engineering/infrastructure-platforms/developer-experience/triage-operations/#group-level-merge-requests-that-may-need-attention)を受け取り、これを使って何かアクションが必要か（たとえば作成者／レビュアー／メンテナに軽く催促するなど）を判断します。これにより、マージリクエストが合理的な時間内にマージされるのを助け、これは社内 Tableau ダッシュボードの Open MR Review Time (OMRT) と Open MR Age (OMA) のパフォーマンスインジケータで追跡されます。
 
 オープンマージリクエストには、Engineering Manager が調査し、効率を改善するためのアクションを取る可能性があると示す他のプロパティもあります。1 つの重要なプロパティはスレッド数で、これが高い場合は、MR のプランを更新する必要があるか、同期ディスカッションを検討する必要があることを示すかもしれません。別のプロパティはパイプライン数で、これが高い場合は、MR のプランを再検討する必要があることを示すかもしれません。これらのメトリクスはまだ自動作成されたトリアージ Issue には含まれていません。
+
+私たちは、すべてのチームについてマージリクエストのスループットとサイクルタイムを追跡し、各チームがその両方を自分で確認できるようにする取り組みを進めています。レビューのサイクルタイムの目標は 24 時間以内です。これらはチームの指標であり、個人のノルマではありません。
 
 ## セキュリティは全員の責任 {#security-is-everyones-responsibility}
 

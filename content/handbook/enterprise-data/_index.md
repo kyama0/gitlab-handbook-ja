@@ -2,11 +2,11 @@
 title: "Enterprise Data Team"
 description: "GitLab Enterprise Data Team は、すべての GitLab チームメンバーがデータプログラムに貢献し、データ資産からビジネス価値を生み出せるよう支援する責任を担っています。"
 upstream_path: /handbook/enterprise-data/
-upstream_sha: "ab93800e4c241789ac67785899fa20ffa1eb0854"
-translated_at: "2026-11-05T14:38:43.466178+00:00"
+upstream_sha: "2acb6a36f5913874b3efaee9e3cfab167323ea96"
+translated_at: "2026-12-05T08:19:01+00:00"
 translator: claude
 stale: false
-lastmod: "2026-11-04T20:19:30+01:00"
+lastmod: "2026-12-04T18:49:25+01:00"
 ---
 
 ## Enterprise Data Team ハンドブックへようこそ {#welcome-to-the-enterprise-data-team-handbook}
@@ -43,7 +43,7 @@ GitLab Data Program には以下の分野に集中したチームが含まれま
 * [Marketing Web Analytics](/handbook/enterprise-data/marketing-analytics/)
 * [People Analytics Team](/handbook/people-group/people-ops-tech-analytics/people-analytics/)
 * [Product Data Insights](/handbook/product/groups/product-analysis/)
-* [Analytics Instrumentation Group](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/)
+* [Analytics Instrumentation Group](/handbook/engineering/gitlab-brain/event-platform/analytics-instrumentation/)
 * [Sales Analytics](/handbook/sales/field-operations/sales-strategy/)
 
 ### Data Team の連携方法 {#how-data-teams-work-together}

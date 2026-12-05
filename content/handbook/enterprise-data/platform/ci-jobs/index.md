@@ -2,11 +2,11 @@
 title: "データチーム CI ジョブ"
 description: "GitLab データチーム CI ジョブ"
 upstream_path: /handbook/enterprise-data/platform/ci-jobs/
-upstream_sha: "e8a5a866cb11056dc11bec53f53747ceddafc748"
-translated_at: "2026-10-08T21:01:35+00:00"
+upstream_sha: "2acb6a36f5913874b3efaee9e3cfab167323ea96"
+translated_at: "2026-12-05T08:19:01+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-05T10:53:47-06:00"
+lastmod: "2026-12-01T14:55:27+01:00"
 ---
 
 ---
@@ -15,7 +15,7 @@ lastmod: "2026-10-05T10:53:47-06:00"
 
 ## パイプラインが失敗した場合の対処 {#what-to-do-if-a-pipeline-fails}
 
-- 週末が過ぎていた場合は、以前に実行した CLONE ステップを再実行してください。毎週日曜日（5:00AM UTC）に 14 日以上経過した古いパイプラインデータベースがすべて Snowflake から[削除](https://gitlab.com/gitlab-data/analytics/-/blob/master/orchestration/drop_snowflake_objects.py)されます。
+- 週末が過ぎていた場合は、以前に実行した CLONE ステップを再実行してください。毎週日曜日（5:00AM UTC）に、作成から 14 日を超えたパイプラインデータベースがすべて Snowflake から[削除](https://gitlab.com/gitlab-data/analytics/-/blob/master/orchestration/drop_snowflake_objects.py)されます。
 ![ci-db-deletion-schema.png](/images/enterprise-data/platform/ci-jobs/ci-db-deletion-schema.png)
 - master ブランチをマージします。dbt がパッケージを処理する方法により、最新ブランチで常に処理されるべきパッケージの失敗によってパイプラインが失敗することがあります。
 - [モデル選択構文](https://docs.getdbt.com/reference/node-selection/syntax)を確認します。一般的には、変更しているモデルのファイル名を使用するだけで最も簡単です。
@@ -23,7 +23,7 @@ lastmod: "2026-10-05T10:53:47-06:00"
 
 ### CI パイプラインジョブで変数名が見つからない場合
 
-この種のエラーはパイプラインで `KeyError: 'GITLAB_COM_CI_DB_USER'` のように表示されます。これは変数が CI/CD 設定の変数セクションで定義されていないことを意味します。解決するには、変数名を [CI/CD 設定](https://gitlab.com/gitlab-data/analytics/-/settings/ci_cd)（settings --> ci_cd --> variable）に追加し、変数の値も提供します。
+この種のエラーはパイプラインで KeyError: 'GITLAB_COM_CI_DB_USER' のように表示されます。これは変数が CI/CD 設定の変数セクションで定義されていないことを意味します。解決するには、変数名を [CI/CD 設定](https://gitlab.com/gitlab-data/analytics/-/settings/ci_cd)（settings --> ci_cd --> variable）に追加し、変数の値も提供します。
 **注意：** フラグをオフにすることで、変数が CI パイプラインからアクセス可能になります。
 変数の値が正しくない場合も、上記リンクで更新できます。
 
@@ -73,7 +73,7 @@ sheetload への変更や追加をテストするために raw の `sheetload` �
 
 RAW DB 全体をクローンします。SF コマンドを使用して DB をクローンしようとするときのタイムアウトの問題が原因で作成されました。
 
-**注意：実行によって作成される DB のサイズのため、完全なプラットフォームテストを実行する必要があるときのみ実行してください。インフラのアップグレードにのみ適用されます。**
+**注意：実行によって作成される DB のサイズのため、完全なプラットフォームテストを実行する必要があるときのみ実行してください。必要になるのは、おそらくインフラをアップグレードするときだけです。**
 
 #### `force_clone_both`
 
@@ -114,13 +114,27 @@ raw、prod、prep を強制的にリフレッシュしたい場合に実行し�
 | `el_gitlab_dotcom_db_manifest_secure.yaml` | GitLab DB |
 | `el_gitlab_dotcom_db_manifest_secure_scd.yaml` | GitLab DB（SCD） |
 | `el_saas_customers_scd_db_manifest.yaml` | Customers DB（SCD） |
+| `el_saas_customers_stg_scd_db_manifest.yaml` | Customers DB のステージング環境（SCD）。`🛢gitlab_customers_stg_pgp_test` でテストします |
+
 </details>
+
+#### `🛢gitlab_customers_stg_pgp_test`
+
+CustomersDot のステージング用マニフェスト `el_saas_customers_stg_scd_db_manifest.yaml` を変更するときは、この手動ジョブを実行してください。このマニフェスト、`el_saas_connection_info.yaml`、または `postgres_pipeline/` 配下のいずれかのファイルを変更するマージリクエストに、このジョブが表示されます。
+
+ジョブは `pgp-cluster` Runner で実行されます。`customers_db_stg` スキーマがマージリクエストの `RAW` クローンに存在しない場合は、ジョブがスキーマを作成します。続いて、CustomersDot のステージング環境から、ステージング用マニフェストに従って `--load_type test --target_schema customers_db_stg` でテスト用にデータをロードします。
+
+**ステップ 1：** `clone_raw_postgres_pipeline` CI ジョブ（`❄️ Snowflake` ステージの一部）または他の `RAW` クローンジョブを実行し、マージリクエスト用の `RAW` クローンを作成します。`customers_db_stg` を事前にクローンする必要はありません。
+
+**ステップ 2：** `🛢gitlab_customers_stg_pgp_test` を実行します。
+
+CustomersDot の本番用マニフェストの変更は、`🛢 gitlab_saas_pgp_test` で検証してください。
 
 ### ⚙️ dbt 実行
 
 これらのジョブは [`snowflake-dbt-ci.yml`](https://gitlab.com/gitlab-data/analytics/-/blob/master/transform/snowflake-dbt/snowflake-dbt-ci.yml) で定義されています。
 
-> dbt モデル変更 MR の一部として、変更が本番環境を壊さないことをテストするためにパイプラインジョブをトリガーする必要があります。`dbt_run` ステージの `build_changes` を使用することを推奨します。
+> dbt モデル変更 MR の一部として、変更が本番環境を壊さないことをテストするためにパイプラインジョブをトリガーする必要があります。`build_changes` を `dbt_run` ステージで使用することを推奨します。
 
 これらのジョブは `ci` ターゲットにスコープされており、Snowplow とバージョンデータセットのデータのサブセットを選択します。コンパイルされたコードと実行結果を含むジョブアーティファクトは、すべての dbt 実行ジョブで利用できます。
 
@@ -158,18 +172,18 @@ raw、prod、prep を強制的にリフレッシュしたい場合に実行し�
 異なる設定が必要な場合は、次のように更新できます。
 
 - `WAREHOUSE`：デフォルトは `DEV_M` ですが `DEV_XS`、`DEV_L`、`DEV_XL` も受け付けます。
-- `CONTIGUOUS`：デフォルトは `true` です。`true`（デフォルト）の場合、`contiguous_list` セレクターを使って変更されたモデル間の連続したサブグラフ内にあるすべてのモデルを実行します。直接変更されたモデルのみを実行するには `false` に設定します。`DOWNSTREAM` と `EXCLUDE` は `CONTIGUOUS` が `false` の場合にのみ有効で、`true` の場合は無視されます。
+- `CONTIGUOUS`：デフォルトは `true` です。true（デフォルト）の場合、`contiguous_list` セレクターを使って変更されたモデル間の連続したサブグラフ内にあるすべてのモデルを実行します。直接変更されたモデルのみを実行するには `false` に設定します。`DOWNSTREAM` と `EXCLUDE` は `CONTIGUOUS` が `false` の場合にのみ有効で、`CONTIGUOUS` が `true` の場合は無視されます。
 - `SELECTION`：デフォルトは変更された SQL または CSV ファイルのリストですが、有効な dbt 選択ステートメントを受け付けます。他のモデル選択を上書きします。利用可能なセレクターは [selector.yml](https://gitlab.com/gitlab-data/analytics/-/blob/master/transform/snowflake-dbt/selectors.yml) ファイルで確認できます。
-- `DOWNSTREAM`：デフォルトは `None` ですが、`plus` と `n-plus` 演算子を受け付けます。`CONTIGUOUS` が `true`（デフォルト）の場合はバイパスされるため、使用するには `CONTIGUOUS` を `false` に設定します。`SELECTION` を上書きする場合、`DOWNSTREAM` は影響しません。各演算子の詳細については[ドキュメント](https://docs.getdbt.com/reference/node-selection/graph-operators)を参照してください。
+- `DOWNSTREAM`：デフォルトは `None` ですが、`plus` と `n-plus` 演算子を受け付けます。`CONTIGUOUS` が `true`（デフォルト）の場合はバイパスされるため、使用するには `CONTIGUOUS` を `false` に設定します。`DOWNSTREAM` の指定は、`SELECTION` を上書きする場合には効果がありません。各演算子の詳細については[ドキュメント](https://docs.getdbt.com/reference/node-selection/graph-operators)を参照してください。
 - `FAIL_FAST`：CI でのデフォルトは `true` ですが、テストが失敗またはモデルが構築できない場合でも実行を継続するには `false` を受け付けます。詳細は[ドキュメント](https://docs.getdbt.com/reference/global-configs/failing-fast)を参照してください。ローカルでのデフォルトは `false` です。
 - `EXCLUDE`：デフォルトは `None` ですが、任意の dbt ノード選択を受け付けます。`CONTIGUOUS` が `true` の場合はバイパスされます。詳細は[ドキュメント](https://docs.getdbt.com/reference/node-selection/exclude)を参照してください。
 - `FULL_REFRESH`：デフォルトは `false` ですが、それ以外ではインクリメンタルに実行されるテーブルを再クローンして再構築するには `true` を受け付けます。詳細は[ドキュメント](https://docs.getdbt.com/reference/commands/run#refresh-incremental-models)を参照してください。
-- `VARS`：デフォルトは `None` ですが、`key:value` ペアのカンマ区切りリスト（例: `key1:value1, key2:value2`）を受け付けます。`only_force_full_refresh()` を使うモデルでは、`FULL_REFRESH=true` とともに `VARS=full_refresh_force:true` を設定します。
+- `VARS`：デフォルトは `None` ですが、`key:value` ペアのカンマ区切りリスト（例: `key1:value1, key2:value2`）を受け付けます。`only_force_full_refresh()` を使うモデルでは、`VARS=full_refresh_force:true` と `FULL_REFRESH=true` の両方 を設定します。
 - `RAW_DB`：デフォルトは `Live` ですが `Dev` を受け付けます。`Dev` を選択すると、ジョブはライブ `RAW` データベースのブランチ固有バージョンを使用するため、明示的にロードされたデータのみが存在します。同じブランチで新しい抽出データに基づいて構築されるモデルをテストする際に必要です。
 
 ![build_changes の入力](/images/enterprise-data/platform/ci-jobs/build-changes-inputs.png)
 
-このジョブをマージリクエストパイプラインで実行すると、プロジェクトボットからのコメントとしてマージリクエストに直接追加される出力レポートが生成されます。このレポートはジョブの結果を要約し、合計実行時間、モデル数、実行されたモデル、1 時間以上実行されたモデルを表示します。このレポートはマージリクエストに {{< label name="Supress Results Report" >}} ラベルを追加することで抑制できます。
+このジョブをマージリクエストパイプラインで実行すると、プロジェクトボットからのコメントとしてマージリクエストに直接追加される出力レポートが生成されます。このレポートはジョブの結果を要約し、合計実行時間、モデル数、実行されたモデル、実行時間が 1 時間を超えたモデルを表示します。このレポートはマージリクエストに {{< label name="Supress Results Report" >}} ラベルを追加することで抑制できます。
 
 <details markdown="1">
 <summary>CI ジョブリファレンス</summary>
@@ -199,12 +213,12 @@ raw、prod、prep を強制的にリフレッシュしたい場合に実行し�
 このジョブは以下の方法で設定できます：
 
 - `WAREHOUSE`：デフォルトは `DEV_M` ですが、`DEV_XL`、`DEV_L`、または `DEV_XS` に更新できます。
-- `STATEMENT`：デフォルトはありません。`dbt` 接頭辞を除く、有効な dbt コマンドを指定します。`run/build/test` コマンドでは、ブランチ内でアップストリームの参照を再構築するのではなく本番環境から解決するため、`'--defer --state reference_state'` を末尾に付けることを**推奨**します（例: `'run --select dim_date --defer --state reference_state'`）。利用可能なセレクターは [selector.yml](https://gitlab.com/gitlab-data/analytics/-/blob/master/transform/snowflake-dbt/selectors.yml) ファイルで確認できます。
+- `STATEMENT`：デフォルトはありません。'dbt' 接頭辞を除く、有効な dbt コマンドを指定します。`run/build/test` コマンドでは、ブランチ内でアップストリームの参照を再構築するのではなく本番環境から解決するため、`'--defer --state reference_state'` を末尾に付けることを**推奨**します（例: `'run --select dim_date --defer --state reference_state'`）。利用可能なセレクターは [selector.yml](https://gitlab.com/gitlab-data/analytics/-/blob/master/transform/snowflake-dbt/selectors.yml) ファイルで確認できます。
 - `RAW_DB`：デフォルトは `Live` ですが `Dev` を受け付けます。`Dev` を選択すると、ジョブはライブ `RAW` データベースのブランチ固有バージョンを使用し、明示的にロードされたデータのみが存在します。同じブランチで新しい extract に基づいて構築されるモデルをテストする際に必要です。
 
 #### `📚📝generate_dbt_docs`
 
-`transform/snowflake-dbt/` フォルダ配下の `*.md` または `.yml` ファイルが変更された場合に手動でこのパイプラインを実行する必要があります。このパイプラインの目的は `dbt` ドキュメントの変更を確認・検証することです。デフォルトでは、ドキュメントの作成方法に対するチェックはなく、エラーは許可されて検証されません。このパイプラインにはパラメーターはありません。
+`*.md` または `.yml` ファイルを `transform/snowflake-dbt/` フォルダ内で変更した場合は、このパイプラインを手動で実行してください。このパイプラインの目的は `dbt` ドキュメントの変更を確認・検証することです。デフォルトでは、ドキュメントの作成方法に対するチェックはなく、エラーは許可されて検証されません。このパイプラインにはパラメーターはありません。
 
 ### 🛠 dbt Misc
 
@@ -237,7 +251,7 @@ dbt プロジェクトの SQL ファイルが更新されると自動的に実�
 
 `orchestration/tableau_dependency_query/src/tableau_query.py`
 
-データ観測可能性ツールでもある [Monte Carlo](/handbook/enterprise-data/platform/monte-carlo/) を活用してダウンストリーム依存関係を検出します。[Monte Carlo API](https://apidocs.getmontecarlo.com/) を使用して、[`GetTableLineage` GraphQL エンドポイント](https://apidocs.getmontecarlo.com/#query-getTableLineage)を使用して `tableau-view`、`tableau-published-datasource-live`、`tableau-published-datasource-extract` タイプの直接接続されたダウンストリームノードを検出します。
+データ観測可能性ツールでもある [Monte Carlo](/handbook/enterprise-data/platform/monte-carlo/) を活用してダウンストリーム依存関係を検出します。[Monte Carlo API](https://apidocs.getmontecarlo.com/)で、直接接続された下流のノードのうち、`tableau-view`、`tableau-published-datasource-live`、`tableau-published-datasource-extract` 型のものを検出します。これには [`GetTableLineage` GraphQL エンドポイント](https://apidocs.getmontecarlo.com/#query-getTableLineage)を使用します。
 
 モデルの依存関係が見つからない場合、CI ジョブのログに `INFO:root:No dependencies returned for model <model_name>` という出力が表示され、ジョブは成功としてマークされます。
 
@@ -254,7 +268,7 @@ ERROR: Job failed: command terminated with exit code 1
 
 #### `🛃dbt_sqlfluff`
 
-`transform/snowflake-dbt/models` ディレクトリ内の変更されたすべての `sql` ファイルで SQLFluff リンターを実行します。現在は手動で実行され、失敗が許可されていますが、dbt モデルを開発している人は出力を確認してリンターの仕様に従ってフォーマットすることをお勧めします。このフォーマットが標準になります。
+変更された `sql` ファイルのうち、`transform/snowflake-dbt/models` ディレクトリ内にあるものすべてを対象に SQLFluff リンターを実行します。現在は手動で実行され、失敗が許可されていますが、dbt モデルを開発している人は出力を確認してリンターの仕様に従ってフォーマットすることをお勧めします。このフォーマットが標準になります。
 
 #### `🚫safe_model_script`
 
@@ -262,7 +276,7 @@ ERROR: Job failed: command terminated with exit code 1
 
 この[動画](https://www.youtube.com/watch?v=ICOuerPeAUU)は Snowflake での SAFE データプログラムの実装の概要を提供します。
 
-<details><summary>safe_model_script がどのように機能するか - 内部動作</summary>
+<details><summary>`safe_model_script` がどのように機能するか - 内部動作</summary>
 
 CI ジョブは `snowflake-dbt-ci.yml` で設定されており、関連する行は以下のとおりです：
 
@@ -285,9 +299,9 @@ CI ジョブは `snowflake-dbt-ci.yml` で設定されており、関連する�
 - 次に、`--exclude` 引数で*有効な*モデルを除外します。上記のステップのモデルは以下のいずれかの条件を満たす場合に除外されます：
   - `mnpi_exception` でタグ付けされている
   - `restricted` スキーマ内にある
-- 残ったすべてのモデルは、制限スキーマに配置するか `mnpi_exception` でタグ付けして修正する必要があります
+- 残ったすべてのモデルは、制限スキーマに配置するか 'mnpi_exception' でタグ付けして修正する必要があります
 
-第 2 部では、Python スクリプトが上記の `dbt ls` コマンドの出力を読み込みます。出力が空でない場合は、失敗したモデルのリストとともに例外が発生します。
+第 2 部では、Python スクリプトが上記の 'dbt ls' コマンドの出力を読み込みます。出力が空でない場合は、失敗したモデルのリストとともに例外が発生します。
 
 </details>
 
@@ -326,7 +340,7 @@ run grants ジョブが `PREP` と `PROD` の既存の付与を比較できな�
 
 #### `run_grants_eval_harness`
 
-**実行内容:** `SQG_EVAL_CI` ロールに、MR ごとの Snowflake ゼロコピークローンデータベース（`<BRANCH>_PROD`／`<BRANCH>_PREP`）に対する `USAGE` と `SELECT` のアクセス権を付与します。クローンデータベースはソースから権限を継承しないため、この手順なしでは SQG 評価ハーネスは MR クローンデータを読み取れません。
+**実行内容:** `SQG_EVAL_CI` ロールに `USAGE` と `SELECT` のアクセス権を付与します。対象は MR ごとの Snowflake ゼロコピークローンデータベース（`<BRANCH>_PROD`／`<BRANCH>_PREP`）です。クローンデータベースはソースから権限を継承しないため、この手順なしでは SQG 評価ハーネスは MR クローンデータを読み取れません。
 
 **実行するタイミング:** 会話型アナリティクスの評価ハーネスを実行する場合に必要です。MR クローンをビルドした後、SQG 評価ハーネスを実行する前に手動でトリガーしてください。推奨順序:
 
@@ -355,16 +369,16 @@ run grants ジョブが `PREP` と `PROD` の既存の付与を比較できな�
 
 #### `🗒️python_pylint`
 
-[`pylint`](https://pylint.pycqa.org/en/latest/) ライブラリを使用して Python ファイルのコードリンティングを確認します。パイプラインは `/analytics` リポジトリ内の**変更された** Python ファイル（`*.py`）のみを確認します。
+[`pylint`](https://pylint.pycqa.org/en/latest/) ライブラリを使用して Python ファイルのコードリンティングを確認します。パイプラインは、**変更された** Python ファイル（`*.py`）のうち、`/analytics` リポジトリ内のものだけを確認します。
 
 #### `🌽python_flake8`
 
-[`flake8`](https://flake8.pycqa.org/en/latest/) ライブラリを使用して Python ファイルのコードリンティングを確認します。パイプラインは `/analytics` リポジトリ内の**変更された** Python ファイル（`*.py`）のみを確認します。
+[`flake8`](https://flake8.pycqa.org/en/latest/) ライブラリを使用して Python ファイルのコードリンティングを確認します。パイプラインは、**変更された** Python ファイル（`*.py`）のうち、`/analytics` リポジトリ内のものだけを確認します。
 
 #### `🦅python_vulture`
 
 [`vulture`](https://pypi.org/project/vulture/0.5/) ライブラリを使用して Python ファイルの未使用コードを確認します。`Vulture` はコード内の未使用のクラス、関数、変数を見つけます。これによりプログラムのクリーンアップとエラーの発見が助けられます。
-パイプラインは `/analytics` リポジトリ内の**変更された** Python ファイル（`*.py`）のみを確認します。
+パイプラインは、**変更された** Python ファイル（`*.py`）のうち、`/analytics` リポジトリ内のものだけを確認します。
 
 #### `🤔python_complexity`
 
@@ -372,7 +386,7 @@ run grants ジョブが `PREP` と `PROD` の既存の付与を比較できな�
 
 #### `✅python_pytest`
 
-[`pytest`](https://docs.pytest.org/en/7.1.x/contents.html) ライブラリとテストケースを実行してコード品質を確保します。パイプラインは `/analytics` リポジトリ全体（`pytest` ライブラリを含むすべての `*.py` ファイル）のすべてのテストファイルを確認します。
+[`pytest`](https://docs.pytest.org/en/7.1.x/contents.html) ライブラリと `/analytics` リポジトリのテストケースを実行してコード品質を確保します。パイプラインは `/analytics` リポジトリ内のすべてのテストファイル（`*.py` のうち `pytest` ライブラリを含むもの）を確認します。
 
 手動で実行するパイプライン：
 
@@ -400,7 +414,7 @@ run grants ジョブが `PREP` と `PROD` の既存の付与を比較できな�
 
 #### `📚 roles_yaml_snowflake_provisioning`
 
-`snowflake_users.yml` への変更に基づいて `roles.yml` を自動的に更新し、変更をリポジトリにコミットして戻します。
+`roles.yml` を、`snowflake_users.yml` の変更に合わせて自動更新し、リポジトリにコミットします。
 
 CI 引数とそのデフォルト値は、CI ジョブの入力で明確に確認できます。
 

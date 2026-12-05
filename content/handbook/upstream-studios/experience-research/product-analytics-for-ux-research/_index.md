@@ -2,9 +2,9 @@
 title: "UX リサーチのためのプロダクト分析"
 description: "このページでは、ユーザー体験リサーチプロジェクトの一部としてプロダクト分析を使用することに関心のあるチームメンバーに向けて、有用な情報とベストプラクティスを提供します。"
 upstream_path: /handbook/upstream-studios/experience-research/product-analytics-for-ux-research/
-upstream_sha: a15c0bfc1dd89fbbe4aff8969605eb60ab63f1ca
-lastmod: "2026-07-16T17:32:42-03:00"
-translated_at: "2026-07-17T07:37:26+09:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-04T18:49:25+01:00"
+translated_at: "2026-12-05T08:19:01+00:00"
 translator: codex
 stale: false
 ---
@@ -52,7 +52,7 @@ GitLab でデータを担うさまざまなグループについては、[より
 [Product Data Insights (PDI)](/handbook/product/groups/product-analysis/) – 名前が示すとおり、このチームは Product のメンバーがデータからインサイトを得ることを支援します。通常、プロダクトの担当領域にはチームメンバーが割り当てられます（Product Data Insights チームのパートナーは[こちら](/handbook/product/groups/product-analysis/)で確認できます）。
 Product Data Insights チームは、特定の種類の分析に関するリクエストを（[Issue](/handbook/product/groups/product-analysis/#issue-intake)を通じて）受け付け、探しているデータを見つける支援をします。また、[Office Hours](/handbook/product/groups/product-analysis/#office-hours)や [Slack](/handbook/product/groups/product-analysis/#channels)で質問する際にも優れたリソースです。Tableau に精通しています。
 
-[Analytics Instrumentation](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/) - このグループは、プロダクト全体での[インストルメンテーションのカバレッジ拡大](https://gitlab.com/groups/gitlab-org/analytics-section/analytics-instrumentation/-/epics/6)や、より多くのユースケースを扱えるようインストルメンテーションシステムを拡張することを含め、GitLab とそのチームメンバーのインストルメンテーション能力を構築することに注力しています。現在利用できないことをしたい場合（または不明で、Product Data Insights チームにも分からない場合）に連絡するグループです。
+[Analytics Instrumentation](/handbook/engineering/gitlab-brain/event-platform/analytics-instrumentation/) - このグループは、GitLab とそのチームメンバーが計測できる範囲を広げています。たとえば、プロダクト全体で[計測対象を増やし](https://gitlab.com/groups/gitlab-org/analytics-section/analytics-instrumentation/-/epics/6)、より多くのユースケースに対応できるよう計測システムを拡張しています。やりたいことに現在の仕組みが対応していない場合や、対応しているかどうかが自分にも Product Data Insights チームにも分からない場合は、このグループに連絡してください。
 
 Analytics Instrumentation チームのメンバーは、GitLab.com と Self-Managed の両方におけるデータ収集の DRI です。Service Ping と Snowplow を所有しています。次のような質問はこのチームに尋ねてください。
 
@@ -118,7 +118,7 @@ _できません。Snowplow のユーザー識別子は匿名化されていま�
 
 ## UXR-PDI ユースケースの例 {#example-uxr-pdi-use-case}
 
-- 定性的リサーチの発見を三角測量するための定量データを見つける（例：活発に、一般的に使われるフローを優先し、利用の規模と範囲を理解する）。
+- 定性リサーチの結果と照らし合わせて検証するための定量データを探す（例：活発に、一般的に使われるフローを優先し、利用の規模と範囲を理解する）。
   - 例：[新規ユーザーのうち、ソフトウェア開発者は他の職種と比べて何 % ですか？](https://10az.online.tableau.com/#/site/gitlab/views/Gitlab_comUserSignups/GrowthMetrics?:iid=1)
 - ユーザー（またはその割合）のうち、X のアクションを行った人数はどれくらいですか（月間アクティブユーザー、MAU）？
   - 例：[SaaS - Ultimate のアカウント（ユーザーではない）のうち、過去 3 か月にコードレビュー機能を使用したアカウント数（および %）はどれくらいですか？](https://10az.online.tableau.com/#/site/gitlab/views/DRAFTMetricsDemographics/AccountDemographicDashboard2?:iid=1)
