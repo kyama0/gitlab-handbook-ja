@@ -2,11 +2,11 @@
 title: "Pipeline Authoring Duo プロンプト"
 description: Duo で使用できる一般的なプロンプト
 upstream_path: "/handbook/engineering/devops/verify/pipeline-authoring/duo-prompts/"
-upstream_sha: "1065c86ab1ba75adefbb07560d726608885e6d4e"
-translated_at: "2026-04-28T14:02:31Z"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:54:50+00:00"
 translator: claude
 stale: false
-lastmod: "2025-12-05T19:47:34+00:00"
+lastmod: "2026-12-04T12:41:57-08:00"
 ---
 
 ## ヘルプリクエスト（RFH）Issue への対応
@@ -91,4 +91,25 @@ would be able to begin implementation without significant further planning.
 If the implementation plan is missing or lacking, suggest one based on what
 has been discussed on the issue. Point out parts of the plan where no clear
 technical path towards the solution has been proposed.
+```
+
+## 実装とテスト
+
+### ユースケース / 影響
+
+エンジニアはエージェントとともに開発を進めます。コードを手で編集する代わりに、時間のかかる実装やテストのタスクを丸ごとエージェントに任せます。エンジニアはエージェントに指示を出し、結果をレビューし、マージリクエストに責任を持ちます。
+
+### プロンプト
+
+開発の準備が整った Issue について、エージェンティックチャットで次のプロンプトを使います。
+
+```markdown
+Read this issue, its implementation plan, and the linked discussions and designs.
+Implement the change in `gitlab-org/gitlab`, following the existing patterns in the
+Pipeline Authoring code. Add tests that cover the new behavior, including edge cases
+discussed on the issue.
+
+Open a draft merge request that links this issue. In the description, explain the
+approach, how the change was tested, and any open questions or follow-ups for the
+reviewer.
 ```

@@ -2,11 +2,11 @@
 title: Growth ステージのオペレーティングモデル
 description: "Growth チームの運営リズム: 1 つのチーム、1 つのロードマップ、週次の報告サイクル。"
 upstream_path: "/handbook/engineering/development/growth/operating_model_growth/"
-upstream_sha: "2c77a1f5b8c8a80cb7b5151ff11cfad84f98bfbb"
-translated_at: "2026-10-10T06:55:21.889977+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:56:04+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-09T19:09:40Z"
+lastmod: "2026-12-04T16:23:17-05:00"
 ---
 
 ## オペレーティングリズム
@@ -19,7 +19,7 @@ Growth は 1 つのロードマップを持つ 1 つのチームであり、GitL
 
 トリアージボットは `~"workflow::in dev"`、`~"workflow::in review"`、`~"workflow::verification"` とマークされた Issue のステータス更新スレッドを自動的に作成します。
 
-担当者はボットのコメントテンプレートを使用して更新を提供し、利用可能な場合はデモリンクを含めることが期待されます。すべてのデモは録画され、`[日付]: テーマ/タイトル` のプレフィックスを付けた限定公開動画として[Growth 週次デモプレイリスト](https://www.youtube.com/playlist?list=PL05JrBw4t0KrwPNlpnpqeXIlIjOy_ifFl)にチームの参照用としてアップロードされるべきです。
+担当者はボットのコメントテンプレートを使用して更新を提供し、利用可能な場合はデモリンクを含めることが期待されます。すべてのデモは録画され、`[Date]: Theme/title` のプレフィックスを付けた限定公開動画として[Growth 週次デモプレイリスト](https://www.youtube.com/playlist?list=PL05JrBw4t0KrwPNlpnpqeXIlIjOy_ifFl)にチームの参照用としてアップロードされるべきです。
 
 **木曜日 20:00 UTC（終業時）**
 
@@ -30,7 +30,7 @@ DRI: Product Manager（インプットを収集）、Engineering Manager と UX�
 
 **金曜日 20:00 UTC（終業時）**
 
-PM が主要テーマと優先事項、完了した Issue、進行中の業務、ブロックされた Issue を含む Growth 週次レポートを公開します
+EM が Growth 週次レポートを公開します。レポートでは主要なテーマと優先事項を伝え、チーム単位のスループット（MR レート）、MR のサイクルタイム、リバート、インシデントを取り上げます。これらは個人の目標値にはせず、品質とあわせてチームの状況を把握するために使います。
 
 **金曜日 18:00 UTC（CXO ミーティング）**
 

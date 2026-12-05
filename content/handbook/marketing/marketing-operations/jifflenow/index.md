@@ -2,11 +2,11 @@
 title: JiffleNow
 description: イベントやキャンペーンにおける、対面およびバーチャルの B2B ミーティングを自動化するアポイントメントスケジューリングサービス。
 upstream_path: /handbook/marketing/marketing-operations/jifflenow/
-upstream_sha: "ab93800e4c241789ac67785899fa20ffa1eb0854"
-translated_at: "2026-11-05T13:47:37.564337+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T10:04:08+00:00"
 translator: claude
 stale: false
-lastmod: "2026-11-04T20:19:30+01:00"
+lastmod: "2026-12-04T09:49:57Z"
 ---
 
 ## 概要 {#overview}
@@ -15,7 +15,7 @@ JiffleNow は、イベントやキャンペーンにおいて対面およびバ�
 
 ## アクセス {#access}
 
-- セールスユーザー（ミーティングをリクエストする側）: SFDC 経由でのミーティングリクエスト用アクセスは JiffleNow の権限セットを通じて付与され、ほとんどのセールス向けプロファイルは既に含まれています。SFDC を介して Jifflenow にアクセスできない場合は、[AR](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?issuable_template=Individual_Bulk_Access_Request)を作成し、Sales Systems チームをタグ付けしてください（SFDC のアクセスリクエストと同様）。
+- ミーティングを依頼する Sales ユーザーは、JiffleNow の権限セットを通じて SFDC からアクセスできます。大半の Sales プロファイルにはすでにこの権限があります。SFDC から Jifflenow にアクセスできない場合は、Compass で Sales Systems チームに自分の SFDC プロファイルの確認を依頼してください。
 - セールス以外のユーザー（リクエストおよびミーティング管理を行う方）と、自身のイベントの空き時間を管理する必要のあるセールスユーザー: Jifflenow のアクセスは Lumos で管理されています。Okta に Jifflenow タイルがない場合は、OKTA 内の Lumos 経由で JiffleNow へのアクセスをリクエストしてください。セールスユーザーでない場合は、ミーティングをリクエストするのに Okta 経由のアクセスが必要となります。
   - 特定のイベントのミーティングマネージャーに指名された場合は、セットアップの一環として Okta プロビジョニングのリクエストが Jifflenow 内で作成されます。
 
@@ -132,7 +132,7 @@ Jifflenow に関する支援は #mktgops にてお問い合わせください。
 5. 次の画面で、Internal と External の参加者を選択します。ルームと利用可能な時間を選びます。
 6. 内部・外部リストに含まれていない参加者を追加するには、ATTENDEES の横の + をクリックします。コンタクト詳細を入力し、ミーティングに参加させます。新しい外部参加者を SFDC に追加したい場合は、「Sync contact to SFDC」をオンにすれば、アカウントに追加されます。
 7. その後、右側パネルでミーティングと参加者の詳細を追加します（ほとんどは SFDC が更新します）。
-8. Executive Request Briefing Doc を含める必要があります。C レベルミーティングの場合、ミーティングをリクエストする前に Regional VP の承認が必要です。
+8. Executive Request Briefing Doc の質問にすべて回答してください。
 9. 完了したら submit を選択します。これにより、参加者に応じて EBA チームを通じた承認ルートに送られます。
 10. 完全に承認されると、すべての参加者にメール招待が送信されます。
 

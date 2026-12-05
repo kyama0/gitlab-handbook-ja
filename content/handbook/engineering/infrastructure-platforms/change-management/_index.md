@@ -1,11 +1,11 @@
 ---
 title: "変更管理"
 upstream_path: /handbook/engineering/infrastructure-platforms/change-management/
-upstream_sha: "1baa88ac2579deb214fe3750bbd0b21139610306"
-translated_at: "2026-10-03T00:54:37+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:34:58+00:00"
 translator: codex
 stale: false
-lastmod: "2026-09-29T15:26:10-06:00"
+lastmod: "2026-12-03T19:17:38Z"
 ---
 
 ## 目的
@@ -18,7 +18,7 @@ lastmod: "2026-09-29T15:26:10-06:00"
 
 ## スコープ
 
-**変更**は、運用環境への変更として定義され、設定変更、環境へのコンポーネントやサービスの追加または削除、クラウドインフラの変更を含みます。私たちの[ステージング環境](/handbook/engineering/infrastructure-platforms/environments/#staging)は GitLab.com のリリースプロセスにとって極めて重要です。そのため、ステージングは GitLab の運用環境の一部として、変更管理の範囲内であると見なされるべきです。アプリケーションのデプロイメントは技術的には変更ですが、変更管理プロセスからは除外されており、ほとんどの[フィーチャーフラグの切り替え](https://docs.gitlab.com/ee/development/feature_flags/controls.html#process)も同様です（すべてではありません）。
+**変更**は、運用環境への変更として定義され、設定変更、環境へのコンポーネントやサービスの追加または削除、クラウドインフラの変更を含みます。私たちの[ステージング環境](/handbook/engineering/infrastructure-platforms/environments/#staging)は GitLab.com のリリースプロセスにとって極めて重要です。そのため、ステージングは GitLab の運用環境の一部として、変更管理の範囲内であると見なされるべきです。アプリケーションのデプロイメントは技術的には変更ですが、変更管理プロセスからは除外されており、ほとんどの[フィーチャーフラグの切り替え](https://docs.gitlab.com/ee/development/feature_flags/controls.html#process)も同様です（すべてではありません）。自動ロールバック、段階的なロールアウト、フィーチャーフラグを備え、独立してデプロイできるモジュール型サービスを通常どおりデプロイする場合も、変更リクエストは不要です。
 
 インシデントの解決中に実行する必要がある変更は、[インシデント管理](/handbook/engineering/infrastructure-platforms/incident-management/)に該当します。
 
@@ -29,6 +29,7 @@ lastmod: "2026-09-29T15:26:10-06:00"
 | GitLab チームメンバー | この手順の要件に従う責任 |
 | Infrastructureチーム | これらの手順を実装し実行する責任 |
 | Infrastructureマネジメント (Code Owners) | この手順への重要な変更と例外を承認する責任 |
+| サービスを所有するチーム | 運用するサービスの変更に責任を持ち、実行時のオンコールを含めて変更を実施します。共有インフラストラクチャについては、SRE が実施を支援し、レビューを行います。 |
 
 ## 私の変更は変更リクエストが必要か？
 
@@ -68,7 +69,7 @@ lastmod: "2026-09-29T15:26:10-06:00"
 - [#infrastructure_platforms](https://gitlab.enterprise.slack.com/archives/C02D1HQRTKQ) または [#s_production_engineering](https://gitlab.enterprise.slack.com/archives/C07U6SAKS4D) で意見を求める
 - 変更管理 Issue を開き、慎重を期す。
 
-## 変更リクエストワークフロー
+## 変更リクエストワークフロー {#change-request-workflows}
 
 計画 Issue は、[変更管理 Issue テンプレート](https://gitlab.com/gitlab-com/gl-infra/production/-/issues/new?issuable_template=change_management)経由で[本番](https://gitlab.com/gitlab-com/gl-infra/production/issues)プロジェクトトラッカーで開かれます。各 Issue は、対応する重要度レベルの Issue テンプレートを使用して開かれる必要があります: `C1`、`C2`、`C3`、または `C4`。提案された変更の詳細な説明を提供し、テンプレートのすべての関連情報を含む必要があります。各計画 Issue は最初に`~"change::unscheduled"`とラベル付けされ、レビューされて期日でスケジュールされるまでそのままです。計画が承認されスケジュールされた後、可視性のために `~"change::scheduled"` とラベル付けする必要があります。
 
@@ -85,7 +86,7 @@ Slack から変更 Issue を作成すると、説明のいくつかのフィー�
 変更がロールバックされる、または完了しない場合は、`change::aborted`ラベルを適用して Issue をクローズします。
 変更が後日再試行される場合は、新しい変更を宣言する必要があります。
 
-## 変更の重要度
+## 変更の重要度 {#change-criticalities}
 
 `C1`および`C2`変更リクエストには、`~blocks deploys`および`~blocks feature-flags`ラベルが自動的に適用されます。これらの重要な変更リクエストが`change::in-progress`とラベル付けされると、デプロイメント、フィーチャーフラグ変更、および潜在的に他の操作をブロックします。このような操作の良好な時間見積もりを持つよう特に注意し、理想的には、それらが予期せず受け入れがたいほど長く実行されている場合に安全に停止できるポイント/制御を持つようにしてください。提案された変更が当該操作によって悪影響を受けない場合は、`~blocks deploys`および/または `~blocks feature-flags` を削除します。
 
@@ -113,15 +114,15 @@ Slack から変更 Issue を作成すると、説明のいくつかのフィー�
 1. ダウンタイムを含む変更は、ユーザーに事前に通知する必要があります。[ダウンタイムを必要とする変更の通知](/handbook/engineering/infrastructure-platforms/change-management/#communicating-a-change-that-requires-downtime-maintenance-window)のガイダンスに従ってください
 1. データベース変更には、変更の種類に応じて適切な専門家からのレビューが必要です:
    - **データベースサービス変更**（インフラ、設定、レプリケーション、バックアップ戦略など）には、DBREによるレビューと承認が必要です。`@gitlab-org/database-team/reliability`にメンションしてください
-   - **データベースモデル変更**（マイグレーション、スキーマ変更、データモデル変更など）はアプリケーションレイヤーの変更であり、モノリスリポジトリにコミットされ、データベースメンテナーによって承認される必要があります。元のマージリクエストの承認者または[別のデータベースメンテナー](https://gitlab-org.gitlab.io/gitlab-roulette/?mode=show&visible=maintainer%7Cdatabase)がCR内でのそのコードの使用をレビューする必要があります。
+   - **データベースモデルの変更**（マイグレーション、スキーマ変更、データモデルの変更など）はアプリケーションの変更にあたり、リスクに応じたコードレビューに従います。スキーマ変更は高リスクで、独立した 2 人目のレビュアーが必要です。そのレビュアーかデータベースの CODEOWNER が、変更リクエスト（CR）での当該コードの使い方をレビューしてください。
 1. 変更リクエスト Issue で`platform_leadership_approved`ラベルを取得して、Infrastructure Platformリーダーシップ（Infrastructure Platformsの EM+またはStaff+ IC）による変更の承認を得てください。承認をリクエストするには`@gitlab-org/saas-platforms/change-review-leadership`にメンションします。レビュアーは変更作成者とは異なるチームから選ばれる必要があります。承認前に[Platform Leadershipレビューガイドライン](platform-leadership-review/)を確認してください。
 1. 変更の時間にスケジュールされたEngineer On-Call (EOC)を特定し、スケジュールされ次第、変更計画について担当者に知らせてください。
 （ソースは[incident.io](https://app.incident.io/gitlab/on-call/schedules/01K5YWAGZ7YCQGAG7ATQ9XQWHW)です。アクセス権がない場合は[支援を得る](/handbook/engineering/infrastructure-platforms/)を試してください）
-1. Slack で`@release-managers`を、Issue で`@gitlab-org/release/managers`をメンションして、変更で必要に応じてデプロイメントまたはマイグレーションを一時停止できることを確認します。
+1. Slack で `@release-managers`、または Issue で `@gitlab-org/release/managers` にメンションして、変更で必要に応じてデプロイメントまたはマイグレーションを一時停止できることを確認します。
 1. `#production` Slack チャンネルで計画実行の開始を発表し、`@sre-oncall`エイリアスを使用して EOC に直接通知し、変更のタイミングに影響を与える可能性のある進行中のインシデントがないことを確認します。確認されたら、EOC は`eoc_approved`ラベルを適用し、変更を進めることができます。
 1. EOC と「Situation Room」zoomチャンネルに参加し、計画実行の開始について口頭での承認を得ます。
 
-変更の実行全体を通して EOC を関与させる必要があります。
+変更の実行中は、最初から最後まで EOC の参加が必要です。Infrastructure Platforms 以外のチームが所有するサービスを変更する場合は、EOC とともに担当チームのオンコール担当者も参加します。
 
 ### 重要度2
 
@@ -148,11 +149,11 @@ Slack から変更 Issue を作成すると、説明のいくつかのフィー�
 1. ダウンタイムを含む変更は、ユーザーに事前に通知する必要があります。[ダウンタイムを必要とする変更の通知](/handbook/engineering/infrastructure-platforms/change-management/#communicating-a-change-that-requires-downtime-maintenance-window)のガイダンスに従ってください
 1. データベース変更には、変更の種類に応じて適切な専門家からのレビューが必要です:
    - **データベースサービス変更**（インフラ、設定、レプリケーション、バックアップ戦略など）には、DBREによるレビューと承認が必要です。`@gitlab-org/database-team/reliability`にメンションしてください
-   - **データベースモデル変更**（マイグレーション、スキーマ変更、データモデル変更など）はアプリケーションレイヤーの変更であり、モノリスリポジトリにコミットされ、データベースメンテナーによって承認される必要があります。元のマージリクエストの承認者または[別のデータベースメンテナー](https://gitlab-org.gitlab.io/gitlab-roulette/?mode=show&visible=maintainer%7Cdatabase)がCR内でのそのコードの使用をレビューする必要があります。
+   - **データベースモデルの変更**（マイグレーション、スキーマ変更、データモデルの変更など）はアプリケーションの変更にあたり、リスクに応じたコードレビューに従います。スキーマ変更は高リスクで、独立した 2 人目のレビュアーが必要です。そのレビュアーかデータベースの CODEOWNER が、変更リクエスト（CR）での当該コードの使い方をレビューしてください。
 1. 変更リクエスト Issue で`platform_leadership_approved`ラベルを取得して、Platform Leadership（Staff+ SRE、Principal Engineer、またはSenior Staff Engineer）による変更の承認を得てください。承認をリクエストするには`@gitlab-org/saas-platforms/change-review-leadership`にメンションします。レビュアーは変更作成者とは異なるチームから選ばれる必要があります。承認前に[Platform Leadershipレビューガイドライン](platform-leadership-review/)を確認してください。
 1. 変更の時間にスケジュールされたEngineer On-Call (EOC)を特定し、当該 EOC と一緒に計画をレビューします。
 （ソースは[incident.io](https://app.incident.io/gitlab/on-call/schedules/01K5YWAGZ7YCQGAG7ATQ9XQWHW)です。アクセス権がない場合は[支援を得る](/handbook/engineering/infrastructure-platforms/)を試してください）
-1. `#production` Slack チャンネルで計画実行の開始を発表し、`@sre-oncall`エイリアスを使用して EOC に直接通知し、変更リクエスト Issue で`eoc_approved`ラベルを取得することで、EOC による変更の承認を得ます。
+1. `#production` Slack チャンネルで計画実行の開始を発表し、`@sre-oncall`エイリアスを使用して EOC に直接通知し、変更リクエスト Issue で`eoc_approved`ラベルを取得することで、EOC による変更の承認を得ます。Infrastructure Platforms 以外のチームが所有するサービスを変更する場合は、EOC とともに担当チームのオンコール担当者にも参加を求めてください。
 
 ### 重要度3
 
@@ -169,7 +170,7 @@ Slack から変更 Issue を作成すると、説明のいくつかのフィー�
 #### 承認
 
 1. Issue に期日を追加します。
-1. 計画がReliabilityの他の誰かによってレビューされていることを確認します。
+1. サービスの担当チームの別のメンバーに計画をレビューしてもらいます。共有インフラストラクチャの場合は、Reliability の別のメンバーに依頼します。
 
 ### 重要度4
 
@@ -224,7 +225,7 @@ bastion-01-gstg  $ ./script/migrate
 
 メンテナンス変更には変更レビューが必要です。レビューは、特定の変更の潜在的リスクを指摘するフォーラムを提供しながら、チームの**集合的な**経験を活用することを意図しています。~C1または~C2変更リクエストに対しては、複数のレビュアーの使用を検討してください。
 
-レビューを依頼すべき相手がわからない場合は、[Reviewer Roulette](https://gitlab-org.gitlab.io/gitlab-roulette/?currentProject=production&order=1)を使用して、Production チームの対応可能なレビュアーを見つけてください。
+影響を受けるサービスの担当チームか、そのサービスの CODEOWNER にレビューを依頼してください。24 時間以内のレビューを目指します。
 
 Issue に割り当てられた変更重要度ラベルに基づいて、`Change Reviewer checklist`の各項目に記入します。
 

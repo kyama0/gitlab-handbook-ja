@@ -2,9 +2,9 @@
 title: モジュラーコードの指針
 description: "Growth Engineers が AI ネイティブなコラボレーションと長期的なメンテナンス性を最適化し、デフォルトでモジュラーコードを書く理由と方法"
 upstream_path: /handbook/engineering/development/growth/modular_code/
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-lastmod: "2026-10-30T14:17:26-04:00"
-translated_at: "2026-11-01T06:09:48+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-04T16:30:49-05:00"
+translated_at: "2026-12-05T09:56:04+00:00"
 translator: codex
 stale: false
 ---
@@ -77,7 +77,7 @@ Growth ではチームに [Fullstack Engineers](/handbook/engineering/developmen
 この原則は、GitLab の既存のエンジニアリング標準に基づいています。境界を _どのように_ 引くかの実践的な参考資料として、これらを使用してください:
 
 1. [ソフトウェア設計ガイド](https://docs.gitlab.com/development/software_design/) — バウンデッドコンテキスト、深いモジュール、疎結合 / 高凝集に関する GitLab の標準的なガイダンス。
-1. [GitLab Modular Monolith 設計ドキュメント](/handbook/engineering/architecture/design-documents/modular_monolith/)
+1. [Theseus のモジュール設計のビジョン](/handbook/engineering/architecture/design-documents/theseus_platform_vision/)
    — この原則がつながる全社的なアーキテクチャ方針。
 1. バックエンド (Ruby): [抽象化の再利用](https://docs.gitlab.com/development/reusing_abstractions/)
    と [Ruby スタイルガイド](https://docs.gitlab.com/development/backend/ruby_style_guide/)。

@@ -2,9 +2,9 @@
 title: "バックエンド言語"
 description: "新しい GitLab バックエンドコードでは Rust を第 1 の選択肢、Go を全面的にサポートされる第 2 の選択肢とします。Ruby と Python は新しい作業には推奨されません。"
 upstream_path: /handbook/engineering/architecture/abstractions/candidate/backend_languages/
-upstream_sha: f656f02435661ffa63fe51e9b75469265e9ed794
-translated_at: "2026-11-05T21:10:02.037116+00:00"
-lastmod: "2026-11-05T10:43:29+01:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:58:19+00:00"
+lastmod: "2026-12-03T21:56:53+01:00"
 stale: false
 translator: codex
 ---
@@ -34,7 +34,7 @@ Self-Managed に出荷するサービス、ライブラリ、
 |----------|----------|---------|
 | **Rust** | 第 1 の選択肢 | 新しいサービス、新しいライブラリ、パフォーマンスが重要なコードの書き直し |
 | **Go** | 第 2 の選択肢、全面的にサポート | 既存の Go サービスとその拡張、Rust が要件を満たさない新しい作業 |
-| **Ruby** | 非推奨、モノリスのみ | Rails モノリス内の既存のプロダクトコード |
+| **Ruby** | 非推奨、モノリスのみ | 修正や改善など、モノリス内の既存のプロダクトコードに対して許可されている作業（[Ruby](#ruby)を参照） |
 | **Python** | 非推奨、個別に判断 | AI や ML など、Python エコシステムに依存するサービス |
 
 ## 主要抽象化とすべき理由 {#why-this-should-be-a-key-abstraction}
@@ -139,9 +139,9 @@ Go では対処できない、測定で確認されたパフォーマンスや�
 ### Ruby {#ruby}
 
 Ruby は引き続き Rails モノリスの言語ですが、モノリスの外部に置ける新しい
-コードには推奨されません。Ruby は次の用途にのみ使用します:
+コードには推奨されません。[すべての新機能はモジュール型サービスとして構築します](/handbook/engineering/development/principles/#build-new-features-as-modular-services)。そのため、新しいプロダクト機能はモノリスに追加しません。Ruby は次の用途に限って使用してください。
 
-- モノリス内のプロダクト機能、API、バックグラウンドジョブ
+- モノリス内のバグ修正、既存機能の改善、信頼性やスケーラビリティの向上、コストの最適化、モダナイゼーション、お客様にとって不可欠な作業
 - モノリスでのみ使用する Gem
 
 パフォーマンスや長期利用の観点で重要な場合は、Ruby コードを Rust で書き直します:

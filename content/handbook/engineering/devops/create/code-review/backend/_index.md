@@ -2,11 +2,11 @@
 title: "Create:Code Review BE チーム"
 description: Create:Code Review BE チームは、Create ステージの Code Review グループに含まれるプロダクトカテゴリーのバックエンド側面のすべてを担当しています。
 upstream_path: /handbook/engineering/devops/create/code-review/backend/
-upstream_sha: 3f489816f1fcde506cae1427b280d744ab382621
-translated_at: "2026-11-28T06:21:47+09:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:46:45+00:00"
 translator: claude
 stale: false
-lastmod: "2026-11-27T18:04:05Z"
+lastmod: "2026-12-02T17:50:51Z"
 ---
 
 ## 共通リンク {#common-links}
@@ -34,8 +34,6 @@ lastmod: "2026-11-27T18:04:05Z"
 
 ## 私たちの働き方 {#how-we-work}
 
-Code Review メインページの[作業セクション](/handbook/engineering/devops/create/code-review/#work)を参照してください。
-
 ### 私たちのチームと協働する {#working-with-our-team}
 
 注目度の高いいくつかの機能 — マージリクエストページ、承認ルールなど — の管理者として、私たちは多くの問い合わせや、それらの機能・依存機能に関する支援や情報提供のリクエストを受け取ります。私たちは Issue や Slack での問い合わせを歓迎し、コラボレーションと結果の観点から迅速な応答に努めますが、同時に効率性の価値ともバランスを取らなければなりません。
@@ -44,35 +42,12 @@ Code Review メインページの[作業セクション](/handbook/engineering/d
 
 GitLab で Code Review BE チームに連絡するには、`@code-review-be` ハンドルを利用できます。
 
-### お知らせ Issue {#announcement-issues}
-
-チーム内に情報を行き渡らせ、透明性を高めるため、チーム全体への発表には Slack ではなくお知らせ Issue を使用しています。これらの Issue は固定の頻度ではなく、必要に応じて発信されます。
-
-お知らせ Issue は `~Announcements` ラベルが付き、通常はバックエンドエンジニアと Engineering Manager を対象とします。[お知らせ Issue テンプレート](https://gitlab.com/gitlab-com/create-stage/code-review-be/-/issues/new?description_template=announcement)では、Product Manager やステーブルカウンターパートにも通知するオプションを選べます。
-
-このフォーマットを使ってお知らせを共有することは、チーム内の誰でも行えます。軽微な内容や繰り返しのお知らせは、引き続き Slack で送ることもあります（例: PTO のマイルストーンリマインダーなど）。
-
-### フォローアップ Issue {#follow-up-issues}
-
-リリースで何かに取り組んだ結果、技術的負債、フィーチャーフラグの展開や削除、その Issue のためのブロッキングしないタスクなどが残ることがあります。これらに対しては、少なくとも次の 2 つの方法で対処できます。
-
-- フォローアップ Issue に適切な将来のマイルストーンを設定し、ウェイトと、この Issue に取り組む重要性についての良い説明を付ける。
-- Issue を、関連する[プランニング Issue](https://gitlab.com/gitlab-org/create-stage/-/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=group%3A%3Acode%20review&search=planning)に追加する。
-
-[Definition of Done](https://docs.gitlab.com/ee/development/contributing/merge_request_workflow.html#definition-of-done)の一部であるフォローアップ作業は、原則として自分で引き受けるべきです。できれば元の作業と同じマイルストーン、または直後のマイルストーンで行うのが望ましいです。これがかなりの量の作業になる場合は、スケジュール判断に影響する可能性があるため、マネージャーに知らせてください。
-
-フォローアップ Issue が多くなる場合は、エピックの作成も検討してください。
-
-### バックエンドとフロントエンドの Issue {#backend-and-frontend-issues}
-
-多くの Issue ではバックエンドとフロントエンドの両方の作業が必要ですが、それらの作業量は同じとは限りません。Issue には 1 つしかウェイトを設定できないため、こうした場合はスコープラベル `~backend-weight::<number>` と `~frontend-weight::<number>` を代わりに使います。
-
 ### 何に取り組むか {#what-to-work-on}
 
 取り組むべきことの主な情報源は、現在のイテレーションサイクルの [Code Review Release ボード](https://gitlab.com/groups/gitlab-org/-/boards/2159734?milestone_title=Started)で、
 このサイクルにスケジュール済みの Deliverable と Stretch の Issue がすべてリストされています。
 
-リストは Product Manager と Engineering Manager が、チームや他のステークホルダーからのインプットを踏まえて[マイルストーンプランニングプロセス](/handbook/engineering/devops/create/code-review/backend/manager)に従って作成します。
+リストは Product Manager と Engineering Manager が、チームや他のステークホルダーからのインプットを踏まえて[マイルストーンの計画プロセス](/handbook/engineering/ai/ai-coding/code-review/#how-we-work)に従って作成します。
 イテレーションサイクルは、その月の第 3 木曜日の前の月曜日に始まり、リリース予定の GitLab バージョンによって識別されます。
 
 [Code Review backend _アサインメント_ Issue ボード](https://gitlab.com/groups/gitlab-org/-/boards/2142016?milestone_title=Started)もあります。これも同じ Deliverable と Stretch の Issue を表示しますが、アサイン先別にグループ化されており、左端のリストは現在どのバックエンドエンジニアにもアサインされていない Issue を表示します。
@@ -108,10 +83,6 @@ Stretch Issue を取り上げる代わりに、プロダクトや会社全体に
 
 私たちはメンバーが Manager of One であることを期待し、硬直よりも責任を選ぶため、
 Issue ボードに無いことに取り組むときに許可を求める必要はありません。ただし、他の責務も忘れずに、Issue が存在し、それが自分にアサインされていることを確認し、[#g_create_code-review](https://gitlab.slack.com/archives/g_create_code-review)で共有することを検討してください。
-
-### ディープダイブ {#deep-dives}
-
-{{% include "includes/engineering/create/deep-dives.md" %}}
 
 ### 可用性とパフォーマンスの監視 {#monitoring-availability-and-performance}
 
@@ -174,8 +145,3 @@ AI 機能の監視に特化したダッシュボードもあります: [Create: 
 ## エンジニアリングオンボーディング {#engineering-onboarding}
 
 オンボーディングを開始するには、[バックエンドエンジニア向けの Code Review オンボーディングテンプレート](https://gitlab.com/gitlab-com/create-stage/code-review-be/-/issues/new?description_template=onboarding)を使って Issue を作成してください。
-
-## その他の関連ページ {#other-related-pages}
-
-- [Create:Code Review BE エンジニア向けリソース](/handbook/engineering/devops/create/code-review/backend/engineers)。チームビルディングやキャリア開発などの内容です。
-- [Create:Code Review BE Engineering Manager の責務](/handbook/engineering/devops/create/code-review/backend/manager)。マイルストーンプランニング、人材アセスメント、プロジェクトマネジメントなどの内容です。

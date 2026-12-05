@@ -2,9 +2,9 @@
 title: "Incident Review Bar Raiser"
 description: "Incident Review Bar Raiser になることの意味、レビューの割り当て方法、Bar Raiser になる方法を説明します。"
 upstream_path: "/handbook/engineering/infrastructure-platforms/incident-review/bar-raiser/"
-upstream_sha: "bc76a1a59f8b471f304263e712307581bdc7d128"
-lastmod: "2026-08-20T12:31:43-06:00"
-translated_at: "2026-09-04T22:10:05+09:00"
+upstream_sha: "2acb6a36f5913874b3efaee9e3cfab167323ea96"
+lastmod: "2026-12-03T19:17:19-08:00"
+translated_at: "2026-12-05T09:32:34+00:00"
 translator: "codex"
 stale: false
 ---
@@ -18,7 +18,7 @@ stale: false
 
 Bar Raiser パネルは、すべてのインシデントレビューをレビューします。**レビューを終了するには、Bar Raiser の承認が必要です。**
 
-Bar Raiser は、メンテナーがコードの基準を維持するのと同じように、インシデントレビューの高い基準を維持します。このロールの概要は、[Incident Review Bar Raiser](/handbook/engineering/infrastructure-platforms/incident-review/#bar-raiser)セクションにあります。
+リスクの高いコード変更で独立した 2 人目のレビュアーが品質基準を守るのと同じように、Bar Raiser はインシデントレビューの高い基準を維持します。レビューの執筆者とは別の人が、レビューを終了する前に私たちの基準を満たしていることを確認します。この役割の概要は [Incident Review Bar Raiser](/handbook/engineering/infrastructure-platforms/incident-review/#bar-raiser)を参照してください。
 
 ## Bar Raiser ではないもの {#what-a-bar-raiser-is-not}
 
@@ -68,6 +68,8 @@ Bar Raiser は次のことを行います。
 1. 寄与原因が単に記述されているだけでなく、本当に理解されているかを掘り下げます
 1. 是正措置が本当の問題に対処しているか、また規模と優先度が
    適切かを問い直します
+1. 影響を受けたサービスの担当チームが是正措置に責任を持ち、その優先度がサービスの
+   [エラーバジェット](/handbook/engineering/error-budgets/)の状況を反映していることを確認します
 1. レビューが不完全、表面的、または明白な論点を掘り下げずに残している場合は、異議を唱えます
 1. レビューが基準を満たしたら承認し、DRI がレビューを終了できるようにします
 

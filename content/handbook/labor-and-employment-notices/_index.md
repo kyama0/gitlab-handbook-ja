@@ -1,11 +1,11 @@
 ---
 title: "労働・雇用に関する通知"
 upstream_path: "/handbook/labor-and-employment-notices/"
-upstream_sha: "fe88192cad67a795a237396e552566cb08c118b9"
-translated_at: "2026-04-29T06:00:00Z"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T10:00:55+00:00"
 translator: claude
 stale: false
-lastmod: "2025-04-22T16:48:11+00:00"
+lastmod: "2026-12-02T11:03:41-08:00"
 ---
 
 ## はじめに
@@ -18,7 +18,7 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 
 - [Child Labor Law](https://labor.alabama.gov/docs/posters/childlaborlawposter_english.pdf)
 - [Your Job Insurance - Unemployment Insurance](https://www.labor.alabama.gov/docs/posters/uc_jobinsurance.pdf)
-- [Workers' Compensation  Poster - Inc.](https://drive.google.com/file/d/1gbvAvBqu_SgLsQfil4mvD5IXhLyn87I-/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1VdcoC6Ey2EQpur68v_PS-IPKKPJpG-6D/view?usp=sharing)
 
 ### アラスカ州
 
@@ -40,14 +40,20 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [Employee Safety and Health Protection](https://www.azica.gov/sites/default/files/ADOSH_Poster_WorkplaceSafetyBilingual.pdf)
 - [2024 Minimum Wage](https://www.azica.gov/sites/default/files/2023-12/2024%20THE%20FAIR%20WAGES%20AND%20HEALTHY%20FAMILIES%20ACT%20English.pdf)
 - [Unemployment Insurance](https://des.az.gov/sites/default/files/legacy/dl/POU-003.pdf)
-- [Workers' Compensation - Inc.](https://drive.google.com/file/d/1ve97o6Rlln4gnh4wvgvVi399HCYuj9Vi/view?usp=sharing)
-- [Bodily Fluids Work Exposure](https://www.azica.gov/forms/bodily-fluids-work-exposure-form) and [Work Exposure to MRSA, Spinal Meningitis, or Tuberculosis](https://www.azica.gov/sites/default/files/migrated_pdf/Claims_Poster_WorkExpToMRSA_SpMen_TB.pdf)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1KezAXcKce7IcRJx0iPmKeGlPXUssUMC8/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け・スペイン語版、Workers' Compensation Notice）](https://drive.google.com/file/d/1OqjdGxm1d50A6ApacL0uX5mXBPk70Iim/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/13qYO1FvDcWanXST7T1nIBuOEQADpO3mw/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け・スペイン語版、Workers' Compensation Notice）](https://drive.google.com/file/d/1MGjHBfmfxjxukN3jCI74zdNS216U3k4G/view?usp=sharing)
+- [Bodily Fluids Work Exposure](https://www.azica.gov/forms/bodily-fluids-work-exposure-form)および [Work Exposure to MRSA, Spinal Meningitis, or Tuberculosis](https://www.azica.gov/sites/default/files/migrated_pdf/Claims_Poster_WorkExpToMRSA_SpMen_TB.pdf)
 
 ### アーカンソー州
 
 - [Minimum Wage, Overtime, Child Labor, Wage Collection Notice](https://www.labor.arkansas.gov/wp-content/uploads/Poster2023-Notice-to-EmployerEmployee.pdf)
 - [How to Claim Unemployment Insurance](https://dws.arkansas.gov/wp-content/uploads/Employer_poster_on_how_to_file_UI_v09142021_LPS.pdf)
-- [Workers' Compensation Notice - Inc.](https://drive.google.com/file/d/1UyrBwZhl9vlTgL-FwuzWGVaLAUQh3PTp/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1OUSw0d81-zeHLusEh6Coe6PkPFlohzoB/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け・スペイン語版、Workers' Compensation Notice）](https://drive.google.com/file/d/1Ma8sLOuMWaoJbOKLCFcGJDstdwQ2ssNP/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1GBXbJ9Ic1GxnZOTHfPMJs3Y47qVA-h8i/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け・スペイン語版、Workers' Compensation Notice）](https://drive.google.com/file/d/1z0VitWd9wmmlTOdB9b_i88OQgYPy31Ug/view?usp=sharing)
 
 ### カリフォルニア州
 
@@ -68,7 +74,10 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [Payday Notice](https://drive.google.com/file/d/1eIhDxbf42Jfvy9DjuYiLyuLQFHqMcx9I/view?usp=sharing)
 - [Right to Vote Notice](https://elections.cdn.sos.ca.gov/pdfs/tov-english.pdf)
 - [Victims of Domestic Violence Leave Notice](https://www.dir.ca.gov/dlse/Victims_of_Domestic_Violence_Leave_Notice.pdf)
-- [Workers' Compensation Notice - Inc.](https://drive.google.com/file/d/1i8FBqSHL2yrt7VZMKGhDwPT59cVbqsGS/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1YpPP-WqmEw_Lw6-0FkHU1_aFSarkHP9B/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け・スペイン語版、Workers' Compensation Notice）](https://drive.google.com/file/d/1Xf8RK9IRBpIKmXGO0u2zAxbCEmZ4YGLl/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1jqUBxJ4Wx3aAJJ5gkhOeM5NWsws9lMQS/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け・スペイン語版、Workers' Compensation Notice）](https://drive.google.com/file/d/1PnytuaYPvlgZCeoNq1GHZM_pIW-kDWPJ/view?usp=sharing)
 - [Employee Polygraph Protection Act](https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/eppabw.pdf)
 - **バークレー市**
   - [Minimum Wage Poster](https://berkeleyca.gov/sites/default/files/documents/MWO-and-Labor-Notice-Multi-Year-English%20FY24%20%28002%29.pdf)
@@ -117,7 +126,8 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [Overtime & Minimum Pay Standards](https://cdle.colorado.gov/sites/cdle/files/2024%20COMPS%20Order%20%2339%20Poster%20English%20%5Baccessible%5D.pdf)
 - [Notice to Employer of Injury](https://codwc.app.box.com/v/WC50-Injury-Poster)
 - [Notice of Paydays](https://drive.google.com/file/d/1B9NG0eCOvxGD_KE_R9Zxtw58lTi4fkje/view?usp=sharing)
-- [Workers' Compensation Act](https://drive.google.com/file/d/1OkdN7QSD23d5-etB7awiU4C_JjM9KXHM/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1VJisRofzE2C7CoEaoeEisowOiWMqyLAV/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1yoQtrfZqJY3UMqs7o3TxdW9tud1Dwee6/view?usp=sharing)
 - [Paid Family and Medical Leave Insurance](https://drive.google.com/file/d/1Sc8TRmb544kdb016DrSkTYql9Zbzn38u/view)
 - [Paid Leave, Whistleblowing, and Personal Protective Equipment](https://cdle.colorado.gov/sites/cdle/files/Poster%2C%20Paid%20Leave%20%26%20Whistleblower.pdf)
 
@@ -128,7 +138,8 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [Paid Leave poster](https://portal.ct.gov/-/media/dolui/new-53122-prototype-of-employers-written-notice-to-employees-of-rights-under-ctfmla-and-ctpl.pdf)
 - [Discrimination is Illegal](https://portal.ct.gov/-/media/chro/discriminationflyerpdf.pdf)
 - [Minimum Wage](https://www1.ctdol.state.ct.us/lmi/ctminimumwage.asp)
-- [Worker's Compensation Notice](https://drive.google.com/file/d/1QudFkpV7haIaUzUpIYccD9slAiDrAnHd/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1CxHnoT7y22QIEiHDA6d5b8pxq9Szndr8/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1B4zUu4cqZ6kxzxEOWetKBqmvyCYXagRt/view?usp=sharing)
 - [Electronic Monitoring Notice](https://portal.ct.gov/-/media/das/statewide-hr/a---z-listing-task-pdfs/electronic-monitoring-of-state-employees-policy.pdf)
 - [Office of the Healthcare Advocate](https://portal.ct.gov/-/media/oha/oha-poster---english.pdf)
 - [Pregnancy Discrimination and Accommodation in the Workplace](https://www.ctdol.state.ct.us/gendocs/SS46a%20Pregnancy%20Disability%20Poster.pdf)
@@ -160,6 +171,8 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [Equal Opportunity is the Law](https://www.floridajobs.org/docs/default-source/office-for-civil-rights/moa/tabs/2-a-english33.pdf?sfvrsn=2)
 - [Unemployment Compensation Benefits](https://floridarevenue.com/forms_library/current/rt83.pdf)
 - [Workers' Compensation](https://www.floridajobs.org/PDG/PostersforEmployers/BrokenArmPoster.pdf)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1h6c9Vnw5XfESspWxJ1MKgA57uEWnr0zL/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1s2pHPdmnnqo9fkhYUw2cdyi4JkmHUWVa/view?usp=sharing)
 
 ### ジョージア州
 
@@ -170,6 +183,8 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [Workers' Compensation Fraud](https://doas.ga.gov/assets/Human%20Resources%20Administration/Workplace%20Posters/Georgia%20Workers%20Compensation%20Fraud_Notice.pdf)
 - [Human Trafficking](https://doas.ga.gov/sites/default/files/2024-09/Human%20Trafficking%20Notice.pdf)
 - [Equal Pay for Equal Work Act](https://doas.ga.gov/assets/Human%20Resources%20Administration/Workplace%20Posters/Equal%20Pay%20for%20Equal%20Work%20Act%20notice.pdf)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/105s6OXfEdwHZBpIFTGQOC3cufUUkRzgL/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1qDuSrn9KDPozdxQ98CRyEjphLSXpS3YW/view?usp=sharing)
 
 ### ハワイ州
 
@@ -186,7 +201,8 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [Idaho Law Prohibits Discrimination in Employment](https://drive.google.com/file/d/14R5TFdFgJIvC15EtNeO4XfInpJMY1fd1/view)
 - [Minimum Wage](https://drive.google.com/file/d/1sXrjtNgNPTM00DDeOLA-mY2uSbjMzrKA/view)
 - [Unemployment Insurance Benefits](https://drive.google.com/file/d/1EE20CBOsaC8mXCh7U0jdaIcO-RXSmD9u/view)
-- [Workers' Compensation Notice - Inc.](https://drive.google.com/file/d/1uTPp6YGBlrV_N5eCwRsVsw-C_67-e_KQ/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1mlQfcNGIRHnHS6pGQ0mJhEcBz24VnVRm/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1n9yg07RsM8dYGzCbuP_DTUdTd6U9Hy8D/view?usp=sharing)
 
 ### イリノイ州
 
@@ -195,7 +211,8 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [Pregnancy Rights Notice](https://dhr.illinois.gov/content/dam/soi/en/web/dhr/publications/documents/pregnancy-posting-idhr-eng-2023.pdf)
 - [Your Rights Under the Illinois Service Member Employment and Reemployment Rights Act](https://illinoisattorneygeneral.gov/Page-Attachments/ISERRAnotice.pdf)
 - [Right to Employment Free from Discrimination and Sexual Harassment](https://dhr.illinois.gov/content/dam/soi/en/web/dhr/documents/idhr-employer-notice-poster-v9.22.pdf)
-- [Workers' Compensation Notice - Inc.](https://drive.google.com/file/d/1PjPrd9_YG_5YumpJxaqDG-KDaUj4sLAD/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1uJ9QOSlP2oLgugFRwDxFeUlNhrSJRzTj/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1iLPjMYbI_Oz3y6lbZlvmol-bdpSjOq_u/view?usp=sharing)
 - **シカゴ市**
   - [Minimum Wage, Paid Sick Leave, Wage Theft and Human Trafficking](https://www.chicago.gov/content/dam/city/depts/bacp/OSL/07012024mwplenglish.pdf)
 - **クック郡**
@@ -207,8 +224,8 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [Job Safety and Health](https://www.in.gov/dol/files/English_IOSHA_Poster.pdf)
 - [Minimum Wage](https://www.in.gov/dol/files/Minimum-Wage-Law.pdf)
 - [Equal Employment Opportunity is the Law](https://www.in.gov/icrc/files/Equal_Employment_Poster_New1.pdf)
-- [Workers' Compensation Notice - Federal](https://drive.google.com/file/d/1jnkDJmYbE8xY9qMMKHsS83egeJUJ7khP/view?usp=sharing)
-- [Workers' Compensation Notice - Inc.](https://drive.google.com/file/d/1MWCSl3dOJQcVTS1pbDLpuKukG-kW2q9j/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1-xILuMpPTX40ij4NjvAKE_BD6bMrA6Hb/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1rbK9KXcXzUNkwFYBAxxSjkZTrIzdUBd0/view?usp=sharing)
 
 ### アイオワ州
 
@@ -217,14 +234,15 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [Safety and Health Protection on the Job](https://workforce.iowa.gov/media/232/download?inline)
 - [Your Rights Under Iowa's Minimum Wage](https://workforce.iowa.gov/media/234/download?inline=)
 - [Equal Employment Opportunity](https://workforce.iowa.gov/media/316/download?inline=)
-- [Workers' Compensation Notice - Inc.](https://drive.google.com/file/d/1X2jlSjVqY06iLnd55pxZMNoYHkoo1j2u/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1j-4iJM9knGdWooq1A6COR1WBC0yWkwRY/view?usp=sharing)
 - [Summary of Work-Related Injuries and Illnesses](https://workforce.iowa.gov/media/231/download?inline)
 
 ### カンザス州
 
 - [Unemployment Insurance](https://www.dol.ks.gov/home/showpublisheddocument/100/638363383565870000)
 - [Kansas Law Provides Equal Opportunity](https://web.archive.org/web/20240730082943/https://www.khrc.net/pdf/ksemployposter.pdf)
-- [Workers' Compensation Notice - Inc.](https://drive.google.com/file/d/1wfEtSjJ7O_MDx4eIg9-5rebCLkDyrkgL/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1ceBq260guegsTT9JAvjN6fdk8QbJvD7e/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け・スペイン語版、Workers' Compensation Notice）](https://drive.google.com/file/d/1xbyzktfOUyarb2xmrackvaMEIDfh-_Vb/view?usp=sharing)
 
 ### ケンタッキー州
 
@@ -233,7 +251,7 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [Wage Discrimination Because of Sex](https://elc.ky.gov/workplace-standards/Documents/KY%20Wage%20Discrimination%20Poster%20English.pdf)
 - [Equal Employment Opportunity](https://kchr.ky.gov/Resources/Brochures%20and%20Posters/FINALEqualEmploymentOpportunityPoster2024.pdf)
 - [Unemployment Compensation Benefits](https://kcc.ky.gov/Documents/Forms%20and%20Posters/ui_ben5_1_0108.pdf)
-- [Workers' Compensation Notice - Inc.](https://drive.google.com/file/d/1VB2kPE0C8uzf8sNwZf-Kf2dE1AxpLHmD/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/17sGV9IuUQxXkeZUe3Ikh2pA-49lrHpTM/view?usp=sharing)
 
 ### ルイジアナ州
 
@@ -249,7 +267,7 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [Earned Income Credit](https://www2.laworks.net/Downloads/Posters/2021_Earned_Income_Credit.pdf)
 - [Equal Opportunity of All](https://www2.laworks.net/Downloads/Posters/PRPosters/Equal_Opportunity_ltr_color.pdf)
 - [Independent Contractor or Employee](https://www2.laworks.net/Downloads/Posters/Ind_Contractor_or_Emp_color.pdf)
-- [Workers' Compensation Notice - Inc.](https://drive.google.com/file/d/1_-Vs6AZfErd4Eo-wtcoh63rS1hugl-bH/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1aTqfEXV71tlQUicjzgKJKpNRDhdy6dV0/view?usp=sharing)
 
 ### メイン州
 
@@ -284,8 +302,8 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [Massachusetts Wage and Hours Laws](https://www.mass.gov/doc/massachusetts-wage-hour-laws-poster/download)
 - [Fair Employment Law](https://www.mass.gov/doc/mcad-fair-employment-law-poster/download)
 - [Sexual Harassment](https://www.mass.gov/doc/sexual-harassment-poster/download)
-- [Workers' Compensation Notice - Federal](https://drive.google.com/file/d/1D4R0Iu7gnoyiWK97TUI41FoW1wbGWyRJ/view?usp=sharing)
-- [Workers' Compensation Notice - Inc.](https://drive.google.com/file/d/15l8Fea45OKPQhfPlwsJ_2IqLtF6lP7GQ/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1F8-sqXcofS-h_Uoh-NJkAbGKjGA8TFsj/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/17m_EKCxHZOiq7iVLY0iqBlfCFyW1PTZ7/view?usp=sharing)
 
 ### ミシガン州
 
@@ -303,7 +321,7 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [Minimum Wage](https://www.dli.mn.gov/minwage)
 - [Safety and Health Protection on the Job](https://www.dli.mn.gov/sites/default/files/pdf/mnosha_poster.pdf)
 - [Unemployment Insurance](https://www.uimn.org/assets/109_tcm1068-192562.pdf)
-- [Workers' Compensation Notice - Inc.](https://drive.google.com/file/d/1TiucUJJeuRL_P9KRhGMVEvyXe12Qik5w/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1p7lMAGHiHspfHvkNS7zcwEfVHfP6bCvS/view?usp=sharing)
 - [Labor and Employment Rights](https://sicktimeinfo.minneapolismn.gov/uploads/9/6/3/1/96313024/mpls_required_employee_notice_poster.pdf)
 - [Earned Sick and Safe Time](https://drive.google.com/file/d/1fspfrI5g8GmszlaphjEGcH63ILbqMiAL/view?usp=drive_link)
 - [Nursing Mothers, Lactating Employees, and Pregnancy Accommodations Notice](https://www.dli.mn.gov/sites/default/files/pdf/WESA_employee_notice.pdf)
@@ -319,20 +337,20 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 ### ミシシッピ州
 
 - [Unemployment Insurance](https://mdes.ms.gov/media/190875/ui_insuranceforemployerltrsizesign033120update_rev4.pdf)
-- [Workers' Compensation Notice - Inc.](https://drive.google.com/file/d/1NVDOezdW_AHFfY5gnS918bZ9KfFYI3F3/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1ExOyDi4TZCbAPmcBOOeVGqgQTjoI8kN0/view?usp=sharing)
 
 ### ミズーリ州
 
 - [Discrimination in Employment](https://labor.mo.gov/media/pdf/mchr-9-ai)
 - [Notice to Victims of Domestic and Sexual Violence - Leave Time Allowed](https://labor.mo.gov/media/pdf/ls-112-ai)
 - [Missouri Minimum Wage Law](https://labor.mo.gov/media/pdf/ls-52-ai)
-- [Workers' Compensation Notice - Inc.](https://drive.google.com/file/d/1uROeLu4pwe3DmwEEVJRJ_a8rySgucy-b/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1l_wOgFm8HhMMYQd0ys35kV4ZWUzu5AzQ/view?usp=sharing)
 
 ### モンタナ州
 
 - [Montana Wage & Hour - English](https://erd.dli.mt.gov/_docs/labor-standards/2024-MINIMUM-WAGE-POSTER.pdf)
 - [Montana Wage & Hour - Spanish](https://erd.dli.mt.gov/_docs/labor-standards/2024-CARTEL-DE-SALARIO-MINIMO-ES-ESPANOL.pdf)
-- [Workers' Compensation Notice - Inc.](https://drive.google.com/file/d/1ga6NehPQ65LbaZl06PdFq1QqXlQy56Iv/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1AuV54b65I9Vjvqog2VW7AXgugs4jrkLa/view?usp=sharing)
 
 ### ネブラスカ州
 
@@ -340,14 +358,14 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [Discrimination in Employment](https://neoc.nebraska.gov/sites/default/files/2024-08/NEOC%20Poster%20%281%29.pdf)
 - [Unemployment Insurance Advisement of Benefit Rights](https://drive.google.com/file/d/1rs9FXv38OQNtSUJKjzyeR6mub9HAtQT7/view?usp=sharing)
 - [Job Safety and Health](https://www.mathy.com/wp-content/uploads/2018/01/Job-Safety-and-Health-saf39812-03-1.pdf)
-- [Workers' Compensation Notice - Inc.](https://drive.google.com/file/d/1F8NGLQMfWEN_ktxbmo2wuKDXXiIgK-r1/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/14SKoOG5NPJkiRAHiveeat3RkvkKel99l/view?usp=sharing)
 
 ### ネバダ州
 
 - [Rules to be Observed by Employers - English](https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/Rules%20to%20be%20Observed%20by%20Employers%2007.18.2024.pdf)
 - [Reglas para ser Observadas por Los Empleadores](https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/Rules%20to%20be%20Observed%20by%20Employers%2007.18.2024_SPANISH.pdf)
-- [AB 190 - English](https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/AB%20190%20Required%20Posting.pdf)
-- [AB 190 - Spanish](https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/AB%20190%20Required%20Posting.pdf)
+- [AB 190（英語版）](https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/AB%20190%20Required%20Posting.pdf)
+- [AB 190（スペイン語版）](https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/Spanish%20Version-%20AB%20190%20Required%20Posting.pdf)
 - [AB 307 - English](https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/AB%20307%20Required%20Posting.pdf)
 - [AB 307 - Spanish](https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/AB%20307%20Required%20Posting%20DETR-Spanish-Revised%20on%2003.29.2022(1).pdf)
 - [SB 209 - English](https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/SB%20209%20Required%20Posting.pdf)
@@ -371,7 +389,8 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [Ley de Acomodamiento para Madres que Amamantan](https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/Nursing%20Mothers%20ESP(1).pdf)
 - [Pregnant Workers Fairness Act](https://cms.detr.nv.gov/Content/Media/Nevada_Pregnant_Workers_Fairness_Act.pdf)
 - [Ley de Equidad de Trabajadoras Embarazadas](https://drive.google.com/file/d/18yqXOXsZR8aJkd3tjrL8S-x8AB_3dw9N/view?usp=sharing)
-- [Workers' Compensation](https://drive.google.com/file/d/18Mqw5ni0LFE_-p9QE0_0a_Xt9cyDC1mz/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1nryomAjjgmc4Mk5Nc0Cd1pfdbErFqEiw/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1AyZsjgQTrwqM_GPVVeGddxpgD5aPGps7/view?usp=sharing)
 
 ### ニューハンプシャー州
 
@@ -383,13 +402,14 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [Equal Pay Law](https://www.nh.gov/labor/documents/equal-pay-poster.pdf)
 - [Unemployment Notice](https://www.nhes.nh.gov/forms/documents/unemployment-notice.pdf)
 - [Employment Discrimination is Against the Law](https://www.nh.gov/hrc/documents/employment_poster.pdf)
-- [Workers' Compensation Notice - Inc.](https://drive.google.com/file/d/14mEVQW_6sVJZhAcdU5aGd8v5NCEpXKNr/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1DOvWRlvBBVC8YEVRg1biXo0gOurLFLWY/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1f3KleuSkRUbYUVNfB0c2FTTYjxheLELu/view?usp=sharing)
 - [Optional Paid Family and Medical Leave Insurance](https://www.paidfamilymedicalleave.nh.gov/sites/g/files/ehbemt781/files/documents/nh-pfml-notice-of-benefits-poster-optional.pdf)
 
 ### ニュージャージー州
 
 - [New Jersey Earned Sick Leave](https://www.nj.gov/labor/wageandhour/assets/PDFs/Forms%20and%20Publications/MW-565%20(12-21)%20BLUE%2011x17%20Sick%20Leave%20poster-English.pdf)
-  - 雇用主の給付年度は1月1日〜12月31日
+  -雇用主の給付年度は 1 月 1 日から 12 月 31 日までです。
 - [Wage and Hour Law Abstract](https://www.nj.gov/labor/wageandhour/assets/PDFs/Employer%20Poster%20Packet/MW-220%20(1-22)%20Wage%20Hour%20Abstract%20Poster.pdf)
 - [Child Labor Law](https://www.nj.gov/labor/wageandhour/assets/PDFs/Employer%20Poster%20Packet/mw-129-1.pdf)
 - [Employer Obligation to Maintain and Report Records](https://www.nj.gov/labor/wageandhour/assets/PDFs/Employer%20Poster%20Packet/MW-400_11x17.pdf)
@@ -403,8 +423,10 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [New Jersey Misclassifiation Notice](https://www.nj.gov/labor/wageandhour/assets/PDFs/Employer%20Poster%20Packet/mw-899b_%20520_missclassification%208x11.pdf)
 - [The Law Against Discrimination (LAD) Prohibits Discrimination and Harassment](https://www.njoag.gov/wp-content/uploads/2022/07/Employment.pdf)
 - [The New Jersey Family Leave Act (NJFLA)](https://www.njoag.gov/wp-content/uploads/2022/07/Family-Leave-Act.pdf)
-- [Workers' Compensation Notice - Inc.](https://drive.google.com/file/d/1cMriBMp42Fo1fYupPZ1RHYhSUgLCayhI/view?usp=sharing)
-- [Workers' Compensation Notice - Federal](https://drive.google.com/file/d/1dJQp2KRgx_fFqRpbj91eMY6fJffPjstX/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1RTOKocaT_HlPwHI8topbzFkfVDfhF1Ef/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け・スペイン語版、Workers' Compensation Notice）](https://drive.google.com/file/d/1ZyvJH19_OMvGlcUk9mKV1XG_BCVBnqlA/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1dw91l_-qJnjSrUWVUew8fZSlcEVjAD-1/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け・スペイン語版、Workers' Compensation Notice）](https://drive.google.com/file/d/1Fzd76JaxUWsbmJ7d2CGFgO4kGs2rAyCs/view?usp=sharing)
 
 ### ニューメキシコ州
 
@@ -430,8 +452,10 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [Prohibition of Employer Retaliation](https://dol.ny.gov/system/files/documents/2022/02/ls740_1.pdf)
 - [Time Off and Work Hours Notice](https://dol.ny.gov/system/files/documents/2021/03/ls606.pdf)
 - [Time Off to Vote Poster](https://www.elections.ny.gov/NYSBOE/elections/TimeOffToVoteNotice.pdf)
-- [Workers' Compensation Notice - Inc.](https://drive.google.com/file/d/13W9mUkiRUi8msZG2kXemM6fwxLdysNcS/view?usp=sharing)
-- [Workers' Compensation Notice - Federal](https://drive.google.com/file/d/1nYMzCdHjkRQXrwkkY-8C0vmUdRDgLuS9/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1JFTA-HmM-SLq0VQAZFw-cNb551U0_u3E/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け・スペイン語版、Workers' Compensation Notice）](https://drive.google.com/file/d/1QcoYak7NXQixD8RF8aztVu_INyh4pmfL/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1e3qIJMUqZ6merPW4n3JtQtulp3Wb6uGN/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け・スペイン語版、Workers' Compensation Notice）](https://drive.google.com/file/d/1GxJ-ZybUacYj7M3kLjDs8adcawSG4V8l/view?usp=sharing)
 - **ニューヨーク市**
   - [Workers' Bill of Rights](https://www.nyc.gov/site/dca/workers/workersrights/know-your-worker-rights.page)
   - [Safe and Sick Leave](https://www.nyc.gov/site/dca/workers/workersrights/paid-sick-leave-law-for-workers.page) and Notice(https://www.nyc.gov/assets/dca/downloads/pdf/about/PaidSafeSickLeave-MandatoryNotice-English.pdf)
@@ -460,7 +484,7 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [Oklahoma Law Prohibits Discrimination in Employment](https://drive.google.com/file/d/1RDM2DXNnrev-_MUKW-CR5KdWQzIkq8g9/view?usp=sharing)
 - [Minimum Wage Act](https://oklahoma.gov/content/dam/ok/en/omes/documents/WHMWPosterPlainLanguage--A.pdf)
 - [Unemployment Insurance Benefits](https://drive.google.com/file/d/1DTvC7OLyGJBsmma08GEH2T7z7_85M8w9/view?usp=sharing)
-- [Workers' Compensation Notice - Inc.](https://drive.google.com/file/d/1QIRqJ8s1_5Hh5kE0tS-6mqkcBrARI_hI/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1sOP-zQEQZlgD5BkrMfGpYGd_t_oBli70/view?usp=sharing)
 
 ### オレゴン州
 
@@ -474,6 +498,7 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [Oregon OSHA's COVID-19 Standard for all Workplaces](https://osha.oregon.gov/OSHAPubs/1507.pdf)
 - [Workplace Accommodations Notice](https://docs.google.com/document/d/1xKeuKD-tOjhtYv-wryZH-91fzrNB3p9SKTbs-aR1gZw/edit?usp=sharing)
 - [Paid Leave Notice Poster](https://d1o0i0v5q5lp8h.cloudfront.net/paidleave/live/assets/resources/Paid-Leave-ModelNotice-Poster-EN.pdf)
+- [労災補償の法令遵守に関する通知（GitLab, Inc. 向け、Workers' Compensation Notice of Compliance）](https://drive.google.com/file/d/1x_g7jJWdzH7PtkJRVcLiuMKwrl33FXS_/view?usp=sharing)
 
 ### ペンシルバニア州
 
@@ -483,8 +508,8 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [Abstract of the PA Child Labor Act](https://www.pa.gov/content/dam/copapwp-pagov/en/dli/documents/individuals/labor-management-relations/documents/llc-5.pdf)
 - [Know Your Rights](https://www.phila.gov/media/20210423162905/Know-your-rights-flyer.pdf)
 - [Worker's Compensation Poster](https://www.pa.gov/content/dam/copapwp-pagov/en/dli/documents/businesses/compensation/wc/claims/wcais/documents/wcais-forms/libc-500%20print.pdf)
-- [Workers' Compensation Notice - Federal](https://drive.google.com/file/d/1SKo7zi1Q9rkrR03gVIor1exbz1tPxlB2/view?usp=sharing)
-- [Workers' Compensation Notice - Inc.](https://drive.google.com/file/d/1exd3Hy9ODgexMuAZtza-PmvGsqzHZAIZ/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1lSwViv2upfwTwT4u2tcTkbKyTjYLcQ8m/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1cQUlnYY8hOdiBUV2oXp25KHVwZqirrBl/view?usp=sharing)
 - **アレゲニー郡（ペンシルバニア州）**
   - [Paid Sick Leave Ordinance](https://www.alleghenycounty.us/files/assets/county/v/1/government/health/documents/paid-sick-leave/paid-sick-leave-ordinance-notice.pdf)
 - **フィラデルフィア市**
@@ -510,15 +535,15 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [Discrimination is Illegal](https://dlt.ri.gov/sites/g/files/xkgbur571/files/documents/requiredposters/DiscriminationPoster.pdf)
 - [Notice of Right to be Free From Discrimination Because of Pregnancy, Childbirth and Related Conditions](https://dlt.ri.gov/sites/g/files/xkgbur571/files/documents/requiredposters/PregDiscrimNoticeJuly2015.pdf)
 - [Sexual Harassment](https://dlt.ri.gov/sites/g/files/xkgbur571/files/documents/requiredposters/sexharassment.pdf)
-- [Workers' Compensation Notice - Inc.](https://drive.google.com/file/d/1A2ZCzEr_WJaKp0dXS-DbOnbOAfQbtc8v/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1UTgFV3CPAXDGRwmoPjfNk2pzM0BxAErT/view?usp=sharing)
 - [Sick and Safe Leave](https://dlt.ri.gov/sites/g/files/xkgbur571/files/documents/pdf/ls/HSFWfactsheet.pdf)
 
 ### サウスカロライナ州
 
 - [SC Labor Law Abstract](https://llr.sc.gov/AboutUs/MediaCenter/pidocs/WorkplacePosters/LLR%20Work%20Place%20Poster%20Legal%20Size.pdf)
 - [SC Workplace Laws: Notice to Employees](https://llr.sc.gov/wage/pdf/2018laws.pdf)
-- [Workers' Compensation Notice - Federal](https://drive.google.com/file/d/1ZDC902AGhx2RFziW4-_hS9UIKMb3MAnl/view?usp=sharing)
-- [Workers' Compensation Notice - Inc.](https://drive.google.com/file/d/14FxiM0Nk4p6HLbUQdjFf1Mj_9jIUAoJa/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1OD_92AbBSE0DspbYtyzwZJnk8UQ1qucG/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1keSNlaedqQAPMC6Zk3apYazt1RQ-ybWS/view?usp=sharing)
 
 ### サウスダコタ州
 
@@ -536,8 +561,10 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [Human Trafficking Poster](https://www.tn.gov/content/dam/tn/workforce/documents/majorpublications/requiredposters/TBI_Poster_English.pdf)
 - [Right to Work Poster](https://www.tn.gov/content/dam/tn/workforce/documents/majorpublications/requiredposters/Right-to-Work-Poster.pdf)
 - [Fraud Free Workplace](https://www.tn.gov/content/dam/tn/workforce/documents/majorpublications/requiredposters/Fraud-Free-Workplace-Poster.pdf)
-- [Workers' Compensation Notice - Inc.](https://drive.google.com/file/d/1PaVMb6B3H9ljaN8Ax5VyP4llTs0kajSP/view?usp=sharing)
-- [Workers' Compensation Notice - Federal](https://drive.google.com/file/d/1gCH4Y9dFJ-qtCpjWLYs5f3CJ9xvxTNPb/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1i0A4GUbuthwMOZmyzv-avLxYNiKwI_q8/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け・スペイン語版、Workers' Compensation Notice）](https://drive.google.com/file/d/1xmkCsPyvE0qLFMqXGqGFWbjPtWJVupTP/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1WEVvgkAb2jWO6P7NnYRL70ahDUF2XEX9/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け・スペイン語版、Workers' Compensation Notice）](https://drive.google.com/file/d/1I-ppWP4N_RtksGlvw240VlqZG7REvede/view?usp=sharing)
 
 ### テキサス州
 
@@ -546,16 +573,18 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [Equal Employment Opportunity](https://www.twc.texas.gov/files/businesses/employee-rights-poster-twc.pdf)
 - [Child Labor Laws](hhttps://www.twc.texas.gov/sites/default/files/fdcm/docs/whcl-70-child-labor-poster-eng-twc.pdf)
 - [Wage Claims](https://www.twc.texas.gov/sites/default/files/fdcm/docs/wh-52-eng-are-you-owed-wages-twc.pdf)
-- [Workers' Compensation Notice - Federal](https://drive.google.com/file/d/1zIXQAK8RM_zO8tJyo1R5WclYLmILQpjZ/view?usp=sharing)
-- [Workers' Compensation Notice - Inc.](https://drive.google.com/file/d/1LvjoMrQP0tj3mjKd4RhOz02fA9gmMflO/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1AACL5kgCmW-5sMOOdadikfe8AxIN1E3w/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け・スペイン語版、Workers' Compensation Notice）](https://drive.google.com/file/d/1zyp4aAD_QKtrX0aeAMC-7McK26KvCW2h/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1YF-0vOHW7Q4fP0n2Iidq91WjarX41YhB/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け・スペイン語版、Workers' Compensation Notice）](https://drive.google.com/file/d/1UsMKJuSkZFzqS459NG5CKXR0hKC7N6_b/view?usp=sharing)
 
 ### ユタ州
 
 - [Pregnancy and Related Conditions Poster](https://laborcommission.utah.gov/wp-content/uploads/2024/06/PregnancyandRelatedConditionsPoster-New.pdf)
 - [Workplace Safety and Health](https://laborcommission.utah.gov/wp-content/uploads/2019/11/uoshaPoster.pdf)
 - [Unemployment Notice](https://jobs.utah.gov/ui/employer/Public/UINoticePosterEnglish.pdf)
-- [Workers' Compensation Notice - Federal](https://drive.google.com/file/d/1QSH4q1MHcoebne_ye_6YDMApnjWCPm_2/view?usp=sharing)
-- [Workers' Compensation Notice - Inc.](https://drive.google.com/file/d/1ukuRlq1pIDarAeyV2t-ESuEKcYaz6ZCZ/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1julJQkPNCoJs63q_y2XT-A6uFkav7qBs/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1Ae2uXWpR3MUabdwWthMcKgWIE46OT123/view?usp=sharing)
 
 ### バーモント州
 
@@ -570,6 +599,7 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [Workers Compensation Reinstatement Rights](https://labor.vermont.gov/sites/labor/files/doc_library/Notice%20to%20Employers%20Employers%20Liability%20and%20WC%20Poster%20%5BEnglish%5D.pdf)
   - GitLab はThe Hartfordを通じて労働者補償保険に加入することで、バーモント州法律第21編§687の規定を遵守しています。
 - [Employment Protections for Victims of Crime](https://labor.vermont.gov/sites/labor/files/doc_library/Crime%20Victim%20Poster_2022.pdf)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1dwnGQnEnZO_YfaD70gHi_HpA12hYHXlb/view?usp=sharing)
 
 ### バージニア州
 
@@ -579,8 +609,8 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [Virginia CLI](https://www.dss.virginia.gov/files/division/cvs/pi/eitc/employer_info/cli_flyer2021.pdf)
 - [Workers' Compensation Notice](https://workcomp.virginia.gov/sites/default/files/documents/Employers-Workplace-Notice-Form-1.pdf)
 - [Seizure First Aid Poster](https://www.doli.virginia.gov/wp-content/uploads/2022/06/SFA-Flier_VALabor_8.5x11.pdf)
-- [Workers' Compensation Notice - Federal](https://drive.google.com/file/d/19smvJnxn4976IBBl5y6W9tVtE_ABLmB2/view?usp=sharing)
-- [Workers' Compensation Notice - Inc.](https://drive.google.com/file/d/1alZ7Ev9AVRT91gmEFgNBie62GvhlDGfY/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1aj6iHADRz_wgv2YYoct71B7Zm5BFvkQX/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1pV6vH5Q6HNH6_9Brd8cq0rBsfO6qUKty/view?usp=sharing)
 
 ### ワシントン州
 
@@ -609,6 +639,8 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [Wage Payment and Collection Act](https://labor.wv.gov/Wage-Hour/Wage_Collection/Documents/WPC%20Poster.pdf)
 - [WV Human Rights Act](https://hrc.wv.gov/about/Documents/NEW%20Notice%20HRA%20FHA%20PWFA.pdf)
 - [Unemployment Benefits Claimant Handbook](https://workforcewv.org/wp-content/uploads/2024/05/WFWV-Claimant-Handbook-08.23-2.pdf)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1cqjwI_VoTYL2gJUZR4GyVp2WV6oxKTfD/view?usp=sharing)
+- [労災補償通知（GitLab Federal LLC 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1m1tKhBQJ9wt6QmbvYKTBvUddSeuO7FnO/view?usp=sharing)
 
 ### ウィスコンシン州
 
@@ -621,7 +653,7 @@ GitLab は[オールリモート](/handbook/company/culture/all-remote/)の会�
 - [Minimum Wage Rates](https://dwd.wisconsin.gov/dwd/publications/erd/pdf/erd-9247-p.pdf)
 - [Notification Required for Cessation of Health Care Benefits](https://dwd.wisconsin.gov/dwd/publications/erd/pdf/erd-11054-p.pdf)
 - [Notice to Employees about Applying for Unemployment Benefits](https://dwd.wisconsin.gov/dwd/publications/ui/ucb-7-p.pdf)
-- [Workers' Compensation Notice - Inc.](https://drive.google.com/file/d/11gTzkSQfn48adQls9mys8_hB52fhTwZU/view?usp=sharing)
+- [労災補償通知（GitLab, Inc. 向け、Workers' Compensation Notice）](https://drive.google.com/file/d/1GpldLuZb0FN7bl8e52GIjgNc_JukiuJt/view?usp=sharing)
 
 ### ワイオミング州
 

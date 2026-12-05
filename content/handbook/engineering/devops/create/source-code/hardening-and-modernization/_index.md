@@ -2,9 +2,9 @@
 title: "Create:Source Code Hardening and Modernization チーム"
 description: "Source Code の構造的なセキュリティとフロントエンドの問題に対処し、成果を機能担当チームに引き渡した後に解散する一時的なチーム。"
 upstream_path: /handbook/engineering/devops/create/source-code/hardening-and-modernization/
-upstream_sha: 2de6fd8dc3b16760e36ce5d9b9fbfcd697d431d8
-lastmod: "2026-10-20T10:13:04-04:00"
-translated_at: "2026-10-20T21:00:28Z"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-03T18:08:19Z"
+translated_at: "2026-12-05T09:48:27+00:00"
 translator: codex
 stale: false
 ---
@@ -58,7 +58,7 @@ Source Code は GitLab のコードベースで最も古い部分の 1 つで、
 
 ## 生産性の測定方法 {#how-we-measure-productivity}
 
-私たちは、休暇を考慮して調整したエンジニア 1 人あたりの MR 率、レビュー収支、マージまでの時間を、28 日間の移動期間で追跡します。定義、目標、ダッシュボードは、[チームの生産性の測定方法](/handbook/engineering/devops/measuring-productivity/)に記載しています。
+私たちは、チームの MR 率、レビュー収支、マージまでの時間を、直近 28 日間を対象に、エンジニア 1 人あたりに換算し、休暇を考慮して追跡します。これらの指標はチームの処理能力を測るもので、個人のパフォーマンス評価には使いません。基準は、モノリスの開発ではビルダー 1 人あたり週 5〜10 件のマージリクエスト、レビューのサイクルタイムは 24 時間以内です。また、採用された変更 1 件あたりのコストとして、人の工数、AI とインフラの費用、遅延によるコストを考慮します。定義、目標、ダッシュボードは、[チームの生産性の測定方法](/handbook/engineering/devops/measuring-productivity/)に記載しています。
 
 ## リンク {#links}
 

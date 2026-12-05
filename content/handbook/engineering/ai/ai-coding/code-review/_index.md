@@ -2,9 +2,9 @@
 title: "AI Coding：Code Review"
 description: "AI Coding 内の Code Review 組織。AI を活用したコードレビュー機能と、開発者のコードレビュー体験に注力しています。"
 upstream_path: /handbook/engineering/ai/ai-coding/code-review/
-upstream_sha: 3f489816f1fcde506cae1427b280d744ab382621
-lastmod: "2026-11-27T17:30:34Z"
-translated_at: "2026-11-28T06:21:47+09:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-02T17:50:51Z"
+translated_at: "2026-12-05T09:46:45+00:00"
 translator: codex
 stale: false
 ---
@@ -37,3 +37,23 @@ AI Coding 内の Code Review 組織は、AI を通じてコードレビューを
 以下は、他の機能チームに所属する私たちのステーブルカウンターパートです。
 
 {{< engineering/stable-counterparts role="Code Review" manager-role="Engineering Manager, Create:Code Review" >}}
+
+## 業務
+
+### 作業方法 {#how-we-work}
+
+私たちは通常、GitLab 標準の[エンジニアリングワークフロー](/handbook/engineering/workflow/)に従います。チームに連絡するには、該当するプロジェクト（通常は [GitLab](https://gitlab.com/gitlab-org/gitlab)）に Issue を作成し、`~"group::code review"` ラベルと、適切なカテゴリラベル（`~category:code review workflow` または `~category:dap code review`）を付けてください。必要に応じて、上記の Product Manager、Engineering Manager のいずれか、または両方に連絡できます。
+
+急ぎの場合は、Slack の [#g_code-review](https://gitlab.slack.com/archives/g_code-review) にご連絡ください。
+
+毎月 1 日に、次のマイルストーンの[計画用 Issue](https://gitlab.com/gitlab-org/create-stage/-/issues/?sort=created_date&state=opened&label_name%5B%5D=group%3A%3Acode%20review&label_name%5B%5D=Planning%20Issue)が自動的に作成されます。
+
+対応が必要な優先度の高い Issue は、[EM ダッシュボード](https://gitlab.com/gitlab-com/create-stage/code-review-be/-/wikis/Project-Management/EM-dashboard)で追跡します。
+
+### お知らせ用の Issue
+
+チーム内で情報を共有しやすくし、透明性を高めるために、チーム全体へのお知らせには Slack の代わりに Issue を使います。定期配信ではなく、必要なときに作成します。
+
+お知らせ用の Issue には `~Announcements` ラベルを付けます。通常の通知先はバックエンドエンジニアと Engineering Manager です。[お知らせ用 Issue のテンプレート](https://gitlab.com/gitlab-com/create-stage/code-review-be/-/issues/new?description_template=announcement)では、Product Manager やステーブルカウンターパートも通知先に追加できます。
+
+この形式はチームの誰でも利用できます。簡単なお知らせや繰り返しの案内（マイルストーンごとの PTO のリマインダーなど）には、引き続き Slack も使えます。

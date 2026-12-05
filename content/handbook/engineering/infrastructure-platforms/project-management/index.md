@@ -1,11 +1,11 @@
 ---
 title: "インフラストラクチャプラットフォームのプロジェクト管理"
 upstream_path: "/handbook/engineering/infrastructure-platforms/project-management/"
-upstream_sha: "d5f4e694763c3ac443cc3d58c6a9a81bafa06880"
-translated_at: "2026-11-02T21:01:15+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:38:22+00:00"
 translator: codex
 stale: false
-lastmod: "2026-11-02T18:46:48+01:00"
+lastmod: "2026-12-03T16:18:41-08:00"
 ---
 
 ## プラットフォームにおけるプロジェクト管理 {#project-management-in-platforms}
@@ -79,6 +79,14 @@ Please provide a terse high level summary of the last 7 days of activity using t
 
 Give the status update in raw markdown (preformatted text) and do not use any markdown headings.
 ```
+
+#### デリバリーのデータと作業を妨げる要因 {#delivery-data-and-friction}
+
+ステータス更新と Grand Review の要約には、状況の説明に加えて、裏付けとなるデータを示してください。GitLab の Act 2 R&D 原則に従い、私たちはスループット、サイクルタイム、品質、変更 1 件あたりのコスト、作業を妨げる要因についてのデータを公開しています。各チームは、自分たちのマージリクエストのスループットとサイクルタイムを自分で確認できます。ステータス更新を準備するときは、次の点に留意してください。
+
+1. チームのマージリクエストのスループットとサイクルタイムを使い、仕事がどのように進んでいるかを示します。これらはチームの処理能力を測るもので、個人のノルマではありません。
+1. パイプラインの遅さや不安定さ、レビュー待ち、権限、環境構築、担当の不明確さ、依存関係など、チームの作業を遅らせている要因を報告します。これらの要因は R&D の週次運営会議で検討し、優先課題ごとに担当者を決めます。
+1. 必要な決定と、その決定を下す人を明記します。決定は数日以内に行うべきなので、次のレビューを待たずにステータス更新の中で判断を求めてください。
 
 #### プロジェクトが完了したとき {#when-a-project-is-finished}
 
@@ -156,7 +164,7 @@ Infrastructure Platforms チームは以下のラベルセットを使用して�
 |-------------|--------|
 | セクションラベル | `section::developer experience`<br/>`section::gitlab delivery`<br/>`section::gitlab dedicated`<br/>`section::production engineering`<br/>`section::tenant scale` |
 | ステージラベル | `devops::developer experience`<br/>`devops::gitlab delivery`<br/>`devops::gitlab dedicated`<br/>`devops::production engineering`<br/>`devops::data access`<br/>`devops::runtime` |
-| グループラベル | `group::build`<br/>`group::Cloud Cost Utilization`<br/>`group::development health`<br/>`group::development tooling`<br/>`group::environment automation`<br/>`group::Foundations`<br/>`group::geo`<br/>`group::git`<br/>`group::gitaly`<br/>`group::Observability`<br/>`group::operate`<br/>`group::Ops`<br/>`group::organizations`<br/>`group::performance enablement`<br/>`group::release-and-deploy`<br/>`group::Runners Platform`<br/>`group::runway`<br/>`group::switchboard`<br/>`group::tenant services`<br/>`group::US PubSec` |
+| グループラベル | `group::application lifecycle`<br/>`group::build`<br/>`group::Cloud Cost Utilization`<br/>`group::development health`<br/>`group::development tooling`<br/>`group::environment automation`<br/>`group::Foundations`<br/>`group::geo`<br/>`group::git`<br/>`group::gitaly`<br/>`group::Observability`<br/>`group::Ops`<br/>`group::organizations`<br/>`group::performance enablement`<br/>`group::release-and-deploy`<br/>`group::Runners Platform`<br/>`group::runway`<br/>`group::switchboard`<br/>`group::tenant services`<br/>`group::US PubSec` |
 | スコープ付き `workflow-infra::*` ラベル | （以下参照） |
 | スコープ付き `infra-category::*` ラベル | （以下参照） |
 | オプションのスコープ付き `Service` ラベル | `Service::*` |

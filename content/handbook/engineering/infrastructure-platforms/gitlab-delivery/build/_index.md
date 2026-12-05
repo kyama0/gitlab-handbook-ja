@@ -2,18 +2,18 @@
 title: "GitLab Delivery:Build"
 description: "Build チームはカスタマーが GitLab をデプロイするために使用するアーティファクトに注力しています。これにはシステムパッケージ、コンテナイメージ、クラウドプロバイダーマーケットプレイス上のパッケージが含まれます。Build チームメンバーは開発チームとエンドユーザーの橋渡し役を担います。Build エンジニアはコンポーネントの効率的なビルドを可能にし、シンプルで安全かつ信頼性の高いインストール体験を提供するためのツールと専門知識を提供します。"
 upstream_path: /handbook/engineering/infrastructure-platforms/gitlab-delivery/build/
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-translated_at: "2026-11-01T08:24:58.417573+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:42:01+00:00"
 translator: codex
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-03T19:05:27Z"
 ---
 
 ## 概要 {#overview}
 
 Build チームはカスタマーが GitLab をデプロイするために使用するアーティファクトに注力しています。これにはシステムパッケージ、コンテナイメージ、クラウドプロバイダーマーケットプレイス上のパッケージが含まれます。Build チームメンバーは開発チームとエンドユーザーの橋渡し役を担います。Build エンジニアはコンポーネントの効率的なビルドを可能にし、シンプルで安全かつ信頼性の高いインストール体験を提供するためのツールと専門知識を提供します。
 
-Build チームはまた、外部から作成された多数のマージリクエストをレビューします。PostgreSQL、Consul、Patroni などのバンドルされたコンポーネントには定期的な依存関係とセキュリティの更新が必要です。コミュニティメンバーは特定の最適化を有効にするコンパイルフラグの変更をリクエストすることもあります。
+Build チームは、外部から寄せられる多数のマージリクエストも、リスクに応じてレビューします。低リスクの変更は必須チェックに合格すると自動的にマージします。中リスクの変更にはレビュアーが 1 人必要で、高リスクの変更には独立した 2 人目のレビュアーも必要です。SOX の対象プロジェクトには、引き続き既存の承認要件が適用されます。PostgreSQL、Consul、Patroni などのバンドルされたコンポーネントには定期的な依存関係とセキュリティの更新が必要です。コミュニティメンバーは特定の最適化を有効にするコンパイルフラグの変更をリクエストすることもあります。
 
 ## 私たちのカスタマー {#our-customers}
 
@@ -49,6 +49,7 @@ Build チームは GitLab コンポーネントがシームレスに統合され
 - コンポーネントの統合が自動化され、安全で、手動介入を最小限に抑える
 - セキュリティの脆弱性がすべての依存関係にわたって積極的に特定・緩和される
 - ビルドプロセスが一貫していて、十分に文書化されており、可能な限りセルフサービスである
+- 新機能は原則としてモジュール化されたサービスとして開発し、標準手順は GitLab パッケージとそれらのサービスのアーティファクトの両方を対象とする
 
 ### 外部カスタマー（GitLab ユーザー）向け {#for-external-customers-gitlab-users}
 
@@ -56,6 +57,7 @@ Build チームは GitLab コンポーネントがシームレスに統合され
 - 本番準備が整い十分にテストされたパッケージを提供する
 - カスタマーのデプロイが最小限の介入で確実にアップグレードできる
 - セキュリティパッチが迅速かつ透明に公開される
+- Self-Managed と Dedicated では、GitLab.com の安定したコードから毎月スナップショットリリースを作成する方式への移行を進める
 
 ### テクノロジービジョン {#technology-vision}
 
@@ -77,6 +79,7 @@ Build チームは GitLab コンポーネントがシームレスに統合され
 - チームメンバーが頻繁に使用するテクノロジーとプラットフォームの[認定取得を支援される](/handbook/people-group/learning-and-development/growth-and-development/)など、継続的な専門能力開発が促進される
 - オンボーディングとオフボーディングが効率的
 - 明確なキャリア開発パス
+- エンジニアはエージェントを使ってコードを作成、テスト、改善し、時間のかかるタスクを丸ごと任せる
 
 ## クイックスタートガイド {#quick-start-guide}
 
@@ -87,14 +90,15 @@ Build チームは GitLab コンポーネントがシームレスに統合され
 - **セキュリティに関する懸念ですか？** [脆弱性管理プロセス](/handbook/security/product-security/security-platforms-architecture/application-security/vulnerability-management/)に従ってください
 - **一般的なガイダンスが必要ですか？** [ワークフロードキュメント](workflow.html)を確認してください
 
-**重要:** 変更に以下が必要な場合は、**早めに** Build チームに連絡してください:
+**重要:** 変更をマージする前に、標準手順に従い、自分たちのパイプラインでパッケージングを検証してください。
+変更に以下が必要な場合は、**早めに** Build チームに連絡してください。
 
 - ネイティブ拡張機能を持つ新規または更新された gem
 - 新規または更新された外部ソフトウェア依存関係
 - GitLab スタックの任意の部分で `install`、`update`、`make`、`mkdir`、`mv`、`cp`、`chown`、
 `chmod` を実行したり、コンパイルを行う必要がある場合
 
-リリースサイクルの遅い段階で変更が報告された場合や報告されなかった場合、あなたの機能/変更はそのリリース内でシップされない可能性があります。
+パッケージングのチェックに合格しなかった変更は、次回のスナップショットリリースには含まれません。
 
 ### 新しいチームメンバー向け {#for-new-team-members}
 
@@ -235,7 +239,7 @@ graph TD
 1. [誰もがコントリビューションできるという GitLab のミッション](/handbook/company/mission/#mission)を実現する。
 1. [公開](#public-by-default)で作業を示す。
 1. コントリビューターの作業を[認識し感謝する](/handbook/marketing/developer-relations/engineering/community-contributors-workflows/#recognition-for-contributors)。
-1. コントリビューターが寄付してくれた時間を尊重し、[適切なレビューターンアラウンドタイム](/handbook/engineering/workflow/code-review/#review-turnaround-time)を提供する。
+1. コントリビューターが割いてくれた時間を尊重し、[リスクに応じたレビュー](/handbook/engineering/workflow/code-review/)を行い、レビューのサイクルタイムを 24 時間以内に収めることを目指す。
 
 ### オープンソースコミュニティとの連携 {#working-with-open-source-communities}
 
@@ -279,7 +283,7 @@ Issue に記載されているステップを進めることが最優先事項�
 
 開発者が利用できる一般的なリソースは[サンドボックスクラウドページ](/handbook/company/infrastructure-standards/realms/sandbox/)に記載されています。
 
-Distribution チームでは特に、全員が以下のリソースにアクセスできる必要があります:
+Build チームでは特に、全員が以下のリソースにアクセスできる必要があります:
 
 - [Google Cloud Platform](https://console.cloud.google.com/) 上の Google プロジェクト
   - `gitlab-build-4c16cc9e`
@@ -299,6 +303,8 @@ Distribution チームでは特に、全員が以下のリソースにアクセ�
 ## チームワークフロー {#team-workflows}
 
 一般的な[エンジニアリングワークフロー](/handbook/engineering/workflow/)が Build チームに適用されます。複数のプロジェクトをまたいで作業しているため、チームのワークフローは[Build ワークフローページ](workflow.html)でさらに詳しく説明・要約されています。
+
+FY28 以降、チームのすべてのエンジニアには、エージェントを使ってコードを作成、テスト、改善し、時間のかかるタスクを丸ごと任せることが期待されます。
 
 ### 参考資料 {#further-reading}
 

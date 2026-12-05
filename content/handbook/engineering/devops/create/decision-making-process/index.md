@@ -2,18 +2,18 @@
 title: "意思決定プロセス: 役割と責任の明確化"
 description: チームメンバーが一貫性のある信頼できるプロセスで意思決定を行えるよう、関連情報をまとめたページ
 upstream_path: /handbook/engineering/devops/create/decision-making-process/
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-translated_at: "2026-11-01T06:36:19+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:46:45+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-04T17:09:28Z"
 ---
 
 Create 内のグループにおける意思決定プロセスの可視性と一貫性を高めるため、このセクションでは期待事項とベストプラクティスを明確にします。
 
 ## ゴール {#goals}
 
-- オーナーシップとプロセスを尊重する
+- 担当者のオーナーシップを尊重し、手順よりも判断を優先する。手順がリリースを遅らせている場合は、その手順を改善する
 - 他者への透明なコミュニケーション
 - 効率性のための意見のあるコラボレーションを奨励する
 
@@ -95,13 +95,13 @@ Issue は別のチームからの意見が必要な場合や、調査の結果�
 
 ### マージリクエスト {#merge-requests}
 
-[コードレビューガイドライン](https://docs.gitlab.com/development/code_review/)に従う必要があり、いかなる例外も作成者のチームの Engineering Manager によるマージリクエスト内での明示的な承認が必要です。
+[コードレビューガイドライン](https://docs.gitlab.com/development/code_review/)に従ってください。作成者はガイドラインを適用する際に自分の判断を使います。マージリクエストのレビュー方法を決める際に、Engineering Manager の承認は必要ありません。
 
 ### フィーチャーフラグロールアウトのローンチ {#launches-of-feature-flag-rollouts}
 
-ローンチやフィーチャーフラグのロールアウトに関するすべての決定は、Product Manager、Product Designer、Engineering Manager の三者によって承認される必要があります。承認は、DRI からの明示的なメッセージまたは明確に賛成の絵文字リアクションを含むロールアウト Issue のスレッドに記録される必要があります。
+機能を担当するチームが、ローンチやデフォルトでの有効化も含めて、フィーチャーフラグをいつ、どのようにロールアウトするか決めます。担当エンジニアはチームの Engineering Manager の支援を受け、自分で判断します。別途承認を得る必要はありません。
 
-**例外:** [`gitlab_com_derisk` タイプのフィーチャーフラグ](https://docs.gitlab.com/development/feature_flags/#gitlab_com-derisk-type)については、アサインされたエンジニアが GitLab.com の安定性を優先するために自身の判断を使用できます。Engineering Manager と Product Manager に情報共有してください。ただし、明示的な承認は必要ありません。
+ロールアウトの Issue で Product Manager と Product Designer に状況を共有してください。特に、顧客の目に触れるローンチやフラグをデフォルトで有効にする前には、ドキュメント、リリース記事、カスタマー向けの案内を準備できるよう知らせてください。
 
 **適用対象:** 内部チームメンバー、[gitlab.com](https://gitlab.com)、デフォルト設定（Self Managed/Dedicated）。
 

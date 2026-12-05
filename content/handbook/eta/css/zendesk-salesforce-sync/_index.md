@@ -2,9 +2,9 @@
 title: 'Zendesk-Salesforce 同期'
 description: 'Zendesk-Salesforce 同期に関するドキュメント'
 upstream_path: "/handbook/eta/css/zendesk-salesforce-sync/"
-upstream_sha: "1312dadbdf7381446077faefcfae17ba323692b6"
-lastmod: "2026-07-14T15:22:25-05:00"
-translated_at: "2026-07-19T09:10:26+09:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-01T08:46:50-06:00"
+translated_at: "2026-12-05T10:00:55+00:00"
 translator: codex
 stale: false
 ---
@@ -70,7 +70,7 @@ graph LR
   I(User Sync - US Government)
 ```
 
-#### アカウントの収集
+#### アカウントの収集 {#account-gathering}
 
 <sup>ソースプロジェクト: [Salesforce Accounts](https://gitlab.com/gitlab-support-readiness/zd-sfdc-sync/salesforce-accounts)</sup>
 
@@ -155,7 +155,7 @@ graph LR
 
 実行が完了すると、生成されたアーティファクトファイルは次のステージである[組織の収集](#organization-gathering)に渡されます。
 
-#### 組織の収集
+#### 組織の収集 {#organization-gathering}
 
 <sup>ソースプロジェクト: [Zendesk Orgs](https://gitlab.com/gitlab-support-readiness/zd-sfdc-sync/zendesk-orgs)</sup>
 
@@ -176,7 +176,7 @@ graph LR
 
 実行が完了すると、生成されたアーティファクトファイルと[アカウントの収集](#account-gathering)で生成されたファイルは、次のステージである[処理](#processing)に渡されます。
 
-#### 処理
+#### 処理 {#processing}
 
 <sup>ソースプロジェクト: [Processor](https://gitlab.com/gitlab-support-readiness/zd-sfdc-sync/processor)</sup>
 
@@ -427,7 +427,7 @@ graph LR
      FROM Contact
      WHERE
        Inactive_Contact__c = false AND
-       Role__c INCLUDES ('Gitlab Admin') AND
+       PUBSEC_Support_Contact__c = true AND
        Name != '' AND
        Email != '' AND
        Account.Account_ID_18__c IN (#{chunk.map { |i| "'#{i}'" }.join(',')})
@@ -461,7 +461,7 @@ graph LR
    - `data/not_in_sync.json` アーティファクトファイルのオブジェクトをバッチに分割し（API の制限により最大 100）、次を行います。
      - Zendesk の [Update Many Users](https://developer.zendesk.com/api-reference/ticketing/users/users/#update-many-users) API エンドポイントを使用して更新ジョブを作成します（削除対象としてマークするよう更新します）。
 
-## 管理者タスク
+## 管理者タスク {#administrator-tasks}
 
 {{% alert title="注記" color="primary" %}}
 
@@ -490,7 +490,7 @@ Zendesk-Salesforce Sync を変更するには、対応するプロジェクト�
 
 ## 一般的な問題とトラブルシューティング
 
-### Runner エラー
+### Runner エラー {#runner-errors}
 
 Runner が完全に失敗する、タイムアウトするなどが含まれます。発生した場合に取れる対応は 2 つあります。
 

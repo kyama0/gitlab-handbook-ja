@@ -2,11 +2,11 @@
 title: "Verify"
 description: "Verify 開発グループのハンドブックページ。"
 upstream_path: "/handbook/engineering/devops/verify/"
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-translated_at: "2026-11-01T14:42:54.581550+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:53:15+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-04T21:15:33-08:00"
 ---
 
 ## ビジョン {#vision}
@@ -14,6 +14,10 @@ lastmod: "2026-10-30T14:17:26-04:00"
 私たちは、[スマートフィードバックループ](https://about.gitlab.com/direction/ops/#smart-feedback-loop)を提供し、[すべての人のためのオペレーション](https://about.gitlab.com/direction/ops/#operations-for-all)を体現した[包括的な CI プラットフォーム](https://about.gitlab.com/direction/ops/#verify)において[高速で信頼性の高いパイプライン](https://about.gitlab.com/direction/ops/#speedy-reliable-pipelines)を提供することで、グローバルなソフトウェア組織とチームが優れた意思決定を行えるよう支援します。
 
 ## テクニカルロードマップ {#technical-roadmap}
+
+{{% alert title="注記" color="primary" %}}
+以下の FY25 〜 FY26 のロードマップと、それ以前の期間を扱うセクションは、参考資料として残している過去の記録です。
+{{% /alert %}}
 
 ### FY25 〜 FY26 {#fy25-to-fy26}
 
@@ -42,7 +46,6 @@ GitLab.com、セルフマネージド、Dedicated のお客様に利益をもた
    1. [CI ワーカーへの分散トレーシングの実装](https://gitlab.com/groups/gitlab-org/-/epics/11040#note_1568112854)
    1. [CI/CD ビルド速度ワーキンググループ](/handbook/company/working-groups/ci-build-speed/)での更なる作業の優先化
    1. パイプライン速度改善に関連したオブザーバビリティの構築
-1. [CI イベント](https://docs.gitlab.com/ee/architecture/blueprints/gitlab_ci_events/) - FY25 では Verify のキャパシティ制約により延期されています。
 1. CI のサブジェクトドメインの専門家でないコントリビューターのためのオンボーディング改善 - コードの可読性とアクセシビリティの向上、またはより良いドキュメントとオンボーディング資料が含まれます。
 
 ### FY24 {#fy24}
@@ -163,40 +166,12 @@ Verify 全体では透明性を重視し、包摂性の価値観に従い、Issu
 
 ### Verify でのマージリクエスト {#merge-requests-in-verify}
 
-Verify ステージでは、チームの協力、イテレーション、お客様の成果の共有パフォーマンス指標として [MR レート](/handbook/product/groups/product-analysis/engineering/metrics/#merge-request-rates-mr-rates)を重視しています。チーム全体が Issue のイテレーティブなスコープに責任を持ちます。これはプロダクト管理がユーザーインサイトに結びついた明確な問題文を作成することから始まります。その後、UX がインタラクション仕様と受け入れ基準を追加し、エンジニアリングチームが検討・評価します。チームは可能な限り小さなことを提供するためにスコープをイテレーティブに扱うことが奨励されています。
+Verify ステージでは、[MR レート](/handbook/product/groups/product-analysis/engineering/metrics/#merge-request-rates-mr-rates)をチームのキャパシティとスループットの測定に使います。個人の業績評価には使いません。チーム全体で、Issue のスコープをイテレーションを通じて調整する責任を持ちます。まず [Product Manager](/handbook/product/product-management/product-manager-role/) が、ユーザーから得た知見に基づいて解決すべき問題を明確に記述します。[Product Designer](/handbook/upstream-studios/product-design/) は UX 仕様と受け入れ基準の追加を担当し、Engineering と Product Management がそれらをレビューします。可能な限り小さな単位でリリースできるよう、チームにはスコープの見直しを重ねることを推奨します。
 
 MR レートをスループットの指標として考えることで、プロダクト管理はユーザー体験を改善するために分解されたスコープの作成に注力しています。これにより UX とエンジニアリングのチームメイトが同じ問題をよりシンプルな方法で解決することを促し、最終的にチーム全体のスループットを向上させます。
 
-2023 年 4 月から、Verify コードへのコード変更は、Continuous Integration プラットフォーム全体が GitLab の重要な機能であるため、Verify メンテナーの承認が必要になりました。
-[承認プロセスの品質を追跡するため](https://gitlab.com/gitlab-org/gitlab/-/issues/411559)
-Verify のコードを変更するマージリクエストには、Verify メンテナーが以下のいずれかのラベルを適用するよう求めています:
-
-* `~"verify-review::impacted"` - メンテナーがニアミスのバグ、非効率性、テクニカルデットを特定できたマージリクエスト
-* `~"verify-review::not impacted"` - 変更が些細なものであるか、Verify メンテナーが問題を見つけなかったマージリクエスト
-
-#### ラバースタンプが適切な場合 {#when-rubberstamping-is-appropriate}
-
-「ラバースタンプ」とは、MR がすでに他のメンテナーから徹底的なレビューを受けており、Verify 固有の変更が最小限または十分に理解されている場合の軽量な承認を指します。これが適切なのは:
-
-* MR がすでにバックエンドメンテナーによって徹底的にレビューされている場合
-* CI 関連コードへの変更が最小限で単純な場合
-* 変更が CI の安定性、機能性、またはアーキテクチャに大きく影響しない場合
-
-**ラバースタンプの依頼方法:** レビューを依頼する際に明示的に言及してください。例: `@verify-maintainer - please rubberstamp this Verify MR`
-
-これにより、Verify メンテナーはレビューに期待される労力をより適切に理解し、より迅速なレビューに役立てることができます。
-メンテナーが、ラバースタンプレベル以上のレビューが必要であると判断する場合があります - これは変更が無条件に通過されることを保証するものではありません。
-
-#### 深いレビューがあまり必要でない領域 {#areas-requiring-less-deep-review}
-
-以下の領域は通常、Verify メンテナーからの深いアーキテクチャレビューを必要としません:
-
-* **コントローラー** - プレゼンテーション層のロジック
-* **プレゼンター** - ビューのフォーマットロジック
-* **ビュー** - UI テンプレート
-* **ヘルパー** - ビューヘルパーメソッド
-
-これらの領域では、Verify メンテナーの承認は、CI 機能が悪影響を受けていないことの確認に集中できます。深いアーキテクチャレビューは不要です。
+Verify のコードを変更するマージリクエストは[コードレビューガイドライン](https://docs.gitlab.com/development/code_review/)に従い、マージ前に該当分野の専門知識を持つレビュアーにレビューを依頼します。
+CI の機能に実質的な影響が見込まれない Verify のコード変更について、Verify メンテナーをタグ付けしてレビューを依頼する場合は、その旨を添えるとレビューが早く進むことがあります（通称「ラバースタンプ」レビューの依頼）。
 
 ### Pipeline Authoring と Pipeline Execution の協力 {#pipeline-authoring-and-pipeline-execution-collaboration}
 
@@ -250,7 +225,7 @@ Verify テクニカルディスカッションは自動的に録画され、[Goo
 
 ## 週次トリアージレポート {#weekly-triage-reports}
 
-各グループの Product Manager、Engineering Manager、デザイナーは、[週次トリアージレポートの一部として機能提案とバグをトリアージしてスケジュールを立てる](/handbook/engineering/infrastructure-platforms/developer-experience/triage-operations/#group-level-bugs-features-and-deferred-ux)責任があります。Product Manager は、マイルストーンまたはバックログに Issue を割り当てることでスケジュールを設定します。バグトリアージでは、Engineering Manager と Product Manager が協力して、正しい `severity` と `priority` ラベルが適用されていることを確認します。[Product Manager が優先順位付けの DRI](/handbook/product-development/how-we-work/issue-triage/#priority)であるため、バグへの初期 `priority` ラベルを検証または適用します。Engineering Manager は、トリアージレポートにリストされたバグの `severity` ラベルを追加または更新し、必要に応じてバグの重大性と技術的実現可能性の理解をプロダクト管理に支援する責任があります。
+各グループの Product Manager、Engineering Manager、Product Designer は、[週次トリアージレポートに記載された機能提案とバグ](/handbook/engineering/infrastructure-platforms/developer-experience/triage-operations/#group-level-bugs-features-and-deferred-ux)をトリアージし、対応予定を決める責任を持ちます。Engineering Manager はグループのデリバリー管理に責任を持ち、Issue をマイルストーンまたはバックログに割り当ててスケジュールを設定します。バグのトリアージでは、Engineering Manager と Product Manager が協力し、正しい `severity` ラベルと `priority` ラベルが付いていることを確認します。Product Manager は確認後、Issue に[最初の `priority` ラベルを付けます](/handbook/product-development/how-we-work/issue-triage/#priority)。Engineering Manager は、トリアージレポートに記載されたバグの `severity` ラベルを追加または更新し、必要に応じて、バグの重大性と対応の技術的な実現可能性を Product Management が把握できるよう支援します。EM と PM は、チームの他の作業との兼ね合いを考えて各取り組みの優先度を一緒に決めます。
 
 バグ解決の SLO は severity に紐付いていますが、適切な目標解決時間を持ったグループの優先順位を設定するのはプロダクト管理次第です。例えば、`severity::2` レベルのバグの量などの基準により、Product Manager は期待される解決時間を反映するために優先度を適宜調整することが適切な場合があります。
 
@@ -281,7 +256,7 @@ Verify へのコードコントリビューションは通常、次の 3 種類�
 
 ### コントリビューションのレビュー {#reviewing-contributions}
 
-コントリビューションが作成されると、Engineering Manager がコミュニティコントリビューターとともに管理・レビューするエンジニアを割り当てます。コントリビューションのレビューは、完了の定義、スタイルガイドライン、その他の開発プラクティスに従います。レビューの DRI として、割り当てられた Verify エンジニアはコミュニティコントリビューターとともに未解決の項目を解決します。その後、MR はマージ前の最終レビューのために関連するドメイン専門知識を持つメンテナーに渡されます。
+コントリビューションが作成されると、Engineering Manager がコミュニティコントリビューターとともに管理・レビューするエンジニアを割り当てます。コントリビューションのレビューは、完了の定義、スタイルガイドライン、その他の開発プラクティスに従います。レビューの DRI として、割り当てられた Verify エンジニアはコミュニティコントリビューターとともに未解決の項目を解決します。[コードレビューガイドライン](https://docs.gitlab.com/development/code_review/)で追加のレビューが求められる場合は、マージ前に、その分野の専門知識を持つレビュアーに MR のレビューを依頼します。
 
 #### パートナーからのコントリビューション {#contributions-from-partners}
 
@@ -289,7 +264,7 @@ Verify へのコードコントリビューションは通常、次の 3 種類�
 
 ### コントリビューションのマージ {#merging-the-contribution}
 
-コードベースのメンテナーが、コントリビューションを Verify プロダクトにマージする DRI となります。
+担当の Verify エンジニアが、[コードレビューガイドライン](https://docs.gitlab.com/development/code_review/)に従ってコントリビューションを Verify プロダクトへのマージまで進める DRI です。
 
 ### コミュニティコントリビューションの SLO {#slos-for-community-contributions}
 

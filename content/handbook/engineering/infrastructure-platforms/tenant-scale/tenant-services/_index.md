@@ -2,23 +2,23 @@
 title: Tenant Services チーム
 description: "Tenant Services チームに関する情報"
 upstream_path: /handbook/engineering/infrastructure-platforms/tenant-scale/tenant-services/
-upstream_sha: 0e6f01390a34aeb6706ace17d8d3c50e74e82d0d
-translated_at: "2026-04-29T05:26:36Z"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:38:22+00:00"
 translator: claude
 stale: false
-lastmod: "2025-11-03T15:02:35+01:00"
+lastmod: "2026-12-04T17:01:55-08:00"
 ---
 
 ## ビジョン
 
 Tenant Services チームは、Tenant Scale 内の他のチームに SRE サポートを提供することを担当しています。
-私たちは GitLab.com における Sidekiq と Redis のサービスオーナーであり、チームの大部分は SRE で構成され、Sidekiq に対するバックエンドエンジニアリングのサポートも行っています。
+私たちは GitLab.com の Sidekiq と Redis のサービスオーナーです。チームは主に SRE で構成され、Sidekiq についてはバックエンドエンジニアの支援も受けています。
+
+GitLab の Act 2 R&D 原則では、各チームが最初のコミットから本番環境での安定稼働まで、自分たちのサービスに責任を持ちます。Sidekiq と Redis については私たちがその責任を負います。他の Tenant Scale チームが所有するサービスへの SRE 支援では、インフラストラクチャ、自動化、信頼性エンジニアリング、そして各チームが自らのサービスを効果的に運用できるようにするための実践に注力します。
 
 ## チームメンバー
 
-
-<p class="my-3 text-sm text-gray-600 italic">チームメンバー情報は <a href="https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/tenant-scale/tenant-services/#team-members" rel="external noopener">原文 (英語)</a> を参照してください。</p>
-
+{{< team-by-manager-slug "jarv" >}}
 
 ## 働き方
 
@@ -51,32 +51,34 @@ Issue ステータスは、作業アイテムのライフサイクル全体に�
 
 #### Issue の説明
 
-すべての Issue には、作業内容の説明、特定された `アクションアイテム` や `完了基準` を含める必要があります。実装の詳細に関する決定が行われ、最初の説明が変更された場合は、説明（および必要に応じて Issue のタイトル）を更新して、その Issue が実装または達成しようとしていることを常に正確に反映するようにしてください。
+すべての Issue には、作業内容の説明、特定された `action items` や `exit criteria` を含める必要があります。実装の詳細に関する決定が行われ、最初の説明が変更された場合は、説明（および必要に応じて Issue のタイトル）を更新して、その Issue が実装または達成しようとしていることを常に正確に反映するようにしてください。
 
-#### Epic 追跡
+#### エピックの追跡
 
-チームメンバーが DRI であるすべてのチーム所有プロジェクト作業には、単一の [チーム epic](https://gitlab.com/groups/gitlab-com/gl-infra/tenant-scale/tenant-services/-/epics/1) が使用されます。
-Epic は [Tenant Scale プロジェクト管理ガイドライン](/handbook/engineering/infrastructure-platforms/tenant-scale/operating-system/project-management/) に従います。
+チームメンバーが DRI であるすべてのチーム所有プロジェクト作業には、単一の[チームのエピック](https://gitlab.com/groups/gitlab-com/gl-infra/tenant-scale/tenant-services/-/epics/1) が使用されます。
+エピックは [Tenant Scale プロジェクト管理ガイドライン](/handbook/engineering/infrastructure-platforms/tenant-scale/operating-system/project-management/) に従います。
 
 ### 働き方
 
 #### チームミーティング
 
-Tenant Services は毎週木曜日に 2 回の 1 時間ミーティングを実施しており、APAC/EMEA と AMER のフレンドリーなタイムゾーンを交互に使用します。このミーティングの目的は:
+Tenant Services は毎週木曜日に各 1 時間のミーティングを 2 回開き、APAC/EMEA と AMER のそれぞれが参加しやすい時間帯を交互に使います。ミーティングの目的は次のとおりです。
 
 - デモ
 - 技術的な決定、ブロッカーなどをチームとしてレビューしてフィードバックを得る
 - チームが知るべき情報の共有
 - チームディスカッション（プロセス、ロードマップ/今後の作業、会社のアイテムなど）
 
+時間帯を交互にしているのは、現在チームが複数の地域にまたがっているためです。GitLab の Act 2 R&D 原則では、各エンジニアリングマネージャーと直属のメンバーは、互いに時差が 3 時間以内のタイムゾーンで働くことが求められます。新規採用枠にはすでに適用されており、既存チームは FY28 Q2 末までに段階的に移行します。チームメンバーのタイムゾーンが変わるのに合わせて、ミーティングの時間帯も見直します。
+
 #### マネージャーの責任
 
-EM は毎週 Issue ボードや Epic をレビューします:
+EM は毎週 Issue ボードやエピックをレビューします:
 
 - Issue に適切なステータスが設定されていることを確認する。
 - 進行中・ブロック中・レビュー中の Issue の状態を確認する。
-- 取り組める準備の整った refined な Issue があることを確認する。Refined な Issue は重み付けされており、説明に十分なコンテキストがあり、取り組む準備ができていることを示す **Ready for development** ステータスが付いています。
-- Issue がロードマップと一致していること、および関連する Epic のステータス更新を確認する。
+- 詳細を整理し、着手できる状態の Issue があることを確認します。このような Issue には重みを付け、説明欄に必要な背景情報を記載し、着手できることを示す **Ready for development** ステータスを設定します。
+- Issue がロードマップと一致していること、および関連するエピックのステータス更新を確認する。
 
 ## サービス
 

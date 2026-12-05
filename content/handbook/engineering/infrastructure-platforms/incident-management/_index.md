@@ -1,11 +1,11 @@
 ---
 title: インシデント管理
 upstream_path: "/handbook/engineering/infrastructure-platforms/incident-management/"
-upstream_sha: "35c2295ab7e9139fbe16bd8b69e1712d0ef14206"
-translated_at: "2026-09-03T22:50:04+09:00"
+upstream_sha: "2acb6a36f5913874b3efaee9e3cfab167323ea96"
+translated_at: "2026-12-05T09:32:34+00:00"
 translator: codex
 stale: false
-lastmod: "2026-08-18T13:13:35Z"
+lastmod: "2026-12-03T19:17:19-08:00"
 ---
 
 {{% alert color="warning" %}}
@@ -24,7 +24,7 @@ GitLab のチームメンバーで、最近のインシデントのステータ�
 incident.io がダウンしているか、その他の理由で利用できない場合は、[incident.io がダウンしているときに何をすべきか](incident-io-down.md) に従ってください。
 {{% /alert %}}
 
-## インシデント管理
+## インシデント管理 {#incident-management}
 
 インシデントとは、サービス低下や停止につながる、またはつながる可能性のある **異常な状態** です。これらのイベントは、混乱を回避するため、またはサービスを運用可能な状態に復元するために人の介入を必要とします。
 インシデントには*常に*即座の対応が与えられます。
@@ -52,7 +52,7 @@ GitLab では、インシデント管理を以下のステップを持つフィ�
 1. **回復** — テストとドキュメントを横断して改善が行われます。インシデントが再発しないように、または将来の対応時間を改善するために特定された是正措置 (Corrective Action) は、このフェーズで開始される可能性があります。
 1. **学び** — 根本原因分析、インシデントレビュー／レトロスペクティブ、そしてさらなる是正措置の特定。これらすべてがステップ 1 のドキュメントと研修の更新に還元され、フィードバックループが閉じられます。
 
-私たちのモニタリングとアラートの概要については、[モニタリングハンドブックページ](/handbook/engineering/monitoring/) を参照してください。必要に応じて開発チームから専門知識を得るために、[開発エスカレーションプロセス](/handbook/engineering/workflow/development-processes/infra-dev-escalation/process/) も活用しています。
+監視とアラートの仕組みについては、[監視のハンドブックページ](/handbook/engineering/monitoring/)を参照してください。機能開発チームは、[Tier 1](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-1/#tier-1-for-service-teams-steoc) と [Tier 2](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/) のオンコールローテーションを通じて、担当サービスの専門知識を提供します。これらのローテーションが、廃止された[開発エスカレーションプロセス](/handbook/engineering/workflow/development-processes/infra-dev-escalation/process/)に代わります。
 
 ### メトリクス
 
@@ -110,6 +110,14 @@ GitLab では、インシデント管理フレームワークは 2 つの重要�
 
 オンコールプロセスとポリシーの詳細は、[オンコールハンドブックページ](./on-call/) にあります。
 
+信頼性の高いサービスを構築、デプロイ、運用する責任は各チームにあります。GitLab の Act 2 R&D 原則では、機能開発チームが最初のコミットから本番環境での安定稼働まで、オンコールを含めて自分たちのサービスに責任を持ちます。原則として、サービスを所有するチームが [Service Team Engineer On Call（STEOC）](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-1/#tier-1-for-service-teams-steoc)としてそのサービスのアラートに一次対応します。このチームには、障害時にサービスを復旧するための背景知識、対応能力、権限があります。
+
+Site Reliability Engineering（SRE）は、インフラストラクチャ、自動化、信頼性エンジニアリングに加え、プロダクトチームが自らサービスを確実に運用できるよう支援するための実践に注力します。SRE の Engineer On Call（EOC）は、共有インフラストラクチャとプラットフォームサービスの一次対応者です。呼び出しに応答がない場合や担当者がいない時間帯には代わりに対応し、サービスチームが支援を必要とするときはエスカレーション先になります。
+
+私たちはサービスごとにこの体制へ移行しています。各チームが [Tier 2 から Tier 1 への移行手順](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2-path-to-tier-1/)に従って自分たちのサービスの呼び出しを引き継ぐまでは、引き続き EOC がそのサービスに一次対応し、チームの [Tier 2](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/) ローテーションにエスカレーションします。
+
+サービスを所有するチームは、その信頼性を維持する責任も負います。サービスの信頼性が合意した基準を下回ると、[エラーバジェット](/handbook/engineering/error-budgets/)に基づいて機能開発を停止し、担当チームは信頼性を回復するための作業を優先します。
+
 以下は、インシデント解決をサポートするオンコールローテーションのサマリーです:
 
 ### Tier 1
@@ -118,9 +126,9 @@ GitLab では、インシデント管理フレームワークは 2 つの重要�
 
 | **チーム** | **主な役割** | **機能** | **環境** | **誰?** |
 | ---- | ---- | ----------- | ---- | ---- |
-| **Engineer On Call (EOC)** | [Incident Responder](./roles/incident-responder.html)| 主に自動アラートおよび GitLab.com エスカレーションに対する最初の Incident Responder として機能します。役割への期待は [オンコールに関するハンドブック](/handbook/engineering/infrastructure-platforms/incident-management/on-call/#general-expectations-for-on-call) にあります。EOC のチェックリストは [runbooks](https://gitlab.com/gitlab-com/runbooks/blob/master/on-call/checklists/eoc.md) にあります。EOC が広範な問題のトラブルシューティングを支援するために設計されたランブックがあります - ランブックが不十分な場合、EOC は [Incident Manager と CMOC を関与させる](#how-to-engage-response-teams) ことでエスカレーションします。 | GitLab.com | 一般的に SRE で、インシデントを宣言できます。incident.io の "GitLab.com Production EOC" オンコールスケジュールの一部です。 |
+| **Engineer On Call (EOC)** | [Incident Responder](./roles/incident-responder.html)| 主に、共有インフラストラクチャや担当チームがまだ Tier 1 ローテーションに入っていないサービスの自動アラートと、GitLab.com のエスカレーションに一次対応します。サービスチームに代わって対応するほか、エスカレーション先も務めます。この役割に期待されることは[オンコールのハンドブック](/handbook/engineering/infrastructure-platforms/incident-management/on-call/#general-expectations-for-on-call)を参照してください。EOC のチェックリストは[ランブック](https://gitlab.com/gitlab-com/runbooks/blob/master/on-call/checklists/eoc.md)にあります。ランブックは EOC が幅広い問題を調査するのに役立ちます。ランブックだけで対応できない場合は、[Incident Manager と CMOC に支援を求めて](#how-to-engage-response-teams)エスカレーションします。 | GitLab.com | 通常は SRE が担当し、インシデントを宣言できます。incident.io の「GitLab.com Production EOC」オンコールスケジュールに参加します。 |
 | **Incident Manager On Call (IMOC)** |[Incident Lead](./roles/incident-lead.html) | 複雑なインシデント中に戦術的な調整とリーダーシップを提供します | GitLab.com | [incident.io](https://app.incident.io/gitlab/on-call/schedules/01K77XZFD7X7E3W8T6GDVMKAFF) のローテーション |
-| **Service Team Engineer On Call (STEOC)** | [Incident Responder](./roles/incident-responder.html) | 担当する Service チームのサービスに向けられた自動アラートに対応します | GitLab.com | incident.io のローテーション |
+| **Service Team Engineer On Call (STEOC)** | [Incident Responder](./roles/incident-responder.html) | チームが所有するサービスの自動アラートに一次対応します。機能開発チームでは、これが標準です。 | GitLab.com | サービスを所有するチームのエンジニアが担当します。ローテーションは [Tier 1 のページ](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-1/#tier-1-for-service-teams-steoc)に掲載されています。 |
 
 低重大度のインシデントでは、ページされた個人が複数の役割を担う場合があります。例えば S4 インシデントでは、EOC が Incident Lead と Incident Responder の両方を兼ねる場合があります。重大度が上がるにつれて、これらの役割を別々の個人が担うことがより重要になります。 [Tier 2](#tier-2) の人がページされる必要があります。
 
@@ -141,7 +149,7 @@ GitLab では、インシデント管理フレームワークは 2 つの重要�
 | **役割** | **主なチーム** | **代替チーム** |
 | ---- | ---- | ---- |
 | Incident Lead | インシデントタイプによって異なる ([Incident Lead](./roles/incident-lead.html) 参照) | EOC、IMOC、Product Engineers |
-| Incident Responder | EOC | Product Engineers、その他の Subject Matter Experts |
+| Incident Responder | サービスチームに Tier 1 ローテーションがあるサービスでは STEOC、それ以外では EOC | EOC、Product Engineers、その他の Subject Matter Experts |
 | Communications Lead | CMOC | N/A |
 
 ## 役割別の詳細責任
@@ -154,11 +162,11 @@ Incident Lead は、インシデントが進行し最新の状態に保たれる
 
 ### Incident Responder の責任
 
-Incident Responder は、インシデントの技術的な調査と解決に貢献するすべての人です。EOC チームが通常一次対応者として機能しますが、関連する専門知識を持つ GitLab のチームメンバーは誰でも支援を求められることがあります。
+Incident Responder は、インシデントの技術的な調査や解決に携わるすべての人を指します。影響を受けたサービスの担当チームに Tier 1 ローテーションがある場合、一次対応者はそのチームのオンコールエンジニア（STEOC）です。それ以外の場合は EOC が一次対応します。関連する専門知識を持つ GitLab のチームメンバーは誰でも、支援を求められることがあります。
 
 [Incident Responder の責任](./roles/incident-responder.html) のより詳細な内訳を参照してください。
 
-### Communications Lead の責任
+### Communications Lead の責任 {#communications-lead-responsibilities}
 
 Communications Lead は、ステータスページ更新の管理、ステークホルダー通知の調整、確認された重大な外部顧客影響のあるインシデントに関するタイムリーな公開コミュニケーションの確保によって、深刻なインシデント中の GitLab の公式な声として機能します。
 
@@ -168,9 +176,15 @@ Communications Lead は、ステータスページ更新の管理、ステーク
 
 ## チーム別の詳細責任
 
+### Service Team Engineer On Call（STEOC）の責任 {#service-team-engineer-on-call-steoc-responsibilities}
+
+Service Team Engineer On Call は、チームが所有するサービスのアラートに一次対応し、そのサービスでインシデントが発生した際には Incident Responder を務めます。問題がサービスの範囲外の場合や SRE の支援が必要な場合は EOC に、インシデント対応の調整が必要な場合は IMOC にエスカレーションします。
+
+STEOC は [Incident Responder の責任](./roles/incident-responder.html)と [Tier 1 を担当するサービスチームの責任](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-1/#tier-1-for-service-teams-steoc)を確認してください。
+
 ### Engineer On Call (EOC) の責任 {#engineer-on-call-eoc-responsibilities}
 
-Engineer On Call は通常、主な Incident Responder として機能し、宣言されたインシデントの影響軽減と解決を担当します。EOC は、助けが必要な場合、または他の人をインシデント調査に支援するために必要な場合、IMOC に連絡すべきです。
+Engineer On Call は、共有インフラストラクチャと、担当チームがまだ Tier 1 ローテーションに入っていないサービスの主な Incident Responder として、宣言されたインシデントの影響軽減と解決に責任を負います。サービスチームにローテーションがある場合は、呼び出しに応答がなければ EOC が代わりに対応し、SRE の支援が必要な場合は STEOC を支援します。支援が必要な場合や、インシデントの調査にほかの人の協力が必要な場合、EOC は IMOC に連絡してください。
 
 EOC は [Incident Responder の責任](./roles/incident-responder.html) を確認すべきです。
 
@@ -229,7 +243,7 @@ cc @bill, @Siva
 
 ## チームコーディネーター
 
-### Incident Manager コーディネーター
+### Incident Manager コーディネーター {#incident-manager-coordinator}
 
 1. 毎月第 1 火曜日頃:
    - コーディネーターは、[IM オンボーディング／オフボーディングボード](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/boards/5078854?label_name%5B%5D=IM) で、オープンな `~IM-Onboarding::Ready` および `~IM-Offboarding` の Issue をレビューし、それらのチームメンバーをスケジュールに追加します。
@@ -239,7 +253,7 @@ cc @bill, @Siva
 3. [IM オンボーディング／オフボーディングボード](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/boards/5078854?label_name%5B%5D=IM) のすべての Issue は、期限超過の有無について月に 1 回レビューする必要があります。
    期限超過の Issue があれば、コーディネーターはオンボーディングを完了するためにより時間やサポートが必要かどうかを著者に確認する必要があります。
 
-### Engineer on-call コーディネーター
+### Engineer on-call コーディネーター {#engineer-on-call-coordinator}
 
 EOC コーディネーターは、SRE オンコールの QoL を改善し、社内全体のオンコールエンジニアが高い自信のレベルで運用できるようにするためのプロセスを構築することに焦点を当てています。
 
@@ -359,6 +373,8 @@ S1 または S2 インシデント中に、1 人以上の顧客と同期的な�
 それらは同種のインシデントを防ぐか、軽減までの時間を改善するために設計されており、そのためインシデント管理サイクルの一部です。
 下流の分析に役立てるため、是正措置はインシデント Issue に関連付けられている必要があります。
 
+是正措置を担当するのは、影響を受けたサービスを所有するチームです。信頼性が合意した基準を下回ると、[エラーバジェット](/handbook/engineering/error-budgets/)に基づいて機能開発を停止するため、担当チームは新機能の開発よりも、サービスの信頼性を回復するための是正措置を優先します。
+
 [Production Engineering プロジェクト](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new) における是正措置 Issue は、[Corrective Action Issue テンプレート](https://gitlab.com/gitlab-com/gl-infra/reliability/-/blob/master/.gitlab/issue_templates/incident-corrective-action.md) を使用して作成し、形式、ラベル、[完了に向けたサービスレベル目標](/handbook/product-development/how-we-work/issue-triage/#severity-slos) の適用と監視の一貫性を確保する必要があります。
 
 `~"corrective action"` ラベルが付いた Issue には、自動的に `~"infradev"` ラベルが付与されます。
@@ -388,7 +404,7 @@ S1 または S2 インシデント中に、1 人以上の顧客と同期的な�
 | エンジニアが、更新前にデータベーススキーマが解析できることを確認するようにする | (制限) スキーマ変更に対する自動 presubmit チェックを追加する |
 | 信頼性を向上させるようにアーキテクチャを改善する | (時間制約と具体的) サービスに対する単一障害点が無くなるように、冗長ノードを追加する |
 
-## ランブック
+## ランブック {#runbooks}
 
 オンコールエンジニア向けに [Runbooks](https://gitlab.com/gitlab-com/runbooks) が用意されています。プロジェクト README には、上記の各役割のチェックリストへのリンクが含まれています。
 
@@ -479,7 +495,7 @@ Partial Service Disruption は、GitLab.com のサービスまたはインフラ
 1. マージリクエストなど特定の機能に影響する高重大度のバグ
 1. git リポジトリのサブセットに影響する 1 つの gitaly ノードでの不正利用または劣化。これは Gitaly のサービスメトリクスで可視化されます
 
-### 高重大度バグ
+### 高重大度バグ {#high-severity-bugs}
 
 高重大度のバグの場合、私たちは依然として [インシデントを報告する](/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident) を通じてインシデントが作成されることを好みます。これにより、イベントと対応を追跡できるインシデント Issue が得られます。
 
@@ -552,7 +568,7 @@ Status は state とは独立して設定できます。これらが一致しな
 | Service Disruption | これは Outage です。Incident Manager On Call を関与させる必要があります。 |
 | Security Issue | セキュリティ脆弱性が公開と宣言され、セキュリティチームがステータスページへの公開を要請した場合。 |
 
-## 重大度
+## 重大度 {#severities}
 
 ### インシデントの重大度 {#incident-severity}
 
@@ -572,7 +588,7 @@ Incident Manager と Engineers On-Call は、インシデント重大度を割�
 1. アラートの重大度は必ずしもインシデント重大度を決定するわけではありません。単一のインシデントが様々な重大度の多数のアラートをトリガーすることができますが、インシデントの重大度の決定は上記の定義によって決まります。
 1. 時間の経過とともに、サービスレベルモニタリングを通じて特定の SLO に対する個別のアラートを集約することで、インシデントの重大度の決定を自動化することを目指しています。
 
-## インシデントデータの分類
+## インシデントデータの分類 {#incident-data-classification}
 
 GitLab の [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard/#data-classification-levels) には 4 つのデータ分類レベルが定義されています。
 
@@ -611,7 +627,7 @@ Lead は、インシデントのタイプに基づいて選ばれるべきです
 incident.io の web インターフェースのインシデントで、ページ下部の Activity セクションで「Highlights」を「All Activity」に変更することで、インシデントタイムラインが利用可能です。
 インシデントチャンネル内の Slack 投稿に対する `:pushpin:` (📌) または `:star` (⭐) の絵文字リアクションを介して、タイムラインに項目を追加できます。`:pushpin:` でリアクションすると、GitLab インシデント Issue にパブリックコメントが残ります。`:star:` でリアクションすると、GitLab インシデント Issue に内部コメントが追加されます。Slack メッセージに添付された画像は incident.io のタイムラインに追加されますが、GitLab Issue には投稿されません。
 
-### ラベル付け
+### ラベル付け {#labeling}
 
 私たちは、もはやインシデントのステータスを説明するために GitLab のラベルのみを使用しません。インシデントの真実の情報源は incident.io です。
 ただし、incident.io はインシデントの状態に基づいて一部のラベルを設定するように設定されています。
@@ -636,7 +652,7 @@ incident.io の web インターフェースのインシデントで、ページ
 
 ### 重複
 
-既存のインシデントの重複であるインシデントが作成された場合、適切なプライマリインシデントとマージするのは EOC 次第です。
+重複したインシデントが作成された場合、EOC が適切なプライマリインシデントに統合します。
 インシデントはオープンなインシデントにのみマージできるため、必要に応じてマージするために短時間インシデントを再オープンする必要があります。
 
 ### フォローアップ Issue

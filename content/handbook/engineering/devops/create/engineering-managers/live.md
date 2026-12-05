@@ -1,11 +1,11 @@
 ---
 title: バリューをどう実践するか
 upstream_path: /handbook/engineering/devops/create/engineering-managers/live/
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-translated_at: "2026-11-01T04:33:53+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:46:45+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-03T18:03:48Z"
 ---
 
 Create Engineering Managers は率先垂範します。このページでは、EM が GitLab のバリューをどのように実践しているかを共有します。
@@ -18,11 +18,10 @@ Create Engineering Managers は率先垂範します。このページでは、E
 
 ## 成果 {#results}
 
-- 四半期 OKR の策定と実施
-- Product Managers とのスプリント計画
+- マイルストーン計画を含む、チームのデリバリー管理に責任を持つ
+- エージェントを使って自身でもプロダクトのコードを改善し、チームでのエージェント導入を推進する
 - 従業員の育成管理
 - チーム横断またはステージ横断のイニシアチブの提案
-- Create の Say / Do メトリクスで 70〜80% を目標とする
 - ワーキンググループへの参加
 - ダッシュボードの定期レビュー
 - チームレトロスペクティブの開催
@@ -77,7 +76,7 @@ Create Engineering Managers は率先垂範します。このページでは、E
 - 大規模 MR ダッシュボードを使用してイテレーションの教訓を特定する
 - 大規模バックエンドマージリクエスト（内部のみ）
 - 大規模フロントエンドマージリクエスト（内部のみ）
-- 8 日以上オープンになっているマージリクエストを追跡し、イテレーション改善の機会があるかを調査する
+- レビューのサイクルタイムを 24 時間以内という目標と照らして追跡し、それを超えるマージリクエストを調べて、イテレーションを改善できる点を探る
 
 ## 透明性 {#transparency}
 

@@ -4,9 +4,9 @@ description: Google Groups の利用および設定ガイド
 aliases:
   - /handbook/security/corporate/end-user-services/supported-apps/google-workspace/google-groups/
 upstream_path: /handbook/eta/corporate-it/end-user-services/supported-apps/google-workspace/google-groups/
-upstream_sha: "67bc662bf3f5d3f1c3cbf290ead2d6027341155d"
-lastmod: "2026-09-24T11:22:40+01:00"
-translated_at: "2026-09-24T21:08:13+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-04T20:36:19+01:00"
+translated_at: "2026-12-05T10:00:55+00:00"
 translator: codex
 stale: false
 ---
@@ -157,4 +157,4 @@ table, td {
 
 ## 追加サポート {#additional-support}
 
-Google Groups に関する追加のサポートについては、[メール](malto:it-help@gitlab.com)で直接お問い合わせいただくか、Slack の Compass アプリ（上部の検索バーに "Compass" と入力して見つけます）から IT に連絡してください。
+Google Groups についてほかにサポートが必要な場合は、[メール](mailto:it-help@gitlab.com)で直接お問い合わせいただくか、Slack の Compass アプリから IT に連絡してください（上部の検索バーに「Compass」と入力すると見つかります）。

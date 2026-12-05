@@ -2,14 +2,14 @@
 title: Runner グループ - チームリソース
 description: "このページの目的は、Runner グループの日々の業務に必要なリソースをドキュメント化することです。"
 upstream_path: "/handbook/engineering/devops/runner/team-resources/"
-upstream_sha: "1065c86ab1ba75adefbb07560d726608885e6d4e"
-translated_at: "2026-04-28T14:02:31Z"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:53:15+00:00"
 translator: claude
 stale: false
-lastmod: "2025-12-18T11:38:32-06:00"
+lastmod: "2026-11-26T07:12:57Z"
 ---
 
-## 概要
+## 概要 {#overview}
 
 このページの目的は、Runner グループの日々の業務に必要なリソースをドキュメント化することです。
 
@@ -56,7 +56,6 @@ lastmod: "2025-12-18T11:38:32-06:00"
 
 - リンター
   - [Runner linters Docker イメージ](https://gitlab.com/gitlab-org/ci-cd/runner-tools/runner-linters)
-  - [goargs リンター](https://gitlab.com/gitlab-org/language-tools/go/linters/goargs)
 - テスト
   - [DinD イメージテスト](https://gitlab.com/gitlab-org/ci-cd/tests/dind-image-tests)
   - [SaaS Runner テスト](https://gitlab.com/gitlab-org/ci-cd/tests/saas-runners-tests/)
@@ -118,7 +117,7 @@ CVE Issue への対処手順は次のとおりです:
 - `gitlab-runner` の依存関係に脆弱性が存在する
 - `gitlab-runner` の私たちが書いたコードに脆弱性が存在する
 
-#### サードパーティ OS パッケージ
+#### サードパーティ OS パッケージ {#third-party-os-packages}
 
 この場合、脆弱性は:
 
@@ -157,11 +156,11 @@ deviation request Issue が作成されたら、次を追加してください:
 
 - 脆弱性に対処した依存関係のフォークが存在する場合、Go モジュールの `replace` ディレクティブで使用します。この場合、アップストリームの依存関係で脆弱性が対処された際に元に戻すタスクを必ず作成してください。
 - 可能であれば、その依存関係を使用しないか、別の同様の依存関係に置き換えることを検討します。
-- [deviation request Issue](#サードパーティ-os-パッケージ)を作成します。
+- [deviation request Issue](#third-party-os-packages)を作成します。
 
 #### `gitlab-runner` のソースコード
 
-ここでの唯一の対処方針は、脆弱なコードを修正することです。修正が単純でなく実装に時間がかかる場合（CVE の SLA を満たせない可能性がある場合）、[deviation request Issue](#サードパーティ-os-パッケージ)の作成が必要になる場合があります。
+ここでの唯一の対処方針は、脆弱なコードを修正することです。修正が単純でなく実装に時間がかかる場合（CVE の SLA を満たせない可能性がある場合）、[deviation request Issue](#third-party-os-packages)の作成が必要になる場合があります。
 
 ### セキュリティフォークを使用した作業
 
@@ -178,13 +177,13 @@ Issue が機密扱いになっている場合、Issue を修正する MR はプ�
 チェックアウト済みの正規リポジトリから:
 
 ```shell
-git fetch # 正規リポジトリの最新変更があることを確認します
-git remote add security git@gitlab.com:gitlab-org/security/gitlab-runner.git # セキュリティリポジトリをリモートとして追加します。git URL を使用してください
-git fetch security # セキュリティフォークのリポジトリ参照をフェッチします
-git checkout -b security-main security/main # セキュリティフォークの main ブランチをチェックアウトします
-git rebase --rebase-merges origin/main # 正規の main をセキュリティの main にリベースします
-git log --color --topo-order --oneline # 結果の履歴が正常であることを確認します
-git push --force # 結果のローカル security main ブランチをセキュリティリモートリポジトリにプッシュします
+git fetch # ensure you have the latest changes from the canonical repo.
+git remote add security git@gitlab.com:gitlab-org/security/gitlab-runner.git # add the security repo as a remote, be sure to use the git url.
+git fetch security # fetch the security fork repo references.
+git checkout -b security-main security/main # checkout the security fork's main branch.
+git rebase --rebase-merges origin/main # rebase the canoncial main onto the security main.
+git log --color --topo-order --oneline # ensure the resulting history is sane.
+git push --force # push the resulting local security main branch to the security remote repo.
 ```
 
 注意:
@@ -202,11 +201,11 @@ git push --force # 結果のローカル security main ブランチをセキュ�
 チェックアウト済みの正規リポジトリから:
 
 ```shell
-git fetch # 正規リポジトリの最新変更があることを確認します
-git remote add security git@gitlab.com:gitlab-org/security/gitlab-runner.git # セキュリティリポジトリをリモートとして追加します。git URL を使用してください
-git fetch security # セキュリティフォークのリポジトリ参照をフェッチします
-git checkout -b name-of-working-branch origin/main # セキュリティリポジトリからコミットをチェリーピックするための新しいブランチを作成します
-git cherry-pick sha-of-commit-in-security-repo # セキュリティリポジトリから関連 MR のすべてのコミットをブランチにチェリーピックします
+git fetch # ensure you have the latest changes from the canonical repo.
+git remote add security git@gitlab.com:gitlab-org/security/gitlab-runner.git # add the security repo as a remote, be sure to use the git url.
+git fetch security # fetch the security fork repo references.
+git checkout -b name-of-working-branch origin/main # create a new branch into which you'll cherry-pick commits from the security repo.
+git cherry-pick sha-of-commit-in-security-repo # cherry-pick all commits from the relevant MR from the security repo into your branch in the canonical repo.
 ```
 
 最後のステップを関連 MR のすべてのコミットについて、トポロジカル順に、**マージコミットを除いて**繰り返します。MR のマージコミットをチェリーピックされたコミットに含めないでください。
@@ -265,7 +264,7 @@ git cherry-pick sha-of-commit-in-security-repo # セキュリティリポジト�
 `s390x` アーキテクチャのアーティファクトのテストを容易にするため、
 GitLab チームメンバーが利用できる Z/OS VM があります。
 
-#### ログイン
+#### ログイン {#logging-in}
 
 1. [1Password](/handbook/security/corporate/systems/1password/) の
    `Verify` ボールトで、`zOS login - gitlabkey02.pem` ファイルをダウンロードします。
@@ -280,7 +279,7 @@ GitLab チームメンバーが利用できる Z/OS VM があります。
 
 #### ヘルパーイメージのテスト
 
-CI/CD パイプラインで生成された `prebuilt-s390x.tar.xz` イメージをテストしたい場合、かつ[前の手順](#ログイン)の .pem ファイルをすでに持っている場合、手順は次のとおりです:
+CI/CD パイプラインで生成された `prebuilt-s390x.tar.xz` イメージをテストしたい場合、かつ[前の手順](#logging-in)の .pem ファイルをすでに持っている場合、手順は次のとおりです:
 
 1. `prebuilt-s390x.tar.xz` ファイルを Z/OS VM にコピーします:
 

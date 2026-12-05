@@ -1,11 +1,11 @@
 ---
 title: DevOps エンジニアリング
 upstream_path: /handbook/engineering/devops/
-upstream_sha: be228760349beb5ac063e32579ee6507e09f8b6e
-translated_at: "2026-11-24T21:13:59+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:46:45+00:00"
 translator: codex
 stale: false
-lastmod: "2026-11-24T10:06:49+13:00"
+lastmod: "2026-12-04T10:17:32+13:00"
 ---
 
 ## ビジョン {#vision}
@@ -309,7 +309,7 @@ Remind GitLab team members in Slack to update the status of items they are the D
 | [Create: Source Code 製品領域](/handbook/product/categories/features/#createsource-code-group) | トラフィックシェアの高い割合。Protected Branches、CODEOWNERS、MR Approvals、Git LFS、Workhorse、SSH 経由の git/gitlab-sshd インターフェイスに特別な注意を払う必要があります。不明な場合は EM (@sean_carroll)または PM (@tlinz)にお問い合わせください。 | |
 | Pipeline Execution 製品領域 | トラフィックシェアの高い割合  | [ドキュメント](https://docs.gitlab.com/ee/development/contributing/verify/)                                          |
 | 認証および認可製品領域    | アプリケーションの複数の領域に触れる    | [ドキュメント](/handbook/engineering/development/sec/security-platform/authorization/#code-review)            |
-| Compliance 製品領域 | 法律、セキュリティ、またはコンプライアンスの結果を引き起こす可能性がある | [コードレビュードキュメント](/handbook/engineering/development/sec/security-governance/compliance/#code-review)                     |
+| Compliance 製品領域 | 法律、セキュリティ、またはコンプライアンスの結果を引き起こす可能性がある | [コードレビュードキュメント](/handbook/engineering/development/sec/security-governance/compliance/)                     |
 | Workspace 製品領域    | アプリケーションの複数の領域に触れる    | [ドキュメント](/handbook/engineering/architecture/design-documents/workspaces/)                                   |
 | [特定の収益化製品領域](/handbook/engineering/development/monetization/#revenue-impacting-changes) | 収益に影響を与える可能性がある |                                                                                                                       |
 | ランタイム言語の更新 | 複数のサービスへの影響 | [Ruby アップグレードガイドライン](https://docs.gitlab.com/ee/development/ruby_upgrade.html#ruby-upgrade-guidelines)           |

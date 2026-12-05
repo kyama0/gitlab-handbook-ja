@@ -1,14 +1,16 @@
 ---
 title: Package グループ - GitLab 品質保証エンドツーエンドテスト
 upstream_path: /handbook/engineering/devops/package/quality/
-upstream_sha: 2de6fd8dc3b16760e36ce5d9b9fbfcd697d431d8
-translated_at: "2026-10-20T20:57:57Z"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:51:07+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-20T14:59:33+02:00"
+lastmod: "2026-12-04T19:33:47Z"
 ---
 
 ## テスト戦略
+
+マージリクエストは、[コードレビューガイドライン](https://docs.gitlab.com/development/code_review/)で求められるテストとチェックを含め、すべての要件を満たす必要があります。エンジニアはエージェントとともに開発を進め、実装とあわせてテストの作成と更新もエージェントに任せたうえで、その結果をレビューします。
 
 ### ローカル開発テスト
 

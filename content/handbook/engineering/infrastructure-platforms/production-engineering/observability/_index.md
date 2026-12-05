@@ -2,14 +2,16 @@
 title: "Observability チーム"
 description: "Observability は、メトリクス、ロギング、トレーシングを担う技術要素と、それらを活用するツールおよびプロセス全体を包含します。"
 upstream_path: "/handbook/engineering/infrastructure-platforms/production-engineering/observability/"
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-translated_at: "2026-11-01T07:49:11+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:38:22+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-04T12:53:36-08:00"
 ---
 
 Observability は、メトリクス、ロギング、トレーシングを担う技術要素と、それらを活用するツールおよびプロセス全体を包含します。
+
+このチームは、GitLab が GitLab.com、Dedicated、Cells の運用に使用する社内の可観測性プラットフォームを担当します。プロダクトとしての GitLab Observability は別の取り組みです。
 
 ## ミッション {#mission}
 
@@ -30,9 +32,9 @@ Observability は、メトリクス、ロギング、トレーシングを担う
 
 以下のメンバーが Observability チームに所属しています。
 
-{{< team-by-manager-slug "liam-m" >}}
+{{< team-by-manager-slug "kkori" >}}
 
-チームは世界中の[さまざまなタイムゾーン](https://timezonewizard.com/ca-m2n)に分散しています。
+現在、チームメンバーは[複数のタイムゾーン](https://timezonewizard.com/ca-m2n)で働いています。R&D Act 2 の運営原則に従い、EM と直属のメンバーは互いに時差が 3 時間以内のタイムゾーンで働きます。新規採用枠はこの条件で配置し、既存メンバーについては FY28 Q2 までに無理のない範囲で合わせていきます。
 
 ## 技術的な原則、目標、責務 {#technical-principles-goals-and-responsibilities}
 

@@ -2,11 +2,11 @@
 title: "Verify:Runner Core"
 description: "Runner Core チームページ。"
 upstream_path: /handbook/engineering/devops/runner/runner-core/
-upstream_sha: eb9c7122b4259a2111ed65628e5384768922a597
-translated_at: "2026-05-06T00:00:00Z"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:53:15+00:00"
 translator: claude
 stale: false
-lastmod: "2026-01-07T21:24:13-06:00"
+lastmod: "2026-12-03T16:41:00-05:00"
 ---
 
 ## プロダクト戦略とロードマップ
@@ -14,6 +14,8 @@ lastmod: "2026-01-07T21:24:13-06:00"
 Runner プロダクトカテゴリのプロダクト戦略とロードマップは、以下の方向性ページで説明されています。
 
 - [Runner Core](https://about.gitlab.com/direction/verify/runner_core/)
+
+[Environment Service](/handbook/engineering/architecture/design-documents/environment_service/) は GitLab プラットフォームの基本構成要素です。GitLab Runner がその実行に必要な計算リソースを提供します。
 
 ## チームメンバー
 
@@ -45,9 +47,13 @@ Runner プロダクトカテゴリのプロダクト戦略とロードマップ�
 - [次のマイルストーン](https://gitlab.com/groups/gitlab-org/-/issues?sort=updated_desc&state=opened&milestone_title=Upcoming&label_name%5B%5D=group%3A%3Arunner%20core&first_page_size=50)
 - [次の 1〜3 リリース](https://gitlab.com/groups/gitlab-org/-/issues?sort=updated_desc&state=opened&milestone_title=Next%201-3%20releases&label_name%5B%5D=group%3A%3Arunner%20core&first_page_size=50) - まだスケジュールされていない関心のある Issue 用
 
+### エージェントを活用した開発
+
+私たちはエージェントを使って開発することを基本としています。エージェントを使った作業の進め方とチームで使うリソースについては、[Runner ページの「エージェントを活用した開発」](/handbook/engineering/devops/runner/#agentic-development)を参照してください。
+
 ### 管理している機能
 
-Runner Core は GitLab Runner の開発と前進に加えて、他のフィーチャーカテゴリも管理しています。
+Runner Core は GitLab Runner の開発と前進に加えて、他の機能カテゴリも管理しています。
 
 以下のカテゴリは**メンテナンスモード**です。
 
@@ -66,9 +72,9 @@ Runner Core は GitLab Runner の開発と前進に加えて、他のフィー�
 
 ### サポートリクエストの処理
 
-すぐに解決できない質問については、Slack でのトリアージではなく Request for Help プロセスを通じて受信リクエストをルーティングします。これにより、質問が Slack で失われることなく、subject-matter エキスパートをより簡単に呼び込むことができます。
+すぐに解決できない質問については、Slack でのトリアージではなく Request for Help プロセスを通じて受信リクエストをルーティングします。これにより、質問が Slack で失われることなく、その分野の専門家に協力を求めやすくなります。
 
-Slack ワークフローがこれを促進します。`#g_runner_core` または `#runner_help` でメッセージに :RFH: でリアクションすると、リクエスターが RFH Issue を作成するよう促されます。
+Slack ワークフローがこれを促進します。#g_runner_core または #runner_help でメッセージに :RFH: でリアクションすると、リクエスターが RFH Issue を作成するよう促されます。
 
 ローテーション中のサポート & セキュリティ対応者は、毎日新しい RFH Issue を確認し、重大度に基づいて目標応答時間を満たすことを確認する責任があります。
 
@@ -89,15 +95,15 @@ Slack ワークフローがこれを促進します。`#g_runner_core` または
 - **ラベル:** Issue に ~spike ラベルを割り当てます。
 - **ブロッキング関係:**
   - Issue 調査の場合: 調査が元の Issue をブロックするものとしてマークします。
-  - Epic 調査の場合: 調査 Issue を epic に追加します。
+  - エピックの調査の場合: 調査 Issue をエピックに追加します。
 
 #### 調査のクローズ
 
 - 主要なステークホルダーと調査結果と次のステップについて合意します。同期ミーティングを使用して共同で意思決定することを検討します。
 - フィードバックに応じて、さらなる時間を割り当てるか、手元の情報に基づいて機能するものに落ち着くことを決定できます。
 - **Issue 調査の場合:** 調査 Issue に調査結果をまとめます。成果はブロックされている Issue の実装に情報を与えます。
-  ブロックされた Issue を更新して、明確な方向性と受け入れ基準を含めます。
-- **Epic 調査の場合:** Epic を実行可能な Issue に分解・リファインします。成果には以下が含まれることがあります。
+  ブロックされている Issue を更新し、実装を最初から最後までエージェントに任せられるよう、方向性と受け入れ基準を具体的に記載します。
+- **エピックの調査の場合:** エピックを実行可能な Issue に分解・リファインします。成果には以下が含まれることがあります。
   - **アーキテクチャ計画:** 高レベルの技術的方向性、品質目標（パフォーマンス・セキュリティなど）、およびサポートするアプローチ。
-  - **イテレーション計画:** 明確にスコープされ、リファインされた Issue への作業の分解。
-  - 計画を epic の説明に追加し、調査 Issue をクローズします。
+  - **イテレーション計画:** 作業範囲を明確にし、エージェントに任せられるところまで内容を整理した Issue に作業を分割します。
+  - 計画をエピックの説明に追加し、調査 Issue をクローズします。

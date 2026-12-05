@@ -2,11 +2,11 @@
 title: "メール管理"
 description: "メールデータベース管理は MktgOps の中核的な責務です。GitLab がメールのベストプラクティスに従い、グローバルなスパム法を遵守し、アクティブデータベース全体の健全性を保つことがすべて優先事項です。"
 upstream_path: /handbook/marketing/marketing-operations/email-management/
-upstream_sha: eb9c7122b4259a2111ed65628e5384768922a597
-translated_at: "2026-04-30T00:00:00Z"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T10:04:08+00:00"
 translator: claude
 stale: false
-lastmod: "2026-03-20T16:41:12-07:00"
+lastmod: "2026-12-04T09:49:57Z"
 ---
 
 ## 概要
@@ -17,7 +17,7 @@ lastmod: "2026-03-20T16:41:12-07:00"
 
 送付されたすべてのメールは [FY23 All-Marketing SSOT Calendar](/handbook/marketing/#marketing-calendar-inputs) で更新する必要があります
 
-### メールの種類
+### メールの種類 {#types-of-email}
 
 **緊急 / セキュリティインシデント**
 これらはトランザクションメールであり、ほとんどの場合ユーザーベースに対して非常に選択的に必要な情報を提供します。これは `operational` メールであり、配信停止を上書きし、マーケティングメールのオプトアウトに準拠する必要はありません。
@@ -80,13 +80,13 @@ Marketo の Smart List でこれらのフィルターを適用するには、`Me
 
 Marketo で強制された制限により、1 つのアドレスが受け取れるメールの数が 1 日と 1 週間ごとに制限されています。制限は 1 日 1 通、週 3 通です。誰かがその制限に達すると、しきい値を下回るまでメールグループから抑制されます。**ただし**、メールが `operational` としてマークされている場合は除きます。運用メールは 1 日/週のコミュニケーション制限にカウントされません。
 
-メール制限はキャンペーンテンプレートでは設定されていませんが、20,000 人以上に送付するように設定されている場合、`Not Sent Email in last 2 Days` のフィルターを含める必要があります。
+メール制限はキャンペーンテンプレートでは設定されていませんが、送信対象が 20,000 人を超える場合、`Not Sent Email in last 2 Days` のフィルターを含める必要があります。
 
 [All-Marketing SSOT Calendar](https://internal.gitlab.com/handbook/marketing/#fy25-ssot-marketing-calendar) を参照し、同時期に行われている他の送信を確認してください。
 
-## non-Demand Generation メールのリクエスト {#request-non-demand-generation-emails}
+## デマンドジェネレーションを目的としないメールの配信依頼 {#request-non-demand-generation-emails}
 
-Non-DG メールは、製品アップデート、セキュリティアラート、調査メールなどに必要となる場合があります。緊急の場合は、[こちら](/handbook/marketing/emergency-response/#marketing-emergency-response) の手順に従ってください。それ以外の場合は、[こちらのページで詳細をご確認ください](/handbook/marketing/marketing-operations/email-management/operational-email-sends/)
+製品の更新通知やセキュリティアラート、アンケートなどでは、デマンドジェネレーションを目的としないメールが必要になることがあります。緊急の場合は、[顧客やユーザーへの連絡と緊急メールの配信手順](/handbook/marketing/emergency-response/#customer-or-user-communications-and-emergency-email-sends)に従ってください。それ以外の場合は、[運用メールの配信](/handbook/marketing/marketing-operations/email-management/operational-email-sends/)を参照してください。
 
 ### Operational / 配信停止のバイパス {#operational--bypass-unsubscribe}
 
@@ -103,7 +103,7 @@ GitLab からのメールマーケティングから外したいとチームメ�
 1. その人物の SFDC レコードで `email opt out` ボックスをチェックすると、Marketo と Outreach の配信停止チェックボックスが更新されます。
 1. その人物が SFDC にいないか、配信停止ページに行くことを拒否した場合、Marketing Operations チームが Marketo で手動で配信停止できます。confidential issue を作成し、#mktgops でチームに通知してください。
 
-### パートナーとメールコミュニケーション
+### パートナーとメールコミュニケーション {#partners-and-email-communication}
 
 パートナーがリードまたはコンタクトと連絡を取っている間、GitLab はパートナーがフォローアップできるよう、見込み客へのメール送信を停止すべきです。パートナーが拒否した場合、または GitLab がリードを取り戻した場合、GitLab から再度メールを送信できます (同意がある場合)。2021-12-28 時点では、リードが GitLab に戻されてメール送付可能になるプロセスはまだ設定されていません。
 

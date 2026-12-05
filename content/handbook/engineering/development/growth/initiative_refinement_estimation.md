@@ -2,11 +2,11 @@
 title: Growth マイルストーン計画・リファインメント・見積もり
 description: "Growth チームの継続的リファインメントプロセスと見積もりガイドライン"
 upstream_path: "/handbook/engineering/development/growth/initiative_refinement_estimation/"
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-translated_at: "2026-11-01T07:53:59+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:56:04+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-03T17:07:17-05:00"
 ---
 
 ## マイルストーン計画フェーズ {#milestone-planning-phase}
@@ -63,7 +63,7 @@ Growth はマイルストーン計画を軸にした継続的フローモデル�
 - Product Designer は必要なデザインを作成するためにエピック配下に Issue を作成します
 - デザイナーはデザインをイテレーションして早期フィードバックを収集します：
   - デザイナーは、フィードバックの依頼がチーム全体に均等に分散するよう、2 〜 3 人のエンジニアをランダムにタグ付けします。
-  - 理想的には、エンジニアは 24 〜 48 時間以内にフィードバックを提供します。
+  - エンジニアは、営業日であれば 24 時間以内にフィードバックを返すのが理想です。
 - デザイナーはディスカッションに基づいてデザインを改善します
 - スコープが明確になりディスカッションが解決されたら、デザイナー/PM は Issue を `Planning Breakdown` ステータスに変更します
 - デザイン Issue がない場合、Product Manager は[実験実装](https://gitlab.com/gitlab-org/gitlab/-/Issues/new?description_template=Experiment%20Implementation)または[実装](https://gitlab.com/gitlab-org/gitlab/-/Issues/new?description_template=Implementation)テンプレートを使用してシンプルな実装 Issue を作成し、`Planning Breakdown` ステータスに進みます
@@ -84,6 +84,8 @@ Growth はマイルストーン計画を軸にした継続的フローモデル�
 
 ### 開発フェーズ {#development-phase .h5}
 
+私たちはエージェントの活用を基本として開発を進めます。エージェントとの作業の進め方や各担当者の役割の変化については、[Growth Engineering](/handbook/engineering/development/growth/) を参照してください。
+
 - 重みが設定され、リファインメントが完了し（かつ Issue を分割する必要がない場合）、エンジニアが Issue を `Ready for Development` ステータスに移動します。
   - 💡 ヒント: Issue に問題があり、先に進めるべきでない場合は、`refinement thread` に ❌ のリアクションを追加して、問題が解決するまで `Ready for Development` に進めてはならないことを視覚的に示してください。追加した人は、問題が解消されたらリアクションを削除する責任もあります。
 - 準備済み業務の優先順位付けはマイルストーンの割り当てを通じて行われます。PM は Issue のマイルストーンを設定して、スケジュール済みであることを示します。個別のスケジューリングステータスはなく、マイルストーンがスケジューリングのシグナルとして機能します。
@@ -95,6 +97,7 @@ Growth はマイルストーン計画を軸にした継続的フローモデル�
 ### 検証 {#verification .h5}
 
 - Engineering DRI が適切な検証レベルを決定します。シンプルな完了の場合は PM にメンションしてクローズするか、複雑な変更については正式な PM 検証をリクエストします。
+- AI エージェントはコード検証の中心的な役割を担います。最初のコードレビュー、テストの生成と実行を行い、デプロイ後の変更の検証も支援します。設計、品質、セキュリティ、信頼性には引き続きエンジニアが責任を持ちます。
 
 ## 見積もりガイドライン {#estimation-guidelines}
 

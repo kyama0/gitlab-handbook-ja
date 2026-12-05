@@ -2,9 +2,9 @@
 title: "Create:Change Record チーム"
 description: "コードのコミットとマージ後の変更追跡の流れに注力し、変更の記録と、その利用者への見せ方を担当する Source Code チームです。"
 upstream_path: /handbook/engineering/devops/create/source-code/change-record/
-upstream_sha: ddc319726d9e3f1cfd7f88faf4798bf31af6bf10
-lastmod: "2026-10-09T16:27:20-04:00"
-translated_at: "2026-10-20T13:31:55+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+lastmod: "2026-12-04T17:10:05Z"
+translated_at: "2026-12-05T09:48:27+00:00"
 translator: codex
 stale: false
 ---
@@ -13,7 +13,11 @@ stale: false
 
 Change Record は、コードのコミットとマージ後の変更追跡の流れに注力します。チームは、変更の記録と、その利用者への見せ方を担当します。
 
-このページは書きかけです。担当範囲、責任、および働き方については、チームが定義するにつれて追加します。
+## 責任範囲 {#charter}
+
+Change Record は、コードのコミットとマージ後に変更を記録し、利用者にその記録を提示する機能を担当します。担当範囲は、リポジトリの閲覧（ファイルツリー、blob 表示、raw 表示、ファイル検索、blame）、コミット画面、比較画面、履歴、タグ、フォーク、プロジェクトおよびファイルのテンプレートです。
+
+現在、Change Record は Agentic Preview と `source_code_management` 機能カテゴリを共有しており、両チームに同じエラーバジェットと SLO が適用され、オンコールも共同で担当しています。両チームはそれらのサービスについて、最初のコミットから本番環境での稼働まで責任を負います。今後、このカテゴリとエラーバジェットは両チームに分割される予定です。分割時にこのページを更新します。
 
 ## チームメンバー {#team-members}
 

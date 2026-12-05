@@ -2,11 +2,11 @@
 title: "Create:Source Code BE チーム"
 description: Create:Source Code BE チームは、Create ステージの Source Code グループに属するプロダクトカテゴリのすべてのバックエンド側面を担当します。
 upstream_path: /handbook/engineering/devops/create/source-code/backend/
-upstream_sha: 83366dfb077be6f6e05ce2b9af0b0e40f01b3458
-translated_at: "2026-10-19T21:04:57+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:48:27+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-19T14:59:17+02:00"
+lastmod: "2026-12-04T16:33:26Z"
 ---
 
 Create:Source Code BE チームは GitLab の Source Code Management（SCM）ツールに焦点を当て、[DevOps ライフサイクル](/handbook/product/categories/#devops-stages)の [Create ステージ](/handbook/product/categories/#create-stage)における [Source Code グループ](/handbook/product/categories/#source-code-group)のプロダクトカテゴリのすべてのバックエンド側面を担当します。プロダクトの方向性については、[カテゴリ方向 - Source Code Management](https://about.gitlab.com/direction/create/source_code_management/)ページをご覧ください。
@@ -300,9 +300,7 @@ Application Security は、キックオフメールがチームに送信され�
 
 #### レビューの依頼
 
-最初のレビューには、Source Code チームからレビュアーを選ぶことが推奨されます。
-
-メンテナーレビューについては、レビュアールーレットの推奨に従うことができます。時間的制約がある場合や複雑なレビューについては、Source Code チームからレビュアーを選ぶことが望ましいです。
+[コードレビューガイドライン](https://docs.gitlab.com/development/code_review/)でマージリクエストの作成者以外によるレビューが必要とされている場合は、可能な限り Source Code チームからレビュアーを選んでください。特に、時間的な制約がある変更や複雑な変更では重要です。
 
 ### トリアージプロセス
 
@@ -326,6 +324,8 @@ Application Security は、キックオフメールがチームに送信され�
 ### エンジニアリングサイクル
 
 エンジニアリングサイクルは、[毎月の GitLab リリース日](/handbook/engineering/releases/monthly-releases#timelines)を中心に展開します。これが月内で唯一の固定日であり、以下の表は、特定の月で他の日付をどのように決定できるかを示しています。
+
+EM はチームのデリバリー管理に責任を持ちます。マイルストーン計画を実行に移し、[ビルドボード](#build-board)で進捗を追跡し、依存関係を管理し、リスクをエスカレーションします。エンジニアはエージェントを使ってコードを作成、テスト、改善し、可能な場合は時間のかかるタスクを丸ごと任せて、成果を届けます。
 
 #### イテレーションドキュメント
 
@@ -360,7 +360,7 @@ Create Source Code UX の計画は、以下のソースから入力を受け取�
 
 EM はチームのキャパシティを計算するために [Google Sheet](https://docs.google.com/spreadsheets/d/1A7Xgz4IrksKYbTbSVgvRPEV8CQgUe9hQC2A9tS-SEa8/edit#gid=1568889265)を維持しており、同じスプレッドシートは重みと優先度に基づいて Issue をリリースに割り当てるプロセスの実行にも使用されます。
 
-##### ビルドボード
+##### ビルドボード {#build-board}
 
 EM は以下に基づいて[計画ボード](#planning-board)から Issue を選択します。
 
@@ -380,7 +380,7 @@ EM は以下に基づいて[計画ボード](#planning-board)から Issue を選
 #### 重要な日付
 
 | 日付 | イベント |
-| ------ | ------ | ------ |
+| ------ | ------ |
 | マイルストーンが終了する週の月曜日 |**PM** が計画ボードを作成し、計画 Issue でレビューと重み付けのために EM にメンションします。<br><br> **EM** がキャパシティを計算し、計画 Issue に追加します。<br><br>**PM** がレビューのために RPI を提出します。|
 | マイルストーンが終了する週の月曜から金曜 |**EM** と **IC** が計画ボードの Issue に重みを追加します|
 | マイルストーンが終了する金曜 | **EM** が Issue に ~Deliverable ラベルを追加し、ビルドボードに*ドラフトとして*表示されるようにします<br><br>リリースポスト： **EM**、**PM**、**PD** がユーザビリティ、パフォーマンス改善、バグ修正の MR に貢献します|
@@ -443,9 +443,7 @@ Source Code の安定したカウンターパート（BE、FE、PM、UX）が集
 
 稼働可能性は *(稼働可能な勤務日数 / リリース内の勤務日数) * 100* で計算されるパーセンテージです。
 
-すべての個人コントリビューターは「重みバジェット」10 から始まります。つまり、（過去のデータに基づいて）合計 10 重みポイント分の Issue を最大限完了できる能力があることを意味します（例： 5 と 5 で重み付けされた 2 Issue、または各 1 で重み付けされた 10 Issue など）。その後、稼働可能性のパーセンテージに基づいて、重みバジェットが個別に削減されます。例えば、80% 稼働可能な場合、重みバジェットは 8 になります。
-
-Product は、チームの合計重みバジェットに基づいて Issue に優先順位を付けます。私たちの[計画ローテーション](#capacity-planning)は、Product が優先順位付けする予定の Issue に重みを割り当てるのを助け、キックオフ前に優先順位付けされた作業量と処理可能な作業量を測るのに役立ちます。
+Product は、チームが継続して発揮してきた処理能力に基づいて Issue の優先順位を決めます。[計画の当番](#capacity-planning)が、Product が優先したい Issue の重み付けを手伝います。これにより、優先する作業量をチームが対応できる量とキックオフ前に照らし合わせられます。
 
 ##### Source Code Issue パイプライン
 
@@ -487,7 +485,7 @@ Issue のアサインは、毎月のバックログリファインメントミ�
 
 ##### 過度に複雑または時間的制約のある Issue のダブルアサイン
 
-[以前のレトロスペクティブ](https://gitlab.com/gl-retrospectives/create-stage/source-code/-/issues/74#note_1914857307)で議論したとおり、Issue を分解することに加え、過度に複雑または時間的制約のある Issue には、1 人ではなく 2 人のエンジニアを各タスクにアサインすべきです。この共同所有は、複数 MR のタスクで作業を並列化し、即時のコードレビューを高速化し、最終的により速い結果の配信につながります。
+[以前のレトロスペクティブ](https://gitlab.com/gl-retrospectives/create-stage/source-code/-/issues/74#note_1914857307)で議論したとおり、Issue を分解することに加え、過度に複雑または時間的制約のある Issue には、1 人ではなく 2 人のエンジニアを各タスクにアサインすべきです。2 人で責任を持つことで、複数の MR にまたがるタスクを並行して進め、より早く成果を届けられます。
 
 #### バックエンドとフロントエンドの Issue
 

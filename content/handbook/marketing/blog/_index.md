@@ -2,11 +2,11 @@
 title: "ブログハンドブック"
 description: "GitLab Blog への投稿提案と公開について知っておくべきすべての情報。"
 upstream_path: "/handbook/marketing/blog/"
-upstream_sha: b559d288e5c91c61e45871e6c59356f8cd555a59
-translated_at: "2026-09-04T07:56:05+09:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T10:04:08+00:00"
 translator: codex
 stale: false
-lastmod: "2026-08-27T23:30:57+02:00"
+lastmod: "2026-12-04T15:59:39+01:00"
 ---
 
 GitLab Blog ハンドブックへようこそ! [GitLab Blog](https://about.gitlab.com/blog/) は Content Marketing チームによって管理されています。ブログのマネージングエディターは Sandra Gittlen（@sgittlen）です。
@@ -87,7 +87,7 @@ GitLab Blog についてご質問がある場合は、[sgittlen@gitlab.com](mail
 
 **ブログは、Blog チームのレビュー/承認なしには公開できません。**
 
-## MR のフロントマターガイド
+## MR のフロントマターガイド {#guide-to-the-frontmatter-in-the-mr}
 
 MR には以下のフロントマターが含まれます。各セクションの後のコメントを参照してください
 
@@ -330,6 +330,42 @@ CMS（Decap）で `Author` エントリーを **作成する際** の一連の�
 - `Social media handles` フィールド
 
     ソーシャルメディアのハンドル用の任意フィールド。
+
+### 著者ページに役割や肩書きを追加する
+
+GitLab ブログには、過去の寄稿者も現在の寄稿者も、それぞれ自分の著者ページがあり、執筆した記事からリンクされています。例として [John Coghlan の著者ページ](https://about.gitlab.com/blog/authors/john-coghlan/)を参照してください。自分の役割や肩書きを著者ページに表示したい場合は、`about-gitlab-com` プロジェクトにマージリクエストを作成して追加できます。
+
+最も手早い方法は、AI アシスタントに変更を依頼することです。
+
+1. 以下のプロンプトを Glean または GitLab にアクセスできる別の AI アシスタントにコピーします。このプロンプトは [Glean ライブラリ](https://app.glean.com/library/b21bbfd5007b481393cc88c1c87d937e)にも保存されています。
+1. プレースホルダーを自分のフルネームと、表示したい役割または肩書きの正確な表記に置き換えます。著者ページの URL が分かれば、それも追加します。
+1. アシスタントが `content/en-us/blog/authors/` から自分の著者ファイルを見つけ、役割を追加して MR を作成します。
+1. Blog Managing Editor（@sgittlen）が MR のレビュアーに割り当てられます。承認後、同編集者がマージすると変更が公開されます。
+
+著者ファイルを確実に特定できない場合や、役割の記載がない、あるいは不明確な場合、アシスタントは作業を止め、編集前に依頼者に確認します。質問は @sgittlen に連絡してください。
+
+<details>
+<summary>ブログの著者ページに役割を追加するためのプロンプト</summary>
+
+```text
+Update a GitLab blog author page and open a merge request for review.
+
+Author: [author’s full name]
+Role to display: [exact approved role/title]
+(Optional: author page URL, if known: [URL])
+
+Work in `gitlab-com/marketing/digital-experience/about-gitlab-com`.
+
+Find the author’s YAML file under `content/en-us/blog/authors/`, confirm it is the correct profile, and inspect its structure/schema. Add or update the role as `content.role`, preserving all existing content and formatting. Do not edit a team-member profile or unrelated files.
+
+Starting from the latest `main`, create a focused branch, make only this change, validate the YAML and diff, and run a relevant project check if available. Commit and push the branch, then open an MR targeting `main` with a clear title, the author page route, and validation results in the description.
+
+Mention `@sgittlen` in the MR description and set Sandra Gittlen as the actual Reviewer. Verify the selected account is Sandra’s (`sgittlen@gitlab.com`; the username may display as `Sgittlen`). A mention alone is not reviewer assignment. Leave the MR open; do not merge it.
+
+If you cannot confidently identify the correct author file or the requested role is missing/ambiguous, stop and ask me before editing. Check for an existing MR for the same change to avoid creating a duplicate. When finished, report the changed file, commit, checks run, MR link, and confirm whether Sandra is assigned as reviewer.
+```
+
+</details>
 
 ## CMS でのブログ投稿のローカライズ
 

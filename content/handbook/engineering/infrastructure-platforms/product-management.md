@@ -1,16 +1,23 @@
 ---
 title: "インフラストラクチャプロダクトマネジメント"
 upstream_path: "/handbook/engineering/infrastructure-platforms/product-management/"
-upstream_sha: "0e6f01390a34aeb6706ace17d8d3c50e74e82d0d"
-translated_at: "2026-04-29T01:48:37Z"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:34:58+00:00"
 translator: claude
 stale: false
-lastmod: "2026-03-04T12:15:15-08:00"
+lastmod: "2026-12-04T12:53:36-08:00"
 ---
 
 ## 責任範囲
 
 インフラストラクチャプロダクトマネージャー（Infra PM）の責任は[ジョブファミリーページ](/job-description-library/product/product-manager/)に記載されています。
+
+Infra PM には、リクエストのトリアージと優先順位付けに加えて、次のことが期待されます。
+
+- Engineering およびリサーチ担当者と協力し、Software Factory を使ってプロトタイプと製品要求仕様書（PRD）を作成します。本番向けの実質的な MR を月に 5 件以上作成することを目指し、段階的に件数を増やします。
+- Engineering、Design、Research のいずれかのパートナーとともに、社内チームや GitLab.com、Dedicated、Self-Managed のお客様を対象とする顧客ミーティングを月に 10 回以上実施します。課題と成果を検証し、導入と顧客からの学びに責任を持ちます。
+- Infrastructure の施策について、投資に見合う根拠を示し、そこから導かれる導入と粗利益率の目標に責任を持ちます。各施策のエンジニアリング DRI は、売上原価（COGS）を正確に把握し、それに影響するアーキテクチャと運用上の選択に責任を持ちます。
+- 計画どおりに提供できたかではなく、導入状況と顧客が得た成果によって成功を判断します。デリバリーのプログラム管理は Engineering Manager が担当します。
 
 ## エンゲージメントモデル
 
@@ -62,7 +69,7 @@ Infra PM は、インフラストラクチャを代表して内部チームや G
 
 ## 優先順位付けフレームワーク
 
-イニシアチブの優先順位付けには、Infra PM は[プロダクトハンドブックに記載されているフレームワーク](/handbook/product/product-processes/#prioritization)を使用します。
+施策の優先順位は、[R&D Act 2 の運営原則](https://internal.gitlab.com/handbook/company/rnd-act-2-operating-principles/)（社内限定）で定められた順序に従います。最優先は事業継続（品質、セキュリティ、信頼性、スケーリング、既存プロダクトの健全性）で、次が Software Factory の導入、その次が Revenue と Strategic のロードマップです。一時停止中の施策に関するリクエストは、その施策が再開するまで優先順位付けの対象外です。
 
 ## Issue ボード
 

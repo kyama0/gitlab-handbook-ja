@@ -1,12 +1,17 @@
 ---
 title: "目標と主要な結果（OKR）"
+description: "Create の Engineering Manager が以前どのように OKR を運用していたかを記録した参考資料です。"
 upstream_path: /handbook/engineering/devops/create/engineering-managers/okrs/
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-translated_at: "2026-11-01T04:36:39+00:00"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:46:45+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-28T11:20:12-04:00"
+lastmod: "2026-12-04T10:02:17Z"
 ---
+
+{{% alert title="注記" color="primary" %}}
+このページは過去の運用を記録したもので、現在は更新していません。Create の Engineering Manager がどのように OKR を運用していたかを示す参考資料として残しています。
+{{% /alert %}}
 
 ## OKR のカスケード {#cascading-okrs}
 
@@ -17,23 +22,9 @@ GitLab の OKR により、私たちの仕事を GitLab 全体の目標に合わ
 1. [Dev OKR](https://gitlab.com/gitlab-com/www-gitlab-com/-/issues?scope=all&utf8=✓&state=all&label_name[]=OKR&label_name[]=Dev%20Sub-department&author_username=timzallmann)
 1. [Create ステージ OKR](https://gitlab.com/gitlab-com/www-gitlab-com/-/issues?scope=all&utf8=✓&state=all&label_name[]=OKR&label_name[]=devops%3A%3Acreate&author_username=dsatcher)
 
-チーム OKR
-
-* [Code Review](https://gitlab.com/gitlab-com/gitlab-OKRs/-/issues/?sort=updated_desc&state=all&label_name%5B%5D=OKR&label_name%5B%5D=group%3A%3Acode%20review&first_page_size=100)
-* [IDE](https://gitlab.com/gitlab-com/gitlab-OKRs/-/issues/?sort=updated_desc&state=all&label_name%5B%5D=OKR&label_name%5B%5D=group%3A%3Aide&first_page_size=100)
-* [Source Code](https://gitlab.com/gitlab-com/gitlab-OKRs/-/issues/?sort=updated_desc&state=all&label_name%5B%5D=OKR&label_name%5B%5D=group%3A%3Asource%20code&first_page_size=100)
-
 ## OKR の作成者 {#okr-authors}
 
 Senior Engineering Managers、Engineering Managers、Staff Engineers は全員 OKR の作成に責任があります。
-
-## OKR フォーマット {#okr-format}
-
-すべての OKR は以下のフォーマットに従います。
-
-1. IACV
-1. プロダクト
-1. 優れたチーム
 
 ## OKR タイムライン {#okr-timeline}
 
@@ -107,16 +98,6 @@ OKR はこのプロセスに従ってスコアリングされます
 ## OKR のレポーティング {#reporting-on-okrs}
 
 OKR はエピックと Issue を使用してレポートされます。Create ステージの OKR はこの OKR Issue ボードから確認できます。
-
-**適切なラベルの管理**
-
-すべての KR に以下のラベルを付けてください。
-
-* ~OKR
-* ~"Development Department"
-* ~"Dev Sub-department"
-* ~"devops::create"
-* ~"group::source code"、~"group::code review"、~"group::editor"、~"group::gitaly"、~"group::ecosystem" のいずれか 1 つ
 
 ## OKR レトロスペクティブ {#okr-retrospectives}
 

@@ -1,14 +1,16 @@
 ---
 title: "技術ブループリント"
 upstream_path: "/handbook/engineering/infrastructure-platforms/production-engineering/observability/technical_blueprint/"
-upstream_sha: "0e6f01390a34aeb6706ace17d8d3c50e74e82d0d"
-translated_at: "2026-04-29T02:14:34Z"
+upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
+translated_at: "2026-12-05T09:38:22+00:00"
 translator: claude
 stale: false
-lastmod: "2025-10-14T17:59:32+00:00"
+lastmod: "2026-12-04T12:53:36-08:00"
 ---
 
-このドキュメントの目的は、Observability チームの目標とガイドラインを詳細に説明することです。焦点は私たちの原則と今後5年間の目標です。
+この文書では、Observability チームの目標とガイドラインを説明します。私たちの原則と今後 5 年間の目標を中心に取り上げます。
+
+この設計方針が対象とするのは、GitLab が自社の SaaS プラットフォーム（GitLab.com、Dedicated、Cells）の運用に使用する社内の可観測性プラットフォームです。プロダクトとしての GitLab Observability は別の取り組みです。
 
 ## チームの原則
 
@@ -66,8 +68,7 @@ GitLab の SaaS インフラストラクチャは複雑です。
 
 - 内部カスタマーが誰かを特定し、フィードバックを求めることでニーズを満たせているかを確認する
 - 他の可観測性ツールとその使用者・所有者を特定する（Sentry、Tableau など）
-- GitLab.com のために Monitor:Observability トレーシングツールをドッグフードする
-- Dedicated と協力して Observability Units の作成と統合を支援する
+- Dedicated と協力し、Dedicated テナント向けに標準の可観測性スタックを提供する
 - Cells および他の GitLab イニシアチブの可観測性コンポーネントをサポートする
 - 他のチーム（SIRT、ビジネスアナリティクス、finops など）と協力してロギングとメトリクスの重複を排除し、何がどこに行くかのスコープを定義する
 - ステージグループがツールの問題ではなくコードの問題に集中しやすくするためにエラーバジェットのカスタマーエクスペリエンスを改善する
@@ -98,7 +99,7 @@ GitLab の SaaS インフラストラクチャは複雑です。
 - 可観測性デプロイのデプロイツール（helm ファイル、デプロイツールなど）を改善する
 - runbooks リポジトリをより小さな自己完結型のリポジトリに分割する
 - コスト効果が高く管理しやすいロギングソリューションを作成する
-- キャパシティプランニングをできるだけ左方向に推進する（使用方法のドキュメント、ライブ Grafana ビューなど）
+- 各チームができるだけ早い段階から自らキャパシティプランニングを行えるようにする（利用手順のドキュメント、リアルタイムの Grafana ビューなど）
 - 誰も使用しないデータを削除するためにメトリクス、ログ、ダッシュボードを監査するシステムを作成する
 
 ### テーマ4: 過去のよくある質問と将来の未知の質問に答える能力を改善する
