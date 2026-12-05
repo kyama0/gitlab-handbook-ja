@@ -2,9 +2,9 @@
 title: "Solution Validation と方法"
 description: "Solution Validation リサーチは、プロダクト / 機能 / デザインが当初解決しようとした問題を実際に解決したかどうかを批判的に評価します"
 upstream_path: /handbook/upstream-studios/experience-research/solution-validation-and-methods/
-upstream_sha: "7a2e264cb798305fd5c92b586ef9fe633a730244"
-lastmod: "2026-09-24T21:34:11+02:00"
-translated_at: "2026-09-26T23:49:49.632104+00:00"
+upstream_sha: "218be56e3af6271bf83b5e3eaf3d42f1f057a320"
+lastmod: "2026-12-03T12:50:38-06:00"
+translated_at: "2026-12-05T10:36:02+09:00"
 translator: codex
 stale: false
 ---
@@ -19,7 +19,7 @@ GitLab では、回答が必要な質問とデザインプロセスのどの段�
 
 Solution Validation は、潜在的なソリューション、またはユーザーに利用可能になったソリューションについてフィードバックを得たい場合に、[プロダクトライフサイクルの後半](/handbook/upstream-studios/experience-research/when-to-conduct-ux-research/#design-things-rightsolution-validation)で行います。
 
-Solution Validation リサーチは、Problem Validation リサーチで発見された問題を解決するために作成した、機能するデザインまたはプロトタイプがある後に実施します。デザインまたはプロトタイプは高忠実度である必要はなく、デザインされたタスクを支援できれば十分です。
+Solution Validation リサーチは、Problem Validation リサーチで見つかった問題を解決するためのデザインやプロトタイプが動くようになった段階で実施します。デザインやプロトタイプは、想定したタスクを実行できれば十分で、細部まで作り込む必要はありません。検証には、コードで実装した動くプロトタイプを使います。参加者は、あらかじめ決められた操作手順をたどるだけでなく、実際の動作を試せます。Solution Validation の調査と並行して、Product Designer は毎週、ゴールデンジャーニーと非典型的なユーザージャーニーをテストします（[Product Design のワークフロー](/handbook/upstream-studios/product-design/workflow/)の「実装と出荷」を参照）。
 
 提案したソリューションへの確信が高くない場合は、Solution Validation リサーチを実施できますし、実施すべきです。これは、プロジェクトの他の段階で見落とした可能性がある問題の特定に役立ちます。ソリューションへの確信を高める優れた方法は、デザインの意思決定を過去のユーザーリサーチに基づかせることです。
 

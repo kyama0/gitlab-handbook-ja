@@ -3,11 +3,11 @@ title: Upstream Studios
 description: >-
   Upstream Studios は GitLab のフルスタックエクスペリエンス組織です。私たちが構想し、デザインし、ドキュメント化し、出荷します—プロダクト、エンジニアリング、マーケティングを横断して連携し、品質を継続的にデプロイメントとして届けます。
 upstream_path: /handbook/upstream-studios/
-upstream_sha: 4aea490fd6276e4dc6a9fba4f36820790b265fe9
-translated_at: "2026-09-03T21:26:54+09:00"
+upstream_sha: 218be56e3af6271bf83b5e3eaf3d42f1f057a320
+translated_at: "2026-12-05T10:32:35+09:00"
 translator: codex
 stale: false
-lastmod: "2026-08-27T23:30:57+02:00"
+lastmod: "2026-12-03T12:47:46-06:00"
 ---
 
 私たちはリサーチ、デザイン、フロントエンドエンジニアリング、ドキュメント、ブランドを統合された配信パイプラインに組み込み、最初の印象から最終的なデプロイメントまで、お客様が GitLab を体験する方法を形作ります。
@@ -42,7 +42,7 @@ JTBD から AI リサーチのガードレールまで、バリディティ（�
 
 ### Product Design
 
-プロダクト開発プロセスにおける戦略的パートナーとして、Product Designer はコンセプトから提供までユーザー体験を形作ります。私たちは [Product Studios](/handbook/upstream-studios/product-studios/) に編成され、Product Management および Engineering とトリオでアップストリームから協働します。
+プロダクト開発プロセスにおける戦略的パートナーとして、Product Designer は構想から本番コードの実装までユーザー体験を形作ります。私たちは [Product Studios](/handbook/upstream-studios/product-studios/)に編成され、Product Management および Engineering とトリオでアップストリームから協働します。
 
 [Product Design についてさらに詳しく →](/handbook/upstream-studios/product-design/)
 
@@ -77,6 +77,8 @@ JTBD から AI リサーチのガードレールまで、バリディティ（�
 - Brand Experience が意味を生み出す
 
 これらのディシプリンはサイロの中で働きません—それぞれの移行が壁ではなくマージとなる、統合されたパイプラインを流れていきます。
+
+Product Designer にとって、出荷とは、モックアップを Engineering に引き渡して終わるのではなく、合意したプロトタイプをもとに Engineering と一緒に本番コードを書くことです。その後も、Product Management や Engineering と同じ仕様書を継続的に使って協働します（[Product Design のワークフロー](/handbook/upstream-studios/product-design/workflow/)の「実装と出荷」を参照）。
 
 ### 私たちはパートナーシップで届けます
 

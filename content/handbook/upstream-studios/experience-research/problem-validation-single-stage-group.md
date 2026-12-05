@@ -2,9 +2,9 @@
 title: "単一ステージグループのイニシアチブを対象とした問題検証リサーチ"
 description: "単一ステージグループのイニシアチブを対象とした問題検証リサーチは、通常「Release Manager は自分の業務をどのように行っているか？」のような、ある 1 つのステージグループに関連する特定の行動に焦点を当てます。"
 upstream_path: /handbook/upstream-studios/experience-research/problem-validation-single-stage-group/
-upstream_sha: a15c0bfc1dd89fbbe4aff8969605eb60ab63f1ca
-lastmod: "2026-07-16T17:32:42-03:00"
-translated_at: "2026-07-17T09:05:00+09:00"
+upstream_sha: 218be56e3af6271bf83b5e3eaf3d42f1f057a320
+lastmod: "2026-12-03T12:50:38-06:00"
+translated_at: "2026-12-05T10:36:02+09:00"
 translator: codex
 stale: false
 ---
@@ -12,6 +12,8 @@ stale: false
 単一ステージグループのリサーチイニシアチブは、「Release Manager は自分の業務をどのように行っているか？」のような、1 つのステージグループのみに関連する特定の行動を扱います。
 
 開始するには、Product ハンドブックに記載されている [初期ステップ](/handbook/product-development/how-we-work/product-development-flow/#validation-phase-2-problem-validation) に従ってください。
+
+まず、すでに行っている顧客との対話を活用します。Product Manager は毎月少なくとも 10 回、顧客とミーティングを行います。主要なプロジェクトのチームはデザインパートナーと協働します。こうした顧客が調査の対象者に当てはまる場合は、UX Researcher のレビューを受けたディスカッションガイドを使い、普段の対話を通じて問題を検証してください。既存の顧客ネットワーク以外から参加者を募る場合や、より多くの参加者、または対象者全体をよりよく代表するサンプルが必要な場合は、以下の募集手順に従ってください。
 
 ### ユーザーインタビューの場合 {#for-user-interviews}
 

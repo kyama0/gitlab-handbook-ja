@@ -2,14 +2,16 @@
 title: "Actionable Insights のためのコミュニティコントリビューション"
 description: "より広い GitLab コミュニティを巻き込み、Actionable Insights の問題解決を進める"
 upstream_path: /handbook/upstream-studios/experience-research/community-contributions-for-actionable-insights/
-upstream_sha: a15c0bfc1dd89fbbe4aff8969605eb60ab63f1ca
-lastmod: "2026-07-16T17:32:42-03:00"
-translated_at: "2026-07-17T07:07:05+09:00"
+upstream_sha: 218be56e3af6271bf83b5e3eaf3d42f1f057a320
+lastmod: "2026-12-03T12:50:38-06:00"
+translated_at: "2026-12-05T10:37:25+09:00"
 translator: codex
 stale: false
 ---
 
 UX Research の価値が最も高まるのは、インサイトに基づいて行動し、実装につながるときです。UX Research の成果物の一部として、UX Research で明らかになった問題をプロダクトチームが取り上げて修正できるようにする[Actionable Insight Issue](/handbook/upstream-studios/experience-research/research-insights/#actionable-insights)を作成します。GitLab の素晴らしい点は、社内のプロダクトチームだけでなく、[誰もがコントリビュートできる](/handbook/company/mission/)ことです。より広い GitLab コミュニティを巻き込み、支援を依頼することで、Actionable Insights への対応がより迅速に進み、GitLab を利用する体験を改善できる可能性があります。これらのインサイトを広く知ってもらう方法の 1 つは、ブログ記事を書くことです。
+
+コミュニティにコントリビューションを求める前に、プロダクトチームが直接修正できるかを確認します。Product Designer は本番用のマージリクエストを出荷するため、UI の文言、レイアウト、コンポーネントの修正など、Actionable Insight に基づく小さな改善はプロダクトチームが直接行います。残った Issue のうち、プロダクトチームがすぐに優先して取り組めないものが、コミュニティによるコントリビューションの対象です。
 
 以下のプロセスでは、UX Researcher が、UX Research で特定したユーザーの問題に対処するソリューションの実装に向けてコミュニティコントリビューションを呼びかけるブログ記事を作成する方法を説明します。
 
@@ -29,7 +31,7 @@ UX Research の価値が最も高まるのは、インサイトに基づいて�
 
 | ロール | 責任 |
 | ------ | ------ |
-| Product Designer | - Actionable Insight Issue に記載されたユーザーの問題に対処するソリューションを設計またはレビューし、承認する（Product Manager および Engineering Manager と協力） <br> <br> - 必要に応じて Solution Validation を実施する <br> <br> - 「Ready for Blog」ラベルを付与する |
+| Product Designer | - Actionable Insight Issue に記載されたユーザーの問題に対処するソリューションを設計またはレビューし、承認する（Product Manager および Engineering Manager と協力） <br> <br> - 小さな修正は本番用のマージリクエストとして直接出荷する <br> <br> - 必要に応じて Solution Validation を実施する <br> <br> - 「Ready for Blog」ラベルを付与する |
 | UX Researcher | - Actionable Insights へのリンクを含む[ブログ記事](/handbook/marketing/blog/)を書く <br> <br> - 「Seeking community contribution」と「quick win」（既知の場合）のラベルを付与する <br> <br> - [ブログ記事提案用の Issue](https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/new?issuable_template=blog-post)を作成する |
 | Product Manager | - 特定されたユーザーの問題に対処するソリューションについて Product Designer と協力する <br> <br> - ブログ記事をレビューして承認する |
 | Engineering Manager | - 特定されたユーザーの問題に対処するソリューションについて Product Designer と協力する |

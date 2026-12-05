@@ -1,9 +1,9 @@
 ---
 title: "GitLab における戦略的リサーチ"
 upstream_path: /handbook/upstream-studios/experience-research/strategic-research-at-gitlab/
-upstream_sha: 4aea490fd6276e4dc6a9fba4f36820790b265fe9
-lastmod: "2026-08-27T23:30:57+02:00"
-translated_at: "2026-09-03T21:26:54+09:00"
+upstream_sha: 218be56e3af6271bf83b5e3eaf3d42f1f057a320
+lastmod: "2026-12-03T12:50:38-06:00"
+translated_at: "2026-12-05T10:34:30+09:00"
 translator: codex
 stale: false
 ---
@@ -50,6 +50,10 @@ stale: false
 
 - 成功は、プロジェクトレベルでリサーチのインパクトによって測定します。GitLab で戦略的リサーチが成熟するにつれ、すべての戦略的リサーチプロジェクトに適用できる共通の成功指標を探します。
 
+**戦略的リサーチのテーマの選び方:**
+
+戦略的リサーチは、R&D の優先事項を決めるための判断材料になります。キャパシティには限りがあるため、私たちの仕事の大半は、現在投資している Foundational、Revenue、Strategic の各優先区分における意思決定を支援するものです。また、区分そのものの妥当性を検証したり、区分を見直したりするための問いにも、キャパシティの一部を確保します。一時停止中の領域では新たな戦略的リサーチを始めません。テーマと優先区分との対応が明確でない場合は、どの意思決定に役立つかを添えてレビューを依頼してください。作業を始める前に、現在の優先事項とキャパシティに照らして評価します。
+
 **戦略的リサーチトピックの例:**
 
 - ステージ利用トレンドを理解する
@@ -58,9 +62,9 @@ stale: false
 - GitLab が DevOps 導入のペインをどのように克服できるかを理解する
 - ステージ横断のユースケースとワークフローについてさらに理解する
 - Ops が複数のステージとステージグループにわたって導入を促進できる方法を特定する
-- ステージ横断のグループ Issue につながる [Actionable Insights](/handbook/upstream-studios/experience-research/research-insights/)を作成し、次の 1 年以内にスケジュールする
+- 今後 1 年以内にスケジュールするステージグループ横断の Issue に関連付けた [Actionable Insights](/handbook/upstream-studios/experience-research/research-insights/) を作成する
 
-**最近のプロジェクトにおける戦略的リサーチの例:**
+**過去の戦略的リサーチプロジェクトの例:**
 
 1. [Release Manager Persona Addition](https://gitlab.com/gitlab-org/ux-research/-/issues/316)は、[Roles and Personas ページ](/handbook/marketing/product-and-technical-marketing/product-and-solution-marketing/roles-personas/user-personas/)の更新につながった、ステージ横断かつ複数グループにまたがる戦略的リサーチの優れた例です。これは Ops Section 全体にプラスの影響を与え、Ultimate ティアで新しいオーディエンスに到達する助けとなりました。
 1. [KubeCon Ops Product Direction Survey](https://gitlab.com/gitlab-org/ux-research/-/issues/1740)は、Ops の[将来のプロダクトロードマップ](https://about.gitlab.com/blog/2022/05/31/the-kubecon-summary-from-a-product-perspective/)の方向付けに役立った大規模なプロジェクトです。これは、GitLab ユーザーにとってどの CI/CD ワークフローが最も困難であるかについて貴重なフィードバックを得て、理想的なシークレットソリューションについてユーザーが考えている好みを学ぶことで実現しました。
