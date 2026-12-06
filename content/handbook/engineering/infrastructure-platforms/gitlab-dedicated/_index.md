@@ -1,11 +1,11 @@
 ---
 title: "GitLab Dedicated グループ"
 upstream_path: /handbook/engineering/infrastructure-platforms/gitlab-dedicated/
-upstream_sha: 3f489816f1fcde506cae1427b280d744ab382621
-translated_at: "2026-11-28T06:14:44+09:00"
+upstream_sha: 28ae6b00c1474f6f7a903a7cf3c8a36a1963edb6
+translated_at: "2026-12-07T06:04:44+09:00"
 translator: codex
 stale: false
-lastmod: "2026-11-27T11:51:55-05:00"
+lastmod: "2026-12-06T03:27:28Z"
 ---
 
 ![GitLab Dedicated グループロゴ](/images/engineering/infrastructure-platforms/gitlab-dedicated/dedicated_team_logo.png)
@@ -33,21 +33,115 @@ GitLab Dedicated アーキテクチャのドキュメントは [アーキテク�
 
 チームのパフォーマンス指標はまだ完全には定義されていません。**プロビジョニング SLO** から始めることを検討しており、その後 [DORA 4 メトリクス](https://cloud.google.com/blog/products/devops-sre/using-the-four-keys-to-measure-your-devops-performance) が続く可能性があります。
 
-## チームメンバー
+## 機能別チーム {#functional-teams}
 
-GitLab Dedicated のエンジニアリングチームメンバーは、主なタスクに基づいて `Environment Automation`、`Switchboard`、または `US Public Sector Services` チームの専門として公開的に参照されています。
+Dedicated Group は、かつての 3 つの大きなチームから機能別チームに移行しました。Environment Automation、Switchboard、US Public Sector Services は、タイムゾーンの近いエンジニア 3 〜 4 人で構成される小さなチームに分かれました。各チームは特定の課題領域を継続して受け持ち、その領域の業務全体に責任を持ちます。機能別チームは、引き続き旧チームごとのページ（[Dedicated Commercial](environment-automation/)、[Switchboard](switchboard/)、[US Public Sector Services](us-public-sector-services/)）にまとめています。各ページに違いを明記している場合を除き、すべてのチームにこのページのプロセスが適用されます。
 
-以下のメンバーは Dedicated:Environment Automation チームです：
+以下の各表では、マネージャーを先頭に記載しています。
 
-{{< team-by-manager-slug "o-lluch" >}}
+### Dedicated Commercial
 
-以下のメンバーは Dedicated:US Public Sector Services チームです：
+#### Platform Integration
 
-{{< team-by-manager-slug "mckgl" >}}
+GitLab のモジュール開発チームが私たちに頼らず Dedicated 向けにリリースできるよう、外部製品やモジュール化された GitLab の機能を、本番運用に耐える品質で Dedicated に組み込みます。Dedicated との接続、本番運用に向けた整備、統合経路のテスト戦略を担当します。
 
-以下のメンバーは Dedicated:Switchboard チームです：
+マネージャー： {{< member-by-gitlab "cstankaitis" >}} · Tech Lead： {{< member-by-gitlab "mhuseinbasic" >}}
 
-{{< team-by-manager-slug "ashiel" >}}
+{{< member-and-role-by-gitlab "cstankaitis" "mhuseinbasic" "vihangk" "pshetty6" "jbowe" >}}
+
+#### Platform Resilience
+
+インフラのコスト効率を維持しながら、各テナントが人手を介さずに障害を検知し、影響を吸収して復旧できるようにします。ディザスタリカバリ、オートスケーリング、キャパシティプランニングの自動化、レート制限を担当します。
+
+マネージャー： {{< member-by-gitlab "o-lluch" >}} · Tech Lead： {{< member-by-gitlab "ktchernov" >}}
+
+{{< member-and-role-by-gitlab "o-lluch" "ktchernov" "ryanpham-gitlab" "hariharpratap" "seanarnold" "unaik1" >}}
+
+#### Dedicated Responder Automation
+
+分散していたアラートとインシデント対応のツールをチームが責任を持つ 1 つのシステムに統合し、オンコールエンジニアがテナントのインシデント対応と影響緩和で「超人的」な力を発揮できるようにします。成果は Dedicated プラットフォームでの MTTM と対応者の満足度で測ります。
+
+マネージャー： {{< member-by-gitlab "o-lluch" >}} · Tech Lead： {{< member-by-gitlab "troblot" >}}
+
+{{< member-and-role-by-gitlab "o-lluch" "troblot" "drlau94" "kkparmar" >}}
+
+#### Dedicated Orchestration Automation
+
+運用担当者や DevOps チームがセルフサービスで Dedicated テナントを安全に変更できるようにします。中核となるオーケストレーションプラットフォームと変更管理を担当し、ジョブのワークフロー、基盤インフラの変更、メンテナンス作業、他チームが開発の土台にするテナントモデルの各部分を受け持ちます。
+
+マネージャー： {{< member-by-gitlab "o-lluch" >}} · Tech Lead： {{< member-by-gitlab "SamirHafez" >}}
+
+{{< member-and-role-by-gitlab "o-lluch" "SamirHafez" "skoretzGL" "rtrivellato" "vkuma17" >}}
+
+#### Dedicated Commercial Features
+
+商用ロードマップで約束した BYOD、ネットワークと分離の設定、Geo Proxy などを、本番で安心して利用できる機能として Dedicated の顧客に提供します。
+
+マネージャー： {{< member-by-gitlab "mckgl" >}} · Tech Lead： {{< member-by-gitlab "jburnitz" >}}
+
+{{< member-and-role-by-gitlab "mckgl" "jburnitz" "aozerova" "ddittman" "cntaylor" >}}
+
+### Switchboard
+
+#### Switchboard Orchestration API
+
+Dedicated テナントの運用に必要なすべての操作をカバーする、適切に管理された単一の API を提供します。社内の運用担当者、自動化ツール、顧客向け機能が、同じ安全なインターフェースを通じてテナントを操作できるようにします。
+
+マネージャー： {{< member-by-gitlab "o-lluch" >}} · Tech Lead： {{< member-by-gitlab "a_ruzmanov" >}}
+
+{{< member-and-role-by-gitlab "o-lluch" "a_ruzmanov" >}}
+
+#### Switchboard Customer Features
+
+Dedicated の顧客が自分のテナントの状態を確認し、セルフサービスで管理できるようにします。定型的な変更にかかる手作業をなくし、運用の手間を増やさずにテナント数を増やせるようにします。
+
+マネージャー： {{< member-by-gitlab "mckgl" >}} · Tech Lead： {{< member-by-gitlab "lsogunle" >}}
+
+{{< member-and-role-by-gitlab "mckgl" "lsogunle" "glin5" "shubhamk7" >}}
+
+### US Public Sector Services
+
+#### Dedicated Public Sector Compliance
+
+公共部門のセキュリティとコンプライアンスの要件を、再利用可能な統制、証跡収集の自動化、リリース準備のワークフローに落とし込みます。これにより、GitLab Dedicated for Government はコンプライアンスを維持しながら迅速に開発を進められます。
+
+マネージャー： {{< member-by-gitlab "mckgl" >}} · Tech Lead： {{< member-by-gitlab "ekelly1" >}}
+
+{{< member-and-role-by-gitlab "mckgl" "ekelly1" "curtmarker" "sdghbtn-gl" >}}
+
+#### Dedicated Public Sector Features
+
+Dedicated と Commercial に共通する機能の実装方法を可能な限り再利用しながら、GitLab Dedicated for Government（GDG）の要件を優先して顧客向け機能を提供します。
+
+マネージャー： {{< member-by-gitlab "mckgl" >}} · Tech Lead： {{< member-by-gitlab "jburnitz" >}}
+
+{{< member-and-role-by-gitlab "mckgl" "jburnitz" "jedge1" "rowens-gl" >}}
+
+### 専門分野を担当するプロダクトチーム {#specialist-product-teams}
+
+#### Dedicated Migrations
+
+フィールドチーム、顧客、エンジニアリングチームと協力し、Geo を使って Dedicated へ迅速かつ確実に移行できるようにします。優先事項と責任範囲は [Dedicated Migration Team](dedicated-migrations/)のページを参照してください。
+
+マネージャー： {{< member-by-gitlab "glen_miller" >}}
+
+{{< team-by-manager-slug manager="glen-miller" department="Dedicated Migrations" >}}
+
+#### Import
+
+使いやすいセルフサービスのインポートツール Direct Transfer と Congregate を提供し、顧客が現在のシステムに影響を与えずにデータを GitLab のホスト型サービスに移せるようにします。
+
+マネージャー： {{< member-by-gitlab "thiagocsf" >}}
+
+{{< member-and-role-by-gitlab "thiagocsf" "rodrigo.tomonari" "carlad-gl" "jnutt" "SamWord" "obaiye" >}}
+
+#### Geo
+
+レプリケーションの検証と修復を自動化し、Self-Managed から GitLab のホスト型サービスへの移行を、顧客が Geo を使ってセルフサービスで確実に行えるようにします。耐障害性の確保と移行のため、Geo の中核となるコードを Dedicated と共有しています。
+
+マネージャー： {{< member-by-gitlab "thiagocsf" >}}
+
+{{< member-and-role-by-gitlab "thiagocsf" "ibaum" "s_murray" "c_fons" "sriramkk" "yashxyz" >}}
 
 ## 私たちとの連携
 

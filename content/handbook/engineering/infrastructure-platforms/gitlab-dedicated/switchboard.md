@@ -1,11 +1,11 @@
 ---
 title: Switchboard チーム
 upstream_path: /handbook/engineering/infrastructure-platforms/gitlab-dedicated/switchboard/
-upstream_sha: "0eaa099425ab844e331fd93ea6729b3c367711db"
-translated_at: "2026-11-26T20:23:38+09:00"
+upstream_sha: "28ae6b00c1474f6f7a903a7cf3c8a36a1963edb6"
+translated_at: "2026-12-07T06:04:44+09:00"
 translator: codex
 stale: false
-lastmod: "2026-11-26T08:50:53Z"
+lastmod: "2026-12-06T03:27:28Z"
 ---
 
 ## 概要 {#summary}
@@ -71,7 +71,7 @@ Switchboard Orchestration API チームは、Switchboard API とその背後の�
 
 影響は [Switchboard パフォーマンス指標（PI）ダッシュボード](https://share-d4dd0a.gitlab.io/switchboard-pi/)でも追跡します。
 
-### Switchboard Features {#switchboard-features}
+### Switchboard Customer Features {#switchboard-customer-features}
 
 #### ミッション {#mission-1}
 
