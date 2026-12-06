@@ -2,11 +2,11 @@
 title: US Public Sector Services チーム
 description: GitLab Dedicated for Government を構築・運用する Dedicated Public Sector Compliance と Dedicated Public Sector Features の両チーム
 upstream_path: /handbook/engineering/infrastructure-platforms/gitlab-dedicated/us-public-sector-services/
-upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
-translated_at: "2026-12-05T09:38:22+00:00"
+upstream_sha: 28ae6b00c1474f6f7a903a7cf3c8a36a1963edb6
+translated_at: "2026-12-07T06:04:44+09:00"
 translator: claude
 stale: false
-lastmod: "2026-12-03T13:01:01-07:00"
+lastmod: "2026-12-06T03:27:28Z"
 ---
 ## 概要 {#summary}
 
@@ -96,7 +96,7 @@ US Public Sector Services（US PubSec）は、[Dedicated Group](/handbook/engine
 | {{< member-by-gitlab "mckgl" >}} | Engineering Manager |
 | {{< member-by-gitlab "jburnitz" >}} | Senior Site Reliability Engineer, Tech Lead |
 | {{< member-by-gitlab "jedge1" >}} | Senior Site Reliability Engineer |
-| <span style="white-space: nowrap;"><a href="https://gitlab.com/rowens-gl" title="@rowens-gl"><img class="avatar" src="https://gitlab.com/uploads/-/system/user/avatar/42839519/avatar.png" width="90" height="90" alt="Rob Owens">Rob Owens</a></span> | Senior Site Reliability Engineer |
+| {{< member-by-gitlab "rowens-gl" >}} | Senior Site Reliability Engineer |
 
 #### 責任 {#responsibilities-1}
 

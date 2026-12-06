@@ -12426,11 +12426,11 @@
     },
     "content/handbook/engineering/infrastructure-platforms/gitlab-dedicated/_index.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/gitlab-dedicated/_index.md",
-      "upstream_sha": "3f489816f1fcde506cae1427b280d744ab382621",
-      "translated_at": "2026-11-28T06:14:44+09:00",
-      "model": "gpt-6.2-sol",
-      "input_hash": "d7ae1bff2475cfaaf079bf95ff7ec315cbe31ae17f3e0fdd1c141a14892fb4a5",
-      "upstream_committed_at": "2026-11-27T11:51:55-05:00"
+      "upstream_sha": "28ae6b00c1474f6f7a903a7cf3c8a36a1963edb6",
+      "translated_at": "2026-12-07T06:04:44+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "266c44432fe49d0d5d0d518dfd842e23af984855af5492794c281861c96abcdc",
+      "upstream_committed_at": "2026-12-06T03:27:28Z"
     },
     "content/handbook/engineering/infrastructure-platforms/gitlab-dedicated/architecture/_index.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/gitlab-dedicated/architecture/_index.md",
@@ -12466,11 +12466,11 @@
     },
     "content/handbook/engineering/infrastructure-platforms/gitlab-dedicated/environment-automation.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/gitlab-dedicated/environment-automation.md",
-      "upstream_sha": "12cfa1f3ba8963fc7267e7fc51bbd09f9a543bd1",
-      "translated_at": "2026-09-17T21:03:55+00:00",
-      "model": "codex",
-      "input_hash": "7df01601a6d6beaa84144e7507c46ba59f74219c022ab690cbb2f5a088b0e771",
-      "upstream_committed_at": "2026-09-16T15:42:58-06:00"
+      "upstream_sha": "28ae6b00c1474f6f7a903a7cf3c8a36a1963edb6",
+      "translated_at": "2026-12-07T06:04:44+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "d55f3d0c74ade02da99b59c2c8edd31d1a67bcd8df01baaecaf6065ff52d5b89",
+      "upstream_committed_at": "2026-12-06T03:27:28Z"
     },
     "content/handbook/engineering/infrastructure-platforms/gitlab-dedicated/migration-acceleration-team.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/gitlab-dedicated/migration-acceleration-team.md",
@@ -12490,19 +12490,19 @@
     },
     "content/handbook/engineering/infrastructure-platforms/gitlab-dedicated/switchboard.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/gitlab-dedicated/switchboard.md",
-      "upstream_sha": "0eaa099425ab844e331fd93ea6729b3c367711db",
-      "translated_at": "2026-11-26T20:23:38+09:00",
+      "upstream_sha": "28ae6b00c1474f6f7a903a7cf3c8a36a1963edb6",
+      "translated_at": "2026-12-07T06:04:44+09:00",
       "model": "gpt-6.2-astra",
-      "input_hash": "fc925717339ed0f00dbec222761a4893403a10d1db660be6928a2d75a8bde238",
-      "upstream_committed_at": "2026-11-26T08:50:53Z"
+      "input_hash": "edf620163356644bbd397d746a8389bde0a1a50381d412259391d2aba2ba95f5",
+      "upstream_committed_at": "2026-12-06T03:27:28Z"
     },
     "content/handbook/engineering/infrastructure-platforms/gitlab-dedicated/us-public-sector-services.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/gitlab-dedicated/us-public-sector-services.md",
-      "upstream_sha": "2acb6a36f5913874b3efaee9e3cfab167323ea96",
-      "translated_at": "2026-12-05T09:38:22+00:00",
+      "upstream_sha": "28ae6b00c1474f6f7a903a7cf3c8a36a1963edb6",
+      "translated_at": "2026-12-07T06:04:44+09:00",
       "model": "gpt-6.2-astra",
-      "input_hash": "507276610dab4e24ac354fd0ddb0b658bea00be30ad09bf775a6aaa3f45fd4e3",
-      "upstream_committed_at": "2026-12-03T13:01:01-07:00"
+      "input_hash": "4f9246bc5905e40fb090caeee811ea032c61ffa94243ced4b024fa97a56b3d97",
+      "upstream_committed_at": "2026-12-06T03:27:28Z"
     },
     "content/handbook/engineering/infrastructure-platforms/gitlab-delivery/_index.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/gitlab-delivery/_index.md",
@@ -20682,11 +20682,11 @@
     },
     "content/handbook/support/workflows/dedicated_switchboard.md": {
       "path": "content/handbook/support/workflows/dedicated_switchboard.md",
-      "upstream_sha": "a8cc2359102ed497a1f4304a53c23ab6ca0f8554",
-      "translated_at": "2026-11-13T13:54:55+00:00",
-      "model": "codex",
-      "input_hash": "cf1057d7bad6a3c1cb730393eefe3fe7a97491568084762fabc7a997b5792c3f",
-      "upstream_committed_at": "2026-11-11T11:59:12Z"
+      "upstream_sha": "28ae6b00c1474f6f7a903a7cf3c8a36a1963edb6",
+      "translated_at": "2026-12-07T06:04:44+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "4e624bfa1dd9ac3028eb567e35a12524203f0110e232c41d96a731ce9eea4013",
+      "upstream_committed_at": "2026-12-01T10:50:53Z"
     },
     "content/handbook/support/workflows/dev_pulse.md": {
       "path": "content/handbook/support/workflows/dev_pulse.md",
