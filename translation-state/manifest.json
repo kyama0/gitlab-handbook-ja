@@ -10506,11 +10506,11 @@
     },
     "content/handbook/engineering/development/growth/_index.md": {
       "path": "content/handbook/engineering/development/growth/_index.md",
-      "upstream_sha": "2acb6a36f5913874b3efaee9e3cfab167323ea96",
-      "translated_at": "2026-12-05T09:56:04+00:00",
+      "upstream_sha": "5ae72d6bca3a19c307a70ea6410b7d685cbe4221",
+      "translated_at": "2026-12-07T21:06:16+00:00",
       "model": "gpt-6.2-astra",
-      "input_hash": "f9c212742754aeb4c986b871c1c4a8dcf959fe6c0905056357699d1785c57319",
-      "upstream_committed_at": "2026-12-04T16:23:17-05:00"
+      "input_hash": "00b8fc160e619afc5b80bc78a83f086e78efb8afc7123595b578236e56555616",
+      "upstream_committed_at": "2026-12-07T12:12:15-05:00"
     },
     "content/handbook/engineering/development/growth/ai-prompts/epic-summary-prompt.md": {
       "path": "content/handbook/engineering/development/growth/ai-prompts/epic-summary-prompt.md",
@@ -10546,11 +10546,11 @@
     },
     "content/handbook/engineering/development/growth/engineering_dri.md": {
       "path": "content/handbook/engineering/development/growth/engineering_dri.md",
-      "upstream_sha": "2acb6a36f5913874b3efaee9e3cfab167323ea96",
-      "translated_at": "2026-12-05T09:56:04+00:00",
+      "upstream_sha": "5ae72d6bca3a19c307a70ea6410b7d685cbe4221",
+      "translated_at": "2026-12-07T21:06:16+00:00",
       "model": "gpt-6.2-astra",
-      "input_hash": "cfdd2269c68251fb58d203d122c7eadf4d9130c6b3ca35650c043184e14c84c7",
-      "upstream_committed_at": "2026-12-03T17:07:17-05:00"
+      "input_hash": "9c8da2d04b5e1fd53e9bb91eb0991119dd40b482893c5d44fb5df5f637f77ed7",
+      "upstream_committed_at": "2026-12-07T13:33:18-05:00"
     },
     "content/handbook/engineering/development/growth/experimentation.md": {
       "path": "content/handbook/engineering/development/growth/experimentation.md",
@@ -10570,19 +10570,19 @@
     },
     "content/handbook/engineering/development/growth/initiative_refinement_estimation.md": {
       "path": "content/handbook/engineering/development/growth/initiative_refinement_estimation.md",
-      "upstream_sha": "2acb6a36f5913874b3efaee9e3cfab167323ea96",
-      "translated_at": "2026-12-05T09:56:04+00:00",
+      "upstream_sha": "5ae72d6bca3a19c307a70ea6410b7d685cbe4221",
+      "translated_at": "2026-12-07T21:06:16+00:00",
       "model": "gpt-6.2-astra",
-      "input_hash": "5c529b1d7bede0babe0c77a160171634170202d32673ff60d96c0cb71eb37c42",
-      "upstream_committed_at": "2026-12-03T17:07:17-05:00"
+      "input_hash": "f9259e3efc38f533d8aed15ead27038c2798cec6e042a5b44cc8cad78c810b5d",
+      "upstream_committed_at": "2026-12-07T13:33:17-05:00"
     },
     "content/handbook/engineering/development/growth/operating_model_growth.md": {
       "path": "content/handbook/engineering/development/growth/operating_model_growth.md",
-      "upstream_sha": "2acb6a36f5913874b3efaee9e3cfab167323ea96",
-      "translated_at": "2026-12-05T09:56:04+00:00",
+      "upstream_sha": "5ae72d6bca3a19c307a70ea6410b7d685cbe4221",
+      "translated_at": "2026-12-07T21:06:16+00:00",
       "model": "gpt-6.2-astra",
-      "input_hash": "6312d3707b8165cfa6290a169be1e01bd4c0b6e543e5e46717c92efdff744b3f",
-      "upstream_committed_at": "2026-12-04T16:23:17-05:00"
+      "input_hash": "0da23d4ffa7c8b3fda411ecc9216f9b1178cae1e945b48e6d76db0d1ed3c1be0",
+      "upstream_committed_at": "2026-12-07T13:33:18-05:00"
     },
     "content/handbook/engineering/development/growth/technical_spikes.md": {
       "path": "content/handbook/engineering/development/growth/technical_spikes.md",
@@ -41591,6 +41591,14 @@
       "translated_at": "2026-12-05T08:16:39+00:00",
       "model": "gpt-6.2-astra",
       "input_hash": "5c0e527b6952e79652ccc85ba16c6c0b6b3706348dc9c59e10a87fecabcc0ae4"
+    },
+    "content/handbook/engineering/development/growth/staff-plus-engagement.md": {
+      "path": "content/handbook/engineering/development/growth/staff-plus-engagement.md",
+      "upstream_sha": "5ae72d6bca3a19c307a70ea6410b7d685cbe4221",
+      "translated_at": "2026-12-07T21:06:16+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "bc733a1f8dd01a2d04a441fd18639a18cc78d2b6ba84a95ae79099b75643aa05",
+      "upstream_committed_at": "2026-12-07T12:12:15-05:00"
     }
   }
 }

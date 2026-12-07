@@ -2,11 +2,11 @@
 title: 大規模イニシアチブのエンジニアリング DRI
 description: "Growth チーム内の複雑なワークストリームとエピックの管理"
 upstream_path: "/handbook/engineering/development/growth/engineering_dri/"
-upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
-translated_at: "2026-12-05T09:56:04+00:00"
+upstream_sha: 5ae72d6bca3a19c307a70ea6410b7d685cbe4221
+translated_at: "2026-12-07T21:06:16+00:00"
 translator: claude
 stale: false
-lastmod: "2026-12-03T17:07:17-05:00"
+lastmod: "2026-12-07T13:33:18-05:00"
 ---
 
 ## 大規模イニシアチブのエンジニアリング DRI
@@ -15,10 +15,12 @@ lastmod: "2026-12-03T17:07:17-05:00"
 
 エンジニアリング <abbr title="Directly Responsible Individual">DRI</abbr> は、通常 2 つのシナリオで任命されます:
 
-1. エピックが開発フェーズに到達し、詳細な監督が必要になった場合。
+1. 規模の大きなイニシアチブが問題の検証に入った場合。Engineering が最初から問題の明確化と解決策の検討に加われるようにします。通常、このイニシアチブの [Engineering のカウンターパート](/handbook/engineering/development/growth/initiative_refinement_estimation/#initiative-counterparts)がこの役割を担います。
 1. Issue がスコープと複雑さの点で成長し、エピックへの昇格が必要になった場合。
 
 重要なのは、業務をより小さく管理しやすいタスクに分解する前に <abbr title="Directly Responsible Individual">DRI</abbr> を任命することです。この早期任命が重要なのは、<abbr title="Directly Responsible Individual">DRI</abbr> の主要な責任の 1 つが計画プロセスをリードし、エピックまたはプロジェクトを実行可能な成果物に戦略的に分解することを促進することだからです。
+
+<abbr title="Directly Responsible Individual">DRI</abbr> を任命する前に、イニシアチブに [Staff+ エンジニアの参加が必要か](staff-plus-engagement)、また必要ならどの役割を依頼するかを確認してください。
 
 これらの大規模イニシアチブに専任の <abbr title="Directly Responsible Individual">DRI</abbr> を置くことで、複雑なエンジニアリング取り組みの開発ライフサイクル全体を通じて、焦点を絞ったリーダーシップ、明確な説明責任、効果的な調整を確保します。
 
@@ -52,7 +54,7 @@ lastmod: "2026-12-03T17:07:17-05:00"
 
 *プロダクトとデザインとの協業*
 
-計画フェーズでプロダクトマネージャーとデザイナーと積極的に協業することは、エピックのスコープがビジネス目標とユーザー体験標準に合致していることを確保するために不可欠です。
+エピックのスコープをビジネス目標とユーザー体験の基準に合わせるには、問題の検証段階から Product Manager や Designer と積極的に協力することが不可欠です。
 
 *リソース配分とエスカレーション*
 
