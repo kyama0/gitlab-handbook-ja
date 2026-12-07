@@ -2,11 +2,11 @@
 title: Growth ステージ
 description: "Growth ステージは、プロダクトの変更と実験を通じて、GitLab の購入を妨げる要因を取り除く 1 つのチームです。"
 upstream_path: /handbook/engineering/development/growth/
-upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
-translated_at: "2026-12-05T09:56:04+00:00"
+upstream_sha: 5ae72d6bca3a19c307a70ea6410b7d685cbe4221
+translated_at: "2026-12-07T21:06:16+00:00"
 translator: claude
 stale: false
-lastmod: "2026-12-04T16:23:17-05:00"
+lastmod: "2026-12-07T12:12:15-05:00"
 ---
 
 ## ミッション {#mission}
@@ -53,6 +53,7 @@ FY28 から、すべてのエンジニアはコードを手で編集する代わ
 | Engineering Director | {{< member-by-name "Ekwa Duala-Ekoko" >}} |
 | Engineering Manager | {{< member-by-name "Travis Shields" >}} |
 | Senior Staff Fullstack Engineer | {{< member-by-name "Doug Stull" >}} |
+| Staff Fullstack Engineer | {{< member-by-name "Paul Gascou-Vaillancourt" >}} |
 | UX Design Manager | {{<member-by-name "Emily Sybrant">}} |
 
 ### プロダクトとデザイン {#product--design}
@@ -85,6 +86,7 @@ Growth は以下の Slack チャンネルを使用します。
 - [オペレーティングモデル](operating_model_growth.md) - Growth のオペレーティングリズム
 - [マイルストーン計画、精査、見積もり](initiative_refinement_estimation) - 継続的な精査プロセスと見積もりガイドライン
 - [大規模イニシアチブのエンジニアリング DRI](engineering_dri) - 複雑なワークストリームとエピックの管理
+- [Staff+ エンジニアとの連携](staff-plus-engagement) - イニシアチブへの参加を依頼するタイミングと方法
 - [モジュラーコードの指針](modular_code) - なぜ、どのようにデフォルトでモジュラーコードを書くのか
 - [技術的探索ガイドライン](technical_spikes) - リサーチとスパイク作業のガイドライン
 - [Growth 実験ガイドライン](experimentation) - Growth 実験のガイドライン

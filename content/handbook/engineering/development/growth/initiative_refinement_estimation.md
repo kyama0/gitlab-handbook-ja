@@ -2,11 +2,11 @@
 title: Growth マイルストーン計画・リファインメント・見積もり
 description: "Growth チームの継続的リファインメントプロセスと見積もりガイドライン"
 upstream_path: "/handbook/engineering/development/growth/initiative_refinement_estimation/"
-upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
-translated_at: "2026-12-05T09:56:04+00:00"
+upstream_sha: 5ae72d6bca3a19c307a70ea6410b7d685cbe4221
+translated_at: "2026-12-07T21:06:16+00:00"
 translator: claude
 stale: false
-lastmod: "2026-12-03T17:07:17-05:00"
+lastmod: "2026-12-07T13:33:17-05:00"
 ---
 
 ## マイルストーン計画フェーズ {#milestone-planning-phase}
@@ -51,21 +51,37 @@ Growth はマイルストーン計画を軸にした継続的フローモデル�
 - ボットはスピルオーバーを管理し、まだオープンな Issue にマイルストーン不達ラベルを追加して次のマイルストーンに移動させます
 - ボットはマイルストーンをクローズします
 
+## イニシアチブのカウンターパート {#initiative-counterparts}
+
+Growth はチーム全体から各業務の担当者を選ぶため、エンジニアは特定の Product Manager や Product Designer と小グループを組んで常に一緒に働くわけではありません。同じ相手と継続して協力できるよう、すべてのイニシアチブで問題の検証に入った時点で Product、UX、Engineering のカウンターパートを 1 人ずつ指名します。ここでいうイニシアチブとは、独自のエピックを設ける規模のロードマップ上の取り組みです。配下の子エピックと Issue も同じカウンターパートが担当します。3 人ともリリースまでそのイニシアチブに関わります。カウンターパートをエピックの担当者に設定するので、イニシアチブに関わる誰もが、誰をタグ付けすればよいかわかります。Issue からエピックに昇格したものや進行中の取り組みなど、問題の検証より後の段階から始めるイニシアチブでも、作成時または引き受けた時点で同じようにカウンターパートを決めます。
+
+- Engineering のカウンターパートは、[プロダクト開発における役割と責任](/handbook/product-development/how-we-work/roles-and-responsibilities/)に記載されている Technical Lead の責務を担います。最初から Product Manager や Product Designer とともに問題を明確にし、解決策やイニシアチブの分割方法を検討します。
+- [Engineering DRI](/handbook/engineering/development/growth/engineering_dri/) が必要なのは、複数のマイルストーンにまたがる見込みがある場合、複数のエンジニアが必要な場合、他のチームに依存する場合、または確約した期日がある場合です。通常は Engineering のカウンターパートがこの役割を担います。それ以外のイニシアチブにはカウンターパートだけを置きます。カウンターパートは問題の検証段階で DRI が必要かを判断してエピックに記録します。同時に、Staff+ エンジニアの参加が必要か、必要ならどの役割を依頼するかも確認します。
+- イニシアチブが問題の検証に入ったら、Product Manager はエピックのコメントで `@gitlab-org/growth/engineers` にメンションし、Engineering のカウンターパートを募集します。`#sd_growth_engineering` でも募集を周知できます。希望するエンジニアはエピックに返信します。どのタイムゾーンのエンジニアでも、また休暇から戻った人でも応募できるよう、募集期間は 2 営業日とします。先着順ではありません。
+- 複数のエンジニアが手を挙げた場合、応募者同士で、仕事の余力、イニシアチブへの理解度、成長の機会を考慮して担当者を決めます。最近カウンターパートを務めていない人を優先します。ほかの応募者もレビュアーとして引き続き参加できます。
+- 応募者がいない場合や、募集期間が終わっても応募者同士で担当が決まっていない場合は、Engineering Manager が調整に入ります。ロードマップ全体での人員の余力や、各エンジニアの成長目標なども考慮します。
+- Engineering Manager は、必要に応じて決定後に担当者を変更することもできます。変更はエピックに記録します。個々のエンジニアに関わる理由は、Engineering Manager と本人の間にとどめます。
+- 3 人のカウンターパートは一緒に問題を明確にし、解決策を検討します。Product Manager は問題とその優先順位、Product Designer はユーザー体験、Engineering のカウンターパートは実現可能性と技術的なアプローチの検討を主導します。GitLab の主なユーザーは開発者なので、Engineering のカウンターパートは[ドッグフーディング](/handbook/engineering/development/principles/#dogfooding)の考え方に沿って、開発者自身の視点も取り入れます。全体の[優先順位付け](/handbook/product/product-processes/#working-with-your-group)の DRI は引き続き Product Manager です。
+- イニシアチブに関する Slack スレッド、ドキュメント、ミーティングには、3 人のカウンターパート全員を含めてください。ダイレクトメッセージよりも[公開チャンネル](/handbook/communication/#use-public-channels)を優先します。[Slack は決定を記録する場所ではない](/handbook/communication/#slack)ため、GitLab の外での決定は、そのイニシアチブの[唯一の信頼できる情報源](/handbook/company/culture/all-remote/handbook-first/)であるエピックの説明に記録した時点で確定します。
+- 1 人のエンジニアが Engineering のカウンターパートとして同時に担当するイニシアチブは、進行中のものを 2 件までにすることを目指します。この目安を超えないと新しいイニシアチブに担当者を割り当てられない場合は、さらに負荷をかけるのではなく、Product Manager と Engineering Manager で優先順位を検討してください。数日を超える休暇に入る前に、カウンターパートはエピックで代理の担当者を指名します。カウンターパートが担当を離れる場合は、同じ方法で後任を決め、引き継ぎをエピックに記録します。
+- イニシアチブを滞りなく進めるため、カウンターパートはデザイン中のフィードバックと同様に、営業日には 24 時間以内にエピックの質問に返信します。
+
 ## 業務進行ガイドライン {#work-progression-guidelines}
 
 ### 問題の検証 {#problem-validation .h5}
 
 - Product Manager は問題が明確に定義され、解決する価値があり、ブロッカーがないことを検証します
-- Product Manager はエピック/Issue のステータスを `Ready for Design` に変更します
+- Engineering のカウンターパートは問題を確認し、技術的な実現可能性とおおよその工数について初期の見立てを追記します。これは [ICE](/handbook/product/groups/growth/#growth-ideation-and-prioritization) の Ease スコアを付ける際の判断材料にもなります
+- カウンターパートの合意が得られたら、Product Manager はエピック/Issue のステータスを `Ready for Design` に変更します
 
 ### デザイン中 {#in-design .h5}
 
 - Product Designer は必要なデザインを作成するためにエピック配下に Issue を作成します
 - デザイナーはデザインをイテレーションして早期フィードバックを収集します：
-  - デザイナーは、フィードバックの依頼がチーム全体に均等に分散するよう、2 〜 3 人のエンジニアをランダムにタグ付けします。
+  - デザイナーは Engineering のカウンターパートをタグ付けし、より幅広い視点を得るために、ほかにもエンジニアを 1 〜 2 人ランダムに選んでタグ付けします。ランダムに選ぶ人を毎回入れ替え、フィードバックの依頼がチーム全体に均等に行き渡るようにします。
   - エンジニアは、営業日であれば 24 時間以内にフィードバックを返すのが理想です。
 - デザイナーはディスカッションに基づいてデザインを改善します
-- スコープが明確になりディスカッションが解決されたら、デザイナー/PM は Issue を `Planning Breakdown` ステータスに変更します
+- スコープが明確になり、議論に上がった点に対応し、Engineering のカウンターパートが技術的な実現可能性を確認したら、デザイナー/PM は Issue を `Planning Breakdown` ステータスに変更します
 - デザイン Issue がない場合、Product Manager は[実験実装](https://gitlab.com/gitlab-org/gitlab/-/Issues/new?description_template=Experiment%20Implementation)または[実装](https://gitlab.com/gitlab-org/gitlab/-/Issues/new?description_template=Implementation)テンプレートを使用してシンプルな実装 Issue を作成し、`Planning Breakdown` ステータスに進みます
 
 ### リファインメント {#refinement .h5}
@@ -120,7 +136,7 @@ Growth はマイルストーン計画を軸にした継続的フローモデル�
 ## リファインメントへのチーム参加 {#team-participation-in-refinement}
 
 <!-- markdownlint-disable-next-line MD051 : the anchor is valid; lint miscomputes it because of the {.h5} heading attribute -->
-非同期で運営するということは、リファインメントが全員が同時に参加するスケジュールされたミーティングに依存できないことを意味します。代わりに、チームはエンジニアが定期的に [Growth エピックボード](https://gitlab.com/groups/gitlab-org/-/epic_boards/2079888)と[業務キューボード](#work-queue-boards)でリファインメントステータスの項目を確認する、継続的リファインメントの考え方を採用すべきです。エピックが `Refinement` ステータスに現れたら、エンジニアはそれをレビューし、明確化の質問をし、技術的実現可能性を評価し、提案された方向についてフィードバックを提供すべきです。リファインメント中に関心とコンテキストを発展させたエンジニアは、エピックを自己割り当てして Engineering DRI としてボランティア参加することを奨励されます。これは受動的な活動ではありません - 目標は懸念事項を表面化し、代替案を提案し、エピックが十分に理解されていることを確認し、理想的には分解と実装のオーナーシップをボランティアで引き受けることです。
+非同期で働くチームは、全員が同じ時刻に集まる定例ミーティングだけにリファインメントを頼ることはできません。エンジニアが定期的に [Growth エピックボード](https://gitlab.com/groups/gitlab-org/-/epic_boards/2079888)と[業務キューボード](#work-queue-boards)を確認し、リファインメント中の項目に継続して取り組みます。エピックが `Refinement` ステータスに入ったら、内容をレビューし、不明点を質問し、技術的な実現可能性を評価して、提案された方針にフィードバックを返します。これを主導するのは、そのエピックの [Engineering のカウンターパート](#initiative-counterparts)で、通常は Engineering DRI も務めます。ほかのエンジニアも、リファインメントを通じて関心や理解が深まったら、レビュアーとして参加するか、実装 Issue を引き取ることが推奨されます。各自が積極的に懸念を挙げ、代替案を提案し、エピックの内容を十分に理解できるようにして、作業の分割と実装に協力することが目標です。
 
 <!-- markdownlint-disable-next-line MD051 : the anchor is valid; lint miscomputes it because of the {.h5} heading attribute -->
 同様に、[業務キューボード](#work-queue-boards)は `Refinement` と `Ready for Development` ステータスにある Issue についてモニタリングされるべきです。リファインメント中の Issue には重みの見積もりと技術的フィードバックが必要です。開発準備完了の Issue は即座に引き取り可能です。これらの列を定期的にスキャンすることで、エンジニアは今後の業務の認識を維持し、専門知識や関心に合致する Issue を特定し、パイプラインを動かし続けることができます。
