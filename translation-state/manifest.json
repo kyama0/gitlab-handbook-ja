@@ -22378,11 +22378,11 @@
     },
     "content/handbook/solutions-architects/processes/_index.md": {
       "path": "content/handbook/solutions-architects/processes/_index.md",
-      "upstream_sha": "52419353ea755a1ac823553385f8636ff2fcde17",
-      "translated_at": "2026-11-01T15:27:34.435677+00:00",
-      "model": "codex",
-      "input_hash": "be4a7d72369cf3ba465af1347414fbae94eee6f2721688d212e2322e193cab00",
-      "upstream_committed_at": "2026-10-28T11:20:12-04:00"
+      "upstream_sha": "9d2a4fef24afc3798f4389be8c878e90284a3a56",
+      "translated_at": "2026-12-08T21:04:57+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "6ced7e58a5aebc78f2fcdefbc2b029cee096cd554bb2a2a3c9520226ab9c637c",
+      "upstream_committed_at": "2026-12-08T20:46:57+01:00"
     },
     "content/handbook/solutions-architects/processes/account-planning.md": {
       "path": "content/handbook/solutions-architects/processes/account-planning.md",
@@ -22514,11 +22514,11 @@
     },
     "content/handbook/solutions-architects/processes/activity-capture/sfdc-logging.md": {
       "path": "content/handbook/solutions-architects/processes/activity-capture/sfdc-logging.md",
-      "upstream_sha": "fa96dbec1adcd6457e8819e6bd3d28fddfdddf4f",
-      "translated_at": "2026-09-20T03:25:02+00:00",
-      "model": "codex",
-      "input_hash": "24124d1e111ebd93ae0a2f01217ea3974cac022e32b705ef1d064149a023041f",
-      "upstream_committed_at": "2026-09-16T23:38:14-04:00"
+      "upstream_sha": "9d2a4fef24afc3798f4389be8c878e90284a3a56",
+      "translated_at": "2026-12-08T21:04:57+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "506ef6302098aa61d874333c2338870455e1e9201e9e7013fb6e5d25653c7aa1",
+      "upstream_committed_at": "2026-12-03T18:32:55-05:00"
     },
     "content/handbook/solutions-architects/playbooks/_index.md": {
       "path": "content/handbook/solutions-architects/playbooks/_index.md",
@@ -41599,6 +41599,14 @@
       "model": "gpt-6.2-astra",
       "input_hash": "bc733a1f8dd01a2d04a441fd18639a18cc78d2b6ba84a95ae79099b75643aa05",
       "upstream_committed_at": "2026-12-07T12:12:15-05:00"
+    },
+    "content/handbook/solutions-architects/processes/pooled-engagement-model.md": {
+      "path": "content/handbook/solutions-architects/processes/pooled-engagement-model.md",
+      "upstream_sha": "9d2a4fef24afc3798f4389be8c878e90284a3a56",
+      "translated_at": "2026-12-08T21:04:57+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "9694ff60a1a8a924b69b9c25e80759709ea5e1f4375866148dc3dde1627a4180",
+      "upstream_committed_at": "2026-12-08T20:46:57+01:00"
     }
   }
 }
