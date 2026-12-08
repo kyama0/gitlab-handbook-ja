@@ -2,11 +2,11 @@
 title: Solutions Architect のプロセス
 description: "明確なステップとシステム接点を伴う必須アクティビティ（例: アクティビティキャプチャ、テクニカルウィン、Opportunity ハイジーン、RFI/RFP、カスタマーサクセスプラン）"
 upstream_path: /handbook/solutions-architects/processes/
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-translated_at: "2026-11-01T15:27:34.435677+00:00"
-translator: claude
+upstream_sha: "9d2a4fef24afc3798f4389be8c878e90284a3a56"
+translated_at: "2026-12-08T21:04:57+00:00"
+translator: codex
 stale: false
-lastmod: "2026-10-28T11:20:12-04:00"
+lastmod: "2026-12-08T20:46:57+01:00"
 ---
 
 ## SA プロセスの概要 {#sa-processes-overview}
@@ -286,6 +286,10 @@ SA は地域別に AE と整合し、それぞれのアカウントアクティ�
 デフォルトのアラインメントは [EMEA AE-SA Alignment ページ](https://gitlab.com/groups/gitlab-com/customer-success/solutions-architecture/-/wikis/EMEA-SAL-SA-Alignment)に維持されています。
 
 SA のキャパシティを超える作業負荷の場合、または他部門からのリクエストの場合は、`#emea-customer-success` Slack チャンネルでアシスタンスを依頼してください。
+
+### プール型エンゲージメントモデル {#pooled-engagement-model}
+
+SMB、New Business（First Order）、AMER Mid-Market、および EMEA の CEUR と SEMA の各プールでは、チームで Account Executive を支援し、Salesforce の商談にある SA Request ボタンを使います。手順とチームごとに異なる設定については、[SA のプール型エンゲージメントモデルと支援依頼の手順](/handbook/solutions-architects/processes/pooled-engagement-model/)を参照してください。
 
 ### High Velocity のエンゲージメントモデル {#high-velocity-engagement-model}
 

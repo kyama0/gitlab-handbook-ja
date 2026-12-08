@@ -3,10 +3,10 @@ title: Salesforce フィールドロギング要件
 description: >-
   Solutions Architect のための、必須となる Salesforce フィールド、データキャプチャ要件、正確な商談トラッキングを維持するためのベストプラクティスに関する包括的なガイド。
 upstream_path: /handbook/solutions-architects/processes/activity-capture/sfdc-logging/
-upstream_sha: "fa96dbec1adcd6457e8819e6bd3d28fddfdddf4f"
-lastmod: "2026-09-16T23:38:14-04:00"
-translated_at: "2026-09-20T03:25:02+00:00"
-translator: claude
+upstream_sha: "9d2a4fef24afc3798f4389be8c878e90284a3a56"
+lastmod: "2026-12-03T18:32:55-05:00"
+translated_at: "2026-12-08T21:04:57+00:00"
+translator: codex
 stale: false
 ---
 
@@ -20,6 +20,15 @@ Solutions Architect は、商談のステージ進捗、技術評価、顧客エ
 * SA の割り当てが変わるたびに更新する必要があります
 * 正確なレポーティングと説明責任に重要
 * 単一の Solutions Architect に限定
+
+### SA の割り当てを一括更新する {#updating-sa-assignment-in-bulk}
+
+[Rattle Board](https://board.gorattle.com/)を使うと、商談とアカウントの両方で SA の割り当てを一括更新できます。変更は Salesforce に直接反映されます。
+
+* Accounts ビューで Account Owner が自分の担当する AE のレコードに絞り込み、Solutions Architect 列を一括更新します。
+* Opportunities ビューで同じ AE と進行中のステージに絞り込み、同様に Primary Solution Architect 列を更新します。アカウントと商談ではフィールドが別なので、それぞれ更新してください。
+* 一度に更新するのは 25 〜 50 件にしてください。100 件では Apex の CPU 実行時間制限に達してエラーになるため、更新するたびにビューを確認し、保存できなかったレコードがないか確かめてください。
+* 「This record is locked」と表示されたレコードは、[Request Support の手順](/handbook/sales/field-operations/requesting-internal-support/)で更新を依頼できます。
 
 ## SA Validated Tech Evaluation {#sa-validated-tech-evaluation}
 
