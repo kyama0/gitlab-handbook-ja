@@ -1,11 +1,11 @@
 ---
 title: "Miguel Silva の README"
 upstream_path: "/handbook/legal/readmes/miguelsilva/"
-upstream_sha: "02cf85a2ba59858c59b2a31a0356f2371a2a8979"
-translated_at: "2026-04-29T10:00:00Z"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T12:47:33+00:00"
+translator: codex
 stale: false
-lastmod: "2024-06-27T22:14:31+00:00"
+lastmod: "2026-12-07T12:02:33-08:00"
 ---
 
 私の名前は Miguel Silva で、GitLab のコントラクトマネージャーです。
@@ -28,7 +28,7 @@ lastmod: "2024-06-27T22:14:31+00:00"
 
 ## コミュニケーション
 
-Slack、メール、またはあなたが快適に使えるその他のコミュニケーションチャンネル（私が持っていて使い方を知っている限り）で連絡を取ることができます。**ただし、次の点をご留意ください:** 記録のため、また[GitLab の内部プロセス](/handbook/legal/customer-negotiations/#how-to-reach-legal)に従い、法的収益に関連する質問は SFDC で法律リクエストを開いてお尋ねください。Legal Slack チャンネルも利用可能で、他の GitLab 同僚も質問とそれぞれの回答にアクセスできます（プロジェクト関連および/または機密事項でない場合）。
+Slack、メール、またはあなたが快適に使えるその他のコミュニケーションチャンネル（私が持っていて使い方を知っている限り）で連絡を取ることができます。**ただし、次の点をご留意ください:** 記録のため、また[GitLab の内部プロセス](/handbook/legal/customer-negotiations/#how-to-reach-commercial-legal)に従い、売上に関する法務上の質問は、SFDC で Legal Request を作成して問い合わせてください。Legal Slack チャンネルも利用可能で、他の GitLab 同僚も質問とそれぞれの回答にアクセスできます（プロジェクト関連および/または機密事項でない場合）。
 
 ## GitLab の外では
 

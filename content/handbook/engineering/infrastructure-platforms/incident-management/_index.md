@@ -1,11 +1,11 @@
 ---
 title: インシデント管理
 upstream_path: "/handbook/engineering/infrastructure-platforms/incident-management/"
-upstream_sha: "2acb6a36f5913874b3efaee9e3cfab167323ea96"
-translated_at: "2026-12-05T09:32:34+00:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T13:00:51+00:00"
 translator: codex
 stale: false
-lastmod: "2026-12-03T19:17:19-08:00"
+lastmod: "2026-12-07T13:07:56-05:00"
 ---
 
 {{% alert color="warning" %}}
@@ -38,6 +38,7 @@ incident.io がダウンしているか、その他の理由で利用できな�
 
 [インシデントが開始する](#reporting-an-incident) と、インシデント自動化がテキストベースのコミュニケーション用のインシデントごとの Slack チャンネルへのリンクを含むメッセージを、対応する [インシデント告知チャンネル](#incident-announcement-channels) に送信します。
 インシデントチャンネル内に、インシデントごとの Zoom リンクが作成されます。
+非公開に設定されていないインシデントのチャンネルには、[GitLab for Slack アプリ](https://docs.gitlab.com/user/project/integrations/gitlab_slack_application/)（`@GitLab`）が自動的に追加されます。対応者はアプリを手動で招待せずに [GitLab Duo](https://docs.gitlab.com/user/project/integrations/gitlab_slack_application/#gitlab-duo) を利用できます。
 さらに、[Production tracker](https://gitlab.com/gitlab-com/gl-infra/production) に GitLab Issue が作成されます。
 
 ### インシデント管理ライフサイクル

@@ -2,11 +2,11 @@
 title: "脅威モデリング ハウツー"
 description: "GitLab における脅威モデリングプロセスのハウツー。"
 upstream_path: /handbook/security/product-security/security-platforms-architecture/application-security/threat-modeling/howto/
-upstream_sha: "c376e869c4e8737e946fb52ff739963c44730e6d"
-translated_at: "2026-11-25T23:10:11+00:00"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T12:45:14+00:00"
+translator: codex
 stale: false
-lastmod: "2026-11-16T16:00:08+01:00"
+lastmod: "2026-12-04T11:25:07+01:00"
 ---
 
 ## TL;DR
@@ -118,6 +118,8 @@ Draft MR は作業中の脅威モデルを継続的に保存する場所とな�
 ### ローカルの Agent SKILL {#local-agent-skills}
 
 脅威モデルが大きく、チャットセッションで扱うのが実用的でない場合は、脅威モデルの SKILL をローカルで実行できます。[Threat Model Agent リポジトリ](https://gitlab.com/components/agents-and-flows/threat-model-agent/)からダウンロードしてください。ローカル実行にはセッションのタイムアウトがなく、任意のモデルを選択でき、生成プロセスと中間出力を完全に制御できます。その代わり、GitLab との連携と Draft MR の自動作成は利用できなくなるため、ほとんどの作業では引き続き Threat Model Agent を推奨します。
+
+SKILL は常に最新版を使用してください。ローカルのコピーは自動更新されません。古いコピーを使うと、脅威モデルの検証には古いルールが使われ、出力形式も古いものになります。新しい脅威モデルを作成するたびに、事前に[スキルを最新の状態に保つ手順](https://gitlab.com/components/agents-and-flows/threat-model-agent/#keep-the-skill-up-to-date)に従って、ローカルのコピーを最新版に置き換えてください。
 
 ## 脅威モデリングとは何か
 

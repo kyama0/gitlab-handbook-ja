@@ -1,12 +1,16 @@
 ---
 title: カバレッジとスケジューリング
 upstream_path: /handbook/engineering/devops/oncall/coverage-and-scheduling/
-upstream_sha: 81a617744130f76604f641d4483828edd0d60d2f
-translated_at: "2026-04-28T00:00:00Z"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T13:02:54+00:00"
+translator: codex
 stale: false
-lastmod: "2025-11-27T20:17:50+00:00"
+lastmod: "2026-12-07T10:08:15Z"
 ---
+
+{{% alert title="注" color="primary" %}}
+各機能チームは、自分たちが構築するサービスのオンコールを担当します。このページで説明する DevOps Tier 2 の共通ローテーションは、まだチーム独自のローテーションに移行していないサービスを対象としています。
+{{% /alert %}}
 
 ## スケジュールはどこで確認できますか？
 

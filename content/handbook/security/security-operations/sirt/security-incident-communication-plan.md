@@ -4,11 +4,11 @@ description: " "
 weight: 40
 controlled_document: true
 upstream_path: /handbook/security/security-operations/sirt/security-incident-communication-plan/
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-translated_at: "2026-11-01T14:28:21+00:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T12:45:14+00:00"
 translator: codex
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-04T09:49:57Z"
 ---
 
 {{< label name="Visibility: Audit" color="#E24329" >}}
@@ -85,10 +85,10 @@ Infrastructure インシデントについては、[インフラインシデン�
 
 ## 拡張チームの役割、責任、および連絡先 {#extended-team-roles-responsibilities-and-points-of-contact}
 
-- **Marketing Operations:** セキュリティインシデントで影響を受ける関係者にインシデント関連メールを送信する責任。このグループは[マーケティング緊急レスポンスプロセス](/handbook/marketing/emergency-response/#marketing-emergency-response)を確立しており、`incident_communications` テンプレートを使用して[インシデントコミュニケーションリクエストを作成](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new?issuable_template=incident_communications)し、割り当てられたタイムゾーンの `coverage owner` にタグ付けし、Slack の #mktgops チャンネルに Issue を投稿することでエンゲージされます。
+- **Marketing Operations:** セキュリティインシデントで影響を受ける関係者にインシデント関連メールを送信する責任。このグループは[マーケティング緊急レスポンスプロセス](/handbook/marketing/emergency-response/#customer-or-user-communications-and-emergency-email-sends)を確立しており、`incident_communications` テンプレートを使用して[インシデントコミュニケーションリクエストを作成](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new?issuable_template=incident_communications)し、割り当てられたタイムゾーンの `coverage owner` にタグ付けし、Slack の #mktgops チャンネルに Issue を投稿することでエンゲージされます。
   - Marketing Ops は MailGun または Marketo を通じてメールを送信できます。このグループは提供された情報に基づいて、配信に最適なプラットフォームを判断します。カスタム配信リストを作成する必要がある場合、データチームの関与が必要となる場合があります。
 
-- **Support Team:** Security Engineer On Call および Communications Manager On Call から提供される背景情報と準備された応答を使用して、私たちの Support Team はセキュリティインシデントに起因する顧客コミュニケーションをトリアージし応答します。Slack の `#support_leadership` 経由でオンコールマネージャーに連絡します。緊急の場合は、PagerDuty アラートをトリガーして[`Support Manager On-call` をページング](/handbook/support/on-call/#engaging-the-on-call-manager)します。Slack で `#support_leadership` に移動し、`/pd trigger` と入力して Title フィールドに要約を書き、影響を受けるサービスの一覧から **Support Managers** を選択して、Create をクリックします。このグループがセキュリティインシデントとイベントを早期に認識できるよう、彼らは security-external-incident-or-event-response テンプレートで FYI として自動タグ付けされます。
+- **Support Team:** Security Engineer On Call と Communications Manager On Call が提供する背景情報と回答案をもとに、私たちの Support Team がセキュリティインシデントに関する顧客からの問い合わせをトリアージし、回答します。オンコールのマネージャーには Slack の `#support_leadership` で連絡してください。緊急の場合は、[`Support Manager On-call` の呼び出し手順](/handbook/support/on-call/#engaging-the-on-call-manager)に記載されている最新の方法で呼び出してください。Support Team がセキュリティインシデントやイベントを早い段階で把握できるよう、security-external-incident-or-event-response テンプレートでは情報共有のために自動でタグ付けされます。
 
 - **Developer Relations:** ソーシャルチャンネル経由で顧客や一般大衆に応答する必要がある場合があるため、公開資料がリリースされる前にエンゲージする必要があります。彼らのインタラクションを支援するために、準備された応答や FAQ を提供する必要があります。このグループには任意の Slack チャンネルで `@devrel` をピングして連絡します。このグループがセキュリティインシデントとイベントを早期に認識できるよう、彼らは `security-external-incident-or-event-response` テンプレートで FYI として自動タグ付けされます。
 
@@ -222,7 +222,7 @@ Infrastructure インシデントについては、[インフラインシデン�
 
 ## GitLab.com 上の進行中のライブインシデント {#on-going-live-incidents-on-gitlabcom}
 
-GitLab.com 上の進行中のライブサイトインシデントについては、`SIMOC/CMOC` が status.io 経由で [https://status.gitlab.com/](https://status.gitlab.com/)と [@GitLabStatus](https://twitter.com/GitLabStatus) Twitter ハンドルに更新を提供します。
+GitLab.com でサイトのインシデントが続いている間、`SIMOC/CMOC` は [https://status.gitlab.com/](https://status.gitlab.com/) で最新情報を発信します。顧客はこのステータスページから更新通知を購読できます。利用できる通知手段も同じページに記載されています。
 
 ## 外部声明およびその他の公的な公式コミュニケーション {#external-statements-and-other-public-official-communications}
 

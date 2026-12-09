@@ -4,9 +4,9 @@ description: >-
   Security Platform ステージは、GitLab プラットフォームの認証、認可、不正利用防止、
   シークレット管理、ソフトウェアサプライチェーンの基盤を構築します。
 upstream_path: /handbook/engineering/development/sec/security-platform/
-upstream_sha: "3f489816f1fcde506cae1427b280d744ab382621"
-lastmod: "2026-11-26T18:24:14Z"
-translated_at: "2026-11-28T06:18:54+09:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+lastmod: "2026-12-04T11:39:43Z"
+translated_at: "2026-12-09T13:05:28+00:00"
 translator: codex
 stale: false
 ---
@@ -14,6 +14,8 @@ stale: false
 Security Platform エンジニアリングステージは、GitLab の他のすべての部分がアイデンティティと信頼のために依存するプラットフォームプリミティブ、すなわち認証、認可、不正利用防止、シークレット管理、ソフトウェアサプライチェーンを担当します。
 
 このステージは、旧 Software Supply Chain Security ステージと Dynamic Analysis グループを基に、FY27 の Sec 再編で設立されました。
+
+[活動方針と働き方](charter/)のページでは、ステージのミッション、担当範囲、各チームの働き方を説明しています。
 
 ## リーダーシップ {#leadership}
 

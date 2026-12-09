@@ -2,11 +2,11 @@
 title: Cells Infrastructure Team
 description: "Cells Infrastructure Team に関する情報"
 upstream_path: "/handbook/engineering/infrastructure-platforms/tenant-scale/cells-infrastructure/"
-upstream_sha: "ab93800e4c241789ac67785899fa20ffa1eb0854"
-translated_at: "2026-11-05T15:07:19.941804+00:00"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T12:59:14+00:00"
+translator: codex
 stale: false
-lastmod: "2026-11-04T12:04:22+01:00"
+lastmod: "2026-12-07T23:02:17+05:30"
 ---
 
 ## 概要 {#about}
@@ -149,15 +149,24 @@ graph LR
 
 #### コードレビュー {#code-reviews}
 
-コードレビューは、この[受け入れチェックリスト](https://docs.gitlab.com/development/code_review/#acceptance-checklist)に概説されている標準ガイドラインに従います。
+[MR Risk Labeler](/handbook/engineering/architecture/non-linear-productivity/mr-risk-labeler/) が稼働しているプロジェクトでは、リスクに基づくコードレビューを行います。導入するまでは標準の[コードレビューガイドライン](/handbook/engineering/workflow/code-review/)に従います。
+対象となる SOX 適用外の変更では、次のようにレビューします。
 
-#### メンテナー {#maintainers}
+- **低リスク**：Duo の指摘を解決し、チェックに合格すると `@gitlab-bot` が承認します。人によるレビューは不要です。
+- **中リスク**：1 人のレビュアーがレビューします。ラベラーでメンテナー向けの手順を適用する場合は、作成者本人がレビューを担当できます。
+- **高リスク**（スキーマ変更のほか、認証・認可、請求、シークレット、顧客データ、公開 API の契約に対する重要な変更）：独立した 2 人目のレビュアーが必要です。
 
-Cells Infrastructure が所有するプロジェクトのメンテナーになるには、[メンテナーテンプレート](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/issues/new?issuable_template=maintainer)を使用して Issue を作成してください。
+SOX または FedRAMP の統制対象の変更には、必ず人による承認が必要です。
+
+マージ前に、パイプラインが成功し、セキュリティスキャンで問題が検出されず、テストが変更行のほぼすべてをカバーし、新しい動作に対する機能テストがあることを確認します。私たちは[レビュー応答の SLO](/handbook/engineering/workflow/code-review/#review-response-slo)に従い、2 営業日未満で応答します。
+
+#### CODEOWNERS とメンテナーの資格 {#codeowners-and-maintainership}
+
+チームのすべてのエンジニアが、Cells Infrastructure が所有するプロジェクトの CODEOWNERS レビュアーまたは承認者を務める資格を持っています。メンテナーになるには別の手続きが必要です。[メンテナーテンプレート](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/issues/new?issuable_template=maintainer)を使って Issue を作成してください。
 
 ### チームミーティング {#team-meetings}
 
-毎週火曜日に Cells Infrastructure は 1 時間のミーティングを行います。APAC/EMEA 0700UTC と EMEA/AMER 1100UTC のフレンドリーなタイムゾーンが交互に使われます。このミーティングの目的は次のとおりです。
+Cells Infrastructure チームは毎週火曜日に 1 時間のミーティングを開催しています。現在は 07:00 UTC（APAC/EMEA）と 11:00 UTC（EMEA/AMER）で交互に開催しています。Act 2 では、EM、直属の IC、パートナーの PM とデザイナーが、互いの時差を 3 時間以内に収める体制に移行しています。新規採用にはすでに適用し、既存チームでは FY28 Q2 までを移行期間として、無理のない範囲で進めます。体制が整ったら開催時刻を 1 つに統一する予定で、時刻は EM が確定します。このミーティングの目的は次のとおりです。
 
 - デモ
 - 技術的な決定、ブロッカーなどをチームとしてレビューしてフィードバックを得る

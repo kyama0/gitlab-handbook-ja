@@ -2,10 +2,10 @@
 title: "Application Lifecycle チームのワークフロー"
 description: "Application Lifecycle チームが作業を進める方法の概要です。"
 upstream_path: "/handbook/engineering/infrastructure-platforms/developer-experience/application-lifecycle/workflow/"
-upstream_sha: "75f4d1c53f36d399155837ac3b381b21e6a1b486"
-lastmod: "2026-12-03T23:57:32Z"
-translated_at: "2026-12-04T23:40:23+00:00"
-translator: "codex"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+lastmod: "2026-12-07T05:06:18-05:00"
+translated_at: "2026-12-09T13:02:54+00:00"
+translator: codex
 stale: false
 ---
 
@@ -385,7 +385,7 @@ graph LR
 
 - `spike` - 主に選択肢を理解するための調査と、将来提供する成果物の分割を伴う Issue。[スパイク](/handbook/product/product-processes/#spikes)は、新しいエピックで最初の Issue となることが多く、その成果で追加の Issue と直列／並列作業の順序を定義します。
 
-上記のラベルに加えて、[マージリクエストのレビュー中に使用するワークフローラベル](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/merge_requests/#workflow)および [Issue のトリアージ中に使用するラベル](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/triage/#label-glossary)も参照してください。
+上記のラベルに加えて、[マージリクエストのレビュー中に使用するワークフローラベル](/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/merge_requests/#workflow)および [Issue のトリアージ中に使用するラベル](/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/triage/#label-glossary)も参照してください。
 
 ## マイルストーンとの統合 {#milestone-integration}
 

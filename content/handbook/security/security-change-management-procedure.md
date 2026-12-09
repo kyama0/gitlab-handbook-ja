@@ -2,11 +2,11 @@
 title: "Security 変更管理手順"
 description: "Security Division の変更管理手順。"
 upstream_path: /handbook/security/security-change-management-procedure/
-upstream_sha: dae94b0752e749cce0ad81e818ba66cae5ba4a11
-translated_at: "2026-10-19T10:33:55Z"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T12:45:14+00:00"
+translator: codex
 stale: false
-lastmod: "2026-10-16T19:52:00+02:00"
+lastmod: "2026-12-01T12:49:05-06:00"
 ---
 
 ## 目的
@@ -127,7 +127,13 @@ Phase 1: アルファテスター
 
 Phase 2: ベータテスター
 
-ベータテスターグループに参加するボランティアを歓迎します！Slack の #corpsec-beta-testers チャンネルに参加してください。ベータテスターのリストは、そのチャンネルのチームメンバーのリストを使用してスクリプト経由で毎日自動的に更新されます。#corpsec-beta-testers チャンネルに参加するだけでテストには参加したくない場合は、いつでもチャンネルでその旨を述べて IT のメンバーにタグ付けするか、チャンネルから完全に退出することで、テストからオプトアウトする意思を表明してください。
+ベータテスターの参加者を募集しています。ベータテスターのデバイスには、一部のソフトウェアやセキュリティ上の変更が全体への展開に先立って適用されます。こうした変更により、予期しない動作が起きたり、作業が中断したりすることがあります。
+
+参加するには、[Lumos App Store](https://app.lumosidentity.com/app_store) で **CorpSec Beta Program** アプリを開き、`Join CorpSec Beta Program` 権限をリクエストしてください。Lumos を初めて使う場合は、[Lumos アクセスリクエストガイド](/handbook/security/corporate/systems/lumos/ar/)を参照してください。リクエストに承認は不要です。Lumos があなたを Okta の `corpsec-beta-testers` グループに追加します。CorpSec はこのグループを使ってベータ版の展開対象を指定します。
+
+参加を取りやめるには、同じアプリで `Leave CorpSec Beta Program` 権限をリクエストしてください。変更が同期されると、ベータグループから削除されます。参加を取りやめても、デバイスにインストール済みのソフトウェアや適用済みの変更はそのまま残ります。
+
+問題の報告やフィードバックは、Slack の `#corpsec-beta-testers` チャンネルに投稿してください。
 
 ベータテスターは、特定の管轄区域では国全体での実装が承認されない可能性のあるアプリケーションのテストに参加することに同意しています。そのような管轄区域にいる場合、参加はベータテストに限定され、テスト完了後、GitLab がアプリケーションの国全体での実装の承認を受けるまで、アプリケーションへのアクセスと使用は取り消されます。
 

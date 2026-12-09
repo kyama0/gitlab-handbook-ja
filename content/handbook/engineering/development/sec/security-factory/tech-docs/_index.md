@@ -1,9 +1,9 @@
 ---
 title: セキュリティテクニカルドキュメント
 upstream_path: /handbook/engineering/development/sec/security-factory/tech-docs/
-upstream_sha: c649549e971e74175edf1d5bc1190fcc86e359e6
-lastmod: "2026-08-13T15:10:33+03:00"
-translated_at: "2026-08-14T07:25:00+09:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+lastmod: "2026-12-04T11:39:43Z"
+translated_at: "2026-12-09T13:21:00+00:00"
 translator: codex
 stale: false
 ---
@@ -64,7 +64,7 @@ flowchart LR
 
 コンテキストに応じて、セキュリティレポートはデータベースに保存されるか、オンデマンドアクセスのためにレポートアーティファクトとして保持されます。
 
-ただし、境界が曖昧になる場合もあるため、[できるだけ明確に線引きするよう努めています](/handbook/engineering/development/sec/delineate-sec/#technical-boundaries)。
+担当範囲の境界が明確でない場合もあります。[Sec セクションのページ](/handbook/engineering/development/sec/)からたどれる各ステージとグループのページに、それぞれの担当範囲が記載されています。
 
 ## ClickHouse データストア
 

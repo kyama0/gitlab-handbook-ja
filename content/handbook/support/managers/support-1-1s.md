@@ -2,11 +2,11 @@
 title: サポート 1:1
 description: "Support チームの 1:1 ガイドライン"
 upstream_path: /handbook/support/managers/support-1-1s/
-upstream_sha: a2af0b1d81734a87d89ce13f0302597755181359
-translated_at: "2026-08-05T06:06:38+09:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T12:45:14+00:00"
 translator: codex
 stale: false
-lastmod: "2026-08-04T09:49:53+00:00"
+lastmod: "2026-12-07T09:58:17-05:00"
 ---
 
 ## 目的とコンテキスト
@@ -122,9 +122,9 @@ Support Engineer が議論したい活動の中には、アクティビティリ
 1. 割り当て済みチケット: `https://gitlab.zendesk.com/agent/users/{USER_ID}/assigned_tickets` `{USER_ID}` をエンジニアの ZenDesk ユーザー ID（プロフィール表示時のアドレスバーに表示）に置き換えます。
 1. コメントしたすべてのチケット: `https://gitlab.zendesk.com/agent/search/1?q=commenter%3A{USER_ID}%20order_by%3Aupdated_at%20sort%3Adesc` `{USER_ID}` をエンジニアの ZenDesk ユーザー ID に置き換えます
 1. 完了したペアリング - [ペアリング概要ページへのリンク](https://gitlab-com.gitlab.io/support/support-pairing/)
-1. バグ報告と機能リクエスト - [リンク例](/handbook/support/support-engineer-responsibilities#6-create-and-update-issues-for-bugs-and-feature-requests-weekly)
-1. ドキュメント更新 - [リンク例](/handbook/support/support-engineer-responsibilities#7-improve-documentation-and-publicly-share-knowledge-weekly)
-1. バグ修正 - [リンク例](/handbook/support/support-engineer-responsibilities#8-fix-gitlab-bugs-and-create-features-occasionally)
-1. 学習とトレーニングの進捗 - [リンク例](/handbook/support/support-engineer-responsibilities#11-develop-your-skills-through-learning-and-training-weekly)
+1. バグ報告と機能リクエスト - [リンク例](/handbook/support/support-engineer-responsibilities#create-and-update-issues-for-bugs-and-feature-requests-weekly)
+1. ドキュメント更新 - [リンク例](/handbook/support/support-engineer-responsibilities#improve-documentation-knowledge-base-and-publicly-share-knowledge-weekly)
+1. バグ修正 - [リンク例](/handbook/support/support-engineer-responsibilities#fix-gitlab-bugs-and-create-features-occasionally)
+1. 学習とトレーニングの進捗 - [リンク例](/handbook/support/support-engineer-responsibilities#develop-your-skills-through-learning-and-training-weekly)
 1. 顧客コール？（現在、この項目へのリンクはありません。前週に完了した顧客コールに触れるためのリマインダーとして含めています。）
 1. 面接？（現在、この項目へのリンクはありません。前週に完了した面接に触れるためのリマインダーとして含めています。）

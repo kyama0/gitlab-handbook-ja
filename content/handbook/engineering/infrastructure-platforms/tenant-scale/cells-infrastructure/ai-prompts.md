@@ -2,11 +2,11 @@
 title: "AI プロンプト"
 description: "チームが使用する Duo やその他の AI ツール向けの有用なプロンプトライブラリ"
 upstream_path: "/handbook/engineering/infrastructure-platforms/tenant-scale/cells-infrastructure/ai-prompts/"
-upstream_sha: "0e6f01390a34aeb6706ace17d8d3c50e74e82d0d"
-translated_at: "2026-04-28T00:00:00Z"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T12:59:14+00:00"
+translator: codex
 stale: false
-lastmod: "2025-11-24T10:33:46+13:00"
+lastmod: "2026-12-07T23:02:17+05:30"
 ---
 
 ← [Cells Infrastructure チームに戻る](index.md)
@@ -20,32 +20,32 @@ lastmod: "2025-11-24T10:33:46+13:00"
 [Issue ステータスリファレンス](index.md#issue-status-reference)に従って、Issue が開発に向けて準備できているかを評価するためにこのプロンプトを使用します:
 
 ```markdown
-以下のチェックリストに基づいてこの Issue を評価し、推奨事項を提供してください
+Evaluate this issue based on the following checklist and provide recommendations
 
-### 主要要件
-- [ ] **コンテキスト**: チーム/セクションがラベルで識別されているか?
-- [ ] **問題**: 現在の状態と望ましい状態が明確か?
-- [ ] **アクション**: チェックボックスまたは明確な選択肢を伴う次のステップがあるか?
-- [ ] **リンク**: 親 Epic/イニシアチブが参照されているか?
-- [ ] **具体性**: 既知の場合は正確なコンポーネント/テーブル/インデックス/設定名が提供されているか?
+### Core Requirements
+- [ ] **Context**: Team/section identified with labels?
+- [ ] **Problem**: Clear current vs desired state?
+- [ ] **Action**: Next steps with checkboxes or clear options?
+- [ ] **Links**: Parent epic/initiative referenced?
+- [ ] **Specifics**: Exact component/table/index/config names provided where known?
 
-### ディスカッション Issue が持つべき要素
-- [ ] **質問**: 入力が必要な具体的な項目がリストアップされているか?
-- [ ] **ステークホルダー**: 関与理由とともにタグ付けされているか?
-- [ ] **タイムライン**: 決定またはアクションのタイムラインが示されているか?
+### Discussion Issues Must Have
+- [ ] **Questions**: Specific items needing input listed?
+- [ ] **Stakeholders**: Tagged with reason for involvement?
+- [ ] **Timeline**: Decision or action timeline indicated?
 
-### 存在すべきラベル
-- [ ] カテゴリラベル（例: `Category:Cell`）
-- [ ] チーム/グループラベル（例: `group::cells infrastructure`）
-- [ ] タイプラベル（例: `type::maintenance`）
+### Labels Present
+- [ ] Category label (e.g., `Category:Cell`)
+- [ ] Team/group label (e.g., `group::cells infrastructure`)
+- [ ] Type label (e.g., `type::maintenance`)
 
-### コミュニケーション
-- [ ] リソース/ドキュメントがリンクされているか?
+### Communication
+- [ ] Resources/documentation linked?
 
-## スコア
-- **準備完了**: 80%以上チェック済み
-- **要改善**: 50〜79%チェック済み
-- **未準備**: 50%未満チェック済み
+## Score
+- **Ready**: 80%+ checked
+- **Needs work**: 50-79% checked
+- **Not ready**: <50% checked
 ```
 
 ### Issue の更新
@@ -53,13 +53,13 @@ lastmod: "2025-11-24T10:33:46+13:00"
 私たちの[開発ワークフロー](index.md#development-workflow)の一部として、週次の Issue 更新に使用するプロンプトです:
 
 ```markdown
-Issue のディスカッションと MR の進捗を確認し、直近 7 日間の活動の非常に簡潔なサマリーをリンク付きで提供してください。
+Can you provide a status update for this issue by looking at issue discussion and MR progress to give a very concise summary of last 7 days activity. Include links.
 ```
 
 ### クローズ時の Issue サマリー
 
 ```markdown
-クローズ時に Issue の説明に記載する簡潔なサマリーを提供してください。研究、議論、またはデータが参照されたスレッドへの参照を含め、適切な場合はサマリーテーブルを作成してください。
+Provide a concise summary to put in issue description upon close, include reference to any threads where research, discussion or data was referenced, create a summary table where appropriate
 ```
 
 ## 開発 & コードレビュー
@@ -69,13 +69,13 @@ Issue のディスカッションと MR の進捗を確認し、直近 7 日間�
 このプロンプトはマージリクエストのテスト計画を作成するのに役立ちます。通常、テストアプローチを指定するための改善が必要です:
 
 ```markdown
-このマージリクエストの手動テスト計画を作成して、自分で実行できるようにしてください。
+Create a manual testing plan for this merge request so I can run it myself.
 ```
 
 特定のシナリオ向けの改善例:
 
 ```markdown
-追加された新しい protofile に対して grpcurl を使った手動テスト計画を作成してください。
+Create a manual testing plan using grpcurl for the new protofiles that are added.
 ```
 
 ### コードレビューと説明
@@ -83,13 +83,22 @@ Issue のディスカッションと MR の進捗を確認し、直近 7 日間�
 コードレビュー中に変更を理解するためにこのプロンプトを使用します:
 
 ```markdown
-ファイル X の変更はなぜ必要ですか？何をしているのですか？
+Why are the changes in file X needed? What are they doing?
 ```
 
 より包括的な分析のための代替プロンプト:
 
 ```markdown
-これらの変更が何をしているのか、なぜ必要なのか、そして現在のアプローチに対してどのような他の選択肢があるかを説明してください。
+explain what these changes are doing, why they are necessary, and what other possible alternatives to the current approach are.
+```
+
+### 実装をエージェントに委任する {#delegating-implementation}
+
+時間のかかる実装タスクを、自分でコードを書く代わりにエージェントに丸ごと任せるには、次のプロンプトを使います。
+
+```markdown
+Implement <issue or MR link>: write the code, write or update tests, and open a merge
+request. Run the relevant tests locally and fix any failures before handing back.
 ```
 
 ### ドキュメントの更新
@@ -97,7 +106,7 @@ Issue のディスカッションと MR の進捗を確認し、直近 7 日間�
 マージリクエスト中に、ドキュメントの更新が必要かどうかを確認します:
 
 ```markdown
-どこかのドキュメントを更新する必要はありますか？
+Should I update any documentation anywhere?
 ```
 
 ## チームレポーティング & コミュニケーション
@@ -107,7 +116,7 @@ Issue のディスカッションと MR の進捗を確認し、直近 7 日間�
 私たちの[チームミーティング](index.md#team-meetings)やグランドレビューの更新向けにステータスレポートを生成するためにこのプロンプトを使用します:
 
 ```markdown
-このマークダウンテンプレートを使用して、Cells Infrastructure の最新の Epic 更新を基に今週のサマリーを作成してください。リンクを含めてください。
+Using this markdown template write a summary for cells infrastructure this week using the most recent epic updates in cells infrastructure. Include links.
 
 2025-xx-xx Update for Grand Review
 :issue-blocked: Help Needed / Blockers

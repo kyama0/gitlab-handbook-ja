@@ -2,11 +2,11 @@
 title: Application Security Testing, Composition Analysis
 description: "GitLab の Composition Analysis グループは、コンテナスキャン、依存関係スキャン、ライセンスコンプライアンスを行うソリューションの開発を担当しています。"
 upstream_path: /handbook/engineering/development/sec/security-factory/composition-analysis/
-upstream_sha: 8fce82673398dbfad74c667e7b35eb75d101d55d
-translated_at: "2026-11-14T08:44:55+00:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T13:21:00+00:00"
 translator: codex
 stale: false
-lastmod: "2026-11-09T10:45:45+01:00"
+lastmod: "2026-12-09T09:09:07+01:00"
 ---
 
 ## Composition Analysis
@@ -82,6 +82,8 @@ Issue の進捗を伝えるために [Issue のヘルスステータス機能](h
 
 [ローテーションスケジュール](https://gitlab.com/groups/gitlab-org/secure/-/epics/2#schedule)は、GitLab [プロダクトマイルストーン](/handbook/product/product-processes/#understanding-milestones-and-releases)の開始／終了日を使用した開発サイクルに従います。スケジュール作成時、エンジニアリングマネージャーはエンジニアが連続してローテーションを行う回数を最小限に抑えるよう努めるべきです。
 
+当番のエンジニアには、こうしたタスクの初期対応にエージェントを使うことが期待されます。たとえば、報告された脆弱性を調べて却下理由や修正案の草案を作る、依存関係、ベースイメージ、上流のスキャナーを更新するマージリクエストを作成する、サポート依頼への回答を下書きするといった作業です。当番のエンジニアがエージェントの作業を確認して判断を下し、結果に責任を持ちます。
+
 ローテーション中に行っているアクションを追跡し、対応する Issue にメモを追加してください（例：ローカルで実行したツールコマンドのコピー、プロジェクトとプロセスへの関連する変更の共有など）。
 この目的のために [Reaction Rotation Issue テンプレート](https://gitlab.com/gitlab-org/secure/general/-/blob/master/.gitlab/issue_templates/Reaction%20Rotation%20SCA.md?ref_type=heads)を使用できます。
 
@@ -98,7 +100,7 @@ Issue の進捗を伝えるために [Issue のヘルスステータス機能](h
    1. アプリケーション依存関係
    1. プログラミング言語
 1. スケジュールされたセキュリティ Issue をリファインします。
-1. 自動化やツールの作成または更新を検討します（セキュリティ、メンテナーシップ、サポートに関連するもの！）
+1. 自動化やツールの作成・更新を検討します（セキュリティ、メンテナンス、サポートに関係するものなら何でも！）
 
 #### 責務 - サポート
 
@@ -117,7 +119,7 @@ Issue の進捗を伝えるために [Issue のヘルスステータス機能](h
 
 これらの項目はマイルストーン全体を通じて継続的にトリアージされる必要があります。つまり、週に複数回確認する必要があります。
 
-#### 責務 - メンテナーシップ
+#### 責務 - メンテナンス {#responsibilities---maintenance}
 
 1. コミュニティコントリビューターと連携して[マージリクエスト](https://gitlab.com/groups/gitlab-org/-/merge_requests?scope=all&state=opened&label_name[]=group%3A%3Acomposition%20analysis&label_name[]=Community%20contribution)を完成に向けて進めます（[コミュニティコントリビューショントリアージプロセス](/handbook/engineering/infrastructure-platforms/developer-experience/merge-request-triage/)の詳細情報）。
 1. [License Alias Generator](https://gitlab.com/gitlab-org/security-products/license-db/license-alias-generator/-/tree/main?ref_type=heads) ツールを実行して[既知のエイリアス](https://gitlab.com/gitlab-org/security-products/license-db/license-processor/-/blob/main/data/aliases.go?ref_type=heads)のリストを更新します。手順は[こちら](https://gitlab.com/gitlab-org/security-products/license-db/license-alias-generator/-/tree/main?ref_type=heads#workflow)で確認できます。このアクションはマイルストーン中に 1 回実行してください。
@@ -129,7 +131,7 @@ Issue の進捗を伝えるために [Issue のヘルスステータス機能](h
     1. プログラミング言語。
 1. テストの失敗を確認します。関連する Slack チャンネルを確認します（[#g_ast-composition-analysis-alerts](https://gitlab.slack.com/archives/C04UX9MQNSJ)、[#s_ast-alerts](https://gitlab.slack.com/archives/CAU9SFKNU)）。
 1. リリース失敗について最新のパイプラインを確認します。自動リリースプロセスの実行を妨げる Issue がある場合は、[リリース失敗エスカレーションプロセス](#release-failure-process)を開始します。
-1. 自動化やツールの作成または更新を検討します（セキュリティ、メンテナーシップ、サポートに関連するもの！）。
+1. 自動化やツールの作成・更新を検討します（セキュリティ、メンテナンス、サポートに関係するものなら何でも！）。
 1. license-db プロジェクトの失敗とエラーを監視し、これらの項目に関するコミュニケーションには `#f_licese_database` Slack チャンネルを使用して、他のチームメンバーがサポートを提供できるようにします。
 1. license-db インフラでのインシデントについて Slack チャンネル `#g_ast-composition-analysis-alerts` を監視します。
         - インシデントが発生した場合、対応中であることを示すために :eye: でリアクションしてください。
@@ -367,7 +369,7 @@ Issue が作成されたら、追跡を容易にするために[脆弱性のリ�
     /label ~"Category:License Compliance"
     ```
 
-1. インシデントをメンテナーシップリアクションローテーション中のエンジニアに割り当てます。
+1. 現在対応ローテーションの当番に入っているエンジニアにインシデントを割り当てます。
 1. [クイックアクション](https://docs.gitlab.com/ee/operations/incident_management/linked_resources.html#using-a-quick-action)で関連する Issue や Zoom ミーティングをリンクしてインシデントのタイムラインイベントを記録します。インシデントの開始、検出、解決、およびインシデント対応の一部としてハイライトする価値があると思う他のイベントについてイベントが存在することを確認します。
 1. Issue の修正時に、解決の詳細なサマリーと完了すべき初期フォローアップアクションを含めます。最後に、インシデントのエントリをグループ全体でレビューできるように、週次 Composition Analysis グループミーティングに追加します。
 
@@ -384,7 +386,11 @@ Issue が作成されたら、追跡を容易にするために[脆弱性のリ�
 
 ### コードレビュー
 
-Composition Analysis グループに参加すると、チームメンバーはグループが管理するすべての[プロジェクト](#projects)のレビュアーまたはメンテナーになることが想定されます。メンテナーになるプロセスは、一般的な[コードレビューガイドライン](/handbook/engineering/workflow/code-review/#how-to-become-a-project-maintainer)に説明されています。
+私たちは[リスクに基づくレビュー](/handbook/engineering/workflow/code-review/#risk-based-review)に従います。低リスクの変更は、GitLab Duo の指摘に対応し、すべての必須チェックに合格するとマージされます。中リスクの変更には、作成者以外のグループメンバー 1 人によるレビューが必要です。高リスクの変更には、独立した 2 人目のレビュアーが必要です。SOX などのコンプライアンス統制の対象となる変更には、引き続き所定のレビューと承認が必要です。社外のコミュニティからのコントリビューション、FedRAMP の統制対象の変更、法律・規制・契約で求められる変更には、必ず人による承認が必要です。
+
+レビューのサイクルタイムを 24 時間以内にすることを目指しています。間に合わない場合は、別のレビュアーが引き継げるよう、マージリクエストでその旨を伝えてください。
+
+Composition Analysis グループに参加すると、チームメンバーはグループが管理するすべての[プロジェクト](#projects)にレビュアーとコードオーナーとして追加されます。これにより、グループのすべてのエンジニアがレビューと承認を行えます。承認資格をメンテナー以外にも広げています。`gitlab-org/gitlab` などグループ外のプロジェクトには、[コードレビューガイドライン](/handbook/engineering/workflow/code-review/)に記載のルールが適用されます。
 
 ## プロジェクト {#projects}
 
@@ -476,7 +482,7 @@ OCS モジュールは `Environments` グループが管理する [`gitlab-agent
 
 #### アップストリームスキャナーの更新 {#updating-an-upstream-scanner}
 
-アップストリームスキャナーの新しいリリースは月次で確認しており、[リリース Issue](https://gitlab.com/gitlab-org/security-products/release/-/blob/master/scripts/templates/release_issue.md.erb)の一部として行います。更新が利用可能な場合は、[スキャナー更新 Issue テンプレート](https://gitlab.com/gitlab-org/security-products/release/-/blob/master/scripts/templates/update_scanner_issue.md.erb)を使用して新しい Issue が作成され、次のマイルストーンに追加されます。
+上流のスキャナーの新しいリリースを毎月確認します。更新があれば、[スキャナー更新用の Issue テンプレート](https://gitlab.com/gitlab-org/security-products/release/-/blob/master/scripts/templates/update_scanner_issue.md.erb)を使って Issue を作成し、次のマイルストーンに追加します。
 
 ##### アップストリームツールとアナライザーのリスト
 
@@ -516,6 +522,8 @@ FIPS イメージをテストするために、独自のランナーインスタ
 - [Multi Container Scanning メトリクス](https://10az.online.tableau.com/#/site/gitlab/views/PDSecMetricHub/StandardView?:iid=1)
 - [Code Security Adoption ダッシュボード](https://code-security-adoption-dashboard-5959a6.gitlab.io/)
 - [GLAM 同期ログダッシュボード](https://log.gprd.gitlab.net/app/r/s/whjHw)
+- [package-versions 同期データベースのメトリクス](https://dashboards.gitlab.net/d/pkg-versions-sync-health/package-versions-sync3a-database-and-worker-health?orgId=1&var-PROMETHEUS_DS=mimir-gitlab-gprd&var-environment=gprd)
+- [package-versions 同期データベースのログ](https://log.gprd.gitlab.net/app/dashboards#/view/pkg-versions-sync-gprd)
 
 ## 関連リソース
 

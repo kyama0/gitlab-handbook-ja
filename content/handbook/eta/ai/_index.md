@@ -2,11 +2,11 @@
 title: "Enterprise AI"
 description: "Enterprise AI は、AI ツール、ガバナンス、そしてあらゆる部門で AI の活用を拡大するオペレーティングモデルを担う GitLab の中央プラットフォームチームです。"
 upstream_path: "/handbook/eta/ai/"
-upstream_sha: "ab93800e4c241789ac67785899fa20ffa1eb0854"
-translated_at: "2026-11-05T14:33:39.824673+00:00"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T12:47:33+00:00"
+translator: codex
 stale: false
-lastmod: "2026-11-04T20:19:30+01:00"
+lastmod: "2026-12-05T00:22:20Z"
 ---
 
 ## Enterprise AI が存在する目的 {#what-enterprise-ai-exists-to-do}
@@ -23,7 +23,7 @@ GitLab は AI ファーストの会社になりつつあります。Enterprise A
 
 ## どう運営するか {#how-we-operate}
 
-私たちは Hub and Spoke and Hub モデルで働いています。Enterprise AI はプラットフォーム Hub です。各部門には、AI Transformation Owner（ATO）が率いるスポークがあり、プラットフォームのケイパビリティをその部門の優先事項に接続します。各部門の中には、Hub of Champions があり、日々の業務にプラクティスとパターンを持ち込みます。完全なオペレーティングモデルについては [Hub and Spoke](/handbook/eta/ai/strategy/hub-and-spoke/)を参照してください。
+私たちは Hub and Spoke モデルで運営しています。Enterprise AI はプラットフォーム Hub です。各部門には、AI Transformation Owner（ATO）が率いるスポークがあり、プラットフォームのケイパビリティをその部門の優先事項に接続します。各部門の中には、Hub of Champions があり、日々の業務にプラクティスとパターンを持ち込みます。完全なオペレーティングモデルについては [Hub and Spoke](/handbook/eta/ai/strategy/hub-and-spoke/)を参照してください。
 
 ## 私たちのツール {#our-tools}
 

@@ -2,11 +2,11 @@
 title: "AI プロンプト"
 description: "チームが使用する Duo とその他の AI ツール向けの便利なプロンプトライブラリ"
 upstream_path: /handbook/engineering/infrastructure-platforms/tenant-scale/organizations/ai-prompts/
-upstream_sha: 68426776f854464b95a942162d83ddb29afbcf7d
-translated_at: "2026-09-04T03:19:08Z"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T12:59:14+00:00"
+translator: codex
 stale: false
-lastmod: "2026-07-06T11:54:22+02:00"
+lastmod: "2026-12-07T23:02:17+05:30"
 ---
 
 ## サポートローテーション引き継ぎプロンプト
@@ -81,6 +81,20 @@ Issue）にリンクされています。複数の MR（!203618、!203621、!204
   `last_repository_check_failed` フィルターのリグレッション修正を完了します。（*信頼度：95%*）
 - @smaglangit（*信頼度：90%*）：厳しいスケジュール（コードカットオフまで 2 日）を考慮し、
   修正が 18.4 マイルストーンに含まれるようにします。（*信頼度：85%*）
+
+</details>
+
+## 実装をエージェントに委任する {#delegating-implementation}
+
+時間のかかる実装タスクを、自分でコードを書く代わりにエージェントに丸ごと任せるには、次のプロンプトを使います。
+
+<details>
+<summary>プロンプトテキスト</summary>
+
+```text
+Implement <issue or MR link>: write the code, write or update tests, and open a merge
+request. Run the relevant tests locally and fix any failures before handing back.
+```
 
 </details>
 
@@ -262,7 +276,7 @@ Visit each MR to review and submit the draft comments.
 
 ## MR レビュー
 
-スタッフレベルのメンテナーとして、[Conventional Comments](https://conventionalcomments.org/) 形式を使用して単一の GitLab マージリクエストをレビューし、関連する diff 行に指摘事項を下書きノートとして投稿します。Ruby の品質チェック、データベースマイグレーション、テストカバレッジ、セキュリティガイダンスを扱います。
+スタッフレベルのメンテナーとして、[Conventional Comments](https://conventionalcomments.org/) 形式を使用して単一の GitLab マージリクエストをレビューし、関連する diff 行に指摘事項を下書きノートとして投稿します。Ruby の品質チェック、データベースマイグレーション、テストカバレッジ、セキュリティガイダンスを扱います。このプロンプトは、人によるレビューが必要な中リスクと高リスクの変更に使ってください。低リスクの変更は、Duo の指摘に対応し、チェックに合格すれば自動マージできます。
 
 <details>
 <summary>プロンプトテキスト</summary>

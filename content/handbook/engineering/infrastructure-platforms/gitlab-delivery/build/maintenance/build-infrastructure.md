@@ -2,17 +2,17 @@
 title: "Distribution チームのインフラとメンテナンス - ビルドインフラ"
 description: "Distributionチームのビルドノードの詳細とメンテナンスタスク"
 upstream_path: "/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/maintenance/build-infrastructure/"
-upstream_sha: "0e6f01390a34aeb6706ace17d8d3c50e74e82d0d"
-translated_at: "2026-04-28T23:09:27Z"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T13:00:51+00:00"
+translator: codex
 stale: false
-lastmod: "2025-06-17T15:59:37+10:00"
+lastmod: "2026-12-03T19:04:26Z"
 ---
 
 ## 共通リンク
 
-- [Distribution チームのHandbook](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/)
-- [Distribution チームのインフラとメンテナンスHandbook](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/maintenance/)
+- [Build チームのハンドブック](/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/)
+- [Build チームのインフラとメンテナンス](/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/maintenance/)
 
 ## ビルドインフラ
 
@@ -64,7 +64,7 @@ NOTE: これらのランナーマネージャーにはまだブルー/グリー�
 - [Chef Vault](https://vault.gitlab.net/)内の特定フォルダーへのアクセス権。
 - [ops chef repo](https://gitlab.com/gitlab-com/gl-infra/chef-repo)のmasterへのマージ権限。
   これは通常チームメンバーには付与されていません。そのため MR を作成後、アクセス権を持つ人物
-  （主に Infrastructure チームのメンバー）にレビューとマージを依頼してください。
+  （主に Infrastructure チームのメンバー）にレビューとマージを依頼してください。chef リポジトリの承認ルールはそのオーナーが定めます。このリポジトリへの変更は、[変更管理プロセス](/handbook/engineering/infrastructure-platforms/change-management/)の対象になる場合があります。
 
 #### GitLab CI ランナーのバージョン変更
 
@@ -72,7 +72,7 @@ NOTE: これらのランナーマネージャーにはまだブルー/グリー�
 
    1. ランナーのバージョンを更新するchef repoへの新しいマージリクエストを作成します。
 
-   1. CI がパスし、別のチームメンバーによるレビューが完了していることを確認します。
+   1. 必須チェックに合格したことを確認します。Runner のバージョン更新は中リスクで、レビュアーが 1 人必要です。chef リポジトリ独自の承認ルールにも従ってください。
 
    1. 変更をchef repoにマージします。
 

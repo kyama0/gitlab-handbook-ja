@@ -2,11 +2,11 @@
 title: "エンジニアリングワークフロー"
 description: "このドキュメントは GitLab Inc. において Issue を扱うすべての人のワークフローを説明します。"
 upstream_path: "/handbook/engineering/workflow/"
-upstream_sha: "2acb6a36f5913874b3efaee9e3cfab167323ea96"
-translated_at: "2026-12-05T08:25:50+00:00"
-translator: "claude"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T12:57:13+00:00"
+translator: codex
 stale: false
-lastmod: "2026-12-02T15:57:38-06:00"
+lastmod: "2026-12-09T13:43:17+02:00"
 ---
 
 このドキュメントは GitLab Inc. において Issue を扱うすべての人のワークフローを説明します。
@@ -229,7 +229,7 @@ GitLab でセキュリティ Issue を見つけた場合は、関連する Secur
    - Issue に `workflow::in dev` ラベルを追加します。
    - Issue 内の **Create merge request** ボタンをクリックしてマージリクエスト (MR) を作成します。これにより、Issue のラベル、マイルストーン、タイトルを持つ MR が作成されます。また、作成されたばかりの MR が Issue に関連付けられます。
    - MR を自分にアサインします。
-   - エージェントを使ってコードを書き、テストし、改善します。可能な場合は、時間のかかる作業をひとまとまりにして委任します。[AI 支援開発プレイブック](ai-assisted-development.md)を参照してください。FY28（2027 年 2 月）からは、すべてのエンジニアがコードを手作業で編集する代わりに、この方法で開発することが期待されます。
+   - エージェントを使ってコードを書き、テストし、改善します。可能な場合は、時間のかかる作業をひとまとまりにして委任します。[AI 支援開発プレイブック](ai-assisted-development/_index.md)を参照してください。FY28（2027 年 2 月）からは、すべてのエンジニアがコードを手作業で編集する代わりに、この方法で開発することが期待されます。
    - 準備が整い、GitLab の[完了の定義](https://docs.gitlab.com/ee/development/contributing/merge_request_workflow.html#definition-of-done)を満たし、パイプラインが成功するまで MR に取り組みます。
    - 説明を編集し、**Remove the Draft: prefix from the title** ボタンをクリックします。
    - [リスクベースのレビュー](code-review.md#risk-based-review)に従い、変更のリスクに応じたレビューを受けます。この方式に対応するプロジェクトでは、低リスクの変更は GitLab Duo の指摘に対応し、必須チェックをすべて通過すれば、人間のレビューを経ずにマージできます。それ以外の場合は以下の手順に進みます。

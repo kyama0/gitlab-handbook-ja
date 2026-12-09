@@ -2,9 +2,9 @@
 title: "Context Layer のセットアップ"
 description: "GitLab AI Context Layer を通じてビジネス上の質問をするために、Claude Desktop、Claude Code、OpenCode をセットアップする方法"
 upstream_path: /handbook/enterprise-data/ai/context-layer/setup/
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-lastmod: "2026-10-28T11:12:14-06:00"
-translated_at: "2026-11-01T18:28:14+00:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+lastmod: "2026-12-07T04:36:56-06:00"
+translated_at: "2026-12-09T12:54:31+00:00"
 translator: codex
 stale: false
 ---
@@ -149,7 +149,7 @@ OpenCode を起動し、セッション内でデータに関する質問をし�
 | Claude または OpenCode が Okta での再ログインを求める | Okta と Snowflake のセッションが期限切れになった | Okta ログインを完了します。セッションの有効期間に応じて発生する、想定どおりの動作です |
 | Claude Desktop に `/snowflake-query-guidance` が表示されない | ETA, Enterprise Data プラグインが無効になっている | **Customize**、**Plugins** でプラグインを有効にします |
 | Claude Code の `/skills` に `ent-data:snowflake-query-guidance` が表示されない | Claude Desktop でプラグインが無効になっているか、Claude Code がまだ認識していない | Claude Desktop でプラグインが有効であることを確認し、Claude Code を再起動します |
-| エージェントが、使用中のロールにはオブジェクトへのアクセス権がないと伝える | Snowflake ロールにそのビューへのアクセス権がない | [Lumos](/handbook/security/corporate/systems/lumos/ar/)から必要なアクセス権を申請します |
+| エージェントが、使用中のロールにオブジェクトへのアクセス権がないと伝える | Snowflake ロールにそのテーブルまたはビューへのアクセス権がありません | [Lumos](/handbook/security/corporate/systems/lumos/ar/) で必要なアクセス権を申請してください |
 | Claude Code または OpenCode が Snowflake の権限不足エラーを返す | `~/.snowflake/config.toml` の接続で指定したロールにオブジェクトへのアクセス権がないか、Analyst または Analyst Safe ロールになっていない | 接続のロールを確認し、不足するアクセス権を [Lumos](/handbook/security/corporate/systems/lumos/ar/)から申請します |
 | `snow connection test` が失敗する | Snowflake CLI がインストールされていないか、`~/.snowflake/config.toml` が存在しない、または誤っている | [Snowflake CLI](/handbook/enterprise-data/platform/snowflake/snowflake-cli/)のページに従ってから、再度テストします |
 | OpenCode が `snowflake-query-guidance` を使用しない | スキルディレクトリにスキルへのリンクがない | [手順 3](#step-3-add-the-snowflake-query-guidance-skill)を繰り返し、`ls -la ~/agents/skills/` でリンクが表示されることを確認します |

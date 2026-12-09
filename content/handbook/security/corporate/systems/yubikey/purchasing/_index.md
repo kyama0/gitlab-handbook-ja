@@ -2,11 +2,11 @@
 title: "Yubikey セルフサービス購入ガイド"
 description: "中央管理された発注ポータルから YubiKey をセルフサービスで購入できます。GitLab が発送をサポートしていない国向けに IT による事前承認がない限り、YubiKey を個別に購入して経費精算することはできません。"
 upstream_path: /handbook/security/corporate/systems/yubikey/purchasing/
-upstream_sha: 82fbf0e2626c904de9d6bd562ea4359a0c7e8ab2
-translated_at: "2026-07-09T11:05:06+09:00"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T12:45:14+00:00"
+translator: codex
 stale: false
-lastmod: "2026-07-08T14:46:05-04:00"
+lastmod: "2026-12-09T13:41:00+11:00"
 ---
 
 > FY25-Q1 において、IT は最新世代の YubiKey 5 FIPS キーをエンジニアリング、プロダクト、セキュリティ各部門のすべてのチームメンバーに大規模配布しました。これらの部門は、FY25-Q2 に IT がシステム構成変更管理を完了した後、2FA に YubiKey の使用が必須となります。
@@ -19,13 +19,14 @@ lastmod: "2026-07-08T14:46:05-04:00"
 
 以下のプロセスでプライマリの YubiKey をセルフサービスで注文できます。バックアップキーの注文については、近い将来イテレーションを進めていく予定です。
 
-YubiKey の交換、または初めての YubiKey が必要な場合は、お住まいの国が[サポート対象国](#countries)のリストに含まれていることを確認してください。お住まいの国が[サポート対象外の国](#unsupported-countries)に含まれている場合や質問がある場合は、Slack の Compass app（上部検索バーに「Compass」と入力して探します）経由で IT に連絡するか、it-help@gitlab.com までメールしてください。
+YubiKey の交換、または初めての YubiKey が必要な場合は、お住まいの国が[サポート対象国](#countries)のリストに含まれていることを確認してください。お住まいの国が[サポート対象外の国](#unsupported-countries)に含まれている場合や質問がある場合は、Slack の `#security_help` チャンネルで CorpSec に連絡してください。
 
 1. Slack を開きます。
 2. 任意のメッセージまたはチャンネルで `/yubikey` と入力します。
 3. セルフサービス注文フォームが開くので、入力します。
     > これは中央管理された発注ポータルに接続されています。注文は GitLab が一括で支払うため、経費精算を提出する必要はありません。
-4. ベンダーの処理に数日かかる場合があります。YubiKey が発送されると、確認メールが届きます。
+4. フォームを送信しても、確認通知や受付番号はすぐには届きません。注文の詳細と確認通知が届くまで最大 48 時間お待ちください。その間に再注文しないでください。YubiKey の発送時にも確認メールが届きます。
+    > 48 時間が経過しても連絡がない場合は、再注文せず、Slack の `#security_help` チャンネルで CorpSec に連絡してください。
 5. お住まいの国にもよりますが、通常 2 週間以内に YubiKey を受け取れます。
 
 ## YubiKey 調達ポリシー
@@ -46,7 +47,7 @@ YubiKey の交換、または初めての YubiKey が必要な場合は、お住
 
 そこで私たちは、3 ポート + MagSafe 電源を持つ 14 インチ／16 インチの MacBook Pro を使用するチームメンバーに焦点を移しました。エンジニアリング、プロダクト、セキュリティの各部門は、Okta にない幅広いアプリケーション、インフラ、バックエンドシステムにアクセスするため、そこに注力しています。
 
-<img src="/images/security/corporate/systems/yubikey/yubikey-mac-13.jpg" alt="YubiKey Models" style="border: 1px #888 solid; padding: 3px;" /><br />
+<img src="/images/security/corporate/systems/yubikey/yubikey-mac-13.jpg" alt="YubiKey のモデル" style="border: 1px #888 solid; padding: 3px;" /><br />
 
 #### Linux ユーザー
 
@@ -56,11 +57,11 @@ Linux ラップトップを使用するチームメンバーは、すべての 2
 
 GitLab 支給の MacBook を持たず、1Password（GitLab がライセンス提供）をインストールできない一時的なサービスプロバイダーには、Okta および付与されたサービスへの認証用に YubiKey を発送できます。これは、Windows デバイスを使用するサードパーティのサービスプロバイダーでよくあるニーズです。
 
-Slack の Compass app（上部検索バーに「Compass」と入力して探します）経由で IT に連絡するか、it-help@gitlab.com までメールしてください。
+Slack の `#security_help` チャンネルで CorpSec に連絡してください。
 
 ### YubiKey モデル
 
-<img src="/images/security/corporate/systems/yubikey/yubikey-models.jpg" alt="YubiKey Models" style="border: 1px #888 solid; padding: 3px;" /><br />
+<img src="/images/security/corporate/systems/yubikey/yubikey-models.jpg" alt="YubiKey のモデル" style="border: 1px #888 solid; padding: 3px;" /><br />
 
 #### YubiKey 5C Nano FIPS
 

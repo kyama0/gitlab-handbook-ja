@@ -3,11 +3,11 @@ title: Upstream Studios
 description: >-
   Upstream Studios は GitLab のフルスタックエクスペリエンス組織です。私たちが構想し、デザインし、ドキュメント化し、出荷します—プロダクト、エンジニアリング、マーケティングを横断して連携し、品質を継続的にデプロイメントとして届けます。
 upstream_path: /handbook/upstream-studios/
-upstream_sha: 218be56e3af6271bf83b5e3eaf3d42f1f057a320
-translated_at: "2026-12-05T10:32:35+09:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T12:45:14+00:00"
 translator: codex
 stale: false
-lastmod: "2026-12-03T12:47:46-06:00"
+lastmod: "2026-12-08T16:36:28-08:00"
 ---
 
 私たちはリサーチ、デザイン、フロントエンドエンジニアリング、ドキュメント、ブランドを統合された配信パイプラインに組み込み、最初の印象から最終的なデプロイメントまで、お客様が GitLab を体験する方法を形作ります。
@@ -91,6 +91,8 @@ Product Designer にとって、出荷とは、モックアップを Engineering
 私たちは共に勝ちます。
 
 ## 私たちの原則
+
+これらの原則は私たちの仕事の進め方を定めます。私たちが作ったものを評価するときは、[デザインの指針](/handbook/upstream-studios/design-truths/)を基準にします。
 
 ### 出荷へのバイアス
 

@@ -4,11 +4,11 @@ description: >-
   Sec セクションは、GitLab DevOps プラットフォームの Secure および
   Software Supply Chain Security 機能に取り組む開発チームで構成されています。
 upstream_path: /handbook/engineering/development/sec/
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-translated_at: "2026-11-01T08:13:24+00:00"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T13:05:28+00:00"
+translator: codex
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-04T11:39:43Z"
 ---
 
 ## リーダーシップ {#leadership}
@@ -17,7 +17,7 @@ lastmod: "2026-10-30T14:17:26-04:00"
 
 | ステージ | リード |
 | --- | --- |
-| [Security Factory](security-factory/) | Maw Wildpaner（`@maw`、暫定） |
+| [Security Factory](security-factory/) | Chen Gour-Arie（`@cgourarie`） |
 | [Security Governance](security-governance/) | Mohamed Waseem（`@mwaseem5`） |
 | [Security Platform](security-platform/) | Mark Mishaev（`@mmishaev`） |
 
@@ -63,10 +63,7 @@ Software Supply Chain Security の各ステージを置き換えました。こ�
 
 ## オンコール {#on-call}
 
-Sec は、Security Platform と Security Governance のチームにまたがる共有オンコールローテーションを
-運用しています。[Sec オンコールハンドブック](oncall/)を参照してください。
-
-機能ごとに EM と PM の DRI を明確にすることが重要です。特に明らかでない場合はなおさらです。これは専用の[境界定義ページ](delineate-sec.html)に文書化されています。
+Security Platform と Security Governance の各チームは、自分たちがリリースするサービスについて、最初のコミットから本番運用まで責任を持ち、オンコールも担当します。両ステージの各チームは 1 つのオンコールローテーションを共有しています。[Sec オンコールハンドブック](oncall/)を参照してください。
 
 ## AI プロンプト {#ai-prompts}
 
@@ -118,14 +115,17 @@ Sec は、Security Platform と Security Governance のチームにまたがる�
 1. プロジェクトに[CODEOWNERS](https://docs.gitlab.com/ee/user/project/codeowners/)ファイルを追加します。例:
 
    ```shell
-   [Maintainers]
-   * @gitlab-org/maintainers/container-scanning
-
-   ^[Reviewers]
+   [Code owners]
    * @gitlab-org/secure/static-analysis
+
+   [High risk][2]
+   /.gitlab/CODEOWNERS @gitlab-org/secure/static-analysis
+   /path/to/high-risk/code/ @gitlab-org/secure/static-analysis
    ```
 
-   `CODEOWNERS` ファイルで使用するための[専用メンテナーグループ](https://gitlab.com/groups/gitlab-org/maintainers)を作成することをお勧めします。
+   チームのグループをコードオーナーに指定し、チームの全エンジニアが承認できるようにします。プロジェクト専用のメンテナーグループは作成しません。チームのグループを Developer 以上のロールでプロジェクトに直接招待してください。
+
+   マージリクエストに必要なレビューは変更のリスクに応じて決まります。[コードレビューガイドライン](/handbook/engineering/workflow/code-review/)を参照してください。認証、認可、シークレット、データベーススキーマ、顧客データ、請求、公開 API の契約に関わる変更は高リスクで、独立した 2 人目のレビュアーが必要です。プロジェクトに該当するコードがあれば、例のように専用のセクションにそのパスを列挙します。承認 1 件だけでこのルールを削除できないよう、`CODEOWNERS` ファイルも同じセクションに含めます。作成者以外の 2 人の承認が必要なので、グループには少なくとも 3 人のメンバーが必要です。
 
 1. プロジェクトの[Issue トラッカー](https://docs.gitlab.com/ee/user/project/issues/)を無効にします。
 
@@ -182,7 +182,7 @@ Sec は、Security Platform と Security Governance のチームにまたがる�
          - `Only Project Members`
    - `Settings -> Repository -> Protected branches`
       - `Allowed to merge`
-         - `Maintainers`
+         - `Developers + Maintainers`
       - `Allowed to push and merge`
          - `No one`
       - `Allowed to force push`
@@ -200,8 +200,9 @@ Sec は、Security Platform と Security Governance のチームにまたがる�
          - `Require`
       - `Approval settings`
          - `Prevent approval by author`
+         - `Prevent approvals by users who add commits`
          - `Prevent editing approval rules in merge requests`
-         - `Remove approvals by Code Owners if their files changed`
+         - `Remove all approvals when commits are added`
       - `Merge request approvals -> Approval rules`
          - `Approvers`
             - `All eligible users`
@@ -264,6 +265,8 @@ Sec は、Security Platform と Security Governance のチームにまたがる�
 
          /label ~"devops::secure" ~"Category:" ~"group::" ~"backend"
          ```
+
+この一覧の承認と Code Owner に関する設定は、[GitLab プロジェクトのベースライン要件](/handbook/security/policies_and_standards/gitlab_projects_baseline_requirements)に基づいています。内容が異なる場合は、この基準が優先されます。
 
 secure ステージ以外のプロジェクトを設定する場合は、[GitLab Projects ベースライン要件](/handbook/security/policies_and_standards/gitlab_projects_baseline_requirements)を参照してください。
 
@@ -352,21 +355,18 @@ Google groups は[section]-[stage]-[group] という命名規則に従い、複�
 
 ## Product Design との連携 {#working-with-product-design}
 
-Engineering と Product Design チームの間のワークフローを効率化し、効果的なコラボレーションを確保するために、マージリクエスト（MR）レビューにおける UX 関与について以下のガイドラインを確立しています:
+Product Designer はチームのエンジニアとともに開発します。プロトタイプを本番コードにし、コードベース内の視覚的なコンポーネントを担当して、そのマージリクエストを作成します。
 
-**マージリクエスト UX レビュー要件:**
+**マージリクエストの UX レビュー：**
 
-- UX レビューは、Product Designer が明示的に設計した作業に対してのみ必要であり、その Product Designer によってレビューされるべきです。
-- Product Designer が明示的に設計した作業を含まない MR は `UX Tech Debt` としてラベル付けし、UX レビューなしでマージできます。
+- UX レビューはマージのための独立した必須手順ではありません。マージリクエストに必要なレビューは、[コードレビューガイドライン](/handbook/engineering/workflow/code-review/)に従い、リスクに応じて決まります。
+- Product Designer が設計または実装したものを変更するマージリクエストでは、その Product Designer にレビューを依頼するか、マージ前に一緒に作業します。
+- Product Designer が設計した作業を含まない MR には `UX Tech Debt` ラベルを付けることができます。こうした MR には Product Designer の関与は不要です。
 
-**優先度の高い UX レビューの対応:**
+**優先度の高い UX 作業への対応：**
 
-- マイルストーン計画プロセスで計画されていなかった高優先度のタスクが発生し、UX レビューが必要な場合は、[Sec の Product Design Manager](/handbook/product/categories/#sec-section)と相談してください。
+- マイルストーンの計画に含まれていなかった優先度の高いタスクで Product Designer の協力が必要になった場合は、[Sec の Product Design Manager](/handbook/product/categories/#sec-section)に相談してください。
 - この予期しない作業に対応するため、元のマイルストーン計画から別のタスクの優先度を下げるか削除する必要があります。
-
-**例外:**
-
-- これらの新しいガイドラインは、Authentication、Authorization、Pipeline Security グループには適用されず、これらのグループは現在のプロセスで引き続き運用します。
 
 ## Customer Support との連携 {#working-with-customer-support}
 
@@ -378,21 +378,23 @@ GitLab が成長するにつれ、Sec チームは最大規模の顧客のユー
 
 これらの Issue のバックログは、個別の Issue については[Sec Security Tooling - issue](https://gitlab.com/groups/gitlab-org/-/boards/9065128?label_name[]=security%20tooling&label_name[]=section%3A%3Asec)で確認できます。毎月、プロダクトとセキュリティのカウンターパートが[これらのリクエストをレビュー](https://gitlab.com/gitlab-com/Product/-/issues/?sort=created_date&state=opened&label_name%5B%5D=security%20tooling&first_page_size=100)し、優先度の高い項目がロードマップに組み込まれるようにします。
 
-## Quality チームとの連携方法 {#how-to-work-with-the-quality-team}
+## 品質への責任 {#owning-quality}
 
-### フロントエンドの責任 {#frontend-responsibilities}
+Sec の各チームは、自分たちがリリースするものの品質に責任を持ちます。これには、担当する機能の E2E テストやシステムレベルのテストも含まれます。
 
-1. どのコード変更が E2E またはシステムレベルのテストを壊す可能性があるかを識別し、Quality に通知すること。
-1. E2E テストを書くことではなく、潜在的な失敗をキャッチし、マスターにマージされる前のカバレッジのギャップをコミュニケーションすること。
+### エンジニアの責務 {#engineer-responsibilities}
+
+1. リリースする機能の E2E テストを作成し、保守してください。可能であれば、動作の変更と同じマージリクエストで行います。
+1. コード変更によって既存の E2E テストやシステムレベルのテストが失敗しそうな箇所を特定し、変更がデフォルトブランチに入る前にテストを修正します。
 
 ### 潜在的な破損の識別 {#identifying-potential-breakages}
 
 1. 作業している Issue に[既存のテストカバレッジがあるか](https://gitlab.com/gitlab-org/quality/team-tasks/-/issues/736)確認します。これらが失敗する可能性があるテストです。
 1. `data-qa-selector="&lt;name&gt;"` のようなセレクターを含むコードの周辺で作業している場合、既存の E2E テストが存在する可能性があります。テストは[Secure の E2E テスト](https://gitlab.com/gitlab-org/gitlab/-/tree/master/qa/qa/specs/features/ee/browser_ui/secure)を検索することで見つけられます。
 
-### テストを壊す可能性がある変更のコミュニケーション {#communicating-changes-that-may-break-tests}
+### 自分でテストを修正できない場合の相談先 {#getting-help-with-a-test-you-cant-fix}
 
-Secure に割り当てられた品質 DRI に ping してください。その人は[チームページ](/handbook/engineering/development/sec/secure/#team-members)で確認できます。対応できない場合は、重大度に応じて Slack の `#s_developer_experience` または[トリアージ DRI](https://gitlab.com/gitlab-org/quality/pipeline-triage#dri-weekly-rotation-schedule)に連絡してください。
+重大度に応じて、Slack の `#s_developer_experience` で相談するか、[トリアージ DRI](https://gitlab.com/gitlab-org/quality/pipeline-triage#dri-weekly-rotation-schedule)に連絡してください。
 
 ## セクションレトロスペクティブ {#section-retrospectives}
 

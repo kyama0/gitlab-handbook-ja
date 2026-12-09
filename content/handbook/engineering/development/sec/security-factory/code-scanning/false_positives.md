@@ -1,14 +1,14 @@
 ---
-title: "Static Analysis グループが定義した誤検知"
+title: "Code Scanning グループが定義する誤検知"
 upstream_path: /handbook/engineering/development/sec/security-factory/code-scanning/false_positives/
-upstream_sha: c649549e971e74175edf1d5bc1190fcc86e359e6
-translated_at: "2026-08-14T08:35:00+09:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T13:21:00+00:00"
 translator: codex
 stale: false
-lastmod: "2026-08-13T15:10:33+03:00"
+lastmod: "2026-12-04T17:21:53Z"
 ---
 
-## Static Analysis グループが定義した誤検知
+## Code Scanning グループが定義する誤検知 {#code-scanning-group-defined-false-positives}
 
 以下の表は、誤検知と見なすことができるさまざまなルール ID と状況を一覧しています。*ソースプロジェクト* 列には FP 検出が生成されたプロジェクトへの参照が含まれています。*生成元* 列は FP を生成したアナライザーを指します。*CWE* 列と *ID* 列はそれぞれ報告された CWE ID とアナライザーが脆弱性を識別するために使用するネイティブの脆弱性 ID を示します。*誤検知と判断する理由* 列は、報告された検出結果が誤検知と見なすことができる理由を詳述しています。
 

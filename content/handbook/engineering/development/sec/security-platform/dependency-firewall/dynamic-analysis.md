@@ -1,15 +1,19 @@
 ---
-title: Dynamic Analysis グループ
+title: Dynamic Analysis グループ（アーカイブ）
+description: >-
+  アーカイブ。Dynamic Analysis グループは FY27 の Sec 再編で Dependency Firewall に改称しました。このページは以前の活動方針の記録で、現在の手順を示すものではありません。
 upstream_path: /handbook/engineering/development/sec/security-platform/dependency-firewall/dynamic-analysis/
-upstream_sha: c649549e971e74175edf1d5bc1190fcc86e359e6
-lastmod: "2026-08-13T15:10:33+03:00"
-translated_at: "2026-08-14T06:22:26+09:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+lastmod: "2026-12-04T11:39:43Z"
+translated_at: "2026-12-09T13:05:28+00:00"
 translator: codex
 stale: false
 ---
 
-Dynamic Analysis グループは、FY27 の Sec 再編で [Dependency Firewall](/handbook/engineering/development/sec/security-platform/dependency-firewall/)に名称変更され、担当領域も変更されました。このページは以前の担当領域の参照用として残されています。
-
+{{% alert color="warning" %}}
+**このページはアーカイブであり、現在のチームの働き方を示すものではありません。**
+Dynamic Analysis グループは FY27 の Sec 再編で [Dependency Firewall](/handbook/engineering/development/sec/security-platform/dependency-firewall/) に改称しました。以下の優先事項、計画プロセス、ミーティング、目標は以前の活動方針に基づくもので、当時の記録として残しています。現在の計画や優先順位付けには使わないでください。現在の働き方は、[Dependency Firewall グループのページ](/handbook/engineering/development/sec/security-platform/dependency-firewall/#how-we-work)を参照してください。
+{{% /alert %}}
 
 ## Dynamic Analysis
 
@@ -19,7 +23,7 @@ GitLab の Dynamic Analysis グループは、[Dynamic Analysis Software Testing
 
 高い使いやすさと高品質のツールを開発することで、より安全なソフトウェアを構築する顧客の成功を支援して GitLab の成功をサポートします。GitLab の Dynamic Analysis グループは、API Security テスト、Dynamic Analysis Software Testing（DAST）、ファジングを行うソリューションの開発を担当しています。
 
-### トップ優先事項（FY25）
+### 最優先事項（FY25 当時） {#top-priorities-fy25-historical}
 
 **テーマ： 採用の増加**
 
@@ -83,7 +87,7 @@ Dynamic Analysis エンジニアリングチームは、[Sec Section サポー�
 
 DAST チームは #s_application-security-testing と #sec-section も監視しています。これらのチャンネルはより広い AST トピック向けですが、AST のどのグループに連絡すべきかわからない場合の良い出発点です。
 
-## 働き方
+## 当時の働き方 {#how-we-worked-historical}
 
 ```mermaid
 timeline

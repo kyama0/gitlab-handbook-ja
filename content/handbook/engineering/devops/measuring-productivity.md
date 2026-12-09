@@ -2,22 +2,22 @@
 title: チームの生産性の測定方法
 description: 一部の DevOps エンジニアリングチームが追跡する生産性の指標と、その目標および算出方法。
 upstream_path: /handbook/engineering/devops/measuring-productivity/
-upstream_sha: 2de6fd8dc3b16760e36ce5d9b9fbfcd697d431d8
-lastmod: "2026-10-20T15:23:42+02:00"
-translated_at: "2026-10-20T21:00:28Z"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+lastmod: "2026-12-07T10:07:52Z"
+translated_at: "2026-12-09T13:02:54+00:00"
 stale: false
 translator: codex
 ---
 
 ## 概要 {#summary}
 
-[Plan:Planning Views](/handbook/engineering/devops/plan/planning-views/)、[Plan:Portfolio Planning](/handbook/engineering/devops/plan/portfolio-planning/)、[Create:Source Code Hardening and Modernization](/handbook/engineering/devops/create/source-code/hardening-and-modernization/)は、[チーム MR スループットダッシュボード](https://app.snowflake.com/YS68254/gitlab/#/streamlit-apps/PROD.STREAMLIT.PLAN_MR_THROUGHPUT)で 4 つの指標を追跡します。すべての数値は、28 日間の移動期間について、休暇を考慮して調整したエンジニア 1 人あたりのチーム集計値です。個人別のデータは表示しません。
+[Plan:Planning Views](/handbook/engineering/devops/plan/planning-views/)、[Plan:Portfolio Planning](/handbook/engineering/devops/plan/portfolio-planning/)、[Create:Source Code Hardening and Modernization](/handbook/engineering/devops/create/source-code/hardening-and-modernization/)は、[チーム MR スループットダッシュボード](https://app.snowflake.com/YS68254/gitlab/#/streamlit-apps/PROD.STREAMLIT.PLAN_MR_THROUGHPUT)で 4 つの指標を追跡します。すべての数値は、28 日間の移動期間について、休暇を考慮して調整したエンジニア 1 人あたりのチーム集計値です。個人別のデータは表示しません。これらの指標はチームのキャパシティを測るもので、個人のノルマではありません。単一の指標だけで成果を判断することもありません。
 
 | 指標 | 集計対象 | 目標 |
 |---|---|---|
-| MR 率 | チームが作成し、マージされた MR の数。エンジニア 1 人あたり、28 日間あたり | 15 〜 30 |
+| MR 率 | チームが作成し、マージされた MR の数。エンジニア 1 人あたり、28 日間あたり | モノリスでは 20 〜 40 件、モジュール型サービスでは 80 件以上 |
 | レビュー収支 | チームが他者に提供したレビュー数から、他者から受けたレビュー数を引いた数 | 0 より大きい |
-| マージまでの時間 | レビュー準備完了に設定されてからマージされるまでの日数の中央値。作成した MR とレビューした MR のそれぞれについて集計 | 0.5 〜 1.5 日 |
+| マージまでの時間 | レビュー準備完了に設定されてからマージされるまでの日数の中央値。作成した MR とレビューした MR のそれぞれについて集計 | 1 日（24 時間）以内 |
 | オープンな MR | 1 日の終わり時点でのエンジニア 1 人あたりのオープンな MR の数 | 最大 2 件 |
 
 ## 指標 {#metrics}
@@ -26,13 +26,13 @@ translator: codex
 
 追跡対象プロジェクトでチームメンバーが作成し、マージされた MR の数を、休暇を考慮して調整した、エンジニア 1 人あたり、28 日間あたりの値です。
 
-**目標：15 〜 30。** 目標は単一の数値ではなく範囲です。20 を少し下回っても期待を下回るパフォーマンスとは見なしません。また、20 に到達したらそこで止めるというものでもありません。
+**目標：モノリスでは 20 〜 40 件、モジュール型サービスでは 80 件以上。** これは、開発を担う 1 人あたりの 1 週間の目安（モノリスでは MR 5 〜 10 件、モジュール型サービスでは 20 件以上）を 28 日間に換算した値です。モノリスの目標には幅があります。
 
 ### レビュー収支 {#review-balance}
 
 直近 28 日間に、チームメンバーが他者の MR に提供したレビュー数から、他者がチームの MR に提供したレビュー数を引いた数です。チーム内のレビューは相殺されます。GitLab Duo Code Review などのボットレビュアーは集計に含めません。
 
-**目標：0 より大きい。** すべての MR にはレビュアーが必要なので、チームは他者から受けるレビューと少なくとも同じだけのレビューを他者に提供するべきです。コミュニティやボットが作成した MR には所属チームがないため、収支はゼロではなくプラスである必要があります。
+**目標：0 より大きい。** [コードレビューガイドライン](https://docs.gitlab.com/development/code_review/)で作成者以外の人によるレビューが求められるマージリクエストには、レビュアーが必要です。そのため、チームは他者から受けるのと少なくとも同じ数のレビューを他者に提供する必要があります。人によるレビューを経ずにマージするマージリクエストは、どちらのレビュー数にも加算されません。コミュニティやボットが作成した MR には所属チームがないため、収支はゼロを上回る必要があります。
 
 ### マージまでの時間 {#time-to-merge}
 
@@ -43,7 +43,7 @@ MR がレビュー準備完了に設定されてからマージされるまで�
 - **作成した MR：** チームメンバーが作成した MR です。チームが自分たちの作業をどれだけ速くマージできるかを示します。
 - **レビューした MR：** チームメンバーがレビューした MR です。チームがレビュアーとしてどれだけ素早く対応し、他者の作業のマージを支援できるかを示します。
 
-どちらも**目標は 0.5 〜 1.5 日**です。マージまでの時間は MR 率と連動して変化し、両者のうち議論が分かれにくい指標です。自分の作業がより速くマージされることに反対する人はいないからです。
+どちらも**目標は 1 日（24 時間）以内**で、レビューのサイクルタイムを 24 時間以内とする私たちの目標に沿っています。マージまでの時間は MR 率と連動して変化し、両者のうち議論が分かれにくい指標です。自分の作業がより速くマージされることに反対する人はいないからです。
 
 ### オープンな MR {#open-mrs}
 

@@ -2,9 +2,9 @@
 title: Policy Management グループ
 description: "GitLab の Policy Management チームは、スキャンを強制し、脆弱性が検出された場合にセキュリティ承認を必須とするソリューションの作成を担っています。"
 upstream_path: /handbook/engineering/development/sec/security-governance/policy-management/
-upstream_sha: c649549e971e74175edf1d5bc1190fcc86e359e6
-lastmod: "2026-08-13T15:10:33+03:00"
-translated_at: "2026-08-14T06:30:00+09:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+lastmod: "2026-12-04T09:33:30-08:00"
+translated_at: "2026-12-09T13:09:35+00:00"
 translator: codex
 stale: false
 ---
@@ -14,7 +14,7 @@ Policy Management グループは [Security Governance ステージ](/handbook/e
 
 ## ミッション
 
-Security Policies グループのミッションは、セキュリティチームとコンプライアンスチームに組織全体でセキュリティコントロールを適用する手段を提供することです。私たちのチームが開発したツールにより、お客様はセキュリティスキャンを適用・自動化し、リポジトリへの提案された変更についてセキュリティ承認を必須とすることで、セキュリティリスクを防止できます。私たちのビジョンと方向性を包括的に理解するには、https://about.gitlab.com/direction/security_risk_management/security_policies/security_policy_management/ の方向性ページをご覧ください。
+Policy Management グループのミッションは、セキュリティチームとコンプライアンスチームが組織全体にセキュリティ統制を適用できるようにすることです。私たちが開発するツールを使えば、顧客はセキュリティスキャンを必須化・自動化し、リポジトリで提案された変更にセキュリティ承認を義務付けることで、セキュリティリスクを予防できます。私たちのビジョンと方向性の詳細は、次の方向性のページを参照してください。 https://about.gitlab.com/direction/security_risk_management/security_policies/security_policy_management/
 
 ### GitLab のために推進しているお客様のアウトカム
 
@@ -25,7 +25,7 @@ Security Policies グループのミッションは、セキュリティチー�
 
 ## 共通リンク
 
-* Slack チャンネル：`#g_srm_security_policies`
+* Slack チャンネル：`#g_srm_security_policies`（名称変更を進めており、[Sec 再編 Issue 2](https://gitlab.com/gitlab-org/software-supply-chain-security/reorg-act2-2026-06/-/issues/2)で追跡しています）
 * Slack エイリアス：@govern_security_policies_be、@govern_security_policies_fe
 * Google グループ：sec-govern-security-policies@gitlab.com
 
@@ -44,7 +44,7 @@ Security Policies グループのミッションは、セキュリティチー�
 
 ### ワークフロー
 
-Security Policies グループは主に GitLab の[プロダクト開発フロー](/handbook/product-development/how-we-work/product-development-flow/)に従っています。
+Policy Management グループは、概ね GitLab の[プロダクト開発フロー](/handbook/product-development/how-we-work/product-development-flow/)に従います。
 
 私たちの計画は、エピックレベルの機能に対して [3 フェーズのリリース計画](/handbook/engineering/development/sec/security-governance/policy-management/planning/#three-phase-release-plan-experiment--beta--ga)（実験 → ベータ → GA）を採用した、四半期ごとのインターロック主導のアプローチに従っています。私たちの運営方法の詳細は[計画ページ](/handbook/engineering/development/sec/security-governance/policy-management/planning/)にあります。
 
@@ -52,11 +52,25 @@ Security Policies グループは主に GitLab の[プロダクト開発フロ�
 
 機能の取り組み方に関する現在のプロセスは[機能プロセスページ](/handbook/engineering/development/sec/security-governance/policy-management/feature_process/)にあります。
 
+毎週水曜日に、EMEA と AMER の両方が参加しやすい時間帯に [Policy Engine](/handbook/engineering/development/sec/security-governance/policy-engine/) と合同の同期ミーティングを行います。それ以外はすべて非同期です。
+
+#### エージェントを使った開発 {#agentic-development}
+
+エンジニアはエージェントを使ってコードを書き、テストし、改善します。時間のかかるタスクもひとまとまりで委任します。エージェントが加えた変更にはエンジニアが責任を持ち、作業の方向性を示し、レビューと検証を行います。
+
 #### MR レビュー
 
-Security Policies ドメイン内の変更に対して MR をレビューに提出する際は、以下のガイドラインに従います。
+変更のリスクに応じてレビューの度合いを決めます。
 
-1. 最初のレビューはチーム、ステージ、またはセクションのメンバーが実施すべきです。これにより、チームは以下のメリットを得られます：
+1. 低リスク：Duo の指摘に対応し、必須チェックに合格するとマージされます。人によるレビューは不要です。
+1. 中リスク：1 人のレビュアーが必要です。エージェントに指示したエンジニアも担当できます。
+1. 高リスク（データベーススキーマ、認証と認可、請求、シークレット、顧客データ、公開 API の契約）：独立した 2 人目のレビュアーが必要です。
+
+レビューは 24 時間以内の完了を目指します。
+
+Policy Management の担当領域内の MR で人によるレビューが必要な場合は、次のガイドラインに従います。
+
+1. 最初のレビューはチーム、ステージ、セクションのメンバーに優先して依頼しますが、どのエンジニアもレビュアーを務められます。その領域に詳しいレビュアーは、次の点でチームの助けになります。
    * ドメインに精通したレビュアーによる迅速なレビュー
    * ドメイン内で行われる変更に対する追加の認識
    * ドメインで何が起きているかと整合しない変更を特定する
@@ -64,11 +78,11 @@ Security Policies ドメイン内の変更に対して MR をレビューに提�
 
 ### Issue ボード
 
-* [Security Policies デリバリーボード](https://gitlab.com/groups/gitlab-org/-/boards/1754674?milestone_title=Started)
+* [Policy Management デリバリーボード](https://gitlab.com/groups/gitlab-org/-/boards/1754674?milestone_title=Started)
   * エンジニアが作業できるプライマリボード。ソフトウェアを提供する際に使用するワークフローラベルのみを含むよう削減されています。
-* [Security Policies 計画ボード](https://gitlab.com/groups/gitlab-org/-/boards/1420731?label_name%5B%5D=group%3A%3Asecurity%20policies)
+* [Policy Management 計画ボード](https://gitlab.com/groups/gitlab-org/-/boards/1420731?label_name%5B%5D=group%3A%3Apolicy%20management)
   * 現在および今後のマイルストーンの作業を把握するために主にプロダクトマネージメントが使用する、マイルストーン中心のボード。
-* [Security Policies EM ボード](https://gitlab.com/groups/gitlab-org/-/boards/4738985)
+* [Policy Management EM ボード](https://gitlab.com/groups/gitlab-org/-/boards/4738985)
   * エンジニアに割り当てられた Issue の数でエンジニアの負荷を把握するためにエンジニアリングマネージメントが使用する、エンジニア中心のボード。
 
 #### Issue とマージリクエストのラベル
@@ -78,8 +92,8 @@ GitLab には Issue とマージリクエストのラベリング規則があり
 | ラベル | 意味 |
 | ----- | ------- |
 | ~"section::sec" | Issue または MR が Sec セクションのロードマップに属することを示す。|
-| ~devops::govern | Issue または MR が Security Risk Management ステージのロードマップに属することを示す。|
-| ~"group::security policies" | Issue または MR に取り組む個人の集合として Security Policies グループを示す。|
+| ~"devops::security governance" | Issue または MR が Security Governance ステージのロードマップに含まれることを示します。 |
+| ~"group::policy management" | Issue または MR に取り組むのが Policy Management グループであることを示します。 |
 | ~"Category:Security Policy Management" | Issue または MR がセキュリティポリシー管理機能カテゴリの一部であることを示す。|
 | ~backend | Issue または MR が GitLab のバックエンドの一部であることを示す。|
 | ~frontend | Issue または MR が GitLab のフロントエンドの一部であることを示す。|
@@ -115,9 +129,12 @@ MR レビューサイクル中に少なくとも 1 回、最新のパイプラ�
 
 * 重大度別のオープンバグ合計数
 * タイプ別 MR 全体割合 %
-* グループ MR レート
+* グループの MR 率（スループット）
+* レビューからマージまでの時間。目標は 24 時間以内
 * フレイキーテスト Issue
 * 低速 RSpec テスト Issue
+
+これらの指標は、チームのキャパシティと作業の流れを測るものです。個人の成果を測るためには使いません。
 
 #### プロダクトメトリクス
 
@@ -150,13 +167,13 @@ Security Policies 機能の採用状況：
 
 ### クロススタックコラボレーション
 
-フロントエンドエンジニアのバックエンドへのコントリビュート、およびその逆を推奨します。そのような場合は、グループ内のドメインエキスパートと緊密に連携し、最初のレビューは内部で行うようにします。
+フロントエンドエンジニアがバックエンドに貢献することや、その逆も推奨しています。その場合はグループ内のその領域の専門家と緊密に協力し、人によるレビューが必要な変更では、その人にレビュアーを依頼してください。
 
-これにより、変更がベストプラクティスに従い、十分にテストされ、意図しない副作用がなく、Security Policies コードベースに加えられた変更についてチームが把握できるようになります。
+こうすることで、変更がベストプラクティスに従い、十分にテストされ、意図しない副作用がないことを確認しやすくなります。また、Policy Management のコードベースに入る変更をチーム全体で把握できます。
 
 ### コミュニティコントリビュート
 
-Security Policies グループはコミュニティからのコントリビュートを歓迎します。コミュニティからのコントリビュートは、Security Policies エンジニアの 1 人から迅速なフィードバックを受けるべきです。チームのすべてのエンジニアがコミュニティコントリビュートに取り組む責任を持っています。チームメンバーがコミュニティコントリビュートをレビューする時間がない場合は、エンジニアリングマネージャーにタグ付けして、別のチームメンバーに割り当ててもらいます。
+Policy Management グループはコミュニティからのコントリビューションを歓迎します。どのコントリビューションにも、Policy Management のエンジニアの誰かが迅速にフィードバックを返してください。コミュニティからのコントリビューションへの対応は、チームのすべてのエンジニアが担います。レビューする時間がない場合は、Engineering Manager にタグを付けてください。別のチームメンバーに割り当てることができます。
 
 ## 脚注
 

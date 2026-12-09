@@ -2,11 +2,11 @@
 title: Trust & Safety Team
 description: "GitLab.com Trust & Safety Team の概要"
 upstream_path: /handbook/security/security-operations/trustandsafety/
-upstream_sha: "ab93800e4c241789ac67785899fa20ffa1eb0854"
-translated_at: "2026-11-05T12:18:14.793826+00:00"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T12:45:14+00:00"
+translator: codex
 stale: false
-lastmod: "2026-11-04T20:19:30+01:00"
+lastmod: "2026-12-01T20:07:20Z"
 ---
 
 Trust and Safety チームは GitLab の Security Team のサブ部門であり、GitLab Inc の [Security](/handbook/security)における [Security Operations](/handbook/security/security-operations) サブ部門の一部を構成します。[GitLab.com での不正利用 (Abuse)](/handbook/security/security-operations/trustandsafety/abuse-on-gitlab-com/)の緩和を任務としています。
@@ -45,26 +45,20 @@ GitLab Trust and Safety に対する私たちのビジョンは、業務にお�
 <tbody>
 <tr>
 <td>Matt Coons</td>
-<td><a href="/job-description-library/security/trust-and-safety">Trust and Safety Functional Leader</a></td>
+<td>Trust and Safety Functional Leader</td>
 </tr>
 <tr>
-<tr>
-<td>Joanna Rubi</td>
-<td><a href="/job-description-library/security/trust-and-safety">Security Engineer, Trust & Safety</a></td>
+<td>Fallie Zhang</td>
+<td>Senior Security Engineer &amp; Tech Lead</td>
 </tr>
 <tr>
-<td>Shawn Sichak</td>
-<td><a href="/job-description-library/security/trust-and-safety">Security Engineer, Trust & Safety</a></td>
+<td>Aazil Lallany</td>
+<td>Senior Security Engineer</td>
 </tr>
 <tr>
-<td>Westley van den Berg</td>
-<td><a href="/job-description-library/security/trust-and-safety">Security Analyst, Trust & Safety</a></td>
+<td>Tibi Mitran</td>
+<td>Senior Security Engineer</td>
 </tr>
-<tr>
-<td>Ruby Nealon</td>
-<td><a href="/job-description-library/security/trust-and-safety">Security Engineer, Trust & Safety</a></td>
-</tr>
-<tr>
 </tbody>
 </table>
 
@@ -94,14 +88,10 @@ GitLab Trust and Safety に対する私たちのビジョンは、業務にお�
 
 - Slack: チームの Slack ハンドル `@trust-and-safety` を使用して `#abuse` チャンネルで連絡
 - 緊急ではない問い合わせは、[Operations Tracker](https://gitlab.com/gitlab-com/gl-security/security-operations/trust-and-safety/operations)で Issue を作成するか、Issue で私たち (`@gitlab-com/gl-security/security-operations/trust-and-safety`) をタグ付けし、`#abuse` Slack チャンネルで通知してください。
-- Trust and Safety チームの即時対応が必要な `URGENT` Issue については、`/security` Slack スラッシュコマンドを使用してください。このコマンドは `Trust and Safety Escalation Workflow` をトリガーし、フォームを使用してインシデントの登録を要求します。フォームではインシデントに関する質問が表示され、Trust and Safety チームが重大度と優先度を自動的に判断するのに役立ちます。割り当てられるラベルによって、Trust and Safety のオンコール担当者にページングされます。
-  - `URGENT` Trust and Safety Issue とは、ユーザーが生成した不正利用のうち以下のものとして定義されます:
-    - *`GitLab.com` および/またはその機能のサービス低下や停止を引き起こす、または引き起こす可能性が高いもの。*
-    - *会社に重大な法的、財務的、または評判上の損害または責任を引き起こす可能性のある、`GitLab.com` 上のもの。*
 
 ### GitLab チームメンバー以外の方 {#non-gitlab-team-members}
 
-- GitLab のメンバーでない方は、不正利用を報告するために `report Abuse` ボタンを使用してください。
+- GitLab のメンバーでない方は、GitLab の `report Abuse` ボタンから不正利用を報告してください。
 - より詳細な不正利用報告は abuse@gitlab.com に送信できます。
 
 ## <i class="fas fa-book"></i> 不正利用への DIY 対応 {#abuse-diy}

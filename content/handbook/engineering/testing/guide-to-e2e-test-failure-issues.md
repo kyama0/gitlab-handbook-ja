@@ -2,11 +2,11 @@
 title: E2Eテスト失敗 Issue デバッグガイド
 description: プロダクトエンジニア向けのE2Eテスト失敗 Issue デバッグ簡易ガイド
 upstream_path: /handbook/engineering/testing/guide-to-e2e-test-failure-issues/
-upstream_sha: "f469f09c3347a37927c75866af3d2611a5421062"
-translated_at: "2026-07-15T21:34:06Z"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T12:57:13+00:00"
 translator: codex
 stale: false
-lastmod: "2026-07-15T17:51:54+00:00"
+lastmod: "2026-12-08T13:41:49Z"
 ---
 
 [失敗 Issue のトラブルシューティング（動画 3分）](https://www.youtube.com/watch?v=KbQzrVJMvNQ&t=1552s)
@@ -72,10 +72,10 @@ lastmod: "2026-07-15T17:51:54+00:00"
 > **注意:** 失敗 Issue は更新なしで 30 日後に自動クローズされます。
 
 | 症状 | ラベル | アクション |
-|------|--------|----------|
+|-----------------------------------------------------------------------------------------------|---------------------------------|------------------------------------------------------------------|
 | 機能が壊れている、緊急（ユーザーへの影響あり） | `~failure::bug` | バグ修正またはリバート MR を作成する |
-| 機能が壊れている、非緊急 | `~failure::bug` | バグ修正を作成するか、検疫して将来のマイルストーンに修正をスケジュールする |
-| テストが陳腐化 / 壊れている | `~failure::stale-test` | テストを更新するか、検疫して将来のマイルストーンに修正をスケジュールする |
+| 機能が壊れているが緊急性はない | `~failure::bug` | すぐにバグを修正し、難しければファスト検疫を行う |
+| テストが古い、または壊れている | `~failure::stale-test` | すぐにテストを更新し、難しければファスト検疫を行う |
 | [フレーキーテスト](https://docs.gitlab.com/development/testing_guide/unhealthy_tests/#flaky-tests)* | `~failure::flaky-test` | 根本原因を調査して将来のマイルストーンに修正をスケジュールする |
 | 一時的な環境の問題 | `~failure::test-environment` | 再発しない場合はモニタリングして Issue をクローズする |
 | 外部依存性の失敗 | `~failure::external-dependency` | 再発しない場合はモニタリングして Issue をクローズする |
@@ -90,8 +90,7 @@ lastmod: "2026-07-15T17:51:54+00:00"
 - `:smoke` テストの失敗や過剰なノイズを引き起こす既知の許容可能な問題
 
 1. 緊急の検疫には **[Fast Quarantine](./quarantine-process.md#fast-quarantine)** を使用する
-2. **[長期的な検疫](./quarantine-process.md#long-term-quarantine)** でフォローアップする
-3. この Issue に `~quarantine` と `~automation:prevent-auto-close` をタグ付けする
+2. 次回のファスト検疫の週次リセット（日曜日 10:00 UTC）までに、**テストを修正、削除するか、より低いテストレベルに移してください**
 
 詳細な検疫ワークフローについては、[テスト検疫プロセス](./quarantine-process.md)を参照してください
 

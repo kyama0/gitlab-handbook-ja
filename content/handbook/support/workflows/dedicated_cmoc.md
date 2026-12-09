@@ -3,11 +3,11 @@ title: GitLab Dedicated CMOC 業務の遂行方法
 category: On-call
 description: "サポートエンジニアリングにおける GitLab Dedicated CMOC ローテーションの役割と責任の説明"
 upstream_path: /handbook/support/workflows/dedicated_cmoc/
-upstream_sha: 877082e5cd4baeabe3d6e802b3b4b1efdb6573f1
-translated_at: "2026-05-23T00:00:00Z"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T12:45:14+00:00"
+translator: codex
 stale: false
-lastmod: "2026-05-22T11:27:49+08:00"
+lastmod: "2026-12-09T09:08:20Z"
 ---
 
 ## はじめに
@@ -138,7 +138,9 @@ Switchboard でインシデント通知を作成した後、顧客はインシ�
 注:
 "緊急メンテナンス" はセキュリティ関連のメンテナンスのみを指します。週次のスケジュールメンテナンスウィンドウ外で発生するメンテナンスは "out-of-band メンテナンス" と呼ばれ、このワークフローは適用されません。
 
-[Switchboard を使用したインシデントステータス通知の作成](#creating-an-incident-status-notification-using-switchboard) のステップに従い、メンテナンス用のテンプレートを選択します:
+Switchboard は、緊急メンテナンスの予定が決まったとき、開始時、完了時に、顧客へ自動でメールを送信します。[各メンテナンス通知の意味](dedicated_switchboard.md#what-each-maintenance-notification-means)を参照してください。通知を送信する前に、[そのテナントへの過去の通知](dedicated_switchboard.md#view-notifications-for-a-specific-tenant)を確認してください。自動メールがすでに送信されていれば、追加の通知を送らないでください。
+
+自動メールが送信されていない場合は、[Switchboard を使用したインシデントステータス通知の作成](#creating-an-incident-status-notification-using-switchboard)の手順に従い、メンテナンス用のテンプレートを選択してください。
 
    1. `Emergency maintenance planned` は、重大な脆弱性による緊急メンテナンスの事前通知に使用します
    1. `Emergency maintenance completed` は、緊急メンテナンスが正常に完了したことを確認するために使用します

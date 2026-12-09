@@ -1,11 +1,11 @@
 ---
 title: DevOps エンジニアリング
 upstream_path: /handbook/engineering/devops/
-upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
-translated_at: "2026-12-05T09:46:45+00:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T13:02:54+00:00"
 translator: codex
 stale: false
-lastmod: "2026-12-04T10:17:32+13:00"
+lastmod: "2026-12-07T05:06:18-05:00"
 ---
 
 ## ビジョン {#vision}
@@ -206,8 +206,8 @@ GitLab アプリケーションは、PostgreSQL データベース、Redis、Sid
 
 | サービスまたはコンポーネント | 所有モデル | DRI とグループ（集中型のみ） |  追加メモ |
 | -------------------- | --------------- | ---------------------- |  ---------------- |
-| Alertmanager | 特定のチームでの集中型 | @twk3<br />[Distribution](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/) | Distribution チームはバージョンのパッケージングとアップグレードに責任があります。機能の問題はベンダーに向けられる可能性があります。 |
-| Certmanager |特定のチームでの集中型 | @twk3<br />[Distribution](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/) | Distribution チームはバージョンのパッケージングとアップグレードに責任があります。機能の問題はベンダーに向けられる可能性があります。 |
+| Alertmanager | 特定のチームでの集中型 | @rmarshall<br />[Build](/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/) | Build チームがパッケージングとバージョンアップを担当します。機能に関する問題はベンダーに問い合わせることができます。 |
+| Certmanager |特定のチームでの集中型 | @rmarshall<br />[Build](/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/) | Build チームがパッケージングとバージョンアップを担当します。機能に関する問題はベンダーに問い合わせることができます。 |
 | Consul | |  | |
 | Container Registry  | 特定のチームでの集中型 | Package |  |
 | メール - 受信 | |  | |
@@ -220,14 +220,13 @@ GitLab アプリケーションは、PostgreSQL データベース、Redis、Sid
 | HAproxy  | 特定のチームでの集中型 |  [Infrastructure](/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/) |  |
 | Jaeger  | 特定のチームでの集中型 | @dawsmith<br />Infrastructure:Observability | Observability チームが[最初の実装/デプロイ](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/210)を行いました。 |
 | LFS  | 特定のチームでの集中型 | [Create:Source Code](/handbook/engineering/devops/create/source-code/backend/) |  |
-| Logrotate  | 特定のチームでの集中型 | @plu8<br />[Distribution](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/) | Distribution チームはバージョンのパッケージングとアップグレードに責任があります。機能の問題はベンダーに向けられる可能性があります。 |
-| Mattermost  | 特定のチームでの集中型 | @plu8<br />[Distribution](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/) | Distribution チームはバージョンのパッケージングとアップグレードに責任があります。機能の問題はベンダーに向けられる可能性があります。 |
+| Logrotate  | 特定のチームでの集中型 | @rmarshall<br />[Build](/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/) | Build チームがパッケージングとバージョンアップを担当します。機能に関する問題はベンダーに問い合わせることができます。 |
 | MinIO  | 分散化 | | 一部の Issue は、グループ固有の Issue に分解できます。一部の Issue は、DRI を見つけるためにユーザーまたは開発者の影響を識別するためにより多くの作業が必要な場合があります。 |
-| NGINX  | 特定のチームでの集中型 | @plu8<br />[Distribution](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/) |  |
+| NGINX  | 特定のチームでの集中型 | @rmarshall<br />[Build](/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/) |  |
 | Object Storage  | 特定のチームでの集中型 |  @lmcandrew<br />[Production Engineering](/handbook/engineering/infrastructure-platforms/production-engineering/) |  |
-| Patroni<br />Geo セカンダリクラスター以外の一般 | 特定のチームでの集中型 | @plu8<br />[Distribution](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/) |  |
+| Patroni<br />Geo セカンダリクラスター以外の一般 | 特定のチームでの集中型 | @rmarshall<br />[Build](/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/) |  |
 | Patroni<br />Geo セカンダリスタンバイクラスター | 特定のチームでの集中型 | @luciezhao<br />[Geo](/handbook/engineering/infrastructure-platforms/tenant-scale/geo/) |  |
-| PgBouncer  | 特定のチームでの集中型 | @plu8<br />[Distribution](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/) |  |
+| PgBouncer  | 特定のチームでの集中型 | @rmarshall<br />[Build](/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/) |  |
 | PostgreSQL<br />フレームワークとツーリング | 特定のチームでの集中型 | @alexander-sosna<br />[Database Architecture](/handbook/engineering/data-engineering/database-excellence/database-architecture/) | PostgreSQL の開発部分に固有（基本的なアーキテクチャ、テストユーティリティ、その他の生産性ツーリングなど） |
 | PostgreSQL<br />GitLab 製品機能 | 分散化 |   | 機能固有のスキーマ変更および/またはパフォーマンスチューニングなどの例 |
 | Prometheus  | 分散化 |    | 各グループは独自のメトリクスを維持します。  |

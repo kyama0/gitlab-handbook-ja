@@ -1,9 +1,9 @@
 ---
 title: "Authorization グループ"
 upstream_path: /handbook/engineering/development/sec/security-platform/authorization/
-upstream_sha: c649549e971e74175edf1d5bc1190fcc86e359e6
-lastmod: "2026-08-13T15:10:33+03:00"
-translated_at: "2026-08-14T06:30:00+09:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+lastmod: "2026-12-04T11:39:43Z"
+translated_at: "2026-12-09T13:09:35+00:00"
 translator: codex
 stale: false
 ---
@@ -13,14 +13,14 @@ Authorization グループは [Security Platform ステージ](/handbook/enginee
 
 ## プランニング
 
-私たちの[プランニング Issue](https://gitlab.com/gitlab-org/software-supply-chain-security/authorization/team-tasks/-/issues?sort=created_date&state=opened&label_name%5B%5D=Planning%20Issue&first_page_size=50)は、現在私たちが取り組んでいることと、次に取り組むことの SSOT です。また、これらを `workflow` の観点から見るための [Issue ボード](https://gitlab.com/gitlab-org/gitlab/-/boards/9750781?milestone_title=Started&label_name[]=group%3A%3Aauthorization)もあります。Issue リストを維持するために、リーダーシップ（EM+PM）がリストをトリアージし続けます。
+[計画 Issue](https://gitlab.com/gitlab-org/software-supply-chain-security/authorization/team-tasks/-/issues?sort=created_date&state=opened&label_name%5B%5D=Planning%20Issue&first_page_size=50)は、現在の作業と次に取り組む作業を示す唯一の情報源です。[Issue ボード](https://gitlab.com/gitlab-org/gitlab/-/boards/9750781?milestone_title=Started&label_name[]=group%3A%3Aauthorization)では `workflow` の観点から作業を確認できます。Engineering Manager はデリバリー計画を担当し、一覧を継続的にトリアージします。何を作るのか、その理由は何かを Product Manager とともに検討します。
 
 ### ワークフロー {#workflow}
 
 | ラベル | 定義 |
 | ---   | ---        |
 | `~workflow::ready for development` | エンジニアが取り掛かれる状態。`~priority::1` が最優先。 |
-| `~workflow::scheduling` または `~workflow` ラベルがない | エンジニアが取り掛かるべきではなく、リーダーシップによるトリアージが必要。リーダーシップがこの作業を近いうちに実施するつもりがなければ、~Backlog マイルストーンを割り当てる。 |
+| `~workflow::scheduling` または `~workflow` ラベルなし | エンジニアは着手せず、Engineering Manager がトリアージします。近いうちに取り組む予定がなければ、~Backlog マイルストーンを割り当てます。 |
 | `~workflow::refinement` | エンジニアリングによるさらなる調査が必要。リファインメント後、Issue にはウェイトが割り当てられ、workflow ラベルは `~workflow::scheduling` に更新されるべき。 |
 | `~workflow::solution validation` | 作業開始前にプロダクトのインプットが必要。 |
 | `~workflow::design` | 進行のためにデザインのインプットが必要、もしくは UX が積極的に作業中。 |
@@ -62,10 +62,10 @@ Authorization グループ用のドキュメントは[こちら](https://drive.g
 
 ## チームミーティング
 
-私たちのグループは、非同期の議論についてさらなる明確さと整合性を得るために同期ミーティングを開催しています。私たちのチームメンバーはいくつかのタイムゾーンにまたがっており、スケジュールされた時間に参加できないことが多いため、すべてのミーティングを[記録](/handbook/tools-and-tips/zoom/)することを目指しています。
+チーム内では同期で、他チームとは非同期で協働します。Engineering Manager、エンジニア、連携する Product Manager とデザイナーは、時差がおおむね 3 時間以内の地域で働き、リアルタイムで計画、ペア作業、意思決定を行います。新メンバーはこの時間帯から参加し、チーム全体もこの体制に移行しています。
 
-私たちは AMER/APAC と EMEA/AMER に優しい時間帯をローテーションする週次のチーム同期ミーティングを開催しています。火曜 20:00 UTC と水曜 14:30 UTC です。
-関連する[録画](https://drive.google.com/drive/folders/1_QjpV0TCELapJW2sXzTOViUUWXQyVj3r)と[ドキュメント](https://docs.google.com/document/d/1NGfuCaCNtyaN1qQwARhSh9cCNZkCVG-VisdK5GyP_N4/edit?usp=sharing)。
+チーム全体の勤務時間帯が揃うまでは、週次ミーティングを AMER/APAC と EMEA/AMER が参加しやすい時間帯で交互に開催します。火曜日の 20:00 UTC と水曜日の 14:30 UTC です。参加できなかった人が内容を確認できるよう、ミーティングを[録画](/handbook/tools-and-tips/zoom/)します。
+関連する[録画](https://drive.google.com/drive/folders/1_QjpV0TCELapJW2sXzTOViUUWXQyVj3r)と[ドキュメント](https://docs.google.com/document/d/1NGfuCaCNtyaN1qQwARhSh9cCNZkCVG-VisdK5GyP_N4/edit?usp=sharing)
 
 ## PTO の計画
 
@@ -92,10 +92,12 @@ Authorization グループ用のドキュメントは[こちら](https://drive.g
 
 ### コードレビュー {#code-review}
 
-このグループはアプリケーションの中で[広範囲に影響する](/handbook/engineering/devops/#reducing-the-impact-of-far-reaching-work)コンポーネントを扱っているため、本番インシデントのリスクを減らすために以下の追加ステップを取ります。
+私たちは Engineering 全体のリスクに基づくコードレビュープロセスに従います。このグループは[広範囲に影響する](/handbook/engineering/devops/#reducing-the-impact-of-far-reaching-work)アプリケーションコンポーネントを扱うため、多くの変更が高リスクです。
 
-1. 私たちのチームのマージリクエストは、チーム間でより多くの組織知識を構築するために、最初のレビューを他の Authorization チームメンバーに割り当てるべきです。このレビューは[レビュアー](https://docs.gitlab.com/ee/development/code_review.html#the-responsibility-of-the-reviewer)として行われるべきです。Authorization の承認は、Authorization レビュアーのロールに対応する承認としてカウントされます。たとえば、Authorization のバックエンドレビューを受けることはバックエンドレビューとしてカウントされます。承認されたら、Authorization レビュアーは適切な[メンテナーカテゴリ](https://docs.gitlab.com/ee/development/code_review.html#approval-guidelines)のメンテナーにレビューを依頼すべきです。
-1. Authorization に関連するマージリクエスト（カスタムロールおよびポリシー関連のコードに触れるもの）は、[Authorization エンジニア](https://gitlab.com/groups/gitlab-org/govern/authorization/approvers/-/group_members?with_inherited_permissions=exclude)によるレビューが必要です。これは GitLab の `CODEOWNERS` 機能でガードされています。
+1. 権限、カスタムロール、ポリシーなど、認可の判断に関わる変更は高リスクです。最初のレビュアーに加え、独立した 2 人目のレビュアーが必要です。変更を書いたエージェントに指示したエンジニアは 1 人目を務められますが、2 人目にはなれません。2 人目には認可に詳しい人を優先します。
+1. リスクが低い変更は標準の区分に従います。低リスクの変更は Duo のレビュー指摘に対応してチェックに合格すればマージでき、中リスクの変更は 1 人のレビュアーが必要です。
+1. すべての変更で、パイプラインの成功、セキュリティスキャンで問題が検出されないこと、変更行のテストカバレッジが 100% に近いこと、新しい動作に対する機能テストが必要です。
+1. カスタムロールやポリシーのコードなど、認可に関わるパスを `CODEOWNERS` に記載し、変更が認可に詳しいエンジニアに割り当てられるようにしています。どのエンジニアもコードオーナーを務められます。
 
 ### エンジニアリングリファインメント
 
@@ -109,8 +111,12 @@ Authorization グループ用のドキュメントは[こちら](https://drive.g
 - 質問や懸念事項を提起する。
 - 実装プランを概説する。これはバックエンドの変更がフロントエンド作業のブロック解除に必要な場合に特に重要です。
 - Issue が作業可能な状態であることを確認する。
-- 大きな Issue を小さなタスクに分解する。これにより異なるエンジニアが取り組むことができます。
+- 大きな Issue を小さなタスクに分割し、複数のエンジニアが分担したり、エージェントに委任したりできるようにします。
 - Issue または個別のタスクにウェイトを割り当てる。
+
+#### エージェントを使った開発 {#agentic-development}
+
+私たちはエージェントを使ってコードを書き、テストし、改善します。時間のかかるタスクもひとまとまりで委任し、手作業での編集は例外とします。リファインメントでは、目標、受け入れ基準、動作を証明するテストを明確にし、エージェントに最初から最後まで任せられる Issue やタスクを作ります。Product と Design の担当者も開発に加わり、動作するコードでプロトタイプを作り、本番コードの変更にも貢献します。
 
 #### リファインメントはどのように実施されるか
 
@@ -134,6 +140,7 @@ Authorization グループ用のドキュメントは[こちら](https://drive.g
   - 新しいまたは複雑な機能の場合、最初のイテレーションで提供できるものと、将来のイテレーションで提供できるものを指定する。
 - 実装プランを概説する
   - Issue がフロントエンドとバックエンドの両方の作業を必要とする場合、Vue コンポーネントでの計算を最小限にするために API エンドポイントのリクエスト／レスポンス構造を定義する。
+  - エージェントを使ってコードを調べ、実装計画の草案を作成します。
   - 実装プランを把握するためにさらなる調査が必要な場合、スパイク Issue を作成できる。スパイクからの調査結果が得られたら、Issue に戻ることができる。
 - [T シャツサイジングアプローチ](/handbook/enterprise-data/how-we-work/planning/#t-shirt-sizing-approach)を使ってウェイトを割り当て、`~workflow::scheduling` ラベルを設定し、`@jpr0c` と `@NellyVahab` にタグを付ける。Issue がタスクに分解されている場合、各タスクにウェイトを割り当てることができる。
 - 次のステップが明確になったら、Issue の説明を更新し、自分自身のアサインを解除する。

@@ -2,11 +2,11 @@
 title: "Technical Writing"
 description: "Technical Writing チームは、GitLab のエンジニア、Product Managers、デザイナー、UX Researchers と連携し、機能や設計上の決定を、ユーザーのニーズに応える直感的で使いやすい UI テキストと、拡張可能なドキュメントに落とし込みます。"
 upstream_path: "/handbook/marketing/product-and-technical-marketing/technical-writing/"
-upstream_sha: cc6de46eb0003927fce00d6bb2ac38cf31e1cffd
-translated_at: "2026-11-19T06:12:11+09:00"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T12:47:33+00:00"
+translator: codex
 stale: false
-lastmod: "2026-11-18T08:57:21-08:00"
+lastmod: "2026-12-07T08:28:37-07:00"
 ---
 
 Technical Writers は、ユーザーが GitLab の機能を理解し、操作し、導入する方法を左右するコンテンツに
@@ -421,7 +421,8 @@ Technical Writers は、担当業務とともに、毎月次の定期タスク�
 
 | バージョン | 月 | リリースノートとドキュメントリリース | メンテナンスタスク |
 |---------|-------|----------------------------------------|-------------------|
-| 19.11 | 2027 年 4 月 | TBD | {{< member-by-name "Uma Chandran" >}} |
+| 20.0 | 2027 年 5 月 | 未定 | {{< member-by-name "Lysanne Pinto" >}} |
+| 19.11 | 2027 年 4 月 | {{< member-by-name "Lysanne Pinto" >}} | {{< member-by-name "Uma Chandran" >}} |
 | 19.10 | 2027 年 3 月 | {{< member-by-name "Uma Chandran" >}} | {{< member-by-name "Brendan Lynch" >}} |
 | 19.9 | 2027 年 2 月 | {{< member-by-name "Brendan Lynch" >}} | {{< member-by-name "Evan Read" >}} |
 | 19.8 | 2027 年 1 月 | {{< member-by-name "Evan Read" >}} | {{< member-by-name "Marcel Amirault" >}} |

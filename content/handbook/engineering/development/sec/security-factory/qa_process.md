@@ -1,26 +1,29 @@
 ---
-title: Secure QA プロセス
+title: Security Factory の QA プロセス
+description: "Security Factory の各グループにおけるリスクに基づくマージリクエストのレビューと、アナライザーの QA プロセス。"
 upstream_path: /handbook/engineering/development/sec/security-factory/qa_process/
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-lastmod: "2026-10-30T14:17:26-04:00"
-translated_at: "2026-11-01T06:30:15+00:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+lastmod: "2026-12-04T10:22:52-06:00"
+translated_at: "2026-12-09T13:18:33+00:00"
 translator: codex
 stale: false
 ---
 
-## すべてはマージリクエストから始まります {#everything-starts-with-a-merge-request}
+## すべてはマージリクエストから始まる {#everything-starts-with-a-merge-request}
 
-私たちは、プロダクトへのすべての貢献がフォーマルなレビューを伴うマージリクエストを経ることを求め、要求しています。そのため、私たちは GitLab の開発者ドキュメントに記載されている[マージリクエストワークフロー](https://docs.gitlab.com/ee/development/contributing/merge_request_workflow.html)と[コードレビューガイドライン](https://docs.gitlab.com/ee/development/code_review.html)に従っています。ただし、これらのドキュメントからいくつかの項目を強調し、レビュアーと著者に対するいくつかの追加的な考慮事項を追加したいと思います。
+私たちのプロダクトへの変更はすべて、マージリクエストを通じて行います。[マージリクエストのワークフロー](https://docs.gitlab.com/ee/development/contributing/merge_request_workflow.html)と[コードレビューガイドライン](/handbook/engineering/workflow/code-review/)に従います。
 
-### マージリクエストレビュアーへの追加的な考慮事項 {#additional-considerations-for-merge-request-reviewers}
+私たちはリスクに基づいてレビューします。[MR Risk Labeler](/handbook/engineering/architecture/non-linear-productivity/mr-risk-labeler/) を導入したプロジェクトでは、ラベラーが各 MR のリスクを低、中、高に分類します。ラベラーのページで説明しているとおり、その評価によってレビューと承認の担当者が決まります。未導入のプロジェクトやラベラーが評価しない MR では、[コードレビューガイドライン](/handbook/engineering/workflow/code-review/)に沿った通常のレビューを行います。
 
-* ピアやコミュニティメンバーのブロックを解除する最善の方法は、[タイムリーにフィードバックを提供すること](/handbook/engineering/workflow/code-review/#review-turnaround-time)です。キャパシティがいっぱいで、私たちが目指す SLO 内でレビューを行えない場合は、別のレビュアーを見つけられるようにマージリクエストでその旨を知らせてください。
+評価にかかわらず、常に人による承認が必要な変更もあります。SOX の対象コード、FedRAMP に関わる変更、社外のコミュニティからのコントリビューション、法律や契約で人による承認が必要な変更などです。[メンテナーのルール](/handbook/engineering/workflow/code-review/#maintainer)を参照してください。自分がエージェントに指示して書かせた変更を自分で承認することはできません。
 
-### マージリクエスト著者への追加的な考慮事項 {#additional-considerations-for-merge-request-authors}
+すべての MR で、パイプラインの成功、セキュリティスキャンで問題が検出されないこと、変更した動作と新しい動作に対するテスト、プロジェクトの CI が必須としているカバレッジチェックへの合格が必要です。アナライザーでは下記の QA プロセスもこのチェックの一部です。作成者はいつでも別のレビュアーに依頼できます。
 
-* グローバルに分散した組織であることは、人々の間のやり取りに遅延を生じさせることがあり、頻繁にそうなります。変更へのフィードバックを受け取るのが予想より長くかかっても、個人的に受け取らないでください。
+### レビューの所要時間 {#review-turnaround}
 
-## Secure QA プロセス {#secure-qa-process}
+レビューのサイクルタイムの目標は 24 時間以内です。間に合わない場合は、別のレビュアーが引き継げるよう、マージリクエストでその旨を伝えてください。
+
+## アナライザーの QA プロセス {#analyzer-qa-process}
 
 Secure アナライザーは、サポートされる言語／フレームワークのダウンストリームテストプロジェクトに対して新しいコミットを実行することで、マージリクエストを検証します（例：`Dependency Scanning` の [`gemnasium` アナライザー](https://gitlab.com/gitlab-org/security-products/analyzers/gemnasium)は `php`、`go`、およびその[他いくつかの](https://gitlab.com/gitlab-org/security-products/analyzers/gemnasium/-/blob/v2.21.0/.gitlab-ci.yml#L35-89)テストプロジェクトに対してテストをトリガーします）。検証は、生成されたレポート出力をアナライザーのリポジトリにコミットされた期待レポートと比較することで行われます。アナライザーの動作が変更された場合、期待レポートと生成されたレポートの内容が一致しなくなるため、パイプラインは失敗します。
 

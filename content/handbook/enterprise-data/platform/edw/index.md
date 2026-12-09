@@ -1,11 +1,11 @@
 ---
 title: "エンタープライズデータウェアハウス"
 upstream_path: "/handbook/enterprise-data/platform/edw/"
-upstream_sha: "0b4843d337f9f8173d56982fff942cb2b5a78543"
-translated_at: "2026-09-11T12:56:16+00:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T12:54:31+00:00"
 translator: codex
 stale: false
-lastmod: "2026-09-10T07:12:01-06:00"
+lastmod: "2026-12-07T04:36:56-06:00"
 ---
 
 ## エンタープライズデータウェアハウスの概要
@@ -415,6 +415,10 @@ AI Semantic スキーマは、エージェント型ツールと AI ツールの�
 1. スキーマの説明とビューの短い説明を使って関連ビューを検索し、各結果の詳細をすべて読み込まずに順位付けした一致を返します。
 2. 最も関連するビューを選択して、完全なクエリ文脈を提供する用途固有の Agent Skill として機能する完全な利用説明を読み込みます。
 3. 埋め込まれたガイダンスを使ってビューを直接クエリするか、基礎となる SQL を読んで根拠のあるアドホックな変更を行います。
+
+### エージェント対応テーブル {#agent-ready-tables}
+
+検証済みクエリには、これらのスキーマの `vq_*` ビューが不要になりました。どの dbt モデルでも、`schema.yml` の `meta.context` ブロックにエージェント用コンテキストを記述できます。dbt はモデルをビルドするたびにコンテキストを `PROD.AGENTS` のビューに公開し、エージェントはテーブルが属するスキーマで直接クエリを実行します。既存の `vq_*` ビューはドメイン単位で移行中です。[`vq_*` ビューからの移行](/handbook/enterprise-data/ai/context-layer/#transition-from-vq_-views)を参照してください。
 
 ## Specific スキーマ
 

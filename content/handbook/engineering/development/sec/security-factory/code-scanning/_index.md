@@ -2,33 +2,33 @@
 title: "Code Scanning グループ"
 description: "Code Scanning グループは、お客様のソフトウェアリポジトリ向けに GitLab の Static Application Security Testing（SAST）機能を開発します。"
 upstream_path: /handbook/engineering/development/sec/security-factory/code-scanning/
-upstream_sha: "7a2e264cb798305fd5c92b586ef9fe633a730244"
-translated_at: "2026-09-26T23:49:49.632104+00:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T13:21:00+00:00"
 translator: codex
 stale: false
-lastmod: "2026-09-24T21:34:11+02:00"
+lastmod: "2026-12-04T17:21:53Z"
 ---
 
 Code Scanning グループは [Security Factory ステージ](/handbook/engineering/development/sec/security-factory/)の一部です。FY27 Sec 再編以前は Static Analysis という名称で、Code Scanning と [Code Security](/handbook/engineering/development/sec/security-factory/code-security/)に分割されました。Code Scanning は `group::static analysis` ラベルの履歴を引き継ぎ、現在は `group::code scanning` となっています。
 
-## Static Analysis
+## Code Scanning
 
-GitLab の Static Analysis グループは、お客様のソフトウェアリポジトリ向けに [Static Application Security Testing（SAST）](https://about.gitlab.com/direction/application_security_testing/static-analysis/sast/) 機能カテゴリを開発する責任を担っています。
+GitLab の Code Scanning グループは、顧客のソフトウェアリポジトリを対象とする[静的アプリケーションセキュリティテスト（SAST）](https://about.gitlab.com/direction/application_security_testing/static-analysis/sast/)の機能カテゴリの開発を担当します。
 
 ## リンク
 
 - Slack チャンネル：[`#g_ast-static-analysis`](https://gitlab.enterprise.slack.com/archives/CLA54H7PY)
-- チームメンバー：[Static Analysis グループ](/handbook/product/categories/#static-analysis-group)
+- チームメンバー：[Code Scanning グループ](/handbook/product/categories/#sec-section)
 
 ## 私たちの働き方
 
-Static Analysis グループは GitLab の[製品開発フロー](/handbook/product-development/how-we-work/product-development-flow/)に概ね沿って作業していますが、ソフトウェアを提供する方法においていくつか注目すべき違いがあります。エンジニアリングチームは主にソフトウェアの提供に関心を持っており、これが私たちが最も逸脱するワークフローの状態の部分です。以下に、プロダクトマネジメントからエンジニアリングへのソフトウェア提供のハンドオフをどのように管理するかを説明します。
+Code Scanning グループは、概ね GitLab の[プロダクト開発フロー](/handbook/product-development/how-we-work/product-development-flow/)に従っていますが、ソフトウェアを届ける方法にはいくつか違いがあります。エンジニアリングチームが主に担当するのはソフトウェアのデリバリーで、ワークフローの中でもこの部分が最も異なります。以下では、ソフトウェアを届けるために、プロダクト管理からエンジニアリングへの引き継ぎをどのように行うかを説明します。
 
 このチームが取り組む Issue はアナライザー、ベンダー提供テンプレート、CI/CD コンポーネント、GitLab の Rails モノリスにまたがることがあります。
 
 ### 計画
 
-Static Analysis グループは、会社全体の全グループと同様に、月次の計画サイクルで作業します。私たちはプロダクト主導であり、プロダクトマネジメントが特定した優先事項に対応して作業します。
+Code Scanning グループも社内の他のグループと同様、月単位で計画を立てます。Product Management がプロダクトの優先順位を決め、Engineering Manager がデリバリー計画を担当します。
 
 ガイドラインとして、チームのキャパシティは以下のように配分されます：
 
@@ -53,16 +53,16 @@ Static Analysis グループは、会社全体の全グループと同様に、�
   3. 選択した Issue のラベル、マイルストーン、健全性ステータスを更新する。
 - エンジニアリングマネージャーがプロダクトマネージャーにレビューをメンション。
 
-### Static Analysis 共有カレンダー
+### Code Scanning の共有カレンダー {#code-scanning-shared-calendar}
 
-[Static Analysis 共有カレンダー](https://calendar.google.com/calendar/embed?src=c_fb285ec72974733f23fd84f70397732e68f7db9abe706c5613f199b6202e379a%40group.calendar.google.com)は、PTO イベントをチーム全員が見えるようにするために使用されます。
+チーム全員が PTO の予定を確認できるよう、[Code Scanning の共有カレンダー](https://calendar.google.com/calendar/embed?src=c_fb285ec72974733f23fd84f70397732e68f7db9abe706c5613f199b6202e379a%40group.calendar.google.com)を使います。
 
 Time Off by Deel にカレンダーを追加する手順：
 
 - Slack で **Time Off by Deel** > **Home** に移動し、ドロップダウン **Your Events** をクリックして **Calendar Sync** を選択します。
 - **追加のカレンダー** の下で、**カレンダーを追加** をクリックします。
 - 次のカレンダー ID を追加します：`c_fb285ec72974733f23fd84f70397732e68f7db9abe706c5613f199b6202e379a@group.calendar.google.com`。
-- お疲れさまでした！🎉 これ以降、PTO イベントは Static Analysis 共有カレンダーに同期されます。🚀
+- お疲れさまでした！ 🎉 これで、今後の PTO の予定がチームの共有カレンダーに同期されます。 🚀
 
 ### オブザーバビリティ
 
@@ -70,21 +70,21 @@ GitLab.com では、Rails アプリケーション内のコードのパフォー
 
 オブザーバビリティは高可用性システムの重要なコンポーネントであり、各チームメンバーが各ダッシュボードを確認して、その使いやすさと傾向に精通することを推奨します。
 
-- [Static Analysis グループダッシュボード](https://dashboards.gitlab.net/d/stage-groups-static_analysis/stage-groups-static-analysis-group-dashboard)
+- [Code Scanning グループダッシュボード](https://dashboards.gitlab.net/d/stage-groups-static_analysis/stage-groups-static-analysis-group-dashboard)
 - [SAST アナライザーレジストリトラフィック](https://log.gprd.gitlab.net/app/dashboards#/view/84aa3f10-89d2-11ec-9dd2-93d354bef8e7?_g=(filters%3A!()%2CrefreshInterval%3A(pause%3A!t%2Cvalue%3A0)%2Ctime%3A(from%3Anow-24h%2Cto%3Anow)))
 - [SAST エンジニアリング Kibana ダッシュボード](https://log.gprd.gitlab.net/app/dashboards#/view/1eebd010-9a73-11ec-9dd2-93d354bef8e7)
 
 #### ランブック
 
-インシデントの監視、対応、緩和のプロセスは、[Static Analysis ランブック](runbooks/)ページに記載されています。
+インシデントの監視、対応、影響軽減のプロセスは、[Code Scanning のランブック](runbooks/)に記載しています。
 
-### Static Analysis でのソフトウェア提供
+### Code Scanning でのソフトウェアデリバリー {#software-delivery-in-code-scanning}
 
 私たちは AST ステージの[計画](/handbook/engineering/development/sec/security-factory/planning)プロセスに従っています。
 
 #### ウェイト
 
-ウェイトはエンドツーエンドの実行時間の予測日数を表します。これにより、Issue 全体のウェイトを合算することで、わかりやすいキャパシティ計画とエピックレベルの見積もりが可能になります。
+ウェイトは、作業の一部をエージェントが担当するかどうかにかかわらず、着手から完了までにかかると見込まれる日数を示します。Issue のウェイトを合計することで、キャパシティ計画やエピック単位の見積もりが容易になります。
 
 ##### 可能な値
 
@@ -102,7 +102,7 @@ GitLab.com では、Rails アプリケーション内のコードのパフォー
 | 21 | 21 日 | |
 | それ以上 | 変装したエピック | |
 
-アイテムが最初のウェイトより長くかかる場合があります。[速度](/handbook/engineering/development/principles/#velocity)は予測可能性より重要であるため、ウェイトを膨らませることはしません。
+作業に当初のウェイトより長くかかる場合もありますが、それを補うためにウェイトを膨らませることはしません。ウェイトは計画に使い、デリバリーの測定には使いません。[デリバリーの指標](#delivery-metrics)を参照してください。
 
 #### マイルストーンでの作業提供へのコミット方法
 
@@ -110,18 +110,25 @@ GitLab では、`~Deliverable` ラベルは[リリーススコープラベル](h
 
 `~Deliverable` ラベルをいつ使用するかの決定は、以下の質問に答えることで行います。
 
-- Issue のウェイトを考えると、エンジニアがマイルストーン内で Issue を提供するのに十分な時間が残っていると合理的に確信できますか？
-  - 現在、ウェイト 13 の Issue は単一のマイルストーン内で提供できると仮定しています。
+- Issue のウェイトとチームのキャパシティを考えると、マイルストーン内でその Issue を完了させるだけの時間が残っていると無理なく判断できますか？
 - 今から作業を始めれば、次のマイルストーンの早期に達成できますか？
   - そうであれば、プロダクトマネージャーと状況について話し合ってください。プロダクトマネージャーが提案されたタイムラインに同意し、進めたい場合は作業を開始できます。
   - 作業を続ける前にマイルストーンが更新されていることを確認してください。
 - これはオーバーヘッドを追加することなくさらに分割できない、価値を追加する最小のテスト可能な作業単位ですか？
 
-上記の質問への回答がすべて「はい」の場合、`~Deliverable` ラベルが適用されます。このラベルの使用はグループの Say/Do 比率に影響するため、エンジニアリングマネージャーがこのラベルの DRI となります。ただし、Static Analysis のエンジニアは、作業が達成可能だと考える場合は、自分の判断でこのラベルを使用して進める権限があります。どのように進めるか不明な場合はエンジニアリングマネージャーに相談してください。
+上記の質問への答えがいずれも「はい」であれば、`~Deliverable` ラベルを付けます。ラベルの使用はグループの say-do ratio（言ったことを必ずやる比率）に影響するため、Engineering Manager がこのラベルの DRI です。ただし、Code Scanning のエンジニアは作業が達成可能と判断すれば、自分の裁量でラベルを付けて進められます。判断に迷う場合は Engineering Manager に相談してください。
 
 #### コードレビュープロセス
 
-レビューとメンテナーコードのプロセスは、[Static Analysis グループコードレビュー](/handbook/engineering/development/sec/security-factory/code-scanning/code_review/)ページに記載されています。
+私たちはリスクに基づいてレビューを行い、グループのすべてのエンジニアがコードオーナーとして承認できます。このプロセスは、[Code Scanning グループのコードレビュー](/handbook/engineering/development/sec/security-factory/code-scanning/code_review/)に記載しています。
+
+#### エージェントを使った開発 {#agentic-development}
+
+エンジニアはエージェントにコードの断片を書かせるだけでなく、タスク全体を委任します。エンジニアが方向性を示し、成果物をレビューし、マージされる内容に責任を持ちます。エージェントが作業に着手できるよう、Issue には成果、制約、受け入れ基準を明記してください。
+
+#### デリバリーの指標 {#delivery-metrics}
+
+グループの MR スループット、レビューのサイクルタイム（目標は 24 時間以内）、品質を追跡し、そのマイルストーンのチームのキャパシティや [MR スループットのベンチマーク](https://internal.gitlab.com/handbook/company/rnd-act-2-operating-principles/engineering-faq/#what-are-the-benchmarks)（社内限定）と照らし合わせて読み取ります。これらはチームの指標であり、個人のノルマではありません。[エンジニアリング指標](/handbook/product/groups/product-analysis/engineering/metrics/)を参照してください。
 
 ### セキュリティ脆弱性プロセス
 
@@ -147,9 +154,9 @@ GitLab では、`~Deliverable` ラベルは[リリーススコープラベル](h
 | 作業 | 担当ワークストリーム |
 |---|---|
 | 新しい脆弱性のトリアージ | 脆弱性を導入する MR レビューの一部として行う必要があります。 |
-| 既存の脆弱性のトリアージ | [リリースプロジェクトの Issue テンプレート](https://gitlab.com/gitlab-org/security-products/release/-/blob/master/scripts/templates/release_issue.md.erb)で定義された各アナライザーのメインメンテナーが行います。 |
-| Critical ／ High 脆弱性の解決 | プロダクト主導の優先事項にする必要があります。 |
-| Medium ／ Low 脆弱性の解決 | [リリースプロジェクトの Issue テンプレート](https://gitlab.com/gitlab-org/security-products/release/-/blob/master/scripts/templates/release_issue.md.erb)で定義された各アナライザーのメインメンテナーが行います。 |
+| 既存の脆弱性のトリアージ | マイルストーンごとに Engineering Manager が割り当てます。そのアナライザーのコードオーナーなら誰でも担当でき、初期対応はエージェントにも任せられます。 |
+| 重大度が Critical または High の脆弱性の解決 | プロダクト主導の優先事項にする必要があります。 |
+| 重大度が Medium または Low の脆弱性の解決 | マイルストーンごとに Engineering Manager が割り当てます。そのアナライザーのコードオーナーなら誰でも担当できます。 |
 
 常に、コミュニティや現在のローテーション中の MR コーチからの貢献を歓迎します。
 
@@ -157,7 +164,7 @@ GitLab では、`~Deliverable` ラベルは[リリーススコープラベル](h
 
 脆弱性を誤検知として却下するプロセスは以下の通りです：
 
-- [Static Analysis グループが定義した誤検知](/handbook/engineering/development/sec/security-factory/code-scanning/false_positives/)ページに記載されていない場合は、誤検知の種類とそれが誤検知と分類される理由を説明するドキュメントを作成してください。
+- [Code Scanning グループが定義する誤検知](/handbook/engineering/development/sec/security-factory/code-scanning/false_positives/)のページに記載がない場合は、誤検知の種類と、誤検知と判断した理由を説明するドキュメントを作成します。
 - 脆弱性が特定のコード場所に関連している場合（例：SAST）、各 FP 場所に誤検知ドキュメントへのリンクを含むコメントをつけた MR を作成してください。
 - 以下を含むコメントとともに GitLab UI で脆弱性を却下します：
   - 誤検知ドキュメントへのリンク。
@@ -183,9 +190,9 @@ Issue の作成時に重大度／優先度に疑問がある場合や重大度�
 - 新しいバージョンを使用するために必要なアナライザーの変更
 - セキュリティ脆弱性
 
-破壊的変更が発見された場合は Issue が作成され優先されます。そうでない場合、依存関係の更新は関連するアナライザーの変更履歴に詳述され、変更を利用した新しいバージョンがリリースされます。これには多くの作業が必要であり、新しいバージョンで何が起こっているかを理解するために数時間の集中した調査が必要になる場合があります。その結果、依存関係の更新は均等に分配され、シニアおよびインターメディエイトのバックエンドエンジニアに割り当てられ、残りはグループのスタッフバックエンドエンジニアに割り当てられます。割り当ては[リリースプロジェクトの Issue テンプレート](https://gitlab.com/gitlab-org/security-products/release/-/blob/master/scripts/templates/release_issue.md.erb)を通じて管理されます。
+破壊的変更が見つかった場合は Issue を作成して優先順位を付けます。それ以外の場合は、依存関係の更新を該当するアナライザーの変更履歴に記載し、変更を取り込んだ新しいバージョンをリリースします。新しいバージョンの内容を理解するには数時間集中して調査することも多く、相当な作業量です。そのため、依存関係の更新をグループで分担します。そのアナライザーのコードオーナーなら誰でも担当でき、Engineering Manager が負荷を調整します。
 
-割り当てられたバックエンドエンジニアは、依存関係のオープンソースコミュニティとのグループの主要な連絡役です。エンジニアは、特に Critical または High のセキュリティ検出結果が確認された場合は特に、それらのプロジェクトに貢献することが期待されます。
+更新を引き受けたエンジニアは、その更新に関して、依存先のオープンソースコミュニティとグループをつなぐ窓口になります。特に重大度が「クリティカル」または「高」のセキュリティの指摘が確認された場合は、それらのプロジェクトにも貢献することが期待されます。
 
 #### セキュリティ脆弱性のテスト
 
@@ -221,9 +228,9 @@ golang 自体のセキュリティ更新のためにアナライザーを更新�
 
 ### 計画外の作業
 
-一般的に、Static Analysis グループには 2 つの計画外の作業の源があります：コミュニティの貢献と ~priority::1 バグです。両方のシナリオに迅速かつ効率的に対応できるよう、各リリースでキャパシティを確保します。どちらのシナリオでも、コミュニティの貢献はアナライザーを「所有する」[エンジニア](#we-own-what-we-ship)にルーティングします。
+Code Scanning グループで生じる予定外の作業には、主にコミュニティからのコントリビューションと ~priority::1 のバグがあります。迅速かつ効率的に対応できるよう、リリースごとに余力を確保します。どちらの場合も、コミュニティからのコントリビューションは[そのアナライザーのコードオーナー](#we-own-what-we-ship)に割り当てます。
 
-ただし、GitLab 製品の一部として出荷されるアナライザーを超えたプロジェクトを所有し、貢献しています。可能な場合は、Static Analysis のエンジニアが対応を必要とする計画外の作業は、そのプロジェクトの `CODEOWNERS` ファイルに従ってルーティングされます。そうでない場合、計画外の作業はケースバイケースで検討・対処されます。
+私たちは GitLab プロダクトの一部として提供するアナライザー以外のプロジェクトも所有し、それらに貢献しています。Code Scanning のエンジニアによる対応が必要な予定外の作業は、可能な限り、そのプロジェクトの `CODEOWNERS` ファイルに従って割り当てます。それ以外は個別に検討して対応します。
 
 #### 顧客と見込み客へのサポート
 

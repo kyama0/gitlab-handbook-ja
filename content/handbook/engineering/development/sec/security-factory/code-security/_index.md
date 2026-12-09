@@ -4,11 +4,11 @@ description: >-
   Code Security グループは、Secure Software Factory を支えるスキャンルール、
   AI プロンプト、スキルを担当します。
 upstream_path: /handbook/engineering/development/sec/security-factory/code-security/
-upstream_sha: c649549e971e74175edf1d5bc1190fcc86e359e6
-translated_at: "2026-08-14T08:35:00+09:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T13:21:00+00:00"
 translator: codex
 stale: false
-lastmod: "2026-08-13T15:10:33+03:00"
+lastmod: "2026-12-04T17:21:53Z"
 ---
 
 ## ミッション
@@ -34,6 +34,10 @@ Secure Software Factory と Code-Based Security を支えるスキャンルー�
 ## Slack
 
 グループの Slack チャンネル名の変更は進行中で、[Sec 再編 Issue 2](https://gitlab.com/gitlab-org/software-supply-chain-security/reorg-act2-2026-06/-/issues/2)で追跡されています。
+
+## コードレビュー {#code-review}
+
+私たちは[リスクに基づくレビュー](/handbook/engineering/workflow/code-review/#risk-based-review)に従います。レビューのサイクルタイムを 24 時間以内にすることを目指しています。間に合わない場合は、別のレビュアーが引き継げるよう、マージリクエストでその旨を伝えてください。
 
 ## 沿革
 

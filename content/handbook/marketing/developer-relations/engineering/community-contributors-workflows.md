@@ -2,9 +2,9 @@
 title: "コミュニティ貢献を扱うワークフロー"
 description: Co-Create & Community Engineering チームが扱うすべてのプロセス
 upstream_path: /handbook/marketing/developer-relations/engineering/community-contributors-workflows/
-upstream_sha: "2d1f6094c6d7396f74007d0e3058ac3e143c7e72"
-lastmod: "2026-11-23T09:47:57Z"
-translated_at: "2026-11-23T21:11:54+00:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+lastmod: "2026-12-09T12:20:32Z"
+translated_at: "2026-12-09T12:47:33+00:00"
 translator: codex
 stale: false
 ---
@@ -58,6 +58,26 @@ GitLab チームメンバーは、`suppress-contributor-links` ラベルを追�
 - `1st contribution` ラベルは初回貢献に追加されます。貢献者が `gitlab-org` 名前空間で初めてマージリクエストを開くたびに、`1st contribution` ラベルがマージリクエストに自動的に適用されます。
   - MR のリストは [`gitlab-org` のマージリクエストリスト](https://gitlab.com/groups/gitlab-org/-/merge_requests?label_name%5B%5D=1st+contribution)で確認できます。
   - [初回貢献者](/handbook/marketing/developer-relations/engineering/community-contributors-workflows#first-time-contributors)には感謝の意としてギフトも贈られます。
+- `contribution-impact::*` は、コミュニティからのマージリクエストがマージされた後、その貢献がもたらすと見込まれる影響を評価するスコープ付きラベルです。
+  このラベルは自動で適用されます。[コントリビューションの影響](#contribution-impact)を参照してください。
+
+### コントリビューションの影響 {#contribution-impact}
+
+広範なコミュニティから寄せられたマージリクエストには、マージ後に `contribution-impact::*` ラベルのいずれかが付きます。これにより、どの貢献が製品価値の向上につながりそうかをチームが把握できます。
+評価の対象は、マージリクエストが実際にもたらした影響です。
+コントリビューター本人や費やした労力を評価するものではありません。
+
+- コントリビュータープラットフォームは、賛成票、コメント、ラベルなどの情報を使って、Issue の影響度を低、中、高の 3 段階で評価します。
+- マージ済みのマージリクエストについては、リンクされた Issue を調べ、それらの Issue で求められていることをマージリクエストがどの程度実現すると見込めるかを AI で判定します。
+  その実現度に応じて各 Issue の影響度を調整し、マージリクエストの評価を決めます。
+- [定期実行される triage-ops ジョブ](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/policies/community/contribution-impact-assessment.yml)がラベルを付け、マージリクエストへのお礼のメッセージに評価結果を追記します。
+
+評価には AI を使うため、誤りが生じることがあります。
+評価結果に同意できないチームメンバーは、正しい `contribution-impact::*` ラベルと `automation:impact-wrong` ラベルを付けます。
+
+正式な評価基準はコントリビュータープラットフォームのコードに記載されています。
+[Issue の影響度の評価基準](https://gitlab.com/gitlab-org/developer-relations/contributor-success/contributors-gitlab-com/-/blob/main/contributors/app/services/issue_impact_assessment_service.rb)と、
+[マージリクエストの影響度の評価基準](https://gitlab.com/gitlab-org/developer-relations/contributor-success/contributors-gitlab-com/-/blob/main/contributors/app/services/merge_request_impact_assessment_service.rb)を参照してください。
 
 ### トリアージレポート {#triage-reports}
 

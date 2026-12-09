@@ -2,9 +2,9 @@
 title: Abuse Engineering グループ
 description: "Abuse Engineering グループは、GitLab プロダクトの不正利用を防止するコントロールを作成します"
 upstream_path: /handbook/engineering/development/sec/security-platform/abuse-engineering/
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-lastmod: "2026-10-30T14:17:26-04:00"
-translated_at: "2026-11-01T05:03:57+00:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+lastmod: "2026-12-04T11:39:43Z"
+translated_at: "2026-12-09T13:09:35+00:00"
 translator: codex
 stale: false
 ---
@@ -25,11 +25,19 @@ FY27 の Sec 再編以前は Anti-Abuse という名称でした。`group::anti-
 
 ## 計画 {#planning}
 
-私たちの[計画 Issue](https://gitlab.com/gitlab-org/modelops/anti-abuse/team-tasks/-/issues/?sort=updated_desc&state=opened&label_name%5B%5D=Planning%20Issue)は、現在取り組んでいることと、次に取り組むことの SSOT です。また、これらを `workflow` の観点から確認できる [Issue ボード](https://gitlab.com/groups/gitlab-org/-/boards/4292845?not%5Bmilestone_title%5D=Backlog&label_name[]=group%3A%3Aanti-abuse&group_by=epic)もあります。Issue リストを維持するため、リーダーシップ（EM+PM）がリストをトリアージされた状態に保ちます。
+[計画 Issue](https://gitlab.com/gitlab-org/modelops/anti-abuse/team-tasks/-/issues/?sort=updated_desc&state=opened&label_name%5B%5D=Planning%20Issue)は、現在の作業と次に取り組む作業を示す唯一の情報源です。[Issue ボード](https://gitlab.com/groups/gitlab-org/-/boards/4292845?not%5Bmilestone_title%5D=Backlog&label_name[]=group%3A%3Aanti-abuse&group_by=epic)では `workflow` の観点から作業を確認できます。Engineering Manager はデリバリー計画を担当し、一覧を継続的にトリアージします。何を作るのか、その理由は何かを Product Manager とともに検討します。
 
 ### ワークフロー {#workflow}
 
 私たちは、Govern::Authorization の仲間と同じ[ワークフローパターン](../authorization/#workflow)に従います。
+
+## エージェントを使った開発 {#agentic-development}
+
+私たちはエージェントを使ってコードを書き、テストし、改善します。時間のかかるタスクもひとまとまりで委任し、手作業での編集は例外とします。エージェントに最初から最後まで任せられるよう、Issue には目標、受け入れ基準、動作を証明するテストを明記します。Product と Design の担当者も開発に加わり、動作するコードでプロトタイプを作り、本番コードの変更に貢献します。
+
+## デリバリーの指標 {#delivery-metrics}
+
+チームのスループット（開発を担う 1 人あたりの週ごとのマージ済み MR 数）、MR のサイクルタイム、24 時間の目標に対するレビューのサイクルタイム、リバート、インシデント、チームでのエージェントを使った開発の導入状況を追跡します。これらはチームのキャパシティと作業の流れを測るもので、個人のノルマではありません。いずれの指標も単独では業績評価に用いません。
 
 ## イテレーション {#iteration}
 
@@ -53,9 +61,9 @@ MVC の構築方法を計画する際には、[マージリクエストを垂直
 
 ## チームミーティング {#team-meetings}
 
-私たちのグループでは、非同期での議論について、さらに明確にして認識を合わせるために同期ミーティングを開催します。チームメンバーは複数のタイムゾーンに分散しており、予定された時間に参加できないことも多いため、すべてのミーティングを[録画する](/handbook/tools-and-tips/zoom/)ことを目指しています。
+チーム内では同期で、他チームとは非同期で協働します。Engineering Manager、エンジニア、連携する Product Manager とデザイナーは、時差がおおむね 3 時間以内の地域で働き、リアルタイムで計画、ペア作業、意思決定を行います。新メンバーはこの時間帯から参加し、チーム全体もこの体制に移行しています。
 
-毎週のチーム同期ミーティングは、[AMER](https://drive.google.com/drive/folders/1ZPjzqSaMslSQXe7ZA0IHK4gbCTv25MYC?usp=sharing)と [AMER/APAC](https://drive.google.com/drive/folders/1wLdWWi3f6Aho6E2m4Xbhv1Nuoy_ZSC1e?usp=sharing)に都合のよい時間帯を交互に設定して開催します。火曜日 18:30 UTC と水曜日 00:00 UTC です。
+チーム全体の勤務時間帯が揃うまでは、週次ミーティングを [AMER](https://drive.google.com/drive/folders/1ZPjzqSaMslSQXe7ZA0IHK4gbCTv25MYC?usp=sharing) と [AMER/APAC](https://drive.google.com/drive/folders/1wLdWWi3f6Aho6E2m4Xbhv1Nuoy_ZSC1e?usp=sharing) が参加しやすい時間帯で交互に開催します。火曜日の 18:30 UTC と水曜日の 00:00 UTC です。参加できなかった人が内容を確認できるよう、ミーティングを[録画](/handbook/tools-and-tips/zoom/)します。
 
 ## コラボレーション {#collaboration}
 

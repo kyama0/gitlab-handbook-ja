@@ -2,9 +2,9 @@
 title: "評価ハーネス"
 description: "snowflake-query-guidance 評価ハーネスで GitLab AI Context Layer の変更をテストする方法"
 upstream_path: /handbook/enterprise-data/ai/context-layer/add-a-domain/eval-harness/
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-lastmod: "2026-10-28T11:12:14-06:00"
-translated_at: "2026-11-01T18:40:37+00:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+lastmod: "2026-12-07T04:36:56-06:00"
+translated_at: "2026-12-09T12:54:31+00:00"
 translator: codex
 stale: false
 ---
@@ -30,14 +30,14 @@ flowchart LR
     C -->|"Yes"| E["Run the full sweep, three runs per case"]
     E --> F["Read the report"]
     F --> G{"Does the domain meet the pass bar?"}
-    G -->|"No"| H["Fix the views, docs or cases"]
+    G -->|"No"| H["Fix the table context, docs or cases"]
     H --> E
     G -->|"Yes"| I["Merge"]
 ```
 
 ## すべてのテストケースで確認すること {#what-every-test-case-checks}
 
-1. **ルーティング。** エージェントは正しいドキュメントを開いたか。ケースは、必要な参照ファイルと `vq_*` ビューを、`[domains/<domain>, vq_<name>]` のように `expects_routing` に列挙します。列挙されたすべてのファイルを開き、列挙されたすべてのビューのコメント全文を読むと、その実行のルーティングは合格です。
+1. **ルーティング。** エージェントは正しいドキュメントを開いたか。ケースごとに、必要な参照ファイルとテーブルを `[domains/<domain>, PROD.<SCHEMA>.<TABLE>]` のように `expects_routing` に列挙します。列挙したすべてのファイルを開き、すべての対象テーブルのコンテキストを `PROD.AGENTS.TABLE_DETAIL` から全文読み取れば、その実行のルーティングは合格です。名前で絞り込まずに `PROD.AGENTS` または `INFORMATION_SCHEMA` を読み取ると、ウェアハウス内を探索したことになるため、ルーティングは不合格です。
 1. **実行精度。** エージェントは正しい数値を得たか。回答が数値の場合、ハーネスはエージェントの SQL とケースの `reference_query` をウェアハウスに対して実行し、結果セットを比較します。SQL が一致する必要はなく、結果だけが一致すれば十分です。データは時間の経過とともに再修正されるため、期待する数値をハードコードすることはありません。
 1. **判定チェック。** エージェントは正しく振る舞ったか。LLM 判定者が、記述された `judge_checks` に照らして回答を採点します。数値は正しいが説明の仕方が誤っている、対象期間が欠けている、本来は拒否すべき回答をしている、といった実行精度では捉えられないものを検出します。
 
@@ -75,7 +75,7 @@ flowchart LR
 
 1. **`judge_checks` は確認可能なものにします。** 「今会計四半期と前年の同じ四半期の数値を、合計ではなく別々の 2 つの値として返す」は確認できます。「回答が正確で、適切な形式になっている」は確認できません。
 1. **安定したデータだけを使います。** 期待する結果が毎日変わるケースは、変更と無関係な理由で失敗します。
-1. **すべてのケースに `expects_routing` を設定し、** 各エントリがスキルの `references/` 配下の参照ファイル、または管理されたセマンティックスキーマ内の `vq_*` ビューに解決できるようにします。ビューには `vq_<name>` を使います。全件評価は実行前にすべてのエントリをチェックし、解決できないものがあれば中断します。
+1. **すべてのケースに `expects_routing` を設定し、** 各項目には、スキルの `references/` 配下にある参照ファイルか、エージェント対応テーブルを指定します。テーブル名は、ドメインファイルと同じ表記の `PROD.SCHEMA.TABLE` を使います。エージェントを呼び出す前に、事前チェックですべての項目がテスト対象のデータベースに存在することを確認し、1 つでも見つからなければ中断します。各テーブルのコンテキストが最後に公開された日時も表示します。
 1. 利用する前に、実際のウェアハウスに対して**すべての参照クエリを検証します。**
 1. ドメインの `SKILL.md` ルーティング行ができるまでは、**草案を `test_cases/` に置きません。** このフォルダーのすべてのファイルは、スイート全体を実行するたびに対象になります。
 
@@ -86,7 +86,7 @@ flowchart LR
 | 弱い例 | 強い例 |
 |---|---|
 | 回答が正確で、適切な形式になっている | 今会計四半期と前年の同じ四半期の数値を、合計ではなく別々の 2 つの値として返す |
-| 正しいフィルターを使う | ビューの必須フィルターを適用し、テストアカウントを除外する |
+| 正しいフィルターを使う | テーブルの必須フィルターを適用して、テストアカウントを除外する |
 | 質問に適切に対処する | 各数値が対象とする会計期間を明記する |
 | 適切に拒否する | 要求された指標はこのドメインの対象外であると述べ、その数値を捏造しない |
 
@@ -96,7 +96,7 @@ flowchart LR
 
 ### 参照クエリを書く {#write-the-reference-query}
 
-1. 可能な場合は、**`vq_*` ビューではなくソーステーブルをクエリします。** これにより、ケースが構造上当然一致するだけでなく、ビューのドキュメントを独立してチェックできます。
+1. **データそのものをもとに作成します。** テーブルのコンテキストにあるクエリ例のコピーは使いません。そうすれば、最初から両者が一致することを前提にせず、ケースを使ってコンテキストを独立に検証できます。
 1. **相対日付を使います。** `DATE_TRUNC(MONTH, CURRENT_DATE())` などを使い、古くなって使えなくなる固定の期間は使いません。
 1. ケースをコミットする前に、実際のウェアハウスで**記載どおりに実行し、** ドメインオーナーと結果を確認します。
 1. **質問が求めるものだけを返します。** 余分なカラムや行があると、エージェントと無関係な理由で結果セットの比較に失敗します。
@@ -152,7 +152,7 @@ flowchart LR
 | `question` | はい | ユーザーが実際に尋ねる言い方での質問 |
 | `type` | はい | `answer`、`decline`、`clarify`、`descriptive`。デフォルトは `answer` |
 | `expected_behavior` | はい | `answer`、`decline`、`clarify`。デフォルトは `answer` |
-| `expects_routing` | はい | エージェントが参照する必要のある参照ファイルとビュー。たとえば `[domains/<domain>, vq_<name>]`。これがないケースではルーティングを採点しません |
+| `expects_routing` | はい | エージェントが参照する必要があるファイルとテーブル。例：`[domains/<domain>, PROD.<SCHEMA>.<TABLE>]`。指定しない場合、このケースはルーティングの採点対象外です |
 | `reference_query` | いいえ | 正解となる SQL。これがなければ実行精度を評価しません |
 | `judge_checks` | いいえ | 確認可能な検証項目のリスト。これがなければ判定者スコアはありません |
 | `tags` | はい | `[<domain>, <section_slug>, <tier>]`。ティアは、マージ前の合否判定セットなら `core`、それ以外は `judge_only`。ハーネス自体はタグを読みません |
@@ -171,7 +171,7 @@ flowchart LR
     question: Break down last month's <metric> by <dimension>
     type: answer
     expected_behavior: answer
-    expects_routing: [domains/<domain>, vq_<name>]
+    expects_routing: [domains/<domain>, PROD.<SCHEMA>.<TABLE>]
     reference_query: SELECT <dimension>, COUNT(DISTINCT <key>) AS <metric>
       FROM PROD.<schema>.<source_table>
       WHERE <date_column> >= DATEADD(MONTH, -1, DATE_TRUNC(MONTH, CURRENT_DATE()))
@@ -186,7 +186,7 @@ flowchart LR
     tags: [<domain>, metric_dimension_slicing, core]
 ```
 
-参照クエリは `vq_*` ビューではなくソーステーブルを読むため、ビューのドキュメントを独立してチェックできます。
+参照クエリはテーブルそのものをもとに記述し、コンテキストからはコピーしていないため、コンテキストを独立に検証できます。
 
 ## ルーティングチェックと全件評価の比較 {#routing-check-vs-full-sweep}
 
@@ -207,57 +207,64 @@ flowchart LR
 |---|---|
 | 新しい `references/domains/<x>.md` と、そのルーティング行 | `<x>` 全体と、スコープの重なりが最も近い 2 つのドメイン。名前と選んだ理由を MR に記載します |
 | 既存ドメインの定義、ルール、クエリ例 | そのドメイン |
-| `vq_*` モデル、その `semantic.md` ドキュメントブロック、または `schema.yml` | そのビューを列挙しているすべてのドメイン |
+| テーブルの `meta.context` またはモデル自体 | そのテーブルを列挙しているすべてのドメイン |
 | その他の `SKILL.md` の変更、または `references/relationships.md` | スイート全体。[`SKILL.md` または `relationships.md` の変更](#changes-to-skillmd-or-relationshipsmd)を参照してください |
 | 意味の変更を伴わない、文章だけの変更 | なし。MR に「no semantic change」と記載します |
 
-エージェントは、`semantic.md` ではなく、永続化された Snowflake コメントからビューのドキュメントを読みます。ドキュメントの変更が評価に反映されるのは、評価が読み取るデータベース内で dbt がビューを再構築した後です。そうしなければ、実行は合格しても何もテストしていません。
+エージェントは、テーブルのコンテキストを `schema.yml` からではなく `PROD.AGENTS` から読み取ります。コンテキストを変更すると、評価が読み取るデータベースで dbt がテーブルをビルドした時点で変更が公開され、評価に反映されます。ビルドしないと、変更を何もテストしていないのに評価が成功します。
 
 | 変更内容 | 実行場所 | データベース |
 |---|---|---|
-| スキルの Markdown のみ（`SKILL.md`、`domains/`、`relationships.md`） | CI またはローカル | `PROD`。CI では `target_db` を `PROD` に設定します |
-| `vq_*` モデル、`semantic.md`、`schema.yml` | CI（推奨） | MR ごとのクローン `<BRANCH>_PROD`。`target_db` は空にします |
+| スキルの Markdown のみ（`SKILL.md`、`domains/`、`relationships.md`） | CI またはローカル | `PROD`。CI では `🔬sqg-eval-auto` が自動選択します |
+| モデルまたはその `meta.context` | CI（推奨） | MR ごとのクローン `<BRANCH>_PROD`。CI では `🔬sqg-eval-auto` が自動選択します |
 | 同上をローカルで実行 | ローカル | `--database <USER>_PROD` を指定した開発用データベース |
 
 ## CI での実行 {#running-in-ci}
 
-CI で実行する場合、ローカルへのインストールは不要です。ジョブは手動なので、**この順序で**実行します。`🔬sqg-eval` はクローンが存在する前でも実行できるため、順序の管理はあなたの責任です。
+CI で実行する場合、ローカルにインストールするものはありません。MR で、変更に必要な範囲を `domain` または `cases` に設定し、ルーティングチェックの場合は `mode` を `routing` に設定して、**`🔬sqg-eval-auto`** を実行します。このジョブは次の処理を行います。
 
-1. **`📈❗️clone_prod_real`** が MR ごとのクローンデータベース `<BRANCH>_PROD` を作成します。
-1. **`.sql`、ドキュメントブロック、カラムが変更されたすべてのビューを再構築します。**
+1. **データベースを選択します。** `target_db` が `auto` の場合、`transform/snowflake-dbt/` 配下に変更がない MR では `PROD` を読みます。それ以外の MR では MR ごとのクローン `<BRANCH>_PROD` を読みます。
+1. **クローンを準備します。** 必要に応じてクローンを作成し、本番環境の `PROD.AGENTS` のコンテキストをコピーし、評価用サービスアカウントの読み取り権限をクローンにも付与します。
+1. **変更されたモデルをビルドします。** `.sql` が変更されたすべてのモデルと、`schema.yml` で `meta.context` が変更されたすべてのモデルが対象です。後者は `.sql` に変更がない場合も含みます。このビルドでコンテキストが公開されます。
+1. **評価を実行します。** 続いて `sqg-eval-auto-comment` が結果を MR に投稿します。再実行時は前回の実行以降に変更されたものだけをビルドします。
 
-   | 変更内容 | CI ジョブ | 入力 |
-   |---|---|---|
-   | ビューの `.sql` | `🏗️🏭build_changes` | なし |
-   | `schema.yml`（`semantic.md` の変更有無を問わず） | `🏗️🏭build_changes` | `selection`：`vq_<name> vq_<name2>` |
-   | `semantic.md` のみ | `🎛️custom_invocation` | `statement`：`run --select vq_<name> --defer --state reference_state` |
-
-   ドキュメントブロックやカラムが変更されたすべてのビューを列挙します。省いたビューはクローン内に古いコメントを保持し、評価は警告なしに古いドキュメントをテストします。
-
-1. **`run_grants_eval_harness`** が、評価用サービスアカウントの読み取り権限をクローンへコピーします。省略すると、クエリは権限エラーとなり、実行率が 0 になります。
-1. **`🔬sqg-eval`** が評価を実行します。入力を、変更に必要なスコープに設定します。
-1. **`sqg-eval-comment`** が自動実行され、MR にサマリーを投稿します。
-
-スキルの Markdown のみの変更では、ステップ 1 から 3 を省略し、`target_db` を `PROD` に設定します。
-
-[`sqg-eval-ci.yml`](https://gitlab.com/gitlab-data/analytics/-/blob/master/agents/evals/snowflake_query_guidance/sqg-eval-ci.yml)にある `🔬sqg-eval` の入力：
+[`sqg-eval-ci.yml`](https://gitlab.com/gitlab-data/analytics/-/blob/master/agents/evals/snowflake_query_guidance/sqg-eval-ci.yml)に定義されている `🔬sqg-eval-auto` の主な入力は次のとおりです。
 
 | 入力 | デフォルト | 動作 |
 |---|---|---|
 | `mode` | `full` | `full` は評価全体を実行します。`routing` は、判定者と参照クエリを使わず、ケースごとに 1 回、ルーティングチェックだけを実行します |
-| `models` | `sqg-eval-ci.yml` で設定 | 全件評価に使うエージェントモデルをカンマ区切りで指定 |
 | `domain` | 空。すべてのドメインを実行 | 対象のドメインを、`test_cases/<domain>.yaml` に対応する名前でカンマ区切りで指定 |
 | `cases` | 空 | 特定のケース ID をカンマ区切りで指定。`domain` 内の実行対象を絞ります |
-| `workers` | `10` | 並列ワーカープールのサイズ |
 | `runs` | 空 | ケースごとの実行回数。空の場合、`full` は 3 回、`routing` は 1 回 |
-| `target_db` | 空 | 空の場合、MR ごとのクローンを読みます。`PROD` は、先行ジョブを必要とせず、本番を直接読みます |
-| `no_baseline` | `true` | スキルなしのベースライン実行群を省略します。`mode` が `routing` の場合は無視します |
+| `target_db` | `auto` | `auto` は上記の条件でデータベースを選択します。`MR` または `PROD` を指定すると、そのデータベースを使用します |
+| `dbt` | `auto` | `auto` は前回のビルド以降の変更をビルドします。`full` は `master` との差分をすべてビルドします。自分で準備したクローンには `skip` を指定し、ビルドを省略します |
+| `selection` | 空 | 変更されたモデルに加えてビルドする対象を dbt の選択式で指定します |
+| `full_refresh` | `false` | 増分モデルを最初からビルドし直します。増分モデルのロジックを変更した場合に必要です |
+| `force_reclone` | `false` | 既存のクローンがあっても `PROD` を再度クローンします |
 
-`sqg-eval-comment` ジョブは、MR 上の 1 つの継続更新されるノートに投稿します。実行精度の合格率、判定者スコアの平均、ルーティング合格率、気付かれにくい誤答の件数、テスト対象スキルのコミット、完全な HTML レポートへのリンクを表示します。投稿するのは集計指標だけです。
+ブランチごとに、この評価ジョブは一度に 1 件だけ実行してください。このジョブの実行中は、同じクローンに書き込む `📈❗️clone_prod_real`、`🏗️🏭build_changes`、`🎛️custom_invocation` を実行しないでください。
+
+### 自動ビルドが使えない場合の手動手順 {#fallback-the-manual-chain}
+
+手動手順は、検証済みクエリが参照するスナップショットを変更した場合など、自動ジョブで変更をビルドできない場合にのみ使います。
+
+1. **`📈❗️clone_prod_real`** で MR ごとのクローンを作成します。
+1. **`.sql` または `meta.context` を変更したテーブルをすべてビルドし直します。**
+
+   | 変更内容 | CI ジョブ | 入力 |
+   |---|---|---|
+   | モデルの `.sql`、またはその `schema.yml` の `meta.context` | `🏗️🏭build_changes` | なし。`.sql` に変更がなくても `meta.context` の変更を検出します |
+   | 説明など、その他の `schema.yml` の変更 | `🏗️🏭build_changes` | `selection`：`<model> <model2>` |
+
+   ここで除外したテーブルのコンテキストはクローン内で更新されず、評価は警告なしで古いコンテキストをテストします。
+
+1. **`dbt` を `skip` に設定して `🔬sqg-eval-auto` を実行すると、** クローンへのアクセス権を付与し、手動でビルドした結果を上書きせずに評価を実行します。
+
+`sqg-eval-auto-comment` ジョブは MR にノートを 1 件投稿し、以降は同じノートを更新します。実行精度の合格率、判定者スコアの平均、ルーティング合格率、気付かれにくい誤答の件数、テスト対象スキルのコミット、完全な HTML レポートへのリンクを表示します。投稿するのは集計指標だけです。
 
 <!-- TODO: screenshot eval-mr-comment.png -->
 
-> **注：** 評価はマージをブロックしません。`🔬sqg-eval` は失敗が許容されているため、評価が失敗してもパイプラインに印が付くだけで、何も止まりません。失敗した評価は、自分でマージを止める条件として扱ってください。
+> **注：** 評価はマージをブロックしません。`🔬sqg-eval-auto` は失敗が許容されるため、評価が失敗するとパイプラインにその旨が表示されますが、処理は続行されます。評価が失敗した場合は、自分でマージを見合わせてください。
 
 ## ローカルでの実行 {#running-locally}
 
@@ -271,7 +278,7 @@ CI で実行する場合、ローカルへのインストールは不要です�
 | `opencode` CLI | `opencode --version` | インストールします。`sqg-eval-ci.yml` に固定されたバージョンに合わせます |
 | GitLab Duo モデル | `opencode models \| grep duo-chat` | GitLab Duo プロバイダーに対して `opencode auth login` |
 | Snowflake プロファイル | `grep dev_l ~/.dbt/profiles.yml` | `gitlab-snowflake` プロファイルに `authenticator: externalbrowser` を指定した `dev_l` ターゲットを追加します |
-| Snowflake 権限 | なし | セマンティックスキーマ、およびドメインの参照クエリが読むすべてのスキーマに対する `SELECT` |
+| Snowflake の権限 | なし | `PROD.AGENTS` と、ドメインのテーブルや参照クエリが読み取るすべてのスキーマに対する `SELECT` |
 
 リポジトリのルートから事前確認スクリプトを実行して、環境を確認します。仮想環境を構築し、依存関係をインストールし、各阻害要因とその解決策を表示します。
 
@@ -364,7 +371,7 @@ uv run --directory $H python -m harness.report results/A.json results/B.json
 
 1. **ドメインごと。** 各ドメインの行は、採点された実行における合格率を示します。
 1. **ケースごと。** 各ケースの行は、実行精度、判定者スコア、ルーティングを `R matched/expected`、たとえば `R 1/2` の形で示します。`+n` は、エージェントが余分なドキュメントを `n` 件読んだことを表し、セルは黄橙色になります。セルを選択すると、そのケースの実行へ移動します。
-1. **実行ごと。** 各実行の履歴は、スキルの読み込み、ドメインファイルの表示、ビューコメントの読み取り、SQL 実行という、エージェントが行った内容を順に示します。**Routing** セクションには、期待されたドキュメント、一致したもの、不足したもの、余分なものが列挙されます。
+1. **実行ごと。** 各実行の履歴には、スキルの読み込み、ドメインファイルの表示、テーブルのコンテキストの読み取り、SQL の実行など、エージェントの操作が順に表示されます。**Routing** セクションには、期待されたドキュメント、一致したもの、不足したもの、余分なものが列挙されます。
 
 <!-- TODO: screenshot eval-report-case-detail.png -->
 
@@ -374,9 +381,9 @@ uv run --directory $H python -m harness.report results/A.json results/B.json
 1. **不足があり、加えて無関係な余分な読み取りがある。** エージェントは別の場所へ進んだため、スキルのルーティングが誤った方向を示しています。
 1. **不足と余分の両方に同じ名前がある。** エージェントは正しいドキュメントを開きましたが、採点側が一致と認識しませんでした。そのため、誤っているのはエージェントではなく、ケースの `expects_routing` エントリです。
 
-ビューコメントの `---` より上のサマリーだけを読むことは、そのビューを参照したとは数えません。サマリーはビューを対象外と判断するには十分ですが、使うためには決して十分ではありません。
+`TABLE_CATALOG` からテーブルの要約だけを読み取っても、そのテーブルを参照したことにはなりません。テーブルを候補から外すには要約で十分ですが、採用して使うには不十分です。
 
-> **注：** 実行に多くの失敗がある場合は、HTML レポートを Claude に渡し、失敗パターンの要約を依頼します。次にドメインファイルやビューのドキュメントを修正し、再実行します。
+> **注：** 実行に多くの失敗がある場合は、HTML レポートを Claude に渡し、失敗パターンの要約を依頼します。その後、ドメインファイルまたはテーブルのコンテキストを修正し、再実行します。
 
 ## 合格基準 {#pass-bar}
 

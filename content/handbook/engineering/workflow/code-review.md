@@ -2,11 +2,11 @@
 title: コードレビューガイドライン
 description: "GitLab でのマージリクエストのレビュー方法を説明します。リスクベースのレビュー、レビュアーとメンテナの役割、レビューの対応時間を扱います。"
 upstream_path: "/handbook/engineering/workflow/code-review/"
-upstream_sha: "2acb6a36f5913874b3efaee9e3cfab167323ea96"
-translated_at: "2026-12-05T08:25:50+00:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T12:57:13+00:00"
 translator: codex
 stale: false
-lastmod: "2026-12-03T12:46:55-06:00"
+lastmod: "2026-12-07T05:06:18-05:00"
 ---
 
 ## 概要 {#overview}
@@ -314,7 +314,7 @@ Senior+ エンジニアにとって、マネージャーまたは Team Member Re
 
 [`gitlab-chart`](https://gitlab.com/gitlab-org/charts/gitlab)
 
-- [Distribution のマージリクエストワークフロー](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/merge_requests/#workflow)に慣れる
+- [Build のマージリクエストワークフロー](/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/merge_requests/#workflow)に慣れる
 - GitLab Helm チャートの[アーキテクチャ](https://docs.gitlab.com/charts/architecture/index.html)と[スタイルガイド](https://docs.gitlab.com/charts/development/style_guide.html)に慣れる。
 - [GitLab Operator と GitLab Helm チャート](https://docs.gitlab.com/operator/developer/charts_dependency.html)の関係を理解する。
 - Issue に貢献し、マージリクエストをレビューする。
@@ -324,7 +324,7 @@ Senior+ エンジニアにとって、マネージャーまたは Team Member Re
 
 [`gitlab-operator`](https://gitlab.com/gitlab-org/cloud-native/gitlab-operator)
 
-- [Distribution のマージリクエストワークフロー](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/merge_requests/#workflow)に慣れる
+- [Build のマージリクエストワークフロー](/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/merge_requests/#workflow)に慣れる
 - [GitLab Go の標準とスタイルガイドライン](https://docs.gitlab.com/ee/development/go_guide/)に慣れる。
 - [カスタムリソースとコントローラー](https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources/)の動作を理解する。
 - 次のライブラリとツールに慣れる:

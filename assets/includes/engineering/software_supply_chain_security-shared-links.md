@@ -1,7 +1,7 @@
-- Stage links
-  - Discussions and issues are located at [`gitlab-org/software-supply-chain-security`](https://gitlab.com/gitlab-org/software-supply-chain-security)
-  - General Slack [#s_software-supply-chain-security](https://app.slack.com/client/T02592416/CFHGVJ06R)
-  - Social channel [#sec-section-social](https://app.slack.com/client/T02592416/C01ACJRU5PH)
-  - Engineering Slack [#sd_sscs_engineering](https://app.slack.com/client/T02592416/C040C6LNANB)
-  - Software Supply Chain Security [Shared Calendar](https://calendar.google.com/calendar/embed?src=gitlab.com_ed6207uel78de0j1849vjjnb3k%40group.calendar.google.com&ctz=America%2FDetroit) (Calendar ID `gitlab.com_ed6207uel78de0j1849vjjnb3k@group.calendar.google.com`)
-  - GitLab Managers: `@gitlab-org/software-supply-chain-security/managers`
+- ステージのリンク
+  - 議論と Issue の場所は [`gitlab-org/software-supply-chain-security`](https://gitlab.com/gitlab-org/software-supply-chain-security)です
+  - 総合 Slack チャンネル [#s_software-supply-chain-security](https://app.slack.com/client/T02592416/CFHGVJ06R)
+  - 交流用チャンネル [#sec-section-social](https://app.slack.com/client/T02592416/C01ACJRU5PH)
+  - Engineering の Slack チャンネル [#sd_sscs_engineering](https://app.slack.com/client/T02592416/C040C6LNANB)
+  - Software Supply Chain Security の[共有カレンダー](https://calendar.google.com/calendar/embed?src=gitlab.com_ed6207uel78de0j1849vjjnb3k%40group.calendar.google.com&ctz=America%2FDetroit)（カレンダー ID は `gitlab.com_ed6207uel78de0j1849vjjnb3k@group.calendar.google.com`）
+  - GitLab のマネージャーは `@gitlab-org/software-supply-chain-security/managers`
