@@ -1,18 +1,21 @@
 ---
-title: Software Supply Chain Security Tier 2 オンコール
+title: "Sec Tier 2 オンコール"
+description: "Security Platform および Security Governance ステージの Tier 2 オンコールプログラムの概要。"
 upstream_path: /handbook/engineering/development/sec/oncall/
-upstream_sha: c649549e971e74175edf1d5bc1190fcc86e359e6
-translated_at: "2026-08-14T09:18:00+09:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T13:22:54+00:00"
 translator: codex
 stale: false
-lastmod: "2026-08-13T15:10:33+03:00"
+lastmod: "2026-12-04T11:31:42+13:00"
 ---
 
-Software Supply Chain Security（SSCS）Tier 2 オンコールプログラムへようこそ！このドキュメントでは、セキュリティプラットフォームのオンコールに必要なすべての情報をご案内します。
+Sec Tier 2 オンコールプログラムへようこそ！ このドキュメントでは、私たちのサービスのオンコールを担当するうえで知っておくべきことを説明します。対象となる Security Platform と Security Governance の両ステージは、1 つのローテーションを共有しています。
 
 ## Tier 2 オンコールとは？
 
-[Tier 2 オンコール](/handbook/engineering/development/sec/oncall/understanding-the-basics)は、GitLab における 2 番目のレベルのインシデント対応です。重大な問題がサービスに影響を与えた場合、Tier 2 エンジニアは、最前線の対応者（SRE/SIRT）では解決できない Sec セクション全体（SRM、Sec Platform など）のドメイン固有の問題を専門的に処理します。
+[Tier 2 オンコール](/handbook/engineering/development/sec/oncall/understanding-the-basics)は、GitLab におけるインシデント対応の第 2 段階です。私たちのサービスに重大な問題が発生し、一次対応者（SRE/SIRT）だけでは解決できない場合、Tier 2 エンジニアが専門家として、Security Platform と Security Governance の領域に固有の問題に対応します。
+
+Act 2 では、チームはリリースしたサービスについて、最初のコミットから本番運用まで、オンコールも含めて責任を持ちます。現在、このローテーションに参加するチームは Tier 2 オンコールを通じてその責任を果たしています。SRE と SIRT は引き続きプラットフォームとインフラのインシデントの一次対応を担当し、SRE の重点はインフラ、自動化、各チームへの支援に移っていきます。
 
 ## はじめに
 
@@ -24,7 +27,7 @@ Software Supply Chain Security（SSCS）Tier 2 オンコールプログラムへ
 
 ## シフト中
 
-実際にオンコール中の場合は、呼び出し通知を受けたときの対応方法とエスカレーションの仕組みを知っておく必要があります。オンコールプラットフォームの Incident.io には、特定の技術的なセットアップ要件と使用ガイドラインがあります。文書化された手順のためにランブックとプレイブックを活用し、継続性を維持するために次のエンジニアへの[適切な引き継ぎ方法](/handbook/engineering/development/sec/oncall/handoff-and-continuity)を知る必要があります。
+実際にオンコールを担当する際は、呼び出しを受けたときの対応とエスカレーションの仕組みを理解しておく必要があります。オンコールプラットフォームの Incident.io には、固有の技術的なセットアップ要件と利用ガイドラインがあります。対応手順はランブックやプレイブックを参照します。対応を途切れさせないため、[次のエンジニアに適切に引き継ぐ方法](/handbook/engineering/development/sec/oncall/handoff-and-continuity)も確認してください。ランブックとプレイブックはエンジニアと AI エージェントの双方が作業の背景を理解するために使います。具体的な内容にして最新の状態を保ち、対象サービスへのリンクを記載してください。
 
 ## ツールとドキュメント
 
@@ -36,7 +39,7 @@ Tier 2 オンコールは IMOC や他のプログラムを含む他のオンコ�
 
 ## 追跡と改善
 
-私たちは[成功](/handbook/engineering/development/sec/oncall/measuring-success)を測定し、目標を理解するためにパフォーマンス指標を追跡します。フィードバックや改善の提案を積極的に求め、プログラムに関するご意見をお待ちしています。
+私たちは、目指す成果を把握し、[達成状況](/handbook/engineering/development/sec/oncall/measuring-success)を測るためにパフォーマンス指標を追跡しています。フィードバックや改善の提案を積極的に求めていますので、プログラムでの経験をぜひ共有してください。各チームは、担当するサービスのエラーバジェットを管理します。バジェットを使い切ったサービスでは、信頼性が回復するまで機能開発を一時停止します。
 
 ご質問があれば、[ローテーションリーダー](/handbook/engineering/development/sec/oncall/rotation-leader)に聞いてください。皆さんの成功をサポートするために存在しています！
 

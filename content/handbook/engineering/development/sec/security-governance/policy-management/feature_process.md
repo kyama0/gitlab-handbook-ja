@@ -1,9 +1,11 @@
 ---
-title: Security Policies - 機能開発の進め方
+title: Policy Management - 機能開発
+description: >-
+  Policy Management グループによる機能開発の進め方。スパイクから GA、フィーチャーフラグを使った展開までを扱います。
 upstream_path: /handbook/engineering/development/sec/security-governance/policy-management/feature_process/
-upstream_sha: c649549e971e74175edf1d5bc1190fcc86e359e6
-lastmod: "2026-08-13T15:10:33+03:00"
-translated_at: "2026-08-14T06:50:00+09:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+lastmod: "2026-12-03T20:50:31-08:00"
+translated_at: "2026-12-09T13:09:35+00:00"
 translator: codex
 stale: false
 ---
@@ -19,14 +21,14 @@ stale: false
 デフォルトでは、エピックレベルの機能に対して [3 フェーズリリースプラン](/handbook/engineering/development/sec/security-governance/policy-management/planning/#three-phase-release-plan-experiment--beta--ga)に従います。
 
 1. **Experiment**（ターゲットの 2 マイルストーン前）：無効化されたフィーチャーフラグの背後に動作するバージョンを出荷し、早期フィードバックを収集します。
-2. **Beta**（ターゲットの 1 マイルストーン前）：ほぼ完成したエクスペリエンスで、特定の顧客またはプロジェクト向けにフィーチャーフラグを選択的に有効化します。
+2. **Beta**（目標の 1 マイルストーン前）：ほぼ完成したユーザー体験を提供し、特定の顧客やプロジェクトで選択的にフィーチャーフラグを有効にします。主要プロジェクトではカスタマーゼロとデザインパートナーから始め、GA 前に機能を検証してもらう必要があります。
 3. **GA**（ターゲットマイルストーン）：フィーチャーフラグをデフォルトで有効化し、十分なテスト・ドキュメント・導入指標を備えた状態にします。
 
 正確なフェーズはエピックの複雑さとチームの自信度に応じて柔軟に変更できます。
 
 ### スパイクファーストアプローチ
 
-新しいエピックはそれぞれ**スパイク**から始まります。DRI がインターロックされた四半期が始まる**前に**技術的アプローチを検証するための概念実証（PoC）を構築します。これには、開発を加速するために最新の AI ツールを活用できます。PoC が実現可能性を実証したら、DRI は実装計画と個別の実装 Issue を作成します。詳細は[エピックのスパイクファーストアプローチ](/handbook/engineering/development/sec/security-governance/policy-management/planning/#spike-first-approach-for-epics)を参照してください。
+新しいエピックはすべて、DRI が概念実証（PoC）を構築する**スパイク**から始め、**インターロックの対象となる四半期が始まる前に**技術的なアプローチを検証します。他のすべての実装作業と同様に、DRI はエージェントを使って PoC を構築します。PoC で実現可能性を示したら、DRI が実装計画と個々の実装 Issue を作成します。詳細は[エピックのスパイクファーストアプローチ](/handbook/engineering/development/sec/security-governance/policy-management/planning/#spike-first-approach-for-epics)を参照してください。
 
 ### エピックの Issue
 

@@ -3,11 +3,11 @@ title: "Marin Jankovski の README"
 description: "GitLab プラットフォームインフラストラクチャーディレクター、Marin Jankovski のパーソナル README ページ"
 job: "Director of Platform Infrastructure"
 upstream_path: "/handbook/engineering/readmes/marin-jankovski/"
-upstream_sha: "1e195b58b9f249ff10bd0e705106c320fee86141"
-translated_at: "2026-05-14T12:00:00Z"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T12:57:13+00:00"
+translator: codex
 stale: false
-lastmod: "2026-04-30T16:57:54+00:00"
+lastmod: "2026-12-07T05:06:18-05:00"
 ---
 
 ## 目的
@@ -19,7 +19,7 @@ lastmod: "2026-04-30T16:57:54+00:00"
 
 GitLab での在職期間中、私はいくつものチームをブートストラップしオンボードしてきました。現在は Director of Platform Infrastructure の役職に就いています。
 
-私は [Distribution チーム](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/)、[Delivery チーム](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/)、そして [Infrastructure Platforms](/handbook/engineering/infrastructure-platforms/) のチームリードであり、エンジニアリングマネージャーでした。
+私は [Distribution チーム](/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/)、[Delivery チーム](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/)、そして [Infrastructure Platforms](/handbook/engineering/infrastructure-platforms/) のチームリードであり、エンジニアリングマネージャーでした。
 
 私は GitLab のインストールに関連するタスクで最初に働いたエンジニアであり、GitLab が成長するにつれて、より広いスコープに影響を与える必要も増しました。
 

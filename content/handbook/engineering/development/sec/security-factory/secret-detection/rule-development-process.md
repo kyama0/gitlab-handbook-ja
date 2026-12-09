@@ -1,16 +1,18 @@
 ---
 title: ルール開発プロセス
 upstream_path: /handbook/engineering/development/sec/security-factory/secret-detection/rule-development-process/
-upstream_sha: c649549e971e74175edf1d5bc1190fcc86e359e6
-translated_at: "2026-08-14T07:45:00+09:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T13:21:00+00:00"
 translator: codex
 stale: false
-lastmod: "2026-08-13T15:10:33+03:00"
+lastmod: "2026-12-04T18:49:21+01:00"
 ---
 
 ## 概要
 
 Secret Detection のルール開発プロセスは、主に特定のシークレット資格情報タイプを識別するための適切な正規表現パターンの作成を含みます。さらに、ルールキーワード、バリデーション正規表現、修復ガイドなどの追加情報を収集する必要があります。このドキュメントではプロセス全体を説明します。
+
+私たちはこのプロセスを自動化するため、エージェントを使ったフローを開発しています。[エージェントを使ったフローの提案](https://gitlab.com/gitlab-org/gitlab/-/work_items/643641)を参照してください。利用可能になるまでは、このページの[手動の開発プロセス](#fallback-manual-development-process)を使ってください。
 
 ## ルールには何が含まれるか？
 
@@ -50,7 +52,9 @@ tags = ["gitlab_blocking"]
 
 [`secret-detection-rules/rules/mit`](https://gitlab.com/gitlab-org/security-products/secret-detection/secret-detection-rules/rules/mit?ref_type=heads) 内のディレクトリ構造は `<company>/<company.toml>` として配置されており、`<company>.toml` ファイルにはその会社の対応する資格情報タイプのすべてのルール定義が含まれています。同じ会社ディレクトリには、その会社のすべての資格情報タイプの修復ガイドが配置されています。
 
-## 開発プロセス
+## 代替手順：手動の開発プロセス {#fallback-manual-development-process}
+
+エージェントを使ったフローが利用可能になるまでは、このプロセスを使ってください。
 
 大まかに言うと、シークレット資格情報タイプの新しいルールを導入するための典型的なステップは次のとおりです。
 

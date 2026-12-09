@@ -2,9 +2,9 @@
 title: "Infrastructure Platforms"
 description: "Infrastructure Platforms 部門は GitLab SaaS プラットフォームおよびサポートサービスの可用性、信頼性、パフォーマンス、スケーラビリティに責任を持ちます"
 upstream_path: "/handbook/engineering/infrastructure-platforms/"
-upstream_sha: "75f4d1c53f36d399155837ac3b381b21e6a1b486"
-lastmod: "2026-12-03T20:11:04-08:00"
-translated_at: "2026-12-04T23:32:11+00:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+lastmod: "2026-12-07T05:06:18-05:00"
+translated_at: "2026-12-09T12:59:14+00:00"
 translator: codex
 stale: false
 ---
@@ -83,7 +83,7 @@ flowchart LR
     click Switchboard "/handbook/engineering/infrastructure-platforms/gitlab-dedicated/switchboard/"
 
     SD --> B[Build]
-    click B "/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/"
+    click B "/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/"
     SD --> R[Release and Deploy]
     click R "/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/"
 

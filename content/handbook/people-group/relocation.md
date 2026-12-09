@@ -2,11 +2,11 @@
 title: "リロケーション"
 description: "チームメンバーのリロケーションに関する GitLab のポリシーとプロセス。"
 upstream_path: /handbook/people-group/relocation/
-upstream_sha: "47aaa9097bf954de99cc92d1eb6eaa15e3d199ea"
-translated_at: "2026-12-01T06:03:57+09:00"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T12:47:33+00:00"
+translator: codex
 stale: false
-lastmod: "2026-11-30T15:24:19Z"
+lastmod: "2026-12-04T18:00:56Z"
 ---
 
 ## リロケーション / 住所変更 {#relocation--address-change}
@@ -39,7 +39,7 @@ lastmod: "2026-11-30T15:24:19Z"
 
 ### 短期滞在の定義 {#short-term-stay-definition}
 
-恒久的なロケーション (恒久的な居住を維持する場所) を変更せず、代わりに一定期間にわたってさまざまな場所に旅行する場合は、健康保険、ビザ、その他旅行に直接関連する項目を維持する責任があります。必要な場合に利用可能なリソースを認識できるよう、医療提供者と旅行計画について話し合うことを検討してください。
+普段の居住地（恒常的に居住する場所）を変えずに一定期間、各地を旅行する場合は、健康保険やビザを有効に保つことを含め、旅行に直接関わる事柄は各自の責任で管理してください。必要なときにどのような支援を受けられるかを把握しておくため、旅行計画について医療機関に相談することも検討してください。
 
 短期滞在はあなたの決定であり、GitLab が役割の一部として要求するものではないため、[ビジネスアクシデント旅行ポリシー](/handbook/total-rewards/benefits/general-and-entity-benefits/#business-travel-emergency-assistance--accident-policy)の利用や、旅行に関連する経費の提出は対象外となります。タイムゾーンの整合性が必要な役割で採用されている場合、その要件を引き続き満たせる必要があります。
 

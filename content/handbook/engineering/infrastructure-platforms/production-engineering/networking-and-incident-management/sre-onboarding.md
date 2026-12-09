@@ -1,11 +1,11 @@
 ---
 title: "SRE オンボーディング"
 upstream_path: "/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/sre-onboarding/"
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-translated_at: "2026-11-01T06:39:33+00:00"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T12:59:14+00:00"
+translator: codex
 stale: false
-lastmod: "2026-10-23T12:55:41-06:00"
+lastmod: "2026-12-07T18:18:18Z"
 ---
 
 ## オンボーディングテンプレート {#onboarding-template}
@@ -56,9 +56,7 @@ Chef は SRE インフラストラクチャ管理の重要な部分です。現�
 
 ### リリース {#releases}
 
-リリース候補は、週を通して行われる自動デプロイメントによって GitLab.com にデプロイされます。GitLab.com におけるリリースの仕組みについては、[リリースプロセス](/handbook/engineering/deployments-and-releases/deployments/#gitlabcom-deployments-process)を参照し、
-[release プロジェクトのドキュメント](https://gitlab.com/gitlab-org/release/docs/blob/master/README.md)もご覧ください。
-ドキュメント。
+自動デプロイ用パッケージは、GitLab.com に 1 日に複数回デプロイされます。GitLab.com に正常にデプロイされた変更には、その後、Self-Managed の月次リリースのリリース候補としてタグを付けることができます。GitLab.com へのデプロイの仕組みは、[GitLab.com のデプロイプロセス](/handbook/engineering/deployments-and-releases/deployments/#gitlabcom-deployments-process)を参照してください。リリースについては、[release プロジェクトのドキュメント](https://gitlab.com/gitlab-org/release/docs/blob/master/README.md)を参照してください。
 
 GitLab.com のデプロイメントとパッチについては、以下の
 release ドキュメントを参照してください:
@@ -192,6 +190,7 @@ GitLab の他の部分とやり取りするための標準ツールに加えて�
 1. [SSH、適切に設定済み](https://gitlab.com/gitlab-com/gl-infra/infrastructure/blob/master/onboarding/ssh-config)
 1. [chef, knife, berkshelf](https://docs.chef.io/workstation/install_workstation/)
 1. kubectl (`brew install kubernetes-cli`)
+1. セットアップとサインインを済ませた AI コーディングエージェント。すべてのエンジニアがエージェントを使ってソフトウェアを書き、テストし、改善します。[承認済みの AI ツール](https://internal.gitlab.com/handbook/ai-security-at-gitlab/ai-tool-catalog/)とその[セットアップガイド](https://internal.gitlab.com/handbook/ai-security-at-gitlab/guides/setup-guides/)、エージェントとの作業方法を説明する [AI 支援開発プレイブック](/handbook/engineering/workflow/ai-assisted-development/)を参照してください。チームが Software Factory を導入したら、実務で使ってください。
 
 あると良いもの
 

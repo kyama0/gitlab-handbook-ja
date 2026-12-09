@@ -1,9 +1,9 @@
 ---
 title: "Authentication グループ"
 upstream_path: /handbook/engineering/development/sec/security-platform/authentication/
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-lastmod: "2026-10-30T14:17:26-04:00"
-translated_at: "2026-11-01T14:50:46.277923+00:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+lastmod: "2026-12-04T11:39:43Z"
+translated_at: "2026-12-09T13:09:35+00:00"
 translator: codex
 stale: false
 ---
@@ -17,19 +17,13 @@ Authentication グループは [Security Platform ステージ](/handbook/engine
 
 私たちのミッションは、GitLab システム管理者が GitLab 体験において望ましいセキュリティとアクセシビリティのバランスを作り出すために必要なツールキットを提供し、GitLab システム管理者を支援することです。Authentication は、新しい顧客が真新しい GitLab インスタンスを設定する際に持つ第一印象であり、私たちはそれをできるだけシームレスにすることを目指しています。初めてのログインの瞬間から、ユーザーのオンボーディング、そしてインスタンスの基本的なセキュリティルールを安全で柔軟、かつスケーラブルな方法で管理することまでが対象です。
 
-#### FY26 のトップ優先事項 {#top-priorities-for-fy26}
+#### 優先事項 {#priorities}
 
-私たちの詳細な優先事項リストは[方向性ページ](https://about.gitlab.com/direction/software_supply_chain_security/authentication/#priorities)にありますが、高レベルでは以下に焦点を当てます。
-
-1. Auth の再設計
-2. Cells の準備
-3. サービスアカウントの UI とデフォルトのマシン ID 化
-4. パスワードレス認証
-5. 不安定なテスト、古い FF、S3 バグ、サポート／CSM の質問の手動対応の削減。
+現在の優先事項は、[方向性のページ](https://about.gitlab.com/direction/software_supply_chain_security/authentication/#priorities)に優先度順に掲載しています。情報が古くならないよう、このページとの二重管理を避け、情報源を 1 か所にまとめています。
 
 #### 私たちが GitLab のために推進している顧客の成果 {#customer-outcomes-we-are-driving-for-gitlab}
 
-上記のロードマップ項目の結果として、私たちは顧客のために以下の成果を推進することを目指しています：
+ロードマップを通じて、顧客が次の成果を得られることを目指します。
 
 - Cells の作業を支援することで、顧客は GitLab.com での信頼性の向上と障害の区画化を体験できるはずです。
 - サービスアカウントを拡張することで、自動化のユースケースにおける認証情報セットアップ周りの人手による接点が減り、GitLab 使用時の顧客のセキュリティ態勢と効率が強化されます。同時に、新しいサービスアカウントの UI により、こうした高権限アカウントを簡単にセットアップ、管理、失効でき、より良い透明性と監査可能性を提供します。トークン管理の強化と組み合わせることで、顧客はアクセストークン関連のリスクを自信を持って管理、強制、軽減できるようになります。
@@ -48,15 +42,18 @@ Authentication グループは [Security Platform ステージ](/handbook/engine
 
 #### チームが追跡する指標 {#metrics-the-team-tracks}
 
-ロードマップを前進させながら技術的負債を管理し、セキュリティ脆弱性やバグに時間内に対処することを確保するため、チームは以下の指標を追跡します。
+技術的負債に対処しながらロードマップを進め、セキュリティの脆弱性やバグに適時対応するため、チームは次の指標を追跡します。デリバリーの指標はチームのキャパシティと作業の流れを測るもので、個人のノルマではありません。いずれの指標も単独では業績評価に用いません。
 
-- エンジニアリング生産性の指標
-  - 変更がイテレーションで提供されていることを確保するための、チーム全体の MR 率。
+- デリバリーの指標
+  - チームのスループット（開発を担う 1 人あたりの週ごとのマージ済み MR 数）と MR のサイクルタイム。
+  - レビューのサイクルタイム。Engineering 全体の目標である 24 時間以内と照らし合わせます。
+  - 私たちの変更によるリバートと本番インシデント。
+  - チームでのエージェントを使った開発の導入状況。
+- エンジニアリングの健全性に関する指標
   - 3 つすべてで下降トレンドに向かっていることを確保するための、S1、S2、S3 バグとバーンダウン率。現在、未解決の S1 はなく、ごく少数の S2 があります。
   - 脆弱性の締め切り日、特に SLO に達するリスクがあるもの。
   - Authentication API、ワーカー、ウェブワークフローのエラー率。
   - Infradev Issue の SLO。
-  - グループのメンテナー体制の状況。
   - バス係数追跡のための、ドメイン知識領域とそれぞれのカバレッジ。
   - グループに関連するフィーチャーフラグ。
   - グループに帰属するフレーキーテスト。
@@ -75,11 +72,13 @@ Authentication グループは GitLab 製品の中核となる部分です！ �
 
 ##### コードレビュー {#code-review}
 
-このグループはアプリケーションの[広範囲に影響を及ぼす](/handbook/engineering/devops/#reducing-the-impact-of-far-reaching-work)コンポーネントに取り組むため、本番インシデントのリスクを減らすために以下の追加ステップを取ります。
+私たちは Engineering 全体のリスクに基づくコードレビュープロセスに従います。このグループは[広範囲に影響する](/handbook/engineering/devops/#reducing-the-impact-of-far-reaching-work)アプリケーションコンポーネントを扱うため、ほとんどの変更が高リスクです。
 
-1. チーム全体でより多くの組織的知識を構築するため、私たちのチームのマージリクエストは、最初のレビューのために別の Auth チームメンバーに割り当てるべきです。このレビューは[レビュアー](https://docs.gitlab.com/ee/development/code_review.html#the-responsibility-of-the-reviewer)として行うべきです。Auth の承認は、Auth レビュアーの役割に一致する承認としてカウントされます。たとえば、Auth からのバックエンドレビューがあればバックエンドレビューとしてカウントされます。承認されると、Auth レビュアーは適切な[メンテナーカテゴリー](https://docs.gitlab.com/ee/development/code_review.html#approval-guidelines)のメンテナーにレビューをリクエストすべきです。
+1. 認証ロジック、トークンと認証情報、セッション、ID プロバイダーとの統合に関わる変更は高リスクです。最初のレビュアーに加え、独立した 2 人目のレビュアーが必要です。変更を書いたエージェントに指示したエンジニアは 1 人目を務められますが、2 人目にはなれません。2 人目には認証に詳しい人を優先します。
+1. ドキュメント、文言、認証の動作を変えないテストなど、リスクが低い変更は標準の区分に従います。低リスクの変更は Duo のレビュー指摘に対応してチェックに合格すればマージでき、中リスクの変更は 1 人のレビュアーが必要です。
+1. すべての変更で、パイプラインの成功、セキュリティスキャンで問題が検出されないこと、変更行のテストカバレッジが 100% に近いこと、新しい動作に対する機能テストが必要です。
 1. Auth のマージリクエストには、マージ前に回答が必要なコメント「これはフィーチャーフラグで制御すべきですか？」が含まれます。これはエンジニアにフィーチャーフラグの使用を思い出させる取り組みであると同時に、変更がフィーチャーフラグの背後にある必要がない理由の根拠を問うものでもあります。
-1. Auth 関連のマージリクエストは [Auth Engineer](https://gitlab.com/groups/gitlab-org/software-supply-chain-security/authentication/approvers/-/group_members?with_inherited_permissions=exclude)によるレビューを必要とします。これは GitLab の [CODEOWNERS](https://docs.gitlab.com/ee/user/project/codeowners/)機能を使ってガードされています。
+1. 認証関連のパスを [CODEOWNERS](https://docs.gitlab.com/ee/user/project/codeowners/) に記載し、変更が認証に詳しいエンジニアに割り当てられるようにしています。どのエンジニアもコードオーナーを務められます。
 
 ##### トークン関連機能または破壊的なデータ更新のロールアウトと検証 {#rollout-and-validation-for-token-related-features-or-destructive-data-updates}
 
@@ -93,7 +92,7 @@ Authentication グループは GitLab 製品の中核となる部分です！ �
 1. Quality チームや Delivery チームのような内部グループの使用。これらは本番システムですが、依然として内部です。これは本番レベルで機能をテストし、理想的には負の影響なしに、ユーザーに先立つユーザーテストの層を提供します。
 1. 監査イベントとログデータの追加。予期しない変更があった場合にトレーサビリティを提供できる操作の証跡を残します。
 
-メンテナーレビューとテストカバレッジは機能完了の基礎的な要件ですが、ロールアウトプランは未知の未知（unknown-unknowns）に備えること、つまり機能が実装時に信じられていたとおりに動作しない場合に特定、防止、軽減するためのメカニズムに焦点を当てる必要があることを考慮することが重要です。
+コードレビューとテストカバレッジは機能完成の基本要件です。一方、ロールアウト計画では、想定外の事態に備えることが重要です。つまり、機能が実装時の想定どおりに動作しなかった場合に、問題を発見、予防し、影響を軽減する仕組みを用意する必要があります。
 
 最後に、認証の変更が GitLab へのアクセスと使用の能力に直接影響するため、ほぼすべての状況において、マイルストーンの日程を守るために急ぐよりも、ロールアウトを遅くする方が良いです。顧客を第一に置くという私たちの価値観に基づき、利用可能なすべてのツールを活用して、段階的に機能をテストしロールアウトします。疑わしい場合は、私たちの[優先順位付けフレームワーク](/handbook/product/product-processes/#prioritization-framework)を参照し、ここに適用してください。セキュリティとデータ損失の防止を主要な優先事項とします。
 
@@ -103,7 +102,9 @@ Authentication グループは GitLab 製品の中核となる部分です！ �
 - 透明性を持って、ほぼすべてを公開し、可能な限りミーティングを録画／ライブストリームします。
 - 私たちは取り組みたいことに取り組む機会を得ます。
 - 誰もが貢献できる、サイロはありません。
-  - 目標は、製品がエンジニアリングとデザインに、最初から方向性と Issue の定義に関わる機会を与えることです。
+  - Engineering、Product、Design は、最初から方向性の決定と Issue の定義に参加します。
+  - 全員が開発に携わります。Product と Design の担当者もエンジニアとともに、動作するコードでプロトタイプを作り、本番コードの変更に貢献します。
+- まずエージェントを使います。エージェントでコードを書き、テストし、改善します。時間のかかるタスクもひとまとまりで委任し、手作業での編集は例外とします。
 - 私たちはグループのスタンドアップチャンネルで、任意の非同期デイリースタンドアップを行います。
   - SSCS:Authentication [#g_sscs_authentication_daily](https://gitlab.slack.com/archives/C01311Z0LDD)
 
@@ -142,39 +143,39 @@ PTO と休憩は、GitLab PTO ポリシー https://handbook.gitlab.com/handbook/
 
 CODEOWNER ファイルには、認証関連の挙動に影響を与える可能性のある共通のコード領域が含まれており、開発中に `group::authentication` レビューをリクエストするために使用されます。リクエストのソースは、グループ内外のチームメンバーから来る認証機能に直接関連する場合があります。この場合、私たちは機能ドメインを所有しているため、`backend`、`frontend` レビューを総合的に完了すべきです。
 
-しかし、レビューリクエストが主にチーム外の非認証関連の開発に関するものでありながら、認証関連の機能との重複のためにレビューが要求される場合がしばしばあります。そのような場合、私たちは認証固有のファイルへの変更のみをレビューし、レビューが認証固有の部分のみであること、そして担当者はその後別途 `backend` または `frontend` のメンテナーレビューをリクエストすべきであることを、（メンションして）コメントで担当者に示します。`database` のレビュアー向けのレビューにも同様の手法が用いられます。
+チーム外で行われる認証以外の開発でも、認証関連の機能と一部重なるためにレビューを依頼されることがよくあります。その場合は認証固有のファイルへの変更だけをレビューします。担当者にメンションを付けたコメントで、その範囲のみをレビューしたことと、変更のリスクレベルに応じて必要な他のレビューは別途依頼する必要があることを伝えます。`database` レビュアーへの依頼でも同様の方法が使われています。
 
 - 認証機能に取り組む際、私たちは複数の DRI を持つことが多いです。それは、そのピアからより速いレビューを得るための意図的な選択であり、レビューのためにピアを活用することが奨励されています。
 - 同様に、認証機能に取り組む際、チームはレビュアーの稼働状況を確認した後、認証チーム内部でレビューをリクエストできます。認証チーム内のレビュアーはドメインにより精通しているため、これによりレビュー SLA が速くなるはずです。そのような場合、レビュアーは、コンテキストのセットアップや把握により時間がかかる可能性が高い非認証の変更よりも、それらのリクエストを優先するよう要請されます。
-- いつものように、特に時間に敏感でない変更については、ルーレットを活用できます。すべての認証チームメンバーがすべてのドメインに精通しているわけではなく、そのような場合、リクエストが別の認証チームメンバーまたはルーレットにリダイレクトされることがあります。レビューのためのドメインエキスパートの特定に助けが必要な場合は、DRI Issue を見るか、チーム Slack で尋ねるか、EM に連絡してください。
+- レビュー資格のある人なら誰にでも依頼できます。Authentication チームのメンバー全員がすべての領域に詳しいわけではないので、別のメンバーに依頼を回すこともあります。専門知識のあるレビュアーを探すには、DRI の Issue を確認するか、チームの Slack または EM に相談してください。
 
 レビュアーにとっては、以下のようになります。
 
 | レビュー | 優先順位 | 最初のレビューの SLA |
 | ------ | ------ | ------ |
 | ~group::authentication からのレビュー | 1 | 24 時間 |
-| ドメインエキスパートとしての他チームからのレビュー | 2 | 48 時間 |
-| その他の BE レビュー | 3 | 48 時間 |
+| ドメインの専門家として他のチームから依頼されたレビュー | 2 | 24 時間 |
+| その他のバックエンドレビュー | 3 | 24 時間 |
 
 #### 計画 {#planning}
 
 私たちは[プロダクト開発タイムライン](/handbook/engineering/workflow/#product-development-timeline)に従って月次サイクルで計画します。私たちの典型的な計画サイクルには以下が含まれます。
 
-- 毎月の初めに、Product は今後のリリースのために[計画 Issue](https://gitlab.com/gitlab-org/software-supply-chain-security/authentication/discussion/-/issues/?sort=created_date&state=opened&label_name%5B%5D=group%3A%3Aauthentication&label_name%5B%5D=Planning%20Issue&first_page_size=20)を作成します。
+- 毎月初めに、Engineering Manager が次のリリースの[計画 Issue](https://gitlab.com/gitlab-org/software-supply-chain-security/authentication/discussion/-/issues/?sort=created_date&state=opened&label_name%5B%5D=group%3A%3Aauthentication&label_name%5B%5D=Planning%20Issue&first_page_size=20)を作成します。
   - この Issue には、リリースの一般的なテーマを含めるべきです。また、quad が優先順位付けされた機能、バグ、メンテナンスのリストを記入するためのプレースホルダーも含めるべきです。
   - 見積もりのない Issue は、一度に重み付けする必要がないよう、月を通じてエンジニアリングによって調査されるべきです。マイルストーンの優先順位付けされた機能リストが決まると、エンジニアリングはリスト上の重みのない Issue に重みを付けます。
 - 月の最初の 12 日以内に、私たちは Issue を見積もります。また、バグ、メンテナンスタスク、新機能を含め、チームが今後のマイルストーンで対処すべきと感じる重要な Issue を特定します。このアプローチは、私たち全員が将来のマイルストーンで優先順位付けすべきと合意する重要な Issue のリストを構築するのに役立ちます。
 - 12 日目までに、次のリリースのために提案されたすべての計画済み Issue はエンジニアリングによって見積もられ、`~"workflow::ready for development"` に入れられるべきです。
   - EM は、スリップする可能性のある Issue を追加すべきです。確実にスリップする Issue は、事前に今後のリリースに自動的に再スケジュールされるべきです。
-  - 見積もりの後、Product は見積もりに基づいて提案されたスコープに必要な調整を行うべきです。この段階で、チームが提供をコミットするすべての Issue には、Engineering Manager によって `~Deliverable` ラベルが適用されるべきです。完了の可能性を高めるために最初に取り組むべき `~"bug::vulnerability"` などの重要な項目は、[このような](https://gitlab.com/gitlab-org/gitlab/-/boards/4374016)ワークフローダッシュボードの `~Pick-first` 列で見つけられます。
+  - 見積もり後、Engineering Manager と Product Manager は、見積もりをもとに、提案されたスコープにどのような調整が必要かを話し合って合意します。この段階で、チームが提供を確約する Issue に Engineering Manager が `~Deliverable` ラベルを付けます。`~"bug::vulnerability"` などの重要な項目や、完了の可能性を高めるために先に着手すべき項目は、[この例](https://gitlab.com/gitlab-org/gitlab/-/boards/4374016)のようにワークフローダッシュボードの `~Pick-first` 列で確認できます。
 
-一部の項目は特定のマイルストーンにマークされているかもしれませんが、`~Deliverable` ラベルがありません。これは、それらがマイルストーンにコミットされておらず、バックログに移動するか将来のリリースのために再検討すべきであることを意味します。Product Manager がこのプロセスを促進します。
+特定のマイルストーンに割り当てられていても、`~Deliverable` ラベルが付いていない項目があります。これはそのマイルストーンでの提供を確約していないことを意味するため、バックログに戻すか、将来のリリースで再検討します。このプロセスは Engineering Manager が進めます。
 
 #### 見積もりプロセス {#estimation-process}
 
 Issue の作業を開始できる前に、予備調査の後にまずそれを見積もるべきです。特定の Issue の作業範囲が複数の分野（ドキュメント、デザイン、フロントエンド、バックエンドなど）に触れ、それらにわたって重大な複雑さを伴う場合は、各分野ごとに別々の Issue を作成することを検討してください（[例](https://gitlab.com/gitlab-org/gitlab/-/issues/9288)を参照）。
 
-PM が次のリリースのための[計画 Issue](https://gitlab.com/groups/gitlab-org/software-supply-chain-security/authentication/-/issues/?sort=popularity&state=opened&label_name%5B%5D=Planning%20Issue&first_page_size=20)を作成した後、quad は検討すべき優先順位付けされた Issue のリストを集めます。その後、EM は見積もりが必要な Issue のチェックリストを含む「分解」Issue を作成します（[例](https://gitlab.com/gitlab-org/software-supply-chain-security/authentication/discussion/-/issues/45)）。グループのすべてのエンジニアがその Issue に割り当てられ、リストの重み付けまたは分解に参加すべきです。
+EM が次のリリースの[計画 Issue](https://gitlab.com/groups/gitlab-org/software-supply-chain-security/authentication/-/issues/?sort=popularity&state=opened&label_name%5B%5D=Planning%20Issue&first_page_size=20)を作成した後、クアッドは検討対象の Issue を優先度順にまとめます。その後 EM が、見積もりが必要な Issue のチェックリストを記載した「分解」用の Issue を作成します（[例](https://gitlab.com/gitlab-org/software-supply-chain-security/authentication/discussion/-/issues/45)）。グループの全エンジニアをこの Issue に割り当て、ウェイト付けや一覧の項目の分解に参加してもらいます。
 
 開発作業を見積もる際は、Issue に適切な重みを追加してください：
 
@@ -237,7 +238,7 @@ Issue が見積もられ重みが付けられる前に、Issue の開発を開�
 私たちは Issue やマージリクエストに適用できる[多くのラベル](https://docs.gitlab.com/ee/development/labels/index.html)を持っています。上記の Issue ワークフローラベルに加えて、Issue とマージリクエストに適用する最小限の基本ラベルは以下のとおりです：
 
 - 種別（`type::feature`、`type::bug`、または `type::maintenance`）
-- 領域を所有するステージ（`devops::software supply chain security`）
+- 該当領域を担当するステージ（`devops::security platform`）
 - 領域を所有するグループ（`group::authentication`）
 - 専門分野（`frontend`、`backend`、`database`、`documentation`）
 - Issue が application security に関連する場合は `security`、この作業が[破壊的変更](https://docs.gitlab.com/ee/update/terminology.html#breaking-change)と見なされる場合は `breaking change`
@@ -248,7 +249,7 @@ Issue が見積もられ重みが付けられる前に、Issue の開発を開�
 
 ### リリースのための優先順位付けの方法 {#how-we-prioritize-for-a-release}
 
-私たちは優先順位付けフレームワークに整合した[チーム横断的な優先順位付け](/handbook/product/product-processes/cross-functional-prioritization/)を行います。Engineering Manager が `type::maintenance` の Issue を、Product Manager が `type::feature` の Issue を、Software Engineer in Test が `type::bug` の Issue を優先順位付けします。そこから、[チーム横断的な Issue ボード](https://gitlab.com/groups/gitlab-org/-/boards/4453752?label_name[]=group%3A%3Aauthentication)を使って、リリースのために計画するトップ Issue の比率を選択できます。**16.5 以降、私たちの目標比率はリリースごとに機能 60%、バグ 20%、メンテナンス 20% を計画することです**。セキュリティ Issue はこれらの比率にはカウントされず、代わりに総キャパシティから差し引かれます。
+私たちは[方向性のページ](https://about.gitlab.com/direction/software_supply_chain_security/authentication/#priorities)に示した優先度順に、[部門横断の Issue ボード](https://gitlab.com/groups/gitlab-org/-/boards/4453752?label_name[]=group%3A%3Aauthentication)を使って計画を立てます。機能、バグ、メンテナンスに固定の割合は設けません。私たちはリリースするものの品質、セキュリティ、信頼性に責任を持つため、脆弱性への対応、信頼性や品質の改善を優先します。必要であれば、品質基準を下げずにスコープを縮小します。
 
 ### ロードマップ計画と T シャツサイジング {#roadmap-planning-and-t-shirt-sizing}
 
@@ -273,7 +274,7 @@ T シャツサイジングのスケール：
 
 ---
 
-上記のように計画しようとしていますが、予期しない高優先度のセキュリティ、infradev、エスカレーションの Issue により、理想的な比率には常にリスクがあることを理解しています。
+上記の方法で計画するよう努めていますが、優先度の高いセキュリティ、infradev、エスカレーションの Issue が突発的に生じ、計画に影響するリスクは常にあります。
 
 ### ミーティング {#meetings}
 

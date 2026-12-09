@@ -3,9 +3,9 @@ title: "dbt ガイド"
 description: "data build tool (dbt) ガイド"
 math: true
 upstream_path: /handbook/enterprise-data/platform/dbt-guide/
-upstream_sha: 3f489816f1fcde506cae1427b280d744ab382621
-lastmod: "2026-11-27T15:31:09Z"
-translated_at: "2026-11-28T06:11:48+09:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+lastmod: "2026-12-07T11:00:31+01:00"
+translated_at: "2026-12-09T12:47:33+00:00"
 translator: codex
 stale: false
 ---
@@ -51,7 +51,7 @@ dbt を使って Data Team のプロジェクトに貢献したい場合は、�
 
 ### ローカル環境 {#local-environment}
 
-私たちは、私たちの dbt プロジェクトに貢献する GitLab チームメンバーの「ローカル」開発環境を実現するために、[make](https://www.gnu.org/software/make/manual/make.html) レシピを介してユーザー専用の開発データベースと[仮想環境](/handbook/enterprise-data/platform/dbt-guide/#venv-workflow)を使用しています。
+私たちは、私たちの dbt プロジェクトに貢献する GitLab チームメンバーの「ローカル」開発環境を実現するために、[make](https://www.gnu.org/software/make/manual/make.html) レシピを介してユーザー専用の開発データベースと[仮想環境](/handbook/enterprise-data/platform/dbt-guide/#Venv-workflow)を使用しています。
 
 #### 「ローカル」ユーザー専用開発データベース {#local-user-dedicated-development-databases}
 

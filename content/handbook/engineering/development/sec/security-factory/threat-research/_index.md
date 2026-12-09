@@ -2,9 +2,9 @@
 title: Threat Research グループ
 description: "Threat Research グループは GitLab のセキュリティ研究機関です。新たな脅威を調査し、GitLab Advisory Database を拡充し、ソフトウェアサプライチェーン攻撃の検出機能を構築します。"
 upstream_path: /handbook/engineering/development/sec/security-factory/threat-research/
-upstream_sha: d717b9da633f2989a0b1854384a69a0c31bae680
-lastmod: "2026-11-05T18:04:34+02:00"
-translated_at: "2026-11-07T00:54:54.993254+00:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+lastmod: "2026-12-04T18:28:38+02:00"
+translated_at: "2026-12-09T13:21:00+00:00"
 translator: codex
 stale: false
 ---
@@ -41,6 +41,10 @@ Threat Research グループは、[Security Factory ステージ](/handbook/engi
 - プロダクトグループと連携する作業には `threat research::initiative::product` を、独立した調査には `threat research::initiative::independent` を付けます。
 - 他のグループのプログラム内で行う作業（例：Composition Analysis 向けのアドバイザリーの取り込み）は、そのグループのエピックの下に子エピックとして配置し、両チームが確認できるようにします。
 
+チーム内では毎週火曜日の 10:00（Europe/Amsterdam 時間）に同期ミーティングを開き、必要に応じてリアルタイムで一緒に作業します。他のチームとは [#sec-threat-research](https://gitlab.slack.com/archives/CSELDERRN) とエピックで非同期に協働します。
+
+私たちはコーディングエージェント（GitLab Duo と Claude Code）を使って PoC や実験を行います。自分たちで作ったエージェントのワークフローで検出ルールを作成し、悪意のあるパッケージを見つけています。脆弱性の発見には、社内で構築したエージェント用のハーネスを使っています。
+
 ## 私たちとの連携 {#working-with-us}
 
 - 質問と依頼：Slack の [#sec-threat-research](https://gitlab.slack.com/archives/CSELDERRN) で連絡してください。
@@ -54,7 +58,7 @@ Threat Research グループは、[Security Factory ステージ](/handbook/engi
 
 ## 共通リンク {#common-links}
 
-- GitLab グループ：[gitlab-org/secure/vulnerability-research](https://gitlab.com/gitlab-org/secure/vulnerability-research)
+- GitLab グループ：[gitlab-org/secure/vulnerability-research](https://gitlab.com/gitlab-org/secure/vulnerability-research)（[gitlab-org/sec/security-factory/threat-research](https://gitlab.com/gitlab-org/sec/security-factory/threat-research) に移行中）
 - GitLab Advisory Database：[gemnasium-db](https://gitlab.com/gitlab-org/security-products/gemnasium-db)、公開サイト [advisories.gitlab.com](https://advisories.gitlab.com)
 - Security Labs ブログ：[about.gitlab.com/blog/categories/security-labs](https://about.gitlab.com/blog/categories/security-labs/)
 - 職種：[Vulnerability Research Engineer](/job-description-library/engineering/vulnerability-research-engineer/)

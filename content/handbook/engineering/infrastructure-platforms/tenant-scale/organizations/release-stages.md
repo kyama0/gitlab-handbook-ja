@@ -2,10 +2,10 @@
 title: リリースステージ
 description: "Organizations チームが協調された一連のフィーチャーフラグステージを通じて作業をリリースする方法"
 upstream_path: /handbook/engineering/infrastructure-platforms/tenant-scale/organizations/release-stages/
-upstream_sha: 2c77a1f5b8c8a80cb7b5151ff11cfad84f98bfbb
-lastmod: "2026-09-30T13:27:00-05:00"
-translated_at: "2026-10-10T06:53:00+00:00"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+lastmod: "2026-12-07T23:02:17+05:30"
+translated_at: "2026-12-09T12:59:14+00:00"
+translator: codex
 stale: false
 ---
 
@@ -126,6 +126,8 @@ block-beta
   [フィーチャーフラグを変更できません](https://docs.gitlab.com/subscriptions/gitlab_dedicated/#feature-flags)。
   [Dedicated での機能の有効化](https://docs.gitlab.com/development/enabling_features_on_dedicated/)に関する
   開発者向けガイダンスも参照してください。
+- GA の前に、GitLab 全体でカスタマーゼロとしての導入を完了し、ROI を測定できるようにします。また、少なくとも 5 社の外部デザインパートナーと連携し、開発中に各社の成果を検証します。GA までに、各社がその機能に対価を支払うことを確約します。
+- 原則として、GitLab.com、Dedicated、Self-Managed で同時に GA とします。例外には CXO の承認が必要です。Self-Managed と Dedicated には、GitLab.com のコードの月次スナップショットを通じて提供します。
 
 ### 6. Stable {#6-stable}
 

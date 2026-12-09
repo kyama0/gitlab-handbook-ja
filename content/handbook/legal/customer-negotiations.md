@@ -37,7 +37,7 @@ lastmod: "2026-11-19T13:01:59-05:00"
 
 ## OPERATIONAL
 
-### Commercial Legal への連絡方法
+### Commercial Legal への連絡方法 {#how-to-reach-commercial-legal}
 
 **状況が異なれば、異なるアプローチが必要です。収益関連のリクエストに関する大半のケースでは、Legal チームに関与してもらう適切な方法は、以下のプロセスに従って Salesforce（SFDC）で Legal Case または Ironclad ワークフローを作成することです。**
 

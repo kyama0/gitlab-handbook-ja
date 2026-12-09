@@ -1,45 +1,38 @@
 ---
-title: Application Security Testing サブ部門
+title: "Security Factory：アナライザー開発の共通プラクティス"
+description: "セキュリティアナライザーを開発・リリースする Security Factory の各グループ（旧 Application Security Testing サブ部門）に共通するエンジニアリングプラクティス。"
 upstream_path: /handbook/engineering/development/sec/secure/
-upstream_sha: d8fb317567e8e271f91f602d97d453ad1a69a00a
-translated_at: "2026-08-14T00:19:19+09:00"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T13:22:54+00:00"
+translator: codex
 stale: false
-lastmod: "2026-08-13T15:10:33+03:00"
+lastmod: "2026-12-04T10:22:52-06:00"
 ---
 
-Application Security Testing エンジニアリングサブ部門は、プロダクトの [Application Security Testing ステージ](/handbook/product/categories/#sec-section)を担当しています。
+このページには、セキュリティアナライザーを開発・リリースする [Security Factory ステージ](/handbook/engineering/development/sec/security-factory/)の各グループに共通するエンジニアリングプラクティスをまとめています。以前は Application Security Testing サブ部門のページでした。ステージのリーダー、チーム、ラベルは [Security Factory ステージのページ](/handbook/engineering/development/sec/security-factory/)を参照してください。
 
 ## ビジョン
 
-可能な限り早い段階で、可能な限り良いアセスメントを支えるコンテンツとツールを提供することです。
+開発者とそのエージェントに、できる限り早い段階で最善のセキュリティ評価を提供し、採用された変更 1 件あたりのコストを継続的に改善します。
 
-私たちの[シングルアプリケーション](/handbook/product/categories/gitlab-the-product/single-application/)というパラダイムに従い、
-私たちはスキャンツールを統合・構築し、セキュリティとコンプライアンスのアセスメントデータをメインの GitLab アプリケーションへ供給します。そのアプリケーション上で脆弱性管理システムやその他の機能を開発しています。
-技術的には可能かもしれませんが、GitLab アプリケーションとは独立してこのデータを提供する単独プロダクトを構築することは目指していません。
-
-このプロダクト領域のビジョンの詳細については、[Secure ステージ](https://about.gitlab.com/stages-devops-lifecycle/#secure)のページを参照してください。
+私たちのアナライザーは、すでに個別にバージョン管理したコンテナイメージとして提供しています。新機能でも同じ方針を取り、GitLab プラットフォームの基本機能を使うモジュール型サービスとして構築し、セキュリティレポートのスキーマを通じて結果を GitLab に届けます。モノリスに変更を加えるのは、バグ修正、既存機能の拡張、信頼性、スケーラビリティ、コストの改善に限ります。
 
 ## ミッション
 
-お客様がより安全なソフトウェアを構築できるよう、使いやすく高品質なツールを開発することで GitLab の成功を支援します。
+正確かつ高速でエージェントから利用できるセキュリティアナライザーと、それを支えるルール、モデル、プロンプトを構築し、GitLab の顧客が安全なソフトウェアをリリースできるよう支援します。
 
-Application Security Testing チームは、GitLab の [Secure ステージ](https://about.gitlab.com/stages-devops-lifecycle/#secure)に取り組んでいます。
+## リーダーシップ {#leadership}
 
-## AI プロンプト
+[Security Factory ステージのリーダーとチーム](/handbook/engineering/development/sec/security-factory/#leadership)を参照してください。
 
-## サブ部門の開発ピープルリーダー
-
-{{< team-by-manager-slug manager="thomaswoodham" team="Manager(.*)Application Security Testing" >}}
-
-Application Security Testing ステージの開発ピープルリーダーに連絡するには、以下のエイリアスを使用してください。
+このステージでメンバーのマネジメントを担うリーダーに連絡するには、次のエイリアスを使ってください。
 
 - GitLab: `@gitlab-org/secure/managers`
 - Slack: `@s_application_security_testing_managers`
 
 ## チームメンバー
 
-以下のメンバーが Application Security Testing サブ部門の恒久的なメンバーです。
+次のグループがセキュリティアナライザーを開発・リリースしています。
 
 ### Composition Analysis
 
@@ -49,17 +42,11 @@ Application Security Testing ステージの開発ピープルリーダーに連
 
 {{< team-by-departments departments="Secure:Composition Analysis FE Team" >}}
 
-### Static Analysis
+### Code Scanning
 
 チームページ: [Code Scanning](/handbook/engineering/development/sec/security-factory/code-scanning/)（旧 Static Analysis）
 
 {{< team-by-departments departments="Application Security Testing:Static Analysis" >}}
-
-### Dynamic Analysis
-
-チームページ: [Dependency Firewall](/handbook/engineering/development/sec/security-platform/dependency-firewall/)（旧 Dynamic Analysis）
-
-{{< team-by-manager-role role="Engineering(.*)Manager(.*)Secure:Dynamic Analysis" team="Engineer" >}}
 
 ### Threat Research
 
@@ -73,10 +60,9 @@ Application Security Testing ステージの開発ピープルリーダーに連
 
 {{< engineering/stable-counterparts role="Secure" other-manager-roles="Engineering Manager(.*)Application Security Testing:Static Analysis|Backend Engineering Manager(.*)Secure:Dynamic Analysis|Manager, Software Engineering(.*)Secure:Composition Analysis|Senior Engineering Manager(.*)Secure|Senior Engineering Manager(.*)Secure|Director of Engineering(.*)Sec|Engineering Manager(.*)Dynamic Analysis" >}}
 
-## Secure チーム
+## アナライザーの開発方法 {#how-we-build-analyzers}
 
-Application Security Testing チームは、GitLab プラットフォームのセキュリティチェック機能を担当しており、[application security testing](/handbook/product/categories/#application-security-testing-stage) という横断的なステージにマッピングされます。
-私たちのアプローチについては、[Application Security Testing Vision](https://about.gitlab.com/direction/application_security_testing/) のページで詳しく学べます。
+Security Factory ステージは、GitLab プラットフォームのセキュリティチェック機能を担当し、横断的な[アプリケーションセキュリティテスト](/handbook/product/categories/#application-security-testing-stage)ステージに対応します。私たちのアプローチの詳細は、[Application Security Testing のビジョン](https://about.gitlab.com/direction/application_security_testing/)を参照してください。
 
 Application Security Testing チームが提供する機能は、ほとんどがパイプラインレベルに存在し、ほとんどがコンテナイメージとして利用できます。
 この特性が私たちのプロセスや QA を形作っており、他のステージとは少し異なります。
@@ -122,9 +108,7 @@ Dependency Scanning は主に Gemnasium エンジンに依拠しています。
 
 #### Threat Research
 
-[Threat Research](/handbook/engineering/development/sec/security-factory/threat-research/) チームの目的は、
-[Secure ステージ](https://about.gitlab.com/stages-devops-lifecycle/secure/)
-の能力と有効性を高める研究を行い、概念実証を開発することです。
+[Threat Research](/handbook/engineering/development/sec/security-factory/threat-research/) チームの目的は、研究と概念実証を通じて Security Factory のアナライザーの機能と有効性を高めることです。
 
 ### スキル
 
@@ -341,9 +325,7 @@ Application Security Testing チームは、全社的な[コントリビュー�
 
 Application Security Testing 機能を支えるアーキテクチャの一部のコンポーネントは、複数のグループ間で共有されています。例として、[common](https://gitlab.com/gitlab-org/security-products/analyzers/common) Go ライブラリ、[Security Report Schemas](https://gitlab.com/gitlab-org/security-products/security-report-schemas)、[rails parsers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/ee/lib/gitlab/ci/parsers/security) などがあります。
 
-これら共有部分の変更は他のグループに影響を及ぼす可能性があるため、マージ前に関連チームによってレビューされることを担保するため、可能な限り承認ルールに頼るべきです。
-
-影響のない、可逆な（two-way door な）変更については承認プロセスをスキップできますが、そのような状況では健全な判断と常識を働かせてください。
+これらの共通コンポーネントの変更は、[Security Factory の QA プロセス](/handbook/engineering/development/sec/security-factory/qa_process/)と [MR Risk Labeler](/handbook/engineering/architecture/non-linear-productivity/mr-risk-labeler/) で定めているリスクに基づくレビューに従います。レポートのスキーマ、レポートを GitLab に取り込むパーサー、シークレットや顧客データに関わる部分への変更は、高リスクとして扱ってください。担当グループのエンジニアがレビューできるよう、CODEOWNERS を最新の状態に保ってください。
 
 変更の作成者は、こうしたコンポーネントへの変更を広く周知し、認知度を高めるべきです（週次ミーティングのアジェンダ、Slack チャンネルなど）。
 

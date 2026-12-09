@@ -2,11 +2,11 @@
 title: Growth マイルストーン計画・リファインメント・見積もり
 description: "Growth チームの継続的リファインメントプロセスと見積もりガイドライン"
 upstream_path: "/handbook/engineering/development/growth/initiative_refinement_estimation/"
-upstream_sha: 5ae72d6bca3a19c307a70ea6410b7d685cbe4221
-translated_at: "2026-12-07T21:06:16+00:00"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T13:22:54+00:00"
+translator: codex
 stale: false
-lastmod: "2026-12-07T13:33:17-05:00"
+lastmod: "2026-12-07T22:44:30Z"
 ---
 
 ## マイルストーン計画フェーズ {#milestone-planning-phase}
@@ -83,6 +83,16 @@ Growth はチーム全体から各業務の担当者を選ぶため、エンジ�
 - デザイナーはディスカッションに基づいてデザインを改善します
 - スコープが明確になり、議論に上がった点に対応し、Engineering のカウンターパートが技術的な実現可能性を確認したら、デザイナー/PM は Issue を `Planning Breakdown` ステータスに変更します
 - デザイン Issue がない場合、Product Manager は[実験実装](https://gitlab.com/gitlab-org/gitlab/-/Issues/new?description_template=Experiment%20Implementation)または[実装](https://gitlab.com/gitlab-org/gitlab/-/Issues/new?description_template=Implementation)テンプレートを使用してシンプルな実装 Issue を作成し、`Planning Breakdown` ステータスに進みます
+
+### エンジニアが下書きする小規模な UI 変更 {#small-ui-changes-drafted-by-engineers .h5}
+
+既存のパターンからデザインが明らかな小さな変更では、エンジニアはデザイン Issue を待たずに MR で UI の下書きを作成できます。デザイン作業自体は引き続き必要であり、この方法はその作業を補完します。
+
+- **適用できる場合：** 既存の [Pajamas](https://design.gitlab.com/) コンポーネントや、共通のアップグレード案内などの導入済みのパターンを再利用し、そのパターンから配置、文言、動作が決まる場合。
+- **適用できない場合：** 探索的な取り組み、まったく新しい作業やパターン、ユーザーフローやジャーニーへの変更。これらは In-Design を経由します。
+- **先に合意する：** エンジニアが着手する前に、Product Designer がこの進め方に該当することを Issue で確認し、Product Manager にもそこで共有します。
+- **MR で下書きとレビューを行う：** エンジニアが MR にスクリーンショットと文言を追加し、Product Designer にレビューを依頼します。マージ前にデザイナーの承認を得ます。
+- **必要に応じてエスカレーションする：** デザイナーがさらにデザイン作業が必要と判断したら、Issue を In-Design に戻します。
 
 ### リファインメント {#refinement .h5}
 

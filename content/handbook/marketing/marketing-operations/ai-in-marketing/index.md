@@ -2,11 +2,11 @@
 title: "マーケティングにおける AI"
 description: "Marketing のチームメンバーによる AI のアイデアの提出、AI Marketplace でのスキルとプラグインの共有、Claude での MCP 接続や API 接続の申請方法、および Marketing の AI の取り組みの担当者。"
 upstream_path: /handbook/marketing/marketing-operations/ai-in-marketing/
-upstream_sha: ae7cb222d67ee0dd31f3319c8c70f0fabda2633b
-translated_at: "2026-11-17T21:10:23.948269+00:00"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T12:47:33+00:00"
+translator: codex
 stale: false
-lastmod: "2026-11-17T14:43:38-05:00"
+lastmod: "2026-12-07T17:17:55-05:00"
 ---
 
 ## 概要 {#overview}
@@ -24,23 +24,32 @@ lastmod: "2026-11-17T14:43:38-05:00"
 
 ## AI のアイデアを提出する {#submit-an-ai-idea}
 
-新しいユースケース、プロジェクトの作業、または AI で解決できると考える問題には、この手順を使います。すべてのアイデアは Issue として始まり、Marketing ATO がトリアージします。アイデアは最初に ATO に提出し、Enterprise AI に直接提出することはありません。
+新しいユースケースやプロジェクトの作業、あるいは自分のチームやほかのチームのために AI で解決できそうな問題を提案するときは、この手順を使ってください。すべてのアイデアは [#ai-in-marketing](https://gitlab.slack.com/archives/C07GGMS6C57) で Claude にメッセージを送るところから始まり、Marketing ATO がトリアージします。アイデアは Enterprise AI に直接提出せず、必ず先に ATO を通してください。この受付手順はチームに役立つアイデアを扱います。個人のプロンプトや Claude の設定について相談したい場合は、チャンネルで質問してください。
 
 ```mermaid
 %%{init: { "fontFamily": "GitLab Sans" }}%%
 flowchart LR
     accTitle: How a Marketing AI idea moves through intake
-    accDescr: A team member opens an ATO intake issue. The Marketing ATO triages and prioritizes it. Accepted ideas are delivered with Enterprise AI.
+    accDescr: A team member tags Claude in the ai-in-marketing Slack channel and Claude interviews them in a thread. The Marketing ATO reviews it, scores it, and decides whether it needs engineering. Ideas that need engineering go to the team that will build them, and that team creates the issue, which is the formal approval.
 
-    A[Open an ATO intake issue] --> B[Marketing ATO triages and sets priority]
-    B --> C[Accepted ideas are built with Enterprise AI]
+    A[Tag Claude in #ai-in-marketing] --> B[Claude interviews you in the thread]
+    B --> C{ATO: ready for scoring?}
+    C -->|No| D[Rework or table]
+    C -->|Yes| E[ATO scores it and posts the result]
+    E --> F{Needs engineering?}
+    F -->|No| G[You or the ATO build it]
+    F -->|Yes| H[Buy or build decision]
+    H --> I[Receiving team creates the issue]
 ```
 
-1. ATO Intake Request テンプレートを使って、**[ATO 受付 Issue](https://gitlab.com/gitlab-com/eta/ent-ai/hub-spoke-hub/ato-ops/-/issues/new?issuable_template=ato_intake_request)を作成します**（社内限定）。
-1. **ツールではなく、問題を説明します。** テンプレートでは、事業上の問題、望む成果とその測定方法、現在の作業方法、実施しない場合の影響、スケジュールを尋ねます。数値を添えたアイデアは、優先順位を付けやすくなります。
-1. **Marketing ATO がトリアージします。** ATO は、あなたと内容を明確にし、優先順位を設定して、Enterprise AI とともに進めるか、進めない理由を説明します。ステータスは Issue で追跡できます。
+1. **[#ai-in-marketing](https://gitlab.slack.com/archives/C07GGMS6C57) で `@Claude` にメンションし**、新しいメッセージに自分の言葉でアイデアを書きます。Claude がスレッドで返信し、その後のやり取りもすべて同じスレッドで行います。
+1. **使いたいツールではなく、解決したい問題を説明します。** Claude は、現在何がうまくいっていないか、今の作業方法、何も変えない場合の影響、関係するシステム、希望するスケジュールについて、いくつかの質問に分けて尋ねます。数値を添えると優先順位を付けやすくなります。「わかりません」と答えても構いません。
+1. **要約を確認し、`submit` と返信します。** Claude が回答を 1 画面にまとめて投稿します。誤りを訂正してから `submit` と返信すると、ATO に提出されます。
+1. **Marketing ATO が 2 営業日以内にレビューします。** ATO は修正を求めるか、理由を示して保留にするか、価値と実現可能性を採点して結果をスレッドに投稿します。
+1. **決定事項はスレッドに投稿されます。** 規模の大きい依頼は、まず Exec Sponsor に送ります。エンジニアリングが必要なアイデアについては、Director, Marketing Engineering & Operations が購入するか自社で構築するかを決めます。その後、[構築の担当範囲](#who-builds-what)に従って Marketing Operations、Marketing Engineering、Enterprise AI のいずれかが作業を引き受けます。エンジニアリングが不要な場合は、あなたか ATO が構築します。
+1. **作業を引き受けたチームが Issue を作成します。** これが正式な承認となり、Issue へのリンクがスレッドに投稿されます。
 
-バグ、セキュリティ上の問題、プラットフォームへのフィードバックには、Issue は不要です。Slack の `#ent-ai-champions` に投稿してください。
+バグ、セキュリティ上の問題、プラットフォームへのフィードバックは、この受付手順の対象外です。Slack の `#ent-ai-champions` に投稿してください。
 
 **詳細：**
 
@@ -90,17 +99,17 @@ flowchart LR
 %%{init: { "fontFamily": "GitLab Sans" }}%%
 flowchart LR
     accTitle: How to request a connector in Claude
-    accDescr: Check whether the connector already exists. If it does, use it in Claude. If not, open an ATO intake issue with the Data or Access request type. The Marketing ATO takes it to Enterprise AI as an admin request, with security review if the tool is not already approved.
+    accDescr: Check whether the connector already exists. If it does, use it in Claude. If not, tag Claude in the ai-in-marketing Slack channel with a data or access request. The Marketing ATO takes it to Enterprise AI as an admin request, with security review if the tool is not already approved.
 
     A{Already available?} -->|Yes| F[Use it in Claude]
-    A -->|No| B[Open an ATO intake issue: Data / Access]
+    A -->|No| B[Tag Claude in #ai-in-marketing: data or access request]
     B --> C[Marketing ATO takes it to Enterprise AI]
     C --> D[Security review, if the tool is new]
     D --> E[Admin adds the connector]
 ```
 
 1. **すでに存在していないか確認します。** Claude ですでに利用できるコネクターを確認し、[AI Marketplace](https://marketplace.entai.gtlb.com/)（社内限定）で目的を果たすプラグインがないか調べます。
-1. **[ATO 受付 Issue](https://gitlab.com/gitlab-com/eta/ent-ai/hub-spoke-hub/ato-ops/-/issues/new?issuable_template=ato_intake_request)を作成し**（社内限定）、リクエストの種類に **Data / Access** を選びます。ツール名、Claude が読み取りまたは変更するデータ、それによって可能になるタスクを記載します。
+1. **[#ai-in-marketing](https://gitlab.slack.com/archives/C07GGMS6C57) で `@Claude` にメンションし**、データまたはアクセスに関するリクエストだと伝えます。ツール名、Claude が読み取りまたは変更するデータ、接続によって支援できる作業を記載します。
 1. **Marketing ATO が管理者向けのリクエストとして** Enterprise AI に引き継ぎます。
 1. **新しいツールには、まずセキュリティレビューが必要です。** ツール、または利用したい AI 機能が [Tech Stack](https://techstack.gtlb.com/)（社内限定）ですでに承認されていない場合、接続する前にセキュリティとプライバシーのレビューを受けます。該当する場合は ATO が知らせます。
 

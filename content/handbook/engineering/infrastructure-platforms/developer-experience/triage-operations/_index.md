@@ -2,11 +2,11 @@
 title: "トリアージ運用"
 description: "GitLab でトリアージされていない Issue を処理するための自動化とツール"
 upstream_path: "/handbook/engineering/infrastructure-platforms/developer-experience/triage-operations/"
-upstream_sha: "d5f4e694763c3ac443cc3d58c6a9a81bafa06880"
-translated_at: "2026-11-02T21:06:45+00:00"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T13:00:51+00:00"
+translator: codex
 stale: false
-lastmod: "2026-11-02T18:46:48+01:00"
+lastmod: "2026-12-08T22:17:58Z"
 ---
 
 GitLab のすべてのチームメンバーは Issue をトリアージできます。[トリアージされていない Issue](/handbook/product-development/how-we-work/issue-triage/#triaging-issues) の数を少なく保つことはメンテナビリティにとって不可欠であり、私たちの共同責任です。
@@ -653,6 +653,14 @@ Issue に `Seeking community contributions` ラベルが設定されているが
   * 現在のレビュアーにレビュー・再割り当て・`workflow::in dev` ラベルの設定を促す
 * 例: <https://gitlab.com/gitlab-org/gitlab-runner/-/merge_requests/3460#note_1011327399>
 * ポリシー: <https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/policies/community/hygiene/ping-inactive-reviewers.yml>
+
+#### Issue とマージリクエストの影響を評価する {#assess-the-impact-of-issues-and-merge-requests}
+
+[コントリビュータープラットフォーム](https://contributors.gitlab.com/)は、次の 2 つの場面で影響を評価します。
+
+* **Issue：** コントリビューターが[コミュニティの Issue 管理 UI](https://contributors.gitlab.com/manage-issue) で自分に Issue を割り当てるとき、**Assess impact** を選択すると、その Issue の影響、評価の確信度、根拠となる情報、まだ足りない情報を確認できます。
+* **マージリクエスト：** triage-ops はプラットフォームのマージリクエスト評価 API を呼び出し、最近マージされたコミュニティからのコントリビューションに `contribution-impact::*` ラベルを付けます。
+  [コントリビューションの影響](/handbook/marketing/developer-relations/engineering/community-contributors-workflows/#contribution-impact)を参照してください。
 
 ### エンジニアリングワークフロー自動化 {#engineering-workflow-automation-1}
 

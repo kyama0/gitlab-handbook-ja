@@ -2,16 +2,16 @@
 title: "Distributionチームのトレーニング"
 description: "Distributionチームのトレーニング概要とビデオ"
 upstream_path: "/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/training/"
-upstream_sha: "0e6f01390a34aeb6706ace17d8d3c50e74e82d0d"
-translated_at: "2026-04-28T23:09:27Z"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T13:00:51+00:00"
+translator: codex
 stale: false
-lastmod: "2025-06-04T16:03:37+01:00"
+lastmod: "2026-12-07T05:06:18-05:00"
 ---
 
 ## 共通リンク
 
-* [DistributionチームのHandbook](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/)
+* [Distribution チームのハンドブック](/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/)
 
 ## 目的
 

@@ -2,11 +2,11 @@
 title: 外部コミュニティからのマージリクエストトリアージ
 description: "GitLab.com プロジェクトで広いコミュニティから開かれた新しいマージリクエストをトリアージするためのガイドライン"
 upstream_path: /handbook/engineering/infrastructure-platforms/developer-experience/merge-request-triage/
-upstream_sha: 877082e5cd4baeabe3d6e802b3b4b1efdb6573f1
-translated_at: "2026-05-23T00:00:00Z"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T13:00:51+00:00"
+translator: codex
 stale: false
-lastmod: "2026-05-22T14:47:44+02:00"
+lastmod: "2026-12-07T12:27:46Z"
 ---
 
 GitLab では、私たちのミッションは[すべての人が貢献できる](/handbook/company/mission/#mission)よう、あらゆる創造的な作業を読み取り専用から読み書き可能に変えることです。GitLab はコミュニティの貢献を高く評価しており、コミュニティのコード貢献を引き続き成長させたいと考えています。GitLab はコミュニティが [`gitlab-org` グループ](https://gitlab.com/gitlab-org)配下のプロジェクトおよび [`gitlab-com/www-gitlab-com` プロジェクト](https://gitlab.com/gitlab-com/www-gitlab-com)に対して Issue を提出し、マージリクエストを開くことを奨励しています。これらの貢献は価値あるものであり、できる限り効果的に処理する必要があります。その中心となるのがトリアージ — タイプと製品グループによる分類プロセスです。
@@ -57,6 +57,8 @@ Issue に関連する MR の場合、以下のクイックアクションを使�
 
 - `workflow::ready for review` ラベルが付いている
 - レビュアーが割り当てられている
+
+社外のコミュニティからのコントリビューションには常に人による承認が必要です。そのため、[リスクに基づくレビュー](../../workflow/code-review.md#risk-based-review)で人によるレビューなしにマージできる低リスクの扱いは適用されません。私たちはすべてのエンジニアが[コードオーナー](../../workflow/code-review.md#code-owner-approvals)を務められるよう資格の範囲を広げており、今後はより多くのエンジニアがこうした変更を承認できるようになります。
 
 ##### マージ済みマージリクエストの完全トリアージ（`gitlab-org`）
 

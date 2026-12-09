@@ -2,11 +2,11 @@
 title: "GitLab プライバシー"
 description: "このページは GitLab チームメンバーが GitLab のプライバシー慣行を理解し、チームメンバーとユーザーのプライバシーを尊重・優先する文化の醸成を促進するためのものです"
 upstream_path: "/handbook/legal/privacy/"
-upstream_sha: "02cf85a2ba59858c59b2a31a0356f2371a2a8979"
-translated_at: "2026-04-29T12:00:00Z"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T12:47:33+00:00"
+translator: codex
 stale: false
-lastmod: "2025-10-03T14:17:43-06:00"
+lastmod: "2026-12-07T12:02:33-08:00"
 ---
 
 Privacy チームは Legal and Corporate Affairs チームの一部です。私たちは、GitLab の顧客、ユーザー、チームメンバー、およびその他の自然人に関連する個人データの保護に関して、一貫したビジネスプロセスを維持するためのサポートとガイダンスを提供しています。私たちは、GitLab のデータプライバシー慣行がクロスファンクショナルパートナーのニーズを満たし、常に変化するグローバルなデータプライバシーと保護の状況とバランスが取れるよう、クロスファンクショナルに協力し、アドボケート（推進者）として機能します。
@@ -101,7 +101,7 @@ Privacy チームのアクションが必要な Issue には、`Privacy::Intake`
 
 ## プライバシーレビュープロセス
 
-個人データを取り扱うすべてのベンダーは、オンボーディング前にプライバシーレビューを受ける必要があります。これには、[調達プロセス](/handbook/finance/procurement/#privacy-review-4-14-days)に詳述されているプライバシーデューデリジェンスアンケートの完成と承認が含まれます。[データ分類標準](/handbook/security/policies_and_standards/data-classification-standard/)の下でレッドまたはオレンジのデータを取り扱うと分類される特定のベンダーは毎年レビューされます。さらに、新しい製品機能が設計されるとき、正式なプライバシーレビューが必要な場合があります。
+個人データを取り扱うすべてのベンダーは、オンボーディング前にプライバシーレビューを受ける必要があります。これには、[調達プロセス](/handbook/finance/procurement/#4f-privacy-review-4-14-days)に詳述されているプライバシーデューデリジェンスアンケートの完成と承認が含まれます。[データ分類標準](/handbook/security/policies_and_standards/data-classification-standard/)の下でレッドまたはオレンジのデータを取り扱うと分類される特定のベンダーは毎年レビューされます。さらに、新しい製品機能が設計されるとき、正式なプライバシーレビューが必要な場合があります。
 
 このセクションでは、これらのレビューのプロセスを概説します。
 

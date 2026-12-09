@@ -1,16 +1,16 @@
 ---
-title: "Static Analysis ランブック"
+title: "Code Scanning のランブック"
 upstream_path: /handbook/engineering/development/sec/security-factory/code-scanning/runbooks/
-upstream_sha: c649549e971e74175edf1d5bc1190fcc86e359e6
-translated_at: "2026-08-14T08:52:00+09:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T13:22:54+00:00"
 translator: codex
 stale: false
-lastmod: "2026-08-13T15:10:33+03:00"
+lastmod: "2026-12-04T17:21:53Z"
 ---
 
 ## 概要
 
-このページには、Static Analysis チームがインシデントの監視、緩和、対応に使用するランブックを一覧表示しています。
+このページでは、Code Scanning グループがインシデントの監視、影響軽減、対応に使うランブックを一覧にしています。
 
 ## ランブック
 

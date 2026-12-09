@@ -2,11 +2,11 @@
 title: "GitLab LTD (UK) の福利厚生"
 description: "イギリスを拠点とするチームメンバー向けの GitLab LTD (UK) の福利厚生です。"
 upstream_path: "/handbook/total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk/"
-upstream_sha: 60c7f7007a58d8b0eb5fd007c3d067ff879f02f8
-translated_at: "2026-12-04T22:00:55+09:00"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T12:45:14+00:00"
+translator: codex
 stale: false
-lastmod: "2026-11-30T17:03:02-06:00"
+lastmod: "2026-12-07T16:06:53-08:00"
 ---
 
 ## 私たちがあなたをサポートします {#weve-got-you-covered}
@@ -343,7 +343,6 @@ National Insurance 拠出を節約しながら年金を構築できます。2022
 - Scottish Widows のウェルカムレターの日付から 4 週間あります。
 - この日付までにオプトアウトすると、すでに給与から取られた拠出は返還され、年金制度に加入したことがないかのように扱われます。
 - この日付までにオプトアウトしない場合、年金制度のルールに従って、いつでも拠出を停止できます。これを行う場合、その時点までのあなたと GitLab の拠出は、給付を受け取るまで年金ポットに投資されたままとなります。
-- Group Pension Scheme の [Scottish Widows Opt-out フォーム](https://drive.google.com/file/d/1FDCXW2qa3pniHIbkJ4vSkK-C_KGmLiNa/view?usp=sharing) を完了することでオプトアウトできます。フォームを完了し、total-rewards@gitlab.com の Total Rewards に返送する必要があります
 - オプトアウト期間がいつ始まったか不明な場合は、年金プロバイダーが教えてくれます。
 - 年金制度からのオプトアウトは通常 3 年間続きます。オプトアウトしたか、制度への拠出を停止した場合、GitLab は後の日付（通常は 3 年ごと）に自動的にあなたを制度に再加入させる必要があります。
 

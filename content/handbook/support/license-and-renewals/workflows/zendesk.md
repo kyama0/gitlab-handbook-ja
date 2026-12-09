@@ -3,11 +3,11 @@ title: Zendesk L&R チケットフォーム
 category: General
 description: L&R フォームを使用する Zendesk ワークフローについて説明します。
 upstream_path: /handbook/support/license-and-renewals/workflows/zendesk/
-upstream_sha: 9da08370100b76603b2eb82901592f9d21c9766c
-translated_at: "2026-05-08T11:18:50Z"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T12:45:14+00:00"
+translator: codex
 stale: false
-lastmod: "2025-04-01T09:22:28+00:00"
+lastmod: "2026-12-07T09:58:17-05:00"
 ---
 
 このページでは、Zendesk の `L&R` フォームを使用する人を対象としたワークフローを説明します。
@@ -16,9 +16,9 @@ lastmod: "2025-04-01T09:22:28+00:00"
 
 ### チケットの選択、アサイン、応答
 
-L&R チケットを担当する Support Engineer は、[Support - Working on Tickets workflow](/handbook/support/workflows/working-on-tickets) と同じガイドラインを適用してください。
+L&R チケットを担当する Support Engineer は、[Support のチケット対応ワークフロー](/handbook/support/workflows/working-on-tickets)と同じガイドラインを適用してください。
 
-1. [チケットの選択](/handbook/support/workflows/working-on-tickets#selecting-tickets)
+1. [チケットの選択](/handbook/support/workflows/working-on-tickets#selecting-new-tickets)
 1. [チケットのアサイン](/handbook/support/workflows/working-on-tickets#assigning-tickets)
 1. ブリーチ間近のチケットへの応答
 

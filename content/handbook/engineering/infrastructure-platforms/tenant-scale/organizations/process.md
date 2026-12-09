@@ -2,18 +2,17 @@
 title: チームプロセス
 description: "Organizations チームの運営方法"
 upstream_path: /handbook/engineering/infrastructure-platforms/tenant-scale/organizations/process/
-upstream_sha: "0eaa099425ab844e331fd93ea6729b3c367711db"
-lastmod: "2026-11-26T05:59:26+01:00"
-translated_at: "2026-11-26T20:23:38+09:00"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+lastmod: "2026-12-07T23:02:17+05:30"
+translated_at: "2026-12-09T12:59:14+00:00"
+translator: codex
 stale: false
 ---
 
 ## 作業 {#work}
 
-Product Manager（PM）は、チーム、Engineering Manager（EM）、その他のステークホルダーからの
-インプットを受けて、[プロダクトの優先順位付けプロセス](/handbook/product/product-processes/#prioritization)に従って
-Issue のリストをまとめます。
+Product Manager（PM）は、顧客との対話やプロトタイプから得た知見を踏まえ、[プロダクトの優先順位付けプロセス](/handbook/product/product-processes/#prioritization)に従って、優先順位を付けたプロダクト目標と候補の Issue を提示します。
+Engineering Manager（EM）はマイルストーンのデリバリー管理を担います。チームや他のステークホルダーの意見を取り入れ、目標をもとに Issue の一覧を確定し、作業の順序を決め、リリースまで進捗を追跡します。
 イテレーションサイクルは月の第 2 金曜日まで続き、翌週の月曜日から新たに開始します。
 各マイルストーンは、リリース予定の GitLab バージョンによって識別されます。
 
@@ -22,9 +21,9 @@ Issue のリストをまとめます。
 マイルストーンを開始する前に、グループは[プランニング Issue](https://gitlab.com/gitlab-org/tenant-scale-group/group-tasks/-/issues/?label_name%5B%5D=Planning%20Issue)を使用して調整します。
 私たちは次のプロセスに従います：
 
-- PM がマイルストーンの目標を定義します。
+- PM が、そのマイルストーンで優先する目標と候補の Issue を提示します。
 - チームメンバーが、マイルストーンに関連すると考える Issue についてコメントします。
-- PM と EM が協力して、Issue の最終リストを決定します。
+- EM が PM とチームの意見を取り入れ、そのマイルストーンの Issue の一覧を確定します。
 - チーム全体が、マイルストーン開始前に並べられた項目をレビューします。
 
 ### 何に取り組むか {#what-to-work-on}
@@ -41,6 +40,11 @@ Issue のリストをまとめます。
 明らかにその Issue に取り組むための最も多くの知識やコンテキストを持っている場合は例外です。
 とはいえ、私たちはエンジニアが特定のプロジェクトやエピックに対するオーナーシップの感覚を持ち、
 会社により大きなインパクトを与えることを奨励しています。
+
+### エージェントを使った開発 {#agentic-development}
+
+エンジニアはコードを手作業で編集する代わりに、エージェントを使ってコードを書き、テストし、改善します。時間のかかるタスクも、ひとまとまりで任せた方が早く完了する場合は、エージェントに委任します。
+EM はチームへの導入に責任を持ちます。EM の評価では、その導入状況、EM 自身がエージェントを使って作成した MR、チームのデリバリーの速度と品質を考慮します。
 
 ### プロダクト開発ワークフロー {#product-development-workflow}
 
@@ -120,6 +124,7 @@ Issue ボードに加えて、私たちは以下のような専用ダッシュ�
 私たちはキャパシティプランニングにシンプルな Issue ウェイトシステムを使用し、各マイルストーンに対して
 管理可能な量の作業を確保します。私たちは、チームのスループットと、Time Off by Deel から得られる
 各エンジニアの今後の稼働可能状況の両方を、[Google Apps Script](https://script.google.com/home/projects/1cH4Hrv03Kf_dlqPyxPdoyxWcV_x2d2u2PKNnGP_YwNjGifjcD4c29GKJ/edit)を使って考慮します。
+[エージェントを使った開発](#agentic-development)により、エンジニアが Issue を完了するまでの時間は変わります。ウェイトには、手作業での実装にかかる労力だけでなく、課題をエージェントに委任し、その作業に方向性を示し、結果をレビューする際の複雑さも反映してください。
 
 ウェイトは集計して使用することを意図しており、ある人にとって一定の時間がかかるものが、
 Issue に関する知識のレベルに応じて、別の人にとっては異なる場合があります。私たちは正確であるよう
@@ -236,8 +241,7 @@ GitLab は[エラーバジェット](/handbook/engineering/error-budgets/)を使
 バジェット消費があります。Tenant Scale グループの現在の 28 日間の消費は、
 この [Grafana ダッシュボード](https://dashboards.gitlab.net/d/product-tenant_scale_error_budget/product3a-error-budgets-tenant-scale?orgId=1&from=now-28d&to=now%2Fm&timezone=utc&var-PROMETHEUS_DS=mimir-gitlab-gprd&var-environment=gprd&var-stage=main)で確認できます。
 
-グループが長期的なスケーラビリティ作業に集中できるように、99.79% のエラーバジェット例外が
-[承認](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/16897)されました。
+99.79% のエラーバジェット例外が[承認](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/16897)されました。可用性の目標を引き下げることで、グループは長期的なスケーラビリティの改善を優先できます。エラーバジェットを使い切った場合は、バジェットが回復するまで機能開発を止め、信頼性とスケーラビリティの改善に人員を振り向けます。
 
 ## エンジニアリングの顧客サポート当番の手順 {#engineering-customer-support-rotation-process}
 

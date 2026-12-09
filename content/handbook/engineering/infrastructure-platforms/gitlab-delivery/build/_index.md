@@ -2,11 +2,11 @@
 title: "GitLab Delivery:Build"
 description: "Build チームはカスタマーが GitLab をデプロイするために使用するアーティファクトに注力しています。これにはシステムパッケージ、コンテナイメージ、クラウドプロバイダーマーケットプレイス上のパッケージが含まれます。Build チームメンバーは開発チームとエンドユーザーの橋渡し役を担います。Build エンジニアはコンポーネントの効率的なビルドを可能にし、シンプルで安全かつ信頼性の高いインストール体験を提供するためのツールと専門知識を提供します。"
 upstream_path: /handbook/engineering/infrastructure-platforms/gitlab-delivery/build/
-upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
-translated_at: "2026-12-05T09:42:01+00:00"
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T13:00:51+00:00"
 translator: codex
 stale: false
-lastmod: "2026-12-03T19:05:27Z"
+lastmod: "2026-12-07T05:06:18-05:00"
 ---
 
 ## 概要 {#overview}
@@ -85,7 +85,7 @@ Build チームは GitLab コンポーネントがシームレスに統合され
 
 ### 開発チーム向け {#for-development-teams}
 
-- **新しい依存関係が必要ですか？** [デリバラブルリクエスト](https://gitlab.com/gitlab-org/distribution/team-tasks/-/issues/new?issuable_template=Architectural-Deliverables-Request)を作成してください
+- **新しい依存関係が必要ですか？** [デリバラブルリクエスト](https://gitlab.com/gitlab-org/build/team-tasks/-/issues/new?issuable_template=Architectural-Deliverables-Request)を作成してください
 - **パッケージングの質問ですか？** Issue で `@gitlab-build` にピングしてください
 - **セキュリティに関する懸念ですか？** [脆弱性管理プロセス](/handbook/security/product-security/security-platforms-architecture/application-security/vulnerability-management/)に従ってください
 - **一般的なガイダンスが必要ですか？** [ワークフロードキュメント](workflow.html)を確認してください
@@ -102,7 +102,7 @@ Build チームは GitLab コンポーネントがシームレスに統合され
 
 ### 新しいチームメンバー向け {#for-new-team-members}
 
-- `Team-onboarding` テンプレートを使用して[チームオンボーディング Issue](https://gitlab.com/gitlab-org/distribution/team-tasks)を完了する
+- `Team-onboarding` テンプレートを使用して[チームオンボーディング Issue](https://gitlab.com/gitlab-org/build/team-tasks)を完了する
 - [ワークフロードキュメント](workflow.html)を確認する
 - オンボーディング Issue に記載されているとおりにビルドインフラストラクチャへのアクセスをセットアップする
 
@@ -116,7 +116,7 @@ Build チームは GitLab コンポーネントがシームレスに統合され
 ## コミュニケーションチャンネル {#communication-channels}
 
 - **緊急の問題:** Slack `#g_build` チャンネル
-- **機能リクエスト:** [デリバラブルリクエスト](https://gitlab.com/gitlab-org/distribution/team-tasks/-/issues/new?issuable_template=Architectural-Deliverables-Request) Issue
+- **機能リクエスト:** [デリバラブルリクエスト](https://gitlab.com/gitlab-org/build/team-tasks/-/issues/new?issuable_template=Architectural-Deliverables-Request) Issue
 - **一般的な質問:** 関連する Issue で `@gitlab-build` にピング
 - **マージリクエストのレビュー:** Build チームプロジェクトには[マージリクエストワークフロー](merge_requests.html#workflow)を使用する
 
@@ -273,7 +273,7 @@ Build チームが行うすべての作業は公開されています。いく�
 
 会社全体のオンボーディングとオフボーディングに加えて、Build チームには新しいチームメンバーをより素早く軌道に乗せるための独自のプロセスがあります。
 
-オンボーディングを開始する場合は、[Build チームの Issue トラッカー](https://gitlab.com/gitlab-org/distribution/team-tasks)で Issue を開き、`Team-onboarding` テンプレートを選択して Issue を自分にアサインします。
+オンボーディングを開始する場合は、[Build チームの Issue トラッカー](https://gitlab.com/gitlab-org/build/team-tasks)で Issue を開き、`Team-onboarding` テンプレートを選択して Issue を自分にアサインします。
 
 Issue に記載されているステップを進めることが最優先事項であり、会社全体のオンボーディング Issue よりも高い優先度です。なぜなら、チームのオンボーディングのアイテムはあなたの役割に特化したものであり、より素早く軌道に乗るのに役立つからです。
 

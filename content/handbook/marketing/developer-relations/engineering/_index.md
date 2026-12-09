@@ -2,10 +2,10 @@
 title: "Co-Create & Community Engineering チーム"
 description: "Co-Create & Community Engineering チーム"
 upstream_path: /handbook/marketing/developer-relations/engineering/
-upstream_sha: "c376e869c4e8737e946fb52ff739963c44730e6d"
-lastmod: "2026-11-25T21:03:52Z"
-translated_at: "2026-11-26T08:06:15+09:00"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+lastmod: "2026-12-07T10:44:05Z"
+translated_at: "2026-12-09T12:47:33+00:00"
+translator: codex
 stale: false
 ---
 
@@ -84,7 +84,7 @@ block-beta
 
 ### ノーススター {#north-star}
 
-私たちのノーススターは、次の 2 つの成果を通じて、お客様やコミュニティと生み出す価値を高めることです。
+私たちのノーススターは、次の 2 つの成果を通じて、お客様や個人のコントリビューターと共に生み出す価値を高めることです。
 
 - [顧客アカウントの成長](https://gitlab.com/groups/gitlab-org/developer-relations/contributor-success/-/work_items/35)：共創を通じた既存顧客での拡大案件のパイプライン。
 - [製品の成長](https://gitlab.com/groups/gitlab-org/developer-relations/contributor-success/-/work_items/36)：価値のあるコントリビューション。
@@ -101,7 +101,7 @@ FY28 の取り組みでは、ファネルの各段階をこれら 2 つの成果
 - **成果：** [顧客アカウントの成長](https://gitlab.com/groups/gitlab-org/developer-relations/contributor-success/-/work_items/35)。
   アトリビューション（共創が創出した案件と、共創が影響を与えた案件の区別）、測定対象期間、基準値、目標値を策定中です。
 
-#### コミュニティとの共創による製品価値の向上 {#co-create-with-the-community-to-add-value-to-the-product}
+#### 個人のコントリビューターとの共創による製品価値の向上 {#co-create-with-individuals-to-add-value-to-the-product}
 
 コントリビューターが提供する再利用可能な製品価値を増やし、より速く提供します。
 
@@ -123,11 +123,37 @@ FY28 の取り組みでは、ファネルの各段階をこれら 2 つの成果
 
 これらの責務の運用上の詳細は、サブページの[コントリビューターワークフロー](/handbook/marketing/developer-relations/engineering/community-contributors-workflows)に記載されています。
 
+## 用語の定義 {#definitions}
+
+私たちの仕事は、何をするか（Co-Create）、誰とするか（Community）、どう実現するか（Engineering）という 3 つの観点で説明できます。
+
+- Co-Create は「何をするか」です。GitLab に貢献します。
+- Community は「誰とするか」です。個人として、あるいは組織として私たちと関わる人々を指します。
+- Engineering は「どう実現するか」です。コミュニティが共創に参加するために必要なものを開発します。
+
+お客様もコミュニティの一員です。
+そのため、私たちは対象者を「お客様」と「コミュニティ」ではなく、「お客様」と「個人」に分けます。
+
+- **コミュニティ：** 個人として、あるいは組織（お客様やパートナー）として、GitLab に関わり、貢献するすべての人を指します。
+  お客様もコミュニティの一員です。
+  厳密には GitLab のチームメンバーも含まれますが、通常は対象から外しています。チームメンバーを除くことを明示するときは、**広範なコミュニティ**という表現を使います。
+- **お客様：** 組織や顧客アカウント（パートナーを含む）を代表して貢献する人を指します。
+  個人とは分けて集計します。
+- **個人：** 個人の立場で貢献する人を指します。
+  お客様とは分けて集計します。
+- **Co-Create：** お客様と個人の両方を含む、広範なコミュニティからのすべてのコントリビューションを指します。
+- **Co-Create エンゲージメント：** 私たちと個々のお客様との関わりを指します。
+  協働の可能性についての話し合い、オンボーディングワークショップ、現地訪問が含まれます。
+- **Co-Create 現地訪問：** Co-Create エンゲージメントの一環として、1 人以上のエンジニアがお客様を訪問し、すぐに貢献を始められるよう支援します。
+- **Co-Create プログラム：** Co-Create エンゲージメントを運営する部門横断の取り組みです。
+  現在、この仕事の専任チームはありません。
+  今後、この仕事をまとめて呼ぶかどうか、またその際に現在の名前を使い続けるかは未定です。
+
 ## Co-Create プログラム {#co-create-program}
 
 GitLab の [Co-Create プログラム](https://about.gitlab.com/community/co-create/)は、Product および Engineering と連携して Co-Create & Community Engineering チームが主導する、部門横断的な取り組みです。
-お客様との共創による顧客アカウントの成長と、コミュニティとの共創による製品価値の向上という 2 つの取り組みを含みます。
-Co-Create エンゲージメントは、お客様とパートナーが支援を受けながらコントリビュートするための取り組みです。
+お客様との共創による顧客アカウントの成長と、個人のコントリビューターとの共創による製品価値の向上という 2 つの取り組みを含みます。
+Co-Create エンゲージメントは、お客様とパートナーが支援を受けながらコントリビュートするための取り組みです。[用語の定義](#definitions)を参照してください。
 GitLab 固有のより詳しい手順は、私たちの [Co-Create のハンドブックページ](/handbook/marketing/developer-relations/programs/cocreate/)に記載されています。
 
 ## チームメンバー {#team-members}

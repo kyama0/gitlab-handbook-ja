@@ -2,11 +2,11 @@
 title: "自動化とアクセストークンのガイドライン"
 description: "プロジェクト/グループトークンまたはサービスアカウントを使用した自動化のガイドライン"
 upstream_path: "/handbook/engineering/workflow/automation/"
-upstream_sha: "0e6f01390a34aeb6706ace17d8d3c50e74e82d0d"
-translated_at: "2026-04-29T12:00:00Z"
-translator: claude
+upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
+translated_at: "2026-12-09T12:57:13+00:00"
+translator: codex
 stale: false
-lastmod: "2026-03-19T19:48:12+00:00"
+lastmod: "2026-12-07T05:06:18-05:00"
 ---
 
 ## 概要
@@ -71,8 +71,8 @@ GitLab はエンジニアリングプロセスを合理化するために自動�
 * [`@gitlab-bot`](https://gitlab.com/gitlab-bot) は[エンジニアリング生産性チーム](/handbook/engineering/infrastructure-platforms/developer-experience/engineering-productivity/)が所有しており、様々なことを実行しています。これを複数の専用サービスアカウントに[分解中](https://gitlab.com/gitlab-org/quality/team-tasks/-/issues/757)です。
 * [`@gitlab-qa`](https://gitlab.com/gitlab-qa) は[Developer Experience ステージ](/handbook/engineering/infrastructure-platforms/developer-experience)が所有しており、エンドツーエンドテスト関連の自動化を実行しています。
 * [`@gitlab-release-tools-bot`](https://gitlab.com/gitlab-release-tools-bot) は[Delivery チーム](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/)が所有しており、デリバリー/リリース関連の自動化を実行しています。
-* [`@gl-build-trigger`](https://gitlab.com/gl-build-trigger) は[Distribution グループ](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/)が所有しており、ビルド関連のパイプラインをトリガーしています。
-* [`@gitlab-omnibus-mirror-bot`](https://gitlab.com/gitlab-omnibus-mirror-bot) は[Distribution グループ](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/)が所有しており、[`gitlab-org/omnibus-gitlab` プロジェクト](https://gitlab.com/gitlab-org/omnibus-gitlab)のさまざまな依存関係プロジェクトをミラーリングしています。
+* [`@gl-build-trigger`](https://gitlab.com/gl-build-trigger) は[Build チーム](/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/)が所有しており、ビルド関連のパイプラインをトリガーしています。
+* [`@gitlab-omnibus-mirror-bot`](https://gitlab.com/gitlab-omnibus-mirror-bot) は[Build チーム](/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/)が所有しており、[`gitlab-org/omnibus-gitlab` プロジェクト](https://gitlab.com/gitlab-org/omnibus-gitlab)のさまざまな依存関係プロジェクトをミラーリングしています。
 * `gitlab-org/quality/triage-ops`、`gitlab-org/gitlab-triage` のトリアージ操作は[エンジニアリング生産性チーム](/handbook/engineering/infrastructure-platforms/developer-experience/engineering-productivity/)が所有しています。
 
 ## 単一の `@gitlab-bot` サービスアカウントの背景
