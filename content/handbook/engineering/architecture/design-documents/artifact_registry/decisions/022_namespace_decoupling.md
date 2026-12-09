@@ -4,9 +4,9 @@ owning-stage: "~devops::package"
 description: "不変なスラッグと仮想アンカータプルを持つ内部ネームスペースエンティティを導入し、Artifact Registry を Rails の内部識別子から切り離す提案"
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/artifact_registry/decisions/022_namespace_decoupling/
-upstream_sha: "c376e869c4e8737e946fb52ff739963c44730e6d"
-lastmod: "2026-11-25T10:26:17+01:00"
-translated_at: "2026-11-25T23:19:01+00:00"
+upstream_sha: "3494601596baea9f2d760c9889c6bc09922c66b8"
+lastmod: "2026-12-02T10:24:55+01:00"
+translated_at: "2026-12-09T21:04:00+00:00"
 translator: claude
 stale: false
 ---
@@ -60,7 +60,7 @@ Rails の組織を、テーブルとトークンでは ID、URL ではパスで�
 - プラットフォームは、ネームスペースの作成時に、すべてのアンカーと課金の値を提供します。
   いずれにもスキーマのデフォルトを設けず、Artifact Registry は、受け付ける支払者型を除いて、外部のアイデンティティモデルと課金モデルから独立したままです。
 
-パーティション分割されたテーブルは、`namespace_id`、または blob ストレージではダイジェストをキーとし（[ADR-007](007_database_schema.md#blob-storage-partitioning-strategy)）、どちらも変わりません。Cells の[シャーディングキー要件](https://docs.gitlab.com/development/organization/sharding/#choosing-the-right-sharding-key)は、Rails モノリスのデータベースに適用するものであり、Cell 内のサービスには適用しません。Cell 間のデータ移動に必要なのは、行が直接または間接的に組織に帰属することだけです。ネームスペースモデルでは、`namespace_id` → アンカー → 組織によって実現します。
+テーブルのパーティション分割には、`namespace_id`、blob ストレージのダイジェスト（[ADR-007](007_database_schema.md#blob-storage-partitioning-strategy)）、または挿入後に値が変わらない日時列から取得した月（[ADR-007](007_database_schema.md#time-partitioned-tables)）を使います。いずれのキーも変わりません。Cells の[シャーディングキー要件](https://docs.gitlab.com/development/organization/sharding/#choosing-the-right-sharding-key)は、Rails モノリスのデータベースに適用するものであり、Cell 内のサービスには適用しません。Cell 間のデータ移動に必要なのは、行が直接または間接的に組織に帰属することだけです。ネームスペースモデルでは、`namespace_id` → アンカー → 組織によって実現します。
 
 ### プレースホルダーを課金アンカーに使う理由 {#why-a-placeholder-billing-anchor}
 

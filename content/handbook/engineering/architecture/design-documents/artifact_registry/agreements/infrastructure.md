@@ -4,11 +4,11 @@ owning-stage: "~devops::package"
 description: "Artifact Registry チームと Infrastructure チームの間のインターフェース合意"
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/artifact_registry/agreements/infrastructure/
-upstream_sha: b4eeb07f0d5f46e2fc5f8572be1a2547261aed89
-translated_at: "2026-04-26T03:00:00Z"
+upstream_sha: 3494601596baea9f2d760c9889c6bc09922c66b8
+translated_at: "2026-12-09T21:04:00+00:00"
 translator: claude
 stale: false
-lastmod: "2026-04-19T19:08:26+01:00"
+lastmod: "2026-12-04T23:24:00Z"
 ---
 
 <!-- vale gitlab.FutureTense = NO -->
@@ -121,7 +121,7 @@ AR はすべての設定（エンドポイント、認証情報、機能フラ�
 
 AR は LabKit を介してメトリクス、ログ、トレースを発行します。AR は、同居モジュールから独立してトラッキングされるモジュールごとのダッシュボード、アラート、SLI/SLO を **MUST** 持つ必要があります。
 
-インフラチームはすべてのコンポーネントの健全性、可用性、復旧可能性のオーナーです。AR チームはアプリケーションレベルのインシデントのオーナーであり、モジュールの SLI/SLO を定義します。
+AR チームは本番の Artifact Registry サービスに責任を持ち、オンコール対応、サービスのエラーバジェット、モジュールの SLI/SLO を担当します。インフラチームは、基盤となるインフラコンポーネントの健全性、可用性、復旧可能性に責任を持ち、AR チームがサービスを運用できるようパートナーとして支援します。
 
 ## キャパシティプランニング
 
