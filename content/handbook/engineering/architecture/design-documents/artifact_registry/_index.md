@@ -9,9 +9,9 @@ owning-stage: "~devops::package"
 participating-stages: []
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/artifact_registry/
-upstream_sha: ae7cb222d67ee0dd31f3319c8c70f0fabda2633b
-lastmod: "2026-11-17T11:47:24+01:00"
-translated_at: "2026-11-17T21:21:56.719409+00:00"
+upstream_sha: 3494601596baea9f2d760c9889c6bc09922c66b8
+lastmod: "2026-12-04T19:35:13Z"
+translated_at: "2026-12-09T21:04:00+00:00"
 translator: codex
 stale: false
 ---
@@ -339,7 +339,7 @@ Artifact Registry は独立したサービスとして実装されます。
 - 組織管理者がすべてのリポジトリに適用されるライフサイクルポリシーを構成できる
 - API のパフォーマンスが既存のパッケージ/コンテナレジストリのベンチマークを満たすか上回る
 - GitLab CI/CD パイプラインがメタデータを埋め込んでアーティファクトをシームレスに公開できる
-- アーリーアダプターの顧客が本番ワークロードでプラットフォームを検証する
+- 名前を明示したカスタマーゼロ（Artifact Registry を自ら利用する GitLab）と、有償利用の意向があるデザインパートナーが、一般提供（GA）前に本番ワークロードでプラットフォームを検証する
 
 #### v1.0 以降 {#v10-and-beyond}
 
@@ -408,7 +408,7 @@ TBD
 <!--| Team | What's Needed | Output | Criticality |
 |------|---------------|--------|-------------|
 | **[Database Frameworks](/handbook/engineering/data-engineering/database-excellence/database-frameworks/)** | **Schema design**: Review schema proposed in [ADR-007](decisions/007_database_schema.md)-format-specific tables vs. cross-format operations, deduplication logic, blob reference tracking, access and cleanup patterns. **Sharding**: Validate sharding key. **Performance**: Query patterns for key operations, cleanup tasks, storage attribution. **Scale**: Validate for GitLab.com scale (billions of records, TB-range metadata). **Partitioning/isolation**: Table partitioning strategy and logical database isolation (new database alongside `main` and `ci`). | ADR-007 revised, expanded, and approved. | **Critical** - Large number of new tables with complex deduplication, reference tracking, and cleanup logic. Schema must be correct from the start; large-scale refactoring would be extremely costly. |
-| **[Platform Insights](/handbook/engineering/data-engineering/analytics/platform-insights/)** | **ClickHouse/DIP integration**: Event collection patterns for artifact operations, schema design for analytics tables, query optimization for cost tracking and usage reporting. **Event instrumentation**: Patterns for capturing and storing long-term event records for audit and feeding AI/ML features (recommendations, optimization). | New ADR with strategy for event collection and processing. | **High** - Core value proposition includes cost analytics, usage tracking, and AI-powered insights. Getting this right from the start is key. |
+| **[GitLab Brain](/handbook/engineering/gitlab-brain/)** (formerly Platform Insights) | **ClickHouse/DIP integration**: Event collection patterns for artifact operations, schema design for analytics tables, query optimization for cost tracking and usage reporting. **Event instrumentation**: Patterns for capturing and storing long-term event records for audit and feeding AI/ML features (recommendations, optimization). | New ADR with strategy for event collection and processing. | **High** - Core value proposition includes cost analytics, usage tracking, and AI-powered insights. Getting this right from the start is key. |
 | **[Fulfillment:Usage Visibility and Cost Management](/handbook/engineering/development/fulfillment/#teams)** | **Billing integration**: Billing model, integration with CustomersDot for invoicing and payment processing. **Storage quotas**: Quota enforcement patterns, usage tracking per organization, integration with existing consumables management. **Cost attribution**: Mechanisms for tracking and reporting storage costs. **Usage notifications**: Alert mechanisms when approaching limits. | New ADR with strategy for consumption tracking and usage billing. | **High** - New paid SKU requiring monetization. Without billing integration the product cannot be sold. |
 | **[Geo](/handbook/engineering/infrastructure-platforms/tenant-scale/geo/)** | **Replication validation**: Confirm existing Geo Self-Service Framework can replicate all relevant registry data for self-managed and Dedicated installations. **Gap analysis**: Identify any limitations or additional work needed beyond the framework. | Update blueprint to confirm full compatibility. Follow-up issues for any gaps. | **Medium** - Early validation prevents costly rework and ensures feature parity across all installation types. |-->
 

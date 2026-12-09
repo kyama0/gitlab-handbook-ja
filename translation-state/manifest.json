@@ -5778,11 +5778,11 @@
     },
     "content/handbook/engineering/architecture/design-documents/artifact_registry/_index.md": {
       "path": "content/handbook/engineering/architecture/design-documents/artifact_registry/_index.md",
-      "upstream_sha": "ae7cb222d67ee0dd31f3319c8c70f0fabda2633b",
-      "translated_at": "2026-11-17T21:21:56.719409+00:00",
-      "model": "codex",
-      "input_hash": "7f291f7f4873d7186aba4daf7a85ddb15c5a76b0c3cea3c3ae0c8dafdae1bc13",
-      "upstream_committed_at": "2026-11-17T11:47:24+01:00"
+      "upstream_sha": "3494601596baea9f2d760c9889c6bc09922c66b8",
+      "translated_at": "2026-12-09T21:04:00+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "a48681a72c0f35ccef88e1550386e2ee20e44cb76fe6de8c6b78f931b6ea9ea3",
+      "upstream_committed_at": "2026-12-04T19:35:13Z"
     },
     "content/handbook/engineering/architecture/design-documents/artifact_registry/agreements/auth.md": {
       "path": "content/handbook/engineering/architecture/design-documents/artifact_registry/agreements/auth.md",
@@ -5794,11 +5794,11 @@
     },
     "content/handbook/engineering/architecture/design-documents/artifact_registry/agreements/infrastructure.md": {
       "path": "content/handbook/engineering/architecture/design-documents/artifact_registry/agreements/infrastructure.md",
-      "upstream_sha": "b4eeb07f0d5f46e2fc5f8572be1a2547261aed89",
-      "translated_at": "2026-04-26T03:00:00Z",
-      "model": "claude-sonnet-4-6",
-      "input_hash": "ffbe037a2a3b74b0903b2a0a52f1adb41941f4e687ceeb0d45c783c7354e1ee1",
-      "upstream_committed_at": "2026-04-19T19:08:26+01:00"
+      "upstream_sha": "3494601596baea9f2d760c9889c6bc09922c66b8",
+      "translated_at": "2026-12-09T21:04:00+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "c6bc9bed948a8e154e144c59e745cec33d77230ece01910ec03239cc12b9eaee",
+      "upstream_committed_at": "2026-12-04T23:24:00Z"
     },
     "content/handbook/engineering/architecture/design-documents/artifact_registry/agreements/organizations.md": {
       "path": "content/handbook/engineering/architecture/design-documents/artifact_registry/agreements/organizations.md",
@@ -5882,11 +5882,11 @@
     },
     "content/handbook/engineering/architecture/design-documents/artifact_registry/decisions/010_data_retention.md": {
       "path": "content/handbook/engineering/architecture/design-documents/artifact_registry/decisions/010_data_retention.md",
-      "upstream_sha": "c376e869c4e8737e946fb52ff739963c44730e6d",
-      "translated_at": "2026-11-25T23:19:01+00:00",
-      "model": "gpt-6.2-sol",
-      "input_hash": "eadb3fdae6dc247b1d8520bf0f323dc8e0e17cb80db3ce6312d2f800c49119e4",
-      "upstream_committed_at": "2026-11-25T10:26:17+01:00"
+      "upstream_sha": "3494601596baea9f2d760c9889c6bc09922c66b8",
+      "translated_at": "2026-12-09T21:04:00+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "5f800c5093980a272a1387a8331614f9454a3af9f0fbf2ce203fcc8ac3a6e069",
+      "upstream_committed_at": "2026-12-09T17:03:03+01:00"
     },
     "content/handbook/engineering/architecture/design-documents/artifact_registry/decisions/011_data_reconciliation.md": {
       "path": "content/handbook/engineering/architecture/design-documents/artifact_registry/decisions/011_data_reconciliation.md",
@@ -5898,11 +5898,11 @@
     },
     "content/handbook/engineering/architecture/design-documents/artifact_registry/decisions/012_usage_data_collection.md": {
       "path": "content/handbook/engineering/architecture/design-documents/artifact_registry/decisions/012_usage_data_collection.md",
-      "upstream_sha": "c376e869c4e8737e946fb52ff739963c44730e6d",
-      "translated_at": "2026-11-25T23:19:01+00:00",
-      "model": "gpt-6.2-sol",
-      "input_hash": "5cb8712bc70bf451ca51a5af674db76c9aee43188233af864a28d3cb9583b3da",
-      "upstream_committed_at": "2026-11-25T10:26:17+01:00"
+      "upstream_sha": "3494601596baea9f2d760c9889c6bc09922c66b8",
+      "translated_at": "2026-12-09T21:04:00+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "56f029bcf1373724d02ce25a3a20d461f8dd60a58aada606d6aa3775c90b61e5",
+      "upstream_committed_at": "2026-12-09T17:03:03+01:00"
     },
     "content/handbook/engineering/architecture/design-documents/artifact_registry/decisions/020_authentication_flow.md": {
       "path": "content/handbook/engineering/architecture/design-documents/artifact_registry/decisions/020_authentication_flow.md",
@@ -5914,11 +5914,11 @@
     },
     "content/handbook/engineering/architecture/design-documents/artifact_registry/decisions/022_namespace_decoupling.md": {
       "path": "content/handbook/engineering/architecture/design-documents/artifact_registry/decisions/022_namespace_decoupling.md",
-      "upstream_sha": "c376e869c4e8737e946fb52ff739963c44730e6d",
-      "translated_at": "2026-11-25T23:19:01+00:00",
-      "model": "gpt-6.2-sol",
-      "input_hash": "0790369eed08ce7a7b430bf0db337dd1e0a6bdf8f9570108d2a757b9fb460789",
-      "upstream_committed_at": "2026-11-25T10:26:17+01:00"
+      "upstream_sha": "3494601596baea9f2d760c9889c6bc09922c66b8",
+      "translated_at": "2026-12-09T21:04:00+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "41e9e6881550a7787c829abba872850d003c962247ff3e17d69801e45da47cfc",
+      "upstream_committed_at": "2026-12-02T10:24:55+01:00"
     },
     "content/handbook/engineering/architecture/design-documents/artifact_registry/decisions/023_code_structure_and_enforcement.md": {
       "path": "content/handbook/engineering/architecture/design-documents/artifact_registry/decisions/023_code_structure_and_enforcement.md",
@@ -31946,11 +31946,11 @@
     },
     "content/handbook/engineering/architecture/design-documents/artifact_registry/decisions/024_infrastructure_delivery.md": {
       "path": "content/handbook/engineering/architecture/design-documents/artifact_registry/decisions/024_infrastructure_delivery.md",
-      "upstream_sha": "ae7cb222d67ee0dd31f3319c8c70f0fabda2633b",
-      "translated_at": "2026-11-17T21:38:01.885854+00:00",
-      "model": "codex",
-      "input_hash": "2a95fce87d36dc32e1271bdef2630c3d4d36072d290e5d5e7e5e681f3074313b",
-      "upstream_committed_at": "2026-11-17T11:47:24+01:00"
+      "upstream_sha": "3494601596baea9f2d760c9889c6bc09922c66b8",
+      "translated_at": "2026-12-09T21:04:00+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "9a2ddc2aa0a897e05f46056ede24d5e892acbf328c36609ba1881037c04845e5",
+      "upstream_committed_at": "2026-12-09T17:03:03+01:00"
     },
     "content/handbook/engineering/ai/ai-coding/feature-stewardship/_index.md": {
       "path": "content/handbook/engineering/ai/ai-coding/feature-stewardship/_index.md",
@@ -34850,11 +34850,11 @@
     },
     "content/handbook/engineering/architecture/design-documents/artifact_registry/decisions/025_garbage_collection.md": {
       "path": "content/handbook/engineering/architecture/design-documents/artifact_registry/decisions/025_garbage_collection.md",
-      "upstream_sha": "d717b9da633f2989a0b1854384a69a0c31bae680",
-      "translated_at": "2026-11-07T00:05:22.798302+00:00",
-      "model": "codex",
-      "input_hash": "70adacb7cf36b9e08974342a26f9b1b19dd6becee269326e67b62be14960693c",
-      "upstream_committed_at": "2026-11-06T08:33:26+01:00"
+      "upstream_sha": "3494601596baea9f2d760c9889c6bc09922c66b8",
+      "translated_at": "2026-12-09T21:04:00+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "9718bdf338f98c0bb107d43c03370d484085c39cc9076093c07c31d5ae43e4be",
+      "upstream_committed_at": "2026-12-09T17:03:03+01:00"
     },
     "content/handbook/engineering/architecture/design-documents/orbit/decisions/01-delivery.md": {
       "path": "content/handbook/engineering/architecture/design-documents/orbit/decisions/01-delivery.md",
