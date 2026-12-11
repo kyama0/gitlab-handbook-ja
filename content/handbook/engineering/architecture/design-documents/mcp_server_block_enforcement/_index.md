@@ -9,10 +9,10 @@ dris: [ "@nrosandich" ]
 owning-stage: "~devops::security governance"
 participating-stages: []
 toc_hide: true
-upstream_path: /handbook/engineering/architecture/design-documents/mcp_server_block_enforcement/
-upstream_sha: 7a4e62958b31234a80d386bf4b7c8dd855df2cb8
-lastmod: "2026-09-10T11:15:07+05:30"
-translated_at: "2026-09-10T11:33:42+00:00"
+upstream_path: "/handbook/engineering/architecture/design-documents/mcp_server_block_enforcement/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-03T20:39:57-08:00"
+translated_at: "2026-12-11T13:06:11+00:00"
 stale: false
 translator: codex
 ---
@@ -182,6 +182,12 @@ GraphQL の往復が追加され、クライアントがサーバー識別情報
 本質的に環境横断となるはずでした。しかし、実装中の検証で、これを利用するのは Web
 Agentic Chat だけと分かりました。Flows は Rails から MCP 構成を構築せず、IDE/CLI は
 ローカルファイルを読み込みます。そのため、環境横断の強制は独立した後続作業です。
+
+### Act 2 におけるモジュール化したサービスの原則 {#act-2-modular-services-default}
+
+Act 2 では、新機能は原則としてモジュール化したサービスとして提供します。外部 MCP サーバーのブロックは、AI Catalog における既存の MCP サーバー設定経路に適用するガバナンス制御であるため、Rails 内に実装してリリースしました。ブロックのレコードと強制適用のフィルターは、対象となるカタログデータと同じ場所にあり、強制適用に必要なのは、すでに実行されているリクエストへのインデックスを使ったサブクエリ 1 つの追加です。以前の設計では、4 つのリポジトリにまたがる実装で、AI ゲートウェイがツールの呼び出しごとに制御を適用していました。現在は設定時のフィルタリングに置き換えています（前節を参照）。
+
+AI Governance を独立したサービスに移す場合には、この制御をどこに置くかを再検討します。関連する後続作業は、[HITL ツールガバナンス設計ドキュメント](https://internal.gitlab.com/handbook/engineering/architecture/design-documents/hitl_tool_governance/)（社内）、[ポリシー判断ポイントの配置に関するエピック](https://gitlab.com/groups/gitlab-org/-/epics/23414)（社内）、[外部 MCP ツールのガバナンスに関する Issue](https://gitlab.com/gitlab-org/gitlab/-/work_items/628575)（社内）で追跡しています。
 
 ## データモデル {#data-model}
 
@@ -656,6 +662,8 @@ namespace が nil の場合の素通しは残ります。終了条件: 一般提
 4. **内部 GitLab MCP サーバーのガバナンス。** 外部の
    IDE が GitLab MCP サーバーを通じて GitLab のツールにアクセスする場合にも同じ制御を適用します。
    [&21113](https://gitlab.com/groups/gitlab-org/-/epics/21113)（社内）で追跡しています。
+
+5. **サービスの配置。** Act 2 のモジュール化したサービスの原則に沿って AI Governance を Rails モノリスから独立したサービスに切り出す際に、制御の適用場所を再検討します。
 
 提供計画で追跡している後続作業（環境横断の強制、強制パスのメトリクス、
 シャーディングキーの修正、レジストリの使いやすさ）は、「提供と展開の計画」に列挙しています。

@@ -8,9 +8,9 @@ authors: [ "@vanessaotto" ]
 owning-stage: "~devops::plan"
 toc_hide: true
 upstream_path: "/handbook/engineering/architecture/design-documents/spec_driven_development/workplan-flow/"
-upstream_sha: "c376e869c4e8737e946fb52ff739963c44730e6d"
-lastmod: "2026-11-25T09:01:50+01:00"
-translated_at: "2026-11-26T08:13:28+09:00"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-09T11:27:33+01:00"
+translated_at: "2026-12-11T22:13:41+09:00"
 translator: "codex"
 stale: false
 ---
@@ -69,7 +69,7 @@ sequenceDiagram
 1. ユーザーが **Plan** を選択します。フロントエンドは、`WorkItemGenerateWorkplan` ミューテーションを呼び出します。
 1. `Ai::DuoWorkflows::GenerateWorkplanService` が、ワークアイテムのプロジェクトに対して `workplan/v1` の基盤フローを開始します。フローは、Duo Agent Platform を通じて、CI または Workhorse 上で実行します（[ランタイム](#runtime)を参照）。目標には、対象のワークアイテムのみを指定します。AI Gateway にあるフローのシステムプロンプトで、計画の形式、曖昧さへの対応、質問するタイミングを定義します。
 1. 調査では、GitLab API ツールを通じて要件、コメント、リポジトリの背景情報を収集し、その結果を計画担当に渡します。どちらの段階でも、明確化のための質問を投稿してユーザーにメンションし、`input_required` 状態で一時停止できます。
-1. 明確化のための質問には、ユーザーが返信して **Continue** を選択します。フロントエンドは `WorkItemResumeWorkplan` を呼び出し、プロジェクトで Guest より上のロールを持つユーザーからの有効な返信を転送します。質問として含めるのは、質問のペイロードを持つフローノートのみです。進捗ノートや背景情報のリクエストは除外します。再開にスレッドの解決は必要なく、未回答の質問が再開を妨げることもありません。有効な返信がない場合、フローには、最も妥当と考えられる仮定に基づいて続行するよう指示します。
+1. 明確化のための質問には、ユーザーが返信して **Continue** を選択します。フロントエンドは `WorkItemResumeWorkplan` を呼び出し、Developer 以上のロールを持つユーザーからの有効な返信を転送します。質問として含めるのは、質問のペイロードを持つフローノートのみです。進捗ノートや背景情報のリクエストは除外します。再開にスレッドの解決は必要なく、未回答の質問が再開を妨げることもありません。有効な返信がない場合、フローには、最も妥当と考えられる仮定に基づいて続行するよう指示します。
 1. 説明に調査に十分な背景情報がない場合、どちらの段階でも `context_gate` に進みます。ユーザーは説明を追加し、**Continue** を選択します。再開サービスは元の目標を送信するため、調査は、返信がないことを推測の許可と見なすのではなく、更新されたワークアイテムを読み取ります。これは、[マージリクエスト 257208](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/257208)で実装されています。
 1. 計画担当は Workplan を書き込み、完了のコメントを投稿します。準備状況のスコアリングが利用可能な場合、同じフローが[スコアリング段階](readiness.md#computation)に進み、スコアとフィードバックを書き込みます。
 
@@ -79,8 +79,9 @@ Rails はプロジェクトごとにフローのバージョンを選択しま�
 
 ## ランタイム {#runtime}
 
-フローは GitLab API ツールを通じてのみリポジトリを読み取るため、`workplan/v1` はコーディング環境を宣言せず、リポジトリのクローンも必要としません。セッションのユーザーに対して `workplan_on_workhorse` フィーチャーフラグが有効な場合、フローはクローンなしで Workhorse 上で実行します。フラグが無効な間は、クローンを伴う CI で実行します。このフラグはデフォルトでは無効で、段階的な展開が進行中です（[マージリクエスト 267832](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/267832)）。
+フローは GitLab API ツールを通じてのみリポジトリを読み取るため、`workplan/v1` はコーディング環境を宣言せず、リポジトリのクローンも必要としません。セッションのユーザーに対して `workplan_on_workhorse` フィーチャーフラグが有効な場合、フローはクローンなしで Workhorse 上で実行します。フラグが無効な間は、クローンを伴う CI で実行します。このフラグはデフォルトでは無効で、GitLab のチームメンバーに対しては有効です（[マージリクエスト 267832](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/267832)、[展開を追跡する Issue 639663](https://gitlab.com/gitlab-org/gitlab/-/work_items/639663)）。
 
+- どちらのランタイムでも、起動前に実行時の ID とサービスアカウントのプロジェクトメンバー資格を確定します。フローのサービスアカウントがプロジェクトメンバーでない場合に、Workhorse での実行がエラーを知らせずに失敗することはなくなりました（[マージリクエスト 268477](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/268477)）。
 - 再開時はセッション所有者のランタイムに従うため、チームメンバーが **Continue** を選択しても、同じランタイムを使用します。
 - 再開の処理中に **Continue** をもう一度クリックすると、同じ返信を再びキューに入れず、拒否します。
 - クローンなしの場合の計画の品質と API 負荷は、[Issue 636936](https://gitlab.com/gitlab-org/gitlab/-/work_items/636936)で評価しています。
@@ -89,8 +90,8 @@ Rails はプロジェクトごとにフローのバージョンを選択しま�
 
 - **ワークアイテムごとに単一のフロー**：1 つのワークアイテムには、終了状態にない Workplan フローを 1 つだけ保持できます。排他的なリースにより、2 つの同時リクエストが両方ともフローを開始することを防ぎます。
 - **ワークアイテム間でのフローの同時実行**：異なるワークアイテムのフローは同時に実行できるため、ユーザーは複数のワークアイテムを並列に詳細化できます。
-- **権限**：ワークアイテムのミューテーションは `update_work_item` を確認しますが、CI フローの開始には、加えて `create_duo_workflow_for_ci`（現在は Developer 以上）が必要です。再開時には、ワークアイテムの更新権限とプロジェクトでのリモートフローの利用可否を確認し、元のフロー所有者の ID を維持します。これらの境界は、まだ整合していません。ロールポリシーは、[Issue 634208](https://gitlab.com/gitlab-org/gitlab/-/work_items/634208)で追跡しています。
-- **回答の資格**：再開サービスは、Guest 以下のロールからの返信を除外し、スレッドの解決状況にかかわらず有効な返信を収集します。これは、スレッドの解決状況を使う質問カウンターとは異なります。Guest による回答について両者を整合させる作業は、[Issue 631546](https://gitlab.com/gitlab-org/gitlab/-/work_items/631546)で追跡しています。
+- **権限**：生成時と再開時には、`generate_work_item_agent_plan` と `update_work_item` の両方を確認します（[マージリクエスト 259719](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/259719)）。フローの開始に必要な `create_duo_workflow_for_ci` 権限がないユーザーには、`generate_work_item_agent_plan` は付与されません。そのため再開時にも、開始時と同様に、再開するユーザー自身に GitLab Duo のシートがあるか、Duo Agent Platform を利用できるか、フローを実行するための最低限のロールを持っているかを確認します（[マージリクエスト 277349](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/277349)）。再開後のターンは、引き続き元のフロー所有者として実行します。
+- **回答の資格**：再開サービスが取り込むのは、再開可能なロールと同じ、Developer 以上のロールを持つユーザーの返信だけです。スレッドが解決されたかどうかにかかわらず、有効な返信を収集します。一方、質問カウンターはスレッドの解決状況を使います。両者を整合させる作業は、[Issue 631546](https://gitlab.com/gitlab-org/gitlab/-/work_items/631546)で追跡しています。
 - **プロジェクトのワークアイテムのみ**：フローはプロジェクトのコンテキストで実行するため、グループレベルのワークアイテムには対応していません。
 - **ツールの承認**：フローが使用するツールは事前に承認する必要があるため、フローはツールの承認のために停止しません。承認するツールを限定するために、専用の Workplan ツールが必要になる可能性があります。
 - **人の入力を求めるゲート**：調査、計画、背景情報の各ゲートでは、外部でのやり取りを使います。ユーザーがワークアイテムで操作し、明示的に再開します。これらは、セッションドロワーでのツール呼び出しの承認や却下を求めるリクエストではありません。
@@ -101,8 +102,6 @@ Rails はプロジェクトごとにフローのバージョンを選択しま�
 - [Workplan の調査を、計画担当が委任するサブエージェントにする](https://gitlab.com/gitlab-org/gitlab/-/work_items/621869)
 - [起動時に未解決の質問をフローに渡す](https://gitlab.com/gitlab-org/gitlab/-/work_items/628043)
 - [起動したユーザーを目標に含める](https://gitlab.com/gitlab-org/gitlab/-/work_items/628042)
-- [Duo Chat で作成したワークアイテムに対して AI 計画を有効にすることをやめる](https://gitlab.com/gitlab-org/gitlab/-/work_items/630062)。生成を開始するのは、**Plan** を選択したとき、またはユーザーが AI ツールに開始を依頼したときだけになります。
-- [フローのコメントを解決可能なディスカッションとして投稿する](https://gitlab.com/gitlab-org/gitlab/-/work_items/633575)。ワークアイテムの UI は、最初の返信前にディスカッションを解決する機能にすでに対応しています（[マージリクエスト 259967](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/259967)、[マージリクエスト 263718](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/263718)）。
 
 ## 決定 {#decisions}
 

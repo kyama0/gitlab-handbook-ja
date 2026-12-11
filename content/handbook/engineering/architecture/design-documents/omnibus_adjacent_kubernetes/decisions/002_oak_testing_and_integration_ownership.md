@@ -3,11 +3,11 @@ title: OAK テストと統合オーナーシップ
 owning-stage: "~devops::gitlab delivery"
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/omnibus_adjacent_kubernetes/decisions/002_oak_testing_and_integration_ownership/
-upstream_sha: a27a2f7fbaedbd4b422d73ed991c16ee9a112ca9
-translated_at: "2026-04-27T00:00:00Z"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T22:10:32+09:00"
 translator: claude
 stale: false
-lastmod: "2026-03-06T14:11:38-05:00"
+lastmod: "2026-12-03T23:57:32Z"
 ---
 
 ## 概要
@@ -27,17 +27,17 @@ OAK が複数の高度なコンポーネント（OpenBao、将来のコンポー
 
 私たちは以下のような**分散責任モデル**を確立します:
 
-### Operate チームの責任（初期実装）
+### Application Lifecycle チーム（旧 Operate チーム）の責任（初期実装）
 
-1. Operate チームは OAK の**最初のイテレーション**に責任を持ちます:
+1. Application Lifecycle チームは OAK の**最初のイテレーション**に責任を持ちます:
     - **OAK パターンの定義**: NGINX 設定生成、Helm values 生成、PostgreSQL/Redis ネットワーク公開のパターンを確立する
     - **OpenBao 統合の実装**: 最初の高度なコンポーネントとして OpenBao でパターンを実証する
     - **統合フレームワークの作成**: Omnibus がコンポーネント固有の Helm values と NGINX 設定を生成するためのメカニズムを構築する
     - **パターンのドキュメント化**: 将来のコンポーネントに必要なパターンと期待事項を文書化する
     - **OAK コア CI/CD パイプライン**: OAK コア機能の自動テスト
-    - **破壊的変更**: Omnibus コアフレームワークの変更によって開始された場合、Operate チームはコンポーネントプロジェクトと Omnibus の両方で廃止予告と破壊的変更プロセス全体のオーナーシップを持ちます。プロダクトチームがプロセスをサポートする場合がありますが、Operate チームが調整します。
-2. Operate チームは Omnibus が設定・オートメーションするパターンを定義する責任を持ちます。
-3. Operate チームが（ベータ後に）オーナーシップを持たないもの:
+    - **破壊的変更**: Omnibus コアフレームワークの変更によって開始された場合、Application Lifecycle チームはコンポーネントプロジェクトと Omnibus の両方で廃止予告と破壊的変更プロセス全体のオーナーシップを持ちます。プロダクトチームがプロセスをサポートする場合がありますが、Application Lifecycle チームが調整します。
+2. Application Lifecycle チームは Omnibus が設定・オートメーションするパターンを定義する責任を持ちます。
+3. Application Lifecycle チームが（ベータ後に）オーナーシップを持たないもの:
     - 個々のコンポーネント統合のメンテナンス
     - コンポーネント固有の Helm チャートの検証
     - コンポーネント固有の設定の詳細
@@ -49,7 +49,7 @@ OAK が複数の高度なコンポーネント（OpenBao、将来のコンポー
     - **Omnibus 統合の更新**: Helm チャート構造が変更された際に Omnibus オートメーションを更新する
     - **統合テスト**: コンポーネントが OAK 生成の values で機能することを確認するテスト
     - **設定ドキュメント**: 期待される値と破壊的変更を文書化する
-    - **破壊的変更**: チャートの変更によって開始された場合、プロダクトチームはコンポーネントプロジェクトと Omnibus の両方で廃止予告と破壊的変更プロセス全体のオーナーシップを持ちます。Operate チームがプロセスをサポートする場合がありますが、プロダクトチームが調整します。
+    - **破壊的変更**: チャートの変更によって開始された場合、プロダクトチームはコンポーネントプロジェクトと Omnibus の両方で廃止予告と破壊的変更プロセス全体のオーナーシップを持ちます。Application Lifecycle チームがプロセスをサポートする場合がありますが、プロダクトチームが調整します。
     - **Omnibus 変更の実装**: Helm チャート構造が変更された場合
 2. プロダクトチームがオーナーシップを持たないもの:
     - OAK コアパターンとフレームワーク

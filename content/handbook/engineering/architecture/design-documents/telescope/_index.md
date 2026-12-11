@@ -3,17 +3,17 @@ title: "Project Telescope：GitLab の次世代コード検索体験、ランキ
 status: proposed
 creation-date: "2026-09-28"
 description: "Project Telescope は GitLab のコード検索エンジン上に検索取得プレーンを提案します。すべての呼び出し元に共通のリクエスト契約、インデックス内での権限評価、各応答の完全性レポート、関連するすべてのブランチのインデックス化、エージェントのトークン予算を提供します。"
-authors: [ "@chopras" ]
+authors: [ "@chopras", "@johnmason" ]
 coaches: [ "@ahegyi" ]
-dris: [ "@chopras" ]
+dris: [ "@johnmason" ]
 owning-stage: "~devops::analytics"
 participating-stages: []
 # Hides this page in the left sidebar. Recommended so we don't pollute it.
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/telescope/
-upstream_sha: ddc319726d9e3f1cfd7f88faf4798bf31af6bf10
-lastmod: "2026-10-14T14:35:26+02:00"
-translated_at: "2026-10-20T12:52:54+00:00"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-02T15:19:16+01:00"
+translated_at: "2026-12-11T22:13:41+09:00"
 translator: codex
 stale: false
 ---
@@ -219,6 +219,24 @@ stale: false
 - GitLab.com 上のグローバルで組織を横断するコード検索。Cells では、Organization は設計上隔離されています。
 - 履歴検索（「いつから」）。同じ契約の背後で行う次のフェーズの候補です。
 - Zoekt の置き換え。[Telescope：下層のエンジン](/handbook/engineering/architecture/design-documents/telescope/engine-underneath/)を参照してください。
+
+## Act 2 における位置づけ {#where-this-sits-in-act-2}
+
+Act 2 の優先項目にコード検索の名はありません。Telescope の優先度は、次の項目への貢献によって決まります。
+
+- **Strategic 1、Software Factory と Analytics。** この検索取得プレーンを最初に使い、最も多く利用するのは、GitLab 自身のコーディングエージェントです。エージェントが呼び出す MCP 検索ツールは Duo Agent Platform チームが担当します。そのツールが呼び出す API、必要とするブランチインデックス、依存するトークン予算はこのプロジェクトで構築します。エージェントが解決したタスク 1 件あたりの読み込みトークン数を 25% 減らすというフェーズ 1 の完了基準は、Software Factory の成果にあたります。
+- **Foundational 1、インフラプラットフォームの運用と売上原価。** GitLab.com の Elasticsearch コードインデックスの廃止、コード検索エンジンの Zoekt への一本化、Cells への移行中も組織を考慮した検索を維持することは、いずれも Global Search がすでに担当しているシステムの運用とコストに関する作業です。
+- **Revenue 1 への間接的な貢献。** 競合製品の評価を進めている Ultimate の顧客が、エンタープライズ規模のリポジトリでのコード検索に課題を指摘しています。フェーズ 1 の完全性レポートと網羅モードでこれらに対応します。この文書に売上は計上しません。
+
+人員数と実施順序は FY28 の R&D ポートフォリオ策定プロセスで決定します。そこに提出した計画では、条件を設けて 4 段階に分けて資金を投入します。第 3 段階と第 4 段階に進むのは、2027 年 1 月 31 日までに関連性のベースラインと適合率の判定基準が整った場合に限ります。この文書と Search & Retrieval ステージの DRI は Global Search Engineering Manager です。
+
+## カスタマーゼロとデザインパートナー {#customer-zero-and-design-partners}
+
+**カスタマーゼロは GitLab 自身の Duo エージェントです。** FY28 第 1 四半期から gitlab-org でドッグフーディングを行い、GitLab.com のエージェントセッションを最初にこのプレーンに通します。受け入れ基準の達成状況は Duo の評価環境で測定します。切り替え時に precision@5 が低下しないこと、エージェントのトラフィックを流す前にエージェント用経路で precision@5 のしきい値を超えること、フェーズ 1 の完了までに解決したタスク 1 件あたりの読み込みトークン数を 25% 削減することが基準です。gitlab-org で完全一致コード検索を利用する社内ユーザーが、完全性レポートとブランチ検索を試す 2 番目のカスタマーゼロのグループです。
+
+**利用料を支払う意思のあるデザインパートナー。** 15,000 を超えるリポジトリを持つ Ultimate の顧客 2 社が、現在、競合のコード検索製品を評価しています。両社とも、検索結果の件数に上限があること、ファイルが通知なくスキップされること、ブランチ検索がないことを理由に挙げています。両社は完全性レポートと網羅モードのデザインパートナー候補です。評価用のゴールデンセットには、締結した契約に基づいてデザインパートナーのデータから実際のクエリを取り込みます。2026 年 12 月時点ではデザインパートナー契約は未締結です。FY28 第 1 四半期に完全性レポートのドッグフーディングを終えるまでに 2 社と契約することを目標とし、締結後にここに社名を記載します。
+
+**フィードバックの報告先。** プレーンに関する Issue と MR は `gitlab-org/search-team` で `~"group::global search"` ラベルを付けて報告します。エージェントが見つけた問題やフィードバックは、Software Factory のバグ・フィードバック用チャンネルで報告します。
 
 ## 提案 {#proposal}
 

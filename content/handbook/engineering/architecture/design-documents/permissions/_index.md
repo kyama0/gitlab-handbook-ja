@@ -9,11 +9,11 @@ owning-stage: "~devops::manage"
 participating-stages: []
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/permissions/
-upstream_sha: 4c7d94ca4f485376c886b7c2b9575091c8b7d3cf
-translated_at: "2026-04-27T06:00:00Z"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T22:10:32+09:00"
 translator: claude
 stale: false
-lastmod: "2025-04-28T10:53:04-07:00"
+lastmod: "2026-12-04T14:00:38+02:00"
 ---
 
 
@@ -73,7 +73,7 @@ Auth グループは機能として権限を所有していますが、各チー
 
 1. すべての新しい権限が命名規則に従っていることを保証するリンターを導入する。
 1. 既存の権限を統合することで、権限の総数を 700 以上から 100 未満に削減する。
-1. 各権限の所有権タグを導入し、その権限を更新するすべての MR の所有グループによるレビューを必須にする。
+1. 各権限に所有権タグを導入する。権限を更新する MR では、その権限を所有するグループに意見を求め、[リスクに基づくレビュー](/handbook/engineering/workflow/code-review/#risk-based-review)に従ってリスクに見合ったレビューを行う。権限の変更に、特定の所有グループの承認は必須としない。
 1. コードから権限ドキュメントを生成するための Rake タスクを作成し、権限の Single Source of Truth を持てるようにする。
 
 ## 代替ソリューション

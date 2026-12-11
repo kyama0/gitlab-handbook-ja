@@ -8,12 +8,12 @@ dris: [ "@jtucker_gl", "@samdbeckham" ]
 owning-stage: "~group::personal productivity"
 participating-stages: []
 toc_hide: true
-upstream_path: /handbook/engineering/architecture/design-documents/notifications/
-upstream_sha: 7970b7fb241c268e1af118c106ab79642da33ed0
-translated_at: "2026-04-27T13:58:39Z"
+upstream_path: "/handbook/engineering/architecture/design-documents/notifications/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T13:07:49+00:00"
 translator: claude
 stale: false
-lastmod: "2025-06-17T09:32:42+02:00"
+lastmod: "2026-12-04T15:48:00+02:00"
 ---
 
 <!-- Design Documents often contain forward-looking statements -->
@@ -107,9 +107,20 @@ For long pages, consider creating a table of contents.
    - 重大なエンジニアリング作業
    - シームレスな移行を確保するための慎重なテストが必要
 
+### モノリスとモジュール化したサービスの選択 {#monolith-or-modular-service}
+
+この設計では、通知センターを Rails モノリスに配置します。新しい _notifications_ テーブル（[データベーステーブル](#database-table)を参照）、`notification_settings` の新しい `channel` カラム、アプリケーション内の [Event Store](https://docs.gitlab.com/development/eventstore/) のサブスクライバーで構成します。GitLab では新機能をモジュール化したサービスとして構築します。モノリスでの作業は、バグ修正、既存機能の改善、信頼性とスケーラビリティの向上、コストの最適化、モダナイゼーション、お客様にとって不可欠な作業に限られます。
+
+通知センターは次のいずれかに当てはまるため、この設計でどちらに該当するかを明示する必要があります。
+
+- **既存機能の改善**：モノリス内にある ToDo を置き換え、同じくモノリス内にあるメール通知設定を拡張します。この場合、以下の設計どおり通知センターをモノリスに残します。
+- **新機能**：通知ストア、新しい配信チャネル（ウェブ、モバイルプッシュなど）、サードパーティーのインテグレーション向けに API を中心に設計したインターフェースは新機能に当たります。この場合、通知センターをモジュール化したサービスとして構築し、モノリスはイベントを発行して、必要な連携箇所だけを保持します。
+
+**決定**：DRI による確認待ちです。
+
 ## 設計と実装の詳細
 
-### データベーステーブル
+### データベーステーブル {#database-table}
 
 新しい _notifications_ データベーステーブルに通知を永続化する必要があります。このテーブルには通知に関するデータが保存されます - 通知の種類、関連するリソース、その状態、ユーザーによって保存されているかどうかの情報などです。
 
@@ -149,7 +160,7 @@ erDiagram
 
 ### イベント
 
-イベントシステムはこの提案のバックボーンです。GitLab イベントストアの実装は [こちら](https://docs.gitlab.com/development/event_store/) に説明されています。すべての通知レコードとすべての通知メールは、特定のイベントのサブスクライバーで処理される必要があります。
+イベントシステムはこの提案の基盤です。実装は [GitLab Event Store のドキュメント](https://docs.gitlab.com/development/eventstore/)に記載されています。すべての通知レコードと通知メールは、それぞれのイベントのサブスクライバーで処理します。
 
 ```mermaid
 flowchart TD

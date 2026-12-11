@@ -1,12 +1,16 @@
 ---
 title: "Database Operations チーム"
 upstream_path: /handbook/engineering/data-engineering/database-excellence/database-operations/
-upstream_sha: 1e195b58b9f249ff10bd0e705106c320fee86141
-translated_at: "2026-05-14T00:00:00Z"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T22:15:33+09:00"
 translator: claude
 stale: false
-lastmod: "2026-05-07T17:41:36+00:00"
+lastmod: "2026-12-10T17:19:43-05:00"
 ---
+
+{{% alert title="廃止済み" color="warning" %}}
+このページは廃止され、当時の記録として残しています。FY27 第 1 四半期に、Database Operations チームは[Database Excellence ステージ](/handbook/engineering/data-engineering/database-excellence/)の現在の 3 チーム（[Database Architecture](/handbook/engineering/data-engineering/database-excellence/database-architecture/)、[Self-Managed Database](/handbook/engineering/data-engineering/database-excellence/self-managed-database/)、[Database Automation](/handbook/engineering/data-engineering/database-excellence/database-automation/)）に再編されました。ここに記載されているのは以前の手順です。現在の業務の進め方については、各チームのページを参照してください。
+{{% /alert %}}
 
 ## ミッション
 

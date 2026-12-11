@@ -4,10 +4,10 @@ description: "私たちは、GitLab Duo の AI 機能を開発者のターミナ
 aliases:
   - /handbook/engineering/ai/editor-extensions-multi-platform/duo-cli/
   - /handbook/engineering/ai/ai-clients/duo-cli/
-upstream_path: /handbook/engineering/ai/ai-clients/developer-clients/duo-cli/
-upstream_sha: a2c133ac0b90478eaeb060e8ad64034a95cee1b8
-lastmod: "2026-11-05T15:40:43+01:00"
-translated_at: "2026-11-06T21:01:41.807053+00:00"
+upstream_path: "/handbook/engineering/ai/ai-clients/developer-clients/duo-cli/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-04T13:18:24-08:00"
+translated_at: "2026-12-11T12:59:58+00:00"
 translator: codex
 stale: false
 ---
@@ -74,9 +74,11 @@ Duo CLI チームは、AI を活用したコマンドラインインターフェ
 
 ベータ版の自動モードをテストするには、[Duo CLI 自動モード（ベータ版）](auto-mode/)を参照してください。
 
-### フィードバックを提供して Duo CLI の形成にご協力ください {#help-us-shape-duo-cli-by-providing-feedback}
+### 最初の顧客としての GitLab {#gitlab-as-customer-zero}
 
-私たちは、GitLab チームメンバーにとって CLI を効果的なものにするため、フィードバックを収集しています。次のような主要な開発ワークフローをテストしてください。
+GitLab は Duo CLI の最初の顧客です。R&D チームは社内の Software Factory の一部として Duo CLI を日常業務に使います。GitLab のチームメンバーが遭遇したバグや使いづらい点は、お客様が同じ問題に直面する前に優先して修正します。
+
+GitLab で Duo CLI を利用する方は、普段は手作業で行う業務に使い、足りない点を教えてください。MR も歓迎します。特に試していただきたいワークフローは次のとおりです。
 
 - **コードタスク**： 生成、説明、リファクタリング、デバッグ、テスト作成
 - **GitLab ワークフロー**： MR レビュー、Issue 分析、CI/CD デバッグ、セキュリティレビュー

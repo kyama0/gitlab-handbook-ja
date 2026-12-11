@@ -5,10 +5,10 @@ status: accepted
 creation-date: "2026-10-28"
 authors: [ "@terrichu" ]
 toc_hide: true
-upstream_path: /handbook/engineering/architecture/design-documents/mcp_server_ssot_for_dap_tools/decisions/003_origin_rule/
-upstream_sha: 6a074296e089e7f9f68bce1aa5bd5f410a75d3cb
-lastmod: "2026-11-18T13:21:18-08:00"
-translated_at: "2026-11-19T21:12:30Z"
+upstream_path: "/handbook/engineering/architecture/design-documents/mcp_server_ssot_for_dap_tools/decisions/003_origin_rule/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-01T17:14:11-08:00"
+translated_at: "2026-12-11T13:07:49+00:00"
 translator: codex
 stale: false
 ---
@@ -16,8 +16,7 @@ stale: false
 ## 背景 {#context}
 
 DWS は複数の取得元から MCP ツールを受け取ります。置き換えによって GitLab が実装するネイティブツールが外れるため、その
-代替ツールは私たちの MCP サーバーのものでなければなりません。現在 DWS が判断できるのは、Rails が
-私たちの MCP サーバーと Orbit に設定する `trusted` が付いているかどうかと、クライアントから注入されたツールかどうかだけです。
+代替ツールは私たちの MCP サーバーのものでなければなりません。現在 DWS が判断できるのは、ツールに `trusted` が設定されているかどうかと、クライアントから注入されたかどうかだけです。Rails は私たちの MCP サーバー、Orbit、GitLab for Slack アプリの MCP サーバーに `trusted` を設定します。
 
 ## 決定 {#decision}
 
@@ -46,7 +45,7 @@ Workhorse は、この計画で実装する
 | 代替案 | 採用しない理由 |
 |---|---|
 | 名前だけで置き換える | 名前だけでは、ツールがどのサーバーから届いたかを証明できません。 |
-| `trusted` と `gitlab_` という名前を使う | `trusted` は Orbit も対象とするため、Orbit を除外するには名前に頼るルールになります。 |
+| `trusted` と `gitlab_` という名前を使う | `trusted` は Orbit と Slack も対象とするため、両者を除外するには名前に頼るルールになります。 |
 
 ## 参考情報 {#references}
 

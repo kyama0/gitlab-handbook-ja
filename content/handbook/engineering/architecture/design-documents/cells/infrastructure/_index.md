@@ -9,11 +9,11 @@ dris: [ "@tkuah", "@vglafirov" ]
 status: proposed
 toc_hide: true
 upstream_path: "/handbook/engineering/architecture/design-documents/cells/infrastructure/"
-upstream_sha: "e645aac6dc6fbb0b759b92ed32f016aaed5ef4b8"
-translated_at: "2026-11-20T21:09:11Z"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T13:03:53+00:00"
 translator: claude
 stale: false
-lastmod: "2026-11-20T19:29:12+13:00"
+lastmod: "2026-12-07T23:02:17+05:30"
 ---
 
 
@@ -522,7 +522,7 @@ Cell の運用には複数のチームが参加しています。
 >
 > \*\* これらのアイテムは Cell 2.0 イテレーション後の検討事項です。
 
-これらの機能のユーザーは、Release Managers、Engineer On Call、および Team:Ops です。
+これらの機能を使用するのは、Release Managers、Engineer On Call、Team:Ops です。現在は Tier 1 の SRE が Engineer On Call を務め、担当の機能チームのオンコールにエスカレーションします。Act 2 では、担当チームに直接通知するようになります。ここでの Team:Ops の役割は Cells のインフラと自動化（ブートストラップ、プロビジョニング、ツールの整備）です。Cells 上で稼働する個々のサービスのオンコールは担当しません。
 以下のリストは、これらのグループが Cell クラスターで実行できるタスクを定義しています:
 
 1. Release Managers

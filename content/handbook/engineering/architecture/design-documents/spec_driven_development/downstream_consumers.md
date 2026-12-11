@@ -8,9 +8,9 @@ authors: [ "@fredericcaplette" ]
 owning-stage: "~devops::plan"
 toc_hide: true
 upstream_path: "/handbook/engineering/architecture/design-documents/spec_driven_development/downstream_consumers/"
-upstream_sha: "8fce82673398dbfad74c667e7b35eb75d101d55d"
-lastmod: "2026-11-11T19:46:14+01:00"
-translated_at: "2026-11-14T08:49:10+00:00"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-09T11:27:33+01:00"
+translated_at: "2026-12-11T22:10:32+09:00"
 translator: "claude"
 stale: false
 ---
@@ -33,11 +33,17 @@ Duo Developer は、Workplan を主要な仕様として扱います。ワーク
 
 前提条件として、Duo Agent Platform のリモートフローを有効にする必要があります。Developer フローが設定されていない場合、**Implement** ボタンは無効になり、ツールチップが表示されます（[Issue 629904](https://gitlab.com/gitlab-org/gitlab/-/work_items/629904)）。
 
-クローズされたワークアイテムでは、ウィジェットと Workplan パネルの両方で **Implement** ボタンを非表示にします（[マージリクエスト 261747](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/261747)）。Developer フローの開始には CI フローの権限も必要です。ワークアイテムのアクション権限との整合は、[Issue 634208](https://gitlab.com/gitlab-org/gitlab/-/work_items/634208)で追跡しています。
+クローズされたワークアイテムでは、ウィジェットと Workplan パネルの両方で **Implement** ボタンを非表示にします（[マージリクエスト 261747](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/261747)）。Developer フローの開始には CI フローの権限も必要です。GitLab Duo の共通フローアクションが `createDuoWorkflowForCiAllowed` を確認するため、CI フローを開始できないユーザーには **Implement** を表示しません（[Issue 644266](https://gitlab.com/gitlab-org/gitlab/-/work_items/644266)）。
 
 並行した実装を防ぐため、ワークアイテムに Developer フローのセッションが作成されると、直ちにウィジェットと Workplan パネルで **Implement** を非表示にし、そのセッションがキャンセルされると再び表示します。セッションの読み込み中や読み込みに失敗した場合も、非表示のままにします（[マージリクエスト 267709](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/267709)）。
 
-Implementation ウィジェットに実装フェーズとマージリクエストのステータスを表示する作業は、[Issue 628976](https://gitlab.com/gitlab-org/gitlab/-/work_items/628976)で引き続き未解決です。
+Implementation ウィジェットには実装の状態が表示されます（[Issue 628976](https://gitlab.com/gitlab-org/gitlab/-/work_items/628976)）。`workplan_implementation_states` フィーチャーフラグを削除したため、ウィジェットがある場所では常に状態を確認できます（[マージリクエスト 276582](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/276582)）。Workplan セグメントには **Implementation in progress**、**Implementation failed**、**Implementation canceled**、**Implementation complete** のいずれかが表示されます（[マージリクエスト 271514](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/271514)）。Build セグメントには Build の状態とマージリクエストへのリンクが表示され、Duo の作業中はセッションボタンも表示されます（[マージリクエスト 271516](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/271516)）。実装に失敗した場合、セッションを開始したユーザーには **Try again** が表示されます。**Try again** が利用できない場合は、前述のキャンセル時と同様に **Implement** が再表示されます（[マージリクエスト 274113](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/274113)）。
+
+**Update implementation** を選択すると、変更後の Workplan に合わせて既存のマージリクエストを更新するよう Duo Developer に依頼できます。この操作は Build セグメントの隣のメニューにあります。開いているマージリクエストが **Ready for review** または **In review** で、実行中のセッションがなく、直近の Developer フローのセッション開始後に Workplan が変更された場合にメニューが表示されます。Duo は、開いているマージリクエストのソースブランチにプッシュします。すでにマージされた作業に変更がある場合は、新しいマージリクエストを作成します（[マージリクエスト 274656](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/274656)、[マージリクエスト 274330](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/274330)）。
+
+Build の状態はバックエンドで算出します。AI セッションウィジェットは、ユーザーが読み取れるセッションとマージリクエストだけを基に、実験的なフィールド `buildState`、`buildSession`、`buildMergeRequests` を公開します。一時停止したセッションは終了済み、ロックされたマージリクエストはオープンとして扱います（[マージリクエスト 271740](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/271740)）。ウィジェットはこれらのフィールドを、セッションごとではなくワークアイテムごとに 1 回のリクエストで読み取ります（[マージリクエスト 277056](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/277056)）。マージリクエストのみに変更があったときに Build の状態を更新する作業は、[Issue 640372](https://gitlab.com/gitlab-org/gitlab/-/work_items/640372)で追跡しています。
+
+Workplan があるワークアイテム上のメンションで Developer フローのセッションを開始すると、担当者の割り当てをトリガーとした場合と同様に、セッションの目標に Workplan が含まれます。Duo が Workplan に従うのは、依頼がワークアイテムの実装である場合だけです。それ以外の場合は背景情報として使います。大きな Workplan の場合も、割り当てをトリガーとした場合と同じ埋め込みサイズの上限を使い、上限を超えた場合は別途取得します（[マージリクエスト 275852](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/275852)）。Workplan を埋め込む際に、目標のうち会話に割り当てる領域をどこまで使ってよいかは、[Issue 644540](https://gitlab.com/gitlab-org/gitlab/-/work_items/644540)で検討中です。
 
 ## Duo Review による検証（先送り） {#duo-review-validation-deferred}
 

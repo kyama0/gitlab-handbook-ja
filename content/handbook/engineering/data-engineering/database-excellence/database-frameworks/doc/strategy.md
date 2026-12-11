@@ -1,32 +1,32 @@
 ---
 title: データベース戦略
 upstream_path: /handbook/engineering/data-engineering/database-excellence/database-frameworks/doc/strategy/
-upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
-translated_at: "2026-12-05T08:21:20+00:00"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T22:15:33+09:00"
 translator: claude
 stale: false
-lastmod: "2026-12-03T21:56:53+01:00"
+lastmod: "2026-12-10T09:22:54+01:00"
 ---
 
 ## データベース戦略: 提案されるデータベース変更のガイダンス
 
-GitLab は[単一のアプリケーション](/handbook/product/categories/gitlab-the-product/single-application/)として提供され、[単一のデータストア](/handbook/product/categories/gitlab-the-product/single-application/#single-data-store)を使用します。このハンドブックのエントリは、データストアのアーキテクチャへの変更や追加を検討している状況に直面した際のガイダンスとして提供されています。ツール、マイグレーション、デバッグ、ベストプラクティスに関する情報については、[データベースガイド](https://docs.gitlab.com/ee/development/#database-guides)を参照してください。このガイドは [GitLab Docs](https://docs.gitlab.com/) に掲載されています。
+GitLab は[単一のアプリケーション](/handbook/product/categories/gitlab-the-product/single-application/)として提供されています。GitLab の Rails モノリスは[単一のデータストア](/handbook/product/categories/gitlab-the-product/single-application/#single-data-store)にデータを保存します。[すべての新機能はモジュール型サービスとして構築し](/handbook/engineering/development/principles/#build-new-features-as-modular-services)、各サービスが自身のデータを所有します。詳しくは[データベースアーキテクチャのガイドライン](/handbook/engineering/architecture/guidelines/database/)を参照してください。このハンドブックのページは、モノリスのデータストアのアーキテクチャに対する変更や追加を検討する際の指針です。ツール、マイグレーション、デバッグ、ベストプラクティスに関する情報については、[データベースガイド](https://docs.gitlab.com/ee/development/#database-guides)を参照してください。このガイドは [GitLab Docs](https://docs.gitlab.com/) に掲載されています。
 
 ### 要件
 
-データベースの追加、更新、または削除を提案する際は、デプロイ前に（できれば開発の早い段階で）[データベースレビュー](https://docs.gitlab.com/ee/development/database_review.html#database-review-guidelines)に参加していることが必要です。
+データベースの変更は[リスクに基づくレビュー](/handbook/engineering/workflow/code-review/#risk-based-review)に従います。スキーマの変更とマイグレーションはリスクが高いため、[データベースレビュー](https://docs.gitlab.com/ee/development/database_review.html#database-review-guidelines)に加え、独立した立場でレビューする 2 人目の人間のレビュアーが必要です。データベースレビューはデプロイ直前まで待たず、開発の早い段階で始めてください。
 
 ### PostgreSQL
 
-GitLab ウェブアプリは永続データベースに [PostgreSQL](https://docs.gitlab.com/ee/development/architecture.html#postgresql) を使用しています。[MySQL](https://gitlab.com/gitlab-org/gitlab-foss/-/issues/52442) のサポートを廃止しており、GitLab 13.0 のリリースで PosgreSQL 11 が必須となります。
+GitLab のウェブアプリはデータの永続化に [PostgreSQL](https://docs.gitlab.com/ee/development/architecture.html#postgresql) を使用しています。サポート対象のバージョンについては、[PostgreSQL の要件](https://docs.gitlab.com/ee/install/requirements.html#postgresql-requirements)を参照してください。
 
 #### 別のデータストアを検討する場合
 
-時間の経過とともに、異なる種類のデータストア（例: NoSQL）の使用に関する提案がありました。現時点では、永続データに別のデータストアを追加することは検討していません。[シングルデータストア](/handbook/product/categories/gitlab-the-product/single-application/#single-data-store)をお読みください。
+これまで、NoSQL など別の種類のデータストアを使う提案がありました。モノリスの永続データには引き続き PostgreSQL を使用します。[Database Architecture](/handbook/engineering/data-engineering/database-excellence/database-architecture/) チームは、モジュール型サービスも含め、PostgreSQL、Redis、OpenSearch、ClickHouse、オブジェクトストレージからデータストアを選ぶための[意思決定フレームワーク](https://docs.gitlab.com/development/database/datastore_guidance/)を提供しています。[データベースアーキテクチャのガイドライン](/handbook/engineering/architecture/guidelines/database/)も参照してください。
 
 #### シングルデータストア {#single-data-store}
 
-GitLab のデータはシングルデータストアに保存することを意図的に要求しています。この場合、単一のデータベースを意味します。「データベース」という用語はさまざまな意味で使われます。以下の用語の使い方を説明します。
+GitLab の Rails モノリスのデータはシングルデータストアに保存することを意図的に要求しています。この場合、単一のデータベースを意味します。「データベース」という用語はさまざまな意味で使われます。以下の用語の使い方を説明します。
 
 - [database（データベース）](https://www.postgresql.org/docs/11/manage-ag-overview.html) - データベースは SQL オブジェクト（「データベースオブジェクト」）の名前付きコレクションです。一般的に、すべてのデータベースオブジェクト（テーブル、関数など）は 1 つのデータベースにのみ属します。
 - [database cluster（データベースクラスター）](https://www.postgresql.org/docs/8.1/creating-cluster.html) - データベースクラスターは、稼働中のデータベースサーバーの単一インスタンスによって管理されるデータベースのコレクションです。

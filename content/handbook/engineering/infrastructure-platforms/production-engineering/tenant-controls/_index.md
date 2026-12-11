@@ -2,9 +2,9 @@
 title: "Tenant Controls チーム"
 description: "Tenant Controls チームは GitLab.com のアプリケーションのレート制限を担当します。このページでは、ミッション、担当範囲、作業を追跡するボードとラベルを説明します。"
 upstream_path: "/handbook/engineering/infrastructure-platforms/production-engineering/tenant-controls/"
-upstream_sha: dae94b0752e749cce0ad81e818ba66cae5ba4a11
-lastmod: "2026-10-19T12:11:40+05:30"
-translated_at: "2026-10-19T10:23:32Z"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-11T12:22:04+05:30"
+translated_at: "2026-12-11T22:17:12+09:00"
 translator: codex
 stale: false
 ---
@@ -46,7 +46,7 @@ Production Engineering 内で、Tenant Controls チームは GitLab.com のア�
 
 - **Slack:** [#g_tenant-controls](https://gitlab.slack.com/archives/C0ATYKN2NTG)
 - **ユーザーまたはグループのレート制限設定:**
-  [リクエストテンプレート](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?issuable_template=request-rate-limiting)を使用してください。
+  [アプリケーションのレート制限に関するリクエストテンプレート](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?issuable_template=request-application-rate-limiting)を使用してください。
 - **バイパスのリクエスト:**
   [レート制限バイパスポリシー](/handbook/engineering/infrastructure-platforms/rate-limiting/bypass-policy/)に従ってください。
 

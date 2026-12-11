@@ -1,16 +1,16 @@
 ---
 title: データベースエンジニアリング
 upstream_path: /handbook/engineering/development/database/
-upstream_sha: 3480299851f7e2243d4f08b75dac452f89929636
-translated_at: "2026-04-28T04:38:02Z"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T22:15:33+09:00"
 translator: claude
 stale: false
-lastmod: "2026-03-04T12:15:15-08:00"
+lastmod: "2026-12-10T21:13:12+01:00"
 ---
 
 このページはデータベースアプリケーションエンジニアリングに関するページであり、このトピックに関するリソースへの入り口となっています。
 
-Enablement の [Database Team](/handbook/engineering/data-engineering/database-excellence/database-frameworks/) も参照してください。
+[Database Excellence ステージ](/handbook/engineering/data-engineering/database-excellence/)も参照してください。
 
 ## GitLab の開発
 
@@ -21,15 +21,17 @@ Enablement の [Database Team](/handbook/engineering/data-engineering/database-e
 データベースに特化した主要なジョブロールが 2 つあります:
 
 1. [バックエンドエンジニア（データベース）](/job-description-library/engineering/backend-engineer/) - Development 所属
-2. [Database Reliability Engineer](/job-description-library/engineering/infrastructure/database-reliability-engineer/) - Infrastructure 所属
+2. [Database Reliability Engineer](/job-description-library/engineering/infrastructure/database-reliability-engineer/) - Database Excellence 所属
 
 バックエンドエンジニア（データベース）は、GitLab コードベースにおけるアプリケーション側の改善および基盤となるデータベース作業に集中するソフトウェアエンジニアリングロールです。
 
-Database Reliability Engineer は、Reliability Engineering チーム内から GitLab.com のデータベースインフラを対象として運用するオペレーショナルロールです。
+Database Reliability Engineer は、GitLab.com のデータベースインフラの運用を担うロールです。Database Reliability Engineer は、[Database Excellence ステージ](/handbook/engineering/data-engineering/database-excellence/#how-we-work)の各チームに所属します。
 
 #### データベースメンテナー
 
 [GitLab コードベース](https://gitlab.com/gitlab-org/gitlab) において、データベースメンテナーはデータベース関連の変更をレビューし、[データベースレビューガイドライン](https://docs.gitlab.com/ee/development/database_review.html) を適用することで [コードレビュープロセス](https://docs.gitlab.com/ee/development/code_review.html) に貢献します。彼らは通常、データベースクエリとそのパフォーマンス、データベーススキーマ設計、データベースマイグレーションについての議論に参加します。
+
+データベースの変更は[リスクに基づくレビュー](/handbook/engineering/workflow/code-review/#risk-based-review)に従います。スキーマ、マイグレーション、負荷分散など、データベース環境の重要な構成要素に関わる変更は性質上リスクが高いため、独立した立場でレビューする 2 人目の人間のレビュアーが必要です。[コードオーナー](/handbook/engineering/workflow/code-review/#code-owner-approvals)になれる対象がすべてのエンジニアに広がるにつれ、データベースメンテナーによる承認は、リスクの低い変更で主に使われる方法ではなくなります。メンテナーのプロセスが更新されるまでは、すべての変更に記載どおりのプロセスを適用します。
 
 データベースメンテナーのロール:
 
@@ -37,7 +39,7 @@ Database Reliability Engineer は、Reliability Engineering チーム内から G
 * 他の [GitLab メンテナー](/handbook/engineering/workflow/code-review/#maintainer) と同じ定義に従います。
 * GitLab.com およびそのデータベースインフラに対する運用責任を伴いません。この責任は [Database Reliability Engineer](/job-description-library/engineering/infrastructure/database-reliability-engineer/) に属します。
 * インシデント管理 Issue への参加は期待されません。
-* [レビュー所要時間](https://docs.gitlab.com/ee/development/code_review.html#review-turnaround-time) として 2 営業日を遵守します。
+* [レビューのサイクルタイム](/handbook/engineering/workflow/code-review/#review-turnaround-time)を 24 時間以内にすることを目指します。これはメンテナー全員の共通目標で、個人のノルマではありません。達成するには、各メンテナーの所属チームがレビューに十分な時間を割り当てる必要があります。特に Database Excellence ステージ以外に所属するメンテナーにとって、この時間の確保が重要です。
 
 データベースレビューへの参加に興味がある場合は、まず [データベースメンテナープロセス](/handbook/engineering/workflow/code-review/#project-maintainer-process-for-gitlab-database) を確認してください。レビュワーのためのすべてのリソースが含まれています。
 

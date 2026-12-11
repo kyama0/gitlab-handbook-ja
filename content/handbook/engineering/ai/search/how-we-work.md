@@ -1,10 +1,10 @@
 ---
 title: Global Search - 私たちの働き方
 description: "Global Search グループのチームプロセス。日々の業務、レビュー、自動化、リリース、インシデントのエスカレーションを扱います。"
-upstream_path: /handbook/engineering/ai/search/how-we-work/
-upstream_sha: 8fce82673398dbfad74c667e7b35eb75d101d55d
-lastmod: "2026-11-13T17:44:40+05:30"
-translated_at: "2026-11-14T09:23:46+00:00"
+upstream_path: "/handbook/engineering/ai/search/how-we-work/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-02T07:53:52-06:00"
+translated_at: "2026-12-11T13:02:21+00:00"
 translator: codex
 stale: false
 ---
@@ -19,8 +19,7 @@ stale: false
 
 チームが日々従うガイドラインは次のとおりです。
 
-- GitLab、Slack、Google Docs などを通じて、互いに、またほかの GitLab チームと非同期でコミュニケーションします。
-- チームのすべてのバックエンドエンジニアに、グループ内のほかのメンバーによる変更のレビューを受けることを推奨します。知識の共有に役立ちます。
+- チーム内では同期で、ほかのチームとは非同期で働きます。Engineering Manager、エンジニア、協働する PM またはデザイナーは、EMEA を中心に時差 3 時間の範囲内で働きます。増員時にもこの範囲を維持し、FY28 の計画では EMEA に 2 人目の Engineering Manager を配置します。ほかの GitLab チームとは GitLab の Issue や MR、Slack、Google Docs を使って非同期でやり取りします。このページと仕様書は、人にもエージェントにも必要な背景情報を提供できるよう、最新の状態に保ちます。
 - タスクはエピックと Issue にまとめます。Product Manager と Engineering Manager は、各リリースの計画段階でバックログを確認し、Issue を次の 1 つまたは 2 つのマイルストーンに割り当てます。[マイルストーンボード](https://gitlab.com/groups/gitlab-org/-/boards/1339901?label_name[]=group%3A%3Aglobal%20search)の Issue は、優先度の高い順に並んでいます。
 - マイルストーン内でクローズする予定の Issue には、マイルストーン開始前に Deliverable ラベルを付けます。マイルストーン中に追加した Issue には付けません。これらの Issue をマイルストーンの中間、通常は毎月第 1 週にレビューし、リリースに間に合いそうにない Issue からラベルを外します。
 - マイルストーン中に着手する予定で、クローズを確約しない Issue には Stretch ラベルを付けます。
@@ -35,21 +34,18 @@ stale: false
 
 ## MR のレビュー {#mr-reviews}
 
-- MR の作成者は、初回レビューまたはメンテナーレビューを Global Search のチームメンバーが行うべきかを決め、コメントまたはレビュアーの割り当てで示します。
-- ドラフトの状態は、MR がマージできる状態にないことを意味しますが、作成者はレビュアーを割り当てても構いません。レビューが緊急でなければ、パイプラインが成功してから割り当ててください。
-- レビューコメントには [Conventional Comments](https://conventionalcomments.org/)を使います。
-- 作成者は、完全に対応したスレッドだけを解決済みにし、それ以外はレビュアーが解決済みにします。スレッドが多い MR では、レビュアーが未解決のスレッドを再確認すると、議論が止まっていたところから再開しやすくなります。
+レビューはリスクに応じて行います。どの MR も、マージ前にパイプラインが成功し、セキュリティスキャンで問題が見つからず、変更した行がテストでカバーされ、新しい動作の機能テストがそろっている必要があります。必要な人によるレビューは以下のリスク区分によって決まります。作成者が MR の説明にリスク区分を明記します。レビュアーは区分を引き上げることはできますが、引き下げることはできません。レビューサイクルの目標は 24 時間です。
 
-### レビュアーとメンテナーの種類 {#reviewer-and-maintainer-types}
-
-通常のバックエンドとフロントエンドのメンテナーロールに加えて、チームは、独自のメンテナーグループを持つ 2 つの共有コンポーネントを所有しています。どちらも `gitlab-org/gitlab` の [`.gitlab/CODEOWNERS`](https://gitlab.com/gitlab-org/gitlab/-/blob/master/.gitlab/CODEOWNERS)で強制されるため、以下のパスに触れる MR は、作成者にかかわらず、そのグループの承認が必要です。
-
-| メンテナーグループ | CODEOWNERS セクション | 対象 |
+| リスク区分 | 対象 | 必要なレビュー |
 | --- | --- | --- |
-| [`advanced-framework`](https://gitlab.com/groups/gitlab-org/search-team/maintainers/advanced-framework) | `[Advanced Search Framework]`（必須）と `[Advanced Search Framework - Entity Implementations]`（任意） | `ee/lib/search/elastic/` と `ee/lib/elastic/` 配下のコアフレームワークの抽象化、バルクインデクサー、クライアント、クエリビルダーと DSL、Elastic の concern、サービスとワーカー、および `doc/development/advanced_search.md`。新しいエンティティ実装（クエリビルダー、型、参照、レコードの事前読み込み）は任意のセクションに含まれます。 |
-| [`advanced-migrations`](https://gitlab.com/groups/gitlab-org/search-team/maintainers/advanced-migrations) | `[Advanced Search Migration]`（`ee/elastic/migrate/` と `ee/elastic/docs/` では必須、spec では任意） | 高度な検索のマイグレーション。不適切なマイグレーションは、データベースのマイグレーションと同じように可用性に影響するため、任意ではなく必須です。 |
+| 低 | ドキュメント、仕様書、テストのみの変更、動作が変わらないリファクタリング、ダッシュボードとアラートの調整 | 自動チェックのみ。Duo のレビュー指摘に対応し、チェックに合格したらマージします。 |
+| 中 | フィーチャーフラグで制御する検索動作の追加・変更、クエリビルダーの変更、インデクサーの変更、週次の precision@5 評価でカバーされるランキングの変更 | 人によるレビューが 1 名分必要です。変更を作成したエージェントに指示を出したエンジニアが担当しても構いません。 |
+| 高 | Advanced Search のマイグレーションとインデックススキーマの変更、Zoekt のインデックス形式の変更、認可や権限に基づく絞り込み、顧客データの取り扱い、公開 REST API や GraphQL API の仕様、請求イベントや利用状況イベントに関わるあらゆる変更 | 最初のレビュアーに加え、その分野に詳しい独立した 2 人目のレビュアーが必要です。マイグレーションの誤りはデータベースのマイグレーションと同じように可用性に影響するため、高リスクです。 |
 
-必須セクションと任意セクションの違いは重要です。コアフレームワークの抽象化への変更は、フレームワークのメンテナーの承認がなければ進められませんが、新しいエンティティ実装は、メンテナーにレビューを依頼するだけです。マイグレーショングループでレビューする前に、[高度な検索のマイグレーションレビューガイドライン](https://docs.gitlab.com/development/search/advanced_search_migration_review/)を参照してください。
+- ドラフトの MR はまだマージできる状態にありませんが、作成者はレビューを依頼できます。緊急でなければ、パイプラインが成功してから依頼してください。
+- レビューコメントには [Conventional Comments](https://conventionalcomments.org/)を使います。
+- 作成者は、完全に対応したスレッドだけを解決済みにし、それ以外はレビュアーが解決済みにします。
+- Global Search の MR はチームのどのエンジニアでもレビューできます。高リスクの変更では、内容に応じて [`advanced-framework`](https://gitlab.com/groups/gitlab-org/search-team/maintainers/advanced-framework) または [`advanced-migrations`](https://gitlab.com/groups/gitlab-org/search-team/maintainers/advanced-migrations) グループからレビュアーを選びます。`gitlab-org/gitlab` でのマージには、同プロジェクトの承認ルールも適用されます。このレビュー方式に合わせて、CODEOWNERS の `[Advanced Search Framework]` と `[Advanced Search Migration]` の各セクションでは承認を必須から任意に変更しているところです。その変更がマージされるまでは、該当するパスを変更する MR には、引き続き記載されたグループの承認が必要です。マイグレーションの 2 人目のレビュアーは、引き続き [Advanced Search マイグレーションレビューガイドライン](https://docs.gitlab.com/development/search/advanced_search_migration_review/)をチェックリストとして使用します。
 
 ## 自動化 {#automation}
 
@@ -77,7 +73,7 @@ MR の担当者には、`marked_obsolete_by_url` の確認、`.rubocop_todo/` �
 
 Elasticsearch または Zoekt の専門知識が必要な本番環境のインシデントでは、[Tier 2 オンコールプログラム](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/)を通じてエスカレーションします。SRE とオンコールエンジニアは、`global-search-team` Slack グループを通じてチームに連絡できます。[Global Search インシデント管理ドキュメント](https://gitlab.com/gitlab-org/search-team/training-materials/-/tree/main/2021-12-14-production-incident-management)は、インシデントの解決中に開発状況を把握するための参照資料であり、緊急時には[インシデント管理](/handbook/engineering/infrastructure-platforms/incident-management/)ハンドブックに従います。
 
-チームは小規模で、特定のドメイン知識が必要なため、人手が足りないとき、特に休暇の時期には、Elasticsearch の専門知識を持つほかのグループのチームメンバーに、オンコールのエスカレーション対応を支援してもらいます。ドメインの専門家は、チームメンバープロフィールの `domain_expertise` で識別し、SRE と Tier 2 のオンコールエンジニアが本番環境のインシデントを解決できない場合に連絡することがあります。ドメインの専門家が通常の勤務時間外に働くことは期待していません。
+チームは自分たちのサービスのオンコールを担当します。現在はエンジニア 3 名が 3 地域に分かれているため、Tier 2 は勤務時間中はチームが、それ以外の時間帯、特に休暇中はほかのグループの Elasticsearch の専門家が担当します。専門家はチームメンバープロフィールの `domain_expertise` で確認できます。専門家が通常の勤務時間外に対応することは想定していません。FY28 の人員計画では、FY28 第 1 四半期に SRE が加わり、第 3 四半期までに EMEA に 3 名、インドに 2 名、米国・カナダに 2 名のエンジニアがそろう予定です。これにより各地域の日中をチーム内の交代勤務でカバーできるようになり、他グループの応援体制を終了します。それまでは以下のオンボーディングとオフボーディングの手順を適用します。
 
 ### ほかのグループのドメイン専門家をオンボーディングする {#onboard-a-domain-expert-from-another-group}
 

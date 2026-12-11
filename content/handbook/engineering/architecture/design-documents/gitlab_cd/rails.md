@@ -1,17 +1,28 @@
 ---
 title: "GitLab CD: Rails"
-status: proposed
+status: postponed
 creation-date: "2026-06-04"
 authors: [ "@josephburnett" ]
 owning-stage: "~devops::deploy"
 toc_hide: true
-upstream_path: /handbook/engineering/architecture/design-documents/gitlab_cd/rails/
-upstream_sha: "401db1960414fc91f11d1a68caf048b4d9aec1be"
-lastmod: "2026-09-08T11:42:24+02:00"
-translated_at: "2026-09-08T21:05:07+00:00"
+upstream_path: "/handbook/engineering/architecture/design-documents/gitlab_cd/rails/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-04T23:47:05Z"
+translated_at: "2026-12-11T13:06:11+00:00"
 translator: codex
 stale: false
 ---
+
+{{< engineering/design-document-header >}}
+
+> **ステータスは延期です。** Act 2 で優先順位を見直した結果、Advanced CD の作業は一時停止となりました。ここで説明するドメインモデル、GraphQL API、UI の開発は現在行っていません。
+> この取り組みが停止している間は、Rails モノリス内の `cd_*` スキーマ、CD の GraphQL インターフェース、CD の UI を拡張しないでください。
+> 継続するのは Strategic 1 の Auto Flow プリミティブの作業のみです。
+>
+> **再開前に対象範囲を見直す必要があります。** このドキュメントでは、新しい大規模な `cd_*` ドメインモデル、GraphQL API、UI を Rails モノリス内に配置しています。
+> これは、新機能をモジュール化したサービスとして開発する原則から外れます。
+> 作業を再開する前にドキュメントの対象範囲を見直し、CD のドメインモデルをモジュール化したサービスへ移すか、
+> モノリスに配置する理由と、後から切り出せるように分離を保つ方法を説明してください。
 
 このドキュメントは、[GitLab CD](_index.md) の Rails レイヤーについて記述します。ドメインモデル、API、デプロイメントの永続化とライフサイクル、そしてそれを構成する UI です。Rails はデプロイメントの *データ* を所有します。何を、どこにデプロイしているか、そして何が起きたかの不変な記録です。Rails はデプロイメントを実行せず、デプロイメントがどのように実行されるかを知りません。
 

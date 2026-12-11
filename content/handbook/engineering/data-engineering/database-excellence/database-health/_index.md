@@ -2,12 +2,16 @@
 title: "Database Health チーム"
 description: "Database Health チームは FY27 初めから 2026 年 9 月まで活動し、その時点で担当範囲が Self-Managed Database Experience と Database Automation に分割されました。"
 upstream_path: /handbook/engineering/data-engineering/database-excellence/database-health/
-upstream_sha: "cc6de46eb0003927fce00d6bb2ac38cf31e1cffd"
-lastmod: "2026-11-19T08:22:09+13:00"
-translated_at: "2026-11-19T06:12:11+09:00"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-10T17:19:42-05:00"
+translated_at: "2026-12-11T22:15:33+09:00"
 translator: claude
 stale: false
 ---
+
+{{% alert title="廃止済み" color="warning" %}}
+このページは廃止され、当時の記録として残しています。2026 年 9 月に、Database Health チームの業務は、[Self-Managed Database Experience](/handbook/engineering/data-engineering/database-excellence/self-managed-database/) チームと [Database Automation](/handbook/engineering/data-engineering/database-excellence/database-automation/) チームに移管されました。両チームは[Database Excellence ステージ](/handbook/engineering/data-engineering/database-excellence/)に所属しています。現在の業務の進め方については、各チームのページを参照してください。
+{{% /alert %}}
 
 Database Health チームは、[Database Frameworks チーム](/handbook/engineering/data-engineering/database-excellence/database-frameworks/)の分割により、FY27-Q1 の再編成で誕生した 3 つのチームのうちの 1 つでした。2026 年 9 月に活動を終了し、その担当範囲は、それまでもチーム内に存在していた GitLab.com とセルフマネージドという区分に沿って分割されました。
 

@@ -8,12 +8,12 @@ approvers: []
 owning-stage: "~devops::non_devops"
 participating-stages: []
 toc_hide: true
-upstream_path: /handbook/engineering/architecture/design-documents/feature_flags_usage_in_dev_and_ops/
-upstream_sha: ec55f130cc95389b6faf798cebffd864abdbb4c5
-translated_at: "2026-04-27T00:00:00Z"
+upstream_path: "/handbook/engineering/architecture/design-documents/feature_flags_usage_in_dev_and_ops/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T13:06:11+00:00"
 translator: claude
 stale: false
-lastmod: "2026-01-23T15:08:44-08:00"
+lastmod: "2026-12-04T12:53:36-08:00"
 ---
 
 
@@ -21,6 +21,10 @@ lastmod: "2026-01-23T15:08:44-08:00"
 
 
 このブループリントは [開発フィーチャーフラグのアーキテクチャブループリント](../feature_flags_development/) を基盤としています。
+
+{{% alert type="note" %}}
+現在のロールアウトの方針は [Feature Gates フレームワーク](../feature_gates/)に示されています。機能チームは最初のコミットから本番運用までサービスを担当し、ロールアウトではチームが責任を持って段階的なロールアウトとロールバックを自動化することが期待されています。この提案の手動手順は、当時の経緯を示すために残しています。
+{{% /alert %}}
 
 ## サマリー
 
@@ -202,7 +206,7 @@ default_enabled: true
      - フィーチャーフラグの状態変化時に、それを担当するグループに Slack で通知する（chatops）
      - フィーチャーフラグの最大存在期間の7日前に、グループラベルが設定された「クリーンアップ MR」を自動的に作成し、フィーチャーフラグの作者（まだ GitLab にいる場合）に割り当てる。[開発者の繰り返しタスクの自動化](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/134487) を活用できます
      - セクションレベルでの自動レポートと定期的なレビューを通じてフィーチャーフラグの最大存在期間を実施する
-1. （ドキュメント / プロセス）フィーチャーフラグのロールアウト DRI が機能フラグを有効にした後、数時間はオンラインのままでいることを確認する（理想的には1日の始めにフラグを有効にする）。問題が発生した場合に対応できるようにします。
+1. （自動化）ロールアウトの各ステップを自動で監視し、悪影響を検出したらフィーチャーフラグをロールバックします。これにより、ロールアウトの安全性が DRI のオンライン状態に左右されません。自動化で解決できない問題は、担当チームのオンコールが対応します。
 1. （プロセス）標準化されたロールアウトステップのセットを提供します。考慮すべきトレードオフには以下が含まれます:
     - エラーが発生する可能性
     - フィーチャーフラグのロールアウトによって影響を受けるアクター（ユーザー / リクエスト / プロジェクト / グループ）の総数。例えば、1%のロールアウトで 100,000 人のユーザーがログインできなくなると大きな問題になります

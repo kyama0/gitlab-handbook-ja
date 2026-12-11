@@ -5,19 +5,29 @@ creation-date: "2023-03-06"
 authors: [ "@grzesiek", "@fabiopitino" ]
 coach: "@ayufan"
 approvers: [ "@jreporter", "@sgoldstein" ]
-owning-stage: "~devops::ops section"
+owning-stage: "~group::events platform"
 toc_hide: true
-upstream_path: /handbook/engineering/architecture/design-documents/gitlab_events_platform/
-upstream_sha: 9e852ac812142230dfe1e1db31be2862cd857cfd
-translated_at: "2026-04-27T10:36:33Z"
+upstream_path: "/handbook/engineering/architecture/design-documents/gitlab_events_platform/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T13:06:11+00:00"
 translator: claude
 stale: false
-lastmod: "2025-04-28T10:53:04-07:00"
+lastmod: "2026-12-03T15:15:31+05:30"
 ---
 
 
 {{< engineering/design-document-header >}}
 
+
+{{% alert title="旧設計" color="warning" %}}
+このドキュメントは旧設計です。Events Platform グループが現在の設計を執筆しています。
+{{% /alert %}}
+
+## 現在の方針 {#current-direction}
+
+イベント処理は現在、GitLab プラットフォームのプリミティブの 1 つです。Primitives セクションの Events Platform グループが、Rails の `Gitlab::EventStore` を含む GitLab のイベント処理を担当しています。
+
+新機能はモジュール化したサービスとして構築する方針で、Events Platform も Rails モノリスの外側に独立したサービスとして構築しています。以下の Rails 側の設計は、2023 年当時の提案を記録したものです。
 
 ## 概要
 
@@ -95,6 +105,8 @@ Gateways は例えば、Cloud Events を傍受するシンクエンドポイン�
 現在、イベントをキューイングするために PostgreSQL または Sidekiq を使用しています。どちらのメカニズムも互換的に使用されており、既存のソリューションと密結合しています。
 
 キューイングと処理の抽象化を構築する主な目的は、必要に応じて異なるキューイングバックエンドに切り替えられるようにすることです。例えば、一部のイベントを Google Pub/Sub にキューイングし、専用の Gateway を経由してアプリケーションに戻すことができます。
+
+Events Platform のメッセージングバックエンドは引き続き評価中で、NATS JetStream が最有力候補です。[メッセージングレイヤーの設計ドキュメント](/handbook/engineering/architecture/design-documents/gitlab_messaging_layer/)では、各種のデプロイモデルで共用するキューイングバックエンドとして NATS を提案しています。
 
 ### 可観測性
 

@@ -8,12 +8,12 @@ approvers: [ "@dorrino", "@nhxnguyen" ]
 owning-stage: "~devops::data stores"
 participating-stages: ["~section::ops", "~section::dev"]
 toc_hide: true
-upstream_path: /handbook/engineering/architecture/design-documents/clickhouse_usage/
-upstream_sha: 0ee1352c26e468fa8032143d735391a793de7086
-translated_at: "2026-04-26T10:00:00Z"
+upstream_path: "/handbook/engineering/architecture/design-documents/clickhouse_usage/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T13:03:53+00:00"
 translator: claude
 stale: false
-lastmod: "2025-04-28T10:53:04-07:00"
+lastmod: "2026-12-04T11:55:09-06:00"
 ---
 
 
@@ -45,7 +45,7 @@ ClickHouse はすでに GitLab での使用に選択されているため、現�
 
 ### 非目標
 
-ClickHouse を GitLab Dedicated に統合するための戦略はまだ始まっていません。ClickHouse バックエンド機能に対する明確な需要が生じるまで待つようにリーダーシップからのガイダンスがあります。
+この設計書では、個々の機能や各機能の ClickHouse スキーマは扱いません。それらは機能ごとの設計ドキュメントに記載します。
 
 ### 製品ロードマップ
 
@@ -53,9 +53,26 @@ ClickHouse を GitLab Dedicated に統合するための戦略はまだ始まっ
 
 FY24 Q2 に、開発中の複数の機能をサポートするために GitLab.com と ClickHouse の統合作業を開始しました（[Issue](https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/34299) を参照）。セルフマネージドインスタンスのコストと管理要件が不明確なため、現時点ではセルフマネージドとの統合には進みませんでした。この近期実装はセルフマネージドユーザーへの指針のためのベストプラクティスと戦略の開発に使用されます。また、早期に ClickHouse をオンボードしたいセルフマネージドインスタンスに対する推奨事項を継続的に形成します。FY24 Q3 時点で ClickHouse は GitLab.com で使用可能になっています。
 
-#### FY25 H1（現在）
+#### FY25 H1（過去） {#fy25-h1-past}
 
-GitLab.com 向けに ClickHouse を自分たちで管理するベストプラクティスを確立した後、ClickHouse を自分たちで実行したいセルフマネージドインスタンス向けのサポートされた推奨事項を提供し始めます。このフェーズでは、[Elasticsearch に対するアプローチ](https://docs.gitlab.com/ee/integration/advanced_search/elasticsearch.html#install-elasticsearch-or-aws-opensearch-cluster)と同様に、ユーザーが「自分の ClickHouse を持ち込む」ことを許可します。最適な使用のために ClickHouse を必要とする機能（Value Streams Dashboard、[プロダクトアナリティクス](https://gitlab.com/groups/gitlab-org/-/epics/8921)）に対して、これが最初の市場投入アクションになります。なお、Observability チームはこのアプローチを踏まえず、GitLab Cloud Connector を介してセルフマネージドユーザーをサポートする決定を行っています。
+GitLab.com で ClickHouse を自分たちで管理するためのベストプラクティスを確立した後、[Elasticsearch に対するアプローチ](https://docs.gitlab.com/ee/integration/advanced_search/elasticsearch.html#install-elasticsearch-or-aws-opensearch-cluster)と同様に、Self-Managed インスタンスで ClickHouse を自ら運用したい利用者に向けて、GitLab がサポートする推奨構成の案内を始めました。
+
+#### 現状 {#current-state}
+
+- ClickHouse は Self-Managed インスタンスで一般提供されています。GitLab Dedicated ではベータ版として提供されており、対応リージョンの対象テナントでは [ClickHouse Cloud をプロビジョニングできます](https://docs.gitlab.com/subscriptions/gitlab_dedicated/#clickhouse-cloud)。[GitLab Orbit](https://docs.gitlab.com/orbit/) などの機能には ClickHouse が必要です。
+- [Siphon](../siphon/) は NATS を介して PostgreSQL から ClickHouse にデータを複製します。GitLab.com では一般提供されており、GitLab Dedicated のテナントへの展開が進んでいます。
+- [Data Insights Platform](../data_insights_platform/) は、イベントを ClickHouse に取り込むための抽象化を提供します。アプリケーションからの読み取りには [Query API](../data_insights_platform_querying_api/) を推奨します。
+- GitLab Brain の [Data Infrastructure](/handbook/engineering/gitlab-brain/data-infrastructure/) ステージが、SLO、キャパシティ、コスト、アップグレードを含む ClickHouse の運用を担当します。
+
+#### Act 2 の優先事項 {#act-2-priorities}
+
+Act 2 の R&D 優先事項に基づき、ClickHouse 関連の作業には、それぞれが支える区分に応じて優先順位を付けます。
+
+- **Foundational 1：** Cells 上での ClickHouse の運用。
+- **Revenue 1：** 収益化に必要な利用状況レポートと、ClickHouse から GitLab データを読み取る GitLab Orbit。
+- **Strategic 1：** DORA や VSA 形式のレポート、受け入れられた変更 1 件あたりのコストを含む Analytics と、Eventing プリミティブ。
+
+ClickHouse の当初の用途の 1 つだった従来の GitLab Observability 機能（GitLab Observability Backend でのトレーシング、ログ、メトリクス）は対象範囲から外れ、[手放した Analytics カテゴリーの廃止計画](https://gitlab.com/groups/gitlab-org/-/epics/17195)に沿って削除が進んでいます。
 
 #### 長期
 

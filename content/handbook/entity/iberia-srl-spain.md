@@ -2,9 +2,9 @@
 title: "GitLab Iberia s.r.l.（スペイン）の情報と福利厚生"
 description: "GitLab Iberia s.r.l. スペインのチームメンバー向けエンティティ情報"
 upstream_path: "/handbook/entity/iberia-srl-spain/"
-upstream_sha: "fa96dbec1adcd6457e8819e6bd3d28fddfdddf4f"
-lastmod: "2026-09-18T11:33:31-07:00"
-translated_at: "2026-09-18T21:06:29+00:00"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-10T14:34:02-08:00"
+translated_at: "2026-12-11T22:17:12+09:00"
 translator: claude
 stale: false
 ---
@@ -142,13 +142,13 @@ GitLab は AXA VIP（ネットワーク \+ 払い戻し）を通じて包括的�
 
 <details markdown="1">
 
-<summary>加入／アクセス方法</summary>
+<summary>加入・利用方法と対象となるライフイベント</summary>
 
 1. 採用時に自動加入 - 操作不要  
 2. AXA からのウェルカムパッケージは入社日から 3 週間以内に到着  
 3. オンボーディング書類のサーベイリンクから家族を追加  
 4. 家族が同じ条件を受けるための 25 日間の加入期間  
-5. ライフイベント時に扶養家族を追加するには、[Life Event Form](https://docs.google.com/forms/d/e/1FAIpQLSd8YRqlEqfvlZgqUFm2fZ8A6JC5hKrm2JlZKInkUl_nQD3nww/viewform?usp=sf_link) に記入  
+5. 結婚や出産など、対象となるライフイベントに伴って扶養家族を追加するには、[Life Event Form](https://docs.google.com/forms/d/e/1FAIpQLSd8YRqlEqfvlZgqUFm2fZ8A6JC5hKrm2JlZKInkUl_nQD3nww/viewform?usp=sf_link)に記入してください。
 6. 新入社員がオプトアウトするには、[Spain Medical Opt Form](https://docs.google.com/document/d/1Fz8kTyyu0SScMatTFI9r6vtIyWpuzdYW/edit?usp=sharing&ouid=115600862362829120699&rtpof=true&sd=true)を確認・記入し、[total-rewards@gitlab.com](mailto:total-rewards@gitlab.com)に送信してください。医療保険プランに加入している既存のチームメンバーは、対象となるライフイベント（婚姻状況の変更など）がある場合を除き、更新時（毎年 5 月 1 日）にのみオプトアウトできます。
 
 </details>

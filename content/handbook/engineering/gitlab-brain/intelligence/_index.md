@@ -2,9 +2,9 @@
 title: "GitLab Intelligence"
 description: "GitLab Brain で推論を担います。ソフトウェアがどう作られたかを示す事実は、すべて GitLab に記録されています。私たちはその事実から、根拠を示して説明できる答えを導きます。"
 upstream_path: /handbook/engineering/gitlab-brain/intelligence/
-upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
-lastmod: "2026-12-04T18:49:25+01:00"
-translated_at: "2026-12-05T08:11:49+00:00"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-11T13:31:00+01:00"
+translated_at: "2026-12-11T22:17:12+09:00"
 translator: codex
 stale: false
 ---
@@ -88,6 +88,33 @@ GitLab Intelligence を周辺のツールと接続します。サードパーテ
 |---|---|
 | Tech Lead | {{< member-by-gitlab "pranjaljn" >}} |
 | エンジニア | {{< member-by-gitlab "tjain10" >}} |
+
+## アーキテクチャの概要 {#architecture-overview}
+
+以下の図は、分析データがデータソースから利用先に届くまでの流れを示しています。
+
+### 現在の構成 {#current-state}
+
+![現在の構成。利用状況イベント、Siphon が複製した PostgreSQL のデータ、モノリスのワーカーが生成したデータは、モノリスが管理する ClickHouse の生データテーブルに入ります。生データテーブルから加工済みテーブルにデータが渡り、モノリスの GraphQL API が SQL で問い合わせます。ダッシュボードと Data Analyst Agent は GLQL を使うか、GraphQL を直接利用します。Orbit は ClickHouse から読み取ります。](/images/handbook/engineering/gitlab-brain/intelligence/current-state.svg)
+
+現在はモノリスが経路全体を管理しています。モノリスが ClickHouse にデータを書き込み、生データテーブルから加工済みテーブルへの変換を行い、自身の GraphQL API を通じてデータを提供します。[Data Insights Platform](/handbook/engineering/gitlab-brain/data-infrastructure/)（DIP）のうち、モノリスが利用しているのは、PostgreSQL のデータを ClickHouse に複製する [Siphon](/handbook/engineering/architecture/design-documents/siphon/) だけです。
+
+### 目標とする構成 {#desired-target-state}
+
+![目標とする構成。EventsDot のデータ、Siphon が複製した PostgreSQL のデータ、External Ingestion サービスからの外部データは、DIP が管理する ClickHouse の生データテーブルに入ります。生データテーブルから加工済みテーブルにデータが渡り、DIP の Query API が問い合わせます。ダッシュボードと Data Analyst Agent は GLQL クエリを Query API に直接送信します。Orbit は ClickHouse から読み取ります。将来の設計には、Query API の結果を補完する DIP のデータ拡充サービス、認可とアクセス管理のための独立したサービス、External Ingestion サービスによる PostgreSQL への書き込み、Orbit による Query API からの読み取りが含まれます。](/images/handbook/engineering/gitlab-brain/intelligence/target-state.svg)
+
+データの取り込み、保存、変換、および Query API は DIP が管理します。ダッシュボードと Data Analyst Agent は [GLQL](https://gitlab.com/gitlab-org/glql) クエリを Query API に直接送信します。将来の設計では、DIP にデータ拡充の機能を追加し、認可とアクセス制御を担う独立したサービスを設けます。
+
+### 目標とする構成での主な変更点 {#key-differences-in-desired-target-state}
+
+- ClickHouse の管理をモノリスから DIP に移します。
+- ClickHouse 内のデータ変換の責任をモノリスから DIP に移します。
+- 従来の利用状況データのパイプラインを廃止し、EventsDot パイプラインに切り替えます。
+- 外部データの取り込みは External Ingestion サービスが担当します。
+- 分析データへの問い合わせ窓口を Query API に一本化します。
+- ダッシュボードで分析クエリを記述する方法を GLQL に統一します。
+- 将来の設計では、独立したサービスが認可とアクセス制御を担当します。
+- 将来の設計では、DIP がデータ拡充を担当します。
 
 ## ポータルとロードマップ {#portal--roadmap}
 

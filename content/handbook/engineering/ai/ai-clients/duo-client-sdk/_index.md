@@ -1,10 +1,10 @@
 ---
 title: Duo Client SDK グループ
 description: "Duo Client SDK グループは、すべての GitLab エディター拡張機能とクライアントサーフェスにわたる AI 機能を支える共有 Language Server を担当します。"
-upstream_path: /handbook/engineering/ai/ai-clients/duo-client-sdk/
-upstream_sha: a2c133ac0b90478eaeb060e8ad64034a95cee1b8
-lastmod: "2026-11-05T15:40:43+01:00"
-translated_at: "2026-11-06T21:02:53.377822+00:00"
+upstream_path: "/handbook/engineering/ai/ai-clients/duo-client-sdk/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-04T13:18:24-08:00"
+translated_at: "2026-12-11T13:02:21+00:00"
 translator: codex
 stale: false
 ---
@@ -67,10 +67,6 @@ Language Server はすべてのエディター拡張機能で共同利用され�
 ### Issue のラベル {#issues-labels}
 
 [AI Clients のラベル付けガイダンス](/handbook/engineering/ai/ai-clients/#-how-we-label-issues-and-merge-requests)を確認してください
-
-### グループ横断のオーナーシップと境界 {#cross-group-ownership-and-boundaries}
-
-Language Server はすべてのエディター拡張機能で使用されます。[オーナーシップと境界](/handbook/engineering/ai/ai-clients/ownership/)ページでは、私たちのシステムで機能を作成・保守するすべての関係者の間で、オーナーシップと境界、期待事項を明確にしています。
 
 ---
 

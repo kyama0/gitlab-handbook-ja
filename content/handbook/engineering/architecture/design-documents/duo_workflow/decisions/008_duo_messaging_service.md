@@ -8,12 +8,12 @@ approvers: [ ]
 owning-stage: "~devops::ai_powered"
 participating-stages: []
 toc_hide: true
-upstream_path: /handbook/engineering/architecture/design-documents/duo_workflow/decisions/008_duo_messaging_service/
-upstream_sha: d51496d2a9ca5dfcbd3a4eef779fc95c357103f3
-translated_at: "2026-08-07T06:13:54+09:00"
+upstream_path: "/handbook/engineering/architecture/design-documents/duo_workflow/decisions/008_duo_messaging_service/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T13:06:11+00:00"
 translator: codex
 stale: false
-lastmod: "2026-08-05T14:10:51-04:00"
+lastmod: "2026-12-07T10:01:41+01:00"
 ---
 
 ## コンテキスト
@@ -314,6 +314,12 @@ sequenceDiagram
 | `duo-cli` のインストール | 実行ごとに `npm install`（約 15 秒） | カスタムイメージに事前焼き込み |
 
 プロトタイピングでは、空のワークスペースプロジェクトでエンドツーエンドの応答時間が 10 秒未満であることが示されました。これは非同期メッセージングには許容範囲です。チームは、ワークスペースプロジェクトをカスタマイズすること（キャッシュされたイメージ、専用ランナー、事前インストールされたツール）でさらに最適化します。
+
+### モジュール化したサービスを原則とする方針での配置 {#placement-under-the-modular-services-default}
+
+新機能は原則として、モジュール化したサービスとして構築します。この ADR では意図的に既存のインフラを活用します。利用するのは Flows API と CI による実行、Duo ワークフローのレコードとチェックポイント、EventStore、複合 ID、そして GitLab のノートの `@mention` と GitLab for Slack アプリの既存のインテグレーションです。これらはすべて Rails モノリス内にあり、新しいランタイムも Workhorse や DWS の変更も必要とせず、限られた期間内に複数の画面やアプリにまたがるメッセージングを実現するには、再利用が唯一の方法でした。
+
+そのため、この作業は既存機能の拡張として扱います。たとえば、配信アダプターを独立したメッセージングサービスに置き、Rails 側にはトリガーとコールバックの薄いフックだけを残す構成は、将来改めて評価する可能性があります。
 
 ## メリット
 

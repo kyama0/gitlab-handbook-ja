@@ -1,17 +1,17 @@
 ---
 title: "Duo Chat の技術戦略 - "
 description: "Duo Chat グループの技術戦略の柱を詳述します"
-upstream_path: /handbook/engineering/ai/duo-chat/technical-strategy/
-upstream_sha: b4eeb07f0d5f46e2fc5f8572be1a2547261aed89
-translated_at: "2026-04-26T03:00:00Z"
+upstream_path: "/handbook/engineering/ai/duo-chat/technical-strategy/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T13:02:21+00:00"
 translator: claude
 stale: false
-lastmod: "2025-10-14T17:59:32+00:00"
+lastmod: "2026-12-04T13:18:24-08:00"
 ---
 
 ### 概要
 
-[Duo Chat グループ](../duo-chat/) は、GitLab のプラットフォームに対する AI 自然言語の対話型インターフェースを構築することで、DevSecOps の生産性を高めることに尽力しています。本ドキュメントでは、このシステムを構築・維持するための技術戦略の概要を示し、信頼性、スケーラビリティ、効果性を確保するための重要なエンジニアリング側面に焦点を当てます。
+[Duo Chat グループ](/handbook/engineering/ai/ai-clients/duo-chat/)は、GitLab のプラットフォームに対する AI 自然言語の対話型インターフェースを構築することで、DevSecOps の生産性を高めることに尽力しています。本ドキュメントでは、このシステムを構築・維持するための技術戦略の概要を示し、信頼性、スケーラビリティ、効果性を確保するための重要なエンジニアリング側面に焦点を当てます。
 
 私たちは、システムの可観測性、パフォーマンスの最適化、既存の GitLab 機能との統合など、注意を要する複数の重要な領域を特定しています。私たちのアプローチは、堅牢なモニタリングおよびアラートシステム、包括的なテストカバレッジ、外部 LLM サービスにおける潜在的な障害に対応できるレジリエントなアーキテクチャを重視します。また、AI 技術を取り巻く規制環境の進化に対応するため、セキュリティとコンプライアンス対策も優先しています。
 

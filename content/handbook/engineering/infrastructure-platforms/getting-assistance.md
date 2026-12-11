@@ -2,11 +2,11 @@
 title: "Infrastructure Platforms でのサポートの受け方"
 description: "本番プラットフォームの問題に関するサポートを受ける方法"
 upstream_path: /handbook/engineering/infrastructure-platforms/getting-assistance/
-upstream_sha: dae94b0752e749cce0ad81e818ba66cae5ba4a11
-translated_at: "2026-10-19T10:23:32Z"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T22:17:12+09:00"
 translator: claude
 stale: false
-lastmod: "2026-10-16T19:52:00+02:00"
+lastmod: "2026-12-11T12:22:04+05:30"
 ---
 
 ## GitLab.com
@@ -89,12 +89,26 @@ Slack チャンネル: [#g_cloud-cost-utilization](https://gitlab.enterprise.sla
 私たちが助けられること:
 
 1. ネットワーキングとトラフィック管理
-   1. レートリミティング: [レートリミティングリクエストテンプレート](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?issuable_template=request-rate-limiting)で Issue を作成してください
+   1. Cloudflare または HAProxy のレート制限： [レートリミティングリクエストテンプレート](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?issuable_template=request-rate-limiting)で Issue を作成してください
    1. Cloudflare: [Cloudflare トラブルシューティングテンプレート](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?issuable_template=Cloudflare%20Troubleshooting)で Issue を作成してください
 1. インシデント管理
 1. ディザスタリカバリ
 
 Slack チャンネル: [#g_networking_and_incident_management](https://gitlab.enterprise.slack.com/archives/C09BM5XCPBP)
+
+#### Tenant Controls {#tenant-controls}
+
+[アプリケーションのレート制限に関するリクエストテンプレート](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?issuable_template=request-application-rate-limiting)を使って Issue を作成し、対応を依頼してください。
+
+次の内容について支援します。
+
+1. GitLab.com のアプリケーションのレート制限
+1. ユーザーまたはグループのレート制限の設定
+1. LabKit のレート制限フレームワーク
+
+制限の適用除外を依頼する場合は、[レート制限の適用除外ポリシー](/handbook/engineering/infrastructure-platforms/rate-limiting/bypass-policy/)に従ってください。
+
+Slack チャンネルは [#g_tenant-controls](https://gitlab.enterprise.slack.com/archives/C0ATYKN2NTG) です。
 
 #### Runners Platform
 

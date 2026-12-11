@@ -8,11 +8,11 @@ authors: [ "@fredericcaplette" ]
 owning-stage: "~devops::plan"
 toc_hide: true
 upstream_path: "/handbook/engineering/architecture/design-documents/spec_driven_development/decision_log/"
-upstream_sha: "c376e869c4e8737e946fb52ff739963c44730e6d"
-translated_at: "2026-11-26T08:13:28+09:00"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T22:10:32+09:00"
 translator: claude
 stale: false
-lastmod: "2026-11-25T09:01:50+01:00"
+lastmod: "2026-12-09T11:27:33+01:00"
 ---
 
 SDD の詳細は、[Spec-Driven Development](_index.md)を参照してください。
@@ -35,7 +35,7 @@ SDD の詳細は、[Spec-Driven Development](_index.md)を参照してくださ�
 
 - Issue とタスク、およびそれらに基づくカスタムのワークアイテムタイプで利用できます。
 - ワークアイテムに意思決定ログを設けるために、Workplan や AI 計画は必要ありません。
-- 決定の読み取り、作成、更新、削除には、それぞれ専用の権限があり、いずれにも内部ノートへのアクセス権が必要です。これらの権限は Planner および Reporter 以上のロールに付与され、監査担当者は対象外です（[マージリクエスト 270798](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/270798)）。決定を扱うサービスとウィジェットがこれらの権限を確認するため、Guest ロールの作成者や担当者は決定を読み取ることも変更することもできません（[マージリクエスト 272369](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/272369)）。GraphQL ミューテーションをこれらの権限に切り替える作業は今後の対応です。
+- 決定の読み取り、作成、更新、削除には、それぞれ専用の権限があり、いずれにも内部ノートへのアクセス権が必要です。これらの権限は Planner および Reporter 以上のロールに付与され、監査担当者は対象外です（[マージリクエスト 270798](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/270798)）。決定を扱うサービス、ウィジェット、GraphQL ミューテーション、`decisions` フィールドがこれらの権限を確認するため、Guest ロールの作成者や担当者は決定を読み取ることも変更することもできません（[マージリクエスト 272369](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/272369)、[マージリクエスト 273295](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/273295)）。トークンの場合、これらの権限にはワークアイテムの既存のスコープを使用します。
 - 意思決定ログは、ワークアイテムのヘッダーからサイドパネルで開きます。ヘッダーのボタンには、解決済みでアーカイブされていない決定の件数を表示します。今回のイテレーションでは、未解決の決定は保存しますが、パネルには表示しません（[Issue 631883](https://gitlab.com/gitlab-org/gitlab/-/work_items/631883)）。
 
 ## データモデル {#data-model}
@@ -52,6 +52,10 @@ SDD の詳細は、[Spec-Driven Development](_index.md)を参照してくださ�
 
 API とモデルでは、決定が答える質問に `question` を使用します。移行中は、作成と更新のミューテーションが、従来の `title` 引数とともにこの引数を受け付けます（[マージリクエスト 259900](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/259900)）。データベースのカラム名の変更は、別のフォローアップとして行います。
 
+ワークアイテムを移動または複製すると、その決定も新しいワークアイテムにコピーされます。決定内のノートやスレッドのリンクはコピー先のノートを指し、コピーされた「決定を記録しました」というノートはコピー先の決定にリンクします（[マージリクエスト 275542](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/275542)、[マージリクエスト 276610](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/276610)）。各決定に記録された説明のバージョンをコピー先でも維持する機能と、移動後に元のワークアイテムで決定への書き込みを拒否する機能は開発中です（[マージリクエスト 278189](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/278189)、[マージリクエスト 277718](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/277718)）。
+
+1 つのワークアイテムに記録できる決定は約 100 件です。これは安全のための目安です。ロックを取得せずにチェックするため、同時に作成すると数件超えることがあります。また、移動と複製では、すべての決定をコピーするためにこのチェックを省略します。解決済みやアーカイブ済みの決定も、移動や複製の対象になり削除できないため、件数に含めます。上限に達すると新規作成を拒否し、ログに記録して内部イベントを送信します。実際の利用件数が上限に近づけば、上限を引き上げられます（[マージリクエスト 277170](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/277170)）。
+
 ## 操作 {#interactions}
 
 [フロントエンドのエピック](https://gitlab.com/groups/gitlab-org/-/work_items/22375)で追跡している最初のイテレーションは、次のとおりです。
@@ -61,7 +65,7 @@ API とモデルでは、決定が答える質問に `question` を使用しま�
 - 決定を、その決定に至ったスレッドとコメントにリンクします。
 - 決定のテキストと決定者を編集したり、決定を削除またはアーカイブしたりします。アーカイブされた決定は、表示切り替えで表示できます。
 - ワークアイテムの UI で Duo の質問を解決すると、対応する決定も解決します。決定を作成または選択することで、任意のスレッドを解決する汎用的なアクションは、引き続き [Issue 603073](https://gitlab.com/gitlab-org/gitlab/-/work_items/603073)で追跡しています。
-- 決定用のクイックアクションと、決定を使って解決するオプションが [Issue 634656](https://gitlab.com/gitlab-org/gitlab/-/work_items/634656)で提案されています。この提案は引き続き議論中であり、まだ決定していません。この Issue では現在、1 つのスレッドから複数の決定が生まれる可能性があるため、スレッドから決定を作成しても、そのスレッドを解決する必要はないという方向で検討しています。
+- `/decision` クイックアクションと **Resolve with decision** オプションは、[Issue 634656](https://gitlab.com/gitlab-org/gitlab/-/work_items/634656)で合意され、レビュー中です（[マージリクエスト 274331](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/274331)、[マージリクエスト 274333](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/274333)）。他のクイックアクションと同様に、`/decision <text>` だけのコメントは投稿されません。`/decision` はトップレベルのコメントでも利用できます。**Resolve with decision** を選ぶと、そのスレッドの決定フォームが開きます。最初のバージョンでは、初期状態で選択済みの **Resolve thread** チェックボックスを使用していました。合意された設計では、マージリクエストの **Resolve with new issue** と同じ操作を採用します。フォームには、保存するとスレッドが解決されることを表示し、チェックボックスは使いません。保存後は **Reopen thread** にフォーカスが戻ります。マージリクエスト 274333 は、この設計に合わせて修正中です。
 - 決定を記録または解決すると、そのカードに直接リンクするシステムノートをアクティビティフィードに作成します。ノートは、意思決定ログの可視性ルールに従います（[マージリクエスト 259191](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/259191)）。
 - アーカイブされた決定へのリンクを開くと、アーカイブ済みの決定を表示する切り替えをオンにし、そのカードが見える位置までスクロールします。存在しない決定へのリンクを開くと、閉じられる警告を表示し、他の決定は引き続き表示します（[マージリクエスト 263112](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/263112)）。
 
@@ -96,4 +100,4 @@ Workplan フローが Duo の質問を投稿すると、ペイロードが有効
 
 - パネルで未解決の決定とその選択肢をどのように表示するか（[Issue 631615](https://gitlab.com/gitlab-org/gitlab/-/work_items/631615)）。
 - 解決済みの決定を再オープンする際に、その決定を直接変更するか、別の決定で置き換えるか（[Issue 632762](https://gitlab.com/gitlab-org/gitlab/-/work_items/632762)）。
-- アーカイブされたプロジェクトでの動作と、GraphQL ミューテーションを決定専用の権限に切り替えること（[Issue 632270](https://gitlab.com/gitlab-org/gitlab/-/work_items/632270)）。
+- アーカイブされたプロジェクトでの動作（[Issue 632270](https://gitlab.com/gitlab-org/gitlab/-/work_items/632270)）。

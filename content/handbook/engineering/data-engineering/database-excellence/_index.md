@@ -2,9 +2,9 @@
 title: "Database Excellence ステージ"
 description: "Database Excellence セクションは、GitLab のデータベースがスケールにおいて確実に稼働することを保証しながら、すべてのデータストアにわたるデータアーキテクチャ、配置、ライフサイクル管理についてチームが情報に基づいた意思決定を行えるようにします。"
 upstream_path: /handbook/engineering/data-engineering/database-excellence/
-upstream_sha: be228760349beb5ac063e32579ee6507e09f8b6e
-lastmod: "2026-11-24T10:06:49+13:00"
-translated_at: "2026-11-24T21:13:59+00:00"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-10T16:46:06-05:00"
+translated_at: "2026-12-11T22:15:33+09:00"
 translator: codex
 stale: false
 ---
@@ -15,7 +15,17 @@ GitLab.com と GitLab を自ら運用するお客様の両方で、GitLab のデ
 
 ## ステージのリーダーシップ {#stage-leadership}
 
-{{< group-by-slugs chopras rsontam >}}
+{{< group-by-slugs rsontam >}}
+
+## ステーブルカウンターパート {#stable-counterparts}
+
+他の機能チームから次のメンバーが私たちのステーブルカウンターパートを務めています。
+
+| **名前** | **ロール** |
+| -------- | -------- |
+| [Mark Wood](/handbook/company/team#mjwood) | Technical Program Manager |
+| [Mark Nagle](/handbook/company/team#mnagle2) | [Support Engineer](/job-description-library/engineering/support-engineer/) |
+| [Chris Nightingale](/handbook/company/team#cnightingale) | [Support Engineer](/job-description-library/engineering/support-engineer/) |
 
 ## グループ {#groups}
 
@@ -23,7 +33,7 @@ GitLab.com と GitLab を自ら運用するお客様の両方で、GitLab のデ
 
 ### Database Architecture {#database-architecture}
 
-[Database Architecture](/handbook/engineering/data-engineering/database-excellence/database-architecture/) グループは、データ配置のための意思決定フレームワーク、データ増加のコントロール、すべてのデータストアにわたるデータベースレビュープロセスの調整を提供することで、チームがデータを使って持続可能な形で構築できるようにします。
+[Database Architecture](/handbook/engineering/data-engineering/database-excellence/database-architecture/) グループは、チームがデータを活用して持続可能な開発を行えるよう支援します。データの配置先を決めるためのフレームワークとデータの増加を制御する仕組みを提供し、すべてのデータストアを対象にデータベースレビューの基準とツールを管理します。
 
 優先事項:
 
@@ -58,7 +68,7 @@ GitLab.com と GitLab を自ら運用するお客様の両方で、GitLab のデ
 * データベースのプロビジョニング、設定、アップグレードのための再利用可能なツールを構築する
 * デプロイメントタイプを横断して信頼性が高く反復可能なデータベース運用を実現する
 
-{{< group-by-slugs dazhu1 bshah11 jon_jenkins meiyang pmistry2 rhenchen.gitlab saadullah707 >}}
+{{< group-by-slugs dazhu1 bshah11 meiyang pmistry2 rhenchen.gitlab saadullah707 >}}
 
 ### 以前のチーム {#previous-teams}
 
@@ -86,7 +96,9 @@ FY27 の Q1 に、私たちはいくつかのことを達成するためにチ�
 
 Database Excellence 内の各チームは、バックエンドエンジニアとリライアビリティエンジニア（SRE/DBRE）の混成で構成されています。バランスはチームによって異なります。Database Architecture と Self-Managed Database Experience は主にバックエンドエンジニア、Database Automation は主にリライアビリティエンジニアで構成されています。すべてのチームに両方の専門分野が含まれています。
 
-各チームは明確な重点領域を持っていますが、いくつかの責任はステージ全体で共有されています。データベースレビューは Database Architecture が調整しますが、3 つのチームすべてのメンバーが担当します。オンコールのローテーションはステージ全体のリライアビリティエンジニアから編成されます。飽和の緩和やインシデント対応といったオペレーション上のニーズは、単一のグループが所有するのではなく、すべてのチームに分散されています。インフラ管理とデータベースのアップグレードもチーム間で共有されています。3 つのグループの地域分布（AMER、EMEA、APAC にまたがる）により、フォロー・ザ・サンのカバレッジが可能になるためです。この共有モデルにより、オペレーションの知識が幅広く保たれ、単一のチームがボトルネックになることがありません。
+各チームは明確な重点領域を持っていますが、いくつかの責任はステージ全体で共有されています。データベースの変更は[リスクに基づくレビュー](/handbook/engineering/workflow/code-review/#risk-based-review)に従います。スキーマの変更とマイグレーションはリスクが高いため、独立した立場でレビューする 2 人目の人間のレビュアーが必要です。Database Architecture がデータベースレビューの基準とツールを管理し、3 チームすべてのメンバーが GitLab 全体のエンジニアとともにレビューを行います。オンコールのローテーションはステージ全体のリライアビリティエンジニアから編成されます。飽和の緩和やインシデント対応といったオペレーション上のニーズは、単一のグループが所有するのではなく、すべてのチームに分散されています。インフラ管理とデータベースのアップグレードもチーム間で共有されています。3 つのグループの地域分布（AMER、EMEA、APAC にまたがる）により、フォロー・ザ・サンのカバレッジが可能になるためです。この共有モデルにより、オペレーションの知識が幅広く保たれ、単一のチームがボトルネックになることがありません。
+
+GitLab の Act 2 の R&D 原則に基づき、機能を担当するチームは、最初のコミットから本番での安定稼働まで、オンコールとモジュール型サービスのデータを含めて自分たちのサービスに責任を持ちます。Database Excellence は共通の PostgreSQL プラットフォームを運用し、自動化、ツールの提供、相談対応を通じて、各チームが自身のデータを管理できるよう支援します。
 
 ## 支援の依頼 {#requesting-help}
 

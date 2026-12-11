@@ -3,10 +3,10 @@ title: Developer Clients グループ
 description: "Developer Clients グループは、VS Code および JetBrains IDE 向けのエディター拡張機能、Duo CLI、および GitLab CLI（glab）を所有・保守し、GitLab のコア機能と AI 機能を開発者のワークフローに直接届けます。"
 aliases:
   - /handbook/engineering/ai/editor-extensions-multi-platform/
-upstream_path: /handbook/engineering/ai/ai-clients/developer-clients/
-upstream_sha: a2c133ac0b90478eaeb060e8ad64034a95cee1b8
-lastmod: "2026-11-05T15:40:43+01:00"
-translated_at: "2026-11-06T21:01:41.807053+00:00"
+upstream_path: "/handbook/engineering/ai/ai-clients/developer-clients/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-08T09:28:28+10:00"
+translated_at: "2026-12-11T12:59:58+00:00"
 translator: codex
 stale: false
 ---
@@ -100,6 +100,16 @@ stale: false
 
 ## 📚 私たちの働き方 {#-how-we-work}
 
+### エージェントを中心とした開発 {#agent-first-development}
+
+私たちはコードを手で編集する代わりに、エージェントを使ってコードを作成し、テストし、改善します。これは EM を含むチーム全員の基本的な働き方です。
+
+- **タスク全体を委ねます。** 期待する成果、制約、受け入れ条件を明確にしてタスク全体をエージェントに渡します。作業の節目で内容を確認し、指示を具体化して作業を再び任せます。相互に依存しないタスクは並行して進めます。
+- **Software Factory を使います。** 私たちは自分たちが提供するクライアントを使い、GitLab 社内の Software Factory で日々の業務を進めます。遭遇したバグや使いづらい点は報告し、可能な場合は修正してください。
+- **結果に責任を持ちます。** エージェントに指示を出したエンジニアは、自分でコードを書いた場合と同様に、変更の設計、品質、セキュリティ、信頼性に責任を持ちます。
+- **エージェントが着手できる Issue を書きます。** [開発準備が整った Issue](#issues-state)には、エージェントが追加のやり取りなしで着手できるよう、受け入れ条件と十分な背景情報を記載します。エージェントも参照するため、チームのドキュメントや README は最新に保ってください。
+- **EM も開発します。** EM には、エージェントに指示を出して実際の製品コードを変更し、課題の把握から本番環境へのリリースまで MR を進める力が必要です。EM はこの経験をチームの指導や、作業を妨げる要因の発見に活かします。
+
 ### Issue のステータス {#issues-state}
 
 私たちは [プロダクト開発フロー](/handbook/product-development/how-we-work/product-development-flow/)に従って、Issue の `Status` フィールドでステータスを示します。
@@ -112,7 +122,7 @@ stale: false
 
 - **Planning breakdown →** 近い時期（約 1 〜 2 か月以内）にチームの注目が必要。スコープ、リスク、依存関係、受け入れ条件を集めます。
 
-- **Ready for development →** 即時優先。スコープが明確で、次に着手すべきもの。理想的には約 2 週間以内に完了します。
+- **Ready for development →** すぐに優先して取り組む項目です。スコープと受け入れ条件が明確で、エージェントが着手できます。次に着手し、できれば約 2 週間以内に完了します。
 
 - **In dev →** DRI が割り当てられ、マイルストーンも設定済みで、作業中。
 
@@ -129,6 +139,8 @@ stale: false
 ### マイルストーンプランニング {#milestone-planning}
 
 私たちは[マイルストーン](https://mnohr.gitlab.io/milestone-dates/)ごとに計画します。リリースはそれよりもはるかに頻繁かつ柔軟に行いますが、マイルストーンのケイデンスにより、新機能のリリース投稿や、連携が必要な場合の他チームとの足並みを揃えられます。
+
+EM はマイルストーンの計画と成果の提供に責任を持ちます。PM は優先順位、解決すべき顧客の課題、製品の利用促進に責任を持ちます。
 
 > このプロセスは意図的に最小限にしています。小さく始め、[フィードバックループ](#feedback-loop)に基づいてイテレーションします。
 
@@ -183,9 +195,11 @@ stale: false
 
 ### チーム同期ミーティング {#team-sync-meetings}
 
+作業の大半は Issue、MR、Slack 上で非同期に進めます。判断を下すために短い話し合いが必要な場合は、次の定例コールを待たず、関係者の勤務時間が重なる時間帯に集まります。
+
 私たちは、[AI Clients ステージ](/handbook/engineering/ai/ai-clients/)全体で開催される週次同期ミーティングに参加します。
 
-- コールは週ごとに APAC/AMER と EMEA/AMER に都合のよい時間帯を交互に設定するため、全員が少なくとも隔週で無理なく参加でき、毎週非同期でも貢献できます。
+- コールは APAC/AMER と EMEA/AMER のそれぞれが参加しやすい時間帯を週ごとに交互に設定します。勤務時間内であれば参加し、勤務時間外の場合は非同期で意見を寄せてください。
 - [週次同期ミーティングのアジェンダ](https://docs.google.com/document/d/1UJg-Prf5qGjiGImvaYl5HNjMcJddoeE4u33Ri6SxQ6g)は公開されており、全員が足並みを揃えるための関連トピックを持ち込めます。
 - 録画は GitLab Unfiltered の [Editor Extensions Category](https://www.youtube.com/playlist?list=PL05JrBw4t0KoC0pFfuNOAQjKxe4_ypFKc) プレイリストにアップロードされます。
 
@@ -224,12 +238,6 @@ stale: false
 - これはマイルストーンのキャパシティを把握するための大まかなサイジングとして使用します。実装の詳細に踏み込めば変わる可能性が高いため、正確な見積もりを出そうとしすぎないでください。
 - ウェイト `8` の Issue にはそのまま取り組まず、より小さな Issue に分解するか、まずスパイクとしてタイムボックス化します。
 
-### グループ間のオーナーシップと境界 {#cross-group-ownership-and-boundaries}
-
-エディター拡張機能のシステムは、さまざまなグループが所有する機能やモジュールをホストしています。
-
-[オーナーシップと境界](/handbook/engineering/ai/ai-clients/ownership/)ページでは、私たちのシステムで機能を作成・保守するすべての関係者に明確さをもたらし、期待値を明確にしています。
-
 ---
 
 ## 🔗 便利なリンク {#-useful-links}
@@ -238,8 +246,9 @@ stale: false
   - [計画ボード](#planning-boards)
   - [チームバックログ](#team-backlogs)
 - **ダッシュボード & モニタリング**
-  - <a href="https://app.snowflake.com/ys68254/gitlab/#/streamlit-apps/PROD.STREAMLIT_TEST.EDITOR_EXTENSION_DAU/!/editor_extension_dau" target="_blank">Snowflake： Developer Clients の DAU と利用状況</a>
-  - <a href="https://app.snowflake.com/ys68254/gitlab/#/streamlit-apps/PROD.STREAMLIT_TEST.EDITOR_EXTENSION_DAU/!/language_server_metrics" target="_blank">Snowflake： LSP の速度パフォーマンス</a>
+  - <a href="https://app.snowflake.com/ys68254/gitlab/#/streamlit-apps/PROD.STREAMLIT.EDITOR_EXTENSION_DAU/!/ai_clients_ide_telemetry" target="_blank">Snowflake： Developer Clients の DAU と利用状況</a>
+  - <a href="https://app.snowflake.com/ys68254/gitlab/#/streamlit-apps/PROD.STREAMLIT.EDITOR_EXTENSION_DAU/!/language_server_metrics" target="_blank">Snowflake： LSP の速度パフォーマンス</a>
+  - <a href="https://app.snowflake.com/ys68254/gitlab/#/streamlit-apps/PROD.STREAMLIT.EDITOR_EXTENSION_DAU/!/glab_telemetry" target="_blank">Snowflake：glab のテレメトリ</a>
   - <a href="https://10az.online.tableau.com/#/site/gitlab/views/PDCodeSuggestions/IDEMetrics" target="_blank">Tableau： Code Suggestions の IDE メトリクス</a>
   - <a href="https://10az.online.tableau.com/#/site/gitlab/views/DRAFTCentralizedGMAUDashboard/MetricReporting/48493d6c-cd11-45b9-bdc5-bf5242e0de0b/EditorExtensionsMAU?:iid=2" target="_blank">Tableau：MAU</a>
   - <a href="https://dashboards.gitlab.net/dashboards/f/editor-extensions/?orgId=1" target="_blank">Grafana： ダッシュボード</a>

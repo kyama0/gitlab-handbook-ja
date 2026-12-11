@@ -8,12 +8,12 @@ authors: ["@mayra-cabrera"]
 dris: ["@mayra-cabrera"]
 coach: ["@cmiskell"]
 toc_hide: true
-upstream_path: /handbook/engineering/architecture/design-documents/internal_releases/
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-translated_at: "2026-11-01T05:52:50+00:00"
+upstream_path: "/handbook/engineering/architecture/design-documents/internal_releases/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T13:06:11+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-03T19:17:27Z"
 ---
 
 ## はじめに {#introduction}
@@ -110,6 +110,8 @@ GitLab リリースのブロック性を排除する必要があります: 複�
 * 既存のリリースプロセスをブロックせずにプライベートパッケージを準備するための高度なパッケージデプロイ戦略を使用する。
 * 一般の利用者に脆弱性を開示せずにプライベートパッケージを発行する。
 * Switchboard API を介した Dedicated テナントの自動アップグレードを有効にする。
+
+Self-Managed と Dedicated では、安定した GitLab.com のコードから毎月スナップショットを作成してリリースする方式へ移行しつつあります。その方式の導入に合わせて、内部リリースの進め方も見直す必要があります。たとえば、毎月別途リリース候補を準備する代わりに、スナップショットのリリース系列から修正パッケージを作成する方法があります。
 
 ### スコープ {#scope}
 

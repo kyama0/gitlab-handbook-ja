@@ -5,10 +5,10 @@ status: accepted
 creation-date: "2026-10-28"
 authors: [ "@terrichu" ]
 toc_hide: true
-upstream_path: /handbook/engineering/architecture/design-documents/mcp_server_ssot_for_dap_tools/decisions/001_fold_into_alias/
-upstream_sha: 6a074296e089e7f9f68bce1aa5bd5f410a75d3cb
-lastmod: "2026-11-18T13:21:18-08:00"
-translated_at: "2026-11-19T21:12:30Z"
+upstream_path: "/handbook/engineering/architecture/design-documents/mcp_server_ssot_for_dap_tools/decisions/001_fold_into_alias/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-01T17:14:11-08:00"
+translated_at: "2026-12-11T13:07:49+00:00"
 translator: codex
 stale: false
 ---
@@ -34,7 +34,7 @@ MCP サーバーには、別のツールで置き換えられるツールがあ�
 
 エイリアスは呼び出しを毎回ログに記録します。呼び出しがなくなり、保存済みの
 エージェントやフローのどのバージョンにもその名前が残っていなければ、
-[#634007](https://gitlab.com/gitlab-org/gitlab/-/work_items/634007)（非公開）で提案されている MCP サーバーの非推奨化ポリシーに従って削除します。
+[#634007](https://gitlab.com/gitlab-org/gitlab/-/work_items/634007)（非公開）で承認された MCP サーバーの非推奨化ポリシーに従って削除します。
 
 ## 影響 {#consequences}
 

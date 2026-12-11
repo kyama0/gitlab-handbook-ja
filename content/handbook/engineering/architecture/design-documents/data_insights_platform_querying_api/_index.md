@@ -8,10 +8,10 @@ dris: [ "@lfarina8", "@nicholasklick" ]
 owning-stage: "~group::platform insights"
 participating-stages: []
 toc_hide: true
-upstream_path: /handbook/engineering/architecture/design-documents/data_insights_platform_querying_api/
-upstream_sha: "fa96dbec1adcd6457e8819e6bd3d28fddfdddf4f"
-lastmod: "2026-09-18T08:38:37+02:00"
-translated_at: "2026-09-20T02:33:09.135467+00:00"
+upstream_path: "/handbook/engineering/architecture/design-documents/data_insights_platform_querying_api/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-04T18:49:25+01:00"
+translated_at: "2026-12-11T13:03:53+00:00"
 translator: claude
 stale: false
 ---
@@ -118,7 +118,7 @@ Cube の[Cube ストア](https://cube.dev/docs/product/deployment/production-che
 
 #### Optimize {#optimize}
 
-[Optimize は ClickHouse を使用して](../../../data-engineering/analytics/optimize/#ssot-for-data-flows-across-optimize-features)、コントリビューション、バリューストリーム、AI インパクトダッシュボードの集計クエリをパフォーマントに保ちます。
+[GitLab Intelligence は ClickHouse を使用し](../../../gitlab-brain/intelligence/how-we-work/#ssot-for-data-flows-across-gitlab-intelligence-features)、さまざまな分析機能（コントリビューション、バリューストリーム、AI インパクトの各ダッシュボード）の集計クエリのパフォーマンスを維持しています。
 
 コントリビューションに関しては、Postgres からのデータが 3 分ごとに集計されて ClickHouse に追加されます。データ取得時には、ClickHouse データと特定の Postgres データの組み合わせを使用してコントリビューションダッシュボードを表示します。
 
@@ -360,7 +360,7 @@ ClickHouse は「従来の」[プライマリキー](https://clickhouse.com/docs
 
 **GraphQL クエリ**
 
-```graphql
+```graphQL
 query getContributionsData($fullPath: ID!, $startDate: ISO8601Date!, $endDate: ISO8601Date!, $nextPageCursor: String = "", $first: Int) {
   group(fullPath: $fullPath) {
     id

@@ -8,9 +8,9 @@ authors: [ "@fredericcaplette", "@vanessaotto" ]
 owning-stage: "~devops::plan"
 toc_hide: true
 upstream_path: "/handbook/engineering/architecture/design-documents/spec_driven_development/workplan/"
-upstream_sha: "c376e869c4e8737e946fb52ff739963c44730e6d"
-lastmod: "2026-11-25T09:01:50+01:00"
-translated_at: "2026-11-26T08:13:28+09:00"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-10T10:45:12+01:00"
+translated_at: "2026-12-11T22:13:41+09:00"
 translator: "codex"
 stale: false
 ---
@@ -56,14 +56,14 @@ Workplan は、GraphQL ウィジェット型 `WorkItemWidgetAgentPlan` を通じ
 
 非同期フローは、`WorkItemGenerateWorkplan` と `WorkItemResumeWorkplan` の各ミューテーションで開始および再開します。[非同期 Workplan フロー](workplan-flow.md)を参照してください。
 
-Workplan は、MCP ワークアイテムツールを通じても読み書きできるため、外部のエージェントやツールが利用できます。ワークアイテムの REST API には、内容、準備状況スコア、フィードバックを扱う `agent_plan` 機能があり、`work_item_rest_api` フィーチャーフラグで制御します（[マージリクエスト 259712](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/259712)）。
+Workplan は、MCP ワークアイテムツールを通じても読み書きできるため、外部のエージェントやツールが利用できます。`get_work_item` は、ティア、`workplan` フィーチャーフラグ、ワークアイテムタイプに関する同じ条件を適用したうえで、計画の内容を返します。計画がない場合は null を返します。一覧を取得するツールは計画の内容を返しません（[マージリクエスト 262475](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/262475)）。ワークアイテムの REST API には、内容、準備状況スコア、フィードバックを扱う `agent_plan` 機能があり、`work_item_rest_api` フィーチャーフラグで制御します（[マージリクエスト 259712](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/259712)）。
 
 ## ウィジェット {#widget}
 
-Implementation ウィジェットは、デフォルトでは非表示です。ユーザーが、ワークアイテムのヘッダーの最初のアクションである分割ボタン **Plan** を選択すると、ワークアイテムの AI 計画が有効になります。ドロップダウンの **Create workplan manually** は、生成を開始せずに計画を有効にし、Workplan エディターを開きます。この操作は **Plan** が無効な場合も利用できます（[マージリクエスト 264753](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/264753)）。ドロップダウンの最後には **Implement** もあり、Workplan なしで Duo Developer を開始します。計画は有効にしません。Developer フローを実行できない場合、**Implement** を無効にし、その理由を説明するポップオーバーを表示します（[マージリクエスト 264754](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/264754)、[マージリクエスト 266949](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/266949)）。計画が有効になった後、ウィジェットには次のものを表示します。
+Implementation ウィジェットは、デフォルトでは非表示です。ユーザーが、ワークアイテムのヘッダーの最初のアクションである分割ボタン **Plan** を選択すると、ワークアイテムの AI 計画が有効になります。ドロップダウンの **Create workplan manually** は、生成を開始せずに計画を有効にし、Workplan エディターを開きます。この操作は **Plan** が無効な場合も利用できます（[マージリクエスト 264753](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/264753)）。Workplan フローを開始できないユーザーには、**Plan** もそのドロップダウンも表示されません（[マージリクエスト 271330](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/271330)）。ドロップダウンの最後には **Implement** もあり、Workplan なしで Duo Developer を開始します。計画は有効にしません。Developer フローを実行できない場合、**Implement** を無効にし、その理由を説明するポップオーバーを表示します（[マージリクエスト 264754](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/264754)、[マージリクエスト 266949](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/266949)）。計画が有効になった後、ウィジェットには次のものを表示します。
 
 - Workplan のステータス。未作成、ワークアイテムのレビュー中、生成中、入力待ち、レビュー準備完了、キャンセル、失敗のいずれかです。
-- スコアが存在する場合の[準備状況のレベル](readiness.md)。
+- [準備状況](readiness.md)。スコアがあれば準備状況のレベルを、まだなければ評価のステータスを表示します。
 - フローが入力を待っている間の、未解決の質問の件数と質問間の移動機能。
 - Workplan の表示、編集、再生成、削除、および **Implement** のアクション。
 
@@ -77,6 +77,10 @@ Workplan はサイドパネルで開きます。ウィジェット、そのポ�
 
 ユーザーが AI によるフローを開始した場合にのみ Implementation ウィジェットを表示することは、[Issue 605174](https://gitlab.com/gitlab-org/gitlab/-/work_items/605174)で決定しました。計画を有効にした後は、無効にできません。
 
+Workplan のセッションが作成されるたびに、AI 計画も有効になります。Software Factory のステータストリガーやメンションなど、開始のきっかけは問いません。フローの `on_session_created` フックで有効にするため、計画を書き込む前にフローが質問した場合も、ウィジェットと質問、**Continue** が表示されます（[マージリクエスト 272994](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/272994)）。
+
+Workplan の内容または準備状況スコアを書き込んだ場合も、AI 計画が有効になります。これは MCP ワークアイテムツール、REST API、GraphQL API など、すべての呼び出し元に当てはまります。MCP の `create_work_item` ツールで計画の内容を指定せずにワークアイテムを作成しても、AI 計画は有効になりません（[マージリクエスト 273516](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/273516)）。
+
 クローズされたワークアイテムに Workplan がない場合、そのワークアイテムを更新できるユーザーには、ウィジェットと **Plan** を非表示にします。更新できないユーザーには、読み取り専用のウィジェットを引き続き表示します。Workplan がある場合は、**Continue**、**Regenerate workplan**、**Implement** を非表示にしますが、Workplan の表示、編集、削除は引き続き利用できます（[マージリクエスト 264899](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/264899)）。
 
 ## 生成 {#generation}
@@ -87,8 +91,9 @@ Workplan はサイドパネルで開きます。ウィジェット、そのポ�
 
 1. **ライセンス対象機能**：Workplan は Premium と Ultimate ティアで利用でき、`ai_workflows` のライセンス対象機能を再利用します。
 1. **ワークアイテムタイプ**：Issue とタスクです。子タスクを持つ Issue も含みます。
-1. **ユーザーの権限**：Workplan の作成と編集には、ワークアイテムを更新する権限が必要です。生成時には CI フローの権限 `create_duo_workflow_for_ci` も確認し、現在は Developer 以上が必要です。フロントエンドとワークアイテムのミューテーションは、引き続き `update_work_item` を確認するため、アクションが表示されても、そのユーザーが実行できるとは限りません。生成、再開、実装の権限の整合は、[Issue 634208](https://gitlab.com/gitlab-org/gitlab/-/work_items/634208)で追跡しています。
-1. **Duo の利用可否**：Workplan の生成には、Duo Agent Platform と `workplan/v1` の基盤フローが利用可能である必要があります。Workplan の生成が利用できない場合、**Plan** と、ウィジェットの **Generate**、**Continue**、**Try again**、**Regenerate workplan** の各アクションは無効になり、その理由を説明するポップオーバーを表示します。手動のアクションは引き続き利用できます（[Issue 629825](https://gitlab.com/gitlab-org/gitlab/-/work_items/629825)、[マージリクエスト 262899](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/262899)）。
+1. **ユーザーの権限**：Workplan の閲覧には `read_work_item_agent_plan` が必要です。Planner、Reporter およびそれ以上のロールに付与され、Guest と監査担当者は対象外です。計画には内部ノートの内容が含まれる場合があるため、内部ノートを閲覧できないユーザーにはこの権限を認めません。Workplan のシステムノートにも同じチェックを適用します。Workplan の編集時と AI 計画の有効化時には、この権限と `update_work_item` の両方を確認するため、Guest ロールの作成者や担当者は計画を変更できません。生成時と再開時には、Developer 以上に付与される `generate_work_item_agent_plan` と `update_work_item` の両方を確認します（[マージリクエスト 259719](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/259719)、[Issue 634208](https://gitlab.com/gitlab-org/gitlab/-/work_items/634208)、[Issue 627951](https://gitlab.com/gitlab-org/gitlab/-/work_items/627951)）。生成時には CI フローの権限 `create_duo_workflow_for_ci` も確認し、現在は Developer 以上が必要です。フロントエンドはワークアイテムの `userPermissions` から `generateWorkItemAgentPlan` を読み取ります（[マージリクエスト 278820](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/278820)）。値が false の場合、**Plan**、**Generate**、**Try again**、**Regenerate**、**Create manually** は非表示になり、ハンドラーも実行の開始を拒否します。`create_duo_workflow_for_ci` がなければこの権限も認められないため、GitLab Duo のシートを持たない Developer にもこの制限が適用されます（[マージリクエスト 271330](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/271330)、[マージリクエスト 271359](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/271359)）。**Continue** も非表示となり、ウィジェットには GitLab Duo フローを開始できる人が実行を続けられる旨が表示されます（[マージリクエスト 273601](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/273601)）。
+1. **Duo の利用可否**：Workplan の生成には、Duo Agent Platform と `workplan/v1` の基盤フローが利用可能である必要があります。Workplan の生成が利用できない場合、**Plan** と、ウィジェットの **Generate**、**Continue**、**Try again**、**Regenerate workplan** の各アクションは無効になり、その理由を説明するポップオーバーを表示します。手動のアクションは引き続き利用できます（[Issue 629825](https://gitlab.com/gitlab-org/gitlab/-/work_items/629825)、[マージリクエスト 262899](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/262899)）。Generate Workplan はベータ版のフローです。生成するには、グループでベータ機能と実験的な機能を有効にする必要もあります。GitLab Self-Managed の場合はインスタンスで有効にします（[マージリクエスト 276745](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/276745)、[マージリクエスト 276829](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/276829)）。
+1. **GitLab Credits**：**Plan**、**Generate**、**Try again**、**Continue**、**Regenerate** は有効なまま、選択時に GitLab Credits を確認します。クレジットがない場合はワークアイテムの本文にクレジットに関するアラートを表示し、そこにフォーカスを移します。セッションは開始されません（[マージリクエスト 273702](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/273702)）。ベータ版のフローがクレジットを消費しない間もこのチェックを適用すべきかは、引き続き検討中です。
 
 未完了のフォローアップは、次のとおりです。
 

@@ -1,24 +1,24 @@
 ---
 title: "データベース"
 upstream_path: /handbook/engineering/architecture/guidelines/database/
-upstream_sha: 1e195b58b9f249ff10bd0e705106c320fee86141
-translated_at: "2026-05-14T00:00:00Z"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T22:13:41+09:00"
 translator: claude
 stale: false
-lastmod: "2026-01-23T12:25:37-06:00"
+lastmod: "2026-12-04T12:52:49-05:00"
 ---
 
-GitLab は [単一のデータストア](/handbook/product/categories/gitlab-the-product/single-application/#single-data-store) に依存する [シングルアプリケーション](/handbook/product/categories/gitlab-the-product/single-application/) です（厳格な耐久性要件の文脈で使用する用語で、たとえば Redis に対する PostgreSQL のことを指します）。
+GitLab の Rails モノリスは [単一のデータストア](/handbook/product/categories/gitlab-the-product/single-application/#single-data-store) に依存する [シングルアプリケーション](/handbook/product/categories/gitlab-the-product/single-application/) です（厳格な耐久性要件の文脈で使用する用語で、たとえば Redis に対する PostgreSQL のことを指します）。[すべての新機能はモジュール型サービスとして構築し](/handbook/engineering/development/principles/#build-new-features-as-modular-services)、各サービスが自身のデータを所有します。このガイドラインは、モノリスとモジュール型サービスの両方を対象とします。
 
 この指針は GitLab のプロダクト開発を方向づけています。GitLab は [*SaaS first*](https://about.gitlab.com/direction/#product-strategy) ではありますが、*SaaS only* ではありません。データベースに関して言えば、GitLab は単一のデータベースクラスタを持つセルフマネージド構成を、一般的には論理データベースの利用を通じてサポートしています。GitLab.com のように単一のクラスタを複数に展開することは、スケールが必要になった時にのみ検討します。これは、コードベースが安定したままで、スケーラビリティに対応する柔軟なバックエンド戦略を活用できることを意味します。セルフマネージドと GitLab.com は引き続き単一のアプリケーションとして動作し、特にセルフマネージドはシンプルさを提供しつつ、スケールするための柔軟性も提供し続けます。
 
-複数のデータストアを持つこと自体に対する根本的な拒否反応はありませんが、特に多種多様なデータエンジンが関与する場合、*過度に多く* のデータストアを持つことの落とし穴は避けたいと考えています。追加のデータストアは管理と開発の観点で複雑さをもたらします。新しいデータベースを使用したり、既存のデータベースを採用したりすると、トレードオフが発生し、それを大規模に綿密に管理する必要があります。私たちは別のデータストアをデプロイする前にいくつかのゲートキーパーを設けており、以下のガイドラインは、最良の対応方針が何であるか、そしてどのように進めるかを判断するのに役立つことを意図しています。
+複数のデータストアを持つこと自体に対する根本的な拒否反応はありませんが、特に多種多様なデータエンジンが関与する場合、*過度に多く* のデータストアを持つことの落とし穴は避けたいと考えています。追加のデータストアは管理と開発の観点で複雑さをもたらします。新しいデータベースを使用したり、既存のデータベースを採用したりすると、トレードオフが発生し、それを大規模に綿密に管理する必要があります。モジュール型サービスでは、個別のデータベースを持つのが標準です。データベースを追加する場合、とりわけ新しいデータストアエンジンを導入する場合には、やはりこうしたトレードオフが生じます。以下のガイドラインは、適切な方針と進め方を判断するためのものです。
 
 これらのガイドラインは、Database Working Group の [用語集](/handbook/company/working-groups/database-scalability/#glossary) に大きく依拠しています。
 
 ## *新しいデータベースが必要*
 
-*新しいデータベースが必要* というリクエストは一般的になってきており、シンプルに見えますが、特に新しいサービスや新しいチームにとっては見かけによらず複雑です。
+データを保存する新しいモジュール型サービスでは、今や *新しいデータベースが必要* という依頼が当然のように生じます。一見単純な依頼でも、特に新しいサービスやチームにとって、実際はそう簡単ではありません。以下の確認項目を使って、データベースの規模と配置先を判断します。
 
 何よりもまず、データベース（あらゆるデータベース）へのアクセスは、本番環境および関連するアクセス制御と手続きの範囲内でのみ発生します。新しいリソースを要求する機能やサービスは、[プロダクションレディネスレビュー](/handbook/engineering/infrastructure-platforms/production/readiness.md) を経る必要があります。
 
@@ -49,15 +49,15 @@ GitLab は [単一のデータストア](/handbook/product/categories/gitlab-the
 
 最初の 3 つの質問への回答は、アプリケーションに組み込まれているため事前に分かっている可能性が高く、最後のものは少し明確でない傾向がありますが、正確な回答は不要であり、概算（デプロイ時と少し将来を見通したもの）は必要です。Database、Scalability、Memory などの専門チームは、これらの未知の事項を明らかにするのに役立てます。いずれにせよ、これらの質問への回答は（いくつかの例外を除き）特定のテクノロジーを避けるべきです。追加の入力として、[ビジネス上の期待と過去の成長に基づく GitLab.com のスケーリングモデル](https://internal.gitlab.com/handbook/product/investment/scaling-model/) を参照して、将来のスケーリング要件を理解できます。
 
-## デフォルトの答え: メインの Postgres データベース
+## 標準となる選択肢 {#default-answers}
 
-伝統的に、デフォルトの答えはメインのデータベース（PostgreSQL）を使うことでした。しかし、私たちは主に 3 つの理由でこれが当てはまらなくなった時点に来ている可能性が高いです:
+新機能では、専用のデータベースを持つモジュール型サービスを標準とします。メインデータベース（PostgreSQL）は、モノリスのバグ修正と既存機能の拡張に使います。その場合も、新たなデータは慎重に管理する必要があります。主な理由は次の 3 つです。
 
 1. GitLab.com で可用性を確保するために、特にトランザクションレート、コネクション、メモリ利用の観点で、メインデータベースの負荷を慎重に管理する必要があります。
 1. プロダクトのエコシステムは既存のテクノロジースタックの統合を通じて多様な形で進化しており、より特殊なデータニーズが出てきています。
 1. メインの GitLab.com Postgres データベースは OLTP (オンライントランザクション処理) のみを目的としています。特にスケール時には、OLAP (オンライン分析処理) はデータベース、特にクラスタレプリケーションに関して重大な低下をもたらします。
 
-一般に、コードベースがメインの RoR アプリケーションの一部であれば、スキーマが RoR を通じて管理されており、コードがおそらく Rails コードベースとかなり密に結合しているため、ほとんどの場合すでにメインの PostgreSQL データベースを使用しています。しかし、新しいエンティティは慎重に管理される必要があります。可用性を確保するために、容量計画の懸念に対処する必要があるからです。開発の [Database Group](/handbook/engineering/data-engineering/database-excellence/database-frameworks/) と [Infrastructure Platforms チーム](/handbook/engineering/infrastructure-platforms/) は、この点での最良の情報源です。これは Redis にも当てはまります。
+一般に、コードベースがメインの RoR アプリケーションの一部であれば、スキーマが RoR を通じて管理されており、コードがおそらく Rails コードベースとかなり密に結合しているため、ほとんどの場合すでにメインの PostgreSQL データベースを使用しています。しかし、新しいエンティティは慎重に管理される必要があります。可用性を確保するために、容量計画の懸念に対処する必要があるからです。[Database Architecture](/handbook/engineering/data-engineering/database-excellence/database-architecture/) チームと [Infrastructure Platforms チーム](/handbook/engineering/infrastructure-platforms/)は、この点での最良の情報源です。これは Redis にも当てはまります。
 
 ### 例外
 
@@ -69,10 +69,11 @@ GitLab は [単一のデータストア](/handbook/product/categories/gitlab-the
 
 ### リレーショナル (PostgreSQL)
 
-アプリケーションがメインの RoR アプリケーションのコードベースの **一部ではない** 場合 (たとえば、[Container Registry](https://gitlab.com/gitlab-org/container-registry)、[Praefect](https://gitlab.com/gitlab-org/gitaly)、[Geo Tracking Database](https://docs.gitlab.com/ee/administration/geo/#geo-tracking-database))、別のデータベースが唯一の選択肢です。これが論理的なものか独立したクラスタに属するかは、スケールによります。
+アプリケーションがメインの RoR アプリケーションのコードベースの **一部ではない** 場合 (たとえば、[Container Registry](https://gitlab.com/gitlab-org/container-registry)、[Praefect](https://gitlab.com/gitlab-org/gitaly)、[Geo Tracking Database](https://docs.gitlab.com/ee/administration/geo/#geo-tracking-database))、別のデータベースが唯一の選択肢です。これが論理的なものか独立したクラスタに属するかは、スケールによります。これには、各サービスが自身のデータベースを所有するモジュール型サービスもすべて含まれます。
 
 | コードベース | トランザクションレート | ストレージ | データベース |
 | ----------- | ------------------- | ---------- | ---------- |
+| モジュール型サービス | 任意 | 任意 | **専用の**データベース |
 | メイン RoR | 低, 中 | 低, 中 | **メイン** データベース |
 | メイン RoR | 高 | 高 (>1TB) | **FD** データベース |
 | 任意 | 低 | 低 (<200GB) | **論理** データベース |
@@ -83,4 +84,4 @@ GitLab は [単一のデータストア](/handbook/product/categories/gitlab-the
 
 現在サポートされているデータストアエンジンではアプリケーションの要件を満たせず、新しいデータストアエンジンを環境に導入する必要がある場合があります。これらは非常にまれであるべきですが、一般的には、新しいテクノロジースタックを環境に統合する取り組み (たとえば、買収) や、データニーズが非常に特殊な場合 (たとえば、時系列データ) に発生します。
 
-デューデリジェンスとして、できる限り早く Infrastructure チームを巻き込む必要があります。新しいテクノロジーをサポートするには、トレーニング、デプロイ、設定、メンテナンス (アップグレード)、トラブルシューティングなどの観点で多様な作業が必要になるからです。
+デューデリジェンスとして、できる限り早く Infrastructure チームと [Database Architecture](/handbook/engineering/data-engineering/database-excellence/database-architecture/) チームに参加を求めてください。Database Architecture チームのデータ配置フレームワークは、私たちがサポートするデータストアエンジンを対象としています。新しいテクノロジーをサポートするには、トレーニング、デプロイ、設定、メンテナンス (アップグレード)、トラブルシューティングなどの観点で多様な作業が必要になるからです。

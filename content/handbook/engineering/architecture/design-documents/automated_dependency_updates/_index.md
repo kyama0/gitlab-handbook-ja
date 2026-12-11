@@ -6,14 +6,14 @@ authors: [ "@hacks4oats" ]
 coaches: [ "@mbenayoun" ]
 dris: [ "@cwidstrom", "@efeller" ]
 owning-stage: "~devops::application security testing"
-participating-stages: [ "~devops::application security testing" ]
+participating-stages: [ ~"devops::application security testing" ]
 toc_hide: true
-upstream_path: /handbook/engineering/architecture/design-documents/automated_dependency_updates/
-upstream_sha: "68426776f854464b95a942162d83ddb29afbcf7d"
-translated_at: "2026-09-04T11:43:17+09:00"
+upstream_path: "/handbook/engineering/architecture/design-documents/automated_dependency_updates/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T13:03:53+00:00"
 translator: claude
 stale: false
-lastmod: "2026-08-26T18:59:23+02:00"
+lastmod: "2026-12-04T17:21:53Z"
 ---
 
 <!-- Design Documents often contain forward-looking statements -->
@@ -180,6 +180,8 @@ CI/CD ジョブが API を介してマージリクエストを作成できない
 
 - `DependencyManagement::UpdateDependencyService`
 - `DependencyManagement::CreateMergeRequestService`
+
+**今後の拡張**：GitLab は原則として、新機能をモジュール化したサービスとして開発します。この機能のバージョン解決は、すでにモノリスの外にある[依存関係管理のオーケストレーターとアップデーター](https://gitlab.com/gitlab-org/security-products/dependency-management)の各プロジェクトで実行しています。`DependencyManagement` モジュールでのスケジュール設定やマージリクエスト作成の変更など、既存機能の改善は今後もモノリスで進められます。それを超える新機能は、原則としてモジュール化したサービスで開発してください。モノリスで開発する場合は、理由を新たな[決定](#decisions)として記録してください。
 
 ### イメージのメンテナンス
 

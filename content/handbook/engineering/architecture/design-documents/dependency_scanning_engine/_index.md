@@ -8,12 +8,12 @@ dris: [ "@nilieskou" ]
 owning-stage: "~devops::application security testing"
 participating-stages: []
 toc_hide: true
-upstream_path: /handbook/engineering/architecture/design-documents/dependency_scanning_engine/
-upstream_sha: 0ee1352c26e468fa8032143d735391a793de7086
-translated_at: "2026-04-27T00:00:00Z"
+upstream_path: "/handbook/engineering/architecture/design-documents/dependency_scanning_engine/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T13:03:53+00:00"
 translator: claude
 stale: false
-lastmod: "2026-02-23T17:17:32-05:00"
+lastmod: "2026-12-04T17:21:53Z"
 ---
 
 
@@ -215,7 +215,7 @@ flowchart TD
 
 **結果プレゼンター**: 標準化された脆弱性の発見事項をコンテキストに適した形式に変換し、各スキャンワークフローがその特定の要件（セキュリティレポート、IDE アラート、ポリシー決定など）に従って結果を処理できるようにします。
 
-### 決定事項
+### 決定事項 {#decisions}
 
 - [001: SBOM Vulnerability Scanner とパッケージメタデータデータベース](./decisions/001_gitlab_sbom_vulnerability_scanner.md)
 - [002: 継続的脆弱性スキャンの実装](./decisions/002_continuous_vulnerablity_scanning.md)
@@ -249,6 +249,15 @@ flowchart TD
 
 **E2E テストの複雑さの増加**: 分解されたアーキテクチャは、歴史的なモノリシックスキャナーと比較してより複雑なエンドツーエンドテストを必要とします。完全な依存関係の検出と脆弱性スキャンフローのテストには、複数のコンポーネント（アナライザー、パイプライン、GitLab インスタンス、認証トークンなど）の調整が必要で、単一の統合スキャナーのテストよりも開発と検証のワークフローが複雑になります。
 
+## モジュール化したサービスに関する方針 {#modular-services-direction}
+
+この設計では、統合エンジンを GitLab Rails アプリケーション内に配置します。設計の作成後、GitLab の開発方針が変わりました。新機能はモジュール化したサービスとして構築し、Rails モノリスでの作業は、バグ修正、既存機能の改善、信頼性、スケーラビリティ、コストに関するものに限ります。
+
+この方針は、この設計に次のように影響します。
+
+- **フェーズ 3 では改めて判断が必要です。** Dependency Firewall、IDE、Web IDE、パッケージレジストリでのスキャンは、新たなスキャンの利用場面です。それぞれの作業を始める前に、DRI は、その場面でエンジンを Rails 内で使用するか、モジュール化したサービスを経由して使用するかを再検討し、結果を新たな[決定事項](#decisions)として記録します。
+- **Runway を使用する代替案も検討対象です。** 以前は Runway が GitLab のすべてのデプロイ形態に対応していなかったため、採用を見送りました。その判断の根拠となった要件は、今もすべての選択肢に適用されます。すべてのスキャンの利用場面で結果が一致すること、Package Metadata Database にアクセスできること、Self-Managed、Dedicated、エアギャップ環境のインストールに対応することが必要です。
+
 ## 検討された代替ソリューション
 
 ### コンテキスト固有の実装の維持
@@ -269,7 +278,7 @@ flowchart TD
 
 **デメリット**: Runway はすべての GitLab デプロイタイプをサポートしておらず、追加のインフラの複雑さが必要で、ネットワーク依存関係が導入される。
 
-**決定事項**: 現在のユニバーサルデプロイ要件に適していません。すべての GitLab 環境でクラウドネイティブソリューションが成熟する将来のフェーズで検討できます。
+**決定事項**: 現在のユニバーサルデプロイ要件に適していません。すべての GitLab 環境でクラウドネイティブソリューションが成熟する将来のフェーズで検討できます。この決定は、モジュール化したサービスが標準になる前のものであり、フェーズ 3 の前に再検討が必要です。[モジュール化したサービスに関する方針](#modular-services-direction)を参照してください。
 
 ### スタンドアロンコンポーネント配布
 
@@ -299,6 +308,7 @@ flowchart TD
 - 統合エンジンを新しいスキャンコンテキスト（依存関係ファイアウォール、IDE 統合、Web IDE、パッケージレジストリ）に拡張する
 - 統合エンジンとその依存関係のユーザーエクスペリエンスと堅牢性を強化する
 - 大量コンテキスト向けの非同期スキャンパターンを開発する
+- 新たな利用場面にエンジンを拡張する前に、そこで Rails 内のエンジンを使用するか、モジュール化したサービスを経由するかを決めます。[モジュール化したサービスに関する方針](#modular-services-direction)を参照してください
 
 ### フェーズ 4: クラウドネイティブ進化（将来）
 

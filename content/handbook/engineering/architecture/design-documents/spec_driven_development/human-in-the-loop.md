@@ -8,9 +8,9 @@ authors: [ "@vanessaotto" ]
 owning-stage: "~devops::plan"
 toc_hide: true
 upstream_path: "/handbook/engineering/architecture/design-documents/spec_driven_development/human-in-the-loop/"
-upstream_sha: "c376e869c4e8737e946fb52ff739963c44730e6d"
-lastmod: "2026-11-25T09:01:50+01:00"
-translated_at: "2026-11-26T08:13:28+09:00"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-10T10:45:12+01:00"
+translated_at: "2026-12-11T22:10:32+09:00"
 translator: "codex"
 stale: false
 ---
@@ -45,7 +45,7 @@ SDD の詳細は、[Spec-Driven Development](_index.md)を参照してくださ�
 
 質問が解決した後、スレッドへの返信と解決の権限を持つユーザーは、**Change answer** を選択して、提示された別の選択肢を選べます。これにより新しい回答の返信を投稿し、スレッドを解決済みに保ったまま、対応する決定を更新します。選択肢から入力した回答への変更には、まだ対応していません（[マージリクエスト 266042](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/266042)）。
 
-再開する権限と、回答を提供する資格は別です。再開サービスは、ワークアイテムの更新権限と、プロジェクトでのリモートフローの利用可否を確認し、元のフロー所有者の ID を使用します。新しい CI フローの開始には、別途 Developer レベルの権限チェックがあります。ロールポリシーの整合は、[Issue 634208](https://gitlab.com/gitlab-org/gitlab/-/work_items/634208)で追跡しています。再開サービスが含めるのは、プロジェクトで Guest より上のロールを持つユーザーの返信のみです。Guest 以下のロールからの返信は、その作成者がワークアイテムを更新して **Continue** を選択できる場合でも除外します。
+再開する権限と、回答を提供する資格は別です。再開するには、再開するユーザー自身の GitLab Duo へのアクセス権を含め、フローの開始時と同じ権限が必要です。その確認後、フローは元の所有者の ID で再開します。[ライフサイクルと安全性](workplan-flow.md#lifecycle-and-safety)を参照してください。再開サービスは、Developer 以上のロールを持つユーザーの返信のみを取り込みます。それより下位のロールからの返信は、投稿者がそのスレッドを解決できる場合でも除外されます。
 
 再開するために、スレッドを解決する必要はありません。サービスは、解決済みと未解決の両方のスレッドから、質問のペイロードに対する有効な返信を収集します。未回答の質問は再開を妨げません。有効な返信がない場合、フローには、最も妥当と考えられる仮定に基づいて続行するよう指示します。説明の追加を求めるリクエストは、別の経路に従います。ユーザーが説明を編集し、**Continue** によって元の目標で調査を再開します。
 
@@ -53,9 +53,9 @@ SDD の詳細は、[Spec-Driven Development](_index.md)を参照してくださ�
 
 ## 質問間の移動 {#question-navigation}
 
-フローが入力を待っている間、Implementation ウィジェットは、未解決の質問の件数と、前後の質問への移動機能を表示します。固定ヘッダーにも、質問間の移動機能を表示します。解決済みのスレッドはスキップします。カードから回答すると、次のポーリングを待たずにウィジェットを更新します（[Issue 608855](https://gitlab.com/gitlab-org/gitlab/-/work_items/608855)、[Issue 628347](https://gitlab.com/gitlab-org/gitlab/-/work_items/628347)、[Issue 631032](https://gitlab.com/gitlab-org/gitlab/-/work_items/631032)）。
+フローが入力を待っている間、Implementation ウィジェットは、未解決の質問の件数と、前後の質問への移動機能を表示します。固定ヘッダーにも、質問間の移動機能を表示します。解決済みのスレッドはスキップします。カードから回答すると、次のポーリングを待たずにウィジェットを更新します（[Issue 608855](https://gitlab.com/gitlab-org/gitlab/-/work_items/608855)、[Issue 628347](https://gitlab.com/gitlab-org/gitlab/-/work_items/628347)、[Issue 631032](https://gitlab.com/gitlab-org/gitlab/-/work_items/631032)）。スレッド内のボタンで質問を解決したり未解決に戻したりした場合も、ウィジェットが更新されます（[マージリクエスト 272214](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/272214)）。
 
-バックエンドは、すべての実行を通じて未解決のフローノートのスレッドを集計する一方、移動機能では質問のペイロードで絞り込みます。そのため、進捗ノートや背景情報のリクエストが件数を水増しする可能性があります。また、Guest は、返信が再開時の目標に含まれないスレッドでも解決できます。カウンターは質問間の移動を補助するもので、権限チェックや再開の前提条件ではありません。
+バックエンドは、すべての実行を通じて、フローが作成した解決可能なノートのうち、スレッドが未解決のものを数えます。前後の質問に移動するときも同じ一覧を使います。質問のペイロードで絞り込むのは、再開サービスがフローに渡す回答をまとめるときだけです。フローの開始時にトリガーが投稿する進捗ノートは、セッションイベントとしてセッションに紐付けられるため、件数には含まれなくなりました（[マージリクエスト 275447](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/275447)）。フローが投稿するノートはそれぞれ別のスレッドを開始します。そのため、背景情報のリクエストなど、質問のペイロードを持たない他のフローノートも、スレッドが解決されるまでは件数に含まれます。Developer より下位のロールのユーザーでも、自分の返信が再開時の目標から除外されるスレッドを解決できます。カウンターは質問間の移動を補助するもので、権限チェックや再開の前提条件ではありません。
 
 ## 通知 {#notifications}
 
@@ -75,7 +75,7 @@ SDD の詳細は、[Spec-Driven Development](_index.md)を参照してくださ�
 ## 未解決の質問 {#open-questions}
 
 - **承認リクエスト**：1 回の実行で、実際の質問と、ツール呼び出しの承認リクエストの両方が生じる可能性があります。現在の考えでは、ディスカッションには質問のみを載せ、承認はフローを実行している人が確認できる場所に残します。
-- **仕様の更新**：解決済みの Duo の決定に基づいて説明を自動更新する機能は、開発中です（[Issue 633224](https://gitlab.com/gitlab-org/gitlab/-/work_items/633224)）。解決済みの Duo の決定に基づき、AI が生成した説明の更新を適用するバックエンドサービスは存在します。このサービスはクイックアクションを除去し、新しいメンションをエスケープしますが、まだ何からも呼び出されていません（[マージリクエスト 262147](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/262147)）。このサービスを呼び出し、説明のバージョンを決定にリンクする、提案中のバックエンドのイベントとワーカーは、引き続き未完了です。フロントエンドでの差分表示と、手動の決定でも説明を更新すべきかどうかは、[Issue 629471](https://gitlab.com/gitlab-org/gitlab/-/work_items/629471)で引き続き議論中です。
+- **仕様の更新**：ユーザーが Duo の質問に回答して解決すると、その回答がワークアイテムの説明に反映されます（[Issue 633224](https://gitlab.com/gitlab-org/gitlab/-/work_items/633224)）。決定の解決イベントを購読するワーカーが、決定を解決したユーザーとして説明更新サービスを実行します（[マージリクエスト 262164](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/262164)）。このサービスはクイックアクションを除去し、新しいメンションをエスケープします（[マージリクエスト 262147](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/262147)）。AI Gateway のプロンプトでは回答の影響を受ける箇所だけを変更するよう指示し、新しい回答と矛盾する決定はその回答で置き換えます（[マージリクエスト 7873](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/7873)）。同じワークアイテムの更新は排他リースを使って順番に処理します（[マージリクエスト 262164](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/262164)）。内部スレッドでの決定では説明を書き換えません（[マージリクエスト 274638](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/274638)）。更新に成功すると、新しい説明のバージョンを決定に保存し、実験的な `descriptionVersion` フィールドで公開します。すでにバージョンがある決定はスキップするため、イベントが再配信されても説明は再度書き換えられません（[マージリクエスト 262120](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/262120)）。バックエンドの主要なフローは完成しています。各決定での差分表示と、開いているページを再読み込みせずに新しい説明を表示する作業は、[Issue 629471](https://gitlab.com/gitlab-org/gitlab/-/work_items/629471)で追跡しています。手動の決定でも説明を更新するかどうかは、同じ Issue で引き続き検討しています。モデルが途中で切り詰めた出力を破棄する作業は、[Issue 643127](https://gitlab.com/gitlab-org/gitlab/-/work_items/643127)で追跡しています。
 - **未回答の質問**：フローは、明示的な **Continue** アクションを待ちます。このアクションでは、回答なしでも再開できます。未回答の質問を追跡して回答を促したり、片付けたりする機能はありません。
-- **返信せずに解決すること**：ワークアイテムの UI では、誰かが返信する前にディスカッションを解決できます。折りたたまれた返信ボックスに **Resolve thread** ボタンを表示し、返信フォームには **Resolve thread** チェックボックスを表示します（[マージリクエスト 259967](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/259967)、[マージリクエスト 263718](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/263718)）。通常のコメントは引き続き返信後にのみ解決可能となり、現在フローは通常のコメントを投稿しています。ディスカッションを直接投稿する作業は、[Issue 633575](https://gitlab.com/gitlab-org/gitlab/-/work_items/633575)で追跡しています。`workItemResolveWorkplanQuestions` ミューテーションは、フローの未解決のコメントを解決可能なスレッドに変換し、質問ノートを含むディスカッション全体を解決します。この処理でフローは再開しません（[マージリクエスト 263952](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/263952)、[マージリクエスト 270804](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/270804)）。各質問は `userPermissions` を公開し、UI は誰に解決する権限があるかを確認できます。このミューテーションを使用する[すべての質問を解決する](https://gitlab.com/gitlab-org/gitlab/-/work_items/631563)アクションは、引き続き未完了です。
+- **返信せずに解決すること**：ワークアイテムの UI では、誰かが返信する前にディスカッションを解決できます。折りたたまれた返信ボックスに **Resolve thread** ボタンを表示し、返信フォームには **Resolve thread** チェックボックスを表示します（[マージリクエスト 259967](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/259967)、[マージリクエスト 263718](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/263718)）。フローは各コメントを、個別に解決できるスレッドとして投稿します（[Issue 633575](https://gitlab.com/gitlab-org/gitlab/-/work_items/633575)）。質問として数えるのは解決可能なノートだけになったため、`workItemResolveWorkplanQuestions` ミューテーションは通常のコメントをスレッドに変換しなくなりました（[マージリクエスト 275447](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/275447)）。このミューテーションは、質問ノートを含むディスカッション全体を解決します。この処理でフローは再開しません（[マージリクエスト 263952](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/263952)、[マージリクエスト 270804](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/270804)）。各質問は `userPermissions` を公開し、UI は誰に解決する権限があるかを確認できます。**Resolve all questions** はこの仕組みを利用します。未解決の質問があり、ユーザーにそれを解決する権限がある場合は、Implementation ウィジェットと固定ヘッダーで **Continue** の代わりにメニューが表示されます。この操作は未解決の質問とそれに対応する決定をすべて解決し、スキップした質問を回答のない解決済みの質問として記録します。フローは再開しません（[マージリクエスト 269982](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/269982)、[Issue 631563](https://gitlab.com/gitlab-org/gitlab/-/work_items/631563)）。
 - **回答の資格**：解決済みの質問の件数を、再開サービスの返信に関する権限と整合させることです（[Issue 631546](https://gitlab.com/gitlab-org/gitlab/-/work_items/631546)）。

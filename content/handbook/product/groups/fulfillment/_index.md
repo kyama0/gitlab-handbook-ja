@@ -2,11 +2,11 @@
 title: Fulfillment ガイド
 description: "Fulfillment サブ部署は、ユーザー購入プロセスに影響を与えるシステム間のインフラストラクチャに責任を持ちます。"
 upstream_path: /handbook/product/groups/fulfillment/
-upstream_sha: "60c7f7007a58d8b0eb5fd007c3d067ff879f02f8"
-translated_at: "2026-12-04T22:08:33+09:00"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T22:17:12+09:00"
 translator: claude
 stale: false
-lastmod: "2026-12-01T18:38:58-05:00"
+lastmod: "2026-12-10T13:51:42-06:00"
 ---
 
 ## 主要な Fulfillment ドキュメントリンク {#key-fulfillment-documentation-links}
@@ -303,9 +303,9 @@ CustomersDot はプロビジョニング時に適格性を検証します。サ�
 
 ### Security Sprint：有料サブスクリプションのないトライアルへのクレジット付与 {#security-sprint-granting-credits-to-a-trial-without-a-paid-subscription}
 
-[Security at Machine Speed](https://about.gitlab.com/security-at-machine-speed/)の Security Sprint（リクエスト受付は 2026 年 11 月 13 日または承認 100 件到達時に終了）では、承認されたチームに Ultimate と Duo Agent Platform を 14 日間、無料クレジット付きで提供します。承認されたチームの多くは、GitLab.com Ultimate トライアルまたは Self-Managed Ultimate トライアルを利用している見込み客や Free ティアの組織で、有料サブスクリプションを持っていません。この場合、**Add Credits** フォームからトライアル専用のウォレットに直接クレジットを付与できるため、$0 の注文は不要です。
+[Security at Machine Speed](https://about.gitlab.com/security-at-machine-speed/)の Security Sprint（リクエスト受付は 2026 年 12 月 15 日または承認 100 件到達時のいずれか早い時点で終了）では、承認されたチームに Ultimate と Duo Agent Platform を 14 日間、無料クレジット付きで提供します。承認されたチームの多くは、GitLab.com Ultimate トライアルまたは Self-Managed Ultimate トライアルを利用している見込み客や Free ティアの組織で、有料サブスクリプションを持っていません。この場合、**Add Credits** フォームからトライアル専用のウォレットに直接クレジットを付与できるため、$0 の注文は不要です。
 
-この手順は Security Sprint の承認済みリクエストに限られ、2026 年 11 月 18 日から CustomersDot の本番環境で利用できます（フィーチャーフラグ `sales_assisted_trial_wallet_top_ups`）。Orbit はトライアルでは利用できないため、Sprint が Orbit に依存する場合に限り、引き続き Deal Desk を通じた $0 の注文が必要です（下記参照）。
+この手順は Security Sprint の承認済みリクエストに限られ、2026 年 11 月 18 日から CustomersDot の本番環境で利用できます（フィーチャーフラグ `sales_assisted_trial_wallet_top_ups`）。2026 年 12 月 3 日以降は、このクレジット付与によって GitLab.com のトライアルで Orbit も利用できるようになり、Orbit のための $0 の注文も不要になりました。Self-Managed のトライアルで利用できるのは DAP のみです（下記参照）。
 
 #### 対象となる条件 {#who-qualifies}
 
@@ -328,7 +328,7 @@ CustomersDot はプロビジョニング時に適格性を検証します。サ�
 1. [gitlab-org/fulfillment/meta](https://gitlab.com/gitlab-org/fulfillment/meta) で、[トライアルクレジットリクエストテンプレート](https://gitlab.com/gitlab-org/fulfillment/meta/-/blob/master/.gitlab/issue_templates/trial_credit_requests.md)を使ってトライアルクレジットリクエスト Issue を作成します。タイトルは `[Security Sprint] [Trial] <Customer Name>, <credits> credits, <date>` とします。Issue には、サブスクリプション名の代わりにトライアルの識別子を記載し、Security Sprint であることを明記して **14 days** を選択し、Salesforce の商談と評価条件への同意へのリンクを追加します。
 1. GitLab がユースケースごとに定めた Sprint のクレジット数に従ってリクエストします。承認は [リクエストテンプレート](https://gitlab.com/gitlab-org/fulfillment/meta/-/blob/master/.gitlab/issue_templates/trial_credit_requests.md)の初回トライアルの基準に従います。5,000 クレジットまでは SA Manager、SA Director、VP of Solutions Architecture のいずれかが承認し、5,000 クレジットを超える場合は CPMO が承認します。Slack での承認のスクリーンショットを Issue に追加します。
 1. [トライアルクレジットリクエスト用の Slack チャンネル](https://gitlab.enterprise.slack.com/archives/C0AC0TF748N)のワークフローを通じて Issue を提出します。
-1. プロビジョニングが完了したら、クレジットが利用可能になったことを顧客に伝えます。トライアルには `SoldTo` 連絡先がないため、**トライアルへの付与では確認メールは送信されません**。GitLab.com では、付与後に Secrets Manager が表示されるまで最大 1 時間かかることがあります（下記参照）。
+1. プロビジョニングが完了したら、クレジットが利用可能になったことを顧客に伝えます。トライアルには `SoldTo` 連絡先がないため、**トライアルへの付与では確認メールは送信されません**。GitLab.com では、付与後に Secrets Manager と Orbit が表示されるまで最大 1 時間かかることがあります（下記参照）。
 
 #### SA manager が CustomersDot Admin で行う作業 {#what-the-sa-manager-does-in-customersdot-admin}
 
@@ -367,7 +367,7 @@ CustomersDot はプロビジョニング時に適格性を検証します。サ�
 
 - **Duo Agent Platform**: 付与されたクレジットは、トライアルグループまたはインスタンスのすべてのユーザーが使えます。トライアルの使用量上限は付与されたクレジット数だけ自動的に引き上げられるため、標準のトライアル上限である 120 クレジットで Sprint が制限されることはありません。
 - **Secrets Manager（GitLab.com のみ）**: トライアルにクレジットを付与すると Secrets Manager も有効になります。クレジットが付与されたトライアルを GitLab に報告する CustomersDot の変更は、同じフィーチャーフラグの下で 2026 年 11 月 18 日にリリースされました。付与されたクレジットに残高があり、有効期限内であれば、グループのオーナーは **Secure** > **Secrets manager** から利用できます。Sprint 中の Secrets Manager の使用量はトライアルウォレットで計測されないため、Sprint のクレジットは消費されません。GitLab は次回の使用量パイプラインの実行まで CustomersDot の応答をキャッシュするため、付与後に Secrets Manager が表示されるまで時間がかかります。毎時実行のパイプラインでは最大 60 分、継続実行のパイプラインでは最大 20 分です。グループのオーナーが付与前にページを開いてアクセスを拒否されていた場合は、どちらもさらに 5 分かかります。設計は [Security Sprint トライアルウォレットの仕様](https://gitlab.com/gitlab-org/customers-gitlab-com/-/work_items/19800)を参照してください。Self-Managed トライアルではクレジットの付与の有無にかかわらず Secrets Manager を利用できません。
-- **Orbit**: トライアルでは利用できません。Orbit には有料サブスクリプションが必要なため、Sprint で Orbit を使う見込み客には引き続き $0 の注文手順が必要です。
+- **Orbit（GitLab.com のみ）**：2026 年 12 月 3 日以降、トライアルにクレジットを付与すると Orbit も利用可能になります。CustomersDot はクレジット付与済みのトライアルを Orbit トライアルとして GitLab に通知します。グループの Owner が **Settings** > **GitLab Orbit** で有効にします。利用可能になるまでの時間は Secrets Manager と同じで、付与後最大 1 時間です。Sprint 期間中、Orbit の使用量はトライアルウォレットの課金対象外です。クレジットの付与期限が切れるかトライアルが終了すると、GitLab は Orbit トライアルを終了します。GitLab.com のトライアルを利用中の見込み客には、$0 の注文も Orbit トライアルの個別申請も不要です。Self-Managed のトライアルでは、クレジット付与の有無にかかわらず Orbit は利用できません。
 - **Ultimate の機能**: Ultimate トライアル自体で提供されます。クレジットの付与には含まれません。
 - クレジットは、選択した有効期限またはトライアル終了日のうち、早いほうの日付に期限切れになります。同じトライアルへの再付与も可能で、有効期限は共通です。
 

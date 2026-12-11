@@ -1,11 +1,11 @@
 ---
 title: "SRE オンボーディング"
 upstream_path: "/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/sre-onboarding/"
-upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
-translated_at: "2026-12-09T12:59:14+00:00"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T22:17:12+09:00"
 translator: codex
 stale: false
-lastmod: "2026-12-07T18:18:18Z"
+lastmod: "2026-12-10T16:46:50Z"
 ---
 
 ## オンボーディングテンプレート {#onboarding-template}
@@ -187,7 +187,8 @@ GitLab の他の部分とやり取りするための標準ツールに加えて�
 必須ツール
 
 1. [Homebrew](https://brew.sh)
-1. [SSH、適切に設定済み](https://gitlab.com/gitlab-com/gl-infra/infrastructure/blob/master/onboarding/ssh-config)
+1. [ランブックのヘルパースクリプトの手順](https://gitlab.com/gitlab-com/runbooks#running-helper-scripts-from-runbook)に従ってインストールした `glsh`
+1. `glsh ssh-config --user YOUR_SSH_USER` を実行し、[踏み台サーバーへのアクセス用に設定した SSH](https://runbooks.gitlab.com/bastions/ssh-config/)
 1. [chef, knife, berkshelf](https://docs.chef.io/workstation/install_workstation/)
 1. kubectl (`brew install kubernetes-cli`)
 1. セットアップとサインインを済ませた AI コーディングエージェント。すべてのエンジニアがエージェントを使ってソフトウェアを書き、テストし、改善します。[承認済みの AI ツール](https://internal.gitlab.com/handbook/ai-security-at-gitlab/ai-tool-catalog/)とその[セットアップガイド](https://internal.gitlab.com/handbook/ai-security-at-gitlab/guides/setup-guides/)、エージェントとの作業方法を説明する [AI 支援開発プレイブック](/handbook/engineering/workflow/ai-assisted-development/)を参照してください。チームが Software Factory を導入したら、実務で使ってください。

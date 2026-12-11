@@ -2,10 +2,10 @@
 title: "DAP ツールの SSoT としての MCP サーバー：ネイティブツールと MCP ツールのペア"
 description: "MCP ツールで置き換え可能なネイティブ DAP ツールを、各ペアに必要な作業量ごとにまとめます。"
 toc_hide: true
-upstream_path: /handbook/engineering/architecture/design-documents/mcp_server_ssot_for_dap_tools/pairs/
-upstream_sha: e645aac6dc6fbb0b759b92ed32f016aaed5ef4b8
-lastmod: "2026-11-19T20:26:03-05:00"
-translated_at: "2026-11-20T21:19:00Z"
+upstream_path: "/handbook/engineering/architecture/design-documents/mcp_server_ssot_for_dap_tools/pairs/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-09T11:22:49-05:00"
+translated_at: "2026-12-11T13:07:49+00:00"
 translator: codex
 stale: false
 ---
@@ -49,6 +49,7 @@ MCP ツールの `tool_aliases` に、ネイティブツール名がすでに含
 | `create_branch` | `add_branch` | なし |
 | `gitlab_merge_request_search` | `list_merge_requests` | `author_id`、`assignee_id`、`reviewer_id`、`scope: all`。ネイティブツールは検索ではなく、マージリクエスト一覧の API を呼び出します。 |
 | `create_vulnerability_issue`, `confirm_vulnerability`, `dismiss_vulnerability`, `revert_to_detected_vulnerability`, `update_vulnerability_severity` | `save_vulnerability` | MCP ツールでは `action` が必須ですが、エイリアスでは設定されません。`create_vulnerability_issue` と `update_vulnerability_severity` は `vulnerability_ids` にリストを受け取り、MCP ツールは 1 つの `vulnerability_id` を受け取ります。 |
+| `attach_security_scan_profile` | `attach_scan_profile` | `mode` と `security_scan_profile_ids` の扱いが異なります。MCP ツールは `security_scan_profile_id` を 1 つ受け取ります。`mode` を指定しない場合、ミューテーションは `SET` を実行し、対象に設定されている同じスキャン種別のほかのプロファイルを削除します。ネイティブツールは `12` や `sast` など、`gid://` の付かない ID も受け付けます。 |
 
 ## 先に作業が必要 {#needs-work-first}
 
