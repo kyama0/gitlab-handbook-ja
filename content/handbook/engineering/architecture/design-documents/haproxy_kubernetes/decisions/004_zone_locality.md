@@ -4,16 +4,16 @@ title: "Kubernetes 上の HAProxy ADR 004：ゾーン内へのトラフィック
 description: "VM と同様に、Pod が自身のゾーン内にトラフィックをルーティングする方法。"
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/haproxy_kubernetes/decisions/004_zone_locality/
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-lastmod: "2026-10-28T12:06:40Z"
-translated_at: "2026-11-01T18:10:38+00:00"
+upstream_sha: "c5e5dbe7c3202ba17deed4eaa1f9b5922e8a2240"
+lastmod: "2026-12-10T14:36:00Z"
+translated_at: "2026-12-11T11:38:02+00:00"
 translator: codex
 stale: false
 ---
 
 ## ステータス {#status}
 
-承認済み、進行中です。
+実装済みです。
 
 ## ステークホルダー {#stakeholders}
 
@@ -94,6 +94,8 @@ graph TB
   プロビジョニングもブートストラップも行いません。停止したゾーンのバックエンドは
   `backup` サーバーが処理します。これは HAProxy のゲームデーが
   対象としている障害であり、もはや再構築は必要ありません。
+- 各ゾーンに振り分けられる新規接続の割合は、そのゾーンのノード数に応じて決まります。外部ロードバランサーでは、各ノード上の Pod 数に応じて重みを付けます。既存の接続は移動しません。あるゾーンの Deployment を再起動すると、そのゾーンが処理する接続の割合は 5 〜 15 分間、通常の約 3 分の 1 になります。各ゾーンの HPA はそのゾーンの Pod だけを見て動作するため、3 つのゾーンで Pod 数が異なることがあります（[ADR 003](003_release_topology.md#scaling)）。
+- `ci` の Service では `trafficDistribution: PreferSameZone` を設定します（[ADR 007](007_ci_network_placement.md)）。
 
 ## 検討した代替案 {#alternatives-considered}
 

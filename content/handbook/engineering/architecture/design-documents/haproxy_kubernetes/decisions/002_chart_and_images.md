@@ -4,16 +4,16 @@ title: 'Kubernetes 上の HAProxy ADR 002：チャートとイメージ'
 description: "Helm チャート、コンテナイメージ、およびコンテナ向けに変更する HAProxy の設定。"
 toc_hide: true
 upstream_path: "/handbook/engineering/architecture/design-documents/haproxy_kubernetes/decisions/002_chart_and_images/"
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-lastmod: "2026-10-27T18:33:27Z"
-translated_at: "2026-11-01T06:49:50+00:00"
+upstream_sha: "c5e5dbe7c3202ba17deed4eaa1f9b5922e8a2240"
+lastmod: "2026-12-10T14:36:00Z"
+translated_at: "2026-12-11T11:35:28+00:00"
 translator: codex
 stale: false
 ---
 
 ## ステータス {#status}
 
-承認済み、進行中。
+実装済みです。
 
 ## ステークホルダー {#stakeholders}
 
@@ -47,8 +47,7 @@ Chef ロールの JSON から生成します。ゾーンごとのバックエン
 チャートは、gl-infra/charts 内の `gitlab/haproxy` です。その場所の他のチャートと同じように、
 ops レジストリに公開します。チャート名、argocd/apps のパス、名前空間、ノードプールの
 ラベルは `haproxy` です。`ci` リリースのプールには、`haproxy-ci` というラベルを付けます
-（ADR 007）。メトリクスカタログのサービスは、
-引き続き `frontend` です（ADR 006）。
+（[ADR 007](007_ci_network_placement.md)）。メトリクスカタログのサービス名も `haproxy` です（[ADR 006](006_observability.md)）。
 
 ```mermaid
 graph TB
@@ -87,47 +86,30 @@ graph TB
 
 ### チャートが生成するもの {#what-the-chart-renders}
 
-- ゾーンごと：Deployment、CPU とメモリに基づく HPA、および
-  PodDisruptionBudget。
-- リリースごと：1 つの `LoadBalancer` Service、PodMonitor、フリートの証明書で対象としていないホスト名のための cert-manager の
-  Certificates、マウントされた Secret が
-  変更されたときに Pod をローリング更新する Reloader のアノテーション、および HTTP エラーページ。
+- ゾーンごとに、Deployment、CPU を指標とする HPA、PodDisruptionBudget を生成します。
+- リリースごとに、1 つの `LoadBalancer` Service、PodMonitor、フリートの証明書の対象外となるホスト名用の cert-manager の Certificate（8 つのリリースに該当するものはありません）、マウントされた Secret の変更時に Pod をローリング更新する Reloader アノテーション、HTTP エラーページを生成します。
 - サイドカーとしてエージェントを配置します。Renovate が更新できるよう、イメージタグは値として
   指定します。
 - チェック用フロントエンドを無効にし、ロードバランサーの
   ヘルスチェックがそれを検知するのを待ってから、ソフトストップのために `SIGUSR1` を送る
   preStop フック。終了猶予期間は、`hard-stop-after 30m` をカバーします
-  （ADR 008）。
+  （[ADR 008](008_rollouts.md)）。
 
 ### 設定の配置場所 {#where-the-config-lives}
 
 チャートは、`tpl` を通じて設定を 1 つの文字列として受け取ります。テンプレート
 とパラメーターは argocd/apps の値です。クックブックの
 テンプレートからセクションごとに移植し、VM の設定との差分を
-比較しました。VM を廃止するまでは、設定は VM 用の
-クックブックと Pod 用の argocd/apps の 2 か所に存在し、一方への変更は
-他方にも反映する必要があります。生成された 2 つの設定の差分で、
-乖離を検出します。生成された設定は ConfigMap に書き込みます。Pod テンプレートのチェックサム
-アノテーションにより、設定変更はローリングデプロイになります
-（ADR 008）。レビュー時の確認対象は、MR 内の生成結果の差分です。
-HAProxy が受け付けない設定では startup probe が失敗し、
-古い Pod が引き続きトラフィックを処理する状態でロールアウトが停止します。
+比較しました。生成された設定は ConfigMap に書き込みます。Pod テンプレートのチェックサムアノテーションにより、設定変更はローリングデプロイになります（[ADR 008](008_rollouts.md)）。レビュー時には、MR 内の生成結果の差分を確認します。HAProxy が設定を受け付けない場合は起動プローブが失敗し、旧 Pod が引き続きトラフィックを処理する状態でロールアウトが停止します。
 
 Cloudflare のオリジンプル CA は、公開 CA で、現在はクックブックのファイルです。
 チャートに含め、設定用 ConfigMap に書き込みます。
 
 ### コンテナ向けに変更する設定 {#what-changes-in-the-config-for-a-container}
 
-- カーネルは、2 つの例外を除きデフォルト設定で実行します。VM では、Cloudflare が前段に配置される以前からの
-  12 個ほどの `net.*` sysctl を設定しています。
-  それぞれが何を変えたのか、記録がありません。ソケットバッファーの
-  最大値はノードプールで設定します。listen backlog の sysctl
-  （`somaxconn`、`tcp_max_syn_backlog`）は、Pod の sysctl とします。Pod の
-  ネットワーク名前空間のデフォルト値 1024 によって、各リスナーのバックログが 1024 に制限されるためです。
-  VM では 50000 です。Dataplane V2 クラスターでは輻輳制御を設定できないため、
-  Cloudflare の背後では、BBR ではなく cubic を使用します。
-  それ以外は、負荷をかけた `gstg` で差が確認された場合にのみ
-  追加します。
+- VM で Chef が設定していた TCP の sysctl を、Pod の sysctl として設定します。対象は BBR 輻輳制御、`tcp_rmem`、`tcp_wmem`、`tcp_notsent_lowat`、`tcp_slow_start_after_idle`、および listen バックログ（`somaxconn`、`tcp_max_syn_backlog`）です。pages と registry は Cloudflare を経由しないクライアントにも対応しており、cubic とデフォルトのバッファーを使うと、低速なクライアントはさらに遅くなり、接続のリセットが増えます。HAProxy のノードプールは `net.*` の sysctl を許可します。
+- `main-ssh` と `pages` は、`ip_local_port_range` を 10000 〜 65535 に設定します。この 2 つのリリースでは、バックエンドサーバーへの接続に使える送信元ポート数が上限を決めます。
+- HAProxy のノードプールでは、`nf_conntrack_max` を 1048576 に設定します。各ノードは、そのノード上の Pod のすべての接続を追跡します（[ADR 003](003_release_topology.md)）。
 - HAProxy は、`daemon` や `chroot` を使わずに非 root で実行し、IPv4
   のみにバインドします。VM はすべてのポートで IPv6 バインドを生成しますが、グローバル
   IPv6 アドレスがなく、すべてのバックエンドが IPv4 のため、現在それらのバインドには
@@ -138,6 +120,7 @@ Cloudflare のオリジンプル CA は、公開 CA で、現在はクックブ�
   次のチェック時に管理操作を上書きします。レジストリの
   `peers` セクションを削除します。VM はローカルノードだけでこれを生成するため、
   何もレプリケーションしていません。
+- セッションのレート制限（`rate-limit sessions`）を撤廃します。これはプロセス単位の値で、VM の台数に合わせて設定していました。registry のクライアント単位の制限は維持します。
 - `check_http`、`check_https`、`check_ssh` の監視用フロントエンドを、
   readiness probe と preStop のドレイン対象にします。kas の
   リリースには、`nbsrv(kas)` を見る新しい `check_kas` を追加します。VM のロード
@@ -157,9 +140,9 @@ ci-images は 3 つのイメージをビルドします。他のフリートの�
   組み込まれており、preStop フック用の `socat` も含まれています。VM が
   3.0 LTS ブランチを使用しているため、Pod でも同じものを使用し、プラットフォームとバージョンを
   一度に変更しないようにします。3.0 には、リクエストログで使用する JSON ログのエンコード機能があります
-  （ADR 006）。`init-state` の導入は
+  （[ADR 006](006_observability.md)）。`init-state` の導入は
   3.1 のため、startup probe には引き続き初期遅延が必要です
-  （ADR 008）。Renovate は、3.0 の範囲内でタグを更新します。
+  （[ADR 008](008_rollouts.md)）。Renovate は、3.0 の範囲内でタグを更新します。
   後で 3.2 より新しいバージョンに移行する場合、`ssh` と `kas` のフロントエンドの名前変更が必要です。
   3.3 はフロントエンドとバックエンドが同じ名前であることを認めず、そのバックエンド
   名はダッシュボードと agent-check のキーに含まれています。公式
@@ -172,7 +155,7 @@ ci-images は 3 つのイメージをビルドします。他のフリートの�
 - `haproxy-init` は、Pod の init コンテナ用イメージです。現在は、
   公式の `busybox` イメージに何も追加せずにラップしています。`ci`
   リリースは、その `ip` を使用して 2 つ目のインターフェースのルートを追加します
-  （ADR 007）。
+  （[ADR 007](007_ci_network_placement.md)）。
 
 ## 影響 {#consequences}
 
