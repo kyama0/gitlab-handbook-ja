@@ -2,11 +2,11 @@
 title: ツールとヒント
 simple_list: true
 upstream_path: /handbook/tools-and-tips/
-upstream_sha: d717b9da633f2989a0b1854384a69a0c31bae680
-translated_at: "2026-11-07T01:18:48+00:00"
+upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
+translated_at: "2026-12-12T07:53:35+09:00"
 translator: codex
 stale: false
-lastmod: "2026-11-05T22:58:40+01:00"
+lastmod: "2026-12-09T14:26:07-05:00"
 ---
 
 ## 概要 {#overview}
@@ -382,7 +382,7 @@ dotfiles を使用してシステムをカスタマイズし、すべての構�
 
 ### WorkFrom {#workfrom}
 
-[WorkFrom](https://workfrom.co/)は、リモートワークに優しいコーヒーショップやそのような場所のクラウドソースリソースです。
+[WorkFrom](https://workfrom.com/)は、リモートワークに優しいコーヒーショップやそのような場所のクラウドソースリソースです。
 
 ### Wi-Fi の使用 {#wi-fi-usage}
 

@@ -2,46 +2,51 @@
 title: "MR Risk Labeler"
 description: "MR Risk Labeler がマージリクエストを低・中・高リスクに評価する方法と、その評価によるレビュー・承認担当者の変化。"
 upstream_path: /handbook/engineering/architecture/non-linear-productivity/mr-risk-labeler/
-upstream_sha: "c376e869c4e8737e946fb52ff739963c44730e6d"
-lastmod: "2026-11-24T17:19:37-06:00"
-translated_at: "2026-11-26T08:13:28+09:00"
+upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
+lastmod: "2026-12-02T18:56:26-06:00"
+translated_at: "2026-12-12T08:13:22+09:00"
 translator: codex
 stale: false
 ---
 
 ## 概要 {#overview}
 
-MR Risk Labeler は、各マージリクエストを低、中、高リスクに評価します。この評価によって、必要な人間のレビューの程度を決めます。`gitlab-org/gitlab`（2026-11-16 から）、`ai-assist`、`gitlab-merge-request` で稼働しており、他のプロジェクトも[導入中](#pilot-projects)です。[Non-Linear Productivity チーム](/handbook/engineering/architecture/non-linear-productivity/)の [MR Bot](https://gitlab.com/groups/gitlab-org/-/work_items/24135) プロジェクトの一部です。
+MR Risk Labeler は各マージリクエストのリスクを低、中、高の 3 段階で評価します。必要な人によるレビューの程度は、この評価で決まります。`gitlab-org/gitlab` と、各プロジェクトのルールに `mode: live` が設定されているプロジェクトで稼働しています。他のプロジェクトでも[オンボーディングを進めています](#pilot-projects)。これは [Non-Linear Productivity チーム](/handbook/engineering/architecture/non-linear-productivity/)の [MR Bot](https://gitlab.com/groups/gitlab-org/-/work_items/24135) プロジェクトの一部です。
 
 Compliance が支持するエージェントによる承認経路はこれです。GitLab Duo が承認して作成者がマージするなど、他の経路は支持していません。チームが別のエージェントを使ってマージリクエストを承認している場合は、`#non_linear_productivity_initiatives` で相談してください。移行を支援します。
 
 ## 評価があなたにとって意味すること {#what-the-rating-means-for-you}
 
-![作成者とリスクごとのマージ可能者。低リスク：@gitlab-bot が承認し、Maintainer の作成者は自分でマージでき、それ以外の作成者は、人間のレビューなしに Maintainer にマージしてもらう必要があります。中リスク：Maintainer の経路を使用するプロジェクトでは、GitLab Duo に続いて @gitlab-bot が承認すれば、Maintainer の作成者は自分でマージできます。それ以外の作成者の場合は、人間の Maintainer が承認します。高リスク：自分でマージできず、人間の Maintainer が承認します。](/images/handbook/engineering/architecture/non-linear-productivity/mr-self-merge-risk-matrix.svg)
+![作成者とリスク別のマージ条件。低リスクの場合、@gitlab-bot が承認し、作成者がメンテナーまたはマージグループのメンバーであれば自分でマージできます。それ以外の作成者の場合はマージ権限を持つ人がレビューなしでマージします。中リスクの場合、メンテナー向けの経路を採用するプロジェクトでは、GitLab Duo、続いて @gitlab-bot が承認した後、メンテナーまたはマージグループのメンバーである作成者が自分でマージできます。それ以外の作成者には人間のメンテナーによる承認が必要です。高リスクの場合、作成者単独でのマージはできず、人間のメンテナーが承認します。](/images/handbook/engineering/architecture/non-linear-productivity/mr-self-merge-risk-matrix.svg)
 
-| 作成者 | 低 | 中 | 高 |
+| 作成者 | 低リスク | 中リスク | 高リスク |
 | --- | --- | --- | --- |
-| Maintainer ではない | `@gitlab-bot` が承認します。人間のレビューは不要ですが、Maintainer がマージします | 人間の Maintainer が承認します | 人間の Maintainer が承認します |
-| Maintainer | `@gitlab-bot` が承認し、あなたがマージします | GitLab Duo の承認後に `@gitlab-bot` が承認し、あなたがマージします（[Maintainer の経路](#how-approval-works)のみ） | 人間の Maintainer が承認します |
+| メンテナーでもマージグループのメンバーでもない | `@gitlab-bot` が承認し、マージ権限を持つ人が人によるレビューなしでマージ | 人間のメンテナーが承認 | 人間のメンテナーが承認 |
+| マージグループのメンバー | `@gitlab-bot` が承認し、作成者がマージ | GitLab Duo の後に `@gitlab-bot` が承認し、作成者がマージ（[メンテナー向けの経路](#how-approval-works)のみ） | 人間のメンテナーが承認 |
+| メンテナー | `@gitlab-bot` が承認し、作成者がマージ | GitLab Duo の後に `@gitlab-bot` が承認し、作成者がマージ（[メンテナー向けの経路](#how-approval-works)のみ） | 人間のメンテナーが承認 |
 
 ここでの Maintainer は、プロジェクトへの Maintainer または Owner アクセス権を持つすべての人を指します。
 プロジェクトの直接メンバー、親グループから権限を継承したメンバー、招待されたグループを通じて権限を得たメンバーが含まれます。
 
+マージグループは `gitlab-org/allowed-to-merge` です。その直接のメンバーは、Maintainer ロールを持っていなくても `gitlab-org/gitlab` の `master` にマージできます。この権限はそのプロジェクトにのみ適用されます。[自分がマージグループに所属しているかを確認するには？](#am-i-in-the-merge-group)を参照してください。
+
 すべてのリスクレベルで、次が適用されます。
 
 - いつでも人にレビューを依頼できます。
-- マージする前に、GitLab Duo の指摘を解決します。
-- `@gitlab-bot` の承認が有効なのは、[CODEOWNERS](https://gitlab.com/gitlab-org/gitlab/-/blob/master/.gitlab/CODEOWNERS) で `@gitlab-bot` を列挙しているエントリだけです。CI 設定やツールなど、他のパスには、引き続きコードオーナーが必要です。
-- 自分のマージリクエストを承認することはできず、マージを実行できるのは、マージ権限を持つ人（`gitlab-org/gitlab` では Maintainer）だけです。
-- push すると、`@gitlab-bot` の承認は取り消され、新しいコミットを再評価します。
+- GitLab Duo の指摘はマージ前に解消してください。
+- `@gitlab-bot` の承認が有効なのは、[CODEOWNERS](https://gitlab.com/gitlab-org/gitlab/-/blob/master/.gitlab/CODEOWNERS) のエントリに `@gitlab-bot` が記載されている場合だけです。記載のないエントリが適用されるパスには、引き続きコードオーナーの承認が必要です。
+- マージを実行できるのはマージ権限を持つ人だけです。`gitlab-org/gitlab` では Maintainer とマージグループの直接のメンバーが該当します。
+- プッシュすると `@gitlab-bot` の承認は取り消され、新しいコミットが再評価されます。
+- [コードレビューのガイドライン](/handbook/engineering/workflow/code-review/#maintainer)に従い、SOX または FedRAMP の統制対象の変更は、評価にかかわらず人が承認する必要があります。
 
 ## 実行するタイミング {#when-it-runs}
 
-マージリクエストの作成時、準備完了にしたとき、push したときに実行します。ドラフト、クローズ済み、コミュニティからの貢献、フォークからのマージリクエスト、`~"automation:prevent-risk-flow"` ラベルがあるものは、スキップします。
+マージリクエストを開いたとき、準備完了にしたとき、コミットをプッシュしたとき、またはターゲットブランチを変更したときに実行されます。
+ドラフト、クローズ済み、コミュニティからの貢献、フォークからのマージリクエスト（依存関係更新ボット自身のフォークを除く）、`~"automation:prevent-risk-flow"` ラベルが付いたマージリクエストは対象外です。
 
 ## 評価の仕組み {#how-the-rating-works}
 
-各プロジェクトのルールは、評価するプロジェクト内ではなく、`CODEOWNERS` で保護した [`gitlab-merge-request/instructions/<project-id>/`](https://gitlab.com/components/agents-and-flows/gitlab-merge-request/-/tree/main/instructions) に置きます。マージリクエストが、自分を評価するルールを変更することはできません。
+各プロジェクトのルールは [`gitlab-merge-request/instructions/<project-id>/`](https://gitlab.com/components/agents-and-flows/gitlab-merge-request/-/tree/main/instructions) にあり、`CODEOWNERS` で保護されています。ルールは常にそのリポジトリのデフォルトブランチから読み込むため、評価対象のマージリクエストが自身を判定するルールを変更することはできません。
 
 1. 変更した各ファイルを、`docs`、`specs`、`db`、`code` などの**領域**に対応付けます。
 1. モデルが、各領域をその領域の**評価基準**に従って評価します。
@@ -56,40 +61,41 @@ Compliance が支持するエージェントによる承認経路はこれです
 
 | ラベル | 意味 |
 | --- | --- |
-| `~"gitlab-bot::risk::<tier>"` | 全体の評価です。これを使用します。 |
-| `~"gitlab-bot::auto-approve"` または `::manual-approve` | 人が必要かどうか |
+| `~"gitlab-bot::risk::<tier>"` | 総合評価。使用するのはこのラベルです。 |
+| `~"gitlab-bot::auto-approve"` または `::manual-approve` | 人による承認が必要かどうか |
 | `~"<area>-risk::<tier>"` | 各領域の評価 |
+| `~"gitlab-bot::category::project-rules"` | 適用したルールセット。プロジェクト固有のルールです。 |
+
+これらは本運用中のプロジェクトで使う名前です。本運用に入っていないプロジェクトでは、各ラベルに `test-` 接頭辞が付き、ラベルを受けて承認などが実行されることはありません。
 
 ラベラーは、各領域の評価とフィードバック用のリンクを記載した社内ノート（Reporter 以上に表示）も投稿します。
 
 ## 承認の仕組み {#how-approval-works}
 
-[`triage-ops`](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/triage/processor/mr_approval_flow/reconcile_approval.rb) が、`@gitlab-bot` として承認します。`triage-ops` が開始した実行による、現在のコミットの最新の評価についてのみ承認します。プロジェクトごとの設定は、[`config/mr_approval_flow.yml`](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/config/mr_approval_flow.yml) にあります。
+[`triage-ops`](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/triage/processor/mr_approval_flow/reconcile_approval.rb) が `@gitlab-bot` として承認します。承認の根拠にするのは、`triage-ops` 自身が開始した実行による、現在のコミットの最新評価だけです。プロジェクト別の設定は [`config/mr_approval_flow.yml`](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/config/mr_approval_flow.yml) にあります。評価するマージリクエストの範囲（`scopes`）、`@gitlab-bot` が承認するかどうか（`approve`）、さらに自動マージを設定する範囲（`auto_merge`）を定めます。
 
-- **低リスク：** `@gitlab-bot` が承認します。作成者が Maintainer ならマージでき、それ以外は Maintainer がレビューせずにマージします。自動マージを設定するのは、bot による依存関係の更新だけです。
-- **Maintainer の経路：** 低または中リスクと評価されたマージリクエストの作成者に、プロジェクトへの Maintainer または
-  Owner アクセス権があり、変更要求も bot によるコミットもなければ、GitLab Duo の承認後に `@gitlab-bot` が承認します。
-  直接付与、親グループからの継承、招待されたグループ経由のいずれのアクセス権も有効です。作成者がマージします。
-  この経路は、`gitlab-org/gitlab` など、`config/mr_approval_flow.yml` に
-  `maintainer_path` を設定しているプロジェクトで、`triage-ops` の
-  `MR_RISK_MAINTAINER_PATH` CI/CD 変数が `1` の間に限り適用されます。
+- **低リスク：** `@gitlab-bot` が承認します。作成者にマージ権限があれば自分でマージでき、なければ権限を持つ別の人がレビューなしでマージします。プロジェクトの `auto_merge` 設定の対象であれば、`@gitlab-bot` は自動マージも設定します。`gitlab-org/gitlab` ではボットによる依存関係更新のみが対象です。
+- **メンテナー向けの経路：** 低リスクまたは中リスクのマージリクエストで、作成者がプロジェクトの Maintainer または Owner 権限を持つ場合、GitLab Duo が評価対象のコミットを承認した後に `@gitlab-bot` が承認します。ただし、レビュアーが変更を要求しておらず、`@gitlab-bot` または GitLab Duo によるコミットがなく、フォークからのマージリクエストでもないことが条件です。権限は直接付与、親グループからの継承、招待されたグループ経由のいずれでも構いません。`gitlab-org/gitlab` の `master` が対象であれば、マージグループの直接のメンバーもこの経路を利用できます。マージは作成者が実行します。この経路が稼働するのは、`gitlab-org/gitlab` のように `config/mr_approval_flow.yml` で `maintainer_path` を設定したプロジェクトで、かつ `triage-ops` の CI/CD 変数 `MR_RISK_MAINTAINER_PATH` が `1` の場合だけです。[条件の一覧](#can-i-merge-my-own-medium-risk-merge-request)は FAQ を参照してください。
 
-push、ドラフトへの切り替え、評価ラベルの削除によって、承認を取り消します。
+プッシュまたはターゲットブランチの変更があると、承認は直ちに取り消されます。ドラフトへの切り替え、評価ラベルの削除、`~"automation:prevent-risk-flow"` または `~"Community contribution"` の追加でも同様です。メンテナー向けの経路では、GitLab Duo の承認が無効になった場合や、レビュアーが変更を要求した場合にも承認が取り消されます。
 
 ## 試行プロジェクト {#pilot-projects}
 
-ラベラーは、`gitlab-org/gitlab`、[`ai-assist`](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist)、`gitlab-merge-request` で稼働しています。他のプロジェクトは導入中です。その状況と、自分のプロジェクトを追加する方法は、[試行 Issue](https://gitlab.com/gitlab-org/gitlab/-/work_items/638927)にあります。導入するには、[導入手順](https://gitlab.com/components/agents-and-flows/gitlab-merge-request/#onboarding-a-project-to-the-mr-risk-labeler)に従います。コミュニティからの貢献と、フォークからのマージリクエストは対象外です。
+ラベラーは `gitlab-org/gitlab` と、`mr-risk-rules.yml` に `mode: live` と記載されたすべてのプロジェクトで稼働しています。
+[`instructions/README.md` のプロジェクト一覧](https://gitlab.com/components/agents-and-flows/gitlab-merge-request/-/blob/main/instructions/README.md)には、本運用前も含め、ルールのあるすべてのプロジェクトと各ルールへのリンクがあります。他のプロジェクトでもオンボーディングを進めています。試験運用の進捗は[パイロット用 Issue](https://gitlab.com/gitlab-org/gitlab/-/work_items/638927)（社内限定）で追跡しています。
+導入するには[オンボーディング手順](https://gitlab.com/components/agents-and-flows/gitlab-merge-request/#onboarding-a-project-to-the-mr-risk-labeler)に従ってください。
+コミュニティからの貢献と、依存関係更新ボット自身のフォークを除くフォークからのマージリクエストは対象外です。
 
 ## FAQ {#faq}
 
 ### リスクフローを再試行するには？ {#how-do-i-retry-the-risk-flow}
 
-- **`@gitlab-bot` が承認に使える評価を得るには：** マージリクエストをドラフトにして、再び準備完了にするか、コミットを push します。
-- **新しい評価だけを見るには：** `@ai-mr-risk-labeler-gitlab-org` とコメントします。ラベラーは、エージェントセッションへのリンクを返信します。この実行は承認につながらず、`@gitlab-bot` がすでに行った承認も取り消します。
+- **`@gitlab-bot` が承認に使える評価を得るには：** マージリクエストをドラフトにしてから再度準備完了にするか、コミットをプッシュします。
+- **新しい評価だけを確認するには：** プロジェクトの最上位グループに対応するラベラーのサービスアカウントをコメントでメンションします。たとえば `gitlab-org` 配下のプロジェクトでは `@ai-mr-risk-labeler-gitlab-org` です。このアカウントはラベラーが稼働するすべてのプロジェクトのメンバーで、名前は `ai-mr-risk-labeler-` から始まります。ラベラーはエージェントセッションへのリンクを返信します。この実行では承認は行われず、`@gitlab-bot` による既存の承認も取り消されます。
 
 ### マージリクエストに評価がないのはなぜですか？ {#why-does-my-merge-request-have-no-rating}
 
-ドラフト、コミュニティからの貢献、フォークからのマージリクエスト、`~"automation:prevent-risk-flow"` ラベルがあるもの、または、どの領域にも含まれないファイルに触れている可能性があります。通常のレビューを行います。
+ドラフト、コミュニティからの貢献、依存関係更新ボット以外のフォーク、`~"automation:prevent-risk-flow"` ラベル付きのいずれかに該当するか、どの領域にも該当しないファイルを変更した可能性があります。通常のレビューを受けてください。
 
 ### 評価が間違っているようです。どうすればよいですか？ {#the-rating-looks-wrong-what-do-i-do}
 
@@ -99,22 +105,28 @@ push、ドラフトへの切り替え、評価ラベルの削除によって、�
 
 Maintainer の経路で、以下をすべて満たす場合に限ります。
 
-- `gitlab-org/gitlab` と同様に、対象のプロジェクトで Maintainer の経路が有効になっています。
-  [`config/mr_approval_flow.yml`](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/config/mr_approval_flow.yml) の
-  `maintainer_path` を確認してください。
-- プロジェクトへの Maintainer または Owner アクセス権があります。直接付与、親グループからの継承、
-  招待されたグループ経由のいずれのアクセス権も有効です。
-- GitLab Duo が、評価対象のコミットを承認しました。
-- 誰も変更を要求していません。
-- `@gitlab-bot` または GitLab Duo によるコミットがなく、フォークからのマージリクエストではありません。
+- プロジェクトでメンテナー向けの経路が有効になっていること。`gitlab-org/gitlab` は該当します。[`config/mr_approval_flow.yml`](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/config/mr_approval_flow.yml) の `maintainer_path` を確認してください。
+- `triage-ops` の CI/CD 変数 `MR_RISK_MAINTAINER_PATH` が `1` であること。
+- プロジェクトの Maintainer または Owner 権限があること。直接付与、親グループからの継承、招待されたグループ経由のいずれでも構いません。`gitlab-org/gitlab` の `master` 宛てのマージリクエストでは、マージグループの直接のメンバーも対象です。
+- GitLab 上でターゲットブランチへのマージ権限があること。
+- GitLab Duo が評価対象のコミットを承認済みであること。
+- 誰も変更を要求していないこと。
+- `@gitlab-bot` または GitLab Duo によるコミットがなく、`Duo-Session:` トレーラーを含むコミットもないこと。
+- フォークからのマージリクエストではなく、`~"automation:prevent-risk-flow"` ラベルが付いていないこと。
 
 確実に判断するには、`@gitlab-bot` の承認と、**Maintainer の経路で承認した**ことを示す内部ノートを確認します。両方があればマージできます。なければ、人間の Maintainer が承認します。
 
 ### `@gitlab-bot` が承認したのに、マージできないのはなぜですか？ {#gitlab-bot-approved-so-why-cant-i-merge}
 
-- 変更したパスの CODEOWNERS エントリに `@gitlab-bot` が含まれておらず、引き続きコードオーナーの承認が必要な場合があります。
-- マージ権限がない可能性があります。Maintainer にマージを依頼してください。レビューは不要です。
-- GitLab Duo の指摘、未解決のスレッド、パイプラインを確認します。
+- 変更したパスに適用される CODEOWNERS エントリに `@gitlab-bot` が記載されていないと、コードオーナーの承認が引き続き必要です。
+- マージ権限がない可能性があります。権限を持つ人にマージを依頼してください。その人がレビューする必要はありません。
+- GitLab Duo の指摘、未解決のスレッド、パイプラインを確認してください。
+
+### 自分がマージグループに所属しているかを確認するには？ {#am-i-in-the-merge-group}
+
+[`gitlab-org/allowed-to-merge`](https://gitlab.com/groups/gitlab-org/allowed-to-merge/-/group_members)（社内限定）の直接のメンバーであれば所属しています。グループの Members ページには `gitlab-org` から継承されたメンバーも全員表示されますが、これらの人はマージグループのメンバーには該当しません。追加されると GitLab からメールが届きます。
+
+メンバーは一元管理されており、グループへのアクセス申請は受け付けていません。自分が対象になるはずだと思う場合は、Slack の `#non_linear_productivity_initiatives` で尋ねてください。
 
 ### 引き続き、人にレビューを依頼できますか？ {#can-i-still-ask-a-person-to-review}
 

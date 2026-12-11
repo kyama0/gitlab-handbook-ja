@@ -2,11 +2,11 @@
 title: "API Platform チーム"
 description: "API Platform チームは、GitLab のコントリビューターが顧客向けに発見しやすく安定した API を効率的に構築・維持できるよう支援します"
 upstream_path: "/handbook/engineering/infrastructure-platforms/developer-experience/api/"
-upstream_sha: "3dfe7f05ed4a09b9eb0c0f24cd7eb7f1ac83404d"
-translated_at: "2026-11-12T14:20:07+00:00"
+upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
+translated_at: "2026-12-12T07:58:30+09:00"
 translator: codex
 stale: false
-lastmod: "2026-11-11T10:41:57Z"
+lastmod: "2026-12-11T09:41:34-06:00"
 ---
 
 ## チームのスコープ
@@ -40,6 +40,8 @@ API Platform チームは GitLab を、顧客やエージェントが GitLab と
 - **Development（開発）**
   - コントリビューターが自動化ツールと舗装された道を使って、デフォルトで API を出荷
   - REST/GraphQL API 間の一貫性を促進するアーキテクチャ
+  - 新機能は原則としてモジュール化されたサービスとして構築するため、こうしたサービスの標準的な開発手順を整備する
+  - エージェントが API のコードを書くときもレビューするときも適用できるよう、API 標準を明確に文書化する
 
 これらのイニシアチブはフライホイール効果を生み出します。優れたドキュメンテーションが採用を促進し、廃止予定管理が信頼を構築し、データインサイトが改善を導き、開発ツールがそれらすべてを持続可能にします。
 
@@ -84,7 +86,7 @@ API Platform チームは、4 名のエンジニア（Staff 2 名、Intermediate
 
 ## 私たちの働き方
 
-API Platform チームは AMER および EMEA リージョンに地理的に分散しており、デフォルトで非同期に作業します。
+API Platform チームのメンバーは AMER と EMEA に分散しています。チーム内では同期的に、他のチームとは非同期で協働します。
 
 ### ミーティング
 

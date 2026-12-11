@@ -6,14 +6,14 @@ twitter_image_alt: GitLab's Social Media Handbook branded image
 twitter_site: gitlab
 twitter_creator: gitlab
 upstream_path: /handbook/marketing/corporate-communications/social-marketing/team-member-social-advocacy/
-upstream_sha: bc76a1a59f8b471f304263e712307581bdc7d128
-translated_at: "2026-09-04T20:50:53+09:00"
+upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
+translated_at: "2026-12-12T07:56:54+09:00"
 translator: claude
 stale: false
-lastmod: "2026-08-27T23:30:57+02:00"
+lastmod: "2026-12-09T15:16:54-05:00"
 ---
 
-Okta SSO で EveryoneSocial にログイン（リンクは後日）
+[Okta SSO](https://gitlab.okta.com) で EveryoneSocial にログインします。
 
 ## チームメンバーソーシャルメディアアドボカシーとイネーブルメント {#team-member-social-media-advocacy-and-enablement}
 
@@ -37,7 +37,7 @@ Okta SSO で EveryoneSocial にログイン（リンクは後日）
 - 投稿はソーシャルメディアマネージャーがブランド向けに行うようにスケジュールでき、作業を半自動化できる
 - スワッグやボーナスなどのインセンティブを含めやすい
 - キャリアアップ：ソーシャルメディアで業界コンテンツを共有することで、その分野でのソートリーダーとして見られるようになる - パーソナルブランドが強化される
-- 時間の節約 - Bambu を定期的にチェックし、1〜2 週間分のコンテンツを自分のチャンネルにスケジュールすることで、自分のソーシャルチャンネル上でソース集めや執筆、手動投稿に多くの時間を費やすことなく、たくさんの GitLab ストーリーを共有できる
+- 時間の節約 - EveryoneSocial を定期的にチェックし、1〜2 週間分のコンテンツを自分のチャンネルにスケジュールすることで、自分のソーシャルチャンネル上でソース集めや執筆、手動投稿に多くの時間を費やすことなく、たくさんの GitLab ストーリーを共有できる
 
 ### EveryoneSocial、私たちのソーシャルアドボカシーツール {#everyonesocial-our-social-advocacy-tool}
 
@@ -57,7 +57,7 @@ Okta にログインして EveryoneSocial のロゴタイルを探してくだ�
 
 </details>
 
-<details><summary>Bambu の中で何をすればいいですか？</summary>
+<details><summary>EveryoneSocial の中で何をすればいいですか？</summary>
 
 <p>
 EveryoneSocial にログインすると、あなた専用にキュレートされたストーリー集が表示されます。
@@ -92,39 +92,25 @@ EveryoneSocial にログインすると、あなた専用にキュレートさ�
 
 </details>
 
-<details><summary>EveryoneSocial を自動化できますか？</summary>
-
-<p>
-TBD
-</p>
-
-</details>
-
 #### EveryoneSocial アドボカシープログラムにおけるチームメンバーロール
 
 <details><summary>Admin（管理者）</summary>
 
 <p>
-GitLab ソーシャルチームがソーシャルアドボカシープログラムの管理者です。管理者はプログラムを運営するために必要な、当ツール BEveryoneSocial へのすべてのアクセス権を持っています。管理者は時にキュレーターとしても活動することがあります。
+GitLab ソーシャルチームがソーシャルアドボカシープログラムの管理者です。管理者はプログラムを運営するために必要な、当ツール EveryoneSocial へのすべてのアクセス権を持っています。管理者は時にキュレーターとしても活動することがあります。
 </p>
 <p>
  質問があったり詳しく知りたい場合は、`#social_media_action` Slack チャンネルでメッセージを送ることを検討してください。
 </p>
 </details>
 
-<details><summary>Curator（キュレーター、または Contributor）</summary>
+<details><summary>Moderator（または Curator）</summary>
 
 <p>
-キュレーターは、私たちのアドボカシーコンテンツ戦略を推進するために意図的に選定され、特定のチームメンバーが GitLab での通常業務の一環としてキュレーターの役割を引き受けるよう依頼されます。GitLab というブランドや製品のあらゆる領域を代表するキュレーターを置き、共有に値する関連コンテンツのリストをキュレートします。
+アドボカシーのコンテンツ戦略を推進するため、Moderator に適したチームメンバーを選び、GitLab の日常業務の一環としてこの役割を依頼します。ブランドと製品の各領域を代表する Moderator が、ソーシャルメディアで共有する価値のある関連コンテンツを選びます。
 </p>
 <p>
-キュレーターはすべての Reader（リーダー）アクセス権を持つほか、ストーリーをキュレートし、Manager または Admin に承認のために提出する能力を持ちます。
-</p>
-<p>
-キュレータープログラムや最新ニュースと連絡を取り合うために、#social-advocacy-curators Slack チャンネルに参加してください。このチャンネルはコンテンツキュレーターとして特定されたチームメンバー専用です。
-</p>
-<p>
-<a href="https://handbook.gitlab.com/handbook/marketing/corporate-communications/social-marketing/social-advocacy-curators/">あなたがキュレーターか、キュレーターになることに興味がある場合は、キュレーター専用のハンドブックページをご覧ください。</a>
+Moderator は Reader のすべてのアクセス権を持ちます。また、ストーリーを選定し、Moderator または Admin に承認を依頼できます。
 </p>
 
 </details>
@@ -132,25 +118,24 @@ GitLab ソーシャルチームがソーシャルアドボカシープログラ�
 <details><summary>一般チームメンバー（または Reader）</summary>
 
 <p>
-すべてのチームメンバーは、Stories フィードにアクセスし、自分のソーシャルネットワークに共有でき、Suggestions 機能を活用してリンクを Manager または Admin に送信して完全な Story キュレーションを依頼できます。
+すべてのチームメンバーは Stories フィードの閲覧と自身のソーシャルネットワークへの共有ができます。Contribute 機能から Moderator または Admin にリンクを送り、ストーリーの選定と編集を依頼することもできます。
 </p>
 <p>
 EveryoneSocial へのアクセスは Okta タイル経由で提供されます。Okta にログインして EveryoneSocial のロゴタイルを探してログオンしてください。
-</p>
-<p>
-プログラムや最新ニュースと連絡を取り合うために、#social-advocacy Slack チャンネルに参加してください。
 </p>
 
 </details>
 
 ### EveryoneSocial でチームメンバーが共有するコンテンツの提案 {#suggesting-content-for-team-members-to-share-on-everyonesocial}
 
-**更新予定**
-コンテンツキュレーターのチームが、関連性が高くフレッシュなコンテンツを定期的にチーム全員のために追加していますが、EveryoneSocial への追加を検討してほしいコンテンツ（主にサードパーティソース：あなた自身のブログやパートナーのウェブサイトリンク）に出会うことがあります。EveryoneSocial に追加するために管理者にコンテンツを提案する方法は次のとおりです。
+キュレーターチームは、チーム全員が共有できる新しい関連コンテンツを定期的に追加しています。外部の情報源、ご自身のブログ、パートナーのウェブサイトなど、EveryoneSocial に追加してほしいコンテンツを見つけたら、次の手順で管理者に提案してください。
 
-- 右上隅の +Suggest Story ボタンをクリック
-- ストーリー URL を貼り付けて Suggest Story をクリック
-- 管理チームが提案を確認します。承認した場合、あなたをそのコンテンツのキュレーターとしてマークします。
+1. 右上の Contribute ボタンをクリックします。
+2. Link などの投稿タイプを選択し、コンテンツを追加します。
+3. その内容が重要な理由と、チームメンバーに取ってほしい行動を短く記入します。
+4. 投稿に合うトピックを選択し、続行します。
+5. 共有時に使いたい文面を入力するか、提案された文面を確認し、レビューに提出します。
+6. 管理チームが提案を確認します。修正が必要な場合は、確認と再提出のため差し戻されることがあります。承認されるとコンテンツはライブラリに追加され、あなたがキュレーターとして記録されます。
 
 GitLab から発信される共有に適したコンテンツのほとんどは、すでにキュレートされていることに留意してください。
 
@@ -164,11 +149,11 @@ EveryoneSocial の使い方を高めて、コンテンツシェア、エンゲ�
 
 EveryoneSocial のコンテンツスケジューラー機能を使って、コンテンツを事前にスケジュールしましょう。あなたのタイムゾーンの通常業務時間中にスケジュールすることを検討してください - 業務日の開始時（午前 7〜10 時）、ランチタイム前後（午前 11 時〜午後 1 時）、業務日終了直後（午後 5〜7 時）。フォロワーにとって機能する時間帯は異なるかもしれません - 投稿パフォーマンスを確認し、異なる時間帯を試してどれが最も機能するかを見ることが重要です。
 
-ソーシャルメディアチャンネルでストーリーをスケジュールすることは、ソーシャルメディアでコンテンツをプロモーションする手作業の一部を自動化する最良の方法です。Bambu を確認してコピー候補を編集する手間は依然として必要ですが、「設定して忘れる」ことができ、短時間で 1〜2 週間分のソーシャル投稿をまとめてできます。これが Bambu でのスケジュール機能の見え方です。
+ストーリーの予約投稿を使えば、ソーシャルメディアでの告知作業の一部を自動化できます。EveryoneSocial で投稿を確認し、提案文を編集する必要はありますが、短時間で 1〜2 週間分の投稿をまとめて予約でき、あとは自動で公開されます。[EveryoneSocial の予約機能の動画](https://files.ferndesk.com/s/help_01M0XTTV8QC528W1VS641113JD/2026120819/KN0uDFlmsx82Y7GlIGw0PnAv-FEMqrEUKhGJP_DObpg/orgs/org_01M0XTTPJQHWXZS1BTPREACJQF/asset_01M8W2STZ56MCMGAAG9MF8NRAC.mp4)で操作方法を確認してください。
 
 #### 投稿コピーを自分の視点でカスタマイズ
 
-EveryoneSocial では推奨投稿コピーを含めていますが、本当にオーディエンスに響き目立つには、共有するコンテンツに対するあなたの視点を反映するように推奨投稿コピーをカスタマイズしましょう。ハッシュタグの使用、ハンドルのタグ付け、その他のソーシャルアドボカシーハンドブックで概説されているベストプラクティスを取り入れることを忘れないでください。そして、ツイートではコピーの 20 文字を変更する必要があるので、楽しみながらやってください。
+EveryoneSocial では推奨投稿コピーを含めていますが、本当にオーディエンスに響き目立つには、共有するコンテンツに対するあなたの視点を反映するように推奨投稿コピーをカスタマイズしましょう。ハッシュタグの使用、ハンドルのタグ付け、その他のソーシャルアドボカシーハンドブックで概説されているベストプラクティスを取り入れることを忘れないでください。
 
 プロのヒント：何を言うか迷ったら、「もしこのコンテンツを直接話して説明するなら、どう説明するだろう？」と考え、その答えをコピーのベースとして使ってみてください。人間のように聞こえる投稿には人々がよく反応します。
 
@@ -180,12 +165,10 @@ EveryoneSocial では推奨投稿コピーを含めていますが、本当に�
 
 ### 統合
 
-- 私たちは Salesforce と Slack への統合に積極的に取り組んでいます。
+#### Slack と EveryoneSocial {#slack-and-everyonesocial}
 
-#### Slack と EveryoneSocial（TBC）
-
-Slack 統合（WIP）により、EveryoneSocial ストーリーリンクを Slack にブロードキャストできるようになり、共有したい大きなニュースアイテムについてチームに先告知できるようになります。
-また、`TBD` を使用することで、Slack チャンネル内で EveryoneSocial の最新ストーリーをチェックでき、トップストーリーを表示するプライベートメッセージを受け取れます。
+Slack との連携により、EveryoneSocial のストーリーへのリンクを Slack に配信し、共有したい重要なニュースをチームに知らせることができます。
+管理者とモデレーターは、重要な投稿が公開されたら専用の Slack チャンネルに配信できます。EveryoneSocial のユーザーは Slack からその投稿を自分の LinkedIn または X アカウントで共有したり、予約投稿したりできます。
 
 #### Okta
 
@@ -201,9 +184,9 @@ Active Participation（アクティブ参加） - 任意のレポーティング
 
 Top Contributors（トップコントリビューター） トップコントリビューターを特定することは、最も機能するコンテンツの種類を理解するのに役立ち、トップコントリビューターを称えることはプログラムを魅力的に保つ良い方法です
 
-Organic reach（オーガニックリーチ） - チームメンバーアドボケイトが Bambu 経由で共有したコンテンツを見た人の数
+Organic reach（オーガニックリーチ） - チームメンバーアドボケイトが EveryoneSocial 経由で共有したコンテンツを見た人の数
 
-Engagement（エンゲージメント） - チームメンバーアドボケイトが Bamby 経由で共有したコンテンツに対して取られたアクションの数を測定（いいね、クリック、コメント、シェアなど）
+Engagement（エンゲージメント） - チームメンバーアドボケイトが EveryoneSocial 経由で共有したコンテンツに対して取られたアクションの数を測定（いいね、クリック、コメント、シェアなど）
 
 Ad value or equivalency（広告価値または等価値） - ブランドで測定するのと同様に、これは広告のドル価値で測定され、レポーティング期間における CPM + CPC の同等コストの合計で決定されます
 
@@ -215,55 +198,51 @@ Ad value or equivalency（広告価値または等価値） - ブランドで測
 
 #### GitLab で利用可能な個人を特定できるデータは何ですか？
 
-GitLab はあなたのソーシャルメディアプロフィール、アクション、コメント、DM、その他の要素に関する個人情報を一切受け取りません。ソーシャルメディアチャンネルを Bambu に接続すると、これらのソーシャルチャンネルで利用可能なすべての API を使用して、ソーシャルチャンネル上でコンテンツを自動的にスケジュール・公開する方法を提供します。また、*Bambu 経由でのみあなたが個人のソーシャルメディアチャンネルで公開した投稿に関するパフォーマンスメトリクスを、トップレベルでコンテキストなしにレビューする方法を提供します。
+EveryoneSocial にソーシャルメディアのプロフィールを接続すると、GitLab は接続したアカウントから以下に示す一部の情報のみを受け取ります。EveryoneSocial は各サービスの API を使って、それらのアカウントへの予約投稿と自動公開を可能にします。また、サービスに直接投稿した場合も、EveryoneSocial 経由で投稿した場合も、投稿のパフォーマンス指標の概要を確認できます。
 
-GitLab が受け取るデータは、EveryoneSocial 経由で公開したあなたの投稿について示します：
+GitLab は、接続したアカウントで直接公開した投稿と EveryoneSocial を通じて公開した投稿について、次のデータを受け取ります。
 
-- Reach（リーチ） - EveryoneSocial 経由で公開した投稿を見た人の数
-- Engagements（エンゲージメント） - EveryoneSocial 経由で公開した投稿に対して人々が取ったアクションの数；コメント、いいね、シェアなど
-- Clicks（クリック） - EveryoneSocial 経由で投稿で公開したリンクをクリックされた回数
+- Shares（共有数） - EveryoneSocial 経由で公開した投稿と、各ネットワークで直接公開した投稿の合計数
+- Impressions（インプレッション） - 投稿が表示された回数
+- Engagements（エンゲージメント） - コメント、いいね、共有など、投稿に対して取られたアクションの数
+- Clicks（クリック数） - リンクがクリックされた回数
+- Network（ネットワーク） - 接続したプロフィールのつながりとフォロワーの合計数
 
-*GitLab はあなたの投稿にいいねした人、投稿へのコメント内容、投稿をシェアした人、Bambu 経由で公開していない投稿に関するあらゆる情報を見ることはできません（つまり、あなたの個人活動はすべて引き続き個人のものです）。*
-
-以下は、個人のチームメンバーに紐づくデータの一覧です。再度、データの背後にあるコンテキストは見えず、これは EveryoneSocial 経由でスケジュール・公開されたコンテンツのみを対象とすることに留意してください。
+多くのユーザーが仕事用の LinkedIn アカウントを EveryoneSocial に接続しています。接続後は、[EveryoneSocial が LinkedIn アカウントでできることとできないこと](https://support.everyonesocial.com/linkedin-permissions-when-you-connect-what-everyonesocial-can-and-cannot-do-with-your-account-7aolf)を確認してください。
 
 #### 共有された投稿にプレビュー画像、タイトル、テキストが含まれないのはなぜですか？
 
 ストーリーに使おうとしているページに問題がある可能性があります。プレビュー画像、タイトル、テキストはページのフロントマターのデータによって決まり、ここに表示されるものを私たちが制御できない場合があります。[ソーシャルチャンネルが何の情報を取得するかを判断する方法について詳しくはこちら](/handbook/marketing/corporate-communications/social-marketing/admin/#data-needed-on-pages-in-order-for-links-to-work-on-social-media)
 
-#### Bambu にまだないコンテンツを、より良いレポーティングのために Bambu 経由で共有できますか？
+#### EveryoneSocial にまだないコンテンツを、より良いレポーティングのために EveryoneSocial 経由で共有できますか？ {#can-i-share-content-that-is-not-already-in-everyonesocial-through-everyonesocial-for-better-reporting}
 
 いいえ、この機能は有効化しておらず、ロードマップにもありません。
 
-#### 個別のコンテンツを Bambu に追加することを提案できますか？
+#### 個別のコンテンツを EveryoneSocial に追加することを提案できますか？ {#can-i-suggest-individual-pieces-of-content-be-added-to-everyonesocial}
 
-はい、ツールには提案機能が組み込まれています。画面の左上に `Suggest Story` ボタンが表示されます。ただし、コンテンツのキュレーションを担当するキュレーターのアクティブなグループがあります。チームには、[既に DRI が設定されているトピック](/handbook/marketing/corporate-communications/social-marketing/social-advocacy-curators/#current-list-of-curators) からは提案を控えるようお願いしています。あるコンテンツが追加されるべきだと考える場合は、トピックの DRI に連絡してください。彼らがそのトピックの担当者です。チームメンバーの提案を採用するかどうかは完全にソーシャルチームおよび／または特定トピックの DRI の裁量に委ねられ、他にプロモートしているもの、そのトピックでより重要なコンテンツがあるかなどによって主観的に決まります。
+はい。画面右上の `Contribute` ボタンから提案できます。コンテンツの選定はキュレーターが担当しています。レビューに提出する前に提案について質問があれば、Slack の `#social_media_action` チャンネルでチームにお問い合わせください。採用の判断はソーシャルチームやそのトピックの担当モデレーターに一任されています。その時点で告知している内容や、同じトピックにより重要なコンテンツがあるかどうかなどを考慮します。
 
-提案は、コンテンツがチーム全体で Bambu 上で共有可能になるために必要な作業の最初の一部に過ぎないことに留意してください。基準のためのコンテンツ精査、法的レビュー、投稿用コピーの執筆、プラットフォーム上で利用可能にするためのリリースが必要です。提案を追加することはソーシャルチームとキュレーターチームに作業を増やすことになるので、価値あるものにしましょう！
+提案は、コンテンツがチーム全体で EveryoneSocial 上で共有可能になるために必要な作業の最初の一部に過ぎないことに留意してください。基準のためのコンテンツ精査、法的レビュー、投稿用コピーの執筆、プラットフォーム上で利用可能にするためのリリースが必要です。提案を追加することはソーシャルチームとキュレーターチームに作業を増やすことになるので、価値あるものにしましょう！
 
-#### EveryoneSocial は Salesforce に接続されていますか？
+#### EveryoneSocial のコンテンツはどこから来るのですか？ {#where-does-the-content-in-everyonesocial-come-from}
 
-私たちは Salesforce との統合に積極的に取り組んでいます。この統合により、Salesforce にとどまりながらコンテンツを表示してソーシャルチャンネルに共有できる利便性を提供します。
+EveryoneSocial のコンテンツは、キュレーターと呼ばれる GitLab チームメンバーが自分の担当領域で重要な情報を集め、紹介したものです。たとえば、セキュリティチームはセキュリティ関連の情報を、Developer Relations チームは Developer Relations 関連の情報を提供します。まだ扱っていない分野にチームが広めたいコンテンツがあれば、Slack の #social_media_action チャンネルでアイデアを共有してください。
 
-#### EveryoneSocial のコンテンツはどこから来るのですか？
+#### EveryoneSocial に［自分の関心トピック］に関するものがないのはなぜ？ {#i-dont-see-anything-about-your-topic-of-choice-in-everyonesocial-why-is-that}
 
-EveryoneSocial のコンテンツは、私たちがキュレーターと呼ぶ GitLab チームメンバーのグループから来ます。彼らは自分の業務領域で重要なコンテンツの調達と促進を支援します。セキュリティチームのメンバーがセキュリティ関連コンテンツを提供し、オールリモートチームがリモートワークに関するコンテンツを提供し、というふうに進みます。代表されていないフォーカス領域があり、チームが実際にプロモートしたいコンテンツを提供できる場合は、#social-advocacy-curators Slack チャンネルでアイデアを共有してください。なお、本プログラムの立ち上げから数ヶ月間は、トピックやキュレーターの追加を優先していないため、アイデアが素晴らしくても、追加の検討は今後のイテレーションに加える必要があります。[キュレータープログラムについて詳しくはこちら](/handbook/marketing/corporate-communications/social-marketing/social-advocacy-curators/)。
-
-#### EveryoneSocial に［自分の関心トピック］に関するものがないのはなぜ？
-
-これにはいくつかの理由が考えられます。トピックがすでに EveryoneSocial でカバーされている場合、DRI がまだこのコンテンツをレビューしていないか、他の作品を含めるほうが重要だと判断した可能性があります。トピックが Bambu でまだカバーされていない場合、それがプラットフォームに掲載されていない理由です。この時点で、#social-advocacy-curators Slack チャンネルでアイデアを共有していただければさらに議論できます。なお、本プログラムの立ち上げから数ヶ月間は、トピックやキュレーターの追加を優先していないため、アイデアが素晴らしくても、追加の検討は今後のイテレーションに加える必要があります。[キュレータープログラムについて詳しくはこちら](/handbook/marketing/corporate-communications/social-marketing/social-advocacy-curators/)。
+いくつかの理由が考えられます。EveryoneSocial ですでに扱っているトピックの場合、キュレーターがまだそのコンテンツを確認していないか、他の記事を優先した可能性があります。トピック自体をまだ扱っていない場合は、それが掲載されていない理由です。Slack の #social_media_action チャンネルでアイデアをお知らせいただければ、詳しく相談できます。
 
 #### EveryoneSocial とソーシャルアドボカシーの次のイテレーションには何が含まれますか？
 
-Sales：営業チームと営業隣接パートナーが、より良い結果を出すのに役立つコンテンツへのアクセスを得て、Salesforce などの使用ツールに接続できるようにすることに関心があります。
+Sales：営業チームと営業に関わるパートナーが、より良い成果を出すのに役立つコンテンツを利用できるようにしたいと考えています。
 
 Talent Brand：タレントアクイジションおよびタレントブランドチームと協力して、より多くの雇用主ブランドコンテンツをキュレートし、パイプラインでより良いタレントを確保できるようにしたいと考えています。
 
-これらのチームのいずれかに所属していて、これらのイテレーションを構築する時間を提供したい場合は、#social-advocacy-curators Slack チャンネルでソーシャルチームに連絡してください。
+これらのチームのいずれかに所属していて、これらのイテレーションを構築する時間を提供したい場合は、#social_media_action Slack チャンネルでソーシャルチームに連絡してください。
 
 ## ベストプラクティス
 
-GitLab 関連のソーシャルメディア投稿に Bambu を使用するためのベストプラクティスをいくつか紹介します。
+GitLab 関連のソーシャルメディア投稿に EveryoneSocial を使用するためのベストプラクティスをいくつか紹介します。
 
 ### 自分の声を使う
 
@@ -283,11 +262,11 @@ GitLab 関連のソーシャルメディア投稿に Bambu を使用するため
 - 長めのコピーは段落や 1 行に視覚的に分割するように努めましょう（絵文字／箇条書きでも）。例：
 
   ```text
-  GitLab has been a catalyst for change when it comes to the evolution of #DevSecOps.
+  An agent with unrestricted access can leak source code, tokens, or data.
 
-  That's why we were recognized as a challenger in the 2021 Gartner Magic Magic Quadrant for Application Security Testing! 🏆
+  GitLab Duo Agent Platform runs flows in a sandbox that limits their network and file system access to a baseline plus the domains you approve.
 
-  Learn more about this award. 👇
+  Learn how the sandbox works, which settings you control, and how to test your own rules. 👇
   ```
 
 ### 理想的な投稿の長さ
@@ -317,10 +296,7 @@ GitLab 関連のソーシャルメディア投稿に Bambu を使用するため
 
 当社サイトのブログを書いたり、最新リリースに貢献したり、ウェビナー／ウェブキャストに参加したりした場合は、自分のネットワークに伝えたいと思うはずです。これは公的領域でフォロワーや専門知識を構築する方法を提供するだけでなく、自分の作業に重要なプロモーションを加える素晴らしい方法でもあります。ソーシャルメディアでのプロモーションは GitLab ブランドチャンネルだけのものではありません。チームメンバーのサポートとアドボカシーを含む、取り組みのオーケストラです。
 
-### プロフィールアセット（更新予定）
-
-ソーシャルメディアのプロフィールアセットは [コーポレートマーケティングリポジトリ](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/tree/master/design/social-media/profile-assets/png/assets/_general) にあります
-
+### プロフィールアセット {#profile-assets}
 **ソーシャル上のアカウントのアバターとして GitLab ロゴを使用しないでください。当社のブランドバナーは自由に使用していただけますが、プロフィールアバターはユーザーがあなたのアカウントを公式 GitLab アカウントと混同するようなものであってはいけません。**
 
 ソーシャル上で GitLab を擁護するつもりがある場合、自分のバイオで GitLab で働いている事実を表示すべきですが、ハンドル名に「GitLab」という単語を含めることは避けることをおすすめします。チームメンバーアドボカシーは非常に価値があり、私たちは多くのエンゲージしたチームメンバーを抱えていることは幸運ですが、*もっぱら*GitLab について投稿するためだけにアカウントを作成することは適切ではありません。チームメンバーアドボカシーが強力な理由は、人々が [従業員を信頼する](https://www.scribd.com/doc/295815519/2016-Edelman-Trust-Barometer-Executive-Summary) のは、ブランドや経営陣よりも強いからです。アドボカシーが強力なのは、それが本物のときです。GitLab を促進するためだけに存在するアカウントは、あなたのツイートを見る他の人にとって本物に響かないでしょう。
@@ -340,7 +316,7 @@ GitLab 関連のソーシャルメディア投稿に Bambu を使用するため
     投稿前に、ソーシャルまたは comms チームに自分の投稿のレビューを受ける必要がありますか？
   </summary>
 
-<i>いいえ、GitLab ソーシャルチームはあなた自身の個人ソーシャルメディア投稿のレビューや別の監督を必須とすることは決してありません。Bambu や他のツール／Issue が提供する提案を使用している場合、そのコピーはすでに公開向けに書かれています。</i>
+<i>いいえ、GitLab ソーシャルチームはあなた自身の個人ソーシャルメディア投稿のレビューや別の監督を必須とすることは決してありません。EveryoneSocial や他のツール／Issue が提供する提案を使用している場合、そのコピーはすでに公開向けに書かれています。</i>
 </details>
 
 <details>
@@ -360,7 +336,7 @@ GitLab 関連のソーシャルメディア投稿に Bambu を使用するため
     自分で投稿を書きたくありません。GitLab のソーシャル投稿を共有したいです。投稿が公開されたタイミングを簡単に知る方法はありますか？
   </summary>
 
-<i>Bambu というプログラムを使ってソーシャル投稿を書き、オンラインで共有するお手伝いをしています。Okta 経由ですでにアクセス権をお持ちかもしれません。アクセス権がない場合は、#social-advocacy Slack チャンネルでアクセスを依頼してください。</i>
+<i>EveryoneSocial というプログラムを使ってソーシャル投稿を書き、オンラインで共有するお手伝いをしています。Okta 経由ですでにアクセス権をお持ちかもしれません。アクセス権がない場合は、#social_media_action Slack チャンネルでアクセスを依頼してください。</i>
 </details>
 
 <details>
@@ -368,7 +344,7 @@ GitLab 関連のソーシャルメディア投稿に Bambu を使用するため
     自分宛てに誰かが投稿したコメントへの返信方法が分かりません。どこで助けを得られますか？
   </summary>
 
-<i>ソーシャルチームと連絡を取りやすくするために `#social-advocacy` Slack チャンネルへの参加を検討してください。</i>
+<i>ソーシャルチームと連絡を取りやすくするために `#social_media_action` Slack チャンネルへの参加を検討してください。</i>
 </details>
 
 <details>

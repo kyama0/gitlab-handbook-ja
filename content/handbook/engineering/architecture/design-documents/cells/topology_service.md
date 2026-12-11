@@ -5,11 +5,11 @@ title: 'Cells: Topology Service'
 status: accepted
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/cells/topology_service/
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-translated_at: "2026-11-01T16:04:50+00:00"
+upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
+translated_at: "2026-12-12T08:13:22+09:00"
 translator: claude
 stale: false
-lastmod: "2026-10-23T11:48:03-03:00"
+lastmod: "2026-12-11T09:06:48-05:00"
 ---
 
 このドキュメントでは、Cells が使用する Topology Service の設計目標とアーキテクチャを説明します。
@@ -356,78 +356,78 @@ service SequenceService {
 ```mermaid
 sequenceDiagram
     box Cell 1
-        participant Cell 1 sequences rake AS rake gitlab:db:alter_sequences_range
-        participant Cell 1 migration AS db/migrate
-        participant Cell 1 TS AS Topology Service Client
-        participant Cell 1 DB AS DB
-        participant Cell 1 metadata rake AS rake gitlab:export_cells_metadata
+        participant C1Rake AS rake gitlab:db:alter_sequences_range
+        participant C1Migrate AS db/migrate
+        participant C1TS AS Topology Service Client
+        participant C1DB AS DB
+        participant C1Metadata AS rake gitlab:export_cells_metadata
     end
 
     box Cell 2
-        participant Cell 2 sequences rake AS rake gitlab:db:alter_sequences_range
-        participant Cell 2 migration AS db/migrate
-        participant Cell 2 TS AS Topology Service Client
-        participant Cell 2 DB AS DB
-        participant Cell 2 metadata rake AS rake gitlab:export_cells_metadata
+        participant C2Rake AS rake gitlab:db:alter_sequences_range
+        participant C2Migrate AS db/migrate
+        participant C2TS AS Topology Service Client
+        participant C2DB AS DB
+        participant C2Metadata AS rake gitlab:export_cells_metadata
     end
 
     box Topology Service
-        participant Sequence Service
-        participant config.toml
+        participant SeqSvc AS Sequence Service
+        participant Config AS config.toml
     end
 
     box
-        participant File Storage
+        participant Storage AS File Storage
     end
 
     par
-        Cell 1 sequences rake ->>+ Cell 1 TS: get_sequence_range
-        Cell 1 TS ->>+ Sequence Service: SequenceService.GetCellSequenceInfo()
-        Sequence Service -> config.toml: Uses cell 1's `sequence_range` from the config
-        Sequence Service ->>- Cell 1 TS: CellSequenceInfo(minval: int64, maxval: int64)
-        Cell 1 TS -->>- Cell 1 sequences rake: [minval, maxval]
+        C1Rake ->>+ C1TS: get_sequence_range
+        C1TS ->>+ SeqSvc: SequenceService.GetCellSequenceInfo()
+        SeqSvc -> Config: Uses cell 1's `sequence_range` from the config
+        SeqSvc ->>- C1TS: CellSequenceInfo(minval: int64, maxval: int64)
+        C1TS -->>- C1Rake: [minval, maxval]
         loop For each existing Sequence
-            Cell 1 sequences rake ->>+ Cell 1 DB: ALTER SEQUENCE [seq_name] <br>MINVALUE {minval} MAXVALUE {maxval}
-            Cell 1 DB -->>- Cell 1 sequences rake: Done
+            C1Rake ->>+ C1DB: ALTER SEQUENCE [seq_name] <br>MINVALUE {minval} MAXVALUE {maxval}
+            C1DB -->>- C1Rake: Done
         end
-        Cell 1 migration ->>+ Cell 1 TS: get_sequence_range
-        Cell 1 TS ->>+ Sequence Service: SequenceService.GetCellSequenceInfo()
-        Sequence Service -> config.toml: Uses cell 1's `sequence_range` from the config
-        Sequence Service ->>- Cell 1 TS: CellSequenceInfo(minval: int64, maxval: int64)
-        Cell 1 TS -->>- Cell 1 migration: [minval, maxval]
-        Cell 1 migration ->>+ Cell 1 DB: [On new ID column creation]<br>CREATE SEQUENCE [seq_name] <br> MINVALUE {minval} MAXVALUE {maxval}
-        Cell 1 DB -->>- Cell 1 migration: Done
+        C1Migrate ->>+ C1TS: get_sequence_range
+        C1TS ->>+ SeqSvc: SequenceService.GetCellSequenceInfo()
+        SeqSvc -> Config: Uses cell 1's `sequence_range` from the config
+        SeqSvc ->>- C1TS: CellSequenceInfo(minval: int64, maxval: int64)
+        C1TS -->>- C1Migrate: [minval, maxval]
+        C1Migrate ->>+ C1DB: [On new ID column creation]<br>CREATE SEQUENCE [seq_name] <br> MINVALUE {minval} MAXVALUE {maxval}
+        C1DB -->>- C1Migrate: Done
     and
-        Cell 2 sequences rake ->>+ Cell 2 TS: get_sequence_range
-        Cell 2 TS ->>+ Sequence Service: SequenceService.GetCellSequenceInfo()
-        Sequence Service -> config.toml: Uses cell 2's `sequence_range` from the config
-        Sequence Service ->>- Cell 2 TS: CellSequenceInfo(minval: int64, maxval: int64)
-        Cell 2 TS -->>- Cell 2 sequences rake: [minval, maxval]
+        C2Rake ->>+ C2TS: get_sequence_range
+        C2TS ->>+ SeqSvc: SequenceService.GetCellSequenceInfo()
+        SeqSvc -> Config: Uses cell 2's `sequence_range` from the config
+        SeqSvc ->>- C2TS: CellSequenceInfo(minval: int64, maxval: int64)
+        C2TS -->>- C2Rake: [minval, maxval]
         loop For each existing Sequence
-            Cell 2 sequences rake ->>+ Cell 2 DB: ALTER SEQUENCE [seq_name] <br>MINVALUE {minval} MAXVALUE {maxval}
-            Cell 2 DB -->>- Cell 2 sequences rake: Done
+            C2Rake ->>+ C2DB: ALTER SEQUENCE [seq_name] <br>MINVALUE {minval} MAXVALUE {maxval}
+            C2DB -->>- C2Rake: Done
         end
-        Cell 2 migration ->>+ Cell 2 TS: get_sequence_range
-        Cell 2 TS ->>+ Sequence Service: SequenceService.GetCellSequenceInfo()
-        Sequence Service -> config.toml: Uses cell 1's `sequence_range` from the config
-        Sequence Service ->>- Cell 2 TS: CellSequenceInfo(minval: int64, maxval: int64)
-        Cell 2 TS -->>- Cell 2 migration: [minval, maxval]
-        Cell 2 migration ->>+ Cell 2 DB: [On new ID column creation]<br>CREATE SEQUENCE [seq_name] <br> MINVALUE {minval} MAXVALUE {maxval}
-        Cell 2 DB -->>- Cell 2 migration: Done
+        C2Migrate ->>+ C2TS: get_sequence_range
+        C2TS ->>+ SeqSvc: SequenceService.GetCellSequenceInfo()
+        SeqSvc -> Config: Uses cell 2's `sequence_range` from the config
+        SeqSvc ->>- C2TS: CellSequenceInfo(minval: int64, maxval: int64)
+        C2TS -->>- C2Migrate: [minval, maxval]
+        C2Migrate ->>+ C2DB: [On new ID column creation]<br>CREATE SEQUENCE [seq_name] <br> MINVALUE {minval} MAXVALUE {maxval}
+        C2DB -->>- C2Migrate: Done
     end
 
     loop Every x minute
-        Cell 1 metadata rake -->>+ File Storage: artifacts cells metadata <br> (will include maxval used by each sequence)
+        C1Metadata -->>+ Storage: artifacts cells metadata <br> (will include maxval used by each sequence)
     end
 
     loop Every x minute
-        Cell 2 metadata rake -->>+ File Storage: artifacts cells metadata <br> (will include maxval used by each sequence)
+        C2Metadata -->>+ Storage: artifacts cells metadata <br> (will include maxval used by each sequence)
     end
 
     critical Reuse unused sequence range from decommissioned cells
-        Sequence Service ->>+ File Storage: fetchSequenceMetadata(cell_id)
-        File Storage -->>- Sequence Service: SequenceMetadata
-        Note right of Sequence Service: If possible will use the unused ID range for new cells
+        SeqSvc ->>+ Storage: fetchSequenceMetadata(cell_id)
+        Storage -->>- SeqSvc: SequenceMetadata
+        Note right of SeqSvc: If possible will use the unused ID range for new cells
     end
 ```
 

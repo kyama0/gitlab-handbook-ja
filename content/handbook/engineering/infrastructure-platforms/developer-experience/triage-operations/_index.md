@@ -2,16 +2,16 @@
 title: "トリアージ運用"
 description: "GitLab でトリアージされていない Issue を処理するための自動化とツール"
 upstream_path: "/handbook/engineering/infrastructure-platforms/developer-experience/triage-operations/"
-upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
-translated_at: "2026-12-09T13:00:51+00:00"
+upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
+translated_at: "2026-12-12T07:58:30+09:00"
 translator: codex
 stale: false
-lastmod: "2026-12-08T22:17:58Z"
+lastmod: "2026-12-11T09:42:13-06:00"
 ---
 
 GitLab のすべてのチームメンバーは Issue をトリアージできます。[トリアージされていない Issue](/handbook/product-development/how-we-work/issue-triage/#triaging-issues) の数を少なく保つことはメンテナビリティにとって不可欠であり、私たちの共同責任です。
 
-私たちはこれを大規模に処理し、各チームやグループに負荷を分散するための自動化とツールを実装しています。
+私たちはこれを大規模に処理し、各チームやグループに負荷を分散するための自動化とツールを実装しています。ラベル付け、重複の検出、重大度の提案など定型的な一次トリアージ（L1）はエージェントに任せ、チームメンバーが結果をレビューする形へ移行しています。
 
 トリアージ運用、トリアージレポート、優先度と重大度ラベルを紹介する動画です。
 
@@ -157,10 +157,10 @@ Issue の割り当て先を変更するには、上記のファイルに対し�
 
 このセクションには、マイルストーンのない `~"type::feature"` ラベルを持つ Issue が含まれます。`~"customer"` ラベルを持つ Issue と持たない Issue にさらに分けられています。
 
-* トリアージオーナー: そのグループの Product Manager。
+* トリアージオーナー：担当グループの Product Manager が提案の採否を決めます。採用した提案をデリバリー計画の中でバージョン付きマイルストーンに割り当てるのは Engineering Manager の責任です。
 * トリアージアクション:
-  1. Issue が重複または無関係な場合は Issue を閉じる。
-  1. バージョン付きマイルストーン・`Backlog` または `Awaiting further demand` マイルストーンのいずれかにマイルストーンを割り当てる。
+  1. Product Manager：重複している、または無関係な Issue はクローズします。それ以外は提案を採用するか、マイルストーンを `Backlog` または `Awaiting further demand` に設定します。
+  1. Engineering Manager：採用した提案をバージョン付きマイルストーンに割り当てます。
 
 ##### フロントエンドのバグ {#frontend-bugs}
 

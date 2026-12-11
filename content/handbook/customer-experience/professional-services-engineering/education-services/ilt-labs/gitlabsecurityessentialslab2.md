@@ -2,11 +2,11 @@
 title: "GitLab Security Essentials - ハンズオンラボ: 脆弱性への対応"
 description: "このハンズオンガイドは、アプリケーションの脆弱性をトリアージして対応する方法を案内します。"
 upstream_path: /handbook/customer-experience/professional-services-engineering/education-services/ilt-labs/gitlabsecurityessentialslab2/
-upstream_sha: 7a2e264cb798305fd5c92b586ef9fe633a730244
-translated_at: "2026-09-27T06:13:05+00:00"
+upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
+translated_at: "2026-12-12T08:08:52+09:00"
 translator: codex
 stale: false
-lastmod: "2026-09-24T21:34:11+02:00"
+lastmod: "2026-12-10T14:07:52-05:00"
 ---
 
 > 推定所要時間: 15 分
@@ -55,7 +55,7 @@ lastmod: "2026-09-24T21:34:11+02:00"
 
 1. **Save changes** を選択します。
 
-1. **Security > Vulnerability Report** に移動します。244 行目で検出された *Improper neutralization of special elements used in an SQL Command ('SQL Injection')* 脆弱性を選択します。
+1. **Secure > Vulnerability Report** に移動します。Infrastructure as Code スキャナーの KICS が検出した *Missing User Instruction* の脆弱性を選択します。
 
 1. 脆弱性の右上隅で **AI Vulnerability Management** を選択し、**Explain with AI** を選択します。DAP ツールが脆弱性を分析し、その脆弱性がどのように悪用される可能性があるかを説明します。エージェントはまた、その脆弱性を改修する方法も説明します。
 

@@ -1,19 +1,19 @@
 ---
 title: "AI 支援開発プレイブック"
 description: "研究開発全体での AI 支援開発の実践的なプレイブック — 自律レベル、ハーネスフレームワーク、成熟度評価、効率化テクニック。"
-upstream_path: "/handbook/engineering/workflow/ai-assisted-development/"
-upstream_sha: "2acb6a36f5913874b3efaee9e3cfab167323ea96"
-translated_at: "2026-12-05T08:25:50+00:00"
-translator: claude
+upstream_path: /handbook/engineering/workflow/ai-assisted-development/
+upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
+lastmod: "2026-12-09T13:43:17+02:00"
+translated_at: "2026-12-12T08:27:14+09:00"
+translator: codex
 stale: false
-lastmod: "2026-12-04T13:56:25+02:00"
 ---
 
 このプレイブックはすべての R&D チームに AI コーディングエージェントと作業するための共有フレームワークを提供します。準備状況の評価方法、整備すべきインフラ、エージェント支援ワークフローを最大限に活用する方法をカバーします。
 
 FY28（2027 年 2 月）から、すべてのエンジニアは時間のかかる作業をひとまとまりにしてエージェントに委任し、手作業での編集は例外となります。このプレイブックは、各チームがそこに至るための手引きです。組織全体で一貫した方法で作業できるよう、すべてのチームが用いる実践方法を示します。
 
-## 全体像
+## 全体像 {#how-it-fits-together}
 
 このプレイブックのコンポーネントは再現可能なワークフローループに接続されます:
 
@@ -33,7 +33,7 @@ flowchart LR
 
 GitLab Duo 固有のプラクティスについては [Duo-First Development](/handbook/engineering/workflow/duo-first-development/)を参照してください。ツールのセットアップとヒントについては [AI in Developer Experience](/handbook/engineering/infrastructure-platforms/developer-experience/ai/)と [AI at GitLab Tips](/handbook/tools-and-tips/ai/)を参照してください。
 
-## コア原則
+## コア原則 {#core-principles}
 
 GitLab でエージェントを使って本番コードを出荷したチームからの 5 つのルールです（[社内事例](#internal-examples)参照）:
 
@@ -43,7 +43,7 @@ GitLab でエージェントを使って本番コードを出荷したチーム�
 4. **リポジトリが唯一の真実の源。** アーキテクチャの決定、品質基準、コーディング規約はエージェント（と人間）が読めるリポジトリに属します。Slack や Google Doc ではありません。
 5. **エージェントにあなたの考えを問い直すよう依頼してください。** エージェントはデフォルトで同意的です。計画の欠陥を見つけ、実装前に不明点を質問し、アプローチが間違っているように見える場合は指摘するよう明示的に指示してください。命令を実行するだけのエージェントは、反論するエージェントより価値が低いです。毎回のセッションで適用されるよう、これを Skills や AGENTS.md にエンコードしてください。
 
-## 自律レベル
+## 自律レベル {#autonomy-levels}
 
 すべてのリポジトリが同じレベルの AI 関与に準備できているわけではありません。この 5 つのレベルは、オートコンプリートから自律エージェントへの段階的な進行を説明します。
 
@@ -66,7 +66,7 @@ flowchart LR
     Grid["Maturity grid:\ninvest in CI, context,\ntests, review practice"] -.-> L1
 ```
 
-## ハーネス
+## ハーネス {#the-harness}
 
 エージェントが信頼性の高い出力を生成するための 3 つのコンポーネント。これらはループを形成します: コンテキストがエージェントに供給され、制約が出力を検証し、ガベージコレクションがセッション間でリポジトリの健全性を維持します。
 
@@ -83,14 +83,14 @@ flowchart TD
     GC -.->|automated\nweekly| Repo["Repository"]
 ```
 
-### 1. 制約 — プロンプトではなく CI で強制する
+### 1. 制約 — プロンプトではなく CI で強制する {#1-constraints--enforce-in-ci-not-in-prompts}
 
 プロンプトは提案です。CI はゲートです。エージェントがルールを破ってもパイプラインを通過できるなら、そのルールは存在しません。
 
 | 強制すべきもの | 例 |
 |---|---|
 | レイヤー境界 | `app/models/` が `app/controllers/` からインポートする場合に失敗する構造テスト |
-| 禁止されたパターン | 空のボディで `rescue => e` をブロックするカスタム RuboCop cop |
+| 禁止されたパターン | 処理本体が空の `rescue => e` を禁止するカスタム RuboCop cop |
 | API スキーマ | OpenAPI スペックに対してリクエスト/レスポンス形状を検証するコントラクトテスト |
 | テスト数 | `skip-test-count-check` ラベルなしでテスト数が減少した場合に失敗する CI ジョブ |
 | シークレットと依存関係 | マージ前にシークレット検出 + 依存関係スキャンが必須 |
@@ -164,7 +164,7 @@ description: Use this when asked to review a merge request
 3. Write findings as MR comments using `glab mr comment <id>`
 ```
 
-### 3. ガベージコレクション — メンテナンスを自動化する
+### 3. ガベージコレクション — メンテナンスを自動化する {#3-garbage-collection--automate-maintenance}
 
 AI で生成されたコードは他のコードと同様に腐敗を蓄積します。クリーンアップを自動化してください:
 
@@ -176,7 +176,7 @@ AI で生成されたコードは他のコードと同様に腐敗を蓄積し�
 | 依存関係の更新 | Renovate または Dependabot | 毎週 |
 | ドキュメントの収束 | ドキュメントとコードの差分を取って修正を提出するエージェントループ（"Ralph パターン"） | 毎週 |
 
-### AI 支援リポジトリのテストパターン
+### AI 支援リポジトリのテストパターン {#testing-patterns-for-ai-assisted-repos}
 
 エージェントがコードを書く場合に特に重要な 2 つのテストパターン:
 
@@ -247,9 +247,9 @@ Go サービスでは、出力が意図的に変更された場合にゴール�
 
 チームはこれらの指標をグループのページで公開します。ツールのコストを理由にエージェントの利用をやめることはありません。ただし、受け入れた変更 1 件にいくらかかったかが分からなければ、エージェントの活用が成果を上げているかを判断できません。
 
-## 効率化テクニック
+## 効率化テクニック {#efficiency-techniques}
 
-### Git worktrees — コンテキスト切り替えなしの並行ブランチ
+### Git worktrees — コンテキスト切り替えなしの並行ブランチ {#git-worktrees--parallel-branches-without-context-switching}
 
 各ブランチが独自の作業ディレクトリを持ちます。1 つのブランチでエージェントを実行しながら、別のブランチをレビューします。
 
@@ -264,7 +264,7 @@ git worktree list
 git worktree remove ../my-feature
 ```
 
-### すべてをスクリプト化する
+### すべてをスクリプト化する {#script-everything}
 
 個人の CLI を書くコストはほぼゼロです。自動化する価値があるものの例:
 
@@ -277,7 +277,7 @@ glab issue view 12345 -R gitlab-org/gitlab -F json | \
 glab mr checkout 98765 && bundle exec rspec
 ```
 
-### コンテキストウィンドウを小さく保つ
+### コンテキストウィンドウを小さく保つ {#keep-the-context-window-tight}
 
 エージェントはトークンを消費します。アクション可能な情報のみ送信してください。
 
@@ -295,7 +295,7 @@ bundle exec rspec --format documentation --failure-exit-code 1 2>&1 | grep -A 5 
 
 **プランモード:** 発見と実行を分離します。ツールのネイティブプランモードを使用するか、エージェントにコーディング前に `plan.md` を書いてもらいます。これにより、実装中にエージェントが探索にコンテキストを消費するのを防ぎます。
 
-### フェーズごとに役割ベースのペルソナを使用する
+### フェーズごとに役割ベースのペルソナを使用する {#use-role-based-personas-for-different-phases}
 
 ワークフロー全体で AI を 1 つの汎用アシスタントとして使わないでください。各フェーズで明示的に役割を切り替えてください:
 
@@ -308,11 +308,11 @@ bundle exec rspec --format documentation --failure-exit-code 1 2>&1 | grep -A 5 
 
 各ペルソナを Skill としてエンコードして一貫して読み込まれるようにしてください。4 つの役割すべてを同じセッションで行おうとすると、それぞれで凡庸な出力が生成されます。
 
-### AI に自分の指示を改善させる
+### AI に自分の指示を改善させる {#let-ai-improve-its-own-instructions}
 
 `AGENTS.md` と Skills は単なる Markdown です。エージェントがより良い方法を見つけた場合、自分の指示を更新させてください。次のセッションは改善されたコンテキストで始まります。
 
-#### セッション学習ログ
+#### セッション学習ログ {#session-learning-log}
 
 `AGENTS.md` の隣に、git-ignore されたファイル（例: `AGENTS.local.md`）を、エージェントが遭遇した問題と解決した方法の継続ログとして維持します。エージェントが行き詰まったとき、未文書化の制約を発見したとき、またはゼロから解決策を探し出さなければならなかった修正を見つけたときに追記するよう依頼してください。
 
@@ -331,15 +331,15 @@ Fix: Added naming rule to AGENTS.md under Conventions.
 Over time this log becomes the institutional memory of every non-obvious thing the agent had to learn — and prevents it from making the same mistake twice.
 ```
 
-### 検索せず、質問する
+### 検索せず、質問する {#ask-dont-search}
 
 10 秒で答えが見つからない場合は、ターミナルタブを開いてエージェントに質問してください。小さすぎる質問はありません。エージェントは「このサービスはどこでリトライを処理していますか？」や「このモジュールのテストパターンは何ですか？」のような質問では grep よりも速いです。
 
-### ループから抜け出す
+### ループから抜け出す {#stay-out-of-the-loop}
 
 エージェントの作業サイクル中に手動テストをしないでください。あなたはループで最も遅い部分です。設計の決定とコードレビューのために時間を確保してください。エージェントはウェブページとターミナル出力を自分でチェックできます。
 
-## 始め方
+## 始め方 {#getting-started}
 
 1 つのリポジトリを選んでください。今週これら 4 つのことをしてください:
 
@@ -356,7 +356,7 @@ Over time this log becomes the institutional memory of every non-obvious thing t
 - [DevEx チーム AI ワークフロー](/handbook/engineering/infrastructure-platforms/developer-experience/ai/) — MR への AI 支援ラベル、YAML での MR レビュー指示、GitLab MCP サーバーセットアップ、AGENTS.md パターン。
 - [Duo-First Development](/handbook/engineering/workflow/duo-first-development/) — Issue 作成、MR 生成、コードレビュー、テスト生成、ドキュメント全体で Duo を使用するための標準プラクティス。
 
-## 外部参考資料
+## 外部参考資料 {#external-references}
 
 - [AI 支援開発プレイブック（スライド）](https://docs.google.com/presentation/d/111w5pTW5G-yUCrF2M_GTVa7U-NaTo1M-6NtOCVVLoHs/edit?slide=id.g3d25f169cfe_0_649#slide=id.g3d25f169cfe_0_649) — このページのベースとなったオリジナルのスライドデッキ
 - [AGENTS.md オープンスタンダード](https://agents.md/) — スペックとツール互換性マトリックス
@@ -364,3 +364,5 @@ Over time this log becomes the institutional memory of every non-obvious thing t
 - [GitLab MCP サーバーセットアップ](https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/)
 - [AI コーディングルールロールアウトプレイブック](https://aicodingrules.com/blog/ai-coding-rules-rollout-playbook) — エンジニアリングチーム向けの 30 日間ロールアウトカレンダー
 - [エージェントの動作を変える AGENTS.md パターン](https://blakecrosley.com/blog/agents-md-patterns) — 効果があるものとないもの
+
+「[AI で MR を迅速に進める](/handbook/engineering/workflow/ai-assisted-development/mr-acceleration-with-ai/)」も参照してください。

@@ -1,11 +1,11 @@
 ---
 title: "SRE オンボーディング"
 upstream_path: "/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/sre-onboarding/"
-upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
-translated_at: "2026-12-11T22:17:12+09:00"
+upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
+translated_at: "2026-12-12T07:58:30+09:00"
 translator: codex
 stale: false
-lastmod: "2026-12-10T16:46:50Z"
+lastmod: "2026-12-11T12:46:37-06:00"
 ---
 
 ## オンボーディングテンプレート {#onboarding-template}
@@ -101,7 +101,6 @@ GitLab.com が利用できない場合に備えて、ミラーが設定されて
 1. [Grafana](https://dashboards.gitlab.net/d/RZmbBr7mk/gitlab-triage)
 1. [Google Cloud](https://console.cloud.google.com/home/dashboard?project=gitlab-production&pli=1)
 1. [System Logs](https://log.gprd.gitlab.net/app/kibana)
-1. [Fastly](https://manage.fastly.com/dashboard/services/652MHuIME217ZATbh7vFWC/datacenters/all) CDN
 
 ### クラウドプロバイダー {#cloud-providers}
 
@@ -153,17 +152,15 @@ SRE は [YubiKey](https://www.yubico.com)を使用し、ノートパソコンに
   * `incident-management`
   * `alerts`
   * `announcements`
-  * `dev-escalation`
   * `feed_alerts-general`
   * `cloud-provider-alerts`
 * Infrastructure チャンネル:
   * `infrastructure_platforms`
   * `infra-read-feed`
+  * `s_production_engineering`
   * `g_release_and_deploy`
+  * `g_fleet_management`
   * `infra_capacity-planning`
-  * `ansible`
-  * `kubernetes`
-  * `terraform`
 
 ## Zendesk {#zendesk}
 

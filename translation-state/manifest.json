@@ -5458,11 +5458,11 @@
     },
     "content/handbook/engineering/ai/_index.md": {
       "path": "content/handbook/engineering/ai/_index.md",
-      "upstream_sha": "d1c0795b9f10d417ebf64a2e51eeda386a252623",
-      "translated_at": "2026-12-11T12:59:58+00:00",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T07:58:30+09:00",
       "model": "gpt-6.2-astra",
-      "input_hash": "b5978f93c1318437d8719e7800a7ba43db8316f3391cded3022514367a80cdca",
-      "upstream_committed_at": "2026-12-04T18:49:25+01:00"
+      "input_hash": "180c77e80ed7e0123971102435e54d940546d43acdea3c2aff4252512cc2d53c",
+      "upstream_committed_at": "2026-12-11T07:25:05-06:00"
     },
     "content/handbook/engineering/ai/agent-foundations/_index.md": {
       "path": "content/handbook/engineering/ai/agent-foundations/_index.md",
@@ -5482,11 +5482,11 @@
     },
     "content/handbook/engineering/ai/ai-coding/_index.md": {
       "path": "content/handbook/engineering/ai/ai-coding/_index.md",
-      "upstream_sha": "d1c0795b9f10d417ebf64a2e51eeda386a252623",
-      "upstream_committed_at": "2026-12-07T14:13:27-06:00",
-      "translated_at": "2026-12-11T13:02:21+00:00",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "upstream_committed_at": "2026-12-11T07:25:05-06:00",
+      "translated_at": "2026-12-12T07:58:30+09:00",
       "model": "gpt-6.2-astra",
-      "input_hash": "d035bb3ee68451ce2788d2f6704444b654c5713da905b8a2d29a37cb799a904c"
+      "input_hash": "2e1e198516a585855c3ac5f9cb0a98c270854115fa267028113f4c1fcd35afdd"
     },
     "content/handbook/engineering/ai/ai-coding/how-we-work/_index.md": {
       "path": "content/handbook/engineering/ai/ai-coding/how-we-work/_index.md",
@@ -6722,11 +6722,11 @@
     },
     "content/handbook/engineering/architecture/design-documents/cells/topology_service.md": {
       "path": "content/handbook/engineering/architecture/design-documents/cells/topology_service.md",
-      "upstream_sha": "52419353ea755a1ac823553385f8636ff2fcde17",
-      "translated_at": "2026-11-01T16:04:50+00:00",
-      "model": "codex",
-      "input_hash": "790df6b38aa2fb423cea2f1574d372aefbe32e958c4527184942ed2a29be76c0",
-      "upstream_committed_at": "2026-10-23T11:48:03-03:00"
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T08:13:22+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "2bca498eb6336011c1e4766f3c0c3a4bd348dd346db169e82552f5b18bf1f871",
+      "upstream_committed_at": "2026-12-11T09:06:48-05:00"
     },
     "content/handbook/engineering/architecture/design-documents/cells/topology_service_transactional_behavior.md": {
       "path": "content/handbook/engineering/architecture/design-documents/cells/topology_service_transactional_behavior.md",
@@ -6818,11 +6818,11 @@
     },
     "content/handbook/engineering/architecture/design-documents/ci_job_telemetry/_index.md": {
       "path": "content/handbook/engineering/architecture/design-documents/ci_job_telemetry/_index.md",
-      "upstream_sha": "ae7cb222d67ee0dd31f3319c8c70f0fabda2633b",
-      "translated_at": "2026-11-17T21:14:57.510431+00:00",
-      "model": "codex",
-      "input_hash": "0fbe48257ba2f996bd651dc95ef63aa49c661fa0d843c51bdd67b3f0cb61ec82",
-      "upstream_committed_at": "2026-11-17T07:34:44-08:00"
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T08:20:38+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "9282fb20c9643f7cccaf8ff81ba4d73dc67c0bf926765f58a637589c01d35f2e",
+      "upstream_committed_at": "2026-12-04T11:45:59+05:30"
     },
     "content/handbook/engineering/architecture/design-documents/ci_job_token/_index.md": {
       "path": "content/handbook/engineering/architecture/design-documents/ci_job_token/_index.md",
@@ -7618,11 +7618,11 @@
     },
     "content/handbook/engineering/architecture/design-documents/gitlab_cd/_index.md": {
       "path": "content/handbook/engineering/architecture/design-documents/gitlab_cd/_index.md",
-      "upstream_sha": "0505a0f5a670366af5dd620eb2b9f12ebd7a79fe",
-      "translated_at": "2026-06-12T21:12:19Z",
-      "model": "claude-opus-4-7",
-      "input_hash": "0529fe39655799c0e3faa9d8cb8698f73a094f13e5e485cdfd0ad81425e866b5",
-      "upstream_committed_at": "2026-06-11T14:33:24-07:00"
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T08:13:22+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "1ecc707094d73620edb9683d888e5aa69c3ec4117de8cf5913037141a3e97e71",
+      "upstream_committed_at": "2026-12-04T23:47:05Z"
     },
     "content/handbook/engineering/architecture/design-documents/gitlab_cd/argo_rollouts_mvc.md": {
       "path": "content/handbook/engineering/architecture/design-documents/gitlab_cd/argo_rollouts_mvc.md",
@@ -8930,11 +8930,11 @@
     },
     "content/handbook/engineering/architecture/design-documents/secret_detection_validity_checks/_index.md": {
       "path": "content/handbook/engineering/architecture/design-documents/secret_detection_validity_checks/_index.md",
-      "upstream_sha": "86cfa2bd7d73df5a673fe5ebd33b028d0f540434",
-      "translated_at": "2026-04-27T10:00:00Z",
-      "model": "claude-sonnet-4-6",
-      "input_hash": "5b73037851455c023a7050e2129f59f6c650805b9d47f6cfd750d80764066009",
-      "upstream_committed_at": "2025-09-09T22:00:13-07:00"
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T08:08:52+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "d51ad007ece78b5078ba0ed0d5d24c7b6e83ca4348b5d17da02d4aad6f570df6",
+      "upstream_committed_at": "2026-12-04T13:37:22-06:00"
     },
     "content/handbook/engineering/architecture/design-documents/secret_detection_validity_checks/decisions/001_use_sidekiq_worker_approach_for_token_status_checking.md": {
       "path": "content/handbook/engineering/architecture/design-documents/secret_detection_validity_checks/decisions/001_use_sidekiq_worker_approach_for_token_status_checking.md",
@@ -11970,11 +11970,11 @@
     },
     "content/handbook/engineering/infrastructure-platforms/_index.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/_index.md",
-      "upstream_sha": "982569992c58eace82982b05ee3aac29f5d47962",
-      "translated_at": "2026-12-09T12:59:14+00:00",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T07:58:30+09:00",
       "model": "gpt-6.2-astra",
-      "input_hash": "d923f27826bc7bc2bd0302b3e0e79433f9c7f87787656a1f79a55a541d38672c",
-      "upstream_committed_at": "2026-12-07T05:06:18-05:00"
+      "input_hash": "3cff05da4450c9facd91fbfe60d61887a3e250c7acc9ba1bebd635a3a733720e",
+      "upstream_committed_at": "2026-12-11T12:46:37-06:00"
     },
     "content/handbook/engineering/infrastructure-platforms/ai_usage_principles.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/ai_usage_principles.md",
@@ -12170,11 +12170,11 @@
     },
     "content/handbook/engineering/infrastructure-platforms/developer-experience/api/_index.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/api/_index.md",
-      "upstream_sha": "3dfe7f05ed4a09b9eb0c0f24cd7eb7f1ac83404d",
-      "translated_at": "2026-11-12T14:20:07+00:00",
-      "model": "codex",
-      "input_hash": "c2318401fae3761cf2055fe6c1cdab7a5262f63ec18e5e61676bf52da68031ef",
-      "upstream_committed_at": "2026-11-11T10:41:57Z"
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T07:58:30+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "04ad9414b845c3c294c68272a5798e452310411e19a98b00d7bb058b1e22513c",
+      "upstream_committed_at": "2026-12-11T09:41:34-06:00"
     },
     "content/handbook/engineering/infrastructure-platforms/developer-experience/bug-prioritization.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/bug-prioritization.md",
@@ -12346,11 +12346,11 @@
     },
     "content/handbook/engineering/infrastructure-platforms/developer-experience/triage-operations/_index.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/triage-operations/_index.md",
-      "upstream_sha": "982569992c58eace82982b05ee3aac29f5d47962",
-      "translated_at": "2026-12-09T13:00:51+00:00",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T07:58:30+09:00",
       "model": "gpt-6.2-astra",
-      "input_hash": "f7a0a348f3db3c2734881d33a4668f8b0bc5758ac2b204a83a2206312af5f2e5",
-      "upstream_committed_at": "2026-12-08T22:17:58Z"
+      "input_hash": "9c2dca8dfdfbab30cd46ebbc6a26c9faf06cd969a436c247d6ee981677ebc163",
+      "upstream_committed_at": "2026-12-11T09:42:13-06:00"
     },
     "content/handbook/engineering/infrastructure-platforms/developer-experience/triage-operations/onboarding.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/triage-operations/onboarding.md",
@@ -13034,11 +13034,11 @@
     },
     "content/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/sre-onboarding.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/sre-onboarding.md",
-      "upstream_sha": "d1c0795b9f10d417ebf64a2e51eeda386a252623",
-      "translated_at": "2026-12-11T22:17:12+09:00",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T07:58:30+09:00",
       "model": "gpt-6.2-astra",
-      "input_hash": "c3558da13289560f2872ece59203b77de0d9346b7b9a7d54475f6c768e77226c",
-      "upstream_committed_at": "2026-12-10T16:46:50Z"
+      "input_hash": "59719f50f16bba53c2b197fed50b96af9cf1cc150a88fb422268ba143afce0d5",
+      "upstream_committed_at": "2026-12-11T12:46:37-06:00"
     },
     "content/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/sre-oncall-onboarding-buddy.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/sre-oncall-onboarding-buddy.md",
@@ -13202,11 +13202,11 @@
     },
     "content/handbook/engineering/infrastructure-platforms/production/component-ownership-model.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/production/component-ownership-model.md",
-      "upstream_sha": "1c5f183add4a3220f2aa77e0c98565c4fad645e2",
-      "translated_at": "2026-07-18T06:20:49+09:00",
-      "model": "codex",
-      "input_hash": "2be8e7d75af307883124fb51db145b5b38140134a56f4497959269e1924d8855",
-      "upstream_committed_at": "2026-07-17T08:52:55+02:00"
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T07:58:30+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "7a71025c7eb1c1f8717834cd9062139cec6d5077f46ed764637d7500984da519",
+      "upstream_committed_at": "2026-11-24T10:24:40-06:00"
     },
     "content/handbook/engineering/infrastructure-platforms/production/prep.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/production/prep.md",
@@ -13242,11 +13242,11 @@
     },
     "content/handbook/engineering/infrastructure-platforms/rate-limiting/_index.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/rate-limiting/_index.md",
-      "upstream_sha": "52419353ea755a1ac823553385f8636ff2fcde17",
-      "translated_at": "2026-11-01T08:35:16+00:00",
-      "model": "codex",
-      "input_hash": "511f1935175e320b4968bf0525d0f7cddc94decb3c79859f641ed446270b43ae",
-      "upstream_committed_at": "2026-10-26T15:35:25+05:30"
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T08:04:49+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "f7b084c365ab8d3afe25a35a117ab6bc332c216592c1a4960addcf2b91b135ac",
+      "upstream_committed_at": "2026-12-11T12:22:04+05:30"
     },
     "content/handbook/engineering/infrastructure-platforms/rate-limiting/bypass-policy.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/rate-limiting/bypass-policy.md",
@@ -13266,11 +13266,11 @@
     },
     "content/handbook/engineering/infrastructure-platforms/rate-limiting/troubleshooting.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/rate-limiting/troubleshooting.md",
-      "upstream_sha": "8fce82673398dbfad74c667e7b35eb75d101d55d",
-      "translated_at": "2026-11-14T08:41:43+00:00",
-      "model": "codex",
-      "input_hash": "b2692facbd1129deb5ee89d177c6f68871d2b1f47af5037b559f4419c6dff770",
-      "upstream_committed_at": "2026-11-11T11:38:00+05:30"
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T08:04:49+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "6c9487eb80e4e58832159feb33bc02771ab2d717d3cabe95aa1354cfee847fb5",
+      "upstream_committed_at": "2026-12-11T12:22:04+05:30"
     },
     "content/handbook/engineering/infrastructure-platforms/release-tools.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/release-tools.md",
@@ -14282,11 +14282,11 @@
     },
     "content/handbook/engineering/workflow/related-workflows/index.md": {
       "path": "content/handbook/engineering/workflow/related-workflows/index.md",
-      "upstream_sha": "0e6f01390a34aeb6706ace17d8d3c50e74e82d0d",
-      "translated_at": "2026-04-29T00:00:00Z",
-      "model": "claude-sonnet-4-6",
-      "input_hash": "eb31ebe4f45c9bfd107b359b217a82471129ca71a5f439f9ebaffaad195416de",
-      "upstream_committed_at": "2026-03-02T07:33:04-05:00"
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T07:53:35+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "cb5250d83b2c63c6e3c531bfbd46e197c0254d8112a7962d90cd117d82854674",
+      "upstream_committed_at": "2026-12-11T09:41:50-06:00"
     },
     "content/handbook/engineering/workflow/release-feature-determination-workflow.md": {
       "path": "content/handbook/engineering/workflow/release-feature-determination-workflow.md",
@@ -15250,11 +15250,11 @@
     },
     "content/handbook/finance/expenses.md": {
       "path": "content/handbook/finance/expenses.md",
-      "upstream_sha": "2acb6a36f5913874b3efaee9e3cfab167323ea96",
-      "translated_at": "2026-12-05T10:00:55+00:00",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T07:53:35+09:00",
       "model": "gpt-6.2-astra",
-      "input_hash": "18d286e8b3dac8faa741b72d4a3fb0c48e7dd41412e380bd3bf31ff1361f9b4c",
-      "upstream_committed_at": "2026-12-02T08:29:31-08:00"
+      "input_hash": "e149cf3d48b997c12a9b6d039b92c6b7274b0e45c3386412eaa8eca17529452a",
+      "upstream_committed_at": "2026-12-10T10:03:40-08:00"
     },
     "content/handbook/finance/finance-team-performance-indicators.md": {
       "path": "content/handbook/finance/finance-team-performance-indicators.md",
@@ -16962,11 +16962,11 @@
     },
     "content/handbook/marketing/blog/_index.md": {
       "path": "content/handbook/marketing/blog/_index.md",
-      "upstream_sha": "2acb6a36f5913874b3efaee9e3cfab167323ea96",
-      "translated_at": "2026-12-05T10:04:08+00:00",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T07:56:54+09:00",
       "model": "gpt-6.2-astra",
-      "input_hash": "bde5cb539233e11f1f0f6d776e0f689241d98366ce6acdbbd1d278b1ea8cc9da",
-      "upstream_committed_at": "2026-12-04T15:59:39+01:00"
+      "input_hash": "934a4b627ca64bb21357177f502552452a7c95c034decec18f7c9dc1dce051f9",
+      "upstream_committed_at": "2026-12-09T10:47:21-05:00"
     },
     "content/handbook/marketing/blog/blog-metrics.md": {
       "path": "content/handbook/marketing/blog/blog-metrics.md",
@@ -17730,11 +17730,11 @@
     },
     "content/handbook/marketing/developer-relations/engineering/community-contributors-workflows.md": {
       "path": "content/handbook/marketing/developer-relations/engineering/community-contributors-workflows.md",
-      "upstream_sha": "982569992c58eace82982b05ee3aac29f5d47962",
-      "translated_at": "2026-12-09T12:47:33+00:00",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T07:53:35+09:00",
       "model": "gpt-6.2-astra",
-      "input_hash": "e5b497956811f3d1151bafe64bd58d9849c58eff68b7daa27a1ec6b3de7f653c",
-      "upstream_committed_at": "2026-12-09T12:20:32Z"
+      "input_hash": "cd0d0f12e9dc4df62b402af912df284177106b6d9282c3f29416b6008980be99",
+      "upstream_committed_at": "2026-12-11T15:00:12-05:00"
     },
     "content/handbook/marketing/developer-relations/engineering/community-hackathons.md": {
       "path": "content/handbook/marketing/developer-relations/engineering/community-hackathons.md",
@@ -19106,11 +19106,11 @@
     },
     "content/handbook/tools-and-tips/_index.md": {
       "path": "content/handbook/tools-and-tips/_index.md",
-      "upstream_sha": "d717b9da633f2989a0b1854384a69a0c31bae680",
-      "translated_at": "2026-11-07T01:18:48+00:00",
-      "model": "codex",
-      "input_hash": "4b3056d20b61c3d8c7d403494544c4e11ecb8505db252177f7d4748d7d4661f2",
-      "upstream_committed_at": "2026-11-05T22:58:40+01:00"
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T07:53:35+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "1fef42ba33e99c5809646374eca587b5593368204e6a1cd9de4657dacb140cc3",
+      "upstream_committed_at": "2026-12-09T14:26:07-05:00"
     },
     "content/handbook/tools-and-tips/ai/_index.md": {
       "path": "content/handbook/tools-and-tips/ai/_index.md",
@@ -19466,11 +19466,11 @@
     },
     "content/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md": {
       "path": "content/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md",
-      "upstream_sha": "e645aac6dc6fbb0b759b92ed32f016aaed5ef4b8",
-      "translated_at": "2026-11-20T21:30:53Z",
-      "model": "claude-opus-4-7",
-      "input_hash": "be11bbb0f1354682ee39664caa3e698a3058e0a800901f77defac4abddd72029",
-      "upstream_committed_at": "2026-11-20T14:31:04-06:00"
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T07:53:35+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "c7c0a5f7493e3e035980faf1d41978cdacf6a32a14c5a40d86a5f1af7371ece8",
+      "upstream_committed_at": "2026-12-10T12:55:05-08:00"
     },
     "content/handbook/total-rewards/benefits/general-and-entity-benefits/korea-ltd-benefits.md": {
       "path": "content/handbook/total-rewards/benefits/general-and-entity-benefits/korea-ltd-benefits.md",
@@ -20946,11 +20946,11 @@
     },
     "content/handbook/support/workflows/ip-blocks.md": {
       "path": "content/handbook/support/workflows/ip-blocks.md",
-      "upstream_sha": "a8cc2359102ed497a1f4304a53c23ab6ca0f8554",
-      "translated_at": "2026-11-13T13:54:55+00:00",
-      "model": "codex",
-      "input_hash": "051ce50a76ca7a8c8d236292e679063aab7be3099cb312546c2608b8521e53c8",
-      "upstream_committed_at": "2026-11-11T11:38:00+05:30"
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T08:04:49+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "123066c06c965ce062235886a0762b1da05ab482b9d1b27efc1e13042f82d3b3",
+      "upstream_committed_at": "2026-12-04T22:34:33+13:00"
     },
     "content/handbook/support/workflows/jira-server.md": {
       "path": "content/handbook/support/workflows/jira-server.md",
@@ -21586,11 +21586,11 @@
     },
     "content/handbook/support/license-and-renewals/workflows/self-managed/trials.md": {
       "path": "content/handbook/support/license-and-renewals/workflows/self-managed/trials.md",
-      "upstream_sha": "d717b9da633f2989a0b1854384a69a0c31bae680",
-      "translated_at": "2026-11-07T00:51:12.816722+00:00",
-      "model": "codex",
-      "input_hash": "e5613f3106b6883cb1c10d191f4105a7bcfa11d2256a7c9efd5c8fbce871b455",
-      "upstream_committed_at": "2026-11-05T15:41:37-05:00"
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T07:53:35+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "30ccbfaabc13c3762359598c09daf448706a9f573cded1f9ed547339eac65a19",
+      "upstream_committed_at": "2026-12-11T14:01:52-08:00"
     },
     "content/handbook/support/license-and-renewals/workflows/self-managed/troubleshoot_cloud_licensing.md": {
       "path": "content/handbook/support/license-and-renewals/workflows/self-managed/troubleshoot_cloud_licensing.md",
@@ -21642,11 +21642,11 @@
     },
     "content/handbook/support/license-and-renewals/workflows/saas/trials_and_plan_change.md": {
       "path": "content/handbook/support/license-and-renewals/workflows/saas/trials_and_plan_change.md",
-      "upstream_sha": "1e195b58b9f249ff10bd0e705106c320fee86141",
-      "translated_at": "2026-05-14T00:00:00Z",
-      "model": "claude-opus-4-7",
-      "input_hash": "6e0dc26e11f57cf4d12590c066ba2e3d7072aae0bfc4a9a3922ee23bf0eaaa40",
-      "upstream_committed_at": "2026-04-08T15:49:17+00:00"
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T07:53:35+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "0a8e7c3ccbbbdfd49e80687c0ccc6341a3e70d59ca0d725f13e8a1eeea431e7d",
+      "upstream_committed_at": "2026-12-11T14:01:52-08:00"
     },
     "content/handbook/support/license-and-renewals/workflows/customersdot/_index.md": {
       "path": "content/handbook/support/license-and-renewals/workflows/customersdot/_index.md",
@@ -21810,11 +21810,11 @@
     },
     "content/handbook/support/internal-support/_index.md": {
       "path": "content/handbook/support/internal-support/_index.md",
-      "upstream_sha": "60c7f7007a58d8b0eb5fd007c3d067ff879f02f8",
-      "translated_at": "2026-12-04T22:04:49+09:00",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T07:53:35+09:00",
       "model": "gpt-6.2-astra",
-      "input_hash": "7f108c4b7bd89a2f638623c6a0a633129eea6fa0fd3ef0dac0b30373bad18a9f",
-      "upstream_committed_at": "2026-12-03T12:57:44-08:00"
+      "input_hash": "495eca1022f259f59b896137ba50c7e0e967e71bef88def5adfdc7f0f0749040",
+      "upstream_committed_at": "2026-12-11T14:01:52-08:00"
     },
     "content/handbook/support/internal-support/support-ticket-attention-requests.md": {
       "path": "content/handbook/support/internal-support/support-ticket-attention-requests.md",
@@ -24874,11 +24874,11 @@
     },
     "content/handbook/security/corporate/systems/vpn/setup/_index.md": {
       "path": "content/handbook/security/corporate/systems/vpn/setup/_index.md",
-      "upstream_sha": "1e195b58b9f249ff10bd0e705106c320fee86141",
-      "translated_at": "2026-05-10T00:00:00Z",
-      "model": "claude-opus-4-7",
-      "input_hash": "75197831cbe1f1b531376974fee72a737c3042ed5b02e0f5e4bbf8617773eec4",
-      "upstream_committed_at": "2025-10-06T22:22:44+00:00"
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T07:53:35+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "f0fc92dc15f419ae376f46c57ab290f7d26b22612049b9014ac535d188465d3d",
+      "upstream_committed_at": "2026-12-11T12:46:37-06:00"
     },
     "content/handbook/security/corporate/systems/vpn/troubleshooting/_index.md": {
       "path": "content/handbook/security/corporate/systems/vpn/troubleshooting/_index.md",
@@ -26034,11 +26034,11 @@
     },
     "content/handbook/security/policies_and_standards/cryptographic-standard.md": {
       "path": "content/handbook/security/policies_and_standards/cryptographic-standard.md",
-      "upstream_sha": "1e195b58b9f249ff10bd0e705106c320fee86141",
-      "translated_at": "2026-05-09T17:22:11Z",
-      "model": "claude-opus-4-7",
-      "input_hash": "fea152d88150ff1ea7f1295900259237149f9713bf5cf96828e430734074af44",
-      "upstream_committed_at": "2026-05-06T17:37:54-05:00"
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T08:08:52+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "88f586985934dce6f954e8fa584370af9615577e95bb1df46cea2e6677cb9b73",
+      "upstream_committed_at": "2026-12-10T19:23:26-08:00"
     },
     "content/handbook/security/policies_and_standards/data-classification-standard.md": {
       "path": "content/handbook/security/policies_and_standards/data-classification-standard.md",
@@ -27898,11 +27898,11 @@
     },
     "content/handbook/sales/field-operations/order-processing.md": {
       "path": "content/handbook/sales/field-operations/order-processing.md",
-      "upstream_sha": "60c7f7007a58d8b0eb5fd007c3d067ff879f02f8",
-      "upstream_committed_at": "2026-12-01T09:22:39-05:00",
-      "translated_at": "2026-12-04T22:04:49+09:00",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "upstream_committed_at": "2026-12-11T14:01:52-08:00",
+      "translated_at": "2026-12-12T07:53:35+09:00",
       "model": "gpt-6.2-astra",
-      "input_hash": "5a1f859f8d9489799d57861693e6e77b9a60f07b40e3715c0bfe77d3b7a351ca"
+      "input_hash": "4b21cfecbdfd07af0b5554cfeefa1b3fbabf0a6b38254ab078ce0d2655dc1017"
     },
     "content/handbook/sales/field-operations/release-schedule.md": {
       "path": "content/handbook/sales/field-operations/release-schedule.md",
@@ -31906,11 +31906,11 @@
     },
     "content/handbook/engineering/architecture/design-documents/unified_rate_limiting/_index.md": {
       "path": "content/handbook/engineering/architecture/design-documents/unified_rate_limiting/_index.md",
-      "upstream_sha": "d717b9da633f2989a0b1854384a69a0c31bae680",
-      "translated_at": "2026-11-07T00:22:02.833721+00:00",
-      "model": "codex",
-      "input_hash": "2566867b65dcc34d25d55098dea1c772b4c0f1879cc51120e4c0dd27aede7310",
-      "upstream_committed_at": "2026-11-06T22:23:31+05:30"
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T08:04:49+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "abad900a6d1cef249c7b2868cab93cc82c47e5f52f525005456f5daa461f086d",
+      "upstream_committed_at": "2026-12-08T16:22:57+05:30"
     },
     "content/handbook/engineering/architecture/design-documents/organization-data-migration/decisions/003_org_mover_architecture.md": {
       "path": "content/handbook/engineering/architecture/design-documents/organization-data-migration/decisions/003_org_mover_architecture.md",
@@ -31938,11 +31938,11 @@
     },
     "content/handbook/engineering/architecture/design-documents/slsa_level_3/decisions/007_attestations_private_dedicated_self_hosted.md": {
       "path": "content/handbook/engineering/architecture/design-documents/slsa_level_3/decisions/007_attestations_private_dedicated_self_hosted.md",
-      "upstream_sha": "d717b9da633f2989a0b1854384a69a0c31bae680",
-      "translated_at": "2026-11-07T00:07:33.395408+00:00",
-      "model": "codex",
-      "input_hash": "fced5458389140a329de787ef5725108efe9635c7b47087765b4c673d75d5826",
-      "upstream_committed_at": "2026-11-06T03:58:01+05:30"
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T08:13:22+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "026d08ea1d48e9fbfc9d9375591ba7544903318c40a8856a3aba07419147e7c1",
+      "upstream_committed_at": "2026-12-08T10:04:05+05:30"
     },
     "content/handbook/engineering/architecture/design-documents/artifact_registry/decisions/024_infrastructure_delivery.md": {
       "path": "content/handbook/engineering/architecture/design-documents/artifact_registry/decisions/024_infrastructure_delivery.md",
@@ -34826,11 +34826,11 @@
     },
     "content/handbook/engineering/ai/ai-clients/duo-chat/_index.md": {
       "path": "content/handbook/engineering/ai/ai-clients/duo-chat/_index.md",
-      "upstream_sha": "a2c133ac0b90478eaeb060e8ad64034a95cee1b8",
-      "translated_at": "2026-11-06T21:02:53.377822+00:00",
-      "model": "codex",
-      "input_hash": "d341e53d72921d18a5c79da0e2c71a4256aab51369afeede9138098031ebab8d",
-      "upstream_committed_at": "2026-11-05T15:40:43+01:00"
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T07:58:30+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "3906abc452cbc93d6e98bf9027ce9ad38f72b8614efe0174bdad7a38380c4d04",
+      "upstream_committed_at": "2026-12-04T13:18:24-08:00"
     },
     "content/handbook/engineering/ai/ai-clients/duo-chat/web-chat/_index.md": {
       "path": "content/handbook/engineering/ai/ai-clients/duo-chat/web-chat/_index.md",
@@ -36714,11 +36714,11 @@
     },
     "content/handbook/marketing/corporate-communications/social-marketing/team-member-social-advocacy.md": {
       "path": "content/handbook/marketing/corporate-communications/social-marketing/team-member-social-advocacy.md",
-      "upstream_sha": "bc76a1a59f8b471f304263e712307581bdc7d128",
-      "translated_at": "2026-09-04T20:50:53+09:00",
-      "model": "codex",
-      "input_hash": "c762140ef89289318051a6d6eedba4c2109975d9a016501b10a24b002001de92",
-      "upstream_committed_at": "2026-08-27T23:30:57+02:00"
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T07:56:54+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "8c992fb8f5c86f79921248715727ee511dd6a1d70ec6830306b8e748887c7428",
+      "upstream_committed_at": "2026-12-09T15:16:54-05:00"
     },
     "content/handbook/marketing/growth-marketing/_index.md": {
       "path": "content/handbook/marketing/growth-marketing/_index.md",
@@ -37010,11 +37010,11 @@
     },
     "content/handbook/engineering/infrastructure-platforms/developer-experience/application-lifecycle/_index.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/application-lifecycle/_index.md",
-      "upstream_sha": "75f4d1c53f36d399155837ac3b381b21e6a1b486",
-      "translated_at": "2026-12-04T23:40:23+00:00",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T07:58:30+09:00",
       "model": "gpt-6.2-astra",
-      "input_hash": "5d56b45056f6a26c336fab987b9aa3b9ad0a4d044f600aa8c4867c363d774365",
-      "upstream_committed_at": "2026-12-03T23:57:32Z"
+      "input_hash": "50fa1c3dfad5b04bdf87794fbb91fe7bdef00c7a41c7b1db09925b1ec709a49b",
+      "upstream_committed_at": "2026-12-11T09:41:39-06:00"
     },
     "content/handbook/engineering/infrastructure-platforms/developer-experience/application-lifecycle/instance-configuration.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/application-lifecycle/instance-configuration.md",
@@ -37042,11 +37042,11 @@
     },
     "content/handbook/engineering/infrastructure-platforms/developer-experience/application-lifecycle/workflow.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/application-lifecycle/workflow.md",
-      "upstream_sha": "982569992c58eace82982b05ee3aac29f5d47962",
-      "translated_at": "2026-12-09T13:02:54+00:00",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T07:58:30+09:00",
       "model": "gpt-6.2-astra",
-      "input_hash": "eb66dd982641e47440909718afac6bedfed7978914853859395e0aebc7a87c95",
-      "upstream_committed_at": "2026-12-07T05:06:18-05:00"
+      "input_hash": "d3e39fa62234b1315012cb08a47240b409c5eb8e2aa7f56407ee026b0015ad00",
+      "upstream_committed_at": "2026-12-11T09:41:46-06:00"
     },
     "content/handbook/engineering/infrastructure-platforms/developer-experience/development-analytics/test-health.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/developer-experience/development-analytics/test-health.md",
@@ -37082,11 +37082,11 @@
     },
     "content/handbook/engineering/architecture/non-linear-productivity/_index.md": {
       "path": "content/handbook/engineering/architecture/non-linear-productivity/_index.md",
-      "upstream_sha": "ae7cb222d67ee0dd31f3319c8c70f0fabda2633b",
-      "translated_at": "2026-11-17T21:14:57.510431+00:00",
-      "model": "codex",
-      "input_hash": "2c1011e9e40f6dfdbd8687b75eafa09c27443c1930ad0c5a0339155a514838d7",
-      "upstream_committed_at": "2026-11-17T11:05:34-08:00"
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T08:13:22+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "0bf4f7238af7020b351787c3e365069c27cd120c70f2db0c2f3396f4850726af",
+      "upstream_committed_at": "2026-12-04T12:13:31-08:00"
     },
     "content/handbook/engineering/architecture/design-documents/secret_detection_validity_checks/decisions/006_map_token_types_directly_to_verifiers.md": {
       "path": "content/handbook/engineering/architecture/design-documents/secret_detection_validity_checks/decisions/006_map_token_types_directly_to_verifiers.md",
@@ -39034,11 +39034,11 @@
     },
     "content/handbook/customer-experience/professional-services-engineering/education-services/ilt-labs/gitlabsecurityessentialslab2.md": {
       "path": "content/handbook/customer-experience/professional-services-engineering/education-services/ilt-labs/gitlabsecurityessentialslab2.md",
-      "upstream_sha": "7a2e264cb798305fd5c92b586ef9fe633a730244",
-      "upstream_committed_at": "2026-09-24T21:34:11+02:00",
-      "translated_at": "2026-09-27T06:13:05+00:00",
-      "model": "codex",
-      "input_hash": "bf99c447d6c7a9f582a0cc3668505726996f094c64602ccaa940d34948dddf1a"
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "upstream_committed_at": "2026-12-10T14:07:52-05:00",
+      "translated_at": "2026-12-12T08:08:52+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "1269588f77ceed6b7c70286ef97d1c244533c94863f1a1a241e12cba40757b89"
     },
     "content/handbook/customer-experience/professional-services-engineering/education-services/ilt-labs/gitlabcicdhandsonlab1.md": {
       "path": "content/handbook/customer-experience/professional-services-engineering/education-services/ilt-labs/gitlabcicdhandsonlab1.md",
@@ -40794,11 +40794,11 @@
     },
     "content/handbook/engineering/architecture/design-documents/mfe_platform/decisions/003_module_carried_packaging_and_serving.md": {
       "path": "content/handbook/engineering/architecture/design-documents/mfe_platform/decisions/003_module_carried_packaging_and_serving.md",
-      "upstream_sha": "52419353ea755a1ac823553385f8636ff2fcde17",
-      "upstream_committed_at": "2026-10-23T10:57:11+03:00",
-      "translated_at": "2026-11-01T18:28:14+00:00",
-      "model": "codex",
-      "input_hash": "65d006f7ac78a5da2f13c6d1023f4a28d2e857377fd1fc74d8081b5fdac1d369"
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "upstream_committed_at": "2026-12-03T09:12:19+02:00",
+      "translated_at": "2026-12-12T08:13:22+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "54a5421b1902046347d81ff9c2ce2c47a9b5230485ac74bcfaac2b5c8d1daca0"
     },
     "content/handbook/enterprise-data/ai/context-layer/_index.md": {
       "path": "content/handbook/enterprise-data/ai/context-layer/_index.md",
@@ -40858,11 +40858,11 @@
     },
     "content/handbook/engineering/architecture/design-documents/mfe_platform/decisions/004_packages_group_and_shared_setup.md": {
       "path": "content/handbook/engineering/architecture/design-documents/mfe_platform/decisions/004_packages_group_and_shared_setup.md",
-      "upstream_sha": "6a074296e089e7f9f68bce1aa5bd5f410a75d3cb",
-      "translated_at": "2026-11-19T21:13:17+00:00",
-      "model": "gpt-6.2-sol",
-      "input_hash": "7fe70af29229a26b9c21d644676999edd7e8f1166d1bc04c7b11b70882a035cd",
-      "upstream_committed_at": "2026-11-18T23:06:48+02:00"
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T08:13:22+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "cf5d4b04e559fd650ea8cca6bc40460b6b1e998273625e06ee6eced416b23b9f",
+      "upstream_committed_at": "2026-12-04T14:00:44+02:00"
     },
     "content/handbook/engineering/architecture/design-documents/haproxy_kubernetes/decisions/006_observability.md": {
       "path": "content/handbook/engineering/architecture/design-documents/haproxy_kubernetes/decisions/006_observability.md",
@@ -41178,11 +41178,11 @@
     },
     "content/handbook/engineering/architecture/non-linear-productivity/mr-risk-labeler.md": {
       "path": "content/handbook/engineering/architecture/non-linear-productivity/mr-risk-labeler.md",
-      "upstream_sha": "c376e869c4e8737e946fb52ff739963c44730e6d",
-      "translated_at": "2026-11-26T08:13:28+09:00",
-      "model": "gpt-6.2-sol",
-      "input_hash": "4b24f9ad271a903f2aa5a4b4ff4de8a3fccb2bb969f467640595408e96c01630",
-      "upstream_committed_at": "2026-11-24T17:19:37-06:00"
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "translated_at": "2026-12-12T08:13:22+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "6575b20ea4bf997a67fe1546371da8331b8baef599d72d3918c9feb1179dc792",
+      "upstream_committed_at": "2026-12-02T18:56:26-06:00"
     },
     "content/handbook/engineering/architecture/design-documents/mfe_platform/decisions/006_mount_contract.md": {
       "path": "content/handbook/engineering/architecture/design-documents/mfe_platform/decisions/006_mount_contract.md",
@@ -41639,6 +41639,198 @@
       "translated_at": "2026-12-11T13:31:20+00:00",
       "model": "gpt-6.2-astra",
       "input_hash": "d37d29ffe5c2ba3f026f0362ecba117198720d4c7b67ad36c31f8282bd409768"
+    },
+    "content/handbook/upstream-studios/design-truths.md": {
+      "path": "content/handbook/upstream-studios/design-truths.md",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "upstream_committed_at": "2026-12-08T16:36:28-08:00",
+      "translated_at": "2026-12-12T07:56:54+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "943ad114f40afb321b5cfa43788f556604a6d2122a5a97512aa776eae4afd6c5"
+    },
+    "content/handbook/engineering/development/sec/security-platform/charter.md": {
+      "path": "content/handbook/engineering/development/sec/security-platform/charter.md",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "upstream_committed_at": "2026-12-04T11:39:43Z",
+      "translated_at": "2026-12-12T08:08:52+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "2c464850377ee759db41c4549d4a21ea106110e4bf51709ed4c75fe4c64f407d"
+    },
+    "content/handbook/engineering/architecture/design-documents/secret_detection_validity_checks/decisions/007_evaluate_extracting_validity_checks_from_the_monolith.md": {
+      "path": "content/handbook/engineering/architecture/design-documents/secret_detection_validity_checks/decisions/007_evaluate_extracting_validity_checks_from_the_monolith.md",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "upstream_committed_at": "2026-12-04T13:37:22-06:00",
+      "translated_at": "2026-12-12T08:08:52+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "3dcd3ff09bb902573a2ea3dd431740ea9bc357fd1583c45e65263e7aee0c29b0"
+    },
+    "content/handbook/engineering/ai/ai-platform/_index.md": {
+      "path": "content/handbook/engineering/ai/ai-platform/_index.md",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "upstream_committed_at": "2026-12-02T12:09:58+01:00",
+      "translated_at": "2026-12-12T08:22:27+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "3c38e10ccdb21d723879510296586c1577b057e8dd09750454433e8a1cac54c0"
+    },
+    "content/handbook/engineering/ai/ai-platform/ai-model-services/_index.md": {
+      "path": "content/handbook/engineering/ai/ai-platform/ai-model-services/_index.md",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "upstream_committed_at": "2026-12-04T18:49:25+01:00",
+      "translated_at": "2026-12-12T08:22:27+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "0dd19ec284063dfe5678745aea1f50096f68a6fb9a1b7b48adf0ab17f3546277"
+    },
+    "content/handbook/engineering/ai/ai-platform/ai-core-infra/_index.md": {
+      "path": "content/handbook/engineering/ai/ai-platform/ai-core-infra/_index.md",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "upstream_committed_at": "2026-12-02T17:06:12+01:00",
+      "translated_at": "2026-12-12T08:22:27+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "64cda3383fabf0ae63bcf8a536f962337b624124b0573b456f6012a12b8d4122"
+    },
+    "content/handbook/engineering/ai/ai-platform/ai-core-infra/semantic-code-search/_index.md": {
+      "path": "content/handbook/engineering/ai/ai-platform/ai-core-infra/semantic-code-search/_index.md",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "upstream_committed_at": "2026-12-02T12:09:58+01:00",
+      "translated_at": "2026-12-12T08:22:27+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "132568b13c651a2b067bf55087a4fa5ba7d7f390a846311e23c3a523939c706a"
+    },
+    "content/handbook/engineering/ai/ai-platform/ai-core-infra/model-evaluation-infra/_index.md": {
+      "path": "content/handbook/engineering/ai/ai-platform/ai-core-infra/model-evaluation-infra/_index.md",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "upstream_committed_at": "2026-12-02T12:09:58+01:00",
+      "translated_at": "2026-12-12T08:22:27+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "90ea274514bc15fb212e818478e165a1a70682e836960b8f1b8220ad23d05f09"
+    },
+    "content/handbook/engineering/ai/ai-platform/ai-core-infra/duo-service-infra/_index.md": {
+      "path": "content/handbook/engineering/ai/ai-platform/ai-core-infra/duo-service-infra/_index.md",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "upstream_committed_at": "2026-12-02T12:09:58+01:00",
+      "translated_at": "2026-12-12T08:22:27+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "e4a60b60ea2526947d26128b6f7fd2bec7945b78d7c3faad4946e876d7178adb"
+    },
+    "content/handbook/engineering/ai/ai-coding/dap-adoption/_index.md": {
+      "path": "content/handbook/engineering/ai/ai-coding/dap-adoption/_index.md",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "upstream_committed_at": "2026-12-11T07:25:05-06:00",
+      "translated_at": "2026-12-12T08:22:27+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "35f12ad60b5ff080c5bd6766995bb6433484dbb71cf9564f7135cfc82629cc48"
+    },
+    "content/handbook/engineering/workflow/ai-assisted-development/_index.md": {
+      "path": "content/handbook/engineering/workflow/ai-assisted-development/_index.md",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "upstream_committed_at": "2026-12-09T13:43:17+02:00",
+      "translated_at": "2026-12-12T08:27:14+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "3ea7565db8137fee3e523026f2c55bdeda5ec0b26031e3cef14054f3f44d1f1d"
+    },
+    "content/handbook/engineering/workflow/ai-assisted-development/mr-acceleration-with-ai/_index.md": {
+      "path": "content/handbook/engineering/workflow/ai-assisted-development/mr-acceleration-with-ai/_index.md",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "upstream_committed_at": "2026-12-09T13:43:17+02:00",
+      "translated_at": "2026-12-12T08:27:14+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "21c61e099e9b7a9d81a369906cfe68be06895e165c15f716d8fe44a52c3734ca"
+    },
+    "content/handbook/engineering/workflow/ai-assisted-development/mr-acceleration-with-ai/create-mr-phase.md": {
+      "path": "content/handbook/engineering/workflow/ai-assisted-development/mr-acceleration-with-ai/create-mr-phase.md",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "upstream_committed_at": "2026-12-09T13:43:17+02:00",
+      "translated_at": "2026-12-12T08:27:14+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "bcd21b6731351b8a6bae66868146c95a3abdec2cf6ab7213b95337594a23e24e"
+    },
+    "content/handbook/engineering/workflow/ai-assisted-development/mr-acceleration-with-ai/deploy.md": {
+      "path": "content/handbook/engineering/workflow/ai-assisted-development/mr-acceleration-with-ai/deploy.md",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "upstream_committed_at": "2026-12-09T13:43:17+02:00",
+      "translated_at": "2026-12-12T08:32:26+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "b6e5969a205dfe586fbd262efd05ce6461290316fc94be98f81258f4a17c1e2c"
+    },
+    "content/handbook/engineering/workflow/ai-assisted-development/mr-acceleration-with-ai/keep-the-work-going.md": {
+      "path": "content/handbook/engineering/workflow/ai-assisted-development/mr-acceleration-with-ai/keep-the-work-going.md",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "upstream_committed_at": "2026-12-09T13:43:17+02:00",
+      "translated_at": "2026-12-12T08:32:26+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "f013e2be482f94c196dd9fb95c874c97bd0021b41c821ded76d0ae2adf4594b7"
+    },
+    "content/handbook/engineering/workflow/ai-assisted-development/mr-acceleration-with-ai/reviewing-code.md": {
+      "path": "content/handbook/engineering/workflow/ai-assisted-development/mr-acceleration-with-ai/reviewing-code.md",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "upstream_committed_at": "2026-12-09T13:43:17+02:00",
+      "translated_at": "2026-12-12T08:32:26+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "20608860c1ff99d5b364c0bd2ef942ee1bd2c608fc4b54c54de6c779790ca174"
+    },
+    "content/handbook/engineering/architecture/design-documents/search_siphon/_index.md": {
+      "path": "content/handbook/engineering/architecture/design-documents/search_siphon/_index.md",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "upstream_committed_at": "2026-12-10T15:26:38+01:00",
+      "translated_at": "2026-12-12T08:35:47+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "2b0deafe96ce5b77600b8dd331ae411fb80c3fda997b2086a555232562ef9e8f"
+    },
+    "content/handbook/engineering/architecture/design-documents/packhorse/_index.md": {
+      "path": "content/handbook/engineering/architecture/design-documents/packhorse/_index.md",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "upstream_committed_at": "2026-12-10T09:39:35Z",
+      "translated_at": "2026-12-12T08:35:47+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "31d933c5ee80aad7c8cf29cf5cd940c65d2ee59d9c91426f4ce00d551492e597"
+    },
+    "content/handbook/engineering/architecture/design-documents/gitlab_apps/_index.md": {
+      "path": "content/handbook/engineering/architecture/design-documents/gitlab_apps/_index.md",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "upstream_committed_at": "2026-12-04T13:20:05+01:00",
+      "translated_at": "2026-12-12T08:38:27+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "48c71848842aa177bc3218d6d8a10802840fc6aea16136b38359592ba57f84a2"
+    },
+    "content/handbook/customer-experience/professional-services-engineering/education-services/ilt-labs/gitlabadvsechandson.md": {
+      "path": "content/handbook/customer-experience/professional-services-engineering/education-services/ilt-labs/gitlabadvsechandson.md",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "upstream_committed_at": "2026-12-11T09:24:39-05:00",
+      "translated_at": "2026-12-12T08:40:11+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "eda27a3d97b9d1af7b0f8fbab894cf08fad74be2c152fa57bb9fd3f1521bd1c8"
+    },
+    "content/handbook/customer-experience/professional-services-engineering/education-services/ilt-labs/gitlabadvsechandsonlab1.md": {
+      "path": "content/handbook/customer-experience/professional-services-engineering/education-services/ilt-labs/gitlabadvsechandsonlab1.md",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "upstream_committed_at": "2026-12-11T09:24:39-05:00",
+      "translated_at": "2026-12-12T08:40:11+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "1856fcd203f117f9536bc856225cf1a453527d33b15258971a70c1f365717c07"
+    },
+    "content/handbook/customer-experience/professional-services-engineering/education-services/ilt-labs/gitlabadvsechandsonlab2.md": {
+      "path": "content/handbook/customer-experience/professional-services-engineering/education-services/ilt-labs/gitlabadvsechandsonlab2.md",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "upstream_committed_at": "2026-12-11T09:24:39-05:00",
+      "translated_at": "2026-12-12T08:40:11+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "fa57fe637cd37e17fd394b4551c839e828de719da7d722e2393183e4c3c43367"
+    },
+    "content/handbook/customer-experience/professional-services-engineering/education-services/ilt-labs/gitlabadvsechandsonlab4.md": {
+      "path": "content/handbook/customer-experience/professional-services-engineering/education-services/ilt-labs/gitlabadvsechandsonlab4.md",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "upstream_committed_at": "2026-12-11T09:24:39-05:00",
+      "translated_at": "2026-12-12T08:40:11+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "eae20691b81e690b30f25a8e9f4cbfb45da8c697489a311717874f1d9948556f"
+    },
+    "content/handbook/customer-experience/professional-services-engineering/education-services/ilt-labs/gitlabadvsechandsonlab5.md": {
+      "path": "content/handbook/customer-experience/professional-services-engineering/education-services/ilt-labs/gitlabadvsechandsonlab5.md",
+      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
+      "upstream_committed_at": "2026-12-11T09:24:39-05:00",
+      "translated_at": "2026-12-12T08:40:11+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "d9e1ad2f68dd43f5574b0325f1df99ee4162d2206040e194e2eb85d1becb646b"
     }
   }
 }

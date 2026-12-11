@@ -3,11 +3,11 @@ title: GitLab Self-Managed のトライアルおよび延長の取り扱い
 category: GitLab Self-Managed licenses
 description: Self-managed トライアルを「延長」するためのライセンス発行
 upstream_path: /handbook/support/license-and-renewals/workflows/self-managed/trials/
-upstream_sha: d717b9da633f2989a0b1854384a69a0c31bae680
-translated_at: "2026-11-07T00:51:12.816722+00:00"
+upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
+translated_at: "2026-12-12T07:53:35+09:00"
 translator: claude
 stale: false
-lastmod: "2026-11-05T15:41:37-05:00"
+lastmod: "2026-12-11T14:01:52-08:00"
 ---
 
 ## 概要 {#overview}
@@ -125,7 +125,7 @@ Self-managed のライセンス延長が必要な場合、AE はまず [SFDC の
 | ユースケース | 経路 |
 | ------ | ------ |
 |  顧客更新が想定より時間がかかる      | Sales AE（Account Executive）が SFDC 経由で 1 回限りの 21 日間 [一時的な更新延長](/handbook/product/groups/fulfillment/#temporary-renewal-extensions)を生成        |
-|  顧客更新が追加の 21 日間を超える     |  Sales AE は L&R Support に新しい内部リクエスト（IR）チケットを起票し、最大 1 ヶ月のトライアルライセンス延長をリクエストできる      |
-|  顧客更新が追加の 21 日間 + 1 ヶ月を超える     | Sales AE は L&R Support に新しい内部リクエスト（IR）チケットを起票し、L&R Support はチケット経由で senior director of revenue @andrew_murray から承認を得る       |
+|  顧客更新が追加の 21 日間を超える     |  営業担当の AE は更新商談の **Request Support > Deal Desk > Opportunity Help > Late Renewal Extension** から延長を申請します。申請は VP, Global Renewals に送られます。承認後、AE は L&R Support に新しい社内リクエスト（IR）チケットを起票し、承認済みケースへのリンクを添えて、トライアルライセンスの延長を最長 1 か月分依頼します。[更新の遅延](/handbook/sales/field-operations/order-processing/#late-renewals)を参照してください。      |
+|  顧客更新が追加の 21 日間 + 1 ヶ月を超える     | 営業担当の AE は更新商談から Late Renewal Extension を再度申請し、L&R Support に新しい IR チケットを起票して、新たに承認されたケースへのリンクを添えます。VP, Global Renewals はケース上で承認します。チケットでの承認は行いません。       |
 |  新規顧客の見込み販売     |  Sales AE は L&R Support との IR 経由で最大 1 ヶ月のトライアル延長をリクエストできる。|
 |  新規顧客販売が 1 ヶ月を超える | Sales AE は SFDC で $0 ドルの案件を生成し、その後 L&R Support に新しい IR チケットを起票し、L&R Support はチケット経由で senior director of revenue @andrew_murray から承認を得る       |

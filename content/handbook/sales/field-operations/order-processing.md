@@ -2,11 +2,11 @@
 title: "販売注文の処理"
 description: "このページは、アカウントとオポチュニティの作成から、クォート構成、承認、ブッキング要件、最終的な取引のクロージャまでの、見積もりから入金までのプロセスを概説します。"
 upstream_path: /handbook/sales/field-operations/order-processing/
-upstream_sha: "60c7f7007a58d8b0eb5fd007c3d067ff879f02f8"
-translated_at: "2026-12-04T22:04:49+09:00"
+upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
+translated_at: "2026-12-12T07:53:35+09:00"
 translator: claude
 stale: false
-lastmod: "2026-12-01T09:22:39-05:00"
+lastmod: "2026-12-11T14:01:52-08:00"
 ---
 
 **販売注文の処理ページへようこそ！**
@@ -1400,7 +1400,7 @@ graph LR;
 
 - 更新商談の Close Date は、サブスクリプション更新日より後には設定できません。例外が承認された場合は、Late Renewal Exception Expiration Date が上限です。さらに先の日付に変更するには、Late Renewal Extension を申請してください。
 
-- 更新商談から[一時延長（Temporary Extension）](/handbook/product/groups/fulfillment/#temporary-renewal-extensions)を作成した場合も、延長終了日までその商談は通常の自動クローズの対象から外れます。
+- 更新商談から[一時延長（Temporary Extension）](/handbook/product/groups/fulfillment/#temporary-renewal-extensions)を作成した場合も、延長終了日までその商談は通常の自動クローズの対象から外れます。L&R 社内リクエストを提出する前に一時延長を作成してください。Support が手動で延長するのは、今回の更新期間にすでにツールを使用した場合、申請日がサブスクリプション終了日の 15 日前から 13 日後までの期間外である場合、ツールがエラーを返す場合など、SFDC のツールを利用できないときに限ります。[ライセンスや更新に関するリクエストの担当窓口](/handbook/support/internal-support/#who-owns-my-license-or-renewal-request)を参照してください。
 
 - システムが更新遅延の例外を処理する方法については、ハンドブックの[更新遅延の通知と自動クローズのプロセス](https://internal.gitlab.com/handbook/sales/go-to-market/renewals/#steps-to-request-an-exception)を参照してください。
 

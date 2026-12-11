@@ -1,11 +1,11 @@
 ---
 title: NordLayer VPN セットアップガイド
 upstream_path: /handbook/security/corporate/systems/vpn/setup/
-upstream_sha: 1e195b58b9f249ff10bd0e705106c320fee86141
-translated_at: "2026-05-10T00:00:00Z"
+upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
+translated_at: "2026-12-12T07:53:35+09:00"
 translator: claude
 stale: false
-lastmod: "2025-10-06T22:22:44+00:00"
+lastmod: "2026-12-11T12:46:37-06:00"
 ---
 
 ## アクセスリクエスト
@@ -26,9 +26,10 @@ NordLayer のアクセスは、Okta ポータル経由で [Lumos](/handbook/secu
 
 - MacOS:
 
+  1. メール内のリンクは開かず、[手動ダウンロードページ](https://nordlayer.com/download/macos/)から NordLayer をダウンロードしてください（App Store 版は使用しません）。
   1. 組織として `gitlab` を入力します。
-  2. Okta で認証します。
-  3. プロンプトが表示されたら、続いて表示されるプロンプトに対して **Allow** を選択します。
+  1. Okta で認証します。
+  1. プロンプトが表示されたら、続いて表示されるプロンプトに対して **Allow** を選択します。
 
 - Linux:
 

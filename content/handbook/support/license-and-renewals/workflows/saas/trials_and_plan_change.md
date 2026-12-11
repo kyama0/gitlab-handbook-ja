@@ -3,11 +3,11 @@ title: GitLab.com のトライアル、延長、プラン変更の取り扱い
 description: "GitLab.com サブスクリプションのトライアルとプラン変更の処理方法"
 category: GitLab.com subscriptions & purchases
 upstream_path: /handbook/support/license-and-renewals/workflows/saas/trials_and_plan_change/
-upstream_sha: "1e195b58b9f249ff10bd0e705106c320fee86141"
-translated_at: "2026-05-14T00:00:00Z"
+upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
+translated_at: "2026-12-12T07:53:35+09:00"
 translator: claude
 stale: false
-lastmod: "2026-04-08T15:49:17+00:00"
+lastmod: "2026-12-11T14:01:52-08:00"
 ---
 
 ## GitLab.com トライアルリクエストの取り扱い
@@ -105,7 +105,7 @@ Account Executive (AE) は SalesForce.com (SFDC) を使用して、更新の商�
 
 1. トライアルライセンスを作成するためのアクションを取る前に、トライアルに伴う [制約](https://about.gitlab.com/free-trial/#what-is-included-in-my-free-trial-what-is-excluded) を理解し受け入れることをお客様から確認してください。この目的のため、Zendesk で `Support::L&R::Trial Subscription - Exclusions Sign Off` マクロを使用してください。お客様の返信を受け取り、迅速にアクションを取れるよう、必ずチケットを自分に割り当ててください。
 1. これは CustomersDot Support Admin Tools の [`Trial changes (SaaS)`](/handbook/support/license-and-renewals/workflows/customersdot/support_tools/#update) を介して行います。
-1. `Extend an (almost) expired subscription` という名前の内部リクエストフォームからのリクエストを処理する場合は、`I acknowledge that approval for this extension has been granted..` チェックボックスがチェックされており、依頼者がマネージャーまたはディレクターが延長リクエストを承認したことを示す必要な証拠を提供していることを確認してください。申請者が必要な証拠を提供していない場合は、`Deviation from GitLab.com Subscription Extension Workflow` マクロを使用し、その後チケットをクローズします。
+1. 社内リクエストフォーム `Extend an (almost) expired subscription` からの依頼を処理する際は、`I acknowledge that approval for this extension has been granted..` にチェックが入り、承認の証拠として Salesforce の承認済み Late Renewal Extension ケースへのリンクが添えられていることを確認してください。ケースには VP, Global Renewals またはその代理人による承認の記録が必要です。2026 年 7 月 15 日より前の承認については、Salesforce Chatter の承認リンクも引き続き有効です。申請者がこの証拠を提示していない場合は、`Deviation from GitLab.com Subscription Extension Workflow` マクロを使用し、チケットをクローズします。
 
 **注:** お客様が名前空間でトライアルを開始していない場合、トライアルを延長することはできません。お客様がトライアルを開始していない場合は開始する必要があります。または期限切れのものを使用する必要があります。
 
@@ -172,8 +172,8 @@ CustomerDot からはプランタイプのみ変更でき、サブスクリプ�
 | ユースケース | パスウェイ |
 | ------ | ------ |
 |  お客様の更新が予想より時間がかかっている      | セールス AE (Account Executive) が SFDC を介して 1 回限りの 21 日 [temporary renewal extension](/handbook/product/groups/fulfillment/#temporary-renewal-extensions) を生成        |
-|  お客様の更新が追加の 21 日を超える     |  セールス AE は L&R サポートに新しい Internal Request (IR) チケットを開き、最大 1 ヶ月のトライアルサブスクリプション延長をリクエストできます      |
-|  お客様の更新が追加の 21 日 + 1 ヶ月を超える     | セールス AE は L&R サポートに新しい Internal Request (IR) チケットを開き、シニアディレクターの収益担当 @andrew_murray からチケットを介して承認を得ることができます       |
+|  お客様の更新が追加の 21 日を超える     |  営業担当の AE は更新商談の **Request Support > Deal Desk > Opportunity Help > Late Renewal Extension** から延長を申請します。申請は VP, Global Renewals に送られます。承認後、AE は L&R Support に新しい社内リクエスト（IR）チケットを起票し、承認済みケースへのリンクを添えて、トライアルサブスクリプションの延長を最長 1 か月分依頼します。[更新の遅延](/handbook/sales/field-operations/order-processing/#late-renewals)を参照してください。      |
+|  お客様の更新が追加の 21 日 + 1 ヶ月を超える     | 営業担当の AE は更新商談から Late Renewal Extension を再度申請し、L&R Support に新しい IR チケットを起票して、新たに承認されたケースへのリンクを添えます。VP, Global Renewals はケース上で承認します。チケットでの承認は行いません。       |
 |  新規顧客の潜在的なセールス     |  セールス AE は L&R サポートに IR を介して最大 1 ヶ月のトライアル延長をリクエストできます。|
 |  新規顧客セールスが 1 ヶ月以上かかる | セールス AE が SFDC で $0 の商談を生成し、L&R サポートに新しい IR チケットを開いて、シニアディレクターの収益担当 @andrew_murray からチケットを介して承認を得ます       |
 

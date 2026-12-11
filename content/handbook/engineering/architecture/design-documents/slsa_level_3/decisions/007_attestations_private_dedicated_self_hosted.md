@@ -3,9 +3,9 @@ layout: handbook-page-toc
 title: "ADR 007: プライベートリポジトリ、GitLab dedicated、self-managed インスタンスの証明"
 description: "この ADR は、パブリック Sigstore インフラストラクチャを使用できない状況でソフトウェア証明を実現する仕組みを定めます。"
 upstream_path: "/handbook/engineering/architecture/design-documents/slsa_level_3/decisions/007_attestations_private_dedicated_self_hosted/"
-upstream_sha: d717b9da633f2989a0b1854384a69a0c31bae680
-lastmod: "2026-11-06T03:58:01+05:30"
-translated_at: "2026-11-07T00:07:33.395408+00:00"
+upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
+lastmod: "2026-12-08T10:04:05+05:30"
+translated_at: "2026-12-12T08:13:22+09:00"
 translator: codex
 stale: false
 ---
@@ -296,52 +296,16 @@ ADR 008 では、cosign をオフライン署名用に設定する方法、署�
 
 ### 署名の検証 {#signature-verification}
 
-署名の検証は手動で実行することも、GitLab の `glab` ツールを通じて実行することもできます。`glab` の呼び出しは、
-[SLSA レベル 3 出所証明](https://docs.gitlab.com/ci/pipeline_security/slsa/level_3/#verifying-attestations)
-ページに文書化されている方法と同じ見た目になります。例:
+このセクションの内容は
+[ADR 009：LOCAL_CA アテステーションの検証](/handbook/engineering/architecture/design-documents/slsa_level_3/decisions/009_verifying_local_ca_attestations/)に引き継がれました。
 
-```bash
-glab attestation verify gitlab-org/gitlab filename.txt
-```
+概要を述べると、アテステーションのバンドルにはリーフ証明書が埋め込まれています。
+`cosign verify-blob-attestation` は証明書チェーン、アイデンティティ、署名を検証します。
+`glab` は、プロジェクトの CA 証明書から構築した信頼のルート、プロジェクトで想定するアイデンティティ、
+発行者として期待するインスタンス URL を cosign に渡します。
 
-このコマンドラインエンドポイントのコードは [internal/commands/attestation/verify/verify.go](https://gitlab.com/gitlab-org/cli/-/blob/main/internal/commands/attestation/verify/verify.go)にあります。
-これはキー検証のために少し変更されます。
-
-このツールは次を実行します。
-
-1. プロジェクトメタデータを取得する。
-2. アーティファクト/コンテナのダイジェストを計算する。
-3. [Attestations API](https://docs.gitlab.com/api/attestations/)で出所メタデータを取得する。
-   このメタデータは、検証を Sigstore で行う必要があるか、この ADR で示したソリューションで行う必要があるかを示します。
-   後者が真の場合、エンドポイントはエフェメラルキーに関連付けられた署名済み公開鍵を返します。
-4. 証明に関連付けられたバンドルを取得する。
-5. 有効な認証局のリストを取得する。
-
-この情報を使って、次の検証を実行します。
-
-1. Sigstore で検証する方法と同様に、キーとバンドルファイルを参照して `cosign` バイナリを呼び出します。
-   これにより、出所がそれに関連付けられたキーによって署名されていることを確認します。
-2. エフェメラルキーが有効な "Root CA" によって署名されていることを確認します。これは上記のステップ 5 で返された情報を使って行われます。
-3. `subject` フィールドがリポジトリの `ci_ref_uri` と一致することを確認します。このフィールドは
-   [ID トークンを使用した OpenID Connect（OIDC）認証](https://docs.gitlab.com/ci/secrets/id_token_authentication/)に文書化されています。
-
-ステップ 1 は、[自己管理キーを使用した署名](https://docs.sigstore.dev/cosign/key_management/signing_with_self-managed_keys/)
-ページで提供されている手順で完了できます。ステップ 2 と 3 は、Ruby の次のコードで実現できます。
-
-```ruby
-cert.verify ca_key.public_key
-=> true
-cert.subject == name
-=> true
-```
-
-このキーにアクセスできない攻撃者は、自分が制御できないリポジトリの有効な証明書を生成できません。
-これは、証明書の CN が `ci_ref_uri` に設定され、証明書がデータベース内に安全に保存された `ca_key` を使用して生成されるためです。
-
-明確にすると、ユーザーが `RepoA` と `main` ブランチの `SupplyChain::Attestation` を生成した場合、
-これは `MaliciousRepo` の `main` ブランチ用に生成されたものとは異なる subject を持ちます。これにより、
-ユーザーが特定のブランチへの書き込みアクセスを持たない場合、他のブランチに対して私たちのシステムが生成した証明を
-検証手順の回避に使用できないことが保証されます。
+ADR 009 では、オフラインの場合を含めて cosign 単体で検証する方法、
+検証の成功が何を示すか、署名を偽造できない理由も記録しています。
 
 ### 良い影響 {#positive-consequences}
 
