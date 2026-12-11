@@ -3,9 +3,9 @@ title: "Environment Service: API"
 description: "Environment Service の呼び出し元、Provider manager、Admission Controller、設定のための API の提案。"
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/environment_service/api/
-upstream_sha: ae7cb222d67ee0dd31f3319c8c70f0fabda2633b
-lastmod: "2026-11-17T07:34:44-08:00"
-translated_at: "2026-11-17T21:44:36.076738+00:00"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-07T10:38:02+05:30"
+translated_at: "2026-12-11T22:19:46+09:00"
 translator: codex
 stale: false
 ---
@@ -31,18 +31,26 @@ import "gitlab/function/function.proto"; // align with the Function API during i
 
 option features.field_presence = IMPLICIT;
 
-// Create, Stop, Start, Terminate, Run, and CancelRun require request_id.
+// Lifecycle requests, Run, and CancelRun require request_id.
 // Scope each ID to the authenticated caller, RPC, and workload owner or target resource.
 // Retries return the original acceptance; reusing an ID with different contents is rejected.
 // Authorization context comes from verified credentials, not workload fields.
+// After termination is accepted, reject other lifecycle changes and new execution.
 service Environment {
   rpc Create(CreateRequest) returns (CreateResponse);
-  // Reject stop/resume before acceptance when the assigned manager lacks support.
+  // Stop and Start require at least one preservation capability in the environment's assigned capabilities.
+  // The environment must be ready before stopping. Stopping an already stopped environment makes no change.
+  // The service checks phase and support before acceptance and returns FAILED_PRECONDITION if a requirement is not met.
   rpc Stop(StopRequest) returns (StopResponse);
-  rpc Start(StartRequest) returns (StartResponse); // resumes a stopped environment
+  // The environment must be stopped before resuming. Resuming an already ready environment makes no change.
+  // The service checks phase and support before acceptance and returns FAILED_PRECONDITION if a requirement is not met.
+  rpc Start(StartRequest) returns (StartResponse);
+  // Cancels creation or deletes the environment. The environment does not need to be ready.
+  // Additional requests do not restart deletion. A new request can enable force, never disable it.
+  // Terminating an already terminated environment makes no change. Report TERMINATED only after confirmed deletion.
   rpc Terminate(TerminateRequest) returns (TerminateResponse);
 
-  rpc Run(RunRequest) returns (RunResponse); // requires a ready environment
+  rpc Run(RunRequest) returns (RunResponse); // The environment must be ready.
   rpc CancelRun(CancelRunRequest) returns (CancelRunResponse);
 
   // Watches send current state first, then updates. Closing a watch does not cancel work.
@@ -51,7 +59,7 @@ service Environment {
   rpc WatchEnvironment(WatchEnvironmentRequest) returns (stream WatchEnvironmentResponse);
   rpc WatchRun(WatchRunRequest) returns (stream WatchRunResponse);
 
-  // Requires a ready environment and a manager supporting CAPABILITY_EXEC; reject unsupported requests before starting.
+  // The environment must be ready and have CAPABILITY_EXEC assigned. Reject unsupported requests before starting.
   // After a disconnect, the process may still be running or have made changes. Do not execute it again automatically.
   rpc Exec(stream ExecRequest) returns (stream ExecResponse);
 }
@@ -60,7 +68,9 @@ message CreateRequest {
   string request_id = 1;
   EnvironmentSpec spec = 2;
   WorkloadContext workload_context = 3; // optional admission context; does not grant compute access
-  repeated Capability required_capabilities = 4; // placement requires all listed capabilities
+  // Save the caller's choices, including defaults for omitted capabilities, at acceptance.
+  // Reject duplicate capabilities and unspecified or unrecognized capability/stance values.
+  repeated CapabilityConstraint capability_constraints = 4;
 }
 message CreateResponse {
   string environment_id = 1;
@@ -115,13 +125,32 @@ message Service {
 }
 enum Capability {
   CAPABILITY_UNSPECIFIED = 0;
-  CAPABILITY_STOP_START = 1;
-  CAPABILITY_EXEC = 2;
+  CAPABILITY_EXEC = 1; // caller default when omitted: tolerated
+  // Either preservation capability enables stop/resume. Managers advertise both if they preserve both.
+  CAPABILITY_STOP_START_PRESERVE_FILESYSTEM = 2; // caller default when omitted: tolerated
+  // Restores remaining environment processes, not unfinished Runs or Exec processes.
+  // Does not imply filesystem preservation; a manager advertises its actual fixed behavior.
+  CAPABILITY_STOP_START_PRESERVE_MEMORY = 3; // caller default when omitted: rejected
+}
+message CapabilityConstraint {
+  Capability capability = 1;
+  CapabilityStance stance = 2;
+}
+enum CapabilityStance {
+  CAPABILITY_STANCE_UNSPECIFIED = 0; // invalid; omit the constraint to use the capability's default
+  CAPABILITY_STANCE_REQUIRED = 1; // manager must provide it
+  CAPABILITY_STANCE_TOLERATED = 2; // present or absent; overrides the default without preferring either
+  CAPABILITY_STANCE_REJECTED = 3; // manager must not provide it
 }
 
 message StopRequest {
   string request_id = 1;
   string environment_id = 2;
+  // False rejects requests with unfinished Runs or Exec processes, even if their streams disconnected.
+  // True cancels those Runs and stops those processes; confirm they stopped before saving state.
+  // Status watches do not block stop.
+  // Resume must not restart work canceled or stopped by force.
+  bool force = 3;
 }
 message StopResponse {}
 
@@ -134,6 +163,10 @@ message StartResponse {}
 message TerminateRequest {
   string request_id = 1;
   string environment_id = 2;
+  // False rejects requests with unfinished Runs or Exec processes, even if their streams disconnected.
+  // True cancels those Runs and stops those processes before deletion is confirmed.
+  // Status watches do not block termination. Expiry and service-owned cleanup use true.
+  bool force = 3;
 }
 message TerminateResponse {}
 
@@ -169,15 +202,18 @@ message WatchEnvironmentRequest {
 }
 message WatchEnvironmentResponse {
   string environment_id = 1;
-  EnvironmentPhase phase = 2;
-  string message = 3;
+  repeated Capability assigned_capabilities = 2; // selected manager's capabilities, recorded at assignment
+  EnvironmentPhase phase = 3;
+  string message = 4;
   // Provider manager observation time for reported changes; service observation time for service-originated changes.
-  google.protobuf.Timestamp observed_at = 4;
-  google.protobuf.Timestamp stored_at = 5; // when Environment Service durably stored this update
-  uint64 version = 6; // increases for every stored state change, including phase, reachability, and cleanup
-  string reason = 7; // machine-readable detail
-  bool provider_manager_reachable = 8;
-  bool cleanup_pending = 9; // resources may remain even after failure
+  google.protobuf.Timestamp observed_at = 5;
+  google.protobuf.Timestamp stored_at = 6; // when Environment Service durably stored this update
+  // Set at Create acceptance; delivery retries and stop/resume do not reset it.
+  google.protobuf.Timestamp expires_at = 7;
+  uint64 version = 8; // increases for every stored state change, including phase, reachability, cleanup, and expiry
+  string reason = 9; // machine-readable detail
+  bool provider_manager_reachable = 10; // manager connection status, not environment health
+  bool cleanup_pending = 11; // resources may remain even after failure
 }
 enum EnvironmentPhase {
   ENVIRONMENT_PHASE_UNSPECIFIED = 0;
@@ -244,7 +280,7 @@ message ExecResponse {
 
 登録種別によって、マネージャーがサポートする環境仕様が決まります。`RunnerRegistration` は、`RunnerEnvironmentSpec` をサポートします。1 つの登録種別が複数の仕様をサポートし、異なるマネージャー実装で使用できます。
 
-ケイパビリティは任意の機能です。報告する各ケイパビリティは、サポートするすべての仕様で動作する必要があります。
+マネージャーが通知したケイパビリティは、サポートするすべての仕様に適用されます。
 
 ```protobuf
 edition = "2023";
@@ -275,8 +311,15 @@ service ProviderManagerRegistry {
 service ProviderManager {
   // A lost reply cannot permit reassignment. Creation rejection releases capacity only if no resources were created.
   rpc CreateEnvironment(CreateEnvironmentRequest) returns (CreateEnvironmentResponse);
+  // Stop the environment and save state according to its recorded preservation behavior before reporting STOPPED.
+  // Do not suspend unfinished Runs or Exec processes for resume; apply the active-work and force rules.
   rpc StopEnvironment(StopEnvironmentRequest) returns (StopEnvironmentResponse);
+  // Restore saved state before reporting READY. Without memory preservation, start processes from their startup configuration.
+  // Never replay Runs or Exec commands.
+  // Report FAILED with ENVIRONMENT_PRESERVED_STATE_LOST if that state cannot be recovered.
   rpc StartEnvironment(StartEnvironmentRequest) returns (StartEnvironmentResponse);
+  // Delete the environment and its resources; report TERMINATED only after confirmed deletion.
+  // Reuse deletion progress. Enabling force uses a new command_id; delayed commands cannot disable it.
   rpc TerminateEnvironment(TerminateEnvironmentRequest) returns (TerminateEnvironmentResponse);
   rpc Run(RunRequest) returns (RunResponse);
   rpc CancelRun(CancelRunRequest) returns (CancelRunResponse);
@@ -297,6 +340,8 @@ service ProviderManager {
 message RegisterRequest {
   string request_id = 1; // new for each registration; reused on retry
   string provider_manager_id = 2; // stable under this Provider across reconnects; not a credential
+  // Advertise fixed preservation behavior; both capabilities if both are preserved.
+  // Reject duplicate, unspecified, or unrecognized capabilities. Existing environments keep their assigned behavior.
   repeated gitlab.environment.Capability capabilities = 3;
   // Required. Reject missing or unrecognized kinds.
   oneof kind {
@@ -326,12 +371,16 @@ message CreateEnvironmentRequest {
   CommandContext context = 1;
   string environment_id = 2;
   gitlab.environment.EnvironmentSpec spec = 3;
+  // Capabilities the service relied on when selecting this manager, not a request to configure its behavior.
+  // Reject before creating resources if these are no longer supported or preservation behavior has changed.
+  repeated gitlab.environment.Capability assigned_capabilities = 4;
 }
 message CreateEnvironmentResponse {}
 
 message StopEnvironmentRequest {
   CommandContext context = 1;
   string environment_id = 2;
+  bool force = 3;
 }
 message StopEnvironmentResponse {}
 
@@ -344,6 +393,7 @@ message StartEnvironmentResponse {}
 message TerminateEnvironmentRequest {
   CommandContext context = 1;
   string environment_id = 2;
+  bool force = 3;
 }
 message TerminateEnvironmentResponse {}
 
@@ -364,7 +414,12 @@ message CancelRunRequest {
 }
 message CancelRunResponse {}
 
-// Returned with a gRPC error when the manager confirms it did not act on the command.
+// Returned with a gRPC error when the manager did not act on the command. Does not confirm resource deletion.
+// Use FAILED_PRECONDITION for unmet preconditions. Environment Service matches command_id to the pending command.
+// For stop/start, clear the rejected transition and report reason/message; keep the last reported phase without starting cleanup.
+// For non-forced termination rejected for unfinished work, keep TERMINATING and retry deletion after a delay.
+// Retry without force only until a caller, expiry, or service-owned cleanup enables force.
+// A late rejection cannot override a newer operation, accepted termination, or final environment state.
 message CommandRejection {
   string command_id = 1;
   string reason = 2;
@@ -382,6 +437,16 @@ message EnvironmentState {
   string message = 4;
   google.protobuf.Timestamp timestamp = 5; // when the manager observed the change
   uint64 sequence = 6; // ignore older observations, including across reconnects
+  // Report saved data still held and confirm its deletion explicitly, including after reconnect.
+  // STOPPED requires a reference to saved data and at least one size measurement. Omission does not prove deletion.
+  repeated SavedData saved_data = 7;
+}
+// Storage metadata only; saved files and process memory remain with the manager.
+message SavedData {
+  string reference = 1; // stable within this environment and manager; the service does not interpret it
+  uint64 allocated_bytes = 2 [features.field_presence = EXPLICIT]; // absent means unknown, not zero
+  uint64 used_bytes = 3 [features.field_presence = EXPLICIT]; // distinct from allocated capacity
+  bool deletion_confirmed = 4; // true only after deletion; keep the confirmation until acknowledged and do not reuse the reference
 }
 enum EnvironmentPhase {
   ENVIRONMENT_PHASE_UNSPECIFIED = 0;
@@ -573,10 +638,11 @@ message AdmitEnvironmentRequest {
   string provider_manager_id = 3; // proposed manager; approval applies to this placement
   gitlab.environment.WorkloadContext workload_context = 4;
   gitlab.environment.EnvironmentSpec spec = 5;
-  repeated gitlab.environment.Capability required_capabilities = 6;
+  repeated gitlab.environment.CapabilityConstraint capability_constraints = 6; // resolved defaults included
   gitlab.environment.AuthorizationContext authorization = 7; // verified by the service
   // Source IP observed on the manager connection or supplied by a trusted ingress, never self-reported.
   string provider_manager_connection_ip = 8;
+  repeated gitlab.environment.Capability manager_capabilities = 9; // proposed assigned behavior
 }
 message AdmitEnvironmentResponse {
   AdmissionDecision decision = 1;

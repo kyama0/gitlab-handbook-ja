@@ -2,11 +2,11 @@
 title: "リアルタイム 設計書"
 description: "GitLab におけるリアルタイムの現在の実装に関する設計上の意思決定"
 upstream_path: "/handbook/company/working-groups/real-time/design_document/"
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-translated_at: "2026-11-01T06:06:56+00:00"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T12:59:58+00:00"
 translator: "claude"
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-07T05:06:18-05:00"
 ---
 
 ## はじめに {#introduction}
@@ -90,7 +90,7 @@ Web リクエストと WebSocket 接続を処理するノードが異なる場�
 
 ### プロトタイプモデル / テスト計画 {#prototype-model--testing-plan}
 
-この機能は現在、dev.gitlab.org インスタンスで社内チームメンバーがデモできるよう提供されています。これは [CE のシングルインスタンスデプロイメント](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/maintenance/dev-gitlab-org/#devgitlaborg)です。
+この機能は現在、dev.gitlab.org インスタンスで社内チームメンバーがデモできるよう提供されています。これは [CE のシングルインスタンスデプロイメント](/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/maintenance/dev-gitlab-org/#devgitlaborg)です。
 
 [Action Cable と Puma のパフォーマンステスト](https://gitlab.com/gitlab-org/quality/performance/-/issues/256)では、アイドル時のみのテストでリソース使用量への影響がないことが確認されましたが、模擬ワークロードでのテストはありませんでした。模擬ワークロードがない状況で、[段階的に機能をロールアウトする](https://gitlab.com/gitlab-org/quality/performance/-/issues/256#note_444323391)ことが推奨されました。
 

@@ -1,10 +1,10 @@
 ---
 title: "AI Coding：Code Review"
 description: "AI Coding 内の Code Review 組織。AI を活用したコードレビュー機能と、開発者のコードレビュー体験に注力しています。"
-upstream_path: /handbook/engineering/ai/ai-coding/code-review/
-upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
-lastmod: "2026-12-02T17:50:51Z"
-translated_at: "2026-12-05T09:46:45+00:00"
+upstream_path: "/handbook/engineering/ai/ai-coding/code-review/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-11T09:06:47Z"
+translated_at: "2026-12-11T13:02:21+00:00"
 translator: codex
 stale: false
 ---
@@ -57,3 +57,11 @@ AI Coding 内の Code Review 組織は、AI を通じてコードレビューを
 お知らせ用の Issue には `~Announcements` ラベルを付けます。通常の通知先はバックエンドエンジニアと Engineering Manager です。[お知らせ用 Issue のテンプレート](https://gitlab.com/gitlab-com/create-stage/code-review-be/-/issues/new?description_template=announcement)では、Product Manager やステーブルカウンターパートも通知先に追加できます。
 
 この形式はチームの誰でも利用できます。簡単なお知らせや繰り返しの案内（マイルストーンごとの PTO のリマインダーなど）には、引き続き Slack も使えます。
+
+### 振り返り {#retrospectives}
+
+振り返りを定例で行う代わりに、チームで話し合いたい具体的なテーマがあるときに、その都度、振り返り用の Issue を作成します。
+この方法を採用した背景は [#261](https://gitlab.com/gitlab-com/create-stage/code-review-be/-/work_items/261)に記載しています。
+
+インシデントが発生したとき、プロジェクトが終了したとき、作業を遅らせるプロセスに気づいたときなど、話し合いたいことがあれば、チームの誰でも振り返り用の Issue を作成できます。
+Issue にはテーマ、いくつかの質問、回答期限を記載します。

@@ -3,9 +3,9 @@ title: "Database Automation チーム"
 description: "Database Automation チームは、設定管理、アップグレードの自動化、インフラのプロビジョニングを含め、GitLab の Postgres データベースをスケールで運用しやすくするための自動化フレームワーク、ツール、テンプレートを所有しています。"
 model: claude-opus-4-7
 upstream_path: /handbook/engineering/data-engineering/database-excellence/database-automation/
-upstream_sha: "fa96dbec1adcd6457e8819e6bd3d28fddfdddf4f"
-lastmod: "2026-09-18T12:11:14-05:00"
-translated_at: "2026-09-20T02:14:23.155976+00:00"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-10T16:46:05-05:00"
+translated_at: "2026-12-11T22:15:33+09:00"
 translator: claude
 stale: false
 ---
@@ -31,4 +31,4 @@ Database Automation チームは以下に責任を持ちます:
 
 チームは主にリライアビリティエンジニアで構成され、ツール・フレームワーク開発の目標達成を支援するバックエンドエンジニアも在籍しています。チームに関わらず、すべてのチームメンバーは、他の Database Excellence チームと並行して、データベースレビュー、オンコールローテーション、運用上のニーズなど、ステージレベルの役割責務を共有します。
 
-{{< group-by-slugs dazhu1 bshah11 jon_jenkins meiyang pmistry2 rhenchen.gitlab saadullah707 >}}
+{{< group-by-slugs dazhu1 bshah11 meiyang pmistry2 rhenchen.gitlab saadullah707 >}}

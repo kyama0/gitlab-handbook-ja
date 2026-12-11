@@ -3,10 +3,10 @@ title: JetBrains
 description: "JetBrains 機能チームは、JetBrains IDE 向け GitLab プラグインを所有・保守し、GitLab のコア機能と AI 機能を JetBrains ベースの開発者ワークフローに直接届けます。"
 aliases:
   - /handbook/engineering/ai/ai-clients/jetbrains/
-upstream_path: /handbook/engineering/ai/ai-clients/developer-clients/jetbrains/
-upstream_sha: a2c133ac0b90478eaeb060e8ad64034a95cee1b8
-lastmod: "2026-11-05T15:40:43+01:00"
-translated_at: "2026-11-06T21:01:41.807053+00:00"
+upstream_path: "/handbook/engineering/ai/ai-clients/developer-clients/jetbrains/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-04T13:18:24-08:00"
+translated_at: "2026-12-11T12:59:58+00:00"
 translator: codex
 stale: false
 ---
@@ -49,10 +49,6 @@ JetBrains チームは以下を担当します。
    - [ドキュメント](https://docs.gitlab.com/editor_extensions/jetbrains_ide/)
    - [バックログ](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=Editor%20Extensions%3A%3AJetBrains)
    - Slack チャンネル： [#f_jetbrains_plugin](https://gitlab.enterprise.slack.com/archives/C02UY9XKABH)
-
-### グループ間のオーナーシップと境界 {#cross-group-ownership-and-boundaries}
-
-AI Clients のシステムは、さまざまなグループが所有する機能やモジュールをホストしています。[オーナーシップと境界](/handbook/engineering/ai/ai-clients/ownership/)ページでは、私たちのシステムで機能を作成・保守するすべての関係者に明確さをもたらし、期待値を明確にしています。
 
 ### Issue のラベル {#issues-labels}
 

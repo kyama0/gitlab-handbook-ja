@@ -8,10 +8,10 @@ dris: ["@xanf", "@fredericcaplette", "@ntepluhina"]
 owning-stage: "Plan"
 participating-stages: []
 toc_hide: true
-upstream_path: /handbook/engineering/architecture/design-documents/mfe_platform/
-upstream_sha: 3f489816f1fcde506cae1427b280d744ab382621
-lastmod: "2026-11-26T11:01:10-05:00"
-translated_at: "2026-11-28T06:25:43+09:00"
+upstream_path: "/handbook/engineering/architecture/design-documents/mfe_platform/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-11T09:50:31+01:00"
+translated_at: "2026-12-11T13:31:20+00:00"
 translator: codex
 stale: false
 ---
@@ -93,7 +93,7 @@ Duo Chat や Work Items などの製品領域は、
 - [ADR 003: モジュールに含めるパッケージ化と配信](decisions/003_module_carried_packaging_and_serving.md) -
   LabBench モジュールは、単一のソースプロトコルを介して MFE を提供します。モノリスは
   カタログを取得し、自身のオリジンから配信します。モジュールは、モノリスが所有する
-  語彙の範囲内で配置場所を宣言します。
+  語彙の範囲内で配置場所を宣言します。2026 年 11 月 12 日の改訂で、アプリケーションごとにデフォルトを含む複数のバージョンを持てること、ソースからの相対パス、クライアントとケイパビリティの宣言を定めました。決定 7 は ADR 006 で確定しました。
 - [ADR 004: パッケージのライフサイクル](decisions/004_packages_group_and_shared_setup.md) -
   再利用可能なパッケージは `gitlab-org/frontend/toolkit` に置き、
   `@gitlab/frontend-config` を通じてセットアップを共有し、
@@ -106,7 +106,7 @@ Duo Chat や Work Items などの製品領域は、
   `#g-ui_platform` で新しい要望を提起してください。
 
 - [ADR 006: マウント契約 v1 とその拡張性](decisions/006_mount_contract.md) -
-  ADR 003 で未定義だったマウント契約を確定します。6 つの `MountProps` キー、マニフェストが宣言しホストが提供するクライアントとフィーチャーフラグ、名前空間付きのケイパビリティ ID、利用側を壊さずに契約を拡張するためのメジャー/マイナーのルールを定めます。
+  ADR 003 で未定義だったマウント契約を確定します。6 つの `MountProps` キー、マニフェストが宣言しホストが提供するクライアントとフィーチャーフラグ、名前空間付きのケイパビリティ ID、利用側を壊さずに契約を拡張するためのメジャー/マイナーのルールを定めます。2026 年 12 月 7 日の改訂で、アプリケーションがマウント時に Apollo の型ポリシーを追加できることを明記しました。
 - [ADR 007: オブジェクトストレージ上の静的なプル型ソースとしてのマーケットプレイス](decisions/007_marketplace.md) -
   専用のモジュールを持たないマイクロフロントエンドに、GitLab が運用する単一のソースを用意します
   （UI を持つモジュールは自ら UI を配信します。ADR 003）。レビュー済みで追記専用のロックファイルが
@@ -133,6 +133,8 @@ Duo Chat や Work Items などの製品領域は、
 - [ADR 012: アクセシビリティテスト](decisions/012_accessibility_testing.md) -
   ドラフト。マイクロフロントエンドでアクセシビリティのチェックに重複や漏れが生じないよう、
   `@gitlab/frontend-tests` の各テスト層がどのチェックを担当するかを定めます。
+- [ADR 013: AI エージェント向けの共通指示](decisions/013_shared_ai_instructions.md) -
+  ドラフト。エージェント向けの共通ルールは `@gitlab/frontend-config` で管理し、変更時に同期用のマージリクエストで各リポジトリの `AGENTS.md` にコミットします。各リポジトリはルールを ID ごとに除外したり、更新を凍結したり、適用を取りやめたりできます。ADR 004 の未解決の質問 9 に回答します。
 
 ## MFE としての抽出に向けてアプリケーションを準備する {#preparing-your-application-for-mfe-extraction}
 

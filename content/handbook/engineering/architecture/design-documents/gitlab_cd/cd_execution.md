@@ -1,6 +1,6 @@
 ---
 title: "GitLab CD: デプロイメント実行"
-status: proposed
+status: postponed
 creation-date: "2026-03-25"
 authors: [ "@josephburnett" ]
 coach: []
@@ -8,19 +8,27 @@ approvers: []
 owning-stage: "~devops::deploy"
 participating-stages: []
 toc_hide: true
-upstream_path: /handbook/engineering/architecture/design-documents/gitlab_cd/cd_execution/
-upstream_sha: 0505a0f5a670366af5dd620eb2b9f12ebd7a79fe
-lastmod: 2026-06-11T13:14:37-07:00
-translated_at: "2026-06-12T21:12:19Z"
+upstream_path: "/handbook/engineering/architecture/design-documents/gitlab_cd/cd_execution/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-04T23:47:05Z"
+translated_at: "2026-12-11T13:06:11+00:00"
 translator: claude
 stale: false
 ---
 
 {{< engineering/design-document-header >}}
 
-このドキュメントは、Argo Rollouts を使用した GitLab CD の Beta デプロイメント実行経路について記述します。オンボーディング（Environment 接続、application-environment セットアップ、マニフェスト検証）、協調的なマルチサービスデプロイメント（SHA ピン留め、パラメーターオーバーライド、カナリア進行）、そして任意の以前の VersionSet へのロールバックをカバーします。
+> **ステータスは延期です。** Act 2 で優先順位を見直した結果、ここで説明するベータ版のデプロイメント実行経路を含め、Advanced CD の作業は一時停止となりました。
+> 対象は Argo Rollouts Deploy Driver、オンボーディング、組み込みの CD Functions、複数のサービスを連携させたロールアウトです。
+> 現在、チームはこれらに取り組んでいません。
+>
+> 関連作業で継続するのは、Strategic 1 の Auto Flow プリミティブ、すなわち `run`、`sleep`、`wait_for_event` を備え、実行状態を保持するワークフローエンジンだけです。
+> このドキュメントは提案の記録として残しています。
+> Advanced CD の作業を再開する前に、内容を再検討し、対象範囲を見直してください。
 
-これは Deployment Execution チームのドキュメント、つまり実行レイヤーです。Rails のドメインモデルは GitLab CD: Rails で記述されています。このドキュメントはそれを再記述しません。デプロイメントフローが必要とするドメインエンティティ（`VersionSet`、`Environment`、`Rollout`、`Deployment`）を参照し、それ以外はクラスターに対して実行されるものに焦点を絞ります。
+このドキュメントは、Argo Rollouts を使用した GitLab CD の ベータ版として提案されたデプロイメント実行経路を説明します。オンボーディング（Environment 接続、application-environment セットアップ、マニフェスト検証）、協調的なマルチサービスデプロイメント（SHA ピン留め、パラメーターオーバーライド、カナリア進行）、そして任意の以前の VersionSet へのロールバックをカバーします。
+
+このドキュメントは Deployment Execution チームが執筆したもので、実行レイヤーについて説明します。Rails のドメインモデルは GitLab CD: Rails で記述されています。このドキュメントはそれを再記述しません。デプロイメントフローが必要とするドメインエンティティ（`VersionSet`、`Environment`、`Rollout`、`Deployment`）を参照し、それ以外はクラスターに対して実行されるものに焦点を絞ります。
 
 Argo CD Core と Argo Rollouts は **前提条件** です。クラスターオペレーターがそれらをインストールします。GitLab CD は、GitLab Agent for Kubernetes（`agentk`）を通じて稼働中のクラスターに接続します。コントローラーのインストールや管理は行いません。これは意図的なスコープの境界です。私たちは Environment をオンボードしますが、それらをプロビジョニングしません。
 
@@ -579,18 +587,20 @@ AutoFlow が Runner 統合を持てば、任意の Function を Runner 環境に
 
 ## 構築が必要なもの
 
+Advanced CD の一時停止に伴い、Strategic 1 の Auto Flow プリミティブとして AutoFlow エンジンの開発のみを継続します。Events Platform は別の取り組みです。表に記載されたそれ以外のコンポーネントはすべて一時停止しています。
+
 | コンポーネント | ステータス | 備考 |
 |---|---|---|
-| AutoFlow エンジン | 構築中 | `run`、`sleep`、`wait_for_event` を伴う耐久性のあるワークフロー。[gitlab-org/cluster-integration/gitlab-agent#821](https://gitlab.com/gitlab-org/cluster-integration/gitlab-agent/-/work_items/821) |
-| `AutoFlow.StartWorkflow` RPC | 新規 | Rails がドライバーの `Starlark` をサブミットするための命令的 gRPC エンドポイント。 |
+| AutoFlow エンジン | 継続中（Strategic 1） | `run`、`sleep`、`wait_for_event` を伴う耐久性のあるワークフロー。[gitlab-org/cluster-integration/gitlab-agent#821](https://gitlab.com/gitlab-org/cluster-integration/gitlab-agent/-/work_items/821) |
+| `AutoFlow.StartWorkflow` RPC | 一時停止 | Rails がドライバーの `Starlark` をサブミットするための命令的 gRPC エンドポイント。 |
 | Events Platform | 設計中 | KAS を通じた CloudEvent バス。[gitlab-com/content-sites/handbook!18106](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/18106) |
-| Argo Rollouts Deploy Driver（Ruby gem） | 新規 | マニフェスト、`Starlark` ワークフロー（オンボーディング、app-env セットアップ、deploy）、そして Environment と Application-Environment の設定スキーマ。Deployment Execution が構築し、monolith がインポートし、CD モデルから分離して保つ。 |
-| Rails 内の CD テーブル | 新規 | GitLab CD: Rails を参照。 |
-| CD Sidekiq ワーカー | 新規 | Events Platform から CD ドメインイベントを消費し、CD テーブルのエンティティ状態を更新する。 |
-| `Gitlab::Kas::Client#start_workflow` | 新規 | `StartWorkflow` のための Rails 側 gRPC クライアント。`send_autoflow_event` のパターンに従う。 |
-| 組み込み CD Functions | 新規 | Beta では `git.read_file`、`git.commit`、`argo.sync`、`argo.promote`、`k8s.get`。`k8s.watch` は延期。Go、Relay 内でプロセス内実行。[&22116](https://gitlab.com/groups/gitlab-org/-/work_items/22116) |
-| `emit` Function | 新規 | CloudEvent を Events Platform に公開する。 |
-| `k8s.watch` プッシュサブスクリプション | 延期 | Relay 内部から関心対象をプッシュし、`agentk` にイベントをプッシュバックさせ、ワークフロー終了時にクリーンアップする。Beta のポーリングループを置き換える。@ash2k がこれが実現可能であることを確認済み。 |
+| Argo Rollouts Deploy Driver（Ruby gem） | 一時停止 | マニフェスト、`Starlark` ワークフロー（オンボーディング、app-env セットアップ、deploy）、そして Environment と Application-Environment の設定スキーマ。Deployment Execution が構築し、monolith がインポートし、CD モデルから分離して保つ。 |
+| Rails 内の CD テーブル | 一時停止 | GitLab CD: Rails を参照。 |
+| CD Sidekiq ワーカー | 一時停止 | Events Platform から CD ドメインイベントを消費し、CD テーブルのエンティティ状態を更新する。 |
+| `Gitlab::Kas::Client#start_workflow` | 一時停止 | `StartWorkflow` のための Rails 側 gRPC クライアント。`send_autoflow_event` のパターンに従う。 |
+| 組み込み CD Functions | 一時停止 | Beta では `git.read_file`、`git.commit`、`argo.sync`、`argo.promote`、`k8s.get`。`k8s.watch` は延期。Go、Relay 内でプロセス内実行。[&22116](https://gitlab.com/groups/gitlab-org/-/work_items/22116) |
+| `emit` Function | 一時停止 | CloudEvent を Events Platform に公開する。 |
+| `k8s.watch` プッシュサブスクリプション | 一時停止 | Relay 内部から関心対象をプッシュし、`agentk` にイベントをプッシュバックさせ、ワークフロー終了時にクリーンアップする。Beta のポーリングループを置き換える。@ash2k がこれが実現可能であることを確認済み。 |
 
 ## 未解決の問い
 

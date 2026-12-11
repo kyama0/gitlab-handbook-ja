@@ -3,12 +3,12 @@ stage: enablement
 group: Tenant Scale
 title: 'Cells: CI/CD カタログ'
 toc_hide: true
-upstream_path: /handbook/engineering/architecture/design-documents/cells/impacted_features/ci-cd-catalog/
-upstream_sha: "aa6010901a621fcf51a4f7f1b2dc39f5e40f5ecc"
-translated_at: "2026-05-29T21:19:23Z"
+upstream_path: "/handbook/engineering/architecture/design-documents/cells/impacted_features/ci-cd-catalog/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T13:03:53+00:00"
 translator: claude
 stale: false
-lastmod: "2026-05-29T10:36:09+12:00"
+lastmod: "2026-12-07T23:02:17+05:30"
 ---
 
 
@@ -92,8 +92,7 @@ Cells では、Organizations および Groups とプロジェクトは分離さ�
 
 **課題:**
 
-- Pipeline Authoring グループにとって稼働時間要件のあるサービスを所有することは前例がありません
-- SRE のサポートと現在のチームの範囲を超えた運用の専門知識が必要です
+- Act 2 では、機能チームがモジュール化したサービスの最初のコミットからオンコールを含む本番運用までを担当します。SRE はインフラ、自動化、信頼性向上の支援を担い、サービス自体は機能チームが運用します。Pipeline Authoring グループはこの責任を前提として、デプロイの自動化、ロールバック、モニタリング、オンコールの交代体制を整える計画を立てる必要があります。
 - メトリクスと使用状況のトラッキングは、サービスも解決する必要がある大きな課題です
 - サービスのアーキテクチャとデプロイに関して多くの未知事項が残っています
 
@@ -149,7 +148,7 @@ AI カタログは Cells とセルフマネージド/Dedicated サポートに�
 
 ## 7. 未解決の質問
 
-1. **サービスの所有権:** Pipeline Authoring グループはどのように新しいサービスの運用責任を負いますか?
+1. **サービスの所有権：** Act 2 で決定済みです。Pipeline Authoring グループがこのサービスの最初のコミットからオンコールを含む本番運用までを担当します。残る課題は、デプロイツール、モニタリング、交代勤務といった運用体制をどう整えるかです。
 2. **グローバル検索:** これは Cells のグローバル検索に関する広範な戦略とどのように整合しますか（Issue #465563）?
 3. **探索ページ:** 他の `/explore` ページ（プロジェクト、グループなど）は Cell 間ディスカバリーをどのように処理しますか?
 

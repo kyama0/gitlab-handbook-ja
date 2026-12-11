@@ -3,12 +3,12 @@ title: "モジュラーモノリス ADR 003: モジュールのスチュワー�
 creation-date: "2024-05-08"
 authors: [ "@fabiopitino" ]
 toc_hide: true
-upstream_path: /handbook/engineering/architecture/design-documents/modular_monolith/decisions/003_stewardship/
-upstream_sha: 18de125bd3131a62f0a7026bc69c7de124fc6c8a
-translated_at: "2026-06-20T14:09:23Z"
+upstream_path: "/handbook/engineering/architecture/design-documents/modular_monolith/decisions/003_stewardship/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T13:07:49+00:00"
 translator: claude
 stale: false
-lastmod: "2026-06-15T16:29:32+01:00"
+lastmod: "2026-12-03T13:21:27-08:00"
 ---
 
 ## コンテキスト
@@ -24,7 +24,7 @@ lastmod: "2026-06-15T16:29:32+01:00"
 モジュールのコード構造上の仕組み（Packwerk パッケージや gem など）はまだ決定していません。その決定が行われるまで、既存の `CODEOWNERS` ファイルを使い、モジュールのディレクトリを 1 つ以上のグループ（および任意で個人 IC）に割り当てることでスチュワードシップを示します:
 
 ```text
-/ci/ @gitlab-org/maintainers/pipeline-execution @gitlab-org/maintainers/pipeline-authoring @grzesiek @ayufan
+/ci/ @gitlab-com/pipeline-execution-group @gitlab-com/pipeline-authoring-group @grzesiek @ayufan
 ```
 
 後でメタデータを持つコード構造の仕組み（Packwerk の `package.yml` や gemspec など）を採用した場合は、スチュワードシップをそのメタデータへ移し、関連する `CODEOWNERS` セクションをそこから生成できます。
@@ -35,7 +35,8 @@ lastmod: "2026-06-15T16:29:32+01:00"
 
 コード上で定義されたスチュワードシップは非常に強力な効果をもたらします:
 
-- Review Roulette や Suggested Reviews 機能は、`CODEOWNERS` を使ってレビューをスチュワードへルーティングします。
+- モジュールの設計について相談する相手がスチュワードです。`CODEOWNERS` に名前を記載します。どのエンジニアも、モジュールの担当グループの一員として、または個人として登録できます。
+- 変更のレビューを誰が行う必要があるかは、スチュワードかどうかではなく、その変更のリスク区分で決まります。スチュワードの関与が必要な変更では、レビュアーとして推薦された人は、引き続き `CODEOWNERS` で担当のスチュワードを確認できます。SOX の適用範囲内のコードには、固有のルールが引き続き適用されます。
 - エンジニアはスチュワードを簡単に特定し、早期に設計の議論ができます。
 
 ## 代替案

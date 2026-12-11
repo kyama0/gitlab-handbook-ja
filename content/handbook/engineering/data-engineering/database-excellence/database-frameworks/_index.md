@@ -1,12 +1,16 @@
 ---
 title: Database Framework グループ
 upstream_path: /handbook/engineering/data-engineering/database-excellence/database-frameworks/
-upstream_sha: eb9c7122b4259a2111ed65628e5384768922a597
-translated_at: "2026-05-06T12:00:00Z"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T22:15:33+09:00"
 translator: claude
 stale: false
-lastmod: "2026-03-04T12:15:15-08:00"
+lastmod: "2026-12-10T16:46:06-05:00"
 ---
+
+{{% alert title="廃止済み" color="warning" %}}
+このページは廃止され、当時の記録として残しています。FY27 第 1 四半期に、Database Frameworks グループは[Database Architecture](/handbook/engineering/data-engineering/database-excellence/database-architecture/) チームになり、[Database Excellence ステージ](/handbook/engineering/data-engineering/database-excellence/)に所属しています。ここに記載されているのは以前の手順です。現在の業務の進め方については、Database Architecture チームのページを参照してください。
+{{% /alert %}}
 
 ## ビジョン
 
@@ -26,13 +30,7 @@ lastmod: "2026-03-04T12:15:15-08:00"
 
 ## 安定したカウンターパート
 
-他の機能チームのメンバーで、私たちの安定したカウンターパートは以下のとおりです。
-
-| **名前**                                                 | **ロール** |
-| -------------------------------------------------------- | -------- |
-| [Mark Wood](/handbook/company/team#mjwood) | [Group Product Manager, Data Access](/job-description-library/product/product-manager) |
-| [Mark Nagle](/handbook/company/team#mnagle2) | [Support Engineer](/job-description-library/engineering/support-engineer/) |
-| [Chris Nightengale](/handbook/company/team#cnightingale) | [Support Engineer](/job-description-library/engineering/support-engineer/) |
+現在のステーブルカウンターパートは、[Database Excellence ステージ](/handbook/engineering/data-engineering/database-excellence/#stable-counterparts)のページに掲載しています。
 
 ### 他チームに対する安定したカウンターパート
 

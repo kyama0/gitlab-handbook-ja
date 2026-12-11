@@ -3,10 +3,10 @@ title: Agent Developer グループ
 description: "Agent Developer グループは、GitLab Duo Developer の基盤フローに注力しています。フロー自体とその評価の改善、およびフローレジストリの改善に取り組んでいます。"
 aliases:
   - /handbook/engineering/ai/agent-developer/
-upstream_path: /handbook/engineering/ai/agent-foundations/agent-developer/
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-lastmod: "2026-10-30T13:54:19+01:00"
-translated_at: "2026-11-01T06:13:43+00:00"
+upstream_path: "/handbook/engineering/ai/agent-foundations/agent-developer/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-07T13:45:05+01:00"
+translated_at: "2026-12-11T12:59:58+00:00"
 translator: codex
 stale: false
 ---
@@ -32,7 +32,7 @@ GitLab における中核的な AI／Agent 開発を推進し、エージェン�
 
 状況に応じて、Agent Developer グループへ連絡するもっとも適切な方法は次のとおりです:
 
-* Slack チャンネル: `#f_duo_developer`, `#f_flow_components`, `#dev_agent_developer`
+* Slack チャンネル: `#f_duo_developer`, `#f_flow_components`, `#g_agent_developer`
 * Slack グループ: `@agent-developer-team` `@flow-components-subteam` `@duo-developer-subteam`
 
 ### 技術コンポーネント 🛠️ {#technical-components-}
@@ -47,6 +47,14 @@ GitLab における中核的な AI／Agent 開発を推進し、エージェン�
    Duo Developer フローやその共有システムプロンプトを変更する際は、私たちの [Duo Developer の設計原則](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/blob/main/duo_workflow_service/agent_platform/v1/flows/configs/developer/PRINCIPLES.md)に従ってください。これらの原則には、再利用可能な構成要素としての Duo Developer、クライアントが管理する目標、原則に基づくシステムプロンプト、根拠に基づく変更という、私たちの開発方法が記されています。
 
 これらのコンポーネントがどのように連携するかについては、[アーキテクチャ](/handbook/engineering/architecture/design-documents/duo_workflow/)を参照してください。
+
+## 私たちの開発方法 {#how-we-build}
+
+私たちはエージェントを使った開発を基本とします。チームメンバーは、テストや MR の説明文も含めてタスク全体を Duo Developer フローなどのエージェントに委ねます。自分でコードを編集する代わりに、エージェントに指示を出し、結果をレビューします。[Duo を中心とした開発](/handbook/engineering/workflow/duo-first-development/)を参照してください。
+
+* マージリクエストには[リスクに応じたレビュー区分](/handbook/engineering/workflow/code-review/#risk-based-review)を適用します。低リスクの変更は、Duo のレビュー指摘に対処し、すべてのチェックに合格したらマージします。中リスクの変更には 1 名のレビュアーが必要です。高リスクの変更（データベーススキーマ、認証、請求、シークレット、顧客データ、公開 API の仕様）には、独立した 2 人目のレビュアーが必要です。
+* レビューサイクルは 24 時間以内を目指し、チームで単位時間あたりの MR 処理件数とレビューにかかった時間を追跡します。
+* 私たちは Duo Agent Platform の最初の顧客です。エージェントが期待どおりに動作しない場合は、バグやフィードバックを Issue として報告するか、マージリクエストで修正します。
 
 ## 📦 チームプロセス {#-team-processes}
 
@@ -68,8 +76,8 @@ _TBD — レトロスペクティブのプロセスはまだ定義中です。_
    * **いつ:** 隔週火曜日 14:00 UTC <!-- 15:00 CET; note: during CEST (summer) this is 13:00 UTC -->
    * **内容:** Agent Developer チーム全体が、各サブチームの取り組みについて認識を共有し、ブロッカーを明らかにし、サブチーム間で足並みをそろえるためのスタンドアップ形式のミーティングです。
 
-1. **Weekly Async Update**（毎週水曜日）
-   * **いつ:** 毎週水曜日（非同期、ライブミーティングなし）
+1. **Weekly Async Update**（毎週金曜日）
+   * **いつ:** 毎週金曜日（非同期、ライブミーティングなし）
    * **内容:** 各チームメンバーが投稿する Issue 単位の非同期アップデートです — 形式は以前と同じです。テンプレートは[週次の非同期アップデート](#-weekly-async-updates)を参照してください。
 
 1. **Subteam Syncs**（毎週）
@@ -78,11 +86,11 @@ _TBD — レトロスペクティブのプロセスはまだ定義中です。_
 
 ### 共有カレンダー {#shared-calendars}
 
-_TBD。_
+すべてのミーティングは [AI Engineering カレンダー](https://calendar.google.com/calendar/u/0?cid=Y19uNXBkcjJpMmk1Ympoczhhb3BhaGNqdG44NEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t?)に掲載されています。
 
 ### 📚 Agent Developer ボードの概要 {#-agent-developer-board-outline}
 
-Agent Developer チームはマイルストーンプロセスに従っています。現在優先されているすべての Issue は、[マイルストーンボード](https://gitlab.com/groups/gitlab-org/-/boards/7828018?milestone_title=Started&label_name[]=group%3A%3Aagent%20developer)で可視化されています。過去および現在のマイルストーンの目標とフォーカスポイントを概説する概要 Issue は、[統括エピック](https://gitlab.com/groups/gitlab-org/-/work_items/18293)にあります。
+Agent Developer チームはマイルストーンプロセスに従っています。現在優先されているすべての Issue は、[マイルストーンボード](https://gitlab.com/groups/gitlab-org/-/boards/11381598?milestone_title=Started&label_name[]=group%3A%3Aagent%20developer)で可視化されています。過去および現在のマイルストーンの目標とフォーカスポイントを概説する概要 Issue は、[統括エピック](https://gitlab.com/groups/gitlab-org/-/work_items/18293)にあります。
 
 私たちは、現在のマイルストーンについて野心的でありながら達成可能な計画を目指しており、現在のマイルストーンにある Issue のみを積極的に作業すべきです。利用できる Issue がもうない場合は、チームの EM／PM に確認を取ってください。
 
@@ -102,14 +110,16 @@ Agent Developer チームはマイルストーンプロセスに従っていま�
 1. **Deliverable**: これらの項目はイテレーションの主要な成果物であり、したがって最初に着手すべきです。
 1. **Stretch**: これらの項目のほとんどを提供することを目指しますが、野心的に計画する一環として、一部はスリップする可能性があります。
 
+Engineering Manager はマイルストーンの計画に責任を持ち、Product Manager と協力して Deliverable ラベルと Stretch ラベルを付けます。
+
 ## 👏 コミュニケーション {#-communication}
 
 Agent Developer チームは、次のガイドラインに基づいてコミュニケーションを行います:
 
-1. 同期ミーティングよりも、常に非同期コミュニケーションを優先します。
-1. 非同期が非効率だと判明した場合は、[同期コール](#-ad-hoc-sync-calls)の調整をためらわないでください。ただし、チームメンバーと共有するため常に録画してください。
+1. チーム内では、同期で進めるほうが速い場合は同期で作業します。チーム間では非同期を基本とします。
+1. 非同期では効率が悪いときは[同期コール](#-ad-hoc-sync-calls)を設定し、録画をチームメンバーと共有します。
 1. デフォルトでは、オープンにコミュニケーションします。
-1. Slack 上での仕事関連のコミュニケーションはすべて `#dev_agent_developer` チャンネルで行います。
+1. Slack 上での仕事関連のコミュニケーションはすべて `#g_agent_developer` チャンネルで行います。
 
 ### 📋 週次の非同期アップデート {#-weekly-async-updates}
 
@@ -117,13 +127,15 @@ Agent Developer チームは、次のガイドラインに基づいてコミュ�
 
 #### タイミングと頻度 {#timing-and-frequency}
 
-* チームメンバーは毎週金曜日にアップデートを投稿し、チームの Slack チャンネル（`#dev_agent_developer`）で共有します。
+* チームメンバーは毎週金曜日にアップデートを投稿し、チームの Slack チャンネル（`#g_agent_developer`）で共有します。
 * アップデートは、少なくとも **In Dev** にあるすべての割り当て済み Issue について必須です。その他の割り当て済み Issue については、アップデートが必要かどうかは担当者の判断に委ねられます。
 * 複数の Issue に取り組んでいる場合は、複数のアップデートが必要になることがあります
 
 #### テンプレート {#template}
 
 アップデートに使用するテンプレートはこちらです
+
+<!-- Manager transition: @achueshev is the acting EM since 2026-11-30. Keep @aying-gl in the cc until the handoff is done, then remove it. -->
 
 ```markdown
 ## Async Status Update yyyy-mm-dd
@@ -138,7 +150,7 @@ Agent Developer チームは、次のガイドラインに基づいてコミュ�
 
 _Remember to update the status!_
 
-/cc @aying-gl @bastirehm @bjune
+/cc @achueshev @aying-gl @bastirehm @bjune
 ```
 
 engineering manager、product manager、そして協働しているチームメンバーを必ずタグ付けしてください。
@@ -157,7 +169,7 @@ engineering manager、product manager、そして協働しているチームメ�
 
 ### 🤙 アドホックな同期コール {#-ad-hoc-sync-calls}
 
-私たちはデフォルトで非同期コミュニケーションを使って運用しています。同期ディスカッションが有益な場合もあるので、チームメンバーが必要に応じて必要なチームメンバーと同期コールをスケジュールすることを推奨します。
+チーム内では、同期で話し合うのがいちばん早く作業を進められる方法であることがよくあります。その場合は、関係するチームメンバーと同期コールを設定してください。
 
 ## 🔗 便利なリンク {#-useful-links}
 

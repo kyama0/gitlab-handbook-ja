@@ -1,19 +1,19 @@
 ---
 title: Global Search グループ
 description: "Global Search チームは、GitLab.com および自己管理インスタンスにワールドクラスの検索機能を提供することに注力しています。"
-upstream_path: /handbook/engineering/ai/search/
-upstream_sha: "8fce82673398dbfad74c667e7b35eb75d101d55d"
-lastmod: "2026-11-13T17:44:40+05:30"
-translated_at: "2026-11-14T08:53:32.358803+00:00"
+upstream_path: "/handbook/engineering/ai/search/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-04T18:49:25+01:00"
+translated_at: "2026-12-11T13:02:21+00:00"
 translator: claude
 stale: false
 ---
 
 ## 私たちの取り組み {#what-we-do}
 
-Global Search グループは、GitLab 全体の検索を構築・運用します。コード、Issue、マージリクエスト、コメント、コミット、マイルストーン、プロジェクト、ユーザー、Wiki を対象に、グローバル、グループ、プロジェクト単位の検索を提供します。GitLab.com および Self-Managed インスタンスで、その基盤となるシステム（Advanced Search 用の Elasticsearch、完全一致コード検索用の GitLab Zoekt、基本検索が使用する PostgreSQL と Gitaly の処理経路）と、それらに必要な取り込み、インデックス作成、管理ツールを所有します。同じ情報取得の仕組みは AI 機能にコンテキストも提供します。今後の方向性については、[Global Search](https://about.gitlab.com/direction/global-search/)と [Code Search](https://about.gitlab.com/direction/global-search/code-search/)のディレクションページを参照してください。
+Global Search グループは、GitLab 全体の検索を開発・運用しています。コード、Issue、マージリクエスト、コメント、コミット、マイルストーン、プロジェクト、ユーザー、Wiki をグループ単位またはプロジェクト単位で検索でき、グローバル検索が有効な環境では GitLab 全体も検索できます。担当する検索エンジンは、完全一致コード検索用の GitLab Zoekt（GitLab 19.5 で一般提供を開始）と Advanced Search 用の Elasticsearch です。また、基本検索で使う PostgreSQL と Gitaly の処理経路と、GitLab.com、Self-Managed、Dedicated でこれらのシステムに必要なインデックス作成・管理ツールも担当しています。さらに、GitLab のエージェントが MCP 検索ツールを通じて呼び出す検索 API と、検索品質の測定も担当しています。2026 年 10 月からは、GitLab.com で検索ごとに、結果がクリックされたかどうかと最初にクリックされた結果の順位を記録しています。次世代のコード検索、ランキング、情報取得の方向性は、[Project Telescope の設計ドキュメント](/handbook/engineering/architecture/design-documents/telescope/)に記載されています。
 
-このチームは、特定の機能向けのカスタム検索（たとえば Issue の「フィルターバー」など）は所有しません。これは [Issue Tracking](https://about.gitlab.com/direction/plan/project_management/team_planning/) カテゴリーの一部であり、[Project Management グループ](/handbook/product/categories/#project-management-group)が所有しています。
+このチームは、特定の機能向けのカスタム検索（たとえば Issue の「フィルターバー」など）は所有しません。これは Issue Tracking カテゴリーの一部であり、[Project Management グループ](/handbook/product/categories/#project-management-group)が所有しています。
 
 ## チームメンバー {#team-members}
 
@@ -27,8 +27,6 @@ builds green with that person simply missing. Re-check the slugs whenever member
 Slugs come from the file names under data/team_members/person in
 https://gitlab.com/gitlab-com/www-gitlab-com
 
-The same roster is also listed by hand on
-content/handbook/engineering/data-engineering/analytics/platform-insights.md -- update both.
 -->
 
 {{< group-by-slugs john-mason rkumar555 siddharthdungarwal >}}
@@ -66,13 +64,13 @@ goes stale on its own. Link the recaps and let the footer carry the date.
 
 Advanced Search クラスターの設定は、[`elastic-cloud`](https://gitlab.com/gitlab-com/gl-infra/observability/elastic-cloud)リポジトリでコードとして管理され、マージ時に Atlantis によって適用されます。Kibana UI で行った変更は、次回の Terraform apply で元に戻ります。
 
-**ActiveContext** 抽象化レイヤーと、セマンティックコード検索の基盤となるベクターストアは、Global Search ではなく [AI Core Infra の Semantic Code Search チーム](/handbook/engineering/ai/ai-core-infra/semantic-code-search/)が所有しています。ActiveContext がバックエンドのストアとして利用する可能性のある Elasticsearch クラスターは、引き続き Global Search が所有するため、インシデントによっては両チームの対応が必要になります。
+**ActiveContext** 抽象化レイヤーと、セマンティックコード検索の基盤となるベクターストアは、Global Search ではなく [AI Core Infra の Semantic Code Search チーム](/handbook/engineering/ai/ai-platform/ai-core-infra/semantic-code-search/)が所有しています。ActiveContext がバックエンドのストアとして利用する可能性のある Elasticsearch クラスターは、引き続き Global Search が所有するため、インシデントによっては両チームの対応が必要になります。
 
 ### インシデントのエスカレーション {#incident-escalation}
 
-- Elasticsearch または Zoekt の専門知識が必要な本番環境のインシデントは、[Tier 2 On-Call Program](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/)を通じてエスカレーションしてください。SRE とオンコールエンジニアは、`global-search-team` Slack グループを通じてチームに連絡します。
-- [Global Search インシデント管理ドキュメント](https://gitlab.com/gitlab-org/search-team/training-materials/-/tree/main/2021-12-14-production-incident-management)は、インシデント時に開発状況を把握するための参考資料です。
-- チームが小規模なため、人員不足時には他のグループの Elasticsearch ドメインエキスパートに協力してもらい、エスカレーションに対応します。`domain_expertise`、Slack グループ、クラスターへのアクセスなどのオンボーディングとオフボーディングの手順は、[私たちの働き方](/handbook/engineering/ai/search/how-we-work/#incident-escalation)に記載しています。
+- Global Search グループは、Elasticsearch（Advanced Search）、GitLab Zoekt（完全一致コード検索）、Dedicated の OpenSearch クラスターについて、最初のコミットからオンコールを含む本番運用までを担当します。DRI は Engineering Manager です。アラートは `#g_global_search_alerts` に通知され、`global-search-team` Slack グループを通じてチームに届きます。[Tier 2 On-Call Program](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/)では、引き続き SRE が Tier 1 を担当し、Search が自チームのサービスに関する Tier 2 のエスカレーションを受けます。
+- 2026 年 12 月現在、3 地域にエンジニアが 1 名ずついるため、Tier 2 は勤務時間内はチームが担当し、それ以外はほかのグループの Elasticsearch の専門家が担当します。FY28 の人員計画では、チーム内で交代勤務を組めるよう、FY28 第 1 四半期に SRE が加わり、第 3 四半期までに EMEA に 3 名、インドに 2 名、米国・カナダに 2 名がそろった時点で、ほかのグループからの応援を終了します。それまで適用する専門家のオンボーディングとオフボーディングの手順は、[私たちの働き方](/handbook/engineering/ai/search/how-we-work/#incident-escalation)を参照してください。
+- インシデント発生時に開発状況を把握するには、[Global Search インシデント管理ドキュメント](https://gitlab.com/gitlab-org/search-team/training-materials/-/tree/main/2021-12-14-production-incident-management)を参照してください。エラーバジェットは毎週 `#g_global_search` で確認します。バジェットを使い切ったサービスは、バジェットが回復するまで機能開発を停止します。
 
 ## ステーブルカウンターパート {#stable-counterparts}
 
@@ -94,13 +92,19 @@ Advanced Search クラスターの設定は、[`elastic-cloud`](https://gitlab.c
 - Global Search チームの Slack チャンネル（社内向け） [#g_global_search](https://gitlab.slack.com/app_redirect?channel=g_global_search)
 - 本番環境のインシデントは、上の[インシデントのエスカレーション](#incident-escalation)を参照してください。
 
+### 私たちの開発方法 {#how-we-build}
+
+- **エージェントを優先します。** 2027 年 2 月から、Engineering Manager を含むチームの全エンジニアがエージェントにタスク全体を任せ、コードの作成、テスト、改善に活用します。Zoekt オーケストレーターとクエリゲートウェイもこの方法で開発しました。チームとして測定するのは、スループット、サイクルタイム、変更の取り消し、インシデントです。個人別の成果は指標にしません。
+- **リスクに応じてレビューします。** 低リスクの変更は、Duo の指摘に対応し、すべてのチェックに合格したらマージします。中リスクの変更は人が 1 名レビューします。エージェントに指示を出したエンジニアが担当しても構いません。高リスクの変更（インデックススキーマとマイグレーション、認可、顧客データ、公開 API の仕様）には、独立した 2 人目のレビュアーが必要です。レビューサイクルの目標は 24 時間です。詳細、リスク区分の表、`gitlab-org/gitlab` の承認ルールとの関係は、[私たちの働き方](/handbook/engineering/ai/search/how-we-work/#mr-reviews)を参照してください。
+- **チーム内では同期、チーム間では非同期で働きます。** チームは EMEA の拠点を中心に時差 3 時間の範囲内で働きます。FY28 にはチームの拡大に合わせて EMEA に 2 人目の Engineering Manager を配置します。ほかのチームとは Issue、MR、Slack を使って非同期で協力します。
+
 ## 参考資料 {#reference}
 
 - Advanced Search が対応するスコープと、各スコープが利用できる環境は、[Advanced Search: 利用可能なスコープ](https://docs.gitlab.com/user/search/advanced_search/#available-scopes)に記載されています。
 - [GitLab Advanced Search 開発ガイドライン](https://docs.gitlab.com/ee/development/advanced_search.html)
-- [`advanced-migrations`](https://gitlab.com/groups/gitlab-org/search-team/maintainers/advanced-migrations)メンテナーグループでレビューする場合は、[Advanced Search マイグレーションレビューガイドライン](https://docs.gitlab.com/development/search/advanced_search_migration_review/)を参照してください。フレームワークの変更は [`advanced-framework`](https://gitlab.com/groups/gitlab-org/search-team/maintainers/advanced-framework)が所有し、いずれも [`.gitlab/CODEOWNERS`](https://gitlab.com/gitlab-org/gitlab/-/blob/master/.gitlab/CODEOWNERS)によって適用されます。
+- [Advanced Search マイグレーションレビューガイドライン](https://docs.gitlab.com/development/search/advanced_search_migration_review/)は、マイグレーションの 2 人目のレビュアー用のチェックリストです。[`advanced-migrations`](https://gitlab.com/groups/gitlab-org/search-team/maintainers/advanced-migrations) と [`advanced-framework`](https://gitlab.com/groups/gitlab-org/search-team/maintainers/advanced-framework) の各グループには、その分野に詳しいエンジニアが登録されています。リスクに応じたレビューに合わせて、[`.gitlab/CODEOWNERS`](https://gitlab.com/gitlab-org/gitlab/-/blob/master/.gitlab/CODEOWNERS)の両グループのセクションでは、承認を必須から任意に変更しているところです。その変更がマージされるまでは、引き続き該当グループの承認が必要です。
 - [Zoekt 設計ドキュメント](/handbook/engineering/architecture/design-documents/code_search_with_zoekt/)
-- [Semantic Code Search](/handbook/engineering/ai/ai-core-infra/semantic-code-search/) — AI Core Infra が所有する ActiveContext フレームワークとコード向け RAG
+- [Semantic Code Search](/handbook/engineering/ai/ai-platform/ai-core-infra/semantic-code-search/) — AI Core Infra が所有する ActiveContext フレームワークとコード向け RAG
 - 関連ページ: [私たちの働き方](/handbook/engineering/ai/search/how-we-work/)、[Jobs to be Done](/handbook/engineering/ai/search/jtbd/)、[Advanced Search のロールアウトタイムライン](/handbook/engineering/ai/search/es-rollout-timeline/)
 
 ### 検索 Issue の重大度ラベル（`~advanced search`、`~global search`） {#severity-labels-for-search-issues-advanced-search-global-search}

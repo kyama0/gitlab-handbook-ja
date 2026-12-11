@@ -8,9 +8,9 @@ owning-stage: "~group::gitaly"
 participating-stages: [ "~group::git" ]
 toc_hide: false
 upstream_path: "/handbook/engineering/architecture/design-documents/scaling-git/clustering_routing/"
-upstream_sha: "0b4843d337f9f8173d56982fff942cb2b5a78543"
-lastmod: "2026-09-11T05:17:06Z"
-translated_at: "2026-09-11T12:49:40+00:00"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-01T10:19:43Z"
+translated_at: "2026-12-11T22:27:21+09:00"
 translator: codex
 stale: false
 ---
@@ -164,3 +164,9 @@ Gitaly クライアントは、サービスディスカバリの手段を使用�
 1. 既存の Gitaly デプロイを引き続きサポートする必要があるため、新しいクラスター機能が有効かどうか。
 1. ゴシップネットワークがリッスンするポート。
 1. $k$。特定のリポジトリを提供するノードの数。
+
+## 代替ソリューション {#alternative-solutions}
+
+### 制御プレーンによるクラスタリングとルーティング {#control-plane-clustering-and-routing}
+
+[制御プレーンによるクラスタリングとルーティング](./clustering-routing-control-plane.md)の提案では、ゴシップネットワークを独立した制御プレーンに置き換えます。制御プレーンはクラスターのメンバー構成を追跡し、重み付きランデブーハッシュで Gitaly ノードにリクエストを振り分けます。初版は静的なメンバー構成とサーキットブレーカーを使うため、制御プレーンのインスタンス間で状態を共有する必要はありません。

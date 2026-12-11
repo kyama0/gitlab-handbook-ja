@@ -2,11 +2,11 @@
 title: "Create:Code Review グループ"
 description: Create:Code Review グループは、Create ステージの Code Review グループに属するすべてのプロダクトカテゴリを担当しています。
 upstream_path: /handbook/engineering/devops/create/code-review/
-upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
-translated_at: "2026-12-05T09:46:45+00:00"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T22:15:33+09:00"
 translator: claude
 stale: false
-lastmod: "2026-12-02T17:50:51Z"
+lastmod: "2026-12-11T09:06:47Z"
 ---
 
 Create:Code Review グループは、[DevOps ライフサイクル](/handbook/product/categories/#devops-stages)の [Create ステージ](/handbook/product/categories/#create-stage)の [Code Review グループ](/handbook/product/categories/#code-review-group)に属するプロダクトカテゴリのすべての側面を担当しています。
@@ -43,24 +43,6 @@ Create:Code Review グループは、[DevOps ライフサイクル](/handbook/pr
 {{% include "includes/engineering/create-async-standup.md" %}}
 
 2 番目の質問への回答で成果物の Issue やマージリクエストに触れたら、そのリンクも投稿することを推奨します。これにより他のチームメンバーが他の人が何に取り組んでいるかを理解でき、将来的に同様のものに遭遇した場合に良い参照ポイントを持てます。
-
-### 振り返り
-
-1 つの定期的な「マイルストーンごと」の振り返りと、特定のケースの分析、通常はイテレーションアプローチを見ることに重点を置いたアドホックな「機能ごと」の振り返りを行います。
-
-#### マイルストーンごと
-
-{{% engineering/create-retrospectives group-label="Code Review" group-slug="code-review" %}}
-
-#### プロジェクトごと
-
-特定の Issue、機能、または他の種類のプロジェクトが特に有益な学習体験になった場合、それから学ぶために同期または非同期の振り返りを行うことがあります。取り組んでいるものが振り返りに値すると感じる場合:
-
-1. 振り返りを行いたい理由を説明し、同期か非同期かを示す [Issue を作成する](https://gitlab.com/gl-retrospectives/create-stage/code-review/issues)
-1. EM と関与すべき他の人（PM、カウンターパートなど）を含める
-1. 同期ミーティングを調整する（該当する場合）
-
-振り返りからのすべてのフィードバックは、参照のために最終的に Issue に記録される必要があります。
 
 ## コラボレーション
 

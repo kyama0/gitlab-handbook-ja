@@ -1,6 +1,6 @@
 ---
 title: "GitLab オブザーバビリティ - ロギング"
-status: proposed
+status: rejected
 creation-date: "2023-10-29"
 authors: [ "@vespian_gl" ]
 coach: "@mappelman"
@@ -9,16 +9,20 @@ owning-stage: "~monitor::observability"
 participating-stages: []
 toc_hide: true
 upstream_path: "/handbook/engineering/architecture/design-documents/observability_logging/"
-upstream_sha: "856dbb5acbecaff51b3ea0c961ad3adb3d37a953"
-translated_at: "2026-04-27T10:00:00Z"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T13:07:49+00:00"
 translator: claude
 stale: false
-lastmod: "2025-04-28T10:53:04-07:00"
+lastmod: "2026-12-04T11:55:09-06:00"
 ---
 
 
 {{< engineering/design-document-header >}}
 
+
+> **対象範囲から外れました。** この設計は、従来の GitLab Observability Backend（GOB）と、そのトレーシング、ログ、メトリクスの各機能を扱っています。これらは一般提供には至らず、GitLab はすでに投資を終了しています。[事業から切り離した Analytics カテゴリーの廃止計画](https://gitlab.com/groups/gitlab-org/-/epics/17195)の一環として、GitLab.com でこれらの機能の停止を進めています（[gitlab#606874](https://gitlab.com/gitlab-org/gitlab/-/issues/606874)）。このページは当時の記録として残しています。
+>
+> 現在ベータ版として提供している [GitLab Observability](https://docs.gitlab.com/operations/observability/observability/) は、ここで説明するものとは別の製品です。
 
 ## 概要
 

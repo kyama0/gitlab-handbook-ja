@@ -1,10 +1,10 @@
 ---
 title: Agent Execution グループ
 description: "Agent Execution グループは、開発ワークフローのタスクを自動化して生産性向上を支援する AI システム、GitLab Duo Workflow の開発に注力しています。"
-upstream_path: /handbook/engineering/ai/agent-foundations/agent-execution/
-upstream_sha: dae94b0752e749cce0ad81e818ba66cae5ba4a11
-lastmod: "2026-10-14T15:10:29+02:00"
-translated_at: "2026-10-19T10:08:35Z"
+upstream_path: "/handbook/engineering/ai/agent-foundations/agent-execution/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-10T10:38:44+01:00"
+translated_at: "2026-12-11T12:59:58+00:00"
 translator: codex
 stale: false
 ---
@@ -37,7 +37,7 @@ Agent Observability は、GitLab 全体でエージェントが何をしてい�
 
 #### チームメンバー
 
-{{< group-by-slugs lindsey-shelton andrew-f allison_villa romaneisner>}}
+{{< group-by-slugs lindsey-shelton andrew-f allison_villa romaneisner ehidiroglu >}}
 
 ### Runner Execution
 
@@ -46,6 +46,14 @@ Runner Execution は、GitLab runner をエージェントが実行されるネ�
 #### チームメンバー
 
 {{< group-by-slugs ssuman3 andrasherczeg alperakgun clinacre>}}
+
+## 私たちの開発方法 {#how-we-build}
+
+私たちはエージェントを使った開発を基本とします。チームメンバーは、テストや MR の説明文も含めてタスク全体を Duo Developer フローなどのエージェントに委ねます。自分でコードを編集する代わりに、エージェントに指示を出し、結果をレビューします。[Duo を中心とした開発](/handbook/engineering/workflow/duo-first-development/)を参照してください。
+
+* マージリクエストには[リスクに応じたレビュー区分](/handbook/engineering/workflow/code-review/)を適用します。低リスクの変更は、Duo のレビュー指摘に対処し、すべてのチェックに合格したらマージします。中リスクの変更には 1 名のレビュアーが必要です。高リスクの変更（データベーススキーマ、認証、請求、シークレット、顧客データ、公開 API の仕様）には、独立した 2 人目のレビュアーが必要です。
+* レビューサイクルは 24 時間以内を目指し、チームで単位時間あたりの MR 処理件数とレビューにかかった時間を追跡します。
+* 私たちは Duo Agent Platform の最初の顧客です。エージェントが期待どおりに動作しない場合は、バグやフィードバックを Issue として報告するか、マージリクエストで修正します。
 
 ## 📦 チームプロセス
 
@@ -65,7 +73,7 @@ Runner Execution は、GitLab runner をエージェントが実行されるネ�
 
 Agent Execution グループでは、寄せられる Request-for-Help、質問、Issue がトリアージされ、適切な人やチームに振り分けられるように、Goalkeeper ローテーションを実施しています。Goalkeeper はチーム自身による第一線のサポートとして機能し、作業をスムーズに進め、ボトルネックを防ぎます。寄せられるすべての Issue に自ら取り組んだり、解決したりすることは期待されていません。適切なカバレッジを確保するため、毎週 1 人のエンジニアが担当します。
 
-責任と詳細なプロセスは [Goalkeeper Issue テンプレート](https://gitlab.com/gitlab-org/ai-engineering/agent-execution/tasks/-/blob/main/.gitlab/issue_templates/goalkeeper.md)に記載され、現在の Goalkeeper は [Google スプレッドシート](https://docs.google.com/spreadsheets/d/1BP_b3AttMmAG-Vf9RZ6sMBEoGdJk2-2iKbGxHYshCV4/edit?gid=0#gid=0)に記録されています。
+責任と詳細なプロセスは [Goalkeeper Issue テンプレート](https://gitlab.com/gitlab-org/ai-powered/agent-foundations/agent-execution/tasks/-/blob/main/.gitlab/issue_templates/goalkeeper.md)に記載され、現在の Goalkeeper は [Google スプレッドシート](https://docs.google.com/spreadsheets/d/1BP_b3AttMmAG-Vf9RZ6sMBEoGdJk2-2iKbGxHYshCV4/edit?gid=0#gid=0)に記録されています。
 Goalkeeper の担当期間に対応できない場合は、#g_agent-execution チャンネルで他のチームメンバーと担当を交代してください。
 
 ### 共有カレンダー
@@ -91,7 +99,7 @@ Issue には次のステータスを使用します。
 1. **In dev**: 開発者が Issue の作業を開始したら、このリストに移動する必要があります。
 1. **Blocked**: この段階の Issue は、他の作業が先に完了することに依存しているため、現時点ではこれ以上進められません。
 1. **In review**: 開発が完了しレビューに提出されたら、Issue をこのリストに移動する必要があります。
-1. **Verification**: コードと UX のレビューが成功したら、Issue をこのリストに移動し、「verification」ラベルを適用する必要があります。
+1. **Verification**: MR が該当する[レビュー区分](/handbook/engineering/workflow/code-review/)の手順を経てマージされたら、Issue をこのリストに移動して「verification」ラベルを付けます。
 1. **Closed**: Issue が検証され、正しく動作することが確認されたら、このリストに移動し、「complete」ラベルを適用して、Issue をクローズする必要があります。
 
 Issue に取り組む順序を理解しやすくするために、ラベルを使用します。
@@ -105,8 +113,8 @@ Issue に取り組む順序を理解しやすくするために、ラベルを�
 
 Agent Execution チームは、次のガイドラインに基づいてコミュニケーションを行います。
 
-1. デフォルトでは GitLab を使って非同期でコミュニケーションし、突発的で時間的制約のあるやり取りには Slack を使用します。
-1. 非同期が非効率だと判明した場合は、同期コールの調整をためらわないでください。ただし、チームメンバーと共有するために必ず録画してください。
+1. 各ファンクショナルチーム内では、同期のほうが速ければ同期で作業します。チーム間では GitLab での非同期のやり取りを基本とします。その場で迅速にやり取りする必要がある場合は Slack を使います。
+1. 非同期では効率が悪いときは同期コールを設定し、録画をチームメンバーと共有します。
 1. デフォルトではオープンにコミュニケーションします。
 
 ### 📋 週次の非同期アップデート

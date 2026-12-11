@@ -4,16 +4,16 @@ status: ongoing
 creation-date: "2025-04-10"
 authors: [ "@ankitbhatnagar" ]
 coach: [ "@ahegyi" ]
-approvers: [ "@chopras" ]
+approvers: [ "@sripagidi" ]
 owning-stage: "~section::analytics"
 participating-stages: []
 toc_hide: true
-upstream_path: /handbook/engineering/architecture/design-documents/data_insights_platform/
-upstream_sha: "83366dfb077be6f6e05ce2b9af0b0e40f01b3458"
-translated_at: "2026-10-19T22:16:04+00:00"
+upstream_path: "/handbook/engineering/architecture/design-documents/data_insights_platform/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T13:03:53+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-16T16:46:34+02:00"
+lastmod: "2026-12-08T09:49:53+01:00"
 ---
 
 

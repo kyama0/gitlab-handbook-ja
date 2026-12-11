@@ -9,10 +9,10 @@ dris: [ "@fdegier", "@amandarueda" ]
 owning-stage: "~devops::agent foundations"
 participating-stages: []
 toc_hide: true
-upstream_path: /handbook/engineering/architecture/design-documents/mcp_server_ssot_for_dap_tools/
-upstream_sha: e645aac6dc6fbb0b759b92ed32f016aaed5ef4b8
-lastmod: "2026-11-19T20:26:03-05:00"
-translated_at: "2026-11-20T21:19:00Z"
+upstream_path: "/handbook/engineering/architecture/design-documents/mcp_server_ssot_for_dap_tools/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-01T17:14:11-08:00"
+translated_at: "2026-12-11T13:06:11+00:00"
 translator: codex
 stale: false
 ---
@@ -149,9 +149,8 @@ MCP サーバーに一本化するための計画です。MCP サーバーは一
 
 ### フェーズ 1：私たちの MCP サーバーをロールアウトのゲートから外す {#phase-1-take-our-mcp-server-out-from-behind-the-rollout-gates}
 
-- DWS は、私たちの MCP サーバーの信頼されたツールを **Allow external MCP tools** の適用対象から除外します。
-  [Orbit にすでに適用している](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/7058)扱いと同じです
-  （[ロールアウトのゲート](#rollout-gates)）。
+- DWS は、私たちの MCP サーバーの信頼されたツールを **Allow external MCP tools** の適用対象から除外します（[ロールアウトのゲート](#rollout-gates)）。
+  この適用除外は、Orbit（[ai-assist!7058](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/7058)）と GitLab for Slack アプリの MCP サーバー（[ai-assist!7936](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/7936)）ではすでに実施しています。
 - `mcp_client` をデフォルトでオンにします（[決定 006](decisions/006_no_opt_in_for_our_mcp_server.md)）。
 - [#613544](https://gitlab.com/gitlab-org/gitlab/-/issues/613544)によってツールガバナンスが有効になる場所にのみリリースします。
 - [ルール 6](#rules-that-apply-everywhere)で規定した ai-assist のチェックを追加します。
@@ -210,8 +209,9 @@ MCP サーバーに一本化するための計画です。MCP サーバーは一
 | `duo_workflow_mcp_enabled` | トップレベルグループの設定、[**Allow external MCP tools**](https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_clients/#allow-external-mcp-tools) | オフ | `Ai::DuoWorkflows::Workflow#mcp_enabled?`、その後 DWS の `_permitted_mcp_tools` |
 
 このグループ設定は、ユーザーが IDE で設定するサードパーティーの MCP サーバー向けに 2025 年に追加されました。私たちの MCP サーバーの
-ツールは、後から同じ経路で DAP に届くようになったため、現在はこの設定がそれらにも適用されています。信頼された Orbit ツールは
-[すでに適用対象から除外されています](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/7058)。
+ツールは、後から同じ経路で DAP に届くようになったため、現在はこの設定がそれらにも適用されています。Orbit の信頼されたツール
+（[ai-assist!7058](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/7058)）と、GitLab for Slack アプリの MCP サーバーが提供する信頼されたツール
+（[ai-assist!7936](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/7936)）はすでに適用対象外です。
 この計画では、最初のフェーズとして、私たちの MCP サーバーにも同じ適用除外を設けます
 （[決定 006](decisions/006_no_opt_in_for_our_mcp_server.md)）。
 
@@ -233,16 +233,13 @@ MCP サーバーに一本化するための計画です。MCP サーバーは一
 
 これらは決定が必要です。未解決の間も作業を始められるよう、ここに記載します。
 
+MCP サーバーの非推奨化ポリシー（[#634007](https://gitlab.com/gitlab-org/gitlab/-/work_items/634007)、機密）は、2026 年 11 月 13 日に承認されました。ここに挙げていた 2 つの論点、すなわち出力の変更が破壊的変更に当たるか、エイリアスをいつ削除できるかについては、このポリシーで答えが示されています。
+
 1. **破壊的な違いがある入力スキーマをどう扱いますか？** 各ペアについて、違いは名前だけでしょうか。
    それとも、MCP ツールの入力スキーマによって、ネイティブツール向けに書かれた呼び出しが壊れるのでしょうか。選択肢は
    [カスタムエージェントのページ](consumers/ai_catalog_custom_agents.md#open-questions)にあります。
-1. **出力の変更は破壊的変更ですか？** 統合後に、古いツールと同じ出力を常に返せるとは限りません。
-   [外部 MCP クライアントのページ](consumers/external_mcp_clients.md#open-questions)を参照してください。
 1. **カスタムエージェントの編集者への通知はどのようなものにしますか？**
    [カスタムエージェントのページ](consumers/ai_catalog_custom_agents.md#open-questions)を参照してください。
-1. **エイリアスはいつ、どれだけの事前通知をして削除できますか？** エイリアスを削除すると、
-   古い名前を使い続けているすべての呼び出し元が壊れます。MCP サーバーの非推奨化ポリシーは
-   [#634007](https://gitlab.com/gitlab-org/gitlab/-/work_items/634007)（機密）で提案されており、まだ承認されていません。
 1. **決定論的なフローのステップをどのように MCP ツールへ移行しますか？** `tool_name:` ステップは、モデルを介さず、固定の引数で
    1 つのツールを呼び出すため、その引数が MCP ツールに合わなければ実行が失敗します。GitLab のフローにも、AI
    Catalog のカスタムフローにも、このステップがあります。
@@ -287,8 +284,8 @@ MCP サーバーに一本化するための計画です。MCP サーバーは一
 
 セキュリティ境界：
 
-- 私たちの MCP サーバーのように Rails が設定するサーバーは、インスタンス側にあります。Rails が `trusted` を設定するのは、私たちの
-  MCP サーバーと Orbit のみです。
+- 私たちの MCP サーバーのように Rails が設定するサーバーは、インスタンス側にあります。Rails が `trusted` を設定するのは、私たちの MCP サーバー、Orbit、GitLab for Slack アプリの MCP サーバーだけです
+  （[gitlab!269689](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/269689)）。Slack がこのサーバーをホストするため、そのツールは GitLab の外で動作します。信頼されたツールであっても、それだけでネイティブツールを置き換えることはできません。置き換えにはツールのサーバーが私たちの MCP サーバーであることが必要です（[決定 003](decisions/003_origin_rule.md)）。Workhorse が Slack のサーバーから `com.gitlab/replaces` を転送することはありません（[決定 002](decisions/002_pairs_in_meta.md)）。
 - Workhorse は、クライアントが送るツールをクライアントから注入されたものとしてマークし、その `trusted` を解除します。
   [#635112](https://gitlab.com/gitlab-org/gitlab/-/work_items/635112)（機密）の契約変更により、各ツールのサーバーと
   オリジンも送るようになります。

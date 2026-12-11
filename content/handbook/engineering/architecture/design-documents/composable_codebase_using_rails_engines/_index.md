@@ -8,21 +8,22 @@ approvers: []
 owning-stage: "~devops::non_devops"
 participating-stages: []
 toc_hide: true
-upstream_path: /handbook/engineering/architecture/design-documents/composable_codebase_using_rails_engines/
-upstream_sha: 0ee1352c26e468fa8032143d735391a793de7086
-translated_at: "2026-04-26T10:00:00Z"
+upstream_path: "/handbook/engineering/architecture/design-documents/composable_codebase_using_rails_engines/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T13:03:53+00:00"
 translator: claude
 stale: false
-lastmod: "2026-01-23T15:08:44-08:00"
+lastmod: "2026-12-03T21:56:53+01:00"
 ---
 
 
 {{< engineering/design-document-header >}}
 
 
-NOTE:
-このアーキテクチャ設計ドキュメントは [GitLab Modular Monolith](https://docs.gitlab.com/ee/architecture/blueprints/modular_monolith/) に取って代わられました。
-<!-- TODO: change to new design doc URL -->
+注記：
+この設計ドキュメントは、[Rails モノリスの分割](/handbook/engineering/architecture/design-documents/modular_monolith/)に置き換えられました。
+単一のモノリシックなコードベースを維持するという目標は、現在の方針と一致しません。
+現在は[すべての新機能をモジュール化したサービスとして構築する](/handbook/engineering/development/principles/#build-new-features-as-modular-services)方針で、その基盤は [Theseus](/handbook/engineering/architecture/design-documents/theseus_platform_vision/) です。
 
 単一コードベースの主要なリスクの一つはアプリケーション全体の無限の成長です。追加されるコードが増えるほど、アプリケーションの実行に必要なリソースが増加するだけでなく、アプリケーションの結合度が高まり複雑性が爆発的に増大します。
 

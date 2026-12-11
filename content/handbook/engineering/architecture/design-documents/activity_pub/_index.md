@@ -1,6 +1,6 @@
 ---
 title: "ActivityPub サポート"
-status: proposed
+status: postponed
 creation-date: "2023-09-12"
 authors: [ "@oelmekki", "@jpcyiza" ]
 coach: "@tkuah"
@@ -8,17 +8,22 @@ approvers: [ "@derekferguson" ]
 owning-stage: ""
 participating-stages: [ "~section::dev" ]
 toc_hide: true
-upstream_path: /handbook/engineering/architecture/design-documents/activity_pub/
-upstream_sha: b4eeb07f0d5f46e2fc5f8572be1a2547261aed89
-translated_at: "2026-04-26T03:00:00Z"
+upstream_path: "/handbook/engineering/architecture/design-documents/activity_pub/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T13:02:22+00:00"
 translator: claude
 stale: false
-lastmod: "2025-04-28T10:53:04-07:00"
+lastmod: "2026-12-04T10:11:04+13:00"
 ---
 
 
 {{< engineering/design-document-header >}}
 
+
+{{% alert title="注記" color="primary" %}}
+この設計は現在の優先事項に含まれていないため、延期しています。作業を再開する場合は、Rails モノリスにコントローラー、モデル、テーブルを追加する形を避け、モジュール化したサービスとして構築してください。
+[Theseus Platform のビジョン](../theseus_platform_vision/_index.md)を参照してください。
+{{% /alert %}}
 
 ## 概要 {#summary}
 

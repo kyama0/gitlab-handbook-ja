@@ -1,24 +1,32 @@
 ---
 title: "セキュリティアナライザー設定プロファイル"
-status: proposed
+status: implemented
 creation-date: "2024-10-31"
 authors: [ "@theoretick", "@ahmed.hemdan", "@minac" ]
 coach: [ ]
 approvers: [ "@or-gal", "@g.hickman" ]
-owning-stage: "~sec::security risk management"
+owning-stage: "~devops::security governance"
 participating-stages: [ "~sec::application security testing" ]
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/security_analyzer_configuration_profiles/
-upstream_sha: 86cfa2bd7d73df5a673fe5ebd33b028d0f540434
-translated_at: "2026-04-27T08:00:00Z"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T22:10:32+09:00"
 translator: claude
 stale: false
-lastmod: "2026-02-11T07:39:18-08:00"
+lastmod: "2026-12-03T20:50:31-08:00"
 ---
 
 
 {{< engineering/design-document-header >}}
 
+
+## 実装状況 {#implementation-status}
+
+セキュリティ設定プロファイルは実装済みで、GitLab 19.4 から一般提供しています。Security Governance ステージの Security Controls グループが担当しています。現在の動作については、[セキュリティ設定プロファイルのドキュメント](https://docs.gitlab.com/user/application_security/configuration/security_configuration_profiles/)を参照してください。
+
+この設計は、GitLab が新機能の開発にモジュール型サービスを標準として採用する前に承認され、Rails モノリス内に実装されました。現在のプロファイルに関する作業は既存機能の拡張にあたるため、引き続きモノリス内で行います。
+
+リリースされた機能は、1 点だけこの提案と異なります。プロファイルはグループ内の各プロジェクトに適用されます。フェーズ 2 で提案した、プロファイル間やサブグループ間の継承はありません。
 
 ## 概要
 

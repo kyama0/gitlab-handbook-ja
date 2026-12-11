@@ -3,9 +3,9 @@ layout: handbook-page-toc
 title: "ADR 008: LOCAL_CA 証明への署名"
 description: "この ADR は、GitLab による LOCAL_CA 証明への署名方法を形作る決定を記録します。対象は、リーフ証明書、cosign の設定方法、署名用のデータの取り扱いと記録方法です。"
 upstream_path: "/handbook/engineering/architecture/design-documents/slsa_level_3/decisions/008_signing_local_ca_attestations/"
-upstream_sha: d717b9da633f2989a0b1854384a69a0c31bae680
-lastmod: "2026-11-06T03:58:01+05:30"
-translated_at: "2026-11-07T00:09:35.180591+00:00"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-09T11:29:55+13:00"
+translated_at: "2026-12-11T13:22:19+00:00"
 translator: codex
 stale: false
 ---
@@ -140,7 +140,7 @@ cosign は `--fulcio` の値をカンマで分割するため、
 トラストルートを用意すると、cosign はバンドルを書き出す前に、リーフ証明書をプロジェクトの CA に照らしてチェックします。
 その CA につながるチェーンを持たないリーフ証明書は署名時に失敗するため、検証できない証明を保存することはありません。
 トラストルートにはプロジェクトの CA しか含まれないため、公開 Sigstore や別のプロジェクトの CA が発行した証明書は、
-このチェックに通りません。また、署名と検証では、同じ信頼用データを同じ形式で使用します（ADR 009）。
+このチェックに通りません。また、署名と検証では、同じ信頼用データを同じ形式で使用します（[ADR 009](/handbook/engineering/architecture/design-documents/slsa_level_3/decisions/009_verifying_local_ca_attestations/#verification-command)）。
 
 ### バンドルに埋め込むリーフ証明書 {#leaf-certificate-embedded-in-the-bundle}
 
@@ -256,16 +256,15 @@ leaf_cert.sign(ca_key, OpenSSL::Digest.new('SHA256'))
 
 ```shell
 cosign attest-blob \
-  --new-bundle-format \
   --predicate - \
   --type slsaprovenance1 \
   --hash <SHA-256 digest> \
+  --yes \
+  --bundle attestation.bundle \
   --key cosign.key \
   --certificate leaf.crt.pem \
   --trusted-root trusted-root.json \
   --signing-config signing-config.json \
-  --yes \
-  --bundle attestation.bundle \
   -- ./<artifact name or digest>
 ```
 
@@ -278,12 +277,11 @@ cosign attest-blob \
 | `--predicate -` | SLSA 出所を標準入力から読み取り、ディスクに書き込まないようにします。 |
 | `--type slsaprovenance1` | 述語を SLSA 出所 v1 として示します。 |
 | `--hash` | GitLab が計算した SHA-256 ダイジェストに署名するため、cosign がアーティファクトを読み取る必要はありません。 |
-| `--new-bundle-format` | 標準の Sigstore バンドルを書き出します。 |
-| `--bundle` | cosign がバンドルを書き出す場所です。GitLab はその後、証明とともにバンドルを保存します。 |
+| `--bundle` | cosign がバンドルを書き出す場所です。GitLab はその後、証明とともにバンドルを保存します。cosign v3 以降は、デフォルトで標準の Sigstore バンドルを書き出します。 |
 | `--yes` | 署名はバックグラウンドで実行されるため、cosign の確認プロンプトを省略します。 |
 | `-- ./<name>` | 出所内のサブジェクト名で、アーティファクトのファイル名またはイメージのダイジェストです。`--` と `./` によって、名前がフラグとして読み取られるのを防ぎます。 |
 
-Sigstore 署名と比較すると、`LOCAL_CA` では、`--identity-token`、`--oidc-issuer`、`--use-signing-config=false` を、
+Sigstore 署名と比較すると、`LOCAL_CA` では、`--identity-token` と `--use-signing-config=false` を、
 `--key`、`--certificate`、`--trusted-root`、`--signing-config` に置き換えます。
 それ以外は共通のため、両方の方式が同じ出所から同じ種類のバンドルを生成します。
 `LOCAL_CA` では、アイデンティティは GitLab が発行する証明書から得られるため、
@@ -369,6 +367,7 @@ Sigstore 署名と比較すると、`LOCAL_CA` では、`--identity-token`、`--
 ## 参考資料 {#references}
 
 - [ADR 007: プライベートリポジトリ、GitLab dedicated、self-managed インスタンスの証明](/handbook/engineering/architecture/design-documents/slsa_level_3/decisions/007_attestations_private_dedicated_self_hosted/)
+- [ADR 009: LOCAL_CA 証明の検証](/handbook/engineering/architecture/design-documents/slsa_level_3/decisions/009_verifying_local_ca_attestations/)
 - [cosign attest-blob](https://github.com/sigstore/cosign/blob/main/doc/cosign_attest-blob.md)
 - [cosign import-key-pair](https://github.com/sigstore/cosign/blob/main/doc/cosign_import-key-pair.md)
 - [cosign signing-config create](https://github.com/sigstore/cosign/blob/main/doc/cosign_signing-config_create.md)

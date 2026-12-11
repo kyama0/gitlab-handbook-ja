@@ -1,6 +1,6 @@
 ---
 title: "Kubernetes 上の Runner Manager"
-status: ongoing
+status: implemented
 creation-date: "2025-12-01"
 authors: [ "@igorwwwwwwwwwwwwwwwwwwww" ]
 coaches: [ "@josephburnett" ]
@@ -9,11 +9,11 @@ owning-stage: "~team::Runners Platform"
 participating-stages: ["~devops::verify"]
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/runner_managers_kubernetes/
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-translated_at: "2026-11-01T15:34:16.380969+00:00"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T22:10:32+09:00"
 translator: claude
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-11T10:08:17Z"
 ---
 
 <!-- vale gitlab.FutureTense = NO -->
@@ -23,7 +23,7 @@ lastmod: "2026-10-30T14:17:26-04:00"
 
 ## ステータス {#status}
 
-移行はデプロイ済みで、本番トラフィックを処理しています。すべての Linux docker+machine シャードが Kubernetes 上で稼働し、Chef の削減と対になる形で段階的にキャパシティを増やしており、その後 Chef を廃止します。アーキテクチャは、ここで提案した単一クラスターから環境ごとに 1 つのマネージャークラスターへと発展しました。この決定と移行記録は[中央クラスターのエピック](https://gitlab.com/groups/gitlab-com/gl-infra/ci-runners/-/work_items/29)にあります。運用ドキュメントは [Kubernetes runner managers ランブック](https://runbooks.gitlab.com/ci-runners/linux/kubernetes-runner-managers/)にあります。
+移行は完了しました。すべての Linux docker+machine シャードが Kubernetes 上で稼働しています。これらのシャードで使用していた Chef 管理のマネージャー VM は、対応する Chef のノード、ロール、ランナーのレコードとともに削除しました。[Chef 廃止の Issue](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/work_items/29838)には実施した手順を記録し、残りのクリーンアップ作業をまとめています。アーキテクチャは、ここで提案した単一クラスターから環境ごとに 1 つのマネージャークラスターへと発展しました。この決定と移行記録は[中央クラスターのエピック](https://gitlab.com/groups/gitlab-com/gl-infra/ci-runners/-/work_items/29)にあります。運用ドキュメントは [Kubernetes runner managers ランブック](https://runbooks.gitlab.com/ci-runners/linux/kubernetes-runner-managers/)にあります。
 
 
 ## まとめ {#summary}

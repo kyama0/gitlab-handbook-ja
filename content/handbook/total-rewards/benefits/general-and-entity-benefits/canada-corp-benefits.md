@@ -2,11 +2,11 @@
 title: "GitLab Canada Corp"
 description: "カナダ在住のチームメンバー向けの GitLab Canada Corp 福利厚生。"
 upstream_path: /handbook/total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits/
-upstream_sha: "be228760349beb5ac063e32579ee6507e09f8b6e"
-translated_at: "2026-11-24T21:06:28+00:00"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T22:17:12+09:00"
 translator: codex
 stale: false
-lastmod: "2026-11-23T12:35:00-08:00"
+lastmod: "2026-12-09T10:02:00-05:00"
 ---
 
 ## あなたをしっかりカバーします
@@ -201,7 +201,7 @@ GitLab の包括的な PTO ポリシーは、州法定要件への準拠を確�
 
 - GitLab は最大 25 営業日まで通常給与の 100% を補足
 - 州給付でカバーされない場合、家族ケアに追加 25 営業日が利用可能
-- Absence Management チームに leaves@domain.com で連絡
+- Absence Management チームに leaves@gitlab.com で連絡
 - 現地の要件に従って医療文書が必要となる場合があります
 
 <details markdown="1">
@@ -211,7 +211,7 @@ GitLab の包括的な PTO ポリシーは、州法定要件への準拠を確�
 
 #### リクエスト方法
 
-1. leaves@domain.com に連絡
+1. leaves@gitlab.com に連絡
 2. Workday でリクエストを提出
 3. 必要な書類を提供
 

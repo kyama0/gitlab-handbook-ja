@@ -9,9 +9,9 @@ owning-stage: "~group::gitaly"
 participating-stages: [ "~group::git" ]
 toc_hide: false
 upstream_path: "/handbook/engineering/architecture/design-documents/scaling-git/"
-upstream_sha: "cc6de46eb0003927fce00d6bb2ac38cf31e1cffd"
-lastmod: "2026-11-18T19:09:45Z"
-translated_at: "2026-11-19T06:12:11+09:00"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-01T10:19:43Z"
+translated_at: "2026-12-11T22:27:21+09:00"
 translator: codex
 stale: false
 ---
@@ -463,7 +463,7 @@ Gitaly ノードは、水平スケーラビリティを実現するためにク�
 
 ルーターは、個々のノードの正常性を含むクラスター構成を維持するクラスタリングレイヤーによって支えられます。また、既存ノードを再設定せずにクラスターのサイズを変更できるようにします。
 
-実装案の詳細については、[クラスタリングとルーティング](./clustering_routing.md)のサブページを参照してください。
+実装案の詳細については、[クラスタリングとルーティング](./clustering_routing.md)のサブページを参照してください。[制御プレーンによるクラスタリングとルーティング](./clustering-routing-control-plane.md)のサブページでは、ゴシップネットワークの代わりに独立した制御プレーンを通じてリクエストを振り分ける代替案を説明しています。
 
 ## 移行 {#migration}
 

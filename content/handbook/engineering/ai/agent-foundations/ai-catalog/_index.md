@@ -3,10 +3,10 @@ title: AI Catalog グループ
 description: "AI Catalog グループは、組織、グループ、プロジェクトをまたいで作成、キュレーション、共有できるエージェント、ツール、フローのカタログである AI Catalog の開発に注力しています。"
 aliases:
   - /handbook/engineering/ai/ai-catalog/
-upstream_path: /handbook/engineering/ai/agent-foundations/ai-catalog/
-upstream_sha: e3b4a7e417dc051c665375d9ef55272927dca0c6
-lastmod: "2026-10-02T10:58:50+01:00"
-translated_at: "2026-10-03T21:17:25+00:00"
+upstream_path: "/handbook/engineering/ai/agent-foundations/ai-catalog/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-07T14:44:07+01:00"
+translated_at: "2026-12-11T12:59:58+00:00"
 translator: codex
 stale: false
 ---
@@ -49,6 +49,14 @@ AI Catalog グループは、GitLab ユーザーがエージェント、フロ�
 * [非同期アップデート](https://gitlab.com/gitlab-org/ai-powered/ai-catalog/team-tasks/-/issues/?label_name%5B%5D=async%20update)
 * [チーム Wiki](https://gitlab.com/gitlab-org/ai-powered/ai-catalog/team-tasks/-/wikis/home): プロダクトの意思決定と有用な情報のため
 
+### 私たちの開発方法 {#how-we-build}
+
+私たちはエージェントを使った開発を基本とします。チームメンバーは、テストや MR の説明文も含めてタスク全体を Duo Developer フローなどのエージェントに委ねます。自分でコードを編集する代わりに、エージェントに指示を出し、結果をレビューします。[Duo を中心とした開発](/handbook/engineering/workflow/duo-first-development/)を参照してください。
+
+* SOX の適用範囲外のマージリクエストには[リスクに応じたレビュー区分](/handbook/engineering/workflow/code-review/#risk-based-review)を適用します。低リスクの変更は、Duo のレビュー指摘に対処し、すべてのチェックに合格したらマージします。中リスクの変更には 1 名のレビュアーが必要です。高リスクの変更（データベーススキーマ、認証や認可の重要な変更、請求、シークレット、顧客データ、公開 API の仕様）には、独立した 2 人目のレビュアーが必要です。どのマージリクエストでも、誰でも人によるレビューを依頼できます。
+* レビューサイクルは 24 時間以内を目指し、チームで単位時間あたりの MR 処理件数とレビューにかかった時間を追跡します。
+* 私たちは Duo Agent Platform の最初の顧客です。エージェントが期待どおりに動作しない場合は、バグやフィードバックを Issue として報告するか、マージリクエストで修正します。
+
 ### DRI {#dris}
 
 大規模なプロジェクトに取り組む際は、それをエピックと Issue に分割します。
@@ -80,8 +88,8 @@ DRI の責任:
 
 AI Catalog チームは、以下のガイドラインに基づいてコミュニケーションを行います。
 
-* 同期的なミーティングよりも、常に非同期コミュニケーションを優先します。
-* 非同期では非効率であることがわかった場合は、[同期通話](/handbook/communication/#video-calls)を設定することを躊躇しないでください。ただし、チームメンバーと共有できるように常に録画します。
+* チーム内では、同期で進めるほうが速い場合は同期で作業します。チーム間では非同期を基本とします。
+* 非同期では効率が悪いときは[同期通話](/handbook/communication/#video-calls)を設定し、録画をチームメンバーと共有します。
 * デフォルトでオープンにコミュニケーションを行います。
 * 仕事関連の Slack メッセージでは、プライベートメッセージよりも公開チャンネル（`#g_ai_catalog`）を優先します。
 * `#g_ai_catalog` を使って、ファンクショナルチーム間で進捗、アイデア、デモを共有します。
@@ -119,7 +127,8 @@ AI Catalog のほとんどの機能は Workflow Service 内で新しい機能を
 
 * 計画フェーズ中に、関連する Agent Foundations の連絡先（以下に記載）に連絡します
 * Agent Foundations の [`#g_duo-agent-platform`](https://gitlab.enterprise.slack.com/archives/C07035GQ0TB) チャンネルに参加します
-* デフォルトで私たちの[非同期コミュニケーションの方針](#communication)に従いますが、必要に応じて同期ミーティングを設定し、主要な成果が GitLab Issue に文書化されるようにします
+* [コミュニケーションのガイドライン](#communication)に従い、チーム間では非同期を基本とし、必要に応じて同期ミーティングを設定します。
+  主要な結果は GitLab の Issue に記録します
 
 #### 主要な Agent Foundations の連絡先 {#primary-agent-foundations-contacts}
 
@@ -207,6 +216,8 @@ Issue はフィボナッチ数列（0、1、2、3、5、8+）を使用して重�
 * **重み 3：** ある程度の複雑さがあるものの、スコープを管理できる大きめの Issue
 * **重み 5：** 通常は分解する必要があります
 * **重み 8+：** 分解が必要であることを示すプレースホルダーの重み。即時実装には大きすぎるか、不確実性が高すぎます
+
+実装は原則としてエージェントに任せるため、重みはコードを手で書く工数ではなく、エージェントに指示を出し、変更内容を確認してレビューする工数を表します。
 
 計画週には、各ファンクショナルチームが、次のマイルストーンに提案された Issue の重みを
 一緒にレビューします。`~"workflow::in dev"` にあるすべての Issue には、重みが必要です。

@@ -1,12 +1,12 @@
 ---
 title: "AI Coding グループ"
 description: AI Coding グループは AI Engineering 組織の一部であり、ユーザー向けの AI 駆動コーディング機能に注力しています。
-upstream_path: /handbook/engineering/ai/ai-coding/
-upstream_sha: e2aabe3bf4147150a0bc54fee61fc5f695a17d9f
-translated_at: "2026-06-23T06:53:07+09:00"
+upstream_path: "/handbook/engineering/ai/ai-coding/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T13:02:21+00:00"
 translator: codex
 stale: false
-lastmod: "2026-06-22T12:16:47-05:00"
+lastmod: "2026-12-07T14:13:27-06:00"
 ---
 
 ## 概要
@@ -22,15 +22,6 @@ AI Coding グループは、開発者がコードを書き、理解し、改善�
 ## 機能のスチュワードシップ
 
 - [Feature Stewardship](feature-stewardship/) - Code Suggestions、AI Assisted Service、Duo Context Exclusion など、恒久的なオーナーシップが決まるまで AI Coding がスチュワードシップを担う機能。
-
-## 私たちの働き方
-
-オンボーディング、休暇、Issue ボード、ミーティングなど、チームの働き方の詳細については、[How We Work](how-we-work/) ページを参照してください。
-
-## ダッシュボードとモニタリング
-
-1. [Metrics Dashboard](https://dashboards.gitlab.net/d/stage-groups-code_creation/stage-groups3a-code-creation3a-group-dashboard?orgId=1)（Grafana）
-1. [Error Budget](https://dashboards.gitlab.net/d/stage-groups-detail-code_creation/stage-groups-code-creation-group-error-budget-detail?orgId=1)（Grafana）
 
 ## 関連リソース
 

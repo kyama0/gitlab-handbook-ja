@@ -1,10 +1,10 @@
 ---
 title: "AI Coding：DAP Events"
 description: "AI Coding 内の DAP Events ファンクショナルチーム。GitLab Duo Flows のイベントプラットフォームとトリガー機能を構築しています。"
-upstream_path: /handbook/engineering/ai/ai-coding/dap-events/
-upstream_sha: e2aabe3bf4147150a0bc54fee61fc5f695a17d9f
-lastmod: "2026-06-22T12:16:47-05:00"
-translated_at: "2026-06-23T07:32:46+09:00"
+upstream_path: "/handbook/engineering/ai/ai-coding/dap-events/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-05T10:02:57-06:00"
+translated_at: "2026-12-11T13:02:21+00:00"
 translator: codex
 stale: false
 ---
@@ -30,3 +30,7 @@ DAP Events チームは、開発ライフサイクル全体のイベントに応
    1. [Phase 1](https://gitlab.com/groups/gitlab-org/-/work_items/21345): 既存の EventStore を使用
    1. [Phase 2](https://gitlab.com/groups/gitlab-org/-/work_items/21346): 新しいメッセージブローカーを構築
 1. [DAP Triggers エピック](https://gitlab.com/groups/gitlab-org/-/work_items/21997)
+
+## 設計ドキュメント {#design-documents}
+
+1. [汎用トリガー](../../../architecture/design-documents/generic_triggers)

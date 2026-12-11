@@ -2,9 +2,9 @@
 title: 'Software Factory ADR 003：イテレーション 1 の設定スキーマ'
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/software_factory_configuration/decisions/003_iteration_1_schema/
-upstream_sha: 47aaa9097bf954de99cc92d1eb6eaa15e3d199ea
-lastmod: 2026-11-30T20:16:00Z
-translated_at: "2026-12-01T06:12:11+09:00"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-02T14:52:44+05:30"
+translated_at: "2026-12-11T22:10:32+09:00"
 translator: codex
 stale: false
 ---
@@ -25,7 +25,7 @@ stale: false
 
 ## 決定 {#decision}
 
-イテレーション 1 の設定ファイルは、リポジトリのルートに置く `.gitlab-dap-factory.yml` です。デフォルトブランチから読み込み、サイズの上限は 64 KB です。
+イテレーション 1 の設定ファイルは、リポジトリのルートに置く `.gitlab-dap-factory.yml` です。デフォルトブランチから読み込み、サイズの上限は 40 KB です。
 
 ```yaml
 schema: 2

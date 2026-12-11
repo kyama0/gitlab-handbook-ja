@@ -9,11 +9,11 @@ owning-stage: "~devops::plan"
 participating-stages: []
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/work_items_framework_vision/
-upstream_sha: d5f4aa38819ae2b572eb32e0d967394d0361a975
-translated_at: "2026-04-27T00:00:00Z"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T22:13:41+09:00"
 translator: claude
 stale: false
-lastmod: "2026-03-19T14:29:31+01:00"
+lastmod: "2026-12-04T10:02:23Z"
 ---
 
 
@@ -26,6 +26,8 @@ lastmod: "2026-03-19T14:29:31+01:00"
 GitLab でエンタープライズアジャイル計画機能を構築するチームを導くために、次の 2〜3 年の建築原則と技術的な方向性を確立します。
 
 ビジョンは、明確な境界を提供しながら実装の詳細における柔軟性を確保するために、意図的に高レベルに設定されています。これにより、プラットフォームがスケーラブル、拡張可能、柔軟性を維持できます。
+
+新機能の開発では、モジュール型サービスを標準とする方針に従います。[Theseus Platform Vision](../theseus_platform_vision/_index.md)を参照してください。
 
 ## 動機
 

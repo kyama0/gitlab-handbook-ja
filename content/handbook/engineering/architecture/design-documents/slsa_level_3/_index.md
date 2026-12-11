@@ -10,9 +10,9 @@ participating-stages: ["~group::runner", "~devops::verify"]
 toc_hide: true
 no_list: true
 upstream_path: "/handbook/engineering/architecture/design-documents/slsa_level_3/"
-upstream_sha: d717b9da633f2989a0b1854384a69a0c31bae680
-lastmod: "2026-11-06T03:58:01+05:30"
-translated_at: "2026-11-07T00:05:55.508019+00:00"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-08T10:04:05+05:30"
+translated_at: "2026-12-11T13:22:19+00:00"
 translator: codex
 stale: false
 ---
@@ -555,3 +555,4 @@ verify_provenance:
 - [006: OCI レジストリでの SBOM と出所を使った署名](decisions/006_signing_with_sbom_and_provenance_in_oci.md) - OCI イメージの出所証明と SBOM 署名。
 - [007: プライベートリポジトリ、dedicated、self-managed インスタンスの証明](decisions/007_attestations_private_dedicated_self_hosted.md) - パブリック Sigstore インフラストラクチャを使用できない状況でソフトウェア証明を実現できる仕組み。
 - [008: LOCAL_CA 証明への署名](decisions/008_signing_local_ca_attestations.md) - `LOCAL_CA` 証明のためのリーフ証明書と cosign による署名フロー
+- [009: LOCAL_CA 証明の検証](decisions/009_verifying_local_ca_attestations.md) - cosign と、プロジェクトの CA 証明書から構築したトラストルートを使用して `LOCAL_CA` 証明を検証する。

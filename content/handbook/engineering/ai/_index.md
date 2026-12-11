@@ -1,9 +1,9 @@
 ---
 title: AI Engineering
-upstream_path: /handbook/engineering/ai/
-upstream_sha: be228760349beb5ac063e32579ee6507e09f8b6e
-lastmod: "2026-11-24T12:37:48-08:00"
-translated_at: "2026-11-24T21:11:04+00:00"
+upstream_path: "/handbook/engineering/ai/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-04T18:49:25+01:00"
+translated_at: "2026-12-11T12:59:58+00:00"
 translator: codex
 stale: false
 ---
@@ -77,12 +77,10 @@ GitLab 独自の非同期な働き方、ハンドブックファーストの手�
 |------|-----------------|
 | [Agent Foundations](/handbook/engineering/ai/agent-foundations/) | エージェント型 AI の基盤セクション： <ul><li>[Agent Developer](/handbook/engineering/ai/agent-foundations/agent-developer/)</li><li>[AI Catalog](/handbook/engineering/ai/agent-foundations/ai-catalog/)</li><li>[Agent Execution](/handbook/engineering/ai/agent-foundations/agent-execution/)</li></ul> |
 | [AI Coding](/handbook/engineering/ai/ai-coding/) | Code Suggestions、Duo Code Review、コード関連のスラッシュコマンド (/explain, /refactor, /tests, /fix)、Semantic Indexing、Duo Context Exclusion、Repository X-Ray  |
-| [AI Core Infra](/handbook/engineering/ai/ai-core-infra/) | アプリケーション（GitLab Chat、Code Suggestions、その他の AI 機能）に LLM を統合するための Abstraction Layer / AI Gateway |
-| [AI Core Infra](/handbook/engineering/ai/ai-core-infra/)（旧 Model Validation） | 機能別のカスタム評価機能、評価サポート、自動評価ツール |
+| [AI Platform](/handbook/engineering/ai/ai-platform/) | AI Platform ステージの構成チーム<ul><li>[AI Core Infra](/handbook/engineering/ai/ai-platform/ai-core-infra/)</li><li>[AI Model Services](/handbook/engineering/ai/ai-platform/ai-model-services/)</li></ul> |
 | [AI Clients: Developer Clients](/handbook/engineering/ai/ai-clients/developer-clients/) | VS Code 拡張機能、JetBrains プラグイン、Duo CLI、glab（GitLab CLI） |
 | [AI Clients: Duo Client SDK](/handbook/engineering/ai/ai-clients/duo-client-sdk/) | GitLab Language Server、およびすべてのエディター拡張機能にわたる AI 機能を支える共有クライアント SDK |
 | [AI Clients: Duo Chat](/handbook/engineering/ai/ai-clients/duo-chat/) | Web と IDE の各サーフェスにわたる Duo Chat（Web Chat、Chat Engine） |
-| [AI Model Services](/handbook/engineering/ai/ai-model-services/) | Model Selection（モデルのライフサイクル、選択エンジンと UI）/ Health & Connectivity（Duo Health Check、セットアップ、接続性）/ Gateway Services（Prompt Registry、イベント追跡、AIGW 請求） |
 | [Global Search](/handbook/engineering/ai/search/) | Abstraction Layer / Vector Storage / セマンティック検索 |
 | [Infrastructure Platforms - Runway](/handbook/engineering/infrastructure-platforms/gitlab-delivery/runway/) | AI Gateway のスケーラビリティ / Runway インフラストラクチャ |
 
@@ -92,7 +90,7 @@ AI 部門の Engineering 組織構造は、Product の組織構造とは異な�
 
 ## ClickHouse データストアの利用 {#clickhouse-datastore-usage}
 
-[Analytics:Platform Insights グループによる ClickHouse の利用](/handbook/engineering/data-engineering/analytics/platform-insights/#clickhouse-datastore)
+[Data Storage グループでの ClickHouse の利用](/handbook/engineering/gitlab-brain/data-infrastructure/#clickhouse-datastore)
 
 ## AI の実験 {#ai-experimentation}
 

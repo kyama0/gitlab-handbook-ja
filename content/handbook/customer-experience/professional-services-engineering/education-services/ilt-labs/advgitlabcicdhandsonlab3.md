@@ -1,12 +1,12 @@
 ---
 title: "GitLab Advanced CI/CD - ハンズオンラボ: レビューアプリ"
 description: "このハンズオンガイドでは、レビューアプリの作成プロセスについて説明します"
-upstream_path: /handbook/customer-experience/professional-services-engineering/education-services/ilt-labs/advgitlabcicdhandsonlab3/
-upstream_sha: 4684d72f27f3401d3ae72a26d72ae46eaeaab929
-translated_at: "2026-10-17T08:56:07+00:00"
+upstream_path: "/handbook/customer-experience/professional-services-engineering/education-services/ilt-labs/advgitlabcicdhandsonlab3/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+translated_at: "2026-12-11T12:59:58+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-15T09:21:24-04:00"
+lastmod: "2026-11-30T13:14:02-05:00"
 ---
 
 このラボの目的は、Node.js アプリケーションからレビューアプリを作成することです。レビューアプリとは、プロジェクト内の各マージリクエストのために自動的に作成される一時的なアプリケーション環境です。これにより、開発者やステークホルダーは、変更をメインブランチにマージする前に、ライブの独立した環境で提案された変更をプレビューしてインタラクションできます。
@@ -44,7 +44,7 @@ lastmod: "2026-10-15T09:21:24-04:00"
       ```js
       const express = require('express')
       const app = express()
-      const port = 4001
+      const port = 443
 
       app.get('/', (req, res) => {
         res.send('Hello World!')
@@ -94,7 +94,7 @@ lastmod: "2026-10-15T09:21:24-04:00"
           - echo "Add script here that deploys the code to your infrastructure"
         environment:
           name: review/$CI_COMMIT_REF_NAME
-          url: http://$ip:4001
+          url: http://$ip:443
         rules:
           - if: $CI_PIPELINE_SOURCE == "merge_request_event"
       ```
@@ -170,7 +170,7 @@ lastmod: "2026-10-15T09:21:24-04:00"
           - ssh root@$ip 'pm2 start /www/index.js --name index'
         environment:
           name: review/$CI_COMMIT_REF_NAME
-          url: http://$ip:4001
+          url: http://$ip:443
         rules:
           - if: $CI_PIPELINE_SOURCE == "merge_request_event"
       ```
@@ -198,7 +198,7 @@ lastmod: "2026-10-15T09:21:24-04:00"
       ```js
       const express = require('express')
       const app = express()
-      const port = 4001
+      const port = 443
 
       app.get('/', (req, res) => {
         res.send('Our app is running!')

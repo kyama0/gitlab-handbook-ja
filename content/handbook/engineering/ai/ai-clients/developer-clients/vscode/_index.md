@@ -4,10 +4,10 @@ description: "VS Code 機能チームは、Visual Studio Code 向け GitLab Work
 aliases:
   - /handbook/engineering/ai/editor-extensions-vscode/
   - /handbook/engineering/ai/ai-clients/vscode/
-upstream_path: /handbook/engineering/ai/ai-clients/developer-clients/vscode/
-upstream_sha: a2c133ac0b90478eaeb060e8ad64034a95cee1b8
-lastmod: "2026-11-05T15:40:43+01:00"
-translated_at: "2026-11-06T21:01:41.807053+00:00"
+upstream_path: "/handbook/engineering/ai/ai-clients/developer-clients/vscode/"
+upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
+lastmod: "2026-12-04T13:18:24-08:00"
+translated_at: "2026-12-11T12:59:58+00:00"
 translator: codex
 stale: false
 ---
@@ -53,10 +53,6 @@ VS Code チームは以下を担当します。
 2. **Web IDE**
    - [リポジトリ](https://gitlab.com/gitlab-org/gitlab-web-ide)
    - Slack チャンネル： [#f_vscode_web_ide](https://gitlab.enterprise.slack.com/archives/C03CEHDPQGH)
-
-### グループ間のオーナーシップと境界 {#cross-group-ownership-and-boundaries}
-
-AI Clients のシステムは、さまざまなグループが所有する機能やモジュールをホストしています。[オーナーシップと境界](/handbook/engineering/ai/ai-clients/ownership/)ページでは、私たちのシステムで機能を作成・保守するすべての関係者に明確さをもたらし、期待値を明確にしています。
 
 ### Issue のラベル {#issues-labels}
 
