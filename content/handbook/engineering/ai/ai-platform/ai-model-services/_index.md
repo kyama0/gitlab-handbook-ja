@@ -1,25 +1,25 @@
 ---
 title: AI Model Services グループ
 description: "AI Model Services グループは、GitLab Duo の顧客向けモデルのオペレーション／インテリジェンスレイヤー、すなわちどのモデルが利用可能でどう選択されるか、顧客体験の健全性と接続性、そしてゲートウェイサービスのサーフェス（プロンプト、内部イベント、AIGW 課金）を所有します。"
-upstream_path: /handbook/engineering/ai/ai-model-services/
-upstream_sha: ddc319726d9e3f1cfd7f88faf4798bf31af6bf10
-lastmod: "2026-10-20T10:51:06+02:00"
-translated_at: "2026-10-20T10:43:24Z"
+upstream_path: /handbook/engineering/ai/ai-platform/ai-model-services/
+upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
+lastmod: "2026-12-04T18:49:25+01:00"
+translated_at: "2026-12-12T08:22:27+09:00"
 translator: codex
 stale: false
 ---
 
-## ビジョン
+## ビジョン {#vision}
 
 AI Model Services グループは、顧客固有のデータとユースケースをサポートする形で GitLab Duo の機能を支える、追加のカスタムモデルに注力します。
 
-## ミッションと担当範囲
+## ミッションと担当範囲 {#mission-what-we-own}
 
 AI Model Services は、GitLab の **顧客向けモデルインテリジェンスレイヤー** のエンドツーエンドのオーナーです。すなわち、どのモデルが利用可能か、どう選択されるか、顧客体験の健全性と接続性、そしてゲートウェイサービスのサーフェス（プロンプト、内部イベント、AIGW 課金）です。Customer zero、SaaS、Self-Managed、Dedicated にまたがる 1 つのフルスタックチームです。
 
 私たちは、[AI Model Services グループ](/handbook/product/categories/#ai-model-services-group)に属する製品カテゴリの、すべてのバックエンド領域に責任を持ちます。このグループは、[AI Powered ステージ](/handbook/product/categories/#ai-powered-stage)として [DevOps ライフサイクル](/handbook/product/categories/#devops-stages)に含まれます。製品の方向性は [Category Direction, AI Model Services Management](https://about.gitlab.com/direction/ai-powered/custom_models/)ページにあり、私たちが扱う機能は[グループ別機能ページ](/handbook/product/categories/features/#custom-models)に記載されています。
 
-## 組織
+## 組織 {#organisation}
 
 このグループは 3 つの機能チームに編成されています。各機能チームは、その領域における Requests for Help（RFH）やサポートエスカレーションを含め、自らのスコープをエンドツーエンドで所有します（[カスタマーサポート](#customer-support--requests-for-help)を参照）。Staff Engineer は、必要に応じて複数の機能チームをサポートすることが期待されます。
 
@@ -63,7 +63,7 @@ Model Evaluation Infra からの評価結果は、両グループ間の共有レ
 > **課金の境界：** Gateway Services は課金の **AIGW 側**（メータリングと課金イベント）を所有します。購入とサブスクリプションの側、すなわち購買やプラン管理は、**Fulfillment** チームが所有します。
 > **インストルメンテーションの境界：** Analytics Instrumentation は、ツール、内部イベント（Snowplow）、課金イベントのツール、そして Service Ping の収集を所有します。私たちは、ゲートウェイ／AIGW サーフェスのドメイン固有イベント、課金イベント、メトリクスを所有し、それらのツールを使って計測します。
 
-### 機能チームへの編成方法
+### 機能チームへの編成方法 {#how-were-organised-into-functional-teams}
 
 **Acting Engineering Manager：** Mohamed Hamda
 
@@ -94,17 +94,17 @@ Model Evaluation Infra からの評価結果は、両グループ間の共有レ
 | 領域 | オーナー | AI Model Services との関係 |
 | --- | --- | --- |
 | サブスクリプションの購入／購買フロー、プラン管理 | Fulfillment | Gateway Services のカウンターパート。私たちは AIGW 側の課金／メータリングを所有し、Fulfillment は購買とサブスクリプションを所有します。 |
-| プロダクトアナリティクスのツールとインストルメンテーション | [Analytics Instrumentation](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/) | Gateway Services のカウンターパート。私たちは内部イベントとトラッキングに Analytics Instrumentation のツールを使用します。 |
+| プロダクトアナリティクスのツールとインストルメンテーション | [Analytics Instrumentation](/handbook/engineering/gitlab-brain/event-platform/analytics-instrumentation/) | Gateway Services のカウンターパート。私たちは内部イベントとトラッキングに Analytics Instrumentation のツールを使用します。 |
 | 基盤となるゲートウェイインフラ、ルーティング、ストリーミング、セルフホスト AIGW | AI Platform Engineering (Duo Service Infra) | AI Platform Engineering はインフラとしてのゲートウェイを所有し、私たちはその上で動作する顧客向けのサービスサーフェスを所有します。 |
 | モデル評価インフラ、サービスとしての CEF、ベンチマークパイプライン | AI Platform Engineering (Model Evaluation Infra) | AI Platform Engineering は評価インフラを運用・保守し、私たちはモデル選択を推進するためにその結果を利用します。 |
 
-## 私たちへの連絡方法
+## 私たちへの連絡方法 {#how-to-reach-us}
 
 - Issue トラッカー：[`~group::ai model services`](https://gitlab.com/dashboard/issues?sort=title_asc&state=opened&label_name[]=group::ai+model+services)
 - Slack チャンネル：[#g_custom_models](https://gitlab.enterprise.slack.com/archives/C06DCB3N96F)
 - ラベル購読：[`~group::ai model services`](https://gitlab.com/groups/gitlab-com/-/labels?subscribed=&search=group%3A%3Aai+model+services)
 
-### 組織ラベル
+### 組織ラベル {#organisational-labels}
 
 AI Model Services グループが所有する Issue には、必要に応じて以下のラベルを付けます。
 
@@ -116,7 +116,7 @@ AI Model Services グループが所有する Issue には、必要に応じて�
 - `~"category:health & connectivity"`
 加えて、Issue には関連する `~type:` とサブタイプのラベルを含めます。
 
-## 私たちの働き方
+## 私たちの働き方 {#how-we-work}
 
 私たちの運用フレームワークは、オーナーシップを可視化し、進捗についてチームが誠実であり続けられるようにし、優先順位が妥当でないときに反論できる余地を生み出します。これらを、官僚主義を加えることなく実現します。
 
@@ -139,7 +139,7 @@ DRI の割り当て方法：
 
 DRI の再割り当ては、政治的なイベントではなく、通常の負担の少ない対応です。それは（自然な成り行きではなく）**明示的に** 行い、新しい DRI がゼロから始めずに済むだけの十分なコンテキストを引き継ぐ必要があります。
 
-### 週次ステータス更新
+### 週次ステータス更新 {#weekly-status-updates}
 
 各アクティブな DRI は、チームの計画用 Issue に短い非同期の更新を投稿します。数行であり、長編小説ではありません。
 
@@ -171,7 +171,7 @@ DRI の再割り当ては、政治的なイベントではなく、通常の負�
 
 計画用 Issue 上の非同期更新がデフォルトであり、すべてのアクティブな作業の状態を確認できる唯一の場所です。既存のエンジニアリング同期は、主にブロッカーについて手を挙げるために使われます。出席は任意であり、参加できなくても（たとえばタイムゾーンの都合で）他に何も変わりません。
 
-### 早めに手を挙げる
+### 早めに手を挙げる {#raising-hands-early}
 
 行き詰まっている、過負荷である、あるいは作業が予想より大きいと気づいたら、手を挙げてください。これは健全なチームの運営方法であり、失敗の兆候ではありません。
 
@@ -179,7 +179,7 @@ DRI の再割り当ては、政治的なイベントではなく、通常の負�
 - 明確な依頼とともに Slack でチームにメンションします。「X について手伝ってほしい」または「Z なので Y を引き継いでくれる人が必要」のように伝えます。
 - ブロックされている項目は、週次同期で最初に議論します。
 
-### 反論すること、そして量より質
+### 反論すること、そして量より質 {#pushing-back-and-quality-over-quantity}
 
 チームには、現在の優先順位に沿わない作業や、品質を損なう作業に対して反論する権限があります。
 
@@ -197,7 +197,7 @@ DRI の再割り当ては、政治的なイベントではなく、通常の負�
 
 「これはまだ追加しません。まず先に正しくすべきことはこれです」は、有効で奨励される回答です。
 
-### ケイデンス
+### ケイデンス {#cadence}
 
 | アクティビティ | 頻度 | オーナー |
 | --- | --- | --- |
@@ -206,13 +206,13 @@ DRI の再割り当ては、政治的なイベントではなく、通常の負�
 | 新しい RFH／エスカレーションのトリアージ | 継続的 | 機能チームごとのトリアージ DRI |
 | プロセスの健全性に関するレトロスペクティブ | 月次 | チーム |
 
-## エピックと Tech Lead を使った作業のスコーピング
+## エピックと Tech Lead を使った作業のスコーピング {#scoping-work-using-epics-and-tech-leads}
 
 エピックは、単一の Issue より大きいあらゆる作業項目、すなわち新機能、複雑なリファクタリング、バグに対するスコープの主要な定義です。エピック内の Issue が作業項目の全スコープを構成します。それらがすべてクローズされると作業は完了し、エピックはクローズされます。エピックは明確な改善を加えるイテレーションを内包すべきですが、エピックが必ずしも機能全体を表すわけではありません。機能全体には複数のエピックが必要になることもあります。
 
 エピックによって定義された作業の技術的オーナーシップは、エピックにアサインされ、スコープが正しいことを保証するエンジニアである **Tech Lead** に委任されます。Tech Lead は EM、PM、他のエンジニアと協働します。チームのどのエンジニアも、Tech Lead 自身を含め、Kanban プロセスを使って自分自身をアサインし、エピック内の Issue に取り組めます。
 
-## チームのマイルストーン計画プロセス
+## チームのマイルストーン計画プロセス {#team-milestone-planning-process}
 
 AI Model Services は、[プロダクト開発フロー](/handbook/product-development/how-we-work/product-development-flow/)と[クロスファンクショナルな優先順位付け](/handbook/engineering/workflow/cross-functional-prioritization/)に従います。チームは計画用 Issue とボードを使って計画プロセスを管理します。これを容易にするための[計画自動化](https://gitlab.com/gitlab-org/ai-powered/custom-models/custom-models/-/blob/main/doc/planning/index.md)スクリプトが利用できます。
 
@@ -228,7 +228,7 @@ AI Model Services は、[プロダクト開発フロー](/handbook/product-devel
 1. 計画ボードを確定するための合同計画セッション（PM、EM）
 1. エンジニアへの作業の割り当て、`~Deliverable` ラベルの追加、計画用 Issue の更新（EM）
 
-### 計画用 Issue
+### 計画用 Issue {#planning-issue}
 
 毎月、PM が自動化と [AI Model Services Planning テンプレート](https://gitlab.com/gitlab-org/ai-powered/custom-models/custom-models/-/blob/main/.gitlab/issue_templates/milestone-planning-template.md)を使って計画用 Issue を作成します。これは特定のマイルストーンについての計画チームメンバー（PM、EM）の議論の場であり、計画ボードとビルドボードにリンクします。
 
@@ -242,7 +242,7 @@ PM は `~workflow::planning breakdown` で Issue にマークを付け、EM に�
 
 作業の準備ができた Issue には `workflow::ready for development` のラベルが付けられます。このラベルが付いた Issue のみが、Deliverable としてエンジニアにアサインされるべきです。調査が必要な場合は `~spike` ラベルがアサインされます。スパイクのスコープは明確に記載し、その成果はコードまたはリファインメント済みの Issue になることがあります。
 
-### キャパシティプランニング
+### キャパシティプランニング {#capacity-planning}
 
 EM は、チームのキャパシティを計算し、優先順位に基づいてリリースに作業レーンを割り当てる方法を維持します。EM は計画用 Issue にチームのキャパシティと DRI を投稿します。
 
@@ -288,7 +288,7 @@ say-do ratio（言ったことを必ずやる比率）は `Completed Issues / As
 
 顧客のために支援を依頼するには、[支援依頼 Issue](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?description_template=SupportTemplateRequest-SelfHostedModels)を作成し、[#g_custom_models](https://gitlab.enterprise.slack.com/archives/C06DCB3N96F)で共有してください。同じチャンネルで他のチームメンバーに支援を求めることをためらわないでください。
 
-### サポートにおけるトリアージ DRI の責任
+### サポートにおけるトリアージ DRI の責任 {#responsibilities-of-the-triage-dri-in-support}
 
 - [Requests for Help](https://gitlab.com/gitlab-com/request-for-help/-/issues/?sort=created_date&state=opened&label_name%5B%5D=group%3A%3Acustom%20models&first_page_size=20)をトリアージします。
 - [#g_custom_models](https://gitlab.enterprise.slack.com/archives/C06DCB3N96F)と [#custom_model_rfh](https://gitlab.enterprise.slack.com/archives/C0B4URWF2PN)で受信するリクエストをモニタリングします。
@@ -308,7 +308,7 @@ say-do ratio（言ったことを必ずやる比率）は `Completed Issues / As
 - 特定のケースで合意した場合を除き、顧客コールを主導すること。
 - 特定のケースで合意した場合を除き、デモを行うこと。
 
-## コミュニケーション
+## コミュニケーション {#communication}
 
 AI Model Services は以下のガイドラインに基づいてコミュニケーションを行います。
 
@@ -318,11 +318,11 @@ AI Model Services は以下のガイドラインに基づいてコミュニケ�
 1. 仕事関連のコミュニケーションの主要チャンネルは [#g_custom_models](https://gitlab.enterprise.slack.com/archives/C06DCB3N96F) Slack チャンネルです。
 1. 内部のチーム Issue とプロジェクトは [`gitlab-org/ai-powered/custom-models`](https://gitlab.com/gitlab-org/ai-powered/custom-models)の下に名前空間化されています。
 
-## メンションの確認
+## メンションの確認 {#acknowledgement-of-pings}
 
 Slack または GitLab で名前を指名してメンションされた場合は、スレッドへのコメントまたは絵文字で確認してください。
 
-## 休暇
+## 休暇 {#time-off}
 
 チームメンバーは、[有給休暇（Paid Time Off）](/handbook/people-group/time-off-and-absence/time-off-types/)を「Workday」Slack アプリに追加し、EM がキャパシティプランニング中に正しい休暇日数を使えるようにします。可能な場合は、マイルストーン 1 つ分前もって休暇を追加してください。
 
@@ -332,7 +332,7 @@ Slack または GitLab で名前を指名してメンションされた場合は
 
 私たちはデフォルトで非同期コミュニケーションを使って運用します。同期での議論が有益なときもあり、チームメンバーには必要に応じて必要な人々と同期コールをスケジュールすることを推奨します。
 
-## ブログ記事
+## ブログ記事 {#blog-posts}
 
 AI Model Services チームメンバーが執筆したブログ記事：
 

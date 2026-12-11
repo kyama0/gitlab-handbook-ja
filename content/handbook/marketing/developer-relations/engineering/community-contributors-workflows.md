@@ -2,9 +2,9 @@
 title: "コミュニティ貢献を扱うワークフロー"
 description: Co-Create & Community Engineering チームが扱うすべてのプロセス
 upstream_path: /handbook/marketing/developer-relations/engineering/community-contributors-workflows/
-upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
-lastmod: "2026-12-09T12:20:32Z"
-translated_at: "2026-12-09T12:47:33+00:00"
+upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
+lastmod: "2026-12-11T15:00:12-05:00"
+translated_at: "2026-12-12T07:53:35+09:00"
 translator: codex
 stale: false
 ---
@@ -440,9 +440,9 @@ Duo のシートは個別には削除できません。トップレベルグル�
 
 ### 製品ボーナスによる高価値貢献のハイライト {#highlighting-high-value-contributions-with-product-bonuses}
 
-これは FY25Q4 (2024 年 11 月 - 2025 年 1 月) に実施する実験です。
+製品ボーナスは、価値の高い貢献を継続的に評価するための仕組みです。
 
-高価値の貢献方向をハイライトするために、Contributor Success チームは、特定の期間内に自分の領域の貢献者に与えることができる、製品マネージャー (PM) 向けの専用予算を設定する場合があります。全体の予算は、ユーザー向け製品ステージ全体に均等に共有され、PM はラベル (`community-bonus::100`、`community-bonus::200`、`community-bonus::300`、`community-bonus::500`) を適用して、特定の Issue/エピックにどれだけの価値を与えるかを示すことができます。ボーナスは Issue がクローズされたときに計上され、エピックの場合、Contributor Success チームは関連する PM が議論したように、特定の Issue に対してボーナスの一部を渡すことができます。PM は Issue を選択する際、予算内に留まることが期待されます。
+Product Manager（PM）は、Issue またはエピックに `community-bonus::100`、`community-bonus::200`、`community-bonus::300`、`community-bonus::500` のいずれかのラベルを付けて、ボーナスのポイント数を示すことができます。製品チームが付与できるボーナスポイントの総数に、正式な上限はありません。ボーナスポイントは Issue のクローズ時に付与されます。エピックの場合、Co-Create & Community Engineering チームは、担当 PM と相談のうえ、個々の Issue にポイントを付与できます。
 
 ボーナスは貢献後にも与えることができます。
 

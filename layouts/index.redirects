@@ -365,6 +365,13 @@
 /handbook/engineering/infrastructure-platforms/developer-experience/deployment-interfaces/ /handbook/engineering/infrastructure-platforms/developer-experience/platform-enablement/deployment-interfaces/ 301
 /handbook/engineering/infrastructure-platforms/developer-experience/performance-enablement/ /handbook/engineering/infrastructure-platforms/developer-experience/platform-enablement/performance-enablement/ 301
 
+# AI Core Infra and AI Model Services moved under AI Platform - remove 2027-03-01
+/handbook/engineering/ai/ai-model-services/ /handbook/engineering/ai/ai-platform/ai-model-services/ 301
+/handbook/engineering/ai/ai-core-infra/ /handbook/engineering/ai/ai-platform/ai-core-infra/ 301
+/handbook/engineering/ai/ai-core-infra/semantic-code-search/ /handbook/engineering/ai/ai-platform/ai-core-infra/semantic-code-search/ 301
+/handbook/engineering/ai/ai-core-infra/model-evaluation-infra/ /handbook/engineering/ai/ai-platform/ai-core-infra/model-evaluation-infra/ 301
+/handbook/engineering/ai/ai-core-infra/duo-service-infra/ /handbook/engineering/ai/ai-platform/ai-core-infra/duo-service-infra/ 301
+
 # Analytics Stage groups folded into the GitLab Brain section, group pages merged into stage pages - remove 2027-03-02
 /handbook/engineering/data-engineering/analytics/optimize/ /handbook/engineering/gitlab-brain/intelligence/how-we-work/ 301
 /handbook/engineering/data-engineering/analytics/platform-insights/ /handbook/engineering/gitlab-brain/data-infrastructure/ 301
@@ -387,6 +394,9 @@
 /handbook/engineering/gitlab-brain/data-infrastructure/message-queue-and-replication/ /handbook/engineering/gitlab-brain/data-infrastructure/ 301
 /handbook/engineering/gitlab-brain/search/experience/ /handbook/engineering/gitlab-brain/search/ 301
 /handbook/engineering/gitlab-brain/search/indexes/ /handbook/engineering/gitlab-brain/search/ 301
+
+# DAP Repository Flows team renamed to DAP Adoption - remove 2027-03-04
+/handbook/engineering/ai/ai-coding/dap-repository-flows/ /handbook/engineering/ai/ai-coding/dap-adoption/ 301
 
 # Performance Indicators and Operations moved to upstream-studios - remove 2027-07-01
 /handbook/product/ux/performance-indicators/ /handbook/upstream-studios/performance-indicators/ 301

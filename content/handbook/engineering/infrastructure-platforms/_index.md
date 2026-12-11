@@ -2,9 +2,9 @@
 title: "Infrastructure Platforms"
 description: "Infrastructure Platforms 部門は GitLab SaaS プラットフォームおよびサポートサービスの可用性、信頼性、パフォーマンス、スケーラビリティに責任を持ちます"
 upstream_path: "/handbook/engineering/infrastructure-platforms/"
-upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
-lastmod: "2026-12-07T05:06:18-05:00"
-translated_at: "2026-12-09T12:59:14+00:00"
+upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
+lastmod: "2026-12-11T12:46:37-06:00"
+translated_at: "2026-12-12T07:58:30+09:00"
 translator: codex
 stale: false
 ---
@@ -133,10 +133,6 @@ Infrastructure Platforms 部門のプロジェクトの分類は、[インフラ
 [インフラストラクチャ Issue トラッカー](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues)は、インフラストラクチャチームのバックログおよびキャッチオールプロジェクトであり、進行中の変更やインシデントとは無関係に、私たちのチームが行っている作業を追跡しています。
 
 バックログの追跡に加えて、Infrastructure Platforms 部門のプロジェクトは [Infrastructure Platforms 部門エピック](https://gitlab.com/groups/gitlab-com/-/epics/1049) および [四半期の目標と主要結果](https://gitlab.com/groups/gitlab-com/-/epics/1420)に取り込まれています。
-
-## 設計 {#design}
-
-[**Infrastructure Library**](https://gitlab.com/gitlab-com/gl-infra/readiness/-/tree/master/library)には、私たちが解決している問題に関する考えをまとめたドキュメントが含まれており、あらゆるトピックの ***現在の状態*** を表現し、私たちが直面する課題に対応するための技術的ソリューションを生み出す上で重要な役割を果たします。
 
 ## テクニカルロードマップ {#technical-roadmap}
 

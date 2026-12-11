@@ -2,9 +2,9 @@
 title: "Developer Experience: Application Lifecycle"
 description: "Application Lifecycle チームは、標準化されたツール、リファレンスアーキテクチャ、オペレーショナルエクセレンスのフレームワークを通じて、あらゆる規模の GitLab 環境をオペレーターがデプロイし、維持できるようにします。私たちは、GitLab デプロイのためのデプロイインフラストラクチャと運用ツールを提供します。"
 upstream_path: "/handbook/engineering/infrastructure-platforms/developer-experience/application-lifecycle/"
-upstream_sha: "75f4d1c53f36d399155837ac3b381b21e6a1b486"
-lastmod: "2026-12-03T23:57:32Z"
-translated_at: "2026-12-04T23:40:23+00:00"
+upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
+lastmod: "2026-12-11T09:41:39-06:00"
+translated_at: "2026-12-12T07:58:30+09:00"
 translator: "codex"
 stale: false
 ---
@@ -156,6 +156,7 @@ RFH を作成するには、ハンドブックの[支援を得る方法](/handbo
 - GET のドキュメントを使用したセルフサービス
   - チームは包括的な [GET のドキュメント](https://gitlab.com/gitlab-org/gitlab-environment-toolkit#documentation)に従って、独自の環境を構築できます。これは、カスタム環境が必要なチームに第一に推奨される方法です。
   - テストや開発用のクラウドアカウントをセットアップするには、自動化された [Sandbox Cloud](/handbook/company/infrastructure-standards/realms/sandbox/)サービスの使用を推奨します。
+- 社内の Software Factory を利用してください。各 R&D チームは、自らのデリバリー業務に GitLab の [Software Factory](/handbook/engineering/devops/plan/spec-driven-development/) を導入しています。要件を満たす場合には新しい環境を構築せずにこれを利用し、見つけたバグや不足点を担当チームに報告してください。
 - GitLab をローカルで実行: より単純なニーズの場合は、コストと複雑さを減らすために、大規模な環境を構築する代わりに GDK または Docker をローカルで実行することを推奨します。
 - Infra の共有環境を使用: Infrastructure チームが提供する既存の共有環境を利用します。
 
@@ -206,8 +207,8 @@ RFH を作成するには、ハンドブックの[支援を得る方法](/handbo
 
 ## ワークライフハーモニー {#worklife-harmony}
 
-[オールリモート](/handbook/company/culture/all-remote/)で[非同期を第一](/handbook/communication/#asynchronous-communication)に働くことは、
-チームメンバーの働き方に柔軟性をもたらします。チームメンバーは、仕事の時間と生活の他の領域とのバランスを最適に取る方法を選択する必要があります。
+[オールリモート](/handbook/company/culture/all-remote/)で働き、チーム内では同期的に、他チームとは[非同期](/handbook/communication/#asynchronous-communication)で協働することで、
+チームメンバーは一日の働き方を柔軟に決められます。仕事の時間と生活の他の側面のバランスをどう取るかは、各自が判断する必要があります。
 
 新しいチームメンバーにとって、次のリソースは時間の使い方に焦点を当てるための例となります。
 

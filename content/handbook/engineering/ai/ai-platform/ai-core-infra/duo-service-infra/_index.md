@@ -1,21 +1,21 @@
 ---
 title: AI Core Infra：Duo Service Infra
 description: "AI Core Infra 内の Duo Service Infra ファンクショナルチーム。AI Gateway と Duo Workflow Service の信頼性改善と可観測性に重点を置いています。"
-upstream_path: /handbook/engineering/ai/ai-core-infra/duo-service-infra/
-upstream_sha: 1268785362042c88e891d4f2270f8ad87cd6b6ad
-lastmod: "2026-08-05T11:12:58+02:00"
-translated_at: "2026-08-06T06:31:46+09:00"
+upstream_path: /handbook/engineering/ai/ai-platform/ai-core-infra/duo-service-infra/
+upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
+lastmod: "2026-12-02T12:09:58+01:00"
+translated_at: "2026-12-12T08:22:27+09:00"
 translator: codex
 stale: false
 ---
 
-## 概要
+## 概要 {#overview}
 
 Duo Service Infra チームは AI Core Infra 組織の一部であり、AI Gateway と Duo Workflow Service の信頼性と可観測性に重点を置いています。
 
 このページは作成中です。
 
-## 重要情報
+## 重要情報 {#key-information}
 
 | | |
 |---|---|
@@ -24,20 +24,20 @@ Duo Service Infra チームは AI Core Infra 組織の一部であり、AI Gatew
 | **Group ラベル** | `group::ai core infra` |
 | **Category ラベル** | `category:duo service infra` |
 
-## チームリソース
+## チームリソース {#team-resources}
 
 | リソース | リンク |
 |---|---|
 | **チームプロジェクト** | [Duo Service Infra チームプロジェクト](https://gitlab.com/gitlab-org/ai-powered/ai-platform/ai-core-infra/duo-service-infra/team) |
 | **Issue ボード** | [Issue ボード](https://gitlab.com/groups/gitlab-org/-/boards/11425042) |
 
-## チームミーティング
+## チームミーティング {#team-meetings}
 
 1. **Duo Service Infra 週次同期**
    * **日時：** 毎週火曜日、15:00 UTC
    * **内容：** ステータス更新、アドホックな作業、長期イニシアチブの進捗を扱う週次同期です。
 
-## ダッシュボード
+## ダッシュボード {#dashboards}
 
 1. [Prometheus ベースのダッシュボード](https://dashboards.gitlab.net/d/duo-workflow-svc-main/duo-workflow-svc3a-overview?orgId=1&from=now-6h%2Fm&to=now%2Fm&timezone=utc&var-PROMETHEUS_DS=mimir-runway&var-environment=gprd)
 1. [DWS ログベースダッシュボード](https://dashboards.gitlab.net/goto/efqoxvuthbwu8a?orgId=1)

@@ -2,11 +2,11 @@
 title: "ブログハンドブック"
 description: "GitLab Blog への投稿提案と公開について知っておくべきすべての情報。"
 upstream_path: "/handbook/marketing/blog/"
-upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
-translated_at: "2026-12-05T10:04:08+00:00"
+upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
+translated_at: "2026-12-12T07:56:54+09:00"
 translator: codex
 stale: false
-lastmod: "2026-12-04T15:59:39+01:00"
+lastmod: "2026-12-09T10:47:21-05:00"
 ---
 
 GitLab Blog ハンドブックへようこそ! [GitLab Blog](https://about.gitlab.com/blog/) は Content Marketing チームによって管理されています。ブログのマネージングエディターは Sandra Gittlen（@sgittlen）です。
@@ -46,8 +46,6 @@ GitLab Blog についてご質問がある場合は、[sgittlen@gitlab.com](mail
 
 ブログエディターはあなたのピッチをレビューし、a) 投稿を承認する、b) 改善の提案をする、または c) なぜそのアイデアがブログに合わないかもしれないかを説明し、メッセージを発信する他のアイデアを提供する、のいずれかを行います。
 
-**ニュースレターコンテンツのリクエストについて:** [この Issue](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/content-strategy-and-ops/content-ops/-/issues/902) にリクエストを追加してください。
-
 ### 外部からの貢献
 
 **注:** GitLab は、依頼していないブログの投稿を受け付けません。GitLab パートナーで、検討のためにブログ投稿のアイデアをピッチしたい場合は、[sgittlen@gitlab.com にメール](mailto:sgittlen@gitlab.com)してください。GitLab コミュニティメンバーで、検討のためにブログ投稿のアイデアをピッチしたい場合は、[contributors@gitlab.com にメール](mailto:contributors@gitlab.com)してください。ピッチとともにブログのドラフトは送らないでください。
@@ -75,9 +73,7 @@ GitLab Blog についてご質問がある場合は、[sgittlen@gitlab.com](mail
 
 **ブログのピッチが承認されたら、** 執筆者は以下のいずれかのオプションを使ってドラフトを提出します。
 
-- GitLab でマージリクエストを通じて提出する。これを行うには、[リポジトリからこの手順に従ってください](/handbook/marketing/digital-experience/decap-cms/#creating-a-blog-post-in-the-aboutgitlabcom-repository)、または [IDE 向けはこちら](/handbook/marketing/digital-experience/decap-cms/#creating-a-blog-post-using-the-web-ide)。注意深く従ってください! ご質問があれば @sgittlen に連絡してください。
-
-- 私たちの基本的なコンテンツ管理システムである Decap を通じて、[これらの手順](/handbook/marketing/digital-experience/decap-cms/#creating-a-blog-post-using-decap-cms)を使って提出する。注意深く従ってください! ご質問があれば @sgittlen に連絡してください。
+- GitLab のマージリクエストで提出します。[IDE から提出する手順](/handbook/marketing/digital-experience/decap-cms/#creating-a-blog-post-using-the-web-ide)を注意深く確認してください。質問があれば @sgittlen に連絡してください。
 
 - [ブログ投稿テンプレート](https://docs.google.com/document/d/1iWk0a5T14dG5fvIxvG4doqqRxx0pyv3ej_aMDqYXjgA/template/preview)（Google ドキュメント）を使って Google Docs 経由で提出し、ブログを執筆し、Google ドキュメントが Issue にリンクされていることを確認する。**Blog チームが提出物を受け付けるには、テンプレートのすべてのフィールドを記入する必要があります。** 執筆者は Issue で @sgittlen をタグ付けし、ドキュメントのリンクをコメントに記載し、編集の準備が整ったら（必要なすべての承認とレビューが完了した後に）Google ドキュメントを共有します。**注:** すべての画像は Google ドキュメント内にインラインで含める必要があります。
 
@@ -89,36 +85,25 @@ GitLab Blog についてご質問がある場合は、[sgittlen@gitlab.com](mail
 
 ## MR のフロントマターガイド {#guide-to-the-frontmatter-in-the-mr}
 
-MR には以下のフロントマターが含まれます。各セクションの後のコメントを参照してください
+MR には以下のフロントマターを記載します。各フィールドの角括弧内の案内を参照してください。
 
 ```text
+---
 seo:
-  title: the blog post title
-  description: the blog post description
-  <!-- Blog team will fill this area in -->
-config:
-  slug: blog-post-slug
-  featured: false
-  template: BlogPost
-  <!-- blog team will fill this in -->
-content:
-  title: the blog post title
-  <!-- ideal length - 55-60 characters -->
-  description: the blog post description
-  <!-- ideal length - no more than 155 characters -->
-  authors:
-    - Blog post author
-  <!-- Format: Sandra Gittlen (if this is your first time contributing, leave blank, and if there are multiple authors, add a comma no space between)-->
-  heroImage: images/blog/hero-images/logoforblogpost.jpg
-  <!-- blog team will fill this in -->
-  date: '2021-03-31'
-  category: engineering
-  <!-- blog team will fill this in -->
-  tags:
-    - community
-  <!-- blog team will fill this in -->
-  body: |
-    add the blog post body text in markdown
+  config:
+    noIndex: false
+title: [headline - no more than 60 characters]
+description: [meta description/summary - no more than 155 characters]
+authors:
+  - [first name, last name - no more than two authors]
+heroImage: [editor will choose, leave blank]
+date: [expected publication date or current date, format 2026-07-11]
+category: [choose one from: ai, community, perspectives, platform, product-news, security, threat-research]
+tags: [editor will choose, leave blank]
+featured: false
+slug: [short version of headline such as gitlab-duo-introduced]
+template: BlogPost
+---
 ```
 
 ## ブログの編集プロセス
@@ -141,7 +126,7 @@ GitLab には bias for action がありますが、Blog チームも同様です
 
 ## 公開済みブログへの変更を提案する方法
 
-- GitLab の内部の方で、公開済みの GitLab ブログへの変更を提案したい場合は、必要な変更を URL とともに詳細に `#content` Slack チャンネルに投稿して @sgittlen をタグ付けするか、Slack で @sgittlen に直接 ping するか、または公開ページの一番下に移動して「Edit this page」をクリックして必要な変更を含む MR を作成してください。これにより MR が開始されます。
+- GitLab 社内から公開済みブログの変更を提案する場合は、変更内容を URL とともに Slack の `#content` チャンネルに投稿して @sgittlen をタグ付けするか、Slack で @sgittlen に直接連絡してください。公開済みページの URL を Glean に貼り付け、ページを更新して提案内容を含む MR を作成するよう依頼することもできます。その際は、レビュー担当として MR に @sgittlen をタグ付けするよう Glean に指示してください。
 
 - GitLab の外部の方は、提案する変更の詳細を添えて Sandra Gittlen（`sgittlen@gitlab.com`）にメールするか、または公開ページの一番下に移動して「Edit this page」をクリックして必要な変更を含む MR を作成してください。これにより MR が開始されます。
 
@@ -188,38 +173,31 @@ GitLab には bias for action がありますが、Blog チームも同様です
 
 投稿がどのカテゴリーに属するか分からない場合は、MR にプレースホルダーを入れ、その旨をレビュアーへのコメントに残してください。
 
-- `agile planning` - Agile planning に関する投稿
-- `ai-ml` – プラットフォーム内または業界全体での AI/ML に直接焦点を当てる投稿
-- `customer stories` - 顧客が GitLab DevSecOps プラットフォームをどう使っているかに関する投稿
-- `bulletin board` - より短いブログ/アナウンスを入れる場所
-- `DevSecOps` - DevSecOps について一般的に扱う投稿
-- `engineering` – 技術的で実用的なコンテンツ。何かのやり方、何かの使い方、または問題の解決方法を扱うものはすべてこのカテゴリーに入るべきです
-- `open source` – 私たちのコミュニティ、ユーザー、またはより広いオープンソースコミュニティからの、またはそれらに関するストーリー
-- `product` - 機能、ロードマップ、戦略に関する詳細
-- `news` – 会社または製品のアナウンス（ポリシー変更、運用上のアナウンス、破壊的変更を含む）、ニュース、またはイベント
-- `security` – セキュリティ関連の投稿
-- `releases` - リリース投稿、セキュリティおよびパッチリリース。`releases` カテゴリーの投稿は、`sites/uncategorized/source/blog/blog-posts` ではなく `sites/uncategorized/source/releases/posts` ディレクトリに入れる必要があります。詳細は[リリース投稿ハンドブック](https://docs.gitlab.com/development/documentation/release_notes/)を参照してください。
+- ai
+- community
+- perspectives
+- platform
+- product-news
+- security
+- threat-research
 
 #### タグ
 
-これらは、読者が特定の主題に関心がある場合に、類似の投稿を見つけるのに役立つように含まれています。タグは各ブログ投稿の上部に表示され、タグをクリックすると、指定されたタグを持つすべての投稿を表示できる特定の `/blog/tags/specific-tag` に移動します。
+これらは、読者が特定の主題に関心がある場合に、類似の投稿を見つけるのに役立つように含まれています。タグは各ブログ投稿の下部に表示され、タグをクリックすると、指定されたタグを持つすべての投稿を表示できる特定の `/blog/tags/specific-tag` に移動します。
 
-好きなだけタグを含められ、カンマで区切ります。以下のリストのタグのみを含め、大文字小文字が区別されることに注意してください。
+タグは最大 3 個まで含められ、カンマで区切ります。以下のリストのタグのみを含め、大文字小文字が区別されることに注意してください。
 
 - agile
-- AI/ML
+- ai
 - automotive
 - AWS
 - bug bounty
-- careers
 - CI/CD
 - cloud native
 - code review
 - collaboration
-- community
 - contributors
 - customers
-- demo
 - design
 - developer survey
 - DevSecOps
@@ -306,7 +284,7 @@ GitLab には bias for action がありますが、Blog チームも同様です
 
 ### CMS での `Author` エントリーの作成
 
-CMS（Decap）で `Author` エントリーを **作成する際** の一連の推奨事項を以下に示します。
+CMS で `Author` エントリーを **作成する際** の一連の推奨事項を以下に示します。
 
 - `Name` フィールド
     これは必須フィールドです。また、一意のフィールドでもあります。

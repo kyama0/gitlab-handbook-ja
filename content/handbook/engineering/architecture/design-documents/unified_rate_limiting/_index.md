@@ -10,9 +10,9 @@ owning-stage: "~devops::platforms"
 participating-stages: []
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/unified_rate_limiting/
-upstream_sha: "d717b9da633f2989a0b1854384a69a0c31bae680"
-lastmod: "2026-11-06T22:23:31+05:30"
-translated_at: "2026-11-07T00:22:02.833721+00:00"
+upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
+lastmod: "2026-12-08T16:22:57+05:30"
+translated_at: "2026-12-12T08:04:49+09:00"
 translator: codex
 stale: false
 ---
@@ -557,6 +557,26 @@ Rack ミドルウェアや gRPC インターセプターなどにある汎用リ
 スキーマは [`gitlab-org/protos`](https://gitlab.com/gitlab-org/protos)に、`gitlab.infrastructure.v1` と並ぶパッケージ `gitlab.ratelimit.config.v1` として置きます。
 これは、この設計の最初のバージョンで指定したパッケージであり、Dynamic Rate Limits 設計がすでにインポートしているパッケージです。
 protos は Go と Ruby のコードを生成し、各モジュールをリリースします。`labkit-rs` は同じ proto から Rust コードを生成します（[2.8.1](#281-generation-and-publishing)）。
+スキーマ内の名前は、リミッター、ルール、プロパティ、特性のいずれでも Redis のカウンターキーを構成する要素です。
+この形式はモジュール内で protovalidate の定義済みルールとして一度だけ宣言します。違反時には `string.is_name` が報告され、形式を変更しても適用漏れは生じません。
+
+```proto
+// constraint.proto, next to config.proto in the same module
+syntax = "proto2"; // proto3 cannot extend a message, and prost-build does not parse editions yet
+
+package gitlab.ratelimit.config.v1;
+
+import "buf/validate/validate.proto";
+
+extend buf.validate.StringRules {
+  optional bool is_name = 215001 [(buf.validate.predefined).cel = {
+    id: "string.is_name"
+    expression: "!rule || this.matches('^[a-z0-9_]{1,64}$')"
+    message: "invalid name; must match ^[a-z0-9_]{1,64}$"
+  }];
+}
+```
+
 以下がスキーマの契約部分です。
 
 ```proto
@@ -565,27 +585,28 @@ syntax = "proto3";
 package gitlab.ratelimit.config.v1;
 
 import "buf/validate/validate.proto";
+import "gitlab/ratelimit/config/v1/constraint.proto";
 
 message AvailableLimiters {
   map<string, LimiterSpec> available_limiters = 1 [
     (buf.validate.field).map.min_pairs = 1,
-    (buf.validate.field).map.keys.string.pattern = "^[a-z0-9_]{1,64}$"
+    (buf.validate.field).map.keys.string.(is_name) = true
   ];
 }
 
 message LimiterSpec {
-  string description = 1; // set in exactly one file per limiter; the contract step enforces it
+  string description = 1 [(buf.validate.field).string.max_len = 1024]; // set in exactly one file per limiter; the contract step enforces it
   repeated string available_properties = 2 [
     (buf.validate.field).repeated.unique = true,
     (buf.validate.field).repeated.max_items = 100,
-    (buf.validate.field).repeated.items.string.pattern = "^[a-z0-9_]{1,64}$"
+    (buf.validate.field).repeated.items.string.(is_name) = true
   ];
   repeated Rule default_rules = 3 [(buf.validate.field).repeated.max_items = 200]; // the same Rule message as in RateLimits (2.3)
   // Names of default rules of this file that no override may replace (2.8).
   repeated string protected_rules = 4 [
     (buf.validate.field).repeated.unique = true,
     (buf.validate.field).repeated.max_items = 200,
-    (buf.validate.field).repeated.items.string.pattern = "^[a-z0-9_]{1,64}$"
+    (buf.validate.field).repeated.items.string.(is_name) = true
   ];
 
   option (buf.validate.message).cel = {
@@ -681,13 +702,13 @@ rate_limits:
 
 必須フィールドは `action` で決まります。
 `limit` または `log` ルールには `limit` と `period_s` が必要です。
-`skip` ルールにはどちらも必要ありません。
+`skip` ルールにはカウンターがないため、`limit`、`period_s`、`characteristics`、`count_distinct` を指定してはいけません。しきい値を設定すると、実際には適用されない制限があるかのように見えてしまいます。
 `ban_for_s` は `limit` と `log` ルールでは任意で、`skip` ルールでは許可されません。
 proto の CEL 制約がこれを強制します。
 
 ```proto
 message RateLimits {
-  map<string, RuleList> rate_limits = 1 [(buf.validate.field).map.keys.string.pattern = "^[a-z0-9_]{1,64}$"];
+  map<string, RuleList> rate_limits = 1 [(buf.validate.field).map.keys.string.(is_name) = true];
 }
 
 // A protobuf map cannot hold a repeated value, so each limiter wraps its rules.
@@ -705,8 +726,8 @@ message RuleList {
 
 message Rule {
   // Rule identity: part of the Redis counter key, and what an override targets.
-  string name = 1 [(buf.validate.field).string.pattern = "^[a-z0-9_]{1,64}$"];
-  string description = 2;
+  string name = 1 [(buf.validate.field).string.(is_name) = true];
+  string description = 2 [(buf.validate.field).string.max_len = 1024];
   Action action = 3 [
     (buf.validate.field).required = true,
     (buf.validate.field).enum.defined_only = true
@@ -714,16 +735,16 @@ message Rule {
   repeated string characteristics = 4 [
     (buf.validate.field).repeated.unique = true,
     (buf.validate.field).repeated.max_items = 10,
-    (buf.validate.field).repeated.items.string.pattern = "^[a-z0-9_]{1,64}$"
+    (buf.validate.field).repeated.items.string.(is_name) = true
   ];
   map<string, Matcher> match = 5 [       // every entry must match; empty matches every request
     (buf.validate.field).map.max_pairs = 20,
-    (buf.validate.field).map.keys.string.pattern = "^[a-z0-9_]{1,64}$"
+    (buf.validate.field).map.keys.string.(is_name) = true
   ];
   optional uint32 limit = 6 [(buf.validate.field).uint32 = { gte: 1, lte: 1000000 }];
   optional uint32 period_s = 7 [(buf.validate.field).uint32 = { in: [1, 15, 30, 60, 180, 300, 600, 900, 1800, 3600, 28800, 86400] }];
   string count_distinct = 8 [          // count unique values of this property
-    (buf.validate.field).string.pattern = "^[a-z0-9_]{1,64}$",
+    (buf.validate.field).string.(is_name) = true,
     (buf.validate.field).ignore = IGNORE_IF_ZERO_VALUE
   ];
   optional uint32 ban_for_s = 9 [(buf.validate.field).uint32 = { gte: 1, lte: 86400 }];
@@ -754,6 +775,16 @@ message Rule {
     message: "ban_for_s is not allowed on a skip rule"
     expression: "!has(this.ban_for_s) || this.action != 3"
   };
+  option (buf.validate.message).cel = {
+    id: "rule.no_counter_on_skip"
+    message: "limit, period_s, characteristics and count_distinct are not allowed on a skip rule"
+    expression: "this.action != 3 || (!has(this.limit) && !has(this.period_s) && size(this.characteristics) == 0 && this.count_distinct == '')"
+  };
+  option (buf.validate.message).cel = {
+    id: "rule.count_distinct_not_characteristic"
+    message: "count_distinct cannot also be a characteristic"
+    expression: "this.count_distinct == '' || !(this.count_distinct in this.characteristics)"
+  };
 }
 
 enum Action {
@@ -767,10 +798,10 @@ enum Action {
 message Matcher {
   oneof op {
     option (buf.validate.oneof).required = true;
-    string eq = 1;
-    string ne = 2;
-    string re = 3;
-    string nre = 4;
+    string eq = 1 [(buf.validate.field).string.max_len = 1024];
+    string ne = 2 [(buf.validate.field).string.max_len = 1024];
+    string re = 3 [(buf.validate.field).string.max_len = 1024];
+    string nre = 4 [(buf.validate.field).string.max_len = 1024];
     StringList one_of = 5;
     StringList none_of = 6;
     MatcherList all = 7;
@@ -778,12 +809,16 @@ message Matcher {
 }
 
 message StringList {
-  repeated string values = 1 [(buf.validate.field).repeated = { min_items: 1, max_items: 100 }];
+  repeated string values = 1 [(buf.validate.field).repeated = { min_items: 1, max_items: 100, unique: true, items: { string: { max_len: 1024 } } }];
 }
 
-// Bounded per level; the parse step bounds the nesting depth.
 message MatcherList {
   repeated Matcher matchers = 1 [(buf.validate.field).repeated = { min_items: 1, max_items: 20 }];
+  option (buf.validate.message).cel = {
+    id: "matcher_list.no_nested_all"
+    message: "all cannot contain another all"
+    expression: "this.matchers.all(m, !has(m.all))"
+  };
 }
 ```
 
@@ -792,6 +827,7 @@ message MatcherList {
 これらは、モノリスのコードが現在使用する期間のすべてです。
 `limit` は最大 1,000,000、`ban_for_s` は最大 86,400 で、1 つの `RuleList` が保持できるのは最大 200 ルールです。
 すべてのリストに上限があります。デフォルトルール、保護ルール、削除対象の名前は 200、プロパティと `one_of` の値は 100、`match` キーと階層ごとの Matcher は 20、特性は 10 です。
+自由入力の文字列はすべて 1,024 文字までです。対象は説明、Matcher の値とパターン、`one_of` と `none_of` の値です。後者二つでは値の重複も許可されません。
 すべての SDK がスキーマステップでこれを強制するため、タイプミスによってアドレスが 1 年間禁止されたり、1 つのリミッターに数千のルールが読み込まれたりすることはありません。
 リストに期間を追加するには protos のリリースが必要です。
 `throttle_authenticated_api_period_in_seconds` などの管理者設定は、現在は任意の正の整数を受け付けるため、インスタンスにリスト外の値が保持されている可能性があります。
@@ -814,7 +850,7 @@ message MatcherList {
 
 - `match` のすべてのエントリを満たす必要があります。空または未指定の `match` は、すべてのリクエストにマッチします。
 - YAML アンカーとエイリアスはノード全体でサポートするため、2 つのルールで共有する `match` は一度だけ記述し、エイリアスで参照します。すべての SDK がスキーマステップの前にエイリアスを解決し、コーパスの `aliased_match` ケースでこれを検証します。マージキー（`<<:`）はキーの優先順位を変え、どの SDK にも必要ないため、すべての SDK が解析ステップで拒否します。Psych はデフォルトでマージキーを解決し、`yaml.v3` のノードツリーはリテラルの `<<` キーとして保持するため、各 SDK はこれを明示的に確認し、コーパスの `merge_key` ケースで検証します。
-- `all` のネストは最大 4 階層です。スキーマは各リストに上限を設けますが、深さには設けないため、すべての SDK が解析ステップでそれより深い Matcher を拒否し、コーパスにも対応するケースがあります。
+- `all` はネストできません。`any` がないため、`all` の中に `all` を置いても平坦なリスト一つと等価です。スキーマはこの書き方を拒否します（`matcher_list.no_nested_all`）。コーパスには対応するケースがあります。
 - マッピングキーが重複するドキュメントは、すべての SDK が解析ステップで拒否します。Psych と `yaml.v3` のノードツリーはどちらも重複キーを保持するため、`labkit-ruby` と `labkit-go` はこれを明示的に確認します。`serde-saphyr` はデフォルトで拒否します。コーパスの `duplicate_yaml_key` ケースが 3 つすべてを検証します。
 - フィールド名は `period_s` や `one_of` など、proto 内の名前である snake_case です。Protojson は `periodS` や `oneOf` などの camelCase 形式も読み込みます。ファイルでは snake_case を使用しなければなりません。
 - `root_namespace_plan: free` のような単純な値は、protojson が明示的な形式を必要とするため受け付けません。アクションには、`ACTION_LIMIT` などの列挙名を使用します。`limit` のような小文字の名前は読み込めません。Protojson は `1` などの列挙値の数値も受け付けます。読み込めますが、正規の形式ではありません。
@@ -940,6 +976,8 @@ Labkit は公開済みルールをファイルと同じスキーマステップ�
 - Phase 3 では、[3.1](#31-service-design)で定義するように、リモートサービスがルールを提供します。
 
 ガードルールと Phase 3 サービスは、チェック時にも別に扱います（[3.1](#31-service-design)）。
+コードで構築するルールは `Rule` オブジェクトなので、契約、レート制限ファイル、公開リクエストなどの文書を検証するスキーマステップを通りません。
+コードで構築した `skip` は `rule.no_counter_on_skip` の検証対象外なので、`limit`、`period_s`、`characteristics` を持つ場合があります。これらは skip では何の効果もありません。
 それ以外はすべて 1 つの実行時ストアに集約します。labkit は Redis からルールを読み取り、他のすべての仕組みは、そのストアへの*書き込み元*です。
 
 - **初期化時**に、ストアごとに 1 つのバイナリバージョンを使用するホストは、設定ファイルとアプリケーションデフォルトをストアに投入できます。モノリスは投入しません。canary と main が 1 つの Redis を共有するため、契約とコードのデフォルトはプロセス内に保持し、ストアからは `published_rules` だけを読み取ります。
@@ -1060,11 +1098,11 @@ Labkit は現在、呼び出し可能オブジェクトを受け入れ、チェ�
 ```proto
 message PublishRulesRequest {
   map<string, RuleList> rate_limits = 1 [
-    (buf.validate.field).map.keys.string.pattern = "^[a-z0-9_]{1,64}$"
+    (buf.validate.field).map.keys.string.(is_name) = true
   ];
   // Rule names to remove from the published tier, per limiter.
   map<string, RuleNames> remove = 2 [
-    (buf.validate.field).map.keys.string.pattern = "^[a-z0-9_]{1,64}$"
+    (buf.validate.field).map.keys.string.(is_name) = true
   ];
 
   // One request cannot both publish and remove a name.
@@ -1080,7 +1118,7 @@ message RuleNames {
     (buf.validate.field).repeated.min_items = 1,
     (buf.validate.field).repeated.max_items = 200,
     (buf.validate.field).repeated.unique = true,
-    (buf.validate.field).repeated.items.string.pattern = "^[a-z0-9_]{1,64}$"
+    (buf.validate.field).repeated.items.string.(is_name) = true
   ];
 }
 ```
@@ -1171,8 +1209,13 @@ Labkit::RateLimit.publisher.publish_all!
 
 `publish_all!` は冪等に実装するべきです。
 
+複数のルールを持つリミッターで一部のトラフィックだけにルールを適用できるよう、`register` は `match` も受け取ります。
+この例のリミッターにはルールが一つしかないため、`match` はありません。
+
 現在は、0 に解決される設定はその制限を無効にします。`ApplicationRateLimiter` は、閾値または間隔が 0 の場合、レート制限されていないと報告します。
 `limit` の下限は 1 であるため、そのような設定に対して `publish_all!` は登録された名前で `ACTION_SKIP` ルールを公開します。
+この skip ルールは登録時の名前と `match` を保持し、`limit`、`period_s`、`characteristics`、`count_distinct` は持ちません。skip にはカウンターがなく、スキーマはこれらのフィールドを拒否します（`rule.no_counter_on_skip`）。
+`match` を保持する必要があります。これがない skip はすべてのリクエストに一致し、その時点で評価が終了します（[2.3](#23-rate-limits)）。複数のルールがある場合、対象のルールだけでなく、それ以降のルールもすべて無効になってしまいます。
 削除すると契約のデフォルトが復元されますが、それは設定の無効化が意味する動作ではありません。
 `position` を持つ上書きは、指定のないルールがその後に並ぶため、この skip より先に実行されます（[2.5](#25-rule-sources-and-precedence)）。`position` のない上書きは、その名前が登録名より後に並ぶ場合、スキップされます。
 
@@ -1207,7 +1250,7 @@ GitLab Rails モノリスは、`labkit-ruby` を通じて Phase 2 を最初に�
 - **静的なデフォルトは契約に移します。** 固定の制限と期間を持つルールは、Ruby から `default_rules` に移します。対象は `rack_request` のプランルールと静的な `ApplicationRateLimiter` キーです。移行はフィーチャーフラグで保護し、古いルールと新しいルールが同じリクエストに同じ順序でマッチすることを spec で確認します。
 - **パスクラスはファクトにします。** プランルールは、先読みを使用する正規表現で Git 操作を除外しています。アプリケーションがそのパスクラスをファクトとして計算し、契約のルールがそのファクトにマッチします（[2.3](#matching)）。
 - **設定由来のルールはコードに残します。** 制限が `ApplicationSetting`、`PlanLimits`、呼び出し箇所の `threshold:` を読み取るルールは、公開 API を通じて廃止されるまで Ruby の呼び出し可能オブジェクトとして残します（[2.6](#26-dynamic-limits)）。ラムダが Ruby にある間、契約には `default_rules` なしでそのリミッターを記載するため、上書きは引き続きそれを対象にできます。ラムダを廃止する MR は、同梱するデフォルトを契約に追加し、既存の設定をプリセットの期間と上限に丸め（[2.3](#23-rate-limits)）、登録する名前を持つ有効な上書き行をすべて取り消すデータマイグレーションを同梱します（[2.4](#24-redis-backed-rules-web-ui-configuration)）。
-- **上書き。** モノリスは上書きテーブルに上書きを保持し（[2.4](#24-redis-backed-rules-web-ui-configuration)）、上書きファイルを読み取りません。管理 API、コンソールヘルパー、GitLab.com では chatops コマンドが行を書き込みます。API は、契約の `protected_rules` に記載された名前を置き換える行を、`force` の有無にかかわらず拒否します。`rack_request` のプランルールはそこに記載します。それ以外の各行について、API は、契約またはコード由来の、同じ名前で実際に適用されるデフォルトルールに照らして変更を分類します。デフォルトの置き換えが厳格化となるのは、次のすべてを満たす場合だけです。アクションが limit であること、`match` がデフォルトと同一であること、`characteristics` と `count_distinct` がデフォルトと同一であること、`limit` がデフォルト以下で、レート `limit / period_s` もデフォルト以下であること、そしてデフォルトに `ban_for_s` がなければ上書きにもなく、デフォルトにあれば上書きにもあり、その値がデフォルト以上であることです。同じレートでも長い時間窓ではより大きいバーストを許すため、制限とレートの両方を満たす必要があります。1 時間あたり 3600 と 1 分あたり 60 は同じレートですが、バーストは 60 倍です。`characteristics` と `count_distinct` はカウンターキーの構成要素であり、どちらかを変えるとカウンターが分割され、緩和にしかならないため、API はそのような行を無条件で拒否します。新しい名前の log アクションのルールは、ログ行を追加するだけなので厳格化です。新しい名前の limit アクションのルールは、リミッターに記載されたプロパティに対する `eq` または `one_of` のエントリが `match` に少なくとも 1 つあり、`ban_for_s` を設定しない場合に厳格化となります。`ne`、`nre`、`re`、`none_of` だけを使用する `match` は、`path: { re: ".*" }` のようにすべてのリクエストを対象にできるため、範囲を限定したとはみなしません。そのようなエントリのない新しい limit ルールや、禁止を持つ新しい limit ルールは、影響範囲が限定されないため `force` が必要です。`force` を使わない経路は、まず log ルールとして追加することです。それ以外はすべて緩和です。制限やレートの引き上げ、`match` の変更、デフォルトの名前に対する log や skip アクション、禁止のないデフォルトへの禁止の追加、禁止の削除や短縮、新しい `skip` ルール、デフォルト自体が `skip` である場合の置き換えが該当します。厳格化は 1 回の承認で適用します。緩和には `force` フラグが必要です。GitLab.com では chatops が SRE グループのメンバーに対してのみこれを渡し、Dedicated と Self-Managed では管理者が運用者です。行の取消はデフォルトに戻すため、常に許可します。行が置き換えられるすべてのデフォルトは RE2 の `match` を持ちます。このフェーズ後は静的なデフォルトが契約内にあり、残るコードのデフォルトは、行がその名前を使用できないガードルールか、`match` が単純なプロパティ比較である設定由来のルールのいずれかだからです。同じ検証がヘッダーの秘匿も強制します。`rack_request` の 2 つの匿名リクエスト向け IP ごとのルールは、匿名リクエストが有料の名前空間に到達したかどうかをレスポンスヘッダーから判別できないよう、1 つの `RateLimit-Name` を共有するため（`ee/lib/ee/gitlab/rate_limit/plan_rules.rb` の `concealed_rules` を参照）、同じ期間を維持します。両方とも保護されるため、どの上書きも置き換えられず、匿名リクエストへのマッチと `target_namespace_plan` へのマッチを組み合わせる上書き行も許可しません。誰が何を承認するかはランブックに記載します。
+- **上書き。** モノリスは上書きテーブルに上書きを保持し（[2.4](#24-redis-backed-rules-web-ui-configuration)）、上書きファイルを読み取りません。管理 API、コンソールヘルパー、GitLab.com では chatops コマンドが行を書き込みます。API は、契約の `protected_rules` に記載された名前を置き換える行を、`force` の有無にかかわらず拒否します。`rack_request` のプランルールはそこに記載します。それ以外の各行について、API は、契約またはコード由来の、同じ名前で実際に適用されるデフォルトルールに照らして変更を分類します。デフォルトの置き換えが厳格化となるのは、次のすべてを満たす場合だけです。アクションが limit であること、`match` がデフォルトと同一であること、`characteristics` と `count_distinct` がデフォルトと同一であること、`limit` がデフォルト以下で、レート `limit / period_s` もデフォルト以下であること、そしてデフォルトに `ban_for_s` がなければ上書きにもなく、デフォルトにあれば上書きにもあり、その値がデフォルト以上であることです。同じレートでも長い時間窓ではより大きいバーストを許すため、制限とレートの両方を満たす必要があります。1 時間あたり 3600 と 1 分あたり 60 は同じレートですが、バーストは 60 倍です。`characteristics` と `count_distinct` はカウンターキーの構成要素であり、どちらかを変えるとカウンターが分割され、緩和にしかならないため、API はそのような行を無条件で拒否します。ただし、行またはその行が置き換えるデフォルトが `skip` の場合、このチェックは適用されません。skip には分割されるカウンターがなく、スキーマは `characteristics` と `count_distinct` が空であることを要求します。以下に示すように、このような行は緩和に当たります。新しい名前の log アクションのルールは、ログ行を追加するだけなので厳格化です。新しい名前の limit アクションのルールは、リミッターに記載されたプロパティに対する `eq` または `one_of` のエントリが `match` に少なくとも 1 つあり、`ban_for_s` を設定しない場合に厳格化となります。`ne`、`nre`、`re`、`none_of` だけを使用する `match` は、`path: { re: ".*" }` のようにすべてのリクエストを対象にできるため、範囲を限定したとはみなしません。そのようなエントリのない新しい limit ルールや、禁止を持つ新しい limit ルールは、影響範囲が限定されないため `force` が必要です。`force` を使わない経路は、まず log ルールとして追加することです。それ以外はすべて緩和です。制限やレートの引き上げ、`match` の変更、デフォルトの名前に対する log や skip アクション、禁止のないデフォルトへの禁止の追加、禁止の削除や短縮、新しい `skip` ルール、デフォルト自体が `skip` である場合の置き換えが該当します。厳格化は 1 回の承認で適用します。緩和には `force` フラグが必要です。GitLab.com では chatops が SRE グループのメンバーに対してのみこれを渡し、Dedicated と Self-Managed では管理者が運用者です。行の取消はデフォルトに戻すため、常に許可します。行が置き換えられるすべてのデフォルトは RE2 の `match` を持ちます。このフェーズ後は静的なデフォルトが契約内にあり、残るコードのデフォルトは、行がその名前を使用できないガードルールか、`match` が単純なプロパティ比較である設定由来のルールのいずれかだからです。同じ検証がヘッダーの秘匿も強制します。`rack_request` の 2 つの匿名リクエスト向け IP ごとのルールは、匿名リクエストが有料の名前空間に到達したかどうかをレスポンスヘッダーから判別できないよう、1 つの `RateLimit-Name` を共有するため（`ee/lib/ee/gitlab/rate_limit/plan_rules.rb` の `concealed_rules` を参照）、同じ期間を維持します。両方とも保護されるため、どの上書きも置き換えられず、匿名リクエストへのマッチと `target_namespace_plan` へのマッチを組み合わせる上書き行も許可しません。誰が何を承認するかはランブックに記載します。
 - **すべての Rails プロセスが起動時に契約を読み込み**、ルールストアから上書きを更新します。`ApplicationRateLimiter` は両方で実行されるため、webservice と Sidekiq も含まれます。
 
 #### 2.8.1 生成と公開 {#281-generation-and-publishing}
@@ -1216,6 +1259,7 @@ GitLab Rails モノリスは、`labkit-ruby` を通じて Phase 2 を最初に�
 gitlab-org/protos  (single source of truth)
 |
 +-- proto/ratelimit/gitlab/ratelimit/config/v1/config.proto
++-- proto/ratelimit/gitlab/ratelimit/config/v1/constraint.proto   (the string.is_name rule; every generator reads both files)
 |
 |   task generate  ->  generated code committed in protos, released per module
 |

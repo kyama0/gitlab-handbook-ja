@@ -1,6 +1,6 @@
 ---
 title: "GitLab CD システム"
-status: proposed
+status: postponed
 creation-date: "2026-02-20"
 authors: [ "@josephburnett" ]
 coach: []
@@ -9,18 +9,26 @@ owning-stage: "~devops::deploy"
 participating-stages: []
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/gitlab_cd/
-upstream_sha: 0505a0f5a670366af5dd620eb2b9f12ebd7a79fe
-lastmod: 2026-06-11T14:33:24-07:00
-translated_at: "2026-06-12T21:12:19Z"
+upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
+lastmod: "2026-12-04T23:47:05Z"
+translated_at: "2026-12-12T08:13:22+09:00"
 translator: claude
 stale: false
 ---
 
 {{< engineering/design-document-header >}}
 
+> **ステータス：延期。** Act 2 の優先順位の見直しにより Advanced CD は一時停止となりました。このページで提案する独立した
+> 継続的デプロイメント製品の開発は現在進めていません。対象には CD テーブル、CD UI、OPA ポリシー統合、信頼スコア、
+> CD Functions、独立した CD 向けの KAS プラガブル認証、独立したデプロイ構成が含まれます。
+>
+> Strategic 1 として継続するのは Auto Flow の基盤機能だけです。PostgreSQL によるリプレイに対応した耐久性のあるワークフローエンジン
+> （`run`、`sleep`、`wait_for_event`）、トリガーの登録、スクリプトの取得、KAS における CloudEvent のルーティングが該当します。
+> このページは提案の記録として残します。Advanced CD の作業を再開する前に再検討してください。
+
 ## 概要
 
-この設計は、GitLab の継続的デプロイメント（Continuous Deployment）製品について記述します。これはスタンドアロンの製品であり、GitLab SCM や CI を必要としません。ただし、どちらかが存在する場合はそれらと統合します。
+この設計では GitLab の継続的デプロイメント製品を提案しました。上記のステータスにあるように、CD 製品の開発は延期されています。提案したのは独立した製品で、GitLab SCM や CI は必須ではありませんが、利用可能であればどちらとも統合できます。
 
 このシステムは、KAS 上で動作する耐久性のあるワークフローエンジン **Auto Flow** をベースに構築されています。Auto Flow はデプロイメントの判断をオーケストレーションします。**GitLab Functions** は Runner 上でデプロイメントアクションを実行します。**OPA** は何をどこで実行するかを統制します。**GitOps リコンサイラー**（ゴールデンパスは ArgoCD）はクラスターを望ましい状態へと収束させます。KAS を流れる **CloudEvents** がすべてを接続します。
 
@@ -50,7 +58,7 @@ Auto Flow は可能な限りインメモリで実行します。1 つの gorouti
 
 Auto Flow はトリガーの登録を所有します。トリガーは、CloudEvent タイプ（オプションのフィルター付き）をワークフロー定義（Git URL、パス、ref、認証情報）にバインドします。一致するイベントが KAS に到着すると、Auto Flow はスクリプトを取得し、ロードし、一致する `on_event` ハンドラーを実行します。トリガーは Auto Flow の API を通じて作成されます。Rails の CD UI はそのクライアントの 1 つですが、将来の Auto Flow コンシューマーはどれも同じ API を通じてトリガーを登録できます。
 
-Auto Flow は CD 専用ではありません。これは汎用の耐久性のあるワークフローエンジンです。CD はその上に構築される最初の製品です。
+Auto Flow は CD 専用ではなく、耐久性のある汎用ワークフローエンジンです。この基盤上で構築する最初の製品として CD が提案されました。Advanced CD の一時停止中も、Auto Flow の基盤機能の開発は Strategic 1 として独立して継続します。
 
 デプロイメント実行レイヤー（Deploy Driver、パイプライン設定、Argo Rollouts Beta）は、サブドキュメント [GitLab CD: デプロイメント実行](cd_execution.md) で記述します。
 
@@ -180,24 +188,26 @@ on_event(type="com.gitlab.cd.deploy_requested", handler=canary_to_production)
 
 ## 構築が必要なもの
 
-| コンポーネント | ステータス |
-|---|---|
-| **Auto Flow リプレイエンジン** | 新規。Temporal を置き換え。PostgreSQL ベースのアクティビティ履歴、リプレイ/再開ライフサイクル、タイマーサービス。中核の構築。 |
-| **Auto Flow トリガー登録** | 新規。CloudEvent タイプをワークフロー定義にバインドする API。 |
-| **Auto Flow スクリプト取得** | 新規。KAS が HTTPS/SSH 経由で任意の Git サーバーから Starlark を取得。 |
-| **KAS 内の Starlark インタープリター** | 存在（AutoFlow PoC）。`run`、`sleep`、`wait_for_event` で拡張。 |
-| **KAS 内の CloudEvent ルーティング** | 部分的に存在（AutoFlow PoC、Rails → KAS 経路）。ArgoCD、agentk、外部 Webhook で拡張。 |
-| **KAS 内の OPA 統合** | 新規。埋め込み OPA がすべての `run` でポリシーを評価。 |
-| **Job Router** | 構築中（Job Router ブループリント）。Auto Flow からのディスパッチを受け付けるよう拡張。 |
-| **KAS プラガブル認証** | 新規。OIDC、静的トークン、Vault のための go-plugin インターフェース。 |
-| **K8s プロキシの拡張** | 存在。ArgoCD のためのパスベースのルーティングと watch ストリームの信頼性が必要。 |
-| **CD Functions** | 新規。`cd/reconcile`、`cd/metrics-query`、`cd/rollback`、`cd/compliance` など。Component Catalog で公開。 |
-| **Rails 内の CD テーブル** | 新規。環境、ポリシー参照、デプロイメントターゲットのマッピング。 |
-| **Rails 内の CD UI** | 新規。組織レベルのダッシュボード、承認、コンプライアンス、信頼の可視化。 |
-| **カタログ内の信頼スコア** | 新規。Component Catalog と AI Catalog における Function/エージェントごと・スコープごとのスコア。 |
-| **Runner** | 存在。変更なし。新しいジョブソースは透過的。 |
-| **ArgoCD** | 外部、変更なし。K8s プロキシと CloudEvents 経由で接続。 |
-| **PostgreSQL** | 存在。Auto Flow 状態と CD 設定のための新しいテーブル。 |
+**Act 2 の対象範囲**の列は、Strategic 1 の Auto Flow 基盤機能として開発を継続するコンポーネントと、Advanced CD とともに一時停止したコンポーネントを示します。
+
+| コンポーネント | ステータス | Act 2 の対象範囲 |
+|---|---|---|
+| **Auto Flow リプレイエンジン** | 新規。Temporal を置き換え。PostgreSQL ベースのアクティビティ履歴、リプレイ/再開ライフサイクル、タイマーサービス。中核の構築。 | 継続（Auto Flow の基盤機能） |
+| **Auto Flow トリガー登録** | 新規。CloudEvent タイプをワークフロー定義にバインドする API。 | 継続（Auto Flow の基盤機能） |
+| **Auto Flow スクリプト取得** | 新規。KAS が HTTPS/SSH 経由で任意の Git サーバーから Starlark を取得。 | 継続（Auto Flow の基盤機能） |
+| **KAS 内の Starlark インタープリター** | 存在（AutoFlow PoC）。`run`、`sleep`、`wait_for_event` で拡張。 | 継続（Auto Flow の基盤機能） |
+| **KAS 内の CloudEvent ルーティング** | 部分的に存在（AutoFlow PoC、Rails → KAS 経路）。ArgoCD、agentk、外部 Webhook で拡張。 | Auto Flow のルーティングは継続。ArgoCD と agentk を送信元とする対応は一時停止 |
+| **KAS 内の OPA 統合** | 新規。埋め込み OPA がすべての `run` でポリシーを評価。 | 一時停止（Advanced CD） |
+| **Job Router** | 構築中（Job Router ブループリント）。Auto Flow からのディスパッチを受け付けるよう拡張。 | Job Router は自身の設計文書に従い開発を継続。Auto Flow からのディスパッチは Auto Flow の基盤機能の作業に続いて実施 |
+| **KAS プラガブル認証** | 新規。OIDC、静的トークン、Vault のための go-plugin インターフェース。 | 一時停止（Advanced CD） |
+| **K8s プロキシの拡張** | 存在。ArgoCD のためのパスベースのルーティングと watch ストリームの信頼性が必要。 | 一時停止（Advanced CD） |
+| **CD Functions** | 新規。`cd/reconcile`、`cd/metrics-query`、`cd/rollback`、`cd/compliance` など。Component Catalog で公開。 | 一時停止（Advanced CD） |
+| **Rails 内の CD テーブル** | 新規。環境、ポリシー参照、デプロイメントターゲットのマッピング。 | 一時停止（Advanced CD） |
+| **Rails 内の CD UI** | 新規。組織レベルのダッシュボード、承認、コンプライアンス、信頼の可視化。 | 一時停止（Advanced CD） |
+| **カタログ内の信頼スコア** | 新規。Component Catalog と AI Catalog における Function/エージェントごと・スコープごとのスコア。 | 一時停止（Advanced CD） |
+| **Runner** | 存在。変更なし。新しいジョブソースは透過的。 | 変更なし |
+| **ArgoCD** | 外部、変更なし。K8s プロキシと CloudEvents 経由で接続。 | 変更なし |
+| **PostgreSQL** | 存在。Auto Flow 状態と CD 設定のための新しいテーブル。 | Auto Flow の状態テーブルは継続、CD 設定テーブルは一時停止 |
 
 ## シーケンス
 

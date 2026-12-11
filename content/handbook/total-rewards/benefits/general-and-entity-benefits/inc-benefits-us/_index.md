@@ -2,11 +2,11 @@
 title: "GitLab Inc (US) の福利厚生"
 description: "米国を拠点とするチームメンバー向けの GitLab Inc (US) の福利厚生です。"
 upstream_path: /handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/
-upstream_sha: "e645aac6dc6fbb0b759b92ed32f016aaed5ef4b8"
-translated_at: "2026-11-20T21:30:53Z"
+upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
+translated_at: "2026-12-12T07:53:35+09:00"
 translator: claude
 stale: false
-lastmod: "2026-11-20T14:31:04-06:00"
+lastmod: "2026-12-10T12:55:05-08:00"
 ---
 
 ## 私たちがあなたをサポートします {#weve-got-you-covered}
@@ -698,6 +698,7 @@ MetLife Pet Insurance、柔軟なプラン:
 - [Summary of Material Modifications](https://drive.google.com/file/d/1_j61NVNqUQ0A4RBWM3ihooRuf094QdWr/view)
 - [Transparency in Coverage](https://www.cigna.com/legal/compliance/machine-readable-files)
 - [健康保険マーケットプレイスの保障選択肢に関する通知](https://drive.google.com/file/d/1Zo917jADi66YfzO_rXIm40NnewAymiac/view?usp=sharing)
+- [WEX カフェテリアプランに関する通知](https://drive.google.com/file/d/1skCTwZyMiSgXQek1wtq3qhtqO4RH_sBF/view?usp=drive_link)
 
 </details>
 

@@ -2,11 +2,11 @@
 title: "レート制限"
 description: "このページは GitLab のレート制限ドキュメントを単一の情報源に集約するために存在します。現在のレート制限の状態を反映することを意図しており、ターゲットオーディエンスはオペレーター（SRE およびサポートチームメンバー）です。"
 upstream_path: /handbook/engineering/infrastructure-platforms/rate-limiting/
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-translated_at: "2026-11-01T08:35:16+00:00"
+upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
+translated_at: "2026-12-12T08:04:49+09:00"
 translator: claude
 stale: false
-lastmod: "2026-10-26T15:35:25+05:30"
+lastmod: "2026-12-11T12:22:04+05:30"
 ---
 
 ## 概要 {#overview}
@@ -18,8 +18,9 @@ lastmod: "2026-10-26T15:35:25+05:30"
 ## プロセス {#processes}
 
 - レート制限の変更には[変更リクエスト](../change-management/#change-request-workflows)が必要です。
-- ユーザーのレート制限設定について[この Issue テンプレート](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?issuable_template=request-rate-limiting)を使用して支援を要請してください。
-- バイパスを求める内部チームは[レート制限バイパスポリシー](/handbook/engineering/infrastructure-platforms/rate-limiting/bypass-policy/)を参照してください。
+- ユーザーのアプリケーションレート制限設定について支援を求める場合は、[アプリケーションレート制限のリクエストテンプレート](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?issuable_template=request-application-rate-limiting)を使用してください。
+- ユーザーの Cloudflare または HAProxy のレート制限設定について支援を求める場合は、[レート制限のリクエストテンプレート](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?issuable_template=request-rate-limiting)を使用してください。
+- 適用除外を希望する社内チームは、[レート制限のバイパスポリシー](/handbook/engineering/infrastructure-platforms/rate-limiting/bypass-policy/)を参照してください。
 
 ## GitLab レート制限アーキテクチャ {#gitlab-rate-limit-architecture}
 
@@ -46,8 +47,8 @@ flowchart TD
         H[nginx]
         K[pages kubernetes limits]
         K-->M[pages application limits]
-        I[Rack::Attack]
-        J[Gitlab::ApplicationRateLimiter]
+        I["LabKit request rate limiter (Rack::Attack fallback)"]
+        J["Gitlab::ApplicationRateLimiter (LabKit)"]
     end
     G --> I
     G --> J
@@ -111,9 +112,10 @@ Cloudflare
 </th>
 <td>
 
-- [アプリケーション設定](https://gitlab.com/admin/application_settings/network)（管理者アクセスのみ）
-  - `User and IP Rate Limits` と `Protected Paths` を参照
-- [GitLab.com ドキュメント](https://docs.gitlab.com/user/gitlab_com/#rate-limits-on-gitlabcom)（手動で公開）
+- [アプリケーション設定](https://gitlab.com/admin/application_settings/network)（管理者のみアクセス可能）
+  - `User and IP Rate Limits` と `Protected Paths` を参照してください
+- [ランブック：管理者エリアのレート制限](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/rate-limiting/admin-area-limits.md)。各設定に対応するスロットル名と LabKit コホートを確認できます。
+- [GitLab.com ドキュメント](https://docs.gitlab.com/user/gitlab_com/rate_limits/)（手動で公開）。ティアに応じた[プラン別レート制限](https://docs.gitlab.com/user/gitlab_com/rate_limits/#rate-limits-by-plan)も扱います。
 
 </td>
 </tr>
@@ -205,17 +207,27 @@ GitLab のトラフィック管理レート制限の大部分は HAProxy から 
 
 ## アプリケーションレート制限 {#application-rate-limits}
 
-アプリケーションがユーザー情報へのアクセスを持つため、Cloudflare で実装されたものと比較してより情報に基づいたトラフィック管理を可能にする複数のアプリケーションレート制限メカニズムが実装されています:
+アプリケーションはリクエスト元（ユーザー、デプロイトークン、プロジェクト、プラン）を識別できるため、アプリケーションのレート制限では Cloudflare よりも詳しい情報に基づいてトラフィックを管理できます。
 
-- [Rack Attack](https://gitlab.com/gitlab-org/gitlab/blob/master/lib/gitlab/rack_attack.rb)
-- [Application Rate Limiter](https://gitlab.com/gitlab-org/gitlab/-/blob/master/lib/gitlab/application_rate_limiter.rb)
-- [Plan Limits](https://gitlab.com/gitlab-org/gitlab/-/blob/master/app/helpers/plan_limits_helper.rb)
+GitLab はアプリケーションのレート制限を Rack Attack から [LabKit レート制限 SDK](https://gitlab.com/gitlab-org/ruby/gems/labkit-ruby/-/blob/master/lib/labkit/rate_limit/README.md) に移行しました。
+LabKit によるリクエストレート制限は GitLab 19.3 以降[デフォルトで有効](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/250401)です。現在はどちらのアプリケーションレートリミッターも LabKit を使い、レート制限用の Redis インスタンスにカウンターを保存します。
 
-アプリケーション制限を GitLab に貢献するには[アプリケーション制限開発](https://docs.gitlab.com/ee/development/application_limits.html)を参照してください。
+| 仕組み | 制限対象 | 実行場所 | ログメッセージ |
+| --- | --- | --- | --- |
+| [LabKit リクエストレートリミッター](#labkit-request-rate-limiter) | ルート群へのリクエスト数。IP アドレスまたは認証済みのリクエスト元単位 | Rack ミドルウェア。リクエストがコントローラーや API エンドポイントに到達する前 | `Rate_Limit_Block` |
+| [Rack::Attack によるフォールバック](#rackattack-fallback) | LabKit のコホートフラグが一つでも無効な場合、LabKit が許可したリクエストに対してすべてのスロットルを評価 | LabKit ミドルウェアの直下にある Rack ミドルウェア | `Rack_Attack` |
+| [ApplicationRateLimiter](#applicationratelimiter) | Issue の作成やプロジェクトエクスポートのダウンロードなど、個々の操作 | コントローラー、API エンドポイント、サービス、ワーカーのコード | `Application_Rate_Limiter_Request` |
+| [プラン別の上限](https://gitlab.com/gitlab-org/gitlab/-/blob/master/app/helpers/plan_limits_helper.rb) | プロジェクトの Webhook 数など、リソースの個数 | モデルのバリデーション | なし |
+
+三つのレートリミッターは `auth_json.log` に書き込みます。このログは Kibana の Rails ログに転送されます。検索方法は[レート制限のトラブルシューティング](/handbook/engineering/infrastructure-platforms/rate-limiting/troubleshooting/#application)を参照してください。
+
+GitLab にアプリケーションの制限を追加する方法は、[アプリケーション制限の開発](https://docs.gitlab.com/development/application_limits/)を参照してください。
 
 ### 概要 {#overview-1}
 
-レート制限期間は 1 分（60 秒）です。
+GitLab.com のリクエストレート制限の多くは 60 秒単位でリクエスト数を集計しますが、例外もあります。
+たとえば、仮想レジストリの制限は 15 秒、プロジェクト一覧と `/api/v4/users/:id` の制限は 10 分、ティア別の継続レート制限は 1 時間単位です。
+各制限の集計期間は [GitLab.com のレート制限](https://docs.gitlab.com/user/gitlab_com/rate_limits/)を確認してください。
 
 <table>
 <tr>
@@ -252,7 +264,7 @@ IP アドレス
 </th>
 <td>
 
-ユーザー情報（ユーザー、プロジェクトなど）
+リクエストレート制限ではユーザーまたはデプロイトークン。ApplicationRateLimiter の制限ではユーザー、プロジェクト、グループ、パスなどの任意の組み合わせ。
 
 </td>
 </tr>
@@ -265,28 +277,71 @@ IP アドレス
 </th>
 <td>
 
-例: `/user/sign_in` などの設定可能なパスのリスト
+設定可能なパスの一覧（例：`/users/sign_in`）
 
 </td>
 </tr>
 
 </table>
 
-### RackAttack {#rackattack}
+### LabKit リクエストレートリミッター {#labkit-request-rate-limiter}
 
-GitLab は Rack リクエストをスロットリングするミドルウェアとして [RackAttack](https://docs.gitlab.com/ee/development/application_limits.html#implement-request-rate-limits-with-labkit)を利用しています。これらは `Gitlab::RackAttack` と `Gitlab::RackAttack::Request` を拡張することで設定できます。
+`Gitlab::Middleware::LabkitRackRateLimit` ミドルウェアは、**Admin** > **Settings** > **Network** で設定したリクエストレート制限を適用します。`throttle_authenticated_api`、`throttle_unauthenticated_web`、Git HTTP と Git LFS の制限、保護対象パスなどが該当します。
+Warden がリクエストを認証した後、リクエストがコントローラーまたは Grape エンドポイントに届く前に実行されます。
 
-GitLab インスタンスのレート制限設定の詳細については、[ユーザーおよび IP レート制限](https://docs.gitlab.com/ee/administration/settings/user_and_ip_rate_limits.html)のドキュメントを参照してください。
+- 各スロットルは LabKit のルールです。上限と集計期間は引き続きアプリケーション設定と `Gitlab::RackAttack` のスロットル定義から取得するため、スロットル名（`throttle_*`）は変わりません。
+- 汎用リミッターでは決まった順序でルールを確認し、最初に一致した有効なルールがリクエストを集計します。保護対象パス、プロジェクト単位の Git、MCP サーバー、インシデント管理の制限は、それぞれ別に集計します。適用順序と除外対象は[リクエストレート制限の優先順位](https://docs.gitlab.com/rate_limits/precedence/)を参照してください。
+- ブロックされたリクエストへの応答は `429` で、本文（`Retry later`）と `RateLimit-*` ヘッダーは Rack::Attack のものと同じです。クライアントからは二つのリミッターを区別できません。
+- ブロックされたリクエストはアプリケーションに届かないため、`production_json.log` や `api_json.log` に記録されません。GitLab はその一部を `Rate_Limit_Block` メッセージとして記録します。[トラブルシューティング](/handbook/engineering/infrastructure-platforms/rate-limiting/troubleshooting/#labkit-rate-limiter)を参照してください。
 
-[GitLab.com 固有のレート制限](https://docs.gitlab.com/user/gitlab_com/#rate-limits-on-gitlabcom)に関する詳細情報と、[ランブック](https://gitlab.com/gitlab-com/runbooks/-/tree/master/docs/rate-limiting#application-rackattack)での RackAttack 設定ドキュメントを読むことができます。
+GitLab インスタンスでの設定方法は、[ユーザーと IP のレート制限](https://docs.gitlab.com/administration/settings/user_and_ip_rate_limits/)を参照してください。
+GitLab.com 上での運用方法は、[レート制限のランブック](https://gitlab.com/gitlab-com/runbooks/-/tree/master/docs/rate-limiting)を参照してください。
+
+#### ティア別のレート制限（GitLab.com のみ） {#tier-aware-rate-limits-gitlabcom-only}
+
+GitLab.com は、[プラン別のレート制限](https://docs.gitlab.com/user/gitlab_com/rate_limits/#rate-limits-by-plan)（Free、Premium、Ultimate）と、IP アドレスからの未認証トラフィックに対する 1 時間あたり 60 リクエストの上限も適用します。
+これらは LabKit のルールで、Rack::Attack に対応するルールはありません。
+いずれのルール名にも `_traffic_per_` が含まれます。たとえば `unauthenticated_traffic_per_ip` や `burst_traffic_per_user_free_plan` です。
+`expired_oauth_token_traffic_per_token` など、プラン別の制限以外にも、名前に `_traffic_per_` を含む GitLab.com 固有の LabKit ルールがあります。
+各プランの制限、プランごとの MCP の継続レート制限、未認証の制限、未認証の GraphQL の制限には、それぞれ `_info` と `_enforce` の一対のフィーチャーフラグがあります。そのため、観測モードと適用モードの切り替えにデプロイは不要です。MCP のバースト制限にはフラグがありません。
+`_enforce` フラグは、対応する `_info` フラグも有効な場合にのみ機能します。
+
+匿名の GraphQL リクエストには専用の上限 `unauthenticated_graphql_traffic_per_ip`（IP アドレスごとに 1 時間あたり 240 リクエスト）があります。
+この上限が適用されると、匿名の GraphQL リクエストは 1 時間あたり 60 リクエストという共通の上限ではなく、専用の上限に算入されます。この適用には未認証の制限も有効である必要があります。
+それまでは共通の上限に算入されます。
+`unauthenticated_traffic_per_ip` の場合と異なり、この制限による `429` には `RateLimit-Limit`、`RateLimit-Observed`、`RateLimit-Remaining` の各ヘッダーが含まれます。
+
+現在適用されているプラン別の制限は、[GitLab.com ドキュメント](https://docs.gitlab.com/user/gitlab_com/rate_limits/#rate-limits-by-plan)を確認してください。
+設計については、[ティア別スロットル](https://internal.gitlab.com/handbook/engineering/architecture/design-documents/rate-limiting/tier-aware-throttles/)（社内限定）を参照してください。
+
+<a id="rackattack"></a>
+
+### Rack::Attack によるフォールバック {#rackattack-fallback}
+
+LabKit への移行が完了するまで、Rack::Attack もインストールされています。
+六つのフィーチャーフラグ `rate_limiter_use_labkit_rack_cohort_<1|2|3>` と `rate_limiter_use_labkit_rack_cohort_<1|2|3>_enforce` によって、スロットルのグループ（コホート）ごとに LabKit が制限を適用するかどうかを制御します。六つともデフォルトで有効です。
+
+- 六つのフラグがすべて有効な場合は、LabKit がすべての制限を適用し、Rack::Attack はすべてのリクエストを許可します。そのため Rack::Attack はスロットリングを行わず、`Rack_Attack` のスロットリングのログ行も `gitlab_rack_attack_*` メトリクスも出力しません。これが想定される状態です。
+- フラグが一つでも無効な場合、LabKit が許可したリクエストに対して、Rack::Attack がすべてのスロットルを改めて評価します。Rack::Attack はルールの順序を使わないため、一つのリクエストが複数のスロットルで集計されることがあります。
+
+コホートフラグは GitLab 19.7 で削除する予定です（[production-engineering#29663](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/work_items/29663)）。
+インシデント時にどのフラグを変更するかは、[LabKit コホートフラグ：症状別の対応](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/rate-limiting/labkit-cohort-flags.md)を参照してください。
+
+Git およびコンテナレジストリの[認証失敗によるブロック](https://docs.gitlab.com/user/gitlab_com/rate_limits/#git-and-container-registry-failed-authentication-ban)は、リクエストのスロットリングとは別の仕組みです。
+設定には `rack_attack.git_basic_auth` を使用します。`use_labkit_git_basic_auth_ban` フィーチャーフラグによって Rack::Attack と LabKit のどちらで実行するかが決まります。GitLab.com のブロックには LabKit を使います。
+どちらも `env: blocklist` の `Rack_Attack` メッセージを記録します。[認証失敗によるブロック](/handbook/engineering/infrastructure-platforms/rate-limiting/troubleshooting/#failed-authentication-ban)を参照してください。
 
 ### ApplicationRateLimiter {#applicationratelimiter}
 
-GitLab アプリケーションは、Rack Attack が提供できる以上の柔軟性が必要な場合に使用される、特定のアクションをスロットリングできるシンプルなレート制限ロジックを持っており、コントローラーまたは API レベルでスロットリングできます。これらのレート制限は [application_rate_limiter.rb](https://gitlab.com/gitlab-org/gitlab/-/blob/master/lib/gitlab/application_rate_limiter.rb)で設定されています。スコープは個々の制限実装次第で、任意の ActiveRecord オブジェクトまたは複数の組み合わせにできます。一般的にはユーザーごとまたはプロジェクトごと（または両方）ですが、例えば RawController のようにプロジェクトとパスでも制限できます。
+`Gitlab::ApplicationRateLimiter` は一つの操作を制限します。コントローラー、API、サービス、ワーカーのレベルでスロットリングできるため、リクエストレート制限より柔軟な制御が必要な場合に使います。
+各レート制限キーは LabKit ルールであり、[`supported_rate_limits.rb`](https://gitlab.com/gitlab-org/gitlab/-/blob/master/lib/gitlab/application_rate_limiter/labkit_adapter/supported_rate_limits.rb)（および対応する EE 側のファイル）に登録します。
+集計単位は各制限が定め、任意の値を組み合わせられます。ユーザー単位やプロジェクト単位（または両方）が一般的ですが、ほかの値でも構いません。たとえば `raw_blob` はプロジェクトとパスの組み合わせで集計します。
 
-これらのレート制限をバイパスする方法はありません（特定のユーザー/グループ/プロジェクトに対しても）。レート制限に達すると、レート制限ヘッダーなしに 429 ステータスコードのプレーンレスポンスが発行されます。
+- `check_rate_limit!` で検査するリクエストは、レート制限の適用除外を示すヘッダーに従います。ユーザーの許可リストに対応する制限もあります。グループ単位またはプロジェクト単位の適用除外はありません。
+- 上限に達すると GitLab は `429` レスポンスを返し、`Application_Rate_Limiter_Request` メッセージを記録します。`env` フィールドにはレート制限キーの末尾に `_request_limit` を付けた値が入ります（例：`project_download_export_request_limit`）。
+- これらの制限は `RateLimit-*` のクォータヘッダーには反映されません。[ヘッダー](#headers)を参照してください。
 
-これらのレート制限の設定方法については [GitLab ドキュメント](https://docs.gitlab.com/ee/development/application_limits.html#implement-rate-limits-using-gitlabapplicationratelimiter)を参照してください。
+これらのレート制限を追加する手順は [GitLab ドキュメント](https://docs.gitlab.com/development/application_limits/#implement-rate-limits-using-gitlabapplicationratelimiter)を参照してください。
 
 GitLab に新しいレート制限を導入する詳細については、[製品プロセスハンドブック](/handbook/product/product-processes/#introducing-application-limits)ページを参照してください。
 
@@ -309,12 +364,14 @@ GitLab Pages は CloudFlare の背後になく CDN サポートもないため�
 
 ## ヘッダー {#headers}
 
-半標準のレート制限応答ヘッダーのリストは[ここ](https://docs.gitlab.com/ee/administration/settings/user_and_ip_rate_limits.html#response-headers)にあります。
+レート制限に関する事実上の標準として使われるレスポンスヘッダーの一覧は、[レスポンスヘッダー](https://docs.gitlab.com/administration/settings/user_and_ip_rate_limits/#response-headers)のドキュメントを参照してください。
 
-- `Cloudflare` はどのリクエストにもレート制限応答ヘッダーを返しません。
-- `RackAttack` はスロットリングされたリクエストにのみレート制限応答ヘッダーを返します。
-- `ApplicationRateLimiter` はレート制限応答ヘッダーを返しません。
-- `GraphQL` エンドポイントは現在レート制限応答ヘッダーを返しません。
+- `Cloudflare` は、どのリクエストにもレート制限のレスポンスヘッダーを返しません。
+- リクエストレートリミッター（LabKit、およびフォールバック時の Rack::Attack）は、共有キャッシュに保存できないレスポンスに対して、適用される最も厳しい制限の `RateLimit-Limit`、`RateLimit-Name`、`RateLimit-Observed`、`RateLimit-Remaining`、`RateLimit-Reset` を返します。スロットリングした場合のレスポンス（`429`）には `Retry-After` と `RateLimit-ResetTime` も含まれます。
+- `429` レスポンスの `RateLimit-Name` は、リクエストをブロックしたスロットルまたはティア別ルールの名前です（例：`throttle_authenticated_api`、`unauthenticated_traffic_per_ip`）。LabKit と Rack::Attack は同じヘッダーを送るため、このヘッダーではどちらが `429` を返したのかは分かりません。
+- `unauthenticated_traffic_per_ip` からの `429` は `RateLimit-Limit`、`RateLimit-Observed`、`RateLimit-Remaining` を省略し、名前とリセットのヘッダーだけを含みます。
+- `ApplicationRateLimiter` の制限はクォータヘッダーには反映されません。Grape API エンドポイントからの `429` には、レート制限キーを値とする `RateLimit-Name` と `Retry-After` が含まれます。それ以外の `ApplicationRateLimiter` のレスポンスにはレート制限ヘッダーはありません。
+- Projects、Groups、Users API の制限による `429` レスポンスには、クォータヘッダーは含まれません。
 
 レート制限応答ヘッダーの返却改善については[この Issue](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/25372)を参照してください。
 
@@ -344,7 +401,11 @@ GitLab Pages は CloudFlare の背後になく CDN サポートもないため�
 
 ## 重要なリンク {#important-links}
 
-- [ドキュメント: GitLab.com](https://docs.gitlab.com/user/gitlab_com/#rate-limits-on-gitlabcom)
-- [ドキュメント: Self-Managed（および Dedicated）](https://docs.gitlab.com/ee/security/rate_limits.html)
-- [ランブック: GitLab.com レート制限](https://gitlab.com/gitlab-com/runbooks/-/tree/master/docs/rate-limiting)
-- [ハンドブック: GitLab.com での IP ブロックの原因を特定する](/handbook/support/workflows/ip-blocks/)
+- [ドキュメント：GitLab.com](https://docs.gitlab.com/user/gitlab_com/rate_limits/)
+- [ドキュメント：Self-Managed（および Dedicated）](https://docs.gitlab.com/rate_limits/)
+- [ドキュメント：リクエストレート制限の優先順位](https://docs.gitlab.com/rate_limits/precedence/)
+- [ドキュメント：アプリケーション制限の開発](https://docs.gitlab.com/development/application_limits/)
+- [ランブック：GitLab.com のレート制限](https://gitlab.com/gitlab-com/runbooks/-/tree/master/docs/rate-limiting)
+- [ランブック：LabKit コホートフラグの症状別の対応](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/rate-limiting/labkit-cohort-flags.md)
+- [ハンドブック：統合レート制限のアーキテクチャ](/handbook/engineering/architecture/design-documents/unified_rate_limiting/)
+- [ハンドブック：GitLab.com の IP ブロックの原因の特定](/handbook/support/workflows/ip-blocks/)

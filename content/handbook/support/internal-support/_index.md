@@ -2,11 +2,11 @@
 title: GitLab サポートとの連携
 description: GitLab チームメンバーが GitLab サポートと連携する方法とサポートに連絡する最善の方法。
 upstream_path: /handbook/support/internal-support/
-upstream_sha: "60c7f7007a58d8b0eb5fd007c3d067ff879f02f8"
-translated_at: "2026-12-04T22:04:49+09:00"
+upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
+translated_at: "2026-12-12T07:53:35+09:00"
 translator: claude
 stale: false
-lastmod: "2026-12-03T12:57:44-08:00"
+lastmod: "2026-12-11T14:01:52-08:00"
 ---
 
 ## 概要 {#overview}
@@ -175,6 +175,17 @@ L&R 社内リクエストを開く前に、次の点を確認してください�
 
 1. 更新商談から [SFDC のライセンス一時延長ツール](/handbook/product/groups/fulfillment/#creating-an-extension-from-sfdc)を利用してください。アクセス期間をサブスクリプション終了日の 21 日後まで延長できます。利用は更新期間ごとに 1 回限りで、終了日の 15 日前から 13 日後まで利用できます。
 1. L&R 社内リクエストを開くのは、すでに 21 日間の延長を利用した、利用期間外である、ツールがエラーを返すなど、ツールで対応できない場合**のみ**です。Deal Desk のケースへのリンクを添え、SFDC のツールを使用できなかった理由を記載してください。
+
+**更新手続き中に顧客が利用できる内容**
+
+*以下のどの延長にも GitLab Duo Agent Platform は含まれません。*
+
+- **SFDC の一時延長（Self-Managed）**：基本プラン（Premium または Ultimate）のみを対象とする 21 日間のトライアルライセンスです。更新後、顧客は新しいアクティベーションコードまたはライセンスを手動で適用する必要があります。
+- **SFDC の一時延長（GitLab.com）**：シート数を維持したまま、サブスクリプションが終了日から通算 35 日間延長されます。新しい終了日はグループに自動同期され、カスタマーポータルのアカウントで確認できます。これはトライアルプランではなく、GitLab Duo Agent Platform を除き、有料プランと同じように機能します。
+- **社内リクエストによる L&R の延長（Self-Managed）**：申請したプランとユーザー数に対応するトライアルライセンスです。更新後、顧客は新しいアクティベーションコードまたはライセンスを手動で適用する必要があります。
+- **社内リクエストによる L&R の延長（GitLab.com）**：ネームスペースにトライアルが適用されます。[トライアルの対象外項目](https://about.gitlab.com/free-trial/#what-is-included-in-my-free-trial-what-is-excluded)については、適用前に L&R が顧客の同意を求めます。L&R が延長できるのは、そのネームスペースで利用中または期限切れのトライアルのみです。グループでトライアルを利用したことがない場合は、リクエストを送る前に、グループの **Billing** ページからトライアルを開始するよう顧客に依頼してください。開始できない場合は、その旨をリクエストに記載してください。
+
+SFDC ツールの制限やエラーについては、[更新時の一時延長](/handbook/product/groups/fulfillment/#temporary-renewal-extensions)を参照してください。
 
 ### 社内リクエスト {#internal-requests}
 

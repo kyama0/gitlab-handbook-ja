@@ -1,9 +1,9 @@
 ---
 title: AI Engineering
 upstream_path: "/handbook/engineering/ai/"
-upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
-lastmod: "2026-12-04T18:49:25+01:00"
-translated_at: "2026-12-11T12:59:58+00:00"
+upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
+lastmod: "2026-12-11T07:25:05-06:00"
+translated_at: "2026-12-12T07:58:30+09:00"
 translator: codex
 stale: false
 ---
@@ -55,7 +55,7 @@ GitLab 独自の非同期な働き方、ハンドブックファーストの手�
 ** Matt Nohr - Events, Code Review & Flows
 *** DAP Events
 *** DAP Code Review
-*** DAP Repository Flows
+*** DAP Adoption
 *** François Rosé
 **** Code Review
 ** Direct ICs
