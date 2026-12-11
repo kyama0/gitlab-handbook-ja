@@ -1,7 +1,7 @@
 ---
 title: Kubernetes 上の HAProxy
 description: GitLab.com の HAProxy 群を Chef 管理の VM から HPA を備えた GKE Deployment に移行し、プロキシを変更せずにトラフィックを移す方法。
-status: ongoing
+status: implemented
 creation-date: "2026-09-11"
 authors: [ "@igorwwwwwwwwwwwwwwwwwwww" ]
 coaches: []
@@ -10,9 +10,9 @@ owning-stage: "~group::Networking & Incident Management"
 participating-stages: []
 toc_hide: true
 upstream_path: "/handbook/engineering/architecture/design-documents/haproxy_kubernetes/"
-upstream_sha: 3640c397d2bcb6ef7ae2c76b0a6996a33b51592e
-lastmod: "2026-11-03T10:16:53Z"
-translated_at: "2026-11-03T21:15:03.410688+00:00"
+upstream_sha: "c5e5dbe7c3202ba17deed4eaa1f9b5922e8a2240"
+lastmod: "2026-12-10T14:36:00Z"
+translated_at: "2026-12-11T11:35:28+00:00"
 translator: codex
 stale: false
 ---
@@ -23,11 +23,11 @@ stale: false
 
 ## ステータス {#status}
 
-進行中です。`gstg` は Pod 上で稼働しており、`gprd` は構築中です。追跡用の Issue は [production-engineering#29644](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/work_items/29644)です。この設計が依存するコントロールプレーンは完成しており、[HAProxy のコントロールプレーン](/handbook/engineering/architecture/design-documents/haproxy_control_plane/)に記載されています。
+実装済みです。追跡用の Issue は [production-engineering#29644](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/work_items/29644)です。この設計が依存するコントロールプレーンは完成しており、[HAProxy のコントロールプレーン](/handbook/engineering/architecture/design-documents/haproxy_control_plane/)に記載されています。
 
 ## 概要 {#summary}
 
-GitLab.com の Cloudflare の背後にあるイングレスは、`gprd` 上の HAProxy VM 80 台で構成され、Chef で管理されています。ピーク時のトラフィックに予備の 1 ゾーン分を加えた容量で、終日稼働しています。このドキュメントは、プロキシ技術を変更せず、同じ HAProxy 設定を HPA を備えた GKE Deployment に移行することを提案します。ゾーンごとに 1 つの Deployment を配置し、argocd/apps を通じてデプロイします。ランタイム状態はすでに Consul KV 内の宣言された状態であり、`gitlab-haproxy-agent` が適用しています。Pod でも同じエージェントをサイドカーとして実行するため、制御の仕組みは変わりません。
+以前は、Cloudflare の背後で GitLab.com のイングレスを担っていたのは、Chef で管理する `gprd` の HAProxy VM 80 台でした。ピーク時のトラフィックに予備の 1 ゾーン分を加えた容量を終日確保していました。このドキュメントでは、プロキシ技術を変更せず、同じ HAProxy 設定を HPA を備えた GKE Deployment に移行した方法を説明します。ゾーンごとに 1 つの Deployment を配置し、argocd/apps を通じてデプロイします。ランタイム状態はすでに Consul KV 内の宣言された状態であり、`gitlab-haproxy-agent` が適用しています。Pod でも同じエージェントをサイドカーとして実行するため、制御の仕組みは変わりません。
 
 主な課題は、3 種類の異なるエントリーポイントをまたいで、中断なく、すぐに元に戻せる状態で、トラフィックを VM から Pod に移すことです。`gitlab.com` の HTTP には、すでに私たちの前段に cells の http-router があり、リクエスト単位でトラフィックを分割できます。ssh と kas の生の TCP では、GCP アドレスの前段にプログラムで制御できるものがないため、ポート単位で切り替えます。お客様は DNS の参照先を pages のアドレスにしているため、そのアドレスをそのまま移す必要があります。それぞれに固有の仕組みが必要であり、[ADR 001](decisions/001_traffic_cutover.md)に記載しています。
 
@@ -59,8 +59,8 @@ GitLab.com から HAProxy を取り除く計画は何年も前から存在して
 
 - すべての HAProxy の種類を HPA 付きの GKE 上の Pod として実行し、現在のロール JSON に対応する Helm の値から設定をレンダリングします。シークレットとリストは External Secrets を通じて Vault から取得します。
 - サービス単位、ポート単位でトラフィックを VM から Pod に移し、各段階でテスト済みの単一コマンドによるロールバックを用意します。VM を廃止するまでは、どの切り替えも元に戻せるようにします。
-- Pod は VM と同じメトリクスを、同じ `backend` ラベルと `frontend` ラベルで出力し、リリースごとに 1 つのシャードを持つ独自の `haproxy` サービスとして扱います。release-tools の昇格チェックと HAProxy の背後にあるサービスの SLI は、両方のサーバー群を集計対象にします。
-- HAProxy のリクエストログが、現在の `haproxy_logs` テーブルと同じフィールドで Cloud Logging と BigQuery に引き続き書き込まれるようにします。
+- Pod は VM と同じメトリクスを、同じ `backend` ラベルと `frontend` ラベルで出力し、リリースごとに 1 つのシャードを持つ独自の `haproxy` サービスとして扱います。release-tools の昇格チェックと HAProxy の背後にあるサービスの SLI は、Pod のメトリクスを参照します。
+- HAProxy のリクエストログが、現在の `haproxy_logs` テーブルと同じフィールドで BigQuery に引き続き書き込まれるようにします。
 - 種類ごとに、Pod が本番トラフィックを十分な期間処理し、チームが VM に戻したいと思わなくなった時点で、VM 群、その Chef ロール、Terraform モジュール、chef-repo のヘルパースクリプトを削除します。
 
 ### 対象外 {#non-goals}
@@ -73,16 +73,16 @@ GitLab.com から HAProxy を取り除く計画は何年も前から存在して
 
 ## 提案 {#proposal}
 
-HAProxy の設定をそのまま GKE に移行します。以下は現時点での考えです。それぞれ確定した時点で、検討した代替案とともに[決定ログ](#decision-log)へ記録します。
+HAProxy の設定をそのまま GKE に移行します。以下の決定はそれぞれ、検討した代替案とともに[決定ログ](#decision-log)に記録しています。
 
 - [gl-infra/charts](https://gitlab.com/gitlab-com/gl-infra/charts)に独自の Helm チャートを用意し、argocd/apps を通じてデプロイします。現在のロール JSON に対応する値から `haproxy.cfg` をレンダリングします。ci-images に軽量なイメージを用意し、Artifact Registry から取得します。（[ADR 002](decisions/002_chart_and_images.md)）
 - プロトコルグループとアドレスごとに 1 リリース、環境ごとに `main-http`、`main-ssh`、`main-kas`、`main-internal-http`、`main-internal-kas`、`registry`、`pages`、`ci` の 8 リリースとします。各リリースは固有のアドレスと Service を持ち、クラスター統合によって各環境に作成されたリージョンの Dataplane V2 クラスター内の専用ノードプールで稼働します。（[ADR 003](decisions/003_release_topology.md)）
 - リリースの各ゾーンに 1 つの Deployment を配置し、現在の VM と同様、自ゾーンのバックエンドをプライマリ、他の 2 ゾーンを `backup` としてレンダリングします。（[ADR 004](decisions/004_zone_locality.md)）
 - 証明書、認証情報、拒否リストは、External Secrets を通じて Vault から取得します。Cloudflare の IP 範囲はチャートの値として設定し、設定ファイルと各 Service の許可された送信元範囲にレンダリングします。（[ADR 005](decisions/005_configuration_inputs.md)）
-- Pod はリリースごとに 1 つのシャードを持つ `haproxy` サービスとし、VM の `frontend` と並べて扱います。ログは JSON として stdout に出力し、Cloud Logging シンクを通じて BigQuery に送ります。（[ADR 006](decisions/006_observability.md)）
-- 起動プローブを自動停止の仕組みとするローリングアップデートを行い、必要に応じて Argo Rollouts で安定性を確認する待機時間とメトリクスのチェックを追加します。
-- Terraform で予約したアドレス上の GKE `LoadBalancer` Service を通じてイングレスを提供し、現在と同様に前段へ Cloudflare Spectrum を置きます。トラフィックはエントリーポイントごとに移行します。http-router はリクエスト単位で HTTP を分割し、各 Spectrum アプリのオリジンはポート単位で移行し、内部クライアントは DNS と設定によって移行します。pages と registry は公開済みのアドレスを変更できないため、ポートごとにアドレスを引き渡し、それぞれ約 30 秒の中断が発生します。その転送ルールだけが、VM と Pod が共有する GCP オブジェクトです。（[ADR 001](decisions/001_traffic_cutover.md)）
-- `ci` は Dataplane V2 クラスターで稼働し、その HAProxy ノードプールは `ci-gateway` VPC 内に 2 つ目のインターフェースを持ち、GKE がそこに内部ロードバランサーを作成します。Runner の送信ファイアウォールでは新しいサブネットを許可し、Runner 側のそれ以外の部分は変更しません（[ADR 007](decisions/007_ci_network_placement.md)）。
+- Pod はリリースごとに 1 つのシャードを持つ `haproxy` サービスとして扱います。ログは JSON として stdout に出力し、Cloud Logging シンクを通じて BigQuery に送ります。（[ADR 006](decisions/006_observability.md)）
+- ローリングアップデートを行い、起動プローブが失敗すると更新を自動で停止します。（[ADR 008](decisions/008_rollouts.md)）
+- Terraform で予約したアドレス上の GKE `LoadBalancer` Service を通じてイングレスを提供し、現在と同様に前段へ Cloudflare Spectrum を置きます。トラフィックはエントリーポイントごとに移行します。http-router はリクエスト単位で HTTP を分割し、各 Spectrum アプリのオリジンはポート単位で移行し、内部クライアントは DNS と設定によって移行します。pages と registry は公開済みのアドレスを変更できないため、ポートごとにアドレスを引き渡し、各ステップで 20 〜 90 秒の中断が発生します。その転送ルールだけが、VM と Pod が共有する GCP オブジェクトです。（[ADR 001](decisions/001_traffic_cutover.md)）
+- `ci` は Dataplane V2 クラスターで稼働し、その HAProxy ノードプールは `ci-gateway` VPC 内に 2 つ目のインターフェースを持ち、GKE がそこに内部ロードバランサーを作成します。Runner の送信ファイアウォールでは新しいサブネットを許可し、各 Runner シャードのゲートウェイ URL には新しいロードバランサーの名前を指定します（[ADR 007](decisions/007_ci_network_placement.md)）。
 
 ### 継続して動作する必要があるもの {#what-must-keep-working}
 
@@ -90,7 +90,7 @@ HAProxy の設定をそのまま GKE に移行します。以下は現時点で�
 - release-tools の `canary up` 昇格チェック。古い `haproxy_exporter` のメトリクスをクエリしており、結果が空でも合格していました。<https://gitlab.com/gitlab-org/release-tools/-/merge_requests/5448> で、インスタンス全体でバックエンドごとに平均した `haproxy_backend_status` に移行します。`type` ではなく `backend` で選択し、Pod も同じ系列を出力します。
 - ゾーンの局所性。各 VM は自ゾーンのバックエンドにルーティングし、他の 2 ゾーンへフォールバックします。これにより大半のトラフィックを 1 つのゾーン内に保ち、ゾーンドレインをそのゾーンのロードバランサーのドレインにします。各ゾーンに 1 つの Deployment を置き、自ゾーンのサーバーをプライマリ、他の 2 ゾーンを `backup` としてレンダリングすることで、この両方を維持します（[ADR 004](decisions/004_zone_locality.md)）。
 - クライアント IP の処理。22 と kas 8150 での Spectrum からの proxy-protocol v2、80 と 443 での `CF-Connecting-IP`、Cloudflare のみを許可する送信元 ACL、443 での origin-pull クライアント証明書の検証です。
-- プロセス単位のレート制限。HAProxy には、registry の送信元 IP ごとの制限（10 秒あたり 4000 リクエスト）と ssh の `rate-limit sessions 110` の 2 つが残っています。実効的な制限値はその値にインスタンス数を掛けたもので、インスタンス数は現在は固定ですが HPA の下では変動します。registry と ssh のリリースを構築する前に、それぞれまだ必要かどうかを見直します。必要であれば、リリースの最小レプリカ数からプロセス単位の値を導出します。
+- プロセス単位のレート制限。HAProxy には、registry の送信元 IP ごとの制限（10 秒あたり 4000 リクエスト）と ssh の `rate-limit sessions 110` の 2 つが残っていました。実効的な制限値は設定値にインスタンス数を掛けた値です。インスタンス数は VM では固定でしたが、HPA の下では変動します。Pod では ssh の制限を撤廃し、registry の制限は維持しています（[ADR 002](decisions/002_chart_and_images.md)）。
 - pages と registry のアドレス。お客様はカスタムドメインの DNS を pages のアドレスに向けており、registry のアドレスは許可リスト用に GitLab.com の設定ドキュメントで公開されています。両方とも Pod 層へ移行し、どちらのアドレスも変更しません。それ以外に外部から見えるアドレスはありません。Spectrum のポートには Cloudflare のアドレスが表示され、内部ゲートウェイと ci-gateway のクライアントはホスト名を使用します。
 - ci-gateway。ジョブ VM は、`ci-gateway` VPC への VPC ピアリングを通じて `*.ci-gateway.int.gprd.gitlab.net` 経由でリポジトリを取得し、アーティファクトをアップロードします。フロントエンドでは送信元の範囲を許可リストに登録しています。VM の代替は、送信元アドレスを保持したまま、そのピアリング経由で到達できる必要があります。
 
@@ -101,7 +101,7 @@ HAProxy の設定をそのまま GKE に移行します。以下は現時点で�
 - VM ごとに 1 プロセスですべてのフロントエンドを処理する構成から、プロトコルグループとアドレスごとに 1 リリース、環境ごとに 8 リリースへ変わります。内部ゲートウェイのクライアントには専用の Pod を用意します。
 - 固定規模のサーバー群から、ゾーンとリリースごとの HPA へ変わります。ゾーンを失った場合は再構築ではなく、他の 2 ゾーンでスケールアップします。
 - 変更は、ロール JSON の編集と converge ではなく、レンダリング済みの差分を持つ MR とローリングデプロイになり、revert でロールバックします。バージョン更新は、手動ドレインではなく Renovate の MR になります。
-- 拒否リストと recaptcha リストを所有するリポジトリのパイプラインが、それらを Vault に発行し、External Secrets が Pod 内にマウントします。各ノードでの Git クローンを置き換えます。
+- 拒否リストと CAPTCHA リストを所有するリポジトリのパイプラインが、それらを Vault に発行し、External Secrets が Pod 内にマウントします。各ノードでの Git クローンを置き換えます。
 - 各 Service の許可された送信元範囲を通じて、Cloudflare のアドレス範囲だけが 22 と 8150 に接続できます。VM のファイアウォールでは、これらのポートを開放しており、443 だけが接続元をチェックします。
 - HAProxy バイナリは、Ubuntu Pro 上の PPA ビルドではなく、Artifact Registry から取得する公式の 3.0 LTS ビルドになり、VM で稼働しているものと同じバージョンです。
 - HAProxy はリクエストごとに 1 つの JSON オブジェクトを stdout に書き込み、専用の Cloud Logging シンクが新しい BigQuery テーブルにエクスポートします。VM は fluentd が解析する位置ベースの形式で書き込みます。
@@ -109,9 +109,9 @@ HAProxy の設定をそのまま GKE に移行します。以下は現時点で�
 ### リスク {#risks}
 
 - **クラスターへの循環依存。** 統合によって canary と kas が同じクラスターに移ると、Pod は自分が動作するクラスターの ILB にルーティングするため、クラスター全体のインシデントではイングレスも停止します。Pod は taint を設定した専用ノードプールで稼働するため、ノードの障害、ノードプールのアップグレード、他のワークロードのリソース使用の影響は受けません。残るのはコントロールプレーンとクラスターのネットワークです。これは受け入れます。専用の LB クラスターを設けても、そのインシデントではどのみち canary と kas が停止するため、イングレスを保護できるのはゾーンクラスターのバックエンドに対してだけです。また、統合の方向性に反して、運用するクラスターがもう 1 つ増えることになります。（[ADR 003](decisions/003_release_topology.md)）
-- **HPA と長時間接続。** CPU は TLS 負荷を反映しますが、websocket、kas トンネル、ssh セッションはスケールイン時に解放されません。慎重なスケールダウン、リクエストに合わせた Pod ごとの `maxconn`、VM と同じ `hard-stop-after` による 30 分の打ち切りを使用します。`gstg` で、強制スケールインとデプロイの間 websocket、kas、ssh 接続を開いたままにして検証済みです。接続は 30 分の打ち切り時に終了し、それより前には終了しません。
+- **HPA と長時間接続。** CPU は TLS 負荷を反映しますが、websocket、kas トンネル、ssh セッションはスケールイン時に解放されません。慎重なスケールダウン、リクエストに合わせた Pod ごとの `maxconn`、VM と同じ `hard-stop-after` による 30 分の打ち切りを使用します。`gstg` で、強制スケールインとデプロイの間 websocket、kas、ssh 接続を開いたままにして検証済みです。接続は 30 分の打ち切り時に終了し、それより前には終了しません。新しい Pod が受け持つのは新規接続だけなので、リリースごとの負荷に応じて最小 Pod 数を設定します（[ADR 003](decisions/003_release_topology.md#scaling)）。
 - **起動時の期間。** 3.1 より前の HAProxy は、最初のヘルスチェックが完了するまで、すべてのバックエンドを UP と見なします。VM では起動時だけですが、HPA の下ではスケールアップとデプロイのたびに発生します。バックエンド ILB が停止している場合に最も重要になり、まさにそのとき HPA がスケーリングする可能性が高くなります。起動プローブの初期遅延をヘルスチェック 1 回分（`inter × fall` に `spread-checks` を加えたもの）とし、それまでは Pod がトラフィックを受けないようにします。`pre` で 1 つのバックエンドにアクセスできない状態にしてスケールアップし、新しい Pod の最初の接続が他のバックエンドに向かうことを検証済みです。
-- **オブザーバビリティにおけるインスタンス識別情報。** Pod 名は入れ替わり、インスタンス数は変動します。VM 名を指定するすべてのダッシュボード、アラート、ランブックの手順を更新する必要があります。Pod はメトリクスカタログの `haproxy` サービスとし、リリースごとに 1 つのシャードを設け、インスタンスラベルには `pod` を使用します。VM は廃止されるまで `frontend` のままです。HAProxy の背後にあるサービスの SLI は両方の種類を選択し、両方が稼働している間は、比較用ダッシュボードでバックエンドごとに両方のサーバー群を表示します（[ADR 006](decisions/006_observability.md)）。
+- **オブザーバビリティにおけるインスタンス識別情報。** Pod 名は入れ替わり、インスタンス数は変動します。VM 名を指定するすべてのダッシュボード、アラート、ランブックの手順を更新する必要があります。Pod はメトリクスカタログの `haproxy` サービスとし、リリースごとに 1 つのシャードを設け、インスタンスラベルには `pod` を使用します。HAProxy の背後にあるサービスの SLI は、`type="haproxy"` とシャードを指定してメトリクスを選択します（[ADR 006](decisions/006_observability.md)）。
 - **ロードバランサーから離脱するノード。** cordon された GKE ノードは、削除されるまでロードバランサーのバックエンドリストに残る場合があります。そこに送られた新しい接続は Pod を見つけられず、開いている接続はタイムアウトするまでハングします。これが [production-engineering#29764](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/work_items/29764)で kas の ILB において Runner Manager が 1 時間ハングした原因です。`externalTrafficPolicy: Local` では、最後の Pod が削除されると直ちにヘルスチェックがノードを除外するはずです。cordon されたノードでも同様になるかを `gstg` で確認し、GCP に問い合わせます。
 
 ## 設計と実装の詳細 {#design-and-implementation-details}
@@ -222,7 +222,7 @@ graph TB
 
 ### 運用 {#operations}
 
-- すべての変更で Pod を置き換え、実行中のプロセスをリロードすることはありません。設定変更とイメージ更新はローリングアップデートで行い、起動プローブが壊れた設定を最初の Pod で停止させます。`gprd` より先に `pre` と `gstg` に適用し、revert でロールバックします。リストの変更では、Reloader を通じてそれらをマウントする Pod を再起動します。それでは不十分な場合、Argo Rollouts が安定性を確認する待機時間とメトリクスのチェックを追加します。
+- すべての変更で Pod を置き換え、実行中のプロセスをリロードすることはありません。設定変更とイメージ更新はローリングアップデートで行い、起動プローブが壊れた設定を最初の Pod で停止させます。`gprd` より先に `pre` と `gstg` に適用し、revert でロールバックします。リストの変更では、Reloader を通じてそれらをマウントする Pod を再起動します。（[ADR 008](decisions/008_rollouts.md)）
 - HPA のスケールダウンを遅くし（15 分のウィンドウ、5 分あたり 10%）、長時間接続を一斉に切断するのではなくドレインさせます。ゾーンごとの Deployment に PodDisruptionBudget を設定し、ノードのドレインで各ゾーンから一度に 1 つの Pod を退避できるようにします。
 - GKE ノードプールのアップグレードはデフォルトのサージ戦略を使用します。PDB と 30 分の猶予期間で十分です。
 
@@ -235,13 +235,12 @@ graph TB
 1. `pre` で、各種類 1 台の VM、ci 群なしの構成を対象に、次の順に実施します。ノードプール、イメージ、チャート、レンダリング済みの設定を含む `main-http` リリース、Vault からの証明書とリスト、ログシンク、メトリクスカタログとダッシュボードの変更、リリースの有効化、アドレスと切り替えです。`pre` の切り替えは、ポートごとの Spectrum のオリジン切り替えで行い、`gprd` より先にここでリハーサルします。ここが Pod を初めて実行する場所になります。
 2. `gstg` のすべてのサーバー群で Chef 群と並行稼働させます。http-router の分割、ポートごとのオリジン切り替えとロールバック、registry と pages のアドレス引き渡し、Pod に対する `/chatops gitlab run canary --gstg` を実施します。
 3. `gprd` の main の 80 と 443 を http-router 経由で移行します。リクエストの小さな割合から始め、フラグの変更でロールバックします。
-4. `gprd` の registry、続いて pages で、ポートごとに IPv4 アドレスを引き渡し、それぞれ約 30 秒の中断が発生します。Pod が本番の HTTP をしばらく処理してから、週末のメンテナンスとして実施します。IPv6 はその後、TCP プロキシロードバランサーのバックエンドを切り替えて移行します。
-5. `gprd` の main の 80、22、443 と kas の 8150 で、ポートごとに Spectrum のオリジンを切り替えます。443 の切り替えにより http-router のルールも終了します。
-6. `gprd` の内部ゲートウェイを、2 つ目の A レコードで `main-internal-http` に移行し、その後、そのレコードだけにします。
-7. `gprd` の ci は、クラスターにマルチネットワークのノードプールが用意された時点で、最後に DNS レコードによって移行します。
-8. サーバー群ごとに、IPv6 を含むすべてのアドレスが Pod 上に移り、本番トラフィックを十分な期間処理し、チームが VM に戻したいと思わなくなった時点で、Chef ロール、Terraform モジュール、chef-repo のヘルパースクリプト、残っている ChatOps の Chef-API 検索を廃止します。
+4. `gprd` の内部ゲートウェイ、kas の 8150、ポート 22 と altssh、Runner manager の PSC 経路を移行し、続いてポート 80 と 443 の Spectrum オリジンを切り替えます。
+5. `gprd` の ci を Runner シャード単位で順に移行します。
+6. `gprd` の pages、次に registry を移行します。IPv4 はポート単位で切り替え、pages の IPv6 は TCP プロキシロードバランサーのバックエンドを切り替えます。その後、アドレスを Service に引き渡します。
+7. サーバー群ごとに VM、Chef ロール、VM 群の Terraform モジュール、chef-repo のヘルパースクリプト、http-router のルールを廃止します。
 
-どの切り替えも元に戻せるように、VM 群は廃止するまでフル容量で稼働します。その期間中、定価では gprd の VM 80 台の費用は月額約 2 万ドルです。
+どの切り替えも元に戻せるように、VM 群は停止するまでフル容量で稼働させました。その間、gprd の VM 80 台にかかる費用は、定価で月額約 2 万ドルでした。
 
 ### 未解決の質問 {#open-questions}
 
@@ -252,13 +251,14 @@ graph TB
 
 ## 決定ログ {#decision-log}
 
-- [ADR 001: トラフィックの切り替え](decisions/001_traffic_cutover.md)（承認済み、進行中）
-- [ADR 002: チャートとイメージ](decisions/002_chart_and_images.md)（承認済み、進行中）
-- [ADR 003: リリースのトポロジー](decisions/003_release_topology.md)（承認済み、進行中）
-- [ADR 004: ゾーンの局所性](decisions/004_zone_locality.md)（承認済み、進行中）
-- [ADR 005: 設定の入力元](decisions/005_configuration_inputs.md)（承認済み、進行中）
-- [ADR 006: オブザーバビリティ](decisions/006_observability.md)（承認済み、進行中）
-- [ADR 007: ci のネットワーク配置](decisions/007_ci_network_placement.md)（承認済み、進行中）
+- [ADR 001: トラフィックの切り替え](decisions/001_traffic_cutover.md)
+- [ADR 002: チャートとイメージ](decisions/002_chart_and_images.md)
+- [ADR 003: リリースのトポロジー](decisions/003_release_topology.md)
+- [ADR 004: ゾーンの局所性](decisions/004_zone_locality.md)
+- [ADR 005: 設定の入力元](decisions/005_configuration_inputs.md)
+- [ADR 006: オブザーバビリティ](decisions/006_observability.md)
+- [ADR 007: ci のネットワーク配置](decisions/007_ci_network_placement.md)
+- [ADR 008: ロールアウト](decisions/008_rollouts.md)
 
 ## 代替案 {#alternative-solutions}
 

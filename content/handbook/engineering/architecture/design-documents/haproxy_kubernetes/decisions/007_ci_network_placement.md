@@ -4,18 +4,16 @@ title: 'Kubernetes 上の HAProxy ADR 007: ci のネットワーク配置'
 description: "ci-gateway リリースに Runner ネットワークから到達できるようにする方法。"
 toc_hide: true
 upstream_path: "/handbook/engineering/architecture/design-documents/haproxy_kubernetes/decisions/007_ci_network_placement/"
-upstream_sha: 3640c397d2bcb6ef7ae2c76b0a6996a33b51592e
-lastmod: "2026-11-03T10:16:53Z"
-translated_at: "2026-11-03T21:15:03.410688+00:00"
+upstream_sha: "c5e5dbe7c3202ba17deed4eaa1f9b5922e8a2240"
+lastmod: "2026-12-10T14:36:00Z"
+translated_at: "2026-12-11T11:38:02+00:00"
 stale: false
 translator: codex
 ---
 
 ## ステータス {#status}
 
-承認済み、進行中です。
-
-`gstg` で稼働しており、Pod がジョブ VM の ci-gateway トラフィックを処理しています。
+実装済みです。
 
 ## ステークホルダー {#stakeholders}
 
@@ -56,11 +54,11 @@ graph TB
     class gke blocked
 ```
 
-切り替えは DNS の変更で行います。ホスト名を Pod のロードバランサーのアドレスに向けます（[ADR 001](001_traffic_cutover.md)）。これを機能させるには、ジョブ VM がルーティングできるネットワークに Pod のロードバランサーを配置する必要があります。この決定記録では、その配置方法を決めます。
+切り替えの際には、Runner の接続先に Pod のロードバランサーを名前で指定します（[ADR 001](001_traffic_cutover.md)）。これを機能させるには、ジョブ VM がルーティングできるネットワークに Pod のロードバランサーを配置する必要があります。この決定記録では、その配置方法を決めます。
 
 ## 決定 {#decision}
 
-`ci` Pod に、VM と同様に `ci-gateway` VPC 内の 2 つ目のインターフェースを持たせます。これは [GKE のマルチネットワーク](https://docs.cloud.google.com/kubernetes-engine/docs/how-to/setup-multinetwork-support-for-pods)によって実現します。`haproxy-ci` ノードプールは `ci-gateway` 内にインターフェースを持ち、各 Pod はそのサブネット上の Pod アドレス範囲からアドレスを取得し、そのネットワーク上の Service が同じ場所に内部ロードバランサーを提供します。既存のホスト名は、そのロードバランサーを指します。
+`ci` Pod に、VM と同様に `ci-gateway` VPC 内の 2 つ目のインターフェースを持たせます。これは [GKE のマルチネットワーク](https://docs.cloud.google.com/kubernetes-engine/docs/how-to/setup-multinetwork-support-for-pods)によって実現します。`haproxy-ci` ノードプールは `ci-gateway` 内にインターフェースを持ち、各 Pod はそのサブネット上の Pod アドレス範囲からアドレスを取得し、そのネットワーク上の Service が同じ場所に内部ロードバランサーを提供します。Runner は名前を使ってそのロードバランサーに接続します。
 
 ```mermaid
 graph LR
@@ -93,7 +91,11 @@ graph LR
 - チャートは、2 つ目のインターフェースの構成を生成します。2 つのインターフェース用の Pod アノテーション、2 つ目の Pod アドレス範囲からのトラフィックが 2 つ目のインターフェースを通って出ていくようにルーティングテーブルを追加する init コンテナー、ネットワークを選択する Service です。Service は `externalTrafficPolicy: Local` を持つ 1 つの内部 `LoadBalancer` であり、GKE はセカンダリネットワークでこの設定を必要とします。
 - `Network` オブジェクトは、クラスターごとに 1 つの独立した argocd/apps サービスであり、不変です。プールのネットワークは、作成時に固定されます。
 - インシデント対応時には、Pod の 2 つのインターフェースとルーティングテーブルを考慮する必要があります。また、`ci-gateway` サブネット上に 2 つ目の Pod アドレス範囲があり、バックエンドの許可リストでは、クラスターの Pod アドレス範囲に加えてこれを含める必要があります（[ADR 001](001_traffic_cutover.md)）。
-- 切り替えは DNS レコードの変更で行い、Runner の設定は変更しません。レガシーのゾーン ILB とホスト名は再作成しません。2 つのインターフェースを持つ VM とマルチ NIC のルーティングレシピは、VM 群とともに削除します。
+- Runner シャードごとに切り替えます。Pod のロードバランサーに 2 つ目の名前を付け、その名前を使うゲートウェイ URL を 1 シャードずつ設定します（[ADR 001](001_traffic_cutover.md)）。レガシーのゾーン ILB とホスト名は再作成しません。2 つのインターフェースを持つ VM とマルチ NIC のルーティングレシピは、VM 群とともに削除します。
+- `ci` のプールには `ci-gateway` サブネット上に専用の Pod アドレス範囲があります。範囲は /20 で、ノードあたり 8 個のアドレスを割り当てます。
+- Pod は Pod ネットワークのゲートウェイを通じてジョブ VM に応答を返します。これには Pod ごとに 1 つの ARP エントリが必要です。メトリクスカタログでは、ノードの ARP テーブルの飽和を監視します。
+- Service では `trafficDistribution: PreferSameZone` を設定します。
+- リリースでは負荷の急増に対応するため、ゾーンごとに 12 〜 20 個の Pod を配置します（[ADR 003](003_release_topology.md#scaling)）。接続できないジョブ VM は HAProxy のメトリクスに表れないため、このリリースでは Runner のジョブ失敗を監視します。
 - `ci` リリースは、VM のフロントエンドと同様に、git の取得、トレースとアーティファクトのためのジョブ API 呼び出し、リダイレクトについて、ジョブ VM からのリクエストを処理します。
 
 ## 検討した代替案 {#alternatives-considered}

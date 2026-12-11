@@ -4,16 +4,16 @@ title: "Kubernetes 上の HAProxy ADR 005：設定への入力"
 description: "Kubernetes 上で HAProxy が読み取る証明書、拒否リスト、その他のファイルの取得元。"
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/haproxy_kubernetes/decisions/005_configuration_inputs/
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-lastmod: "2026-10-29T16:51:18Z"
-translated_at: "2026-11-01T18:10:38+00:00"
+upstream_sha: "c5e5dbe7c3202ba17deed4eaa1f9b5922e8a2240"
+lastmod: "2026-12-10T14:36:00Z"
+translated_at: "2026-12-11T11:38:02+00:00"
 translator: codex
 stale: false
 ---
 
 ## ステータス {#status}
 
-承認済み、進行中です。
+実装済みです。
 
 ## ステークホルダー {#stakeholders}
 
@@ -75,19 +75,10 @@ graph TB
   その値を Cloudflare API と比較し、異なっていれば失敗します。
   修正は MR で行います。IP 範囲が変わることはまれで、Cloudflare は
   追加を事前に告知します。
-- `loadBalancerSourceRanges` は、22 と 8150 への接続を制御します。
-  VM で接続元をチェックするのは 443 だけです。ファイアウォールでは 22 と
-  8150 が開いており、`expect-proxy` は PROXY
-  ヘッダーを読み取るかどうかを決めるだけです。オリジンアドレスへの直接接続は
-  Spectrum を迂回します。これは以前から存在する問題で、Spectrum の
-  所有者に別途提起しています。Pod には Cloudflare だけが接続できます。
+- `loadBalancerSourceRanges` はポート 22 と 8150 への接続を制御します。`expect-proxy` が決めるのは、PROXY ヘッダーを読み取るかどうかだけです。`main-http`、`main-ssh`、`main-kas` に接続できるのは Cloudflare だけです。
 - origin-pull CA：公開 CA であり、チャートに同梱します
   （[ADR 002](002_chart_and_images.md)）。
-- 証明書：Pod は VM と同じ SSLMate 証明書を使用し、
-  External Secret を通じて同じ Vault シークレットから読み取ります。
-  Pod 専用のリリースごとのオリジンホスト名には、
-  Let's Encrypt から cert-manager で取得した証明書を使用します。すべてを
-  cert-manager に移すのは、VM の廃止後に行う後続作業です。
+- 証明書には SSLMate の証明書を使用し、External Secret を通じて Vault から読み取ります。8 つのリリースのいずれにも cert-manager の証明書はありません。cert-manager への移行は今後の作業です。
 
 ## 結果 {#consequences}
 
@@ -96,7 +87,7 @@ graph TB
   ディレクトリも不要です。
 - External Secrets は 5 分ごとに Secret を更新し、その後 Reloader が
   すべてのリリースをロールアウトします。すべてのリリースがリストをマウントしているためです
-  （ADR 008）。`front-end-security` へのマージは、
+  （[ADR 008](008_rollouts.md)）。`front-end-security` へのマージは、
   約 10 分以内に Pod に反映されます。VM 上では 30 分ごとの収束処理でした。
   geoblock ボットは週 1 回程度マージします。
 - リストの配布は切り替えの前提条件です。公開ジョブが

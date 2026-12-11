@@ -4,16 +4,16 @@ title: 'Kubernetes 上の HAProxy ADR 001：トラフィックの切り替え'
 description: "各エントリーポイントで HAProxy の VM から Pod にトラフィックを移す方法と、それぞれの移行を元に戻す方法。"
 toc_hide: true
 upstream_path: "/handbook/engineering/architecture/design-documents/haproxy_kubernetes/decisions/001_traffic_cutover/"
-upstream_sha: "d5f4e694763c3ac443cc3d58c6a9a81bafa06880"
-lastmod: "2026-11-02T17:10:03Z"
-translated_at: "2026-11-02T21:22:20+00:00"
+upstream_sha: "c5e5dbe7c3202ba17deed4eaa1f9b5922e8a2240"
+lastmod: "2026-12-10T14:36:00Z"
+translated_at: "2026-12-11T11:35:28+00:00"
 translator: codex
 stale: false
 ---
 
 ## ステータス {#status}
 
-承認済み、進行中。
+実装済みです。
 
 ## ステークホルダー {#stakeholders}
 
@@ -22,7 +22,7 @@ stale: false
 - Delivery、特に Release managers：フリート混在期間中のカナリアの動作、作業時間帯に合わせた PCL のタイミング
 - Package（registry）と Pages：アドレスの引き継ぎと、ポートごとの数秒の中断
 - Environments（kas）：8150 のオリジンの切り替え
-- Runners Platform：ci-gateway の DNS レコード変更
+- Runners Platform：Runner シャードのゲートウェイ URL
 
 ## 背景 {#context}
 
@@ -96,10 +96,10 @@ WAF が実行済みです。テスト用ホスト名はマネージドルール�
 |---|---|---|---|---|
 | 80 と 443（`main-http`） | Cloudflare の背後にあり、http-router がすでにオリジンを選択しています | ルーターの `cf.resolveOverride`、Flagship のロールアウト率 | リクエストごと、任意の割合 | 数秒、Flagship のルール |
 | 22 と kas の 8150（`main-ssh`、`main-kas`）、altssh | TCP で、ルーターからは見えません。Spectrum には、アプリごとのオリジンリストがあります | アプリのオリジンリストを `[VM, GKE]`、その後 `[GKE]` にします。手動で設定し、Terraform に記録します | 接続ごと、半分から全体へ | 数秒、API 呼び出し |
-| registry と pages の IPv4 | 公開済みアドレスで、Cloudflare は使っていません | 転送ルールの接続先を Service のターゲットプールに変更し、Service の `externalIPs` にそのアドレスを指定します | ポートごとに全体かゼロか | 約 30 秒、Terraform の apply またはリバート |
+| registry と pages の IPv4 | 公開済みアドレスで、Cloudflare は使っていません | 転送ルールの接続先を Service のターゲットプールに変更し、Service の `externalIPs` にそのアドレスを指定します | ポートごとに全体かゼロか | 20 〜 30 秒、Terraform の apply で切り替え、ポートごとに `set-target` で元に戻します |
 | registry と pages の IPv6 | 同じアドレスをグローバル TCP プロキシで使用します | バックエンドサービスを VM のインスタンスグループから Service のゾーン NEG に切り替えます | ポートごとに全体かゼロか | ドレインを伴う apply の所要時間、リバート |
 | internal gateway の 11443（`main-internal-http`） | 名前解決を行うネットワーク内のクライアントです。転送ルールのアドレスは一時的なものなので、接続先を変更しません | A レコードに、VM の ILB のアドレスに加えてリリースの内部アドレスを追加し、その後、後者だけにします | リゾルバーごとに約半分から全体へ | DNS TTL、往復それぞれ最大 5 分 |
-| ci の 8989 | ILB と Runner のピアリングは別の VPC にあり、ピアリングは推移的ではないため、Pod はそこにインターフェースを持ちます（ADR 007） | A レコードに、VM の ILB のアドレスに加えて Pod のロードバランサーのアドレスを追加し、その後、後者だけにします | リゾルバーごとに約半分から全体へ | DNS TTL、往復それぞれ最大 5 分 |
+| ci の 8989 | ILB と Runner のピアリングは別の VPC にあり、ピアリングは推移的ではないため、Pod はそこにインターフェースを持ちます（[ADR 007](007_ci_network_placement.md)） | Pod のロードバランサーに 2 つ目の名前を付け、Runner シャードごとにゲートウェイ URL に指定します | Runner シャード単位 | シャードごとに Runner の設定を変更 |
 
 ここから 2 つのルールが導かれます。移行中は常に VM への経路に到達できるため、
 ロールバックは設定変更で行い、再構築は不要です。また、Terraform の apply と競合する場所でのみ、
@@ -213,7 +213,7 @@ http-router のルールで、一定割合のリクエストを Pod に送りま
   失敗します。ルーターには、それらのパスを対象としたホストごとのパス除外リストがあり、
   割合を増やす前にゾーンのオリジンルールに基づいて設定します。
 - **後片付け。** Spectrum の 443 のオリジンの移行後、ルールを
-  削除します。
+  削除します。Pod 上のオリジンホスト名の証明書を削除してから、そのホスト名の WAF ルールとレコードを削除します。
 
 ### ssh、kas、および Spectrum のポート {#ssh-kas-and-the-spectrum-ports}
 
@@ -228,12 +228,7 @@ http-router のルールで、一定割合のリクエストを Pod に送りま
   22 と 8150 で可能な段階的移行は、これだけです。
 - **中間段階での障害。** Pod 側が停止すると、エントリを削除するまで、
   その割合の新しい接続が失敗します。
-- **手動で適用し、その後記録します。** ダッシュボードのフォームはオリジンを 1 つしか受け付けず、
-  他を削除してしまうため、変更には
-  `glsh cloudflare-spectrum-origin` を使います。ポートが安定した後に config-mgmt の `port_ip_override` を
-  更新し、Terraform の apply が
-  何も変更しないようにします。手順は、
-  [HAProxy のランブック](https://runbooks.gitlab.com/frontend/haproxy/#moving-a-spectrum-origin)にあります。
+- **手動で適用し、その後記録します。** ダッシュボードのフォームはオリジンを 1 つしか受け付けず、他を削除してしまうため、変更には `glsh cloudflare-spectrum-origin` を使います。ポートが安定した後に config-mgmt の `port_ip_override` を更新します。手動で変更したオリジンリストが Terraform の plan に正しく表示されるとは限りません。手順は[HAProxy のランブック](https://runbooks.gitlab.com/haproxy/haproxy/#moving-a-spectrum-origin)にあります。
 - **既存の接続は移動しません。** 各段階で変更するのは、新しい接続の行き先です。
   長時間のセッション、特に kas の gRPC ストリームは、
   再接続するまで VM に残るため、リクエストの割合は
@@ -252,26 +247,10 @@ pages のアドレスを指し、`gprd` ではどちらのホスト名も Cloudf
    受け付けます。
 1. ファイアウォールルールで、そのアドレスのリリースのポートへのトラフィックを、ノードに対して
    許可します。
-1. ポートごとに、`target_pool_override` を通じて VM モジュールの転送ルールの接続先を GKE の
-   プールに変更し、Terraform で適用します。いずれの
-   方向でも、切り替えるポートで約 30 秒の中断が発生し、
-   そのアドレスを通る確立済みの接続が切断されます。そのため、
-   `gprd` の切り替えは、週末のメンテナンスとして予定します。
-1. すべてのポートが Pod に移り、動作が確認されたら、Service が
-   アドレスを引き継ぎ（ターゲットプール型 Service の `loadBalancerIP`）、GKE が
-   独自の転送ルールを作成し、Terraform が私たちのルールを、
-   プールとヘルスチェックとともに削除します。選択した時刻にもう一度中断があり、
-   `gstg` では registry が 10 秒、pages が 37 秒で、IPv6 には
-   影響しません。その後、`externalIPs` エントリと引き継ぎ用
-   ファイアウォールルールを削除します。
+1. ポートごとに、`target_pool_override` を通じて VM モジュールの転送ルールの接続先を GKE のプールに変更し、Terraform で適用します。いずれの方向に切り替えても、そのポートでは 20 〜 30 秒間リクエストが処理されず、そのアドレスを通る確立済みの接続が切断されます。
+1. すべてのポートが Pod に移り、動作が確認されたら、Service がアドレスを引き継ぎます（ターゲットプール型 Service の `loadBalancerIP`）。GKE がそのアドレス用に独自の転送ルールを作成し、Terraform が私たちのルールをプールとヘルスチェックとともに削除します。指定した時刻にもう一度中断があり、`gstg` では 10 〜 37 秒、`gprd` では 60 〜 90 秒続きます。IPv6 には影響しません。その後、`externalIPs` エントリと引き継ぎ用のファイアウォールルールを削除します。
 
-VM フリートのモジュールを削除するまで、Terraform のモジュールインスタンスが、
-アドレス、IPv6 ロードバランサー、ファイアウォールルール、DNS レコードを
-管理し続けます。その時点で、アドレスと Spectrum
-アプリを、`moved` ブロックで独立したリソースに移し、plan が
-破棄する対象を、削除したモジュール内のものだけにします。また、http-router がオリジンアドレスを読み取る Vault 内の
-環境の DNS シークレットを、
-GKE のアドレスに更新します。
+pages と registry の Terraform モジュールインスタンスが、公開済みのアドレス、DNS レコード、IPv6 ロードバランサーを引き続き管理します。
 
 Pages の IPv4 では、Terraform のルールの接続先を VM のプールから
 GKE のプールにポートごとに変更し、最後に GKE 独自のルールに移します。Registry も
@@ -306,16 +285,7 @@ graph TB
 
 ### Pages と registry の IPv6 {#pages-and-registry-ipv6}
 
-registry と pages は IPv6 アドレスも持ち、グローバル TCP プロキシ
-ロードバランサー上で、そのバックエンドサービスが VM のインスタンスグループを指しています。
-バックエンドサービスは、インスタンスグループと NEG の両方を同時にバックエンドに
-できないため、ポートごとに全体かゼロかで切り替えます。1 回の Terraform の apply で、
-バックエンドを Pod のゾーン NEG に置き換えます（Service の
-`cloud.google.com/neg` アノテーションから取得します）。古いバックエンドのドレインが終わる前に、
-新しい接続は Pod に到達します。また、
-Google のフロントエンドの範囲に対するファイアウォールルールで、ノードへのヘルスチェックを
-許可します。IPv6 は、registry のリクエストの約 2%、
-pages の 1% 未満です。
+pages と `gstg` の registry には IPv6 アドレスもあります。このアドレスを持つグローバル TCP プロキシロードバランサーのバックエンドサービスは、VM のインスタンスグループを指しています。`gprd` の registry には IPv6 アドレスがありません。バックエンドサービスは、インスタンスグループと NEG の両方を同時にバックエンドにできないため、ポートごとにすべてのバックエンドを一度に切り替えます。1 回の Terraform の apply で、バックエンドを Pod のゾーン NEG に置き換えます（Service の `cloud.google.com/neg` アノテーションから取得します）。古いバックエンドのドレインが終わる前に、新しい接続は Pod に到達します。また、Google のフロントエンドのアドレス範囲に対するファイアウォールルールで、ノードへのヘルスチェックを許可します。`gprd` の pages では HTTPS 接続の約 19% が IPv6 です。
 
 どちらのサービスも、各アドレスは 2 回の Terraform の変更で移し、両方を
 適用したらフリートを廃止できます。後で
@@ -400,15 +370,11 @@ Relay 用に kas に到達します。`main-internal-kas` リリースには、
 Runner managers を新しいエンドポイントに切り替えてから、VM の
 アタッチメントとロードバランサーを削除します。ロールバックは、両方のアタッチメントが存在する間に
 Runner managers を元に戻すことで行います。これは `gstg` と
-`gprd` で同じで、`gstg` では最後に移すエントリーポイントです。
+`gprd` で同じで、`gstg` では最後に移すエントリーポイントです。Runner manager が新しいエンドポイント経由で再接続するには、再起動が必要です。
 
 ### ci-gateway {#ci-gateway}
 
-Runner は、一貫して `us-east1.ci-gateway.int.<env>.gitlab.net` を使います。内部
-ゲートウェイと同様に、レコードに Pod のロードバランサーのアドレスを
-VM の ILB のアドレスと並べて追加し、その後、VM のアドレスを削除します。Runner の設定は
-変更しません。Pod が `ci-gateway` VPC にインターフェースを持つ方法は、
-ADR 007 で説明します。
+Pod のロードバランサーには `us-east1-gke.ci-gateway.int.<env>.gitlab.net` という 2 つ目の名前があり、Runner シャードを 1 つずつ、この名前を使うゲートウェイ URL に変更します。すべてのシャードが Pod に移行したら、旧名の `us-east1.ci-gateway.int.<env>.gitlab.net` も Pod のロードバランサーを指すようにします。Pod が `ci-gateway` VPC にインターフェースを持つ仕組みは、[ADR 007](007_ci_network_placement.md)で説明します。
 
 ## 影響 {#consequences}
 
@@ -418,7 +384,7 @@ ADR 007 で説明します。
   引き継ぎ中に Service を再作成した場合は、上書き設定の更新が必要です。
   pages と registry の IPv6 のバックエンドサービスは、以後、恒久的に Pod の NEG を
   指します。`main-internal-kas` 用の PSC
-  アタッチメント（ADR 003）は、Relay の移行後、
+  アタッチメント（[ADR 003](003_release_topology.md)）は、Relay の移行後、
   恒久的に Service の転送ルールを指します。それ以外では、両側で何も
   共有しないため、`ignore_changes` や ArgoCD の同期の一時停止はありません。
 - http-router のアップストリーム取得には、従来のセル用にフラグで制御する `resolveOverride` が
@@ -446,10 +412,7 @@ ADR 007 で説明します。
   すべてブロックします。`resolveOverride` が変更するのは、
   リクエストの送信先アドレスであり、`Host` ヘッダーは
   `gitlab.com` のままなので、ルーターのトラフィックには影響しません。
-- GKE では、CVE-2020-8554 のため、Service の `externalIPs` はデフォルトで
-  拒否されます。許可するには、クラスターごとに約 15 分のコントロールプレーンの
-  更新が必要です。最初の引き継ぎ前に実施し、
-  クラスター内で `externalIP` を指定する Service がなくなったら、再びオフにします。
+- GKE では、CVE-2020-8554 のため、Service の `externalIPs` はデフォルトで拒否されます。許可するにはコントロールプレーンの更新が必要で、`gprd` クラスターでは約 25 分かかります。最初の引き継ぎ前に実施し、クラスター内で `externalIP` を指定する Service がなくなったら、再び無効にします。
 - ファイアウォールルールや NetworkPolicy で HAProxy の VM のサブネットを許可している
   バックエンドには、クラスターの Pod の範囲を追加する必要があります。クラスターでの最初の
   リリース前に、サブネット名とアドレスを使って config-mgmt、
@@ -458,6 +421,7 @@ ADR 007 で説明します。
   比較します。
 - 常にロールバックできるよう、VM フリートは、
   廃止するまでフル容量で稼働させます。
+- HAProxy は自身に届かなかった接続を数えられないため、ロードバランサーでの中断は HAProxy のメトリクスや SLI に表れません。切り替えはクライアント側からも監視します。
 
 ## 検討した代替案 {#alternatives-considered}
 

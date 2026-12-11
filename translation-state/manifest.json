@@ -37498,11 +37498,11 @@
     },
     "content/handbook/engineering/architecture/design-documents/haproxy_kubernetes/_index.md": {
       "path": "content/handbook/engineering/architecture/design-documents/haproxy_kubernetes/_index.md",
-      "upstream_sha": "3640c397d2bcb6ef7ae2c76b0a6996a33b51592e",
-      "upstream_committed_at": "2026-11-03T10:16:53Z",
-      "translated_at": "2026-11-03T21:15:03.410688+00:00",
-      "model": "codex",
-      "input_hash": "9f0dac0606f3dc2eb538c9299c77c1e0028518959f3730dcad2e2e6e582062bf"
+      "upstream_sha": "c5e5dbe7c3202ba17deed4eaa1f9b5922e8a2240",
+      "upstream_committed_at": "2026-12-10T14:36:00Z",
+      "translated_at": "2026-12-11T11:35:28+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "60778954b9f22cfdf0b85b97aac9f0e6b94a5ed23854907ee05144d9200b9101"
     },
     "content/handbook/engineering/architecture/design-documents/duo_workflow/decisions/009_ai_governance.md": {
       "path": "content/handbook/engineering/architecture/design-documents/duo_workflow/decisions/009_ai_governance.md",
@@ -40362,19 +40362,19 @@
     },
     "content/handbook/engineering/architecture/design-documents/haproxy_kubernetes/decisions/001_traffic_cutover.md": {
       "path": "content/handbook/engineering/architecture/design-documents/haproxy_kubernetes/decisions/001_traffic_cutover.md",
-      "upstream_sha": "d5f4e694763c3ac443cc3d58c6a9a81bafa06880",
-      "translated_at": "2026-11-02T21:22:20+00:00",
-      "model": "codex",
-      "input_hash": "c190bc254afe97e565a4d09c704b6a2bb297a61b57f80acf1779cde7610f77b1",
-      "upstream_committed_at": "2026-11-02T17:10:03Z"
+      "upstream_sha": "c5e5dbe7c3202ba17deed4eaa1f9b5922e8a2240",
+      "translated_at": "2026-12-11T11:35:28+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "ac85b3d154698328ce9333a7dc50fda90c0638a68b94bbc0509d194754ed777f",
+      "upstream_committed_at": "2026-12-10T14:36:00Z"
     },
     "content/handbook/engineering/architecture/design-documents/haproxy_kubernetes/decisions/002_chart_and_images.md": {
       "path": "content/handbook/engineering/architecture/design-documents/haproxy_kubernetes/decisions/002_chart_and_images.md",
-      "upstream_sha": "52419353ea755a1ac823553385f8636ff2fcde17",
-      "upstream_committed_at": "2026-10-27T18:33:27Z",
-      "translated_at": "2026-11-01T06:49:50+00:00",
-      "model": "codex",
-      "input_hash": "0ca3c8c1236fb383c988edd418ee7052f8e019e9a976d30d6dd8e1eb4c65cd21"
+      "upstream_sha": "c5e5dbe7c3202ba17deed4eaa1f9b5922e8a2240",
+      "upstream_committed_at": "2026-12-10T14:36:00Z",
+      "translated_at": "2026-12-11T11:35:28+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "4a8721ad27ad6b76096118e8baf7344ee327c61bb705ae85ffb8d9434d3cda3a"
     },
     "content/handbook/engineering/architecture/design-documents/organization/decisions/017_organization_roles_permissions_artifact_registry.md": {
       "path": "content/handbook/engineering/architecture/design-documents/organization/decisions/017_organization_roles_permissions_artifact_registry.md",
@@ -40698,19 +40698,19 @@
     },
     "content/handbook/engineering/architecture/design-documents/haproxy_kubernetes/decisions/004_zone_locality.md": {
       "path": "content/handbook/engineering/architecture/design-documents/haproxy_kubernetes/decisions/004_zone_locality.md",
-      "upstream_sha": "52419353ea755a1ac823553385f8636ff2fcde17",
-      "upstream_committed_at": "2026-10-28T12:06:40Z",
-      "translated_at": "2026-11-01T18:10:38+00:00",
-      "model": "codex",
-      "input_hash": "1c12c7289acd4f4632891be3a4457a23a24c30c8b73ac78789adceee041c0389"
+      "upstream_sha": "c5e5dbe7c3202ba17deed4eaa1f9b5922e8a2240",
+      "upstream_committed_at": "2026-12-10T14:36:00Z",
+      "translated_at": "2026-12-11T11:38:02+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "330d7b170614695d3c3527f22254836f393746c966b6bd8e211d4e2906d49acc"
     },
     "content/handbook/engineering/architecture/design-documents/haproxy_kubernetes/decisions/005_configuration_inputs.md": {
       "path": "content/handbook/engineering/architecture/design-documents/haproxy_kubernetes/decisions/005_configuration_inputs.md",
-      "upstream_sha": "52419353ea755a1ac823553385f8636ff2fcde17",
-      "upstream_committed_at": "2026-10-29T16:51:18Z",
-      "translated_at": "2026-11-01T18:10:38+00:00",
-      "model": "codex",
-      "input_hash": "6ea32a92e05aa46e1dcea742af304e4063ddce5cc999291d0fe2a8f393d00aff"
+      "upstream_sha": "c5e5dbe7c3202ba17deed4eaa1f9b5922e8a2240",
+      "upstream_committed_at": "2026-12-10T14:36:00Z",
+      "translated_at": "2026-12-11T11:38:02+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "079ee42034ed8f8c451ae12656e92905c10a7790f0a851a1a07d1cc2fa801c54"
     },
     "content/handbook/engineering/workflow/hiring/generalist-hiring.md": {
       "path": "content/handbook/engineering/workflow/hiring/generalist-hiring.md",
@@ -40770,11 +40770,11 @@
     },
     "content/handbook/engineering/architecture/design-documents/haproxy_kubernetes/decisions/003_release_topology.md": {
       "path": "content/handbook/engineering/architecture/design-documents/haproxy_kubernetes/decisions/003_release_topology.md",
-      "upstream_sha": "d5f4e694763c3ac443cc3d58c6a9a81bafa06880",
-      "translated_at": "2026-11-02T21:22:20+00:00",
-      "model": "codex",
-      "input_hash": "deada688effa270d321f056c15c9bbb0617d3b8d9b1d0d08de6b3fa97a8611df",
-      "upstream_committed_at": "2026-11-02T17:10:03Z"
+      "upstream_sha": "c5e5dbe7c3202ba17deed4eaa1f9b5922e8a2240",
+      "translated_at": "2026-12-11T11:35:28+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "39b9ca69848c13ff5ef2f7d68849b0dce60d2b83ae0c5f785702aa86fa032e1f",
+      "upstream_committed_at": "2026-12-10T14:36:00Z"
     },
     "content/handbook/engineering/development/sec/security-factory/secret-detection/validity-check-development-process.md": {
       "path": "content/handbook/engineering/development/sec/security-factory/secret-detection/validity-check-development-process.md",
@@ -40866,11 +40866,11 @@
     },
     "content/handbook/engineering/architecture/design-documents/haproxy_kubernetes/decisions/006_observability.md": {
       "path": "content/handbook/engineering/architecture/design-documents/haproxy_kubernetes/decisions/006_observability.md",
-      "upstream_sha": "d5f4e694763c3ac443cc3d58c6a9a81bafa06880",
-      "translated_at": "2026-11-02T21:22:20+00:00",
-      "model": "codex",
-      "input_hash": "c5bb62994fc3bbe6767b8e192377e7e49de6d1bd4d82489837dd6d73cf5c18ee",
-      "upstream_committed_at": "2026-11-02T17:10:03Z"
+      "upstream_sha": "c5e5dbe7c3202ba17deed4eaa1f9b5922e8a2240",
+      "translated_at": "2026-12-11T11:38:02+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "99133c6f73d0f10a8872a06a13afbb46e568fcd430f9109e6939c15c86c40523",
+      "upstream_committed_at": "2026-12-10T14:36:00Z"
     },
     "content/handbook/company/operating-principles/_index.md": {
       "path": "content/handbook/company/operating-principles/_index.md",
@@ -40898,11 +40898,11 @@
     },
     "content/handbook/engineering/architecture/design-documents/haproxy_kubernetes/decisions/007_ci_network_placement.md": {
       "path": "content/handbook/engineering/architecture/design-documents/haproxy_kubernetes/decisions/007_ci_network_placement.md",
-      "upstream_sha": "3640c397d2bcb6ef7ae2c76b0a6996a33b51592e",
-      "upstream_committed_at": "2026-11-03T10:16:53Z",
-      "translated_at": "2026-11-03T21:15:03.410688+00:00",
-      "model": "codex",
-      "input_hash": "309856fd873eecb37928bc94888b90f3fc3963768f56efd3485a54eef151ac3d"
+      "upstream_sha": "c5e5dbe7c3202ba17deed4eaa1f9b5922e8a2240",
+      "upstream_committed_at": "2026-12-10T14:36:00Z",
+      "translated_at": "2026-12-11T11:38:02+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "aee33d9f41f15e0e5ebf2453c9b52ebad8db936d09cb4151b5294e63c66fa6e1"
     },
     "content/handbook/engineering/architecture/design-documents/organization/decisions/018_isolation_severance_process.md": {
       "path": "content/handbook/engineering/architecture/design-documents/organization/decisions/018_isolation_severance_process.md",
@@ -41607,6 +41607,14 @@
       "model": "gpt-6.2-astra",
       "input_hash": "9694ff60a1a8a924b69b9c25e80759709ea5e1f4375866148dc3dde1627a4180",
       "upstream_committed_at": "2026-12-08T20:46:57+01:00"
+    },
+    "content/handbook/engineering/architecture/design-documents/haproxy_kubernetes/decisions/008_rollouts.md": {
+      "path": "content/handbook/engineering/architecture/design-documents/haproxy_kubernetes/decisions/008_rollouts.md",
+      "upstream_sha": "c5e5dbe7c3202ba17deed4eaa1f9b5922e8a2240",
+      "upstream_committed_at": "2026-12-10T14:36:00Z",
+      "translated_at": "2026-12-11T11:38:02+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "4e9945393fcfcfe39cce1c09768aa9165876be2d79615df840de0f42e44f87d1"
     }
   }
 }

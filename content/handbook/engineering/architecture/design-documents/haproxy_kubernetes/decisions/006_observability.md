@@ -4,16 +4,16 @@ title: 'Kubernetes 上の HAProxy ADR 006：オブザーバビリティ'
 description: "Kubernetes 上の HAProxy のメトリクス、ログ、コストの帰属。"
 toc_hide: true
 upstream_path: "/handbook/engineering/architecture/design-documents/haproxy_kubernetes/decisions/006_observability/"
-upstream_sha: "d5f4e694763c3ac443cc3d58c6a9a81bafa06880"
-lastmod: "2026-11-02T17:10:03Z"
-translated_at: "2026-11-02T21:22:20+00:00"
+upstream_sha: "c5e5dbe7c3202ba17deed4eaa1f9b5922e8a2240"
+lastmod: "2026-12-10T14:36:00Z"
+translated_at: "2026-12-11T11:38:02+00:00"
 translator: codex
 stale: false
 ---
 
 ## ステータス {#status}
 
-承認済み、進行中。
+実装済みです。
 
 ## ステークホルダー {#stakeholders}
 
@@ -43,7 +43,7 @@ VM には GCP ラベル `gl_service=frontend` が設定され、請求データ�
 
 Pod は、リリースごとに 1 つのシャードを持つ独自の `haproxy` サービスとします。ラベルは `type=haproxy`、`tier=lb`、`stage=main`、`shard=<release>`（`main-http`、`main-ssh`、`main-kas`、`main-internal-http`、`main-internal-kas`、`registry`、`pages`、`ci`）です。同じ値を、Pod に `gl_service=haproxy` と `gl_shard=<release>` として設定します。`gl_shard` は新しいラベルです。`ci` 環境の Runner のシャードにはすでに設定されており、いずれの場合も Pod ラベル `shard` は請求データのエクスポートに `k8s-label/shard` として入ります。
 
-VM は廃止されるまで `frontend` サービスのままです。2 つのサーバー群は `type` で区別します。両方の `backend` ラベルと `frontend` ラベルの値は同じなので、パネルでバックエンドごとに並べて表示できます。
+VM の `frontend` サービスはメトリクスカタログから削除されました。
 
 ### メトリクス {#metrics-1}
 
@@ -66,7 +66,11 @@ flowchart LR
   prom --> c3[release-tools canary check]
 ```
 
-PodMonitor は、`backend` と `frontend` を含め、VM のスクレイプ設定が VM の系列に付けるのと同じラベルを Pod の系列に付けます。唯一の違いはインスタンスラベルで、`fqdn` の代わりに `pod` を使用します。メトリクスカタログの `haproxy` サービスは、シャードごとに `frontend` と同じ SLI を持ち、Pod の Deployment、HPA、ノードプールを追跡します。
+PodMonitor は、`backend` と `frontend` を含め、VM のスクレイプ設定が VM の系列に付けるのと同じラベルを Pod の系列に付けます。唯一の違いはインスタンスラベルで、`fqdn` の代わりに `pod` を使用します。メトリクスカタログの `haproxy` サービスには、HTTPS バックエンド、ssh、kas、websocket、pages の TCP バックエンドに対応する SLI がシャードごとにあり、Pod の Deployment、HPA、ノードプールを追跡します。飽和を監視する対象は、Pod ごとの CPU、バックエンドサーバーへの接続に使用する送信元ポート、ノードの conntrack テーブルと ARP テーブルです。
+
+HAProxy の背後にあるサービス（api、git、web、websockets、registry、pages、ci-runners）のロードバランサー SLI は、`type="haproxy"` とシャードを指定してメトリクスを選択します。
+
+HAProxy に届かなかった接続は HAProxy では数えられないため、HAProxy の手前で起きた中断は SLI に表れません。
 
 ### ログ {#logs-1}
 
@@ -85,7 +89,7 @@ flowchart LR
   cl -->|sink in Terraform| t2[(haproxy_logs.stdout<br>partitioned, 30 day expiry)]
 ```
 
-HAProxy は、現在 fluentd の正規表現が抽出するフィールドにリクエストのタイマー、TLS の詳細、Pod 名を加え、リクエストごとに 1 つの JSON オブジェクトを stdout に書き込みます。Terraform で環境ごとに管理する Cloud Logging シンクが、VM のテーブルと並ぶ `haproxy_logs` データセット内のパーティション分割テーブルに書き込みます。ログは Elasticsearch に取り込みません。これは、主にコストを理由に選択した現在の状態と同じです。
+HAProxy は、現在 fluentd の正規表現が抽出するフィールドにリクエストのタイマー、TLS の詳細、Pod 名を加え、リクエストごとに 1 つの JSON オブジェクトを stdout に書き込みます。Terraform で環境ごとに管理する Cloud Logging シンクが、VM のテーブルと並ぶ `haproxy_logs` データセット内のパーティション分割テーブルに書き込みます。リクエストログは Cloud Logging のバケットから除外しており、保存先は BigQuery だけです。ログは Elasticsearch に取り込みません。これは、主にコストを理由に選んだこれまでの運用と同じです。pages の TCP フロントエンドでは SNI を記録します。その接続がどのサイト宛てだったかを判別する方法はこれだけです。
 
 ### コストの帰属 {#cost-attribution-1}
 
@@ -106,7 +110,7 @@ GKE のコスト配分は、ノードのコスト（リソースリクエスト�
 
 ### ログ {#logs-2}
 
-- VM の廃止後は、fluentd の正規表現と rsyslog のステップがなくなります。
+- fluentd の正規表現と rsyslog のステップは廃止しました。`stdout` テーブルでは、各フィールドは `jsonPayload` の下にあります。
 - HAProxy のログをクエリする場所は、引き続き BigQuery だけです。
 
 ## 検討した代替案 {#alternatives-considered}
