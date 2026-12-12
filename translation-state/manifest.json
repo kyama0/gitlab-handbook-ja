@@ -40778,11 +40778,11 @@
     },
     "content/handbook/engineering/development/sec/security-factory/secret-detection/validity-check-development-process.md": {
       "path": "content/handbook/engineering/development/sec/security-factory/secret-detection/validity-check-development-process.md",
-      "upstream_sha": "8fce82673398dbfad74c667e7b35eb75d101d55d",
-      "translated_at": "2026-11-14T08:44:55+00:00",
-      "model": "codex",
-      "input_hash": "69add94c0b45b0431508d08b49c4edb26eaef2775acc4ad82a836b111c026f02",
-      "upstream_committed_at": "2026-11-11T11:50:25-08:00"
+      "upstream_sha": "268c06e14ae370d36a0ee4cc36d9feec84b6b906",
+      "translated_at": "2026-12-12T00:31:13+00:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "837528840ab4641957fcec7ec50c3c53ca3d8ca7914822e9f0e024072dcf9e47",
+      "upstream_committed_at": "2026-12-04T14:58:20-06:00"
     },
     "content/handbook/enterprise-data/ai/context-layer/setup.md": {
       "path": "content/handbook/enterprise-data/ai/context-layer/setup.md",
