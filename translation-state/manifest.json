@@ -5612,7 +5612,7 @@
       "path": "content/handbook/engineering/architecture/abstractions/_index.md",
       "upstream_sha": "268c06e14ae370d36a0ee4cc36d9feec84b6b906",
       "translated_at": "2026-12-12T09:40:50+09:00",
-      "model": "codex",
+      "model": "gemini-4-carbon",
       "input_hash": "78802331d1aa250a45c3842e4314fc06a1b1146fe019ca66c4e2c29182573e0c",
       "upstream_committed_at": "2026-12-12T04:55:53+05:30"
     },
@@ -6820,7 +6820,7 @@
       "path": "content/handbook/engineering/architecture/design-documents/ci_job_telemetry/_index.md",
       "upstream_sha": "268c06e14ae370d36a0ee4cc36d9feec84b6b906",
       "translated_at": "2026-12-12T09:40:50+09:00",
-      "model": "codex",
+      "model": "gemini-4-carbon",
       "input_hash": "ec7025e454967370cc5ec27f5eadac2f247a2680c7f1612d3a74a68b420645eb",
       "upstream_committed_at": "2026-12-12T04:55:53+05:30"
     },
@@ -11692,7 +11692,7 @@
       "path": "content/handbook/engineering/devops/runner/_index.md",
       "upstream_sha": "268c06e14ae370d36a0ee4cc36d9feec84b6b906",
       "translated_at": "2026-12-12T09:40:50+09:00",
-      "model": "codex",
+      "model": "gemini-4-carbon",
       "input_hash": "290932a672002d3786387942984de847f2b154f48cffd44ee46fef69650c9f9b",
       "upstream_committed_at": "2026-12-12T04:55:53+05:30"
     },
@@ -11756,7 +11756,7 @@
       "path": "content/handbook/engineering/devops/runner/runner-core/_index.md",
       "upstream_sha": "268c06e14ae370d36a0ee4cc36d9feec84b6b906",
       "translated_at": "2026-12-12T09:40:50+09:00",
-      "model": "codex",
+      "model": "gemini-4-carbon",
       "input_hash": "fbec0dfc52b6bf00e583a0b724e3f0ebed656ae73f49193f47e7c5fb70ee5686",
       "upstream_committed_at": "2026-12-12T04:55:53+05:30"
     },
@@ -12636,7 +12636,7 @@
       "path": "content/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/_index.md",
       "upstream_sha": "268c06e14ae370d36a0ee4cc36d9feec84b6b906",
       "translated_at": "2026-12-12T09:40:50+09:00",
-      "model": "codex",
+      "model": "gemini-4-carbon",
       "input_hash": "70fbd3ffa7ecddab9d9c8784c6b50070345bce5d099486314e41450751436b1e",
       "upstream_committed_at": "2026-12-11T16:36:10-07:00"
     },
@@ -32356,7 +32356,7 @@
       "path": "content/handbook/engineering/architecture/design-documents/runner_suspendable_environments/_index.md",
       "upstream_sha": "268c06e14ae370d36a0ee4cc36d9feec84b6b906",
       "translated_at": "2026-12-12T09:40:50+09:00",
-      "model": "codex",
+      "model": "gemini-4-carbon",
       "input_hash": "d9e425870d175fe777d4fb4a36699407c1f4a1fafd046e1ad154c4bf11b21173",
       "upstream_committed_at": "2026-12-12T04:55:53+05:30"
     },
@@ -41836,7 +41836,7 @@
       "path": "content/handbook/engineering/architecture/design-documents/generic_triggers/_index.md",
       "upstream_sha": "268c06e14ae370d36a0ee4cc36d9feec84b6b906",
       "translated_at": "2026-12-12T09:40:50+09:00",
-      "model": "codex",
+      "model": "gemini-4-carbon",
       "input_hash": "8a0df2f8fce7956d006e7ae323924e4a1f7784a110c46306e3eadbc91809996f",
       "upstream_committed_at": "2026-12-05T10:02:57-06:00"
     },
@@ -41844,7 +41844,7 @@
       "path": "content/handbook/customer-experience/professional-services-engineering/education-services/ilt-labs/gitlabadvsechandsonlab3.md",
       "upstream_sha": "268c06e14ae370d36a0ee4cc36d9feec84b6b906",
       "translated_at": "2026-12-12T09:40:50+09:00",
-      "model": "codex",
+      "model": "gemini-4-carbon",
       "input_hash": "7aeb0ebe53f50ce5997460aceb7e6b72cee84e01dbd4e18b23038e7d92aeff25",
       "upstream_committed_at": "2026-12-11T09:24:39-05:00"
     }

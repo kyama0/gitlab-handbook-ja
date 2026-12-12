@@ -12,7 +12,7 @@ upstream_path: /handbook/engineering/architecture/design-documents/generic_trigg
 upstream_sha: 268c06e14ae370d36a0ee4cc36d9feec84b6b906
 lastmod: "2026-12-05T10:02:57-06:00"
 translated_at: "2026-12-12T09:40:50+09:00"
-translator: codex
+translator: gemini
 stale: false
 ---
 
