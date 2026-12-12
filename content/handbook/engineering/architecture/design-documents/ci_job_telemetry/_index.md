@@ -9,11 +9,11 @@ owning-stage: "~devops::verify"
 participating-stages: [ ~"devops::developer experience", ~"devops::analytics" ]
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/ci_job_telemetry/
-upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
-translated_at: "2026-12-12T08:20:38+09:00"
+upstream_sha: 268c06e14ae370d36a0ee4cc36d9feec84b6b906
+translated_at: "2026-12-12T09:40:50+09:00"
 translator: claude
 stale: false
-lastmod: "2026-12-04T11:45:59+05:30"
+lastmod: "2026-12-12T04:55:53+05:30"
 ---
 
 {{< engineering/design-document-header >}}
@@ -152,8 +152,8 @@ CI Functions モデルはより細かい粒度を追加しますが、基礎的�
 | **OTEL Collector** | スパンを受け取り、処理し、ClickHouse にエクスポートする [OpenTelemetry Collector](https://opentelemetry.io/docs/collector/) インスタンス。単一のデプロイがすべてのテレメトリソースを処理し、ClickHouse インスタンスごとに別個のエクスポーターパイプラインがあります ([設計上の決定](#design-decisions) を参照)。Observability チームによって管理されます。 |
 | **`otel_traces`** | OTEL Collector が生のスパンを書き込むサービスに依存しない ClickHouse テーブル。標準の OTEL スキーマに従い、すべての計装されたサービス間で共有されます。 |
 | **`ci_job_telemetry_traces`** | ([フェーズ 3](#phase-3-insights-layer)) `otel_traces` から CI 固有の列をクエリ最適化されたスキーマに投影する ClickHouse [マテリアライズドビュー](https://clickhouse.com/docs/en/sql-reference/statements/create/view#materialized-view)。`otel_traces` への挿入時にトリガーされ、`ServiceName` でフィルタリングされます。これは、[クエリレイヤー](https://gitlab.com/gitlab-org/gitlab/-/issues/590589) によってクエリされる主要なテーブルです。 |
-| **Environment Service** | 環境の配置とライフサイクルを管理し、Run とその結果を永続的に記録・追跡する[サービス](/handbook/engineering/architecture/design-documents/environment_service/)です。Environment Scheduler は配置を担うコンポーネントです。[フェーズ 2](#phase-2-complete-telemetry-pipeline)で提案する計装は、[Environment Service のテレメトリ](#workstream-job-router-telemetry)を参照してください。 |
-| **ケイパビリティフィンガープリント** | タグ、Runner のスコープ、保護、アクセスなどの互換性要件が等しいジョブと Runner をグループ化するためのハッシュ案です。テレメトリ集計に使用する想定ですが、生成方法とジョブペイロードで利用できるかは、まだ確認が必要です。現行の [Environment Service の設計](/handbook/engineering/architecture/design-documents/environment_service/)ではこのハッシュを定義していません。 |
+| **Environment Service** | 環境の配置とライフサイクルを管理し、Run とその結果を永続的に記録・追跡する[サービス](https://gitlab.com/gitlab-org/cluster-integration/gitlab-agent/-/blob/master/doc/specs/environment/README.md)です。Environment Scheduler は配置を担うコンポーネントです。[フェーズ 2](#phase-2-complete-telemetry-pipeline)で提案する計装は、[Environment Service のテレメトリ](#workstream-job-router-telemetry)を参照してください。 |
+| **ケイパビリティフィンガープリント** | タグ、Runner のスコープ、保護、アクセスなどの互換性要件が等しいジョブと Runner をグループ化するためのハッシュ案です。テレメトリ集計に使用する想定ですが、生成方法とジョブペイロードで利用できるかは、まだ確認が必要です。現行の [Environment Service の設計](https://gitlab.com/gitlab-org/cluster-integration/gitlab-agent/-/blob/master/doc/specs/environment/README.md)ではこのハッシュを定義していません。 |
 
 ## 提案 {#proposal}
 
@@ -1682,7 +1682,7 @@ Rails は、サンプリングと設定済みエンドポイントを使い、`c
 
 ### 作業項目：Environment Service のテレメトリー {#workstream-job-router-telemetry}
 
-[Environment Service](/handbook/engineering/architecture/design-documents/environment_service/) は Relay をベースとした独立したデプロイとして稼働します。環境の配置とライフサイクル、永続化されるコマンド、Run、保存済みの実行結果を管理します。スケジューラーはサービス内部で配置を担うコンポーネントであり、独立したテレメトリーソースでも CI 実行の管理主体でもありません。
+[Environment Service](https://gitlab.com/gitlab-org/cluster-integration/gitlab-agent/-/blob/master/doc/specs/environment/README.md) は Relay をベースとした独立したデプロイとして稼働します。環境の配置とライフサイクル、永続化されるコマンド、Run、保存済みの実行結果を管理します。スケジューラーはサービス内部で配置を担うコンポーネントであり、独立したテレメトリーソースでも CI 実行の管理主体でもありません。
 
 サービスは OTEL Collector へ直接スパンをエクスポートする予定です。記録対象として次を提案しています。
 
@@ -1699,9 +1699,9 @@ Rails は、サンプリングと設定済みエンドポイントを使い、`c
 
 タイミングの例は、試行が成功した場合を示しています。環境の作成に失敗した場合やジョブの開始を拒否された場合は、`job_running` スパンなしで待機が終了することがあります。クリーンアップは CI ジョブが終端状態になった後も続く場合があるため、別にトレースし、ジョブの実行時間には含めません。後続の Run はそれぞれの開始時のコンテキストを使います。環境の存続期間を通じて一つのジョブのコンテキストを継承することはありません。
 
-計測は [Environment Service のライフサイクルと状態保持に関する取り決め](/handbook/engineering/architecture/design-documents/environment_service/#stopping-resuming-and-terminating-an-environment)に従います。リクエストの受理とマネージャーによる完了確認、マネージャーへの到達可否と環境のフェーズ、失敗とクリーンアップの完了確認を区別する必要があります。停止要求の拒否は保存の失敗ではありません。有効期限が切れると終了待ちへの遷移を強制できますが、それは削除の証明にはなりません。
+計測は [Environment Service のライフサイクルと状態保持に関する取り決め](https://gitlab.com/gitlab-org/cluster-integration/gitlab-agent/-/blob/master/doc/specs/environment/ENV-S02-environments.md#stopping-resuming-and-terminating-an-environment)に従います。リクエストの受理とマネージャーによる完了確認、マネージャーへの到達可否と環境のフェーズ、失敗とクリーンアップの完了確認を区別する必要があります。停止要求の拒否は保存の失敗ではありません。有効期限が切れると終了待ちへの遷移を強制できますが、それは削除の証明にはなりません。
 
-サンプリングを行い、ベストエフォートで収集するスパンは診断用です。ストレージ上限の適用や使用量の計測に使う記録は別にあります。Environment Service は切断中も含め、削除を確認するまで保存状態のストレージ使用量を追跡します。割り当て容量と保存バイト数は別々に測定し、不明な値をゼロとはみなしません。使用量の詳細な報告仕様は、このテレメトリーパイプラインとは別に [Environment Service](/handbook/engineering/architecture/design-documents/environment_service/) が所管します。
+サンプリングを行い、ベストエフォートで収集するスパンは診断用です。ストレージ上限の適用や使用量の計測に使う記録は別にあります。Environment Service は切断中も含め、削除を確認するまで保存状態のストレージ使用量を追跡します。割り当て容量と保存バイト数は別々に測定し、不明な値をゼロとはみなしません。使用量の詳細な報告仕様は、このテレメトリーパイプラインとは別に [Environment Service](https://gitlab.com/gitlab-org/cluster-integration/gitlab-agent/-/blob/master/doc/specs/environment/README.md) が所管します。
 
 GitLab 管理のインフラストラクチャでは、サービス単位のワークロード ID でテレメトリーのエクスポートを認証できます。他のインストール形態での認証と到達性の確保は、デプロイにあたって取り組む課題です。
 
@@ -1971,7 +1971,7 @@ CI ジョブログを OTLP 互換のシステムに取り込めるようにな�
 
 ### メタデータとしての能力フィンガープリント {#capability-fingerprint-as-metadata}
 
-能力フィンガープリントは CI テレメトリーに今も有用ですか？ 有用なら、誰が定義・生成し、どうテレメトリーに渡しますか？ [Environment Service の設計](/handbook/engineering/architecture/design-documents/environment_service/)では定義していません。能力に関する仕様には、デフォルトを含む必須・許容・拒否の各選択肢と、割り当てられたマネージャーの能力が含まれます。フィンガープリントは関連する互換性のルールを反映する必要があります。Provider ID が識別するのは構成されたコンピューティング環境であり、同じ互換性要件の集合ではないため、直接の代替にはなりません。
+能力フィンガープリントは CI テレメトリーに今も有用ですか？ 有用なら、誰が定義・生成し、どうテレメトリーに渡しますか？ [Environment Service の設計](https://gitlab.com/gitlab-org/cluster-integration/gitlab-agent/-/blob/master/doc/specs/environment/README.md)では定義していません。能力に関する仕様には、デフォルトを含む必須・許容・拒否の各選択肢と、割り当てられたマネージャーの能力が含まれます。フィンガープリントは関連する互換性のルールを反映する必要があります。Provider ID が識別するのは構成されたコンピューティング環境であり、同じ互換性要件の集合ではないため、直接の代替にはなりません。
 
 ### OTEL Collector のデプロイと複数宛先への配信 {#otel-collector-deployment-and-fan-out}
 
@@ -2019,7 +2019,7 @@ LabKit の新しい OTEL 統合（[v2/trace](https://gitlab.com/gitlab-org/labki
 
 - エピック：[スケーラブルな CI ジョブテレメトリー報告の構築](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/22)
 - 関連：[Pipeline Insights エピック #11835](https://gitlab.com/groups/gitlab-org/-/epics/11835)
-- [Environment Service](/handbook/engineering/architecture/design-documents/environment_service/) - 環境の配置、ライフサイクル、永続的な Run の追跡
+- [Environment Service](https://gitlab.com/gitlab-org/cluster-integration/gitlab-agent/-/blob/master/doc/specs/environment/README.md) - 環境の配置、ライフサイクル、永続的な Run の追跡
 - [Data Insights Platform](/handbook/engineering/architecture/design-documents/data_insights_platform/)
 - [Self-Managed のセグメンテーション（OAK）](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/) - Self-Managed のデプロイ向けの Omnibus Alternative Kit
 - [GitLab Observability](https://docs.gitlab.com/operations/observability/) - `GITLAB_OBSERVABILITY_EXPORT` を使った CI/CD パイプラインの自動計測
