@@ -2,11 +2,11 @@
 title: "Verify:Runner Core"
 description: "Runner Core チームページ。"
 upstream_path: /handbook/engineering/devops/runner/runner-core/
-upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
-translated_at: "2026-12-05T09:53:15+00:00"
+upstream_sha: 268c06e14ae370d36a0ee4cc36d9feec84b6b906
+translated_at: "2026-12-12T09:40:50+09:00"
 translator: claude
 stale: false
-lastmod: "2026-12-03T16:41:00-05:00"
+lastmod: "2026-12-12T04:55:53+05:30"
 ---
 
 ## プロダクト戦略とロードマップ
@@ -15,7 +15,7 @@ Runner プロダクトカテゴリのプロダクト戦略とロードマップ�
 
 - [Runner Core](https://about.gitlab.com/direction/verify/runner_core/)
 
-[Environment Service](/handbook/engineering/architecture/design-documents/environment_service/) は GitLab プラットフォームの基本構成要素です。GitLab Runner がその実行に必要な計算リソースを提供します。
+[Environment Service](https://gitlab.com/gitlab-org/cluster-integration/gitlab-agent/-/blob/master/doc/specs/environment/README.md) は GitLab プラットフォームの基本構成要素です。GitLab Runner がその実行に必要な計算リソースを提供します。
 
 ## チームメンバー
 

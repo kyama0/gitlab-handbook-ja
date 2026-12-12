@@ -2,18 +2,18 @@
 title: "Runner"
 description: "GitLab Runner チームページ。"
 upstream_path: /handbook/engineering/devops/runner/
-upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
-translated_at: "2026-12-05T09:51:07+00:00"
+upstream_sha: 268c06e14ae370d36a0ee4cc36d9feec84b6b906
+translated_at: "2026-12-12T09:40:50+09:00"
 translator: claude
 stale: false
-lastmod: "2026-12-03T15:30:58-05:00"
+lastmod: "2026-12-12T04:55:53+05:30"
 ---
 
 ## ビジョン
 
 GitLab Runner について私たちが目指すのは、大規模な環境でも、ほとんど手間をかけずに Runner をセットアップして日々運用できるようにすることです。
 
-[Environment Service](/handbook/engineering/architecture/design-documents/environment_service/) は GitLab プラットフォームの基本構成要素です。GitLab Runner は、Environment Service でワークロードを実行するための計算リソースを提供します。
+[Environment Service](https://gitlab.com/gitlab-org/cluster-integration/gitlab-agent/-/blob/master/doc/specs/environment/README.md) は GitLab プラットフォームの基本構成要素です。GitLab Runner は、Environment Service でワークロードを実行するための計算リソースを提供します。
 
 ## ミッション
 

@@ -2,9 +2,9 @@
 title: "Release & Deploy グループ"
 description: "Release & Deploy グループは、GitLab Engineering が GitLab.com、GitLab Dedicated、および Self-Managed のお客様に対して、安全でスケーラブルかつ効率的な方法で機能を届けられるよう支援します。"
 upstream_path: "/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/"
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-lastmod: "2026-10-30T14:17:26-04:00"
-translated_at: "2026-11-01T15:10:59+00:00"
+upstream_sha: 268c06e14ae370d36a0ee4cc36d9feec84b6b906
+lastmod: "2026-12-11T16:36:10-07:00"
+translated_at: "2026-12-12T09:40:50+09:00"
 translator: "codex"
 stale: false
 ---
@@ -113,6 +113,7 @@ GitLab Duo/AI を私たちのワークフローに組み込む方法のアイデ
 | Michele Bursi  | Senior Engineering Manager, GitLab Delivery    |
 | Martin Brümmer | Senior Product Manager, GitLab Delivery        |
 | Dave Smith     | Engineering Manager - Release & Deploy         |
+| Mayra Cabrera  | Staff Software Engineer - Release & Deploy     |
 
 ### チームメンバー {#team-members}
 

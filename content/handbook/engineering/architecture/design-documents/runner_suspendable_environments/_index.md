@@ -9,9 +9,9 @@ owning-stage: "~devops::verify"
 participating-stages: []
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/runner_suspendable_environments/
-upstream_sha: ae7cb222d67ee0dd31f3319c8c70f0fabda2633b
-lastmod: "2026-11-17T07:34:44-08:00"
-translated_at: "2026-11-17T21:14:57.510431+00:00"
+upstream_sha: 268c06e14ae370d36a0ee4cc36d9feec84b6b906
+lastmod: "2026-12-12T04:55:53+05:30"
+translated_at: "2026-12-12T09:40:50+09:00"
 translator: codex
 stale: false
 ---
@@ -64,7 +64,7 @@ Runner は `suspend_on_success` と `suspend_on_failure` という 2 つのサ�
 
 ## Rails との統合 {#rails-integration}
 
-Rails は環境キーを永続化し、再開時の認証を適用し、再開するワークロードを正しい Runner にルーティングします。[Environment Service](../environment_service/)が環境ライフサイクルを担当しますが、Rails は引き続き CI ジョブと環境を関連付け、その使用を認可します。従来のキーとルーティングは、それらの環境を移行または削除するまで残ります。
+Rails は環境キーを永続化し、再開時の認証を適用し、再開するワークロードを正しい Runner にルーティングします。[Environment Service](https://gitlab.com/gitlab-org/cluster-integration/gitlab-agent/-/blob/master/doc/specs/environment/README.md)が環境ライフサイクルを担当しますが、Rails は引き続き CI ジョブと環境を関連付け、その使用を認可します。従来のキーとルーティングは、それらの環境を移行または削除するまで残ります。
 
 ### 永続化 {#persistence}
 
@@ -205,7 +205,7 @@ TTL は Runner の設定です。マネージャーが作成するすべての�
 
 ### エージェントが開始するサスペンド {#agent-initiated-suspension}
 
-インタラクティブなワークフローでは、ジョブが完了する前にエージェントが一時停止する必要がある場合があります。[Environment Service](../environment_service/)は、このライフサイクルに `Stop`/`Start` を、実行には `Run`/`Exec` を提案しています。サスペンドのメカニズムをそれらの API に対応付け、認可された呼び出し元アプリケーションを通じてエージェントに公開することは、今後の統合作業として残ります。
+インタラクティブなワークフローでは、ジョブが完了する前にエージェントが一時停止する必要がある場合があります。[Environment Service](https://gitlab.com/gitlab-org/cluster-integration/gitlab-agent/-/blob/master/doc/specs/environment/README.md)は、このライフサイクルに `Stop`/`Start` を、実行には `Run`/`Exec` を提案しています。サスペンドのメカニズムをそれらの API に対応付け、認可された呼び出し元アプリケーションを通じてエージェントに公開することは、今後の統合作業として残ります。
 
 ### デタッチ可能なストレージ {#detachable-storage}
 
@@ -219,6 +219,6 @@ Instance のサスペンドでは、VM を停止状態に保つことで、イ�
 
 - [CI とエージェントセッション向けの再開可能なジョブ](https://gitlab.com/groups/gitlab-org/-/work_items/21159)
 - [ブループリント - CI とエージェントセッション向けの再開可能なジョブ](https://gitlab.com/gitlab-org/gitlab/-/work_items/593314)
-- [Environment Service](../environment_service/)
+- [Environment Service](https://gitlab.com/gitlab-org/cluster-integration/gitlab-agent/-/blob/master/doc/specs/environment/README.md)
 - [Kubernetes 上のサスペンド可能な環境 - 調査](https://gitlab.com/-/snippets/5973444)
 - [duo タグ向けに最新のエグゼキューターを使用する Runner フリートをプロビジョニングする](https://gitlab.com/gitlab-org/gitlab/-/work_items/597038)
