@@ -40554,11 +40554,11 @@
     },
     "content/handbook/engineering/gitlab-brain/intelligence/_index.md": {
       "path": "content/handbook/engineering/gitlab-brain/intelligence/_index.md",
-      "upstream_sha": "d1c0795b9f10d417ebf64a2e51eeda386a252623",
-      "upstream_committed_at": "2026-12-11T13:31:00+01:00",
-      "translated_at": "2026-12-11T22:17:12+09:00",
+      "upstream_sha": "c43598c0bc8cddb7fa4359995779e9c4a935b508",
+      "upstream_committed_at": "2026-12-13T16:09:00+05:30",
+      "translated_at": "2026-12-14T06:03:20+09:00",
       "model": "gpt-6.2-astra",
-      "input_hash": "17d8b3a446913078e96404f26c0449ebe7a24f627e01116ec2d29c2d2a7c9014"
+      "input_hash": "bc0d9c67ac70b4c3f8dd7adac052df4bd190f8d594b2c9df6aee83a211aa8e07"
     },
     "content/handbook/engineering/gitlab-brain/intelligence/data-intelligence-agent.md": {
       "path": "content/handbook/engineering/gitlab-brain/intelligence/data-intelligence-agent.md",
