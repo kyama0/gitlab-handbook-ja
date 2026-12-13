@@ -2,9 +2,9 @@
 title: "GitLab Intelligence"
 description: "GitLab Brain で推論を担います。ソフトウェアがどう作られたかを示す事実は、すべて GitLab に記録されています。私たちはその事実から、根拠を示して説明できる答えを導きます。"
 upstream_path: /handbook/engineering/gitlab-brain/intelligence/
-upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
-lastmod: "2026-12-11T13:31:00+01:00"
-translated_at: "2026-12-11T22:17:12+09:00"
+upstream_sha: "c43598c0bc8cddb7fa4359995779e9c4a935b508"
+lastmod: "2026-12-13T16:09:00+05:30"
+translated_at: "2026-12-14T06:03:20+09:00"
 translator: codex
 stale: false
 ---
@@ -118,4 +118,4 @@ GitLab Intelligence を周辺のツールと接続します。サードパーテ
 
 ## ポータルとロードマップ {#portal--roadmap}
 
-四半期ごとの方向性は [GitLab Intelligence ポータル](https://gitlab-intelligence-portal-70eb0d.gitlab.io/)（社内限定）で確認できます。活動方針、ロードマップ、現在の状況を 1 か所にまとめています。
+四半期ごとの方向性は [Atlas ポータル](https://gitlab-org.gitlab.io/analytics-section/optimize-group/atlas-portal/)（社内限定）で確認できます。活動方針、ロードマップ、現在の状況を 1 か所にまとめています。
