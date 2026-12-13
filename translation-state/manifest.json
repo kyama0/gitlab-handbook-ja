@@ -41847,6 +41847,14 @@
       "model": "gemini-4-carbon",
       "input_hash": "7aeb0ebe53f50ce5997460aceb7e6b72cee84e01dbd4e18b23038e7d92aeff25",
       "upstream_committed_at": "2026-12-11T09:24:39-05:00"
+    },
+    "content/handbook/engineering/architecture/design-documents/governed_change/_index.md": {
+      "path": "content/handbook/engineering/architecture/design-documents/governed_change/_index.md",
+      "upstream_sha": "b14f73c44aabb89ca74fc038da39e45374da2914",
+      "upstream_committed_at": "2026-12-12T10:34:06Z",
+      "translated_at": "2026-12-13T09:04:17+09:00",
+      "model": "gpt-6.2-astra",
+      "input_hash": "10c7aff01c4adb2442804ce620f6ef0dd60d1b7c515f6662ab0acd9966fc985e"
     }
   }
 }
