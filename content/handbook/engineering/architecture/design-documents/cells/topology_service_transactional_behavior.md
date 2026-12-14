@@ -5,29 +5,28 @@ creation-date: "2025-07-02"
 authors: [ "@ayufan" ]
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/cells/topology_service_transactional_behavior/
-upstream_sha: c82d3d351baf0f945623f1feaf9adc987ec1d4f9
-translated_at: "2026-04-26T00:00:00Z"
+upstream_sha: 01f835f06db20910292a19bbc4a918173612b28d
+translated_at: "2026-12-15T06:15:38+09:00"
 translator: claude
 stale: false
-lastmod: "2026-01-09T14:49:10+01:00"
+lastmod: "2026-12-14T11:19:57-05:00"
 ---
-
 
 {{< engineering/design-document-header >}}
 
-
 このドキュメントでは、Topology Service が Claims Service のトランザクション動作を実装するための設計目標とアーキテクチャを説明します。
 
-このドキュメントは一部の概念を（意図的または非意図的に）単純化しているため、実際の実装を反映していません。示されている API はコンセプトを説明するための例として考えてください。最終的な状態を示すものではありません。
+このドキュメントは当初の設計を記したもので、後に 2026 年 12 月時点で [Topology Service](https://gitlab.com/gitlab-org/cells/topology-service)と [GitLab Rails](https://gitlab.com/gitlab-org/gitlab)に実装された動作を説明するよう更新されました。
+モデルの属性を claim の対象にする方法は、[claim の開発ガイド](https://docs.gitlab.com/development/cells/claims/)を参照してください。
 
-> 注意:
-このドキュメントで使用されている protobuf とデータベース構造は、動作を示すためのものであり、使用される最終的なデータ構造を表していません。
+> 注記：
+このドキュメントのコード、SQL、protobuf の抜粋は、動作を示すために簡略化しています。正確な定義については、各ソースリポジトリの定義が唯一の基準です。
 
 ## 基本コンセプト
 
 ### **分散リースベースの調整**
 
-このシステムは、複数の GitLab Cell にまたがるグローバルに一意な claim（ユーザー名、メール、ルート）を管理するための**分散リースベースの調整メカニズム**を実装します。ある時点において 1 つの Cell のみが特定の claim を「所有」できることを保証し、分散環境での競合を防ぎます。
+このシステムは、複数の GitLab Cell にまたがるグローバルに一意な claim（ユーザー名、メールアドレス、ルート、SSH キーなど）を管理するための**分散リースベースの調整メカニズム**を実装します。ある時点で特定の claim を「所有」できる Cell を 1 つに限定し、分散環境での競合を防ぎます。
 
 ### **コア動作原則**
 
@@ -35,8 +34,8 @@ lastmod: "2026-01-09T14:49:10+01:00"
 
 システムは「リース取得後、後でコミット」パターンに従います。
 
-- ローカル変更を行う**前に**、中央の Topology Service からリースを取得します
-- リース取得に成功した**後のみ**、ローカルデータベース操作を進めます
+- ローカルの変更をコミットする**前に**、中央の Topology Service からリースを取得します
+- リースの取得に成功した**後にのみ**、ローカルデータベースのトランザクションをコミットします
 - ローカル成功の**後に**、変更を永続化するためにリースをコミットします
 - **何かが失敗した場合**は、一貫性を維持するためにリースをロールバックします
 
@@ -49,14 +48,14 @@ lastmod: "2026-01-09T14:49:10+01:00"
 - 1 つのトランザクションですべてのローカルデータベース変更を処理します
 - すべての claim を一緒にコミットまたはロールバックします
 
-**重要な制約**: 同じ claim は同時に 1 つの操作のみにマークできます。つまり、作成と破棄の両方に同時にマークすることはできません。
+**操作の重複**：claim はその種類と正規化した値で識別します。バッチが同じ claim を作成かつ削除する場合（たとえば `tarun` の削除と `TARUN` の作成）、Topology Service は削除操作を取り除き、作成操作で既存の claim をその場で更新します。
 
 #### **3. 時間制限付きリース**
 
 リースは調整プロセスを通じて時間制限があります。
 
 - リースは作成タイムスタンプのみを持ち、明示的な有効期限はありません
-- 調整プロセスは経過時間に基づいて陳腐化を決定します（デフォルト 10 分のしきい値）
+- 調整プロセスは作成からの経過時間に基づいてリースが古くなったかを判定します（しきい値は 5 分）
 - 一定のしきい値後にリースがロールバックされるため、無期限のロックを防ぎます
 - バックグラウンド調整が一貫性を確保します
 
@@ -64,8 +63,8 @@ lastmod: "2026-01-09T14:49:10+01:00"
 
 **重要なルール**: アクティブなリースを持つオブジェクト（`lease_uuid != NULL AND status != ACTIVE`）は他の操作で claim できません。
 
-- **作成操作**: オブジェクトがすでに存在する場合、主キー制約で失敗します
-- **破棄操作**: オブジェクトにアクティブなリースがある場合、条件付き更新で失敗します
+- **作成操作**：別の Cell がオブジェクトを所有している場合、またはオブジェクトにアクティブなリースがある場合は、`ALREADY_EXISTS` で失敗します。同じ Cell がすでに所有し、アクティブなリースがないオブジェクトに対する作成操作は、そのオブジェクトをその場で更新します
+- **削除操作**：オブジェクトにアクティブなリースがある場合、または別の Cell が所有している場合は、`FAILED_PRECONDITION` で失敗します
 - **時間的ロック**: オブジェクトはコミット/ロールバックされるまでロックされたままです
 - **自動リリース**: 陳腐化したリースは調整によってロールバックされ、オブジェクトが再び利用可能になります
 
@@ -73,7 +72,7 @@ lastmod: "2026-01-09T14:49:10+01:00"
 
 **重要なセキュリティ制約**: claim を作成した Cell のみがそれを破棄できます。
 
-- **Cell ID 検証**: Cell は自身のリースのみを操作できます
+- **Cell ID の検証**：Cell が操作できるのは自身のリースのみです。Topology Service はリクエスト内の `cell_id` が mTLS クライアント証明書の Cell ID と一致することを確認します
 - **干渉の防止**: Cell は他の Cell が作成した claim を破棄できません
 - **セキュリティ分離**: 悪意のある、またはバグのある Cell は他の Cell のデータを混乱させることができません
 
@@ -81,6 +80,7 @@ lastmod: "2026-01-09T14:49:10+01:00"
 
 ### **Rails Concern: Claim 属性**
 
+- **実装**：`Cells::Claimable`、`Cells::TransactionRecord`、`Cells::OutstandingLease`
 - **主な役割**: claimable な属性を変更するアプリケーションアクション（作成、更新、または破棄）を処理します
 - **責任**:
   - ローカルでモデルを検証します
@@ -88,29 +88,37 @@ lastmod: "2026-01-09T14:49:10+01:00"
   - リース取得のために Topology Service と調整します
   - ローカルデータベーストランザクションを管理します
   - ローカル操作後の即時コミット/ロールバックを処理します
-  - ネットワーク障害を合理的な回数リトライします
+  - タイムアウト時やサービスが利用できない場合は、`CommitUpdate()` と `RollbackUpdate()` を 1 回再試行します。`BeginUpdate()` は冪等ではないため再試行しません
 
 ### **Sidekiq ワーカーまたは Cron ジョブ: 失われたトランザクションの回復**
 
+- **実装**：`Cells::LostTransactionRecoveryWorker` が `Cells::Leases::ReconciliationService` を実行します
 - **頻度**: 毎分
 - **操作**: Topology Service と Rails の両方に存在するリース（またはその逆）を調整します
-- **戦略**: Rails 主導のクリーンアップと Topology Service の冪等操作
+- **戦略**：Rails 主導のクリーンアップ
 - **プロセス**:
-  - カーソルベースのページネーションで Topology Service から未処理リースをリストします
+  - カーソルベースのページネーションで Topology Service から未処理のリースを一覧取得します。通常の実行では直近 2 時間に作成されたリースのみを取得し、1 時間に 1 回の全件スキャンではすべてのリースを取得します
   - 作成時間と陳腐化しきい値に基づいて陳腐化したリースとアクティブなリースを分離します
-  - ローカルに存在するアクティブなリースをコミットし、陳腐化したリースをロールバックします
-  - 孤立したローカルリースレコードをクリーンアップします
+  - 古くなったリースのうち、ローカルに存在するものをコミットし、ローカルにないものをロールバックします
+  - 1 時間ごとの全件スキャンで、孤立したローカルのリースレコードを削除します
 
 ### **Sidekiq Cron ジョブ: データ検証プロセス**
 
-- **頻度**: 1 日数回。cron ジョブの実行は、スパイクな作業負荷を避けるために Cell 間でランダム化するのが最善です。これは Topology Service によるグローバルな同時実行制限が必要になるかもしれません。
-- **操作**: Rails と Topology Service の間で claim の一貫性を検証します
+- **実装**：`Cells::ScheduleClaimsVerificationWorker` が claim 対象のモデルごとに `Cells::ClaimsVerificationWorker` を 1 つスケジュールし、各ワーカーが `Cells::Claims::VerificationService` を実行します
+- **頻度**：週に 1 回。負荷の集中を避けるため、その日の開始時刻はランダムに決め、モデルごとのワーカーの実行予定を 10 分ずつずらします。
+- **操作**：Rails と Topology Service の間で claim の整合性を検証します。このプロセスは既存レコードの claim のバックフィルも行います
 - **戦略**: Rails 主導の検証プロセス
 - **プロセス**:
-  - Topology Service に保存された情報を反復します
-  - Rails DB に保存された情報と比較します
-  - Rails コードベースで定義されたすべての claim を処理します
+  - Rails DB に格納されたレコードを主キー順に処理します
+  - 同じ主キー範囲について Topology Service に格納された情報と比較します
+  - Rails のコードベースで定義され、有効になっているすべての claim を処理します
   - Topology Service に保存された情報を修正します（作成、更新、または破棄）
+
+### **Sidekiq ワーカー：claim の一括処理**
+
+- **実装**：`Cells::BulkClaimsWorker` が `Cells::Claims::BulkClaimService` を実行します
+- **操作**：ActiveRecord のコールバックを経由しないコードパス（`insert_all`、`upsert_all`、`delete_all`、直接実行する SQL）で claim を作成・削除します
+- **戦略**：ローカルデータベースのトランザクションがコミットされた後にワーカーがスケジュールされ、`BeginUpdate()` に続いて直ちに `CommitUpdate()` を実行します。これらのコードパスでは claim は結果整合性を持ち、ずれがあればデータ検証プロセスが修正します
 
 ### **Topology Service**
 
@@ -118,6 +126,7 @@ lastmod: "2026-01-09T14:49:10+01:00"
 
 **責任**:
 
+- claim の値を検証し、正規化します
 - データベース制約によってリースの排他性を強制します
 - リースのライフサイクルを管理します（作成、コミット、ロールバック）
 - 複数の claim のためのアトミックバッチ操作を提供します
@@ -144,19 +153,20 @@ sequenceDiagram
     Rails->>RailsDB: Save route changes
 
     Rails->>Rails: Collect claims from all models
-    Rails->>Rails: Generate batch BeingUpdateRequest
+    Rails->>Rails: Generate batch BeginUpdateRequest (before commit)
 
     Rails->>TopologyService: BeginUpdate(batched creates, destroys)
 
+    TopologyService->>TopologyService: Validate and normalize claim values
     TopologyService->>CloudSpanner: BEGIN
     TopologyService->>CloudSpanner: INSERT INTO claim_leases SET uuid=@lease_uuid, creator_id=@creator_id
-    TopologyService->>CloudSpanner: INSERT INTO claims SET uuid=@uuid, bucket_type=@bucket_type, bucket_value=@bucket_value,<br/>subject_type=@subject_type, subject_id=@subject_id, source_type=@source_type, source_id=@source_id,<br/>lease_uuid=@lease_uuid, status='LEASE_CREATING', creator_id=@creator_id
-    TopologyService->>CloudSpanner: UPDATE claims SET lease_uuid=@lease_uuid, status='LEASE_DESTROYING'<br/>WHERE lease_uuid IS NULL AND creator_id=@creator_id (destroys)
-    Note over CloudSpanner: Primary key constraints + conditional updates enforce exclusivity
+    TopologyService->>CloudSpanner: INSERT INTO claims SET uuid=@uuid, bucket_type=@bucket_type, bucket_value=@bucket_value,<br/>bucket_value_normalized=@bucket_value_normalized, subject_type=@subject_type, subject_id=@subject_id,<br/>source_type=@source_type, source_id=@source_id, organization_id=@organization_id,<br/>lease_uuid=@lease_uuid, status='LEASE_CREATING', creator_id=@creator_id<br/>ON CONFLICT update in place WHERE creator_id=@creator_id AND lease_uuid IS NULL
+    TopologyService->>CloudSpanner: UPDATE claims SET lease_uuid=@lease_uuid, status='LEASE_DESTROYING'<br/>WHERE bucket_type=@bucket_type AND bucket_value_normalized=@bucket_value_normalized<br/>AND lease_uuid IS NULL AND creator_id=@creator_id (destroys)
+    Note over CloudSpanner: Unique index + conditional updates enforce exclusivity
     TopologyService->>CloudSpanner: COMMIT Transaction
     CloudSpanner-->>TopologyService: Success - All constraints satisfied
 
-    TopologyService-->>Rails: BeginUpdateResponse(lease_payload)
+    TopologyService-->>Rails: BeginUpdateResponse(lease_uuid)
 
     Rails->>RailsDB: Insert lease in cells_outstanding_leases
     Rails->>RailsDB: COMMIT Transaction
@@ -165,9 +175,9 @@ sequenceDiagram
     Rails->>TopologyService: CommitUpdate(lease_uuid)
 
     TopologyService->>CloudSpanner: BEGIN Transaction
-    TopologyService->>CloudSpanner: DELETE FROM claims WHERE status='LEASE_DESTROYING' AND lease_uuid=@lease_uuid AND creator_id=@creator_id
     TopologyService->>CloudSpanner: UPDATE claims SET lease_uuid=NULL, status='ACTIVE'<br/>WHERE status='LEASE_CREATING' AND lease_uuid=@lease_uuid AND creator_id=@creator_id
-    TopologyService->>CloudSpanner: DELETE FROM claim_leases WHERE uuid=@lease_uuid
+    TopologyService->>CloudSpanner: DELETE FROM claims WHERE status='LEASE_DESTROYING' AND lease_uuid=@lease_uuid AND creator_id=@creator_id
+    TopologyService->>CloudSpanner: DELETE FROM claim_leases WHERE uuid=@lease_uuid AND creator_id=@creator_id
     TopologyService->>CloudSpanner: COMMIT Transaction
 
     TopologyService-->>Rails: CommitUpdateResponse()
@@ -177,9 +187,9 @@ sequenceDiagram
 
 ### **詳細ステップ**
 
-1. **プリフライト検証**: Rails はすべてのモデルをローカルで検証し、バッチ claim リクエストを生成します
+1. **事前検証**：Rails はすべてのモデルをローカルで検証し、進行中のトランザクション内で保存して、claim のバッチリクエストを生成します
 2. **リース取得**: Topology Service の単一アトミックトランザクションがすべての claim のリースを取得します
-3. **ローカルデータベーストランザクションのコミット**: Rails はすべての変更を保存し、リーストラッキングレコードを作成します
+3. **ローカルデータベーストランザクションのコミット**：Rails はリース追跡レコードを作成し、すべての変更をコミットします
 4. **リースコミット**: Topology Service はすべての claim を確定し、リースを削除します
 5. **クリーンアップ**: Rails はローカルリーストラッキングレコードを削除します
 
@@ -196,25 +206,30 @@ User saves models → Rails DB Transaction → Rails validates → Model changes
 1. **ローカルデータベーストランザクション開始**: エンジニアが `User.save` を呼び出すと、Rails データベーストランザクションを開始します。
 1. **モデル検証**: Rails はまずモデルをローカルで検証します。
 1. **データベース更新**: Rails データベース内にレコードを挿入/更新します。まだコミットされていません。
-1. **Claim 生成**: 変更された各一意の属性に対して、作成/破棄 claim を生成します。
-1. **バッチ収集**: 複数のモデルが保存される場合、すべての claim を一緒に収集します。
-1. **Topology Service 呼び出し**: ローカル DB トランザクション**前に**すべての claim とともに `BeginUpdate()` リクエストを送信します。
+1. **claim の生成**：変更された一意属性ごとに、`Cells::Claimable` の `after_save` と `before_destroy` コールバックが作成・削除の claim を生成します。
+1. **バッチへの集約**：複数のモデルを保存する場合は、すべての claim を、データベーストランザクションに紐付けた 1 つの `Cells::TransactionRecord` に集約します。
+1. **Topology Service の呼び出し**：ローカル DB トランザクションをコミットする直前に、すべての claim を含む `BeginUpdate()` リクエストを送信します。
 
 **この順序の理由:**
 
 - **早期失敗**: claim に競合がある場合、ローカル変更をコミットする前に失敗します。
 - **アトミック性**: すべての claim が成功するか、すべて失敗します
 - **効率性**: 複数のモデルに対する単一のネットワーク呼び出し。マルチリージョン書き込みの長い書き込みレイテンシのために重要です。
+- **短時間のリース**：コミット直前の最後のステップとしてリースを取得するため、`BeginUpdate()` から `CommitUpdate()` までの時間を短く保てます。
 
 **長いデータベーストランザクションの処理:**
 
-[データベーストランザクション中にネットワークリクエストを送信することはアンチパターン](https://docs.gitlab.com/development/database/transaction_guidelines/#dangerous-example-third-party-api-calls)とみなされています。
-これは私たちが取るリスクであるとデータベースフレームワークチームから[明示的な承認](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/issues/488#note_2777159474)を得ています。
-次のメカニズムが整っている限り:
+[データベーストランザクション中のネットワークリクエストの送信はアンチパターン](https://docs.gitlab.com/development/database/transaction_guidelines/#dangerous-example-third-party-api-calls)とされています。
+私たちはこのリスクを取ることについてデータベースフレームワークチームから[明示的な承認](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/issues/488#note_2777159474)を得ており、その判断は [ADR 021：データベーストランザクション内の claim](decisions/021_claims_in_database_transaction.md)に記録されています。
+次の仕組みを設けています。
 
-1. データベーストランザクション中の Topology Service リクエストへのハードタイムアウト。
-1. 特に最初は増分的に増加するフィーチャーフラグの後ろの Claim。
-1. データベーストランザクション中に Topology Service への同時リクエストを 300 件のみに制限するサーキットブレーカーパターン。
+1. データベーストランザクション中の Topology Service へのリクエストには厳格なタイムアウトを設けます。
+   リクエストごとの期限は 0.3 秒です。Rake タスク、Rails runner、Rails コンソールでは 2 秒です。
+1. claim はフィーチャーフラグで制御します。新たに claim の対象とする属性ごとに専用のフィーチャーフラグを設け、本番環境で属性を検証した後にフラグを削除します。
+1. サーキットブレーカーパターンで、Cell 全体から Topology Service に送る `BeginUpdate()`、`CommitUpdate()`、`RollbackUpdate()` の同時リクエスト数を制限します。
+   上限はアプリケーション設定 `topology_service_concurrency_limit` で指定します（デフォルトは 40）。運用用のフィーチャーフラグ `topology_service_concurrency_limit` が有効な場合は上限を超えたリクエストを拒否し、無効な場合はログへの記録のみを行います。
+1. Puma または Sidekiq のワーカーの起動時に長時間使用する gRPC 接続を確立し、維持します。これにより、claim のリクエストに割り当てられた時間を接続のハンドシェイクに費やさずに済みます。
+   Rake タスク、Rails runner、Rails コンソールでは、最初のリクエスト時に接続します。
 
 #### **フェーズ 2: Topology Service でのアトミックリース作成**
 
@@ -224,16 +239,21 @@ BeginUpdate() → Single transaction → Database constraints + lease exclusivit
 
 **Topology Service での `BeginUpdate()` で何が起こるか:**
 
-1. **リースレコード**: フルペイロードとともに `claim_leases` に挿入します
-2. **Claim の作成**: `status='LEASE_CREATING'` と lease_uuid を持つ新しい claim を挿入します
-    - (claim_type, claim_value) の主キー制約が重複を防ぎます
-    - **制約**: 作成はシステムに存在しない claim を参照しなければなりません
-3. **破棄のマーク**: リースされていない場合 (`lease_uuid IS NULL`) かつ `creator_id` がリクエストしている Cell と一致する場合**のみ**既存の claim を更新します
+1. **リクエストの検証**：作成対象のすべての claim の形式を検証し、すべての claim の値を正規化します（[claim の検証と正規化](https://gitlab.com/gitlab-org/cells/topology-service/-/blob/main/docs/claims.md)を参照）。
+   古い形式の値も削除できるように、削除対象の claim は検証しません。作成を受け付けるのは、Topology Service の設定に含まれる Cell からのリクエストのみです
+2. **バッチ内の重複排除**：作成操作が claim をその場で更新するため、作成操作と同じ claim（`bucket_type`、`bucket_value_normalized`）を参照する削除操作は取り除きます
+3. **リースレコード**：リースの UUID と作成者を `claim_leases` に挿入します
+4. **組織レコード**：各組織が初めて claim を取得するときに、呼び出し元の Cell をその組織のホーム Cell として `organizations` に記録します。デフォルト組織（ID 1）を記録するのは呼び出し元が Legacy Cell の場合のみです
+5. **claim の作成**：`status='LEASE_CREATING'` と lease_uuid を設定して新しい claim を挿入します
+    - （`bucket_type`、`bucket_value_normalized`）の一意インデックスにより重複を防ぎます
+    - **制約**：作成操作の対象は、システムに存在しない claim、またはコミット済みかつリースされておらず、リクエスト元の Cell が所有している claim に限られます
+    - 既存の claim がリクエスト元の Cell に属し、リースされていない場合は、その値とメタデータをその場で更新します。この claim は `ACTIVE` のままリースに紐付かず、`RollbackUpdate()` でも変更は元に戻りません
+6. **削除対象のマーク**：既存の claim がリースされておらず（`lease_uuid IS NULL`）、かつ `creator_id` がリクエスト元の Cell と一致する場合にのみ更新します
     - 条件付き更新により、同じオブジェクトへの並行操作がなく、作成者のみが破棄できることを確保します
     - **制約**: 破棄は、コミットされ、リースされておらず、リクエストする Cell によって所有されている claim を参照しなければなりません
-4. **バッチ検証**: 同じ claim（`claim_type`、`claim_value`）は、和解不能な状態遷移を避けるために 1 つの操作（作成または破棄）のみを持てます
-5. **リース排他性**: リースされていないオブジェクト（`lease_uuid IS NULL`）のみが新しい操作に対してオープンです
-6. **アトミック成功/失敗**: いずれかの操作が失敗した場合、トランザクション全体が自動的にロールバックされます
+    - 存在しない claim に対する削除操作は無視します
+7. **リースの排他性**：新しい操作の対象にできるのは、リースされていないオブジェクト（`lease_uuid IS NULL`）のみです
+8. **成功・失敗の原子性**：いずれかの操作が失敗すると、トランザクション全体を自動的にロールバックします
 
 **所有権ルール**:
 
@@ -263,10 +283,12 @@ Lease acquired → Create lease record in local database → Commit Transaction
 
 **リース取得後の理由:**
 
-- **安全性**: ローカル変更はグローバルな調整が成功した後にのみ発生します
+- **安全性**：グローバルな調整が成功した後にのみローカルの変更をコミットします
 - **追跡**: `lease_uuid` を `cells_outstanding_leases` に挿入することで、ローカルトランザクションが適切にコミットされたことが保証されます
 - **即時クリーンアップ**: Rails DB のリースレコードにより、トランザクション完了後の迅速なクリーンアップが可能になります
 - **ロールバック能力**: ローカル DB が失敗した場合、クリーンアップするための `lease_uuid` があります
+
+`cells_outstanding_leases` テーブルはメインデータベースにあるため、属性の claim を取得できるのはメインデータベースのトランザクション内に限られます。
 
 #### **フェーズ 4: リースコミット**
 
@@ -276,14 +298,14 @@ Local success → CommitUpdate() → Finalize claims → Remove lease
 
 **`CommitUpdate()` 前の Rails での何が起こるか:**
 
-1. **即時コミット**: `CommitUpdate()/RollbackUpdate()` は Rails の `after_commit`/`after_rollback` フックによってトリガーされます
-1. **非トランザクションチェック**: Rails はオープンなローカル DB トランザクションがないことを確認します
-1. **Rails チェック**: `CommitUpdate()` を行う前に、Rails は `cells_outstanding_leases` をチェックしてトランザクションが正常にコミットされたことを確認します
+1. **即時コミット**：データベーストランザクションの終了直後に、Rails は `Cells::TransactionRecord` のトランザクションコールバック `committed!`/`rolledback!` を実行し、これを契機に `CommitUpdate()/RollbackUpdate()` を呼び出します
+1. **再試行回数の制限**：タイムアウト時や Topology Service が利用できない場合は、リクエストを 1 回再試行します
+1. **失敗の分離**：`CommitUpdate()/RollbackUpdate()` が失敗した場合はエラートラッキングに報告し、ユーザーのリクエストは失敗させません。リースは失われたトランザクションの回復で処理するため、未処理のまま残ります
 
 **Topology Service での `CommitUpdate()` で何が起こるか:**
 
+1. **作成の確定**：`UPDATE claims SET lease_uuid=NULL, status='ACTIVE' WHERE status='LEASE_CREATING' AND lease_uuid=@lease_uuid`
 1. **破棄の処理**: `DELETE claims WHERE status='LEASE_DESTROYING' AND lease_uuid=@lease_uuid`
-1. **作成の確定**: `UPDATE claims SET lease_uuid=NULL, status='ACTIVE' WHERE status='LEASE_CREATING' AND lease_uuid=@lease_uuid`
 1. **リースクリーンアップ**: `DELETE FROM claim_leases WHERE uuid=@lease_uuid`
 1. **Rails クリーンアップ**: Rails は `cells_outstanding_leases` レコードを削除します
 
@@ -291,7 +313,7 @@ Local success → CommitUpdate() → Finalize claims → Remove lease
 
 - **耐久性**: 作成は永続化され、破棄が実行されます
 - **即時クリーンアップ**: リースは成功完了後すぐに削除されます
-- **冪等性**: CommitUpdate は安全にリトライできます - 操作は冪等です
+- **安全な再試行**：CommitUpdate は安全に再試行できます。すでにコミットまたはロールバックされたリースへのリクエストは、何も変更せずに `NOT_FOUND` を返します
 
 ## 参加者ごとの用語
 
@@ -310,9 +332,6 @@ CREATE TABLE cells_outstanding_leases (
 
 ALTER TABLE ONLY cells_outstanding_leases
     ADD CONSTRAINT cells_outstanding_leases_pkey PRIMARY KEY (uuid);
-
--- Indexes for performance and operational queries
-CREATE INDEX idx_cells_outstanding_leases_created ON cells_outstanding_leases(created_at);
 ```
 
 #### **モデル定義**
@@ -320,101 +339,123 @@ CREATE INDEX idx_cells_outstanding_leases_created ON cells_outstanding_leases(cr
 ```ruby
 # Rails ActiveRecord concern for handling distributed claims
 module Cells::Claimable
-  # Configure claimable attributes with their bucket types
-  def cells_claims_attribute(attribute_name, type:)
+  # Configure claimable attributes with their claim types
+  # - feature_flag: optional feature flag that gates claiming of the attribute during rollout
+  # - if: optional lambda receiving the record, to skip claiming of specific records
+  # - value: optional lambda receiving the column value, to transform it before claiming
+  def cells_claims_attribute(name, type:, feature_flag: nil, value: nil, **options)
 
   # Configure metadata for claims (subject and source information)
-  def cells_claims_metadata(subject_type:, subject_key: nil, source_type:)
+  # - source_type: defaults to the RAILS_TABLE_<TABLE_NAME> of the model
+  # - organization_key: defaults to a key derived from the sharding key of the table
+  def cells_claims_metadata(subject_type:, subject_key:, source_type: nil, organization_key: nil)
+
+  # Configure the records that are verified and backfilled (defaults to all records)
+  def cells_claims_scope(&block)
 end
 
 # Example model implementations
 class Route < ApplicationRecord
   include Cells::Claimable
 
-  cells_claims_metadata subject_type: CLAIMS_SUBJECT_TYPE::GROUP,
-                        subject_key: :namespace_id,
-                        source_type: CLAIMS_SOURCE_TYPE::RAILS_TABLE_ROUTES
+  # Only top-level routes are claimed
+  cells_claims_attribute :path, type: CLAIMS_CLAIM_TYPE::CLAIM_TYPE_ROUTE,
+    value: ->(path) { Gitlab::Routing::OrganizationsHelper.unprefixed_route_path(path) },
+    if: ->(record) { Gitlab::Routing::OrganizationsHelper.unprefixed_route_path(record.path).exclude?('/') }
 
-  cells_claims_attribute :path, type: CLAIMS_BUCKET_TYPE::ROUTES
+  cells_claims_metadata subject_type: CLAIMS_SUBJECT_TYPE::NAMESPACE, subject_key: :namespace_id
 end
 
 class User < ApplicationRecord
   include Cells::Claimable
 
-  cells_claims_metadata subject_type: CLAIMS_SUBJECT_TYPE::USER,
-                        subject_key: :id,
-                        source_type: CLAIMS_SOURCE_TYPE::RAILS_TABLE_USERS
+  cells_claims_attribute :id, type: CLAIMS_CLAIM_TYPE::CLAIM_TYPE_USER_ID
+  cells_claims_attribute :username, type: CLAIMS_CLAIM_TYPE::CLAIM_TYPE_USERNAME
 
-  cells_claims_attribute :username, type: CLAIMS_BUCKET_TYPE::UNSPECIFIED
+  cells_claims_metadata subject_type: CLAIMS_SUBJECT_TYPE::ORGANIZATION, subject_key: :organization_id
 end
 ```
 
 #### **操作**
 
 - **Claim 生成**: モデル変更から一意の属性を抽出し、作成/破棄 claim にします
-- **バッチ収集**: 複数のモデルからの claim を単一の BeingUpdateRequest に集約します
-- **バッチ検証**: バッチ内の作成と破棄が異なる claim を参照することを確認してモデリングの競合を避けます
+- **バッチへの集約**：複数のモデルからの claim を 1 つの BeginUpdateRequest にまとめます
+- **変更のない claim**：列の値を変更しても `value:` で変換した結果が同じ claim に対応する場合など、claim の値が変わらない属性はスキップします
 - **リーストラッキング**: 調整とクリーンアップのために lease_uuid をローカルに保存します
 - **即時クリーンアップ**: コミット/ロールバック成功後にリースレコードを削除します
-- **エラーハンドリング**: gRPC エラーを Rails の検証エラーに変換します
+- **エラー処理**：gRPC エラーを作成対象のレコードの Rails バリデーションエラーに変換し、`Cells::TransactionRecord::Error`（`ALREADY_EXISTS` の場合は `AlreadyClaimedError`）を送出してローカルデータベーストランザクションをロールバックします。
+  この例外は `save` から呼び出し元に伝播するため、呼び出し元が例外を捕捉した場合にのみバリデーションエラーがユーザーに届きます。claim を持つモデルを保存する呼び出し元は、`Cells::TransactionRecord::Error` を捕捉する必要があります
+- **組織**：フィーチャーフラグ `cells_claims_organization_id_in_begin_update` が有効な場合、作成操作ごとに claim を所有する組織の `organization_id` を送信します
 
 ### **バックグラウンド調整**
 
 #### **Rails 主導のクリーンアッププロセス**
 
-```ruby
-# Rails-driven cleanup with idempotent Topology Service operations
-class ClaimsLeaseReconciliationService
-  LEASE_STALENESS_THRESHOLD = 10.minutes  # Consider lease stale if older than threshold
+調整プロセスでは、Rails（ローカル）と Topology Service（リモート）でのリースの状態に基づいて、そのリースの処理を決定します。
+作成から `LEASE_STALENESS_THRESHOLD` を超えたリースは古いとみなします。
 
-  def self.reconcile_outstanding_leases
-    topology_service = Gitlab::Cells::TopologyServiceClient.new
+| ローカル / リモート | アクティブ | 古い | 存在しない |
+|----------------|--------|-------|---------|
+| **アクティブ** | 何もしない | 何もしない | 何もしない |
+| **古い** | コミット | コミット | ローカルのリースを削除 |
+| **存在しない** | 何もしない | ロールバック | 無視 |
+
+```ruby
+# Condensed version of Cells::Leases::ReconciliationService
+class ReconciliationService
+  LEASE_STALENESS_THRESHOLD = 5.minutes         # Consider lease stale if older than threshold
+  LIMIT = 100                                   # Number of leases per page
+  ORPHANED_LEASE_CLEANUP_THRESHOLD = 1.hour     # Delete local leases without TS counterparts if older than threshold
+  LEASE_LIST_WINDOW = 2.hours                   # Regular runs only list leases created within this window
+
+  # full_scan: false lists leases created within LEASE_LIST_WINDOW, which is cheap.
+  # full_scan: true lists every lease, and is the only mode that can clean up orphaned
+  # local leases, because it needs a complete view of what exists on TS.
+  # Cells::LostTransactionRecoveryWorker runs every minute, with a full scan once an hour.
+  def execute(full_scan: false)
+    reconcile_leases(full_scan: full_scan)
+    cleanup_orphaned_leases if full_scan
+  end
+
+  def reconcile_leases(full_scan:)
     cursor = nil
+    created_after = full_scan ? nil : LEASE_LIST_WINDOW.ago
 
     loop do
       # Get leases from Topology Service with cursor-based pagination
-      response = topology_service.list_outstanding_leases(
-        ListOutstandingLeasesRequest.new(
-          cell_id: current_cell_id,
-          cursor: cursor
-        )
-      )
+      response = claim_service.list_leases(cursor: cursor, limit: LIMIT, created_after: created_after)
+      ts_leases = response.leases
+      break if ts_leases.empty?
 
-      break if response.leases.empty?
+      @ts_lease_uuids.merge(ts_leases.map { |lease| lease.uuid.value })
 
-      # Process active leases: commit if they exist locally
-      local_active_leases = LeasesOutstanding.where(lease_uuid: response.leases.pluck(:lease_uuid)).pluck(:lease_uuid)
+      rails_leases = Cells::OutstandingLease.by_uuid(ts_leases.map { |lease| lease.uuid.value }).index_by(&:uuid)
+      ts_only_leases = ts_leases.reject { |lease| rails_leases.include?(lease.uuid.value) }
+      stale_before = LEASE_STALENESS_THRESHOLD.ago
 
-      local_active_leases.each do |lease_uuid|
-        topology_service.commit_update(CommitUpdateRequest.new(cell_id: current_cell_id, lease_uuid: lease_uuid))
-        LeasesOutstanding.find_by(lease_uuid: lease_uuid)&.destroy!
+      # Stale leases that exist locally: the local transaction was committed, commit the lease
+      rails_leases.each_value.select { |lease| lease.created_at < stale_before }.each do |lease|
+        claim_service.commit_update(lease.uuid)
+        lease.delete
       end
 
-      # Find stale leases that are missing locally
-      now = Time.current
-      local_active_leases = local_active_leases.to_set
-      stale_leases = response.leases
-        .reject { |lease| local_active_leases.include?(lease.lease_uuid) }
-        .select { |lease| lease.created_at.to_time < (now - LEASE_STALENESS_THRESHOLD) }
-
-      # Process stale leases: rollback all (idempotent)
-      stale_leases.each do |lease|
-        topology_service.rollback_update(RollbackUpdateRequest.new(cell_id: current_cell_id, lease_uuid: lease.lease_uuid))
-        # Clean up any local record that might exist
-        LeasesOutstanding.find_by(lease_uuid: lease.lease_uuid)&.destroy!
+      # Stale leases that are missing locally: the local transaction was lost, rollback the lease
+      ts_only_leases.select { |lease| lease.created_at.to_time < stale_before }.each do |lease|
+        claim_service.rollback_update(lease.uuid.value)
       end
 
       # Update cursor for next iteration
-      cursor = response.next_cursor
+      cursor = response.next
       break if cursor.blank?  # No more pages
     end
+  end
 
-    # Exception case: leases missing from TS but present locally
-    # This might happen during "Scenario 5A: Failed to Delete Local Lease Record"
-    stale_local_leases = LeasesOutstanding.where('created_at < ?', Time.current - LEASE_STALENESS_THRESHOLD)
-    if stale_local_leases.exists?
-      Rails.logger.error "Found #{stale_local_leases.count} stale local leases without TS counterparts"
-      stale_local_leases.destroy_all
+  # Exception case: leases missing from TS but present locally
+  # This might happen during "Scenario 5A: Failed to Delete Local Lease Record"
+  def cleanup_orphaned_leases
+    Cells::OutstandingLease.created_before(ORPHANED_LEASE_CLEANUP_THRESHOLD.ago).each_batch(of: LIMIT) do |batch|
+      orphaned_leases = batch.reject { |lease| @ts_lease_uuids.include?(lease.uuid) }
+      Cells::OutstandingLease.delete(orphaned_leases.map(&:uuid))
     end
   end
 end
@@ -424,9 +465,10 @@ end
 
 - **主なクリーンアップ**: Rails は未処理リースのクリーンアップに責任があります
 - **カーソルベースのページネーション**: 無限ループなしにすべてのリースを反復することを保証します
-- **冪等操作**: Topology Service の CommitUpdate/RollbackUpdate 操作は冪等です
-- **陳腐化ベースのクリーンアップ**: しきい値より古いリースは陳腐化とみなされます（ローカルプロパティ）
-- **完全な処理**: 前進を確保するために陳腐化したリースとアクティブなリースの両方が処理されます
+- **取得期間の限定**：通常の実行では最近作成されたリースのみを一覧取得するため、Cloud Spanner は大量に蓄積した削除済みリースを読み飛ばせます。古いリースは 1 時間ごとの全件スキャンで取りこぼしを防ぎます
+- **安全な反復実行**：すでに処理が完了したリースに対する Topology Service の CommitUpdate/RollbackUpdate 操作は何も変更しません
+- **経過時間に基づくクリーンアップ**：しきい値より前に作成されたリースを古いとみなします（ローカルでの判定）。処理中のリクエストに干渉しないよう、コミットとロールバックはいずれもしきい値を超えるまで待ちます
+- **エラーの分離**：あるリースのコミットやロールバックが失敗した場合は、その失敗を報告し、他のリースの処理を続行します
 - **例外処理**: 対応する TS リースのないローカルリースはシステムの問題を示します
 - **即時クリーンアップ**: リースはすぐに削除されます
 
@@ -434,19 +476,19 @@ end
 
 ### **概要**
 
-データ検証プロセスは、Topology Service のグローバル claim 状態と各 Cell のローカルデータベースレコードの間の一貫性を確保します。これは Cell が開始するプロセスで、定期的に不一致を検出して調整します。
+データ検証プロセスは、Topology Service が管理するグローバルな claim の状態と、各 Cell のローカルデータベースのレコードとの整合性を確保します。各 Cell がこのプロセスを定期的に起動し、不一致を検出して解消します。また、属性が新たに claim の対象になったときは、同じプロセスで既存レコードの claim をバックフィルします。
 
 ```mermaid
 flowchart TD
     A[Scheduled Verification] --> B[For Each Model Class]
-    B --> C[List Claims from TS by Table]
-    C --> D[Process Claims in ID Ranges]
+    B --> C[Fetch Next Batch of Local Records]
+    C --> D[List Claims from TS for the Same ID Range]
     D --> E[Compare with Local Records]
     E --> F[Identify Discrepancies]
     F --> G[Filter Recent Records]
     G --> H[Execute Corrections]
     H --> I[Next Range]
-    I --> J{More Ranges?}
+    I --> J{More Local Records?}
     J -->|Yes| C
     J -->|No| K[Next Model]
     K --> B
@@ -460,182 +502,176 @@ flowchart TD
 
 ### **コア検証プロセス**
 
-システムはカーソルベースのページネーションを使用して TS から ID 範囲で claim を取得し、効率的なハッシュベースの照合を使用してローカルレコードと比較します。3 種類の不一致が検出されます: TS で欠落している claim、異なる claim 値、TS に余分な claim。最近のレコード（1 時間以内）は一時的な変更を修正することを避けるためにスキップされます。
+システムはモデルのローカルレコードを主キー順に、1000 件ずつのバッチで処理します。バッチごとに同じ ID 範囲の claim を TS から取得し、ハッシュを使ってローカルレコードと効率よく照合します。検出する不一致は、TS に claim がない、claim の値やメタデータが異なる、TS に余分な claim がある、の 3 種類です。一時的な変更を修正してしまわないよう、直近 1 時間に変更されたレコードはスキップします。
 
-オプションとして、gRPC ストリーミングを使用して特定のカーソルからストリーミングレプリケーションを再開しながらレコードをライブで取得することができます。
+モデルの検証は次のように行います。
+
+- 同時に 1 つのワーカーだけがモデルを検証するように、排他的なリースのもとで実行します。
+- 1 回の実行時間の上限は 4 分 30 秒です。ワーカーはバッチごとに最後に処理した ID を Redis に保存し、その ID から再開するように自分自身を再びキューに入れます。
+- 有効な属性のみを処理します。無効なフィーチャーフラグで制御されている属性には、バックフィルも修正も行いません。
+- 想定どおりに欠落した `organization_id` をバックフィルする場合を除き、各不一致をエラートラッキングに報告します。
 
 ### 高レベルの擬似コード
 
 ```ruby
+# Condensed version of Cells::Claims::VerificationService
+
 # Configuration
-BATCH_SIZE = 1000
-RECENT_RECORD_THRESHOLD = 1 hour  # Skip recent records to avoid race conditions
+LIMIT = 1000
+RECENTLY_CHANGED_THRESHOLD = 1.hour  # Skip recent records to avoid race conditions
+MAX_RECORDS_PER_CHUNK = 2000         # Maximum number of creates and destroys per BeginUpdate
 
-# Main verification process - runs for each claimable model/source type
-def verify_claims_for_source(source_type)
-    cursor = 0
-
+# Main verification process - runs for each claimable model
+def verify_claims_for_model(model, start_id)
     loop do
+        # Fetch next batch from Rails, limited to the records in `cells_claims_scope`
+        local_records = model.cells_claims_scope.where("id > ?", start_id).order(:id).limit(LIMIT)
+        break if local_records.empty?
 
-        # Fetch next batch from TS (skips gaps automatically in case where sparse source_ids are present in TS)
-        ts_records = TS.ListRecords(
-            cell_id: current_cell_id,
-            source_type: source_type,
-            id_gt: cursor,
-            limit: BATCH_SIZE,
-        )
+        # Use max ID from the Rails batch to bound the TS query
+        last_id = local_records.last.id
 
-        # If TS has no records in this range, switch to backfill mode
-        # This handles both:
-        #   - Initial backfill (TS is empty)
-        #   - Tail backfill (Rails has more records than TS)
-        if ts_records.empty?
-            backfill_from_rails(source_type, cursor)
-            break
-        end
-
-        # Use max ID from TS response to bound Rails query
-        # This catches Rails records in any gaps TS skipped over
-        max_ts_id = ts_records.max_by(&:source_id).source_id
-
-        # Fetch Rails records in the same ID range
-        rails_records = Rails.GetRecordsForSource(source_type, id_gt: cursor, id_lte: max_ts_id)
+        # Fetch TS records in the same ID range
+        ts_records = list_ts_records(model, start_id, last_id)
 
         # Build lookup maps for O(1) comparison
-        ts_map = ts_records.index_by(&:source_id)
-        rails_map = rails_records.index_by(&:id)
+        # Skip recent Rails records to avoid interfering with in-flight transactions
+        # Both maps are keyed by the serialized primary key, as stored in TS
+        local_by_id = local_records.reject { |r| recently_changed?(r) }.index_by { |r| to_bytes(r.id) }
+        # A Rails record can have many claims in TS, one for each claimed attribute
+        ts_by_id = ts_records.group_by { |r| r.metadata.source.rails_primary_key_id }
 
-        # Collect discrepancies by type for batch processing
-        missing_in_ts = []      # Exists in Rails, not in TS
-        different_records = []  # Exists in both, but data differs
-        extra_in_ts = []        # Exists in TS, not in Rails
+        creates = []
+        destroys = []
 
-        # Get union of all IDs from both sources
-        all_ids = ts_map.keys | rails_map.keys
+        local_by_id.each do |id, local_record|
+            matched_ts_records = ts_by_id.delete(id)
 
-        all_ids.each do |id|
-            ts_record = ts_map[id]
-            rails_record = rails_map[id]
-
-            # Skip recent Rails records to avoid interfering with in-flight transactions
-            next if rails_record && rails_record.created_at > (Time.current - RECENT_RECORD_THRESHOLD)
+            if matched_ts_records.nil?
+                # Missing in TS - backfill, or shouldn't happen during normal operation
+                creates.concat(local_record.cells_claims_metadata)
+                next
+            end
 
             # Skip recent TS records for the same reason
-            next if ts_record && ts_record.created_at > (Time.current - RECENT_RECORD_THRESHOLD)
+            next if matched_ts_records.any? { |r| recently_changed?(r) }
 
-            if ts_record && rails_record
-                unless records_match?(ts_record, rails_record)
+            ts_by_claim_type = matched_ts_records.index_by { |r| r.metadata.claim.claim }
+
+            local_record.cells_claims_metadata.each do |local_meta|
+                ts_record = ts_by_claim_type.delete(claim_type_of(local_meta))
+
+                if ts_record.nil?
+                    # Attribute missing in TS
+                    creates << local_meta
+                elsif !metadata_in_sync?(local_meta, ts_record.metadata)
                     # Data mismatch - Rails is authoritative
-                    different_records << { ts: ts_record, rails: rails_record }
+                    destroys << ts_record.metadata
+                    creates << local_meta
                 end
+            end
 
-            elsif rails_record && !ts_record
-                # Missing in TS - shouldn't happen during normal operation
-                log_exception(source_type, id)
-                missing_in_ts << rails_record
+            # Claims in TS for attributes that are not claimed (anymore) by the local record
+            destroys.concat(ts_by_claim_type.values.map(&:metadata))
+        end
 
-            elsif ts_record && !rails_record
-                # Orphan in TS - needs cleanup
-                extra_in_ts << ts_record
+        # Orphans in TS (no local record, or the local record is outside of `cells_claims_scope`) - need cleanup
+        # The claims of recent Rails records are also still in this map, as those records were
+        # removed from `local_by_id` above. Only the age of the TS claim protects them here
+        ts_by_id.each_value do |orphaned_ts_records|
+            orphaned_ts_records.each do |r|
+                destroys << r.metadata unless recently_changed?(r)
             end
         end
 
         # Process discrepancies using BeginUpdate/CommitUpdate pattern
-        # Each correction type is processed separately for clarity and error isolation
+        commit_changes(creates: creates, destroys: destroys)
 
-        if missing_in_ts.any?
-            # Create missing records in TS
-            # Note: May fail if record was claimed by another cell - requires manual intervention
-            TS.begin_update_and_commit(creates: missing_in_ts)
-        end
-
-        if different_records.any?
-            # Update requires destroy + create (no direct update API)
-            # Non-atomic: if create fails after destroy, record is lost until next verification
-            ts_records_to_destroy = different_records.map { |r| r[:ts] }
-            rails_records_to_create = different_records.map { |r| r[:rails] }
-
-            TS.begin_update_and_commit(destroys: ts_records_to_destroy)
-            TS.begin_update_and_commit(creates: rails_records_to_create)
-        end
-
-        if extra_in_ts.any?
-            # Remove orphaned records from TS
-            TS.begin_update_and_commit(destroys: extra_in_ts)
-        end
+        # Persist progress, to continue from here in the next run
+        save_last_processed_id(last_id)
+        break if over_time?
 
         # Move to next range
-        cursor = max_ts_id
+        start_id = last_id
     end
 end
 
 
-# Backfill function - creates all Rails records beyond start_id in TS
-# Used for initial population and catching up when Rails is ahead of TS
-def backfill_from_rails(source_type, start_id)
-    cursor = start_id
+# Fetches all TS records of the model in the (start_id, end_id] range
+def list_ts_records(model, start_id, end_id)
+    records = []
+    source_id_gt = to_bytes(start_id)
 
     loop do
-        # Fetch Rails records in batches to manage memory
-        batch = Rails.GetRecordsForSource(
-            source_type,
-            id_gt: cursor,
-            order_by: :id,
-            limit: 1000
+        response = TS.ListRecords(
+            cell_id: current_cell_id,
+            source_type: model.cells_claims_source_type,
+            claim_types: enabled_claim_types(model),
+            source_id_gt: source_id_gt,
+            source_id_lte: to_bytes(end_id)
         )
 
-        break if batch.empty?
+        records.concat(response.records)
 
-        # Skip recent records during backfill as well
-        records_to_create = batch.reject { |r| r.created_at > (Time.current - RECENT_RECORD_THRESHOLD) }
+        # TS limits the number of records and the size of a response
+        break unless response.truncated
 
-        TS.begin_update_and_commit(creates: records_to_create) if records_to_create.any?
-
-        cursor = batch.last.id
+        source_id_gt = response.records.last.metadata.source.rails_primary_key_id
     end
+
+    records
 end
 
 
-# Helper: Compare TS record with Rails record
-# Returns true if all claim-relevant fields match
-def records_match?(ts_record, rails_record)
-    ts_record.metadata == rails_record.metadata
+# Helper: Checking updated_at covers both recently created and recently updated records
+def recently_changed?(record)
+    record.updated_at > (Time.current - RECENTLY_CHANGED_THRESHOLD)
 end
 
 
 # Helper: BeginUpdate followed by immediate CommitUpdate
-# Used by verification since there are no local DB changes to coordinate
-def TS.begin_update_and_commit(creates: [], destroys: [])
-    response = TS.BeginUpdate(
-        cell_id: current_cell_id,
-        creates: creates,
-        destroys: destroys
-    )
+# Used by verification and bulk claiming since there are no local DB changes to coordinate
+# Creates and destroys are split into chunks to fit the gRPC message size and deadline.
+# The chunks are filled with the creates first, so the destroy and the create of a changed
+# claim can be in different chunks. The later destroy then removes the claim again
+def commit_changes(creates: [], destroys: [])
+    chunk_records(creates, destroys).each do |create_chunk, destroy_chunk|
+        response = TS.BeginUpdate(
+            cell_id: current_cell_id,
+            create_records: create_chunk,
+            destroy_records: destroy_chunk
+        )
 
-    TS.CommitUpdate(
-        cell_id: current_cell_id,
-        lease_uuid: response.lease_uuid
-    )
+        TS.CommitUpdate(
+            cell_id: current_cell_id,
+            lease_uuid: response.lease_uuid
+        )
+    end
 end
 ```
 
 ### **主要な動作**
 
-- **範囲ベースの処理**: TS は ID 範囲（start_range から end_range）で claim を返し、ローカルクエリは正確な範囲と一致します
-- **ハッシュベースの照合**: claim_key を使用した O(1) ルックアップ、処理済みの claim は delete() で削除
+- **範囲に基づく処理**：Rails はローカルレコードを ID の範囲ごとに処理し、TS はソース ID がまったく同じ範囲にある claim を返します
+- **ローカルレコードによる範囲の制限**：範囲はローカルレコードによって決まります。ローカルの最大 ID を超えるソース ID を持つ TS の claim は、どの範囲にも含まれません
+- **ハッシュを使った照合**：ソース ID と claim の種類を使い O(1) で検索し、処理済みの claim は delete() で取り除きます
 - **3 方向比較**: 欠落（ローカルのみ）、異なる（両方存在、データが異なる）、余分（TS のみ）
-- **最近のレコード保護**: 一時的な競合を避けるためにしきい値内に作成されたレコードをスキップ
-- **バッチ修正**: すべての修正に BeginUpdate/CommitUpdate パターンを使用し、不一致タイプごとに個別のバッチ
-- **カーソルページネーション**: ギャップや重複なしにすべてのレコードを自動的に進める
+- **最近のレコードの保護**：一時的な競合を避けるため、しきい値の期間内に変更されたレコードをスキップします
+- **バッチ修正**：すべての修正に BeginUpdate/CommitUpdate パターンを使います。バッチ内の修正を複数のまとまりに分け、それぞれを個別の `BeginUpdate()` で送信します。変更された claim は削除して作成し直します。両操作が同じまとまりに含まれていれば、Topology Service はその場で claim を更新します。別々に送信すると、後から実行される削除操作で claim が消え、次回の実行まで復元されません。[gitlab-org/gitlab!281615](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/281615)はこれを防ぐための提案です
+- **再開可能**：最後に処理した ID を永続化するため、次回は最初からやり直さずに、その続きから処理できます
 
 ### **最近のレコード保護**
 
 検証システムは一時的な変更を修正することを防ぎます。
 
-- **設定可能なしきい値**: `RECENT_RECORD_THRESHOLD = 1.hour`（調整可能）
-- **ローカルレコード保護**: `created_at` がしきい値内の場合、レコード全体をスキップ
-- **Claim 比較保護**: ローカルまたは TS の claim が最近の場合、修正をスキップ
+- **しきい値**：`RECENTLY_CHANGED_THRESHOLD = 1.hour`
+- **ローカルレコードの保護**：`updated_at` がしきい値の期間内にあるローカルレコードを比較対象から除外します。そのレコードの claim は作成も変更もしません
+- **claim の比較時の保護**：対象レコードの TS の claim が 1 つでも最近変更されていれば、修正をスキップします
 - **余分な Claim 保護**: 最近の TS claim を削除からフィルタリング
+
+ローカルレコードの保護は、最近変更されたローカルレコードに対応する TS の既存の claim には及びません。そのレコードは比較対象から除外されるため、対応する TS の claim は余分な claim として扱われ、余分な claim に対する保護のみが適用されます。
+たとえば claim の対象外の列が最近更新された場合、ローカルレコードがまだ存在していても、しきい値の期間内に変更されていない TS の claim は削除されます。
+ローカルレコードが最近のものとみなされなくなれば、その後の検証で claim を再び作成します。
 
 **利点:**
 
@@ -647,78 +683,125 @@ end
 
 #### **Cloud Spanner スキーマ**
 
+本番環境では Cloud Spanner を使用します。Topology Service は同じストアを PostgreSQL にも実装しており、ローカル開発ではこちらを使用します。
+
 ```sql
+-- Outstanding leases table
+-- This table is insert/delete-only: rows are never updated
+CREATE TABLE claim_leases (
+  uuid STRING(36) NOT NULL,                        -- UUID of the lease
+  created_at TIMESTAMP NOT NULL DEFAULT (CURRENT_TIMESTAMP()),
+  updated_at TIMESTAMP NOT NULL DEFAULT (CURRENT_TIMESTAMP()),
+  creator_id STRING(128) NOT NULL,                 -- Creator (cell) ID that owns the lease, in the `cell/<id>` format
+) PRIMARY KEY (uuid); -- used to quickly fetch the correct lease_uuid during commitUpdate
+
+-- Indexes to list the leases of a cell
+CREATE INDEX idx_claim_leases_creator_id_created_at_uuid
+ON claim_leases(creator_id, created_at, uuid) STORING (updated_at); -- used by ListLeases with `created_after`
+
+CREATE INDEX idx_claim_leases_creator_id_uuid
+ON claim_leases(creator_id, uuid) STORING (created_at, updated_at); -- used by ListLeases without `created_after`
+
+-- Home cell of each organization, recorded when the organization makes its first claim
+CREATE TABLE organizations (
+  organization_id INT64 NOT NULL,
+  cell_id INT64 NOT NULL,
+) PRIMARY KEY (organization_id);
+
 -- Claims table with integrated lease tracking
 CREATE TABLE claims (
   uuid STRING(36) NOT NULL,                        -- UUID for internal tracking
-  bucket_type INT64 NOT NULL,                      -- Type of bucket (maps to protobuf Bucket.Type enum)
-  bucket_value STRING(1024) NOT NULL,              -- The actual value being claimed
-  subject_type INT64 NOT NULL,                     -- Type of subject (maps to protobuf Subject.Type enum)
-  subject_id STRING(128) NOT NULL,                 -- Subject identifier
+  bucket_type INT64 NOT NULL,                      -- Type of claim (maps to protobuf ClaimType enum)
   source_type INT64 NOT NULL,                      -- Database source type (maps to protobuf Source.Type enum)
-  source_id STRING(128) NOT NULL,                  -- Record ID in the source table
-  creator_id STRING(128) NOT NULL,                 -- Creator (cell) ID that created this claim
+  subject_type INT64 NOT NULL,                     -- Type of subject (maps to protobuf Subject.Type enum)
+  status INT64 NOT NULL DEFAULT (0),               -- 0: 'UNSPECIFIED', 1: 'ACTIVE', 2: 'LEASE_CREATING', 3: 'LEASE_DESTROYING'
   lease_uuid STRING(36),                           -- NULL for committed records, UUID for leased records
-  status INT64 NOT NULL DEFAULT 0,                 -- 0: 'UNSPECIFIED', 1: 'ACTIVE', 2: 'LEASE_CREATING', 3: 'LEASE_DESTROYING'
   created_at TIMESTAMP NOT NULL DEFAULT (CURRENT_TIMESTAMP()),
   updated_at TIMESTAMP NOT NULL DEFAULT (CURRENT_TIMESTAMP()),
+  bucket_value STRING(MAX) NOT NULL,               -- The actual value being claimed, as sent by the cell
+  source_id BYTES(16) NOT NULL,                    -- Record ID in the source table (big-endian integer or UUID)
+  subject_id STRING(128) NOT NULL,                 -- Subject identifier
+  creator_id STRING(128) NOT NULL,                 -- Creator (cell) ID that created this claim
+  bucket_value_normalized BYTES(10240) NOT NULL,   -- The canonical form of the value, used for uniqueness
+  organization_id INT64,                           -- Organization that owns the claim (optional)
+  CONSTRAINT fk_claims_lease_uuid FOREIGN KEY (lease_uuid) REFERENCES claim_leases(uuid) ON DELETE NO ACTION,
 ) PRIMARY KEY (uuid);
 
--- Unique index for bucket uniqueness (primary constraint for claim conflicts)
-CREATE UNIQUE INDEX idx_claims_bucket_value
-ON claims(bucket_type, bucket_value)
+-- Unique index for claim uniqueness (primary constraint for claim conflicts)
+CREATE UNIQUE INDEX idx_claims_bucket_value_normalized
+ON claims(bucket_type, bucket_value_normalized)
 STORING (creator_id); -- used for claim uniqueness and storing creator_id for faster classification
 
 -- Index for lease operations
 CREATE NULL_FILTERED INDEX idx_claims_lease_uuid
 ON claims(lease_uuid); -- used to quickly update the claims in the `commitUpdate`
 
+-- Index for the Data Verification Process
+CREATE INDEX idx_claims_on_source_type_creator_id_bucket_type_source_id
+ON claims(source_type, creator_id, bucket_type, source_id); -- used by ListRecords
+
+CREATE NULL_FILTERED INDEX idx_claims_organization_id
+ON claims(organization_id);
+
 -- CRITICAL CONSTRAINTS:
 -- 1. Objects with lease_uuid != NULL cannot be claimed by other operations
 -- 2. Only the cell that created a claim (creator_id) can destroy it
 -- These constraints prevent concurrent operations and unauthorized access
-
--- Outstanding leases table
-CREATE TABLE claim_leases (
-  uuid STRING(36) NOT NULL,                        -- UUID of the lease
-  creator_id STRING(128) NOT NULL,                 -- Creator (cell) ID that owns the lease
-  created_at TIMESTAMP NOT NULL DEFAULT (CURRENT_TIMESTAMP()),
-  updated_at TIMESTAMP NOT NULL DEFAULT (CURRENT_TIMESTAMP()),
-) PRIMARY KEY (uuid); -- used to quickly fetch the correct lease_uuid during commitUpdate
-
--- Foreign keys are used to ensure referential integrity between claims and claim_leases tables
 ```
+
+一意性は正規化後の値に対して保証します。たとえば、ユーザー名 `exampleUser` と `EXAMPLEUSER` は正規化すると同じ値になるため、同時には存在できません。
+検証と正規化の方法（文字列の小文字化、ビッグエンディアン整数への変換、SHA-256 ハッシュ化、文字列をそのまま使用）は、claim の種類ごとに定義します。詳細は [claim の検証と正規化](https://gitlab.com/gitlab-org/cells/topology-service/-/blob/main/docs/claims.md)を参照してください。
 
 #### **Protobuf 定義**
 
+以下は [`proto/types/v1/claim.proto`](https://gitlab.com/gitlab-org/cells/topology-service/-/blob/main/proto/types/v1/claim.proto)、
+[`proto/claims/v1/messages.proto`](https://gitlab.com/gitlab-org/cells/topology-service/-/blob/main/proto/claims/v1/messages.proto)、
+[`proto/claims/v1/service.proto`](https://gitlab.com/gitlab-org/cells/topology-service/-/blob/main/proto/claims/v1/service.proto)の定義を簡略化したものです。
+
 ```protobuf
 syntax = "proto3";
-package gitlab.cells.topology_service.claims.v1;
 
-import "google/protobuf/any.proto";
-import "google/protobuf/timestamp.proto";
-import "proto/types/v1/uuid.proto";
+// proto/types/v1/claim.proto
+package gitlab.cells.topology_service.types.v1;
 
-option go_package = "gitlab.com/gitlab-org/cells/topology-service/clients/go/proto/claims/v1;claims_proto";
-
-// Core message definitions
-message Bucket {
-  enum Type {
-    UNSPECIFIED = 0;
-    ROUTES = 1;
-    ORGANIZATION_PATH = 2;
-    REDIRECT_ROUTES = 3;
+// Claims are split into namespaces. A claimed value is guaranteed
+// to be unique across all cells within a namespace.
+message Claim {
+  // Each field represents a claim namespace, and the value in that namespace.
+  oneof claim {
+    string route = 1;
+    string organization_path = 2;
+    string redirect_route = 3;
+    string username = 4;
+    string email = 5;
+    int64 project_id = 6;
+    int64 namespace_id = 7;
+    // ... one field for each claim type
   }
-
-  Type type = 1;
-  string value = 2;
 }
 
+// The integer values match the field numbers of the Claim message.
+enum ClaimType {
+  CLAIM_TYPE_UNSPECIFIED = 0;
+  CLAIM_TYPE_ROUTE = 1;
+  CLAIM_TYPE_ORGANIZATION_PATH = 2;
+  CLAIM_TYPE_REDIRECT_ROUTE = 3;
+  CLAIM_TYPE_USERNAME = 4;
+  CLAIM_TYPE_EMAIL = 5;
+  CLAIM_TYPE_PROJECT_ID = 6;
+  CLAIM_TYPE_NAMESPACE_ID = 7;
+  // ... one value for each claim type
+}
+
+// proto/claims/v1/messages.proto
+package gitlab.cells.topology_service.claims.v1;
+
+// Core message definitions
 message Subject {
   enum Type {
     UNSPECIFIED = 0;
     ORGANIZATION = 1;
-    GROUP = 2;
+    NAMESPACE = 2;
     PROJECT = 3;
     USER = 4;
   }
@@ -734,19 +817,25 @@ message Source {
     RAILS_TABLE_EMAILS = 2;
     RAILS_TABLE_ROUTES = 3;
     RAILS_TABLE_PROJECTS = 4;
-    RAILS_TABLE_GROUPS = 5;
+    RAILS_TABLE_NAMESPACES = 5;
     RAILS_TABLE_ORGANIZATIONS = 6;
     RAILS_TABLE_REDIRECT_ROUTES = 7;
+    // ... one value for each Rails table with claims
   }
 
   Type type = 1;
-  int64 rails_primary_key_id = 2;
+  bytes rails_primary_key_id = 2;
 }
 
 message Metadata {
-  Bucket bucket = 1;
   Subject subject = 2;
   Source source = 3;
+  // claim is the claimed resource this metadata describes.
+  types.v1.Claim claim = 5;
+  // organization_id is the organization that owns the claim. Optional:
+  // absent or 0 stores NULL, and an update in place never clears an existing value.
+  // Ignored on BeginUpdateRequest.destroy_records.
+  int64 organization_id = 6;
 }
 
 message Record {
@@ -762,11 +851,19 @@ message Record {
   Status status = 4;
   optional types.v1.UUID lease_uuid = 5;
   google.protobuf.Timestamp created_at = 6;
+  google.protobuf.Timestamp updated_at = 7;
 }
 
+message LeaseRecord {
+  types.v1.UUID uuid = 1;
+  google.protobuf.Timestamp created_at = 2;
+  google.protobuf.Timestamp updated_at = 3;
+}
+
+// proto/claims/v1/service.proto
 // Service request/response messages
 message GetRecordRequest {
-  Bucket bucket = 1;
+  types.v1.Claim claim = 2;
 }
 
 message GetRecordResponse {
@@ -803,11 +900,9 @@ message ListLeasesRequest {
   int64 cell_id = 1;
   optional google.protobuf.Any next = 2;
   optional int32 limit = 3;
-}
-
-message LeaseRecord {
-  types.v1.UUID uuid = 1;
-  google.protobuf.Timestamp created_at = 2;
+  // When set, only return leases with created_at >= created_after.
+  // Keep it fixed for the whole pagination sequence and page with `next`.
+  optional google.protobuf.Timestamp created_after = 4;
 }
 
 message ListLeasesResponse {
@@ -818,16 +913,20 @@ message ListLeasesResponse {
 message ListRecordsRequest {
   int64 cell_id = 1;
   Source.Type source_type = 2;
-  optional google.protobuf.Any next = 3;
-  optional int32 limit = 4;
+  bytes source_id_gt = 4;
+  bytes source_id_lte = 5;
+  repeated types.v1.ClaimType claim_types = 6;
 }
 
 message ListRecordsResponse {
   repeated Record records = 1;
-  optional google.protobuf.Any next = 2;
+  // The response was cut short. Request again with source_id_gt set to the last returned source ID.
+  bool truncated = 2;
 }
 
 // Service definition
+// The requests of a cell are only allowed when `cell_id` matches the cell ID of the mTLS certificate.
+// GetRecord is only allowed with an administrative mTLS certificate.
 service ClaimService {
   rpc GetRecord(GetRecordRequest) returns (GetRecordResponse);
   rpc BeginUpdate(BeginUpdateRequest) returns (BeginUpdateResponse);
@@ -841,13 +940,15 @@ service ClaimService {
 #### **gRPC API の動作**
 
 - **BeginUpdate()**: バッチ操作のためにアトミックにリースを取得し、排他性制約を強制します
-  - **検証**: 作成と破棄が同じバッチ内の異なる claim を参照することを確保します
-  - **作成処理**: システムに存在しない新しい claim を挿入します
+  - **検証**：作成対象の claim を検証・正規化し、作成操作と同じ claim を参照する削除操作を取り除きます
+  - **作成処理**：システムに存在しない claim は新たに挿入し、リクエスト元の Cell がすでに所有する claim はその場で更新します
   - **破棄処理**: リクエストする Cell が所有する既存の claim を更新します
-- **CommitUpdate()**: claim を確定します（破棄を削除、作成から lease_uuid をクリア）、リースを削除します
-- **RollbackUpdate()**: claim を元に戻します（作成を削除、破棄から lease_uuid をクリア）、リースを削除します
-- **ListOutstandingLeases()**: カーソルベースのページネーションで調整のためのリースを取得します
-- **ListClaims()**: 範囲情報とともに検証のためにテーブルごとに claim を取得します
+  - **エラー**：作成が競合した場合は `ALREADY_EXISTS`、削除が競合した場合は `FAILED_PRECONDITION`、claim が欠落している場合やサポート対象外の場合は `INVALID_ARGUMENT`、claim の値の形式が無効な場合は固有のステータスコードを持たないエラー（`UNKNOWN`）を返します
+- **CommitUpdate()**：claim を確定し（削除対象を削除し、作成対象の lease_uuid をクリア）、リースを削除します。リースが存在しない場合は `NOT_FOUND` を返します
+- **RollbackUpdate()**：claim を元に戻し（作成対象を削除し、削除対象の lease_uuid をクリア）、リースを削除します。リースが存在しない場合は `NOT_FOUND` を返します
+- **ListLeases()**：カーソルベースのページネーションで調整対象のリースを取得します（1 ページあたりデフォルト 100 件、最大 1000 件）。指定した時刻より後に作成されたリースに限定することもできます
+- **ListRecords()**：検証のため、ソーステーブルとソース ID の範囲を指定して、最大 5 種類の claim を取得します。レスポンスは各種類につき 1000 レコードまでで、全体で約 9.5 MiB に達しても打ち切られます
+- **GetRecord()**：管理用に、単一の claim と、それを所有する Cell を取得します
 
 ## アンハッピーパスワークフロー
 
@@ -883,52 +984,85 @@ sequenceDiagram
     participant CloudSpanner as Cloud Spanner
 
     User->>Rails: Save Model with conflicting claim
-    Rails->>Rails: Validate model and generate claims
-    Rails->>Rails: Validate batch (creates/destroys reference different claims)
+    Rails->>RailsDB: BEGIN Transaction
+    Rails->>RailsDB: Save model changes
+    Rails->>Rails: Generate claims
     Rails->>TopologyService: BeginUpdate(creates, destroys)
 
+    TopologyService->>TopologyService: Validate and normalize claims
     TopologyService->>CloudSpanner: BEGIN Transaction
-    TopologyService->>CloudSpanner: Validate batch constraints
     TopologyService->>CloudSpanner: Insert lease in claim_leases
     TopologyService->>CloudSpanner: Try to INSERT claim (create) or UPDATE claim (destroy)
-    Note over CloudSpanner: Primary key constraint violation OR conditional update fails
-    Note over CloudSpanner: Object already exists OR has active lease (lease_uuid != NULL)
-    CloudSpanner-->>TopologyService: ABORTED: Constraint/lease violation
-    TopologyService->>CloudSpanner: Transaction automatically rolled back
+    Note over CloudSpanner: Unique index conflict OR conditional update fails
+    Note over CloudSpanner: Object owned by another cell OR has active lease (lease_uuid != NULL)
+    CloudSpanner-->>TopologyService: Conflict detected
+    TopologyService->>CloudSpanner: Transaction rolled back
 
     TopologyService-->>Rails: gRPC Error (AlreadyExists/FailedPrecondition)
     Rails->>Rails: Add validation error to model
-    Rails-->>User: Save failed: "Object already claimed or temporarily locked"
+    Rails->>RailsDB: ROLLBACK Transaction
+    Rails-->>User: Save failed: "Username has already been taken"
 ```
 
 **異なる競合タイプ:**
 
-1. **永続的な競合**: オブジェクトが別の Cell によって永続的に所有されている → 「すでに使用されています」
-2. **一時的な競合**: オブジェクトが別の操作によって一時的にリースされている → 「後でもう一度お試しください」
-3. **バッチ検証の競合**: 作成と破棄が同じ claim を参照している → 「無効なバッチ操作」
+1. **永続的な競合**：作成対象のオブジェクトを別の Cell が永続的に所有している → `ALREADY_EXISTS`、「すでに使用されています」
+2. **一時的な競合**：作成対象のオブジェクトを別の操作が一時的にリースしている → `ALREADY_EXISTS`、「すでに使用されています」。別の操作がロールバックされると、同じリクエストが成功します
+3. **削除の競合**：削除対象のオブジェクトを別の操作がリースしている、または別の Cell が所有している → `FAILED_PRECONDITION`、「リクエストの処理中にエラーが発生しました」
+4. **無効な claim**：作成対象のオブジェクトの形式が無効 → エラー（`UNKNOWN`）、「リクエストの処理中にエラーが発生しました」
 
-**リカバリ**: リカバリは不要 - ユーザーに適切なエラーメッセージが表示されます
+メッセージはバッチが作成するレコードに追加されます。削除の競合が発生した場合など、claim の削除のみを行うバッチでは、バリデーションメッセージを付けずに `Cells::TransactionRecord::Error` を送出します。
+
+Topology Service がエラーメッセージに含める競合した claim の数には上限があり、詳細はログに記録します。
+
+**リカバリ**：復旧操作は不要です。ローカルデータベーストランザクションはロールバックされ、ユーザーには対応するエラーメッセージが表示されます。
 
 #### **シナリオ 2B: 実行中のネットワーク障害**
 
 ```mermaid
 sequenceDiagram
+    participant User
     participant Rails
     participant TopologyService
 
-    Rails->>TopologyService: BeginUpdate(creates, destroys)
-    Note over TopologyService: Network timeout
-    TopologyService->>Rails: Connection lost
-    Rails-->>User: "Service temporarily unavailable"
+    User->>Rails: Save Models
+
+    alt Deadline exceeded
+        Rails->>TopologyService: BeginUpdate(creates, destroys)
+        Note over Rails,TopologyService: No response within the deadline (DEADLINE_EXCEEDED)
+        Rails->>Rails: ROLLBACK local transaction
+        Rails-->>User: "Request timed out. Please try again."
+    else Topology Service unavailable
+        Rails->>TopologyService: BeginUpdate(creates, destroys)
+        Note over Rails,TopologyService: Connection lost or refused (UNAVAILABLE)
+        Rails->>Rails: ROLLBACK local transaction
+        Rails-->>User: "An error occurred while processing your request"
+    else Circuit breaker rejects the request
+        Note over Rails: Limit of concurrent requests reached (RESOURCE_EXHAUSTED)
+        Note over Rails: Request is not sent to Topology Service
+        Rails->>Rails: ROLLBACK local transaction
+        Rails-->>User: "An error occurred while processing your request"
+    end
+
+    Note over User,Rails: The messages only exist when the batch contains creates
 ```
 
-**リカバリ**: リカバリは不要 - リースは取得されておらず、安全にリトライできます。アプリケーションによって限られた回数のリトライが行われる場合があります。
+このシナリオで「リクエストがタイムアウトしました。再試行してください。」とユーザーに通知するのは、タイムアウトした場合のみです。Topology Service が利用できない場合とリクエストが拒否された場合には、汎用のエラーメッセージを表示します。
+シナリオ 2A と同様に、claim の削除のみを行うバッチはバリデーションメッセージを付けずに `Cells::TransactionRecord::Error` を送出します。
+サーキットブレーカーがリクエストを拒否するのは制限の適用が有効な場合のみで、拒否されたリクエストがリースを取得することはありません。
+
+**リカバリ**：ローカルデータベーストランザクションをロールバックします。`BeginUpdate()` は冪等ではないため、Rails は再試行しません。タイムアウトしても Topology Service 側で成功したリクエストを再試行すると、Cell 自身の保留中のリースと競合します。
+Topology Service がリースを取得していても、そのリースはローカルに存在しないため、古いとみなすしきい値を超えると調整ジョブがロールバックします。それまでは対象の claim がロックされたままになります。
 
 ---
 
 ### **障害ポイント 3: ローカルデータベーストランザクションの失敗**
 
 #### **シナリオ 3A: Rails データベース制約違反**
+
+リースを取得するのはコミット直前の最後のステップなので、モデル保存時の制約違反は `BeginUpdate()` より前に発生します。この場合はリースを取得しておらず、復旧操作は不要です。
+
+リース取得後も、たとえば `COMMIT` が失敗した場合などは、ローカルデータベーストランザクションが失敗することがあります。
 
 ```mermaid
 sequenceDiagram
@@ -939,30 +1073,32 @@ sequenceDiagram
     participant CloudSpanner as Cloud Spanner
 
     User->>Rails: Save Models
-    Rails->>TopologyService: Execute(creates, destroys)
-    TopologyService->>CloudSpanner: Execute operations successfully
-    TopologyService-->>Rails: BeginUpdateResponse(lease_payload)
-
     Rails->>RailsDB: BEGIN Transaction
-    Rails->>RailsDB: Save user (success)
-    Rails->>RailsDB: Save email (database constraint violation)
-    RailsDB-->>Rails: ERROR (unique constraint violated)
+    Rails->>RailsDB: Save all changes successfully
+    Rails->>TopologyService: BeginUpdate(creates, destroys)
+    TopologyService->>CloudSpanner: Execute operations successfully
+    TopologyService-->>Rails: BeginUpdateResponse(lease_uuid)
+
+    Rails->>RailsDB: Insert lease in cells_outstanding_leases
+    Rails->>RailsDB: COMMIT Transaction
+    RailsDB-->>Rails: ERROR
     Rails->>RailsDB: ROLLBACK Transaction
 
     Note over Rails: Cleanup lease - Rails DB failed
     Rails->>TopologyService: RollbackUpdate(lease_uuid)
 
     TopologyService->>CloudSpanner: BEGIN Transaction
-    TopologyService->>CloudSpanner: DELETE FROM claims WHERE status='LEASE_CREATING' AND lease_uuid=@lease_uuid
     TopologyService->>CloudSpanner: UPDATE claims SET lease_uuid=NULL, status='ACTIVE'<br/>WHERE status='LEASE_DESTROYING' AND lease_uuid=@lease_uuid
+    TopologyService->>CloudSpanner: DELETE FROM claims WHERE status='LEASE_CREATING' AND lease_uuid=@lease_uuid
     TopologyService->>CloudSpanner: DELETE FROM claim_leases WHERE uuid=@lease_uuid
     TopologyService->>CloudSpanner: COMMIT Transaction
 
     TopologyService-->>Rails: RollbackUpdateResponse()
-    Rails-->>User: Save failed: Database constraint violation
+    Rails-->>User: Save failed
 ```
 
-**リカバリ**: リースの自動ロールバック、ユーザーにエラーが表示されます
+**リカバリ**：リースを自動的にロールバックし、ユーザーにエラーを表示します。
+`RollbackUpdate()` が失敗した場合や、Rails がリースをローカルに記録できなかった場合は、シナリオ 3B と同様に調整ジョブがリースをロールバックします。
 
 #### **シナリオ 3B: ローカルトランザクション中のアプリケーションクラッシュ**
 
@@ -976,17 +1112,17 @@ sequenceDiagram
     participant CloudSpanner as Cloud Spanner
 
     User->>Rails: Save Models
+    Rails->>RailsDB: BEGIN Transaction
+    Rails->>RailsDB: Save changes
     Rails->>TopologyService: BeginUpdate(creates, destroys)
     TopologyService->>CloudSpanner: Execute operations successfully
-    TopologyService-->>Rails: BeginUpdateResponse(lease_payload)
+    TopologyService-->>Rails: BeginUpdateResponse(lease_uuid)
 
-    Rails->>RailsDB: BEGIN Transaction
-    Rails->>RailsDB: Start saving changes
     Note over Rails: Application crash / Network failure
     Note over Rails: Transaction lost, no commit/rollback
 
     Note over Reconciliation: Background reconciliation detects issue
-    Reconciliation->>TopologyService: ListOutstandingLeases()
+    Reconciliation->>TopologyService: ListLeases()
     TopologyService-->>Reconciliation: Returns lease still outstanding
     Reconciliation->>RailsDB: Check if lease exists locally
     RailsDB-->>Reconciliation: Lease NOT found (was never committed)
@@ -995,8 +1131,8 @@ sequenceDiagram
     Reconciliation->>TopologyService: RollbackUpdate(lease_uuid)
     TopologyService->>CloudSpanner: Process rollback operation
     TopologyService->>CloudSpanner: BEGIN Transaction
-    TopologyService->>CloudSpanner: DELETE claims WHERE status='LEASE_CREATING' AND lease_uuid=@lease_uuid
     TopologyService->>CloudSpanner: UPDATE claims SET lease_uuid=NULL, status='ACTIVE'<br/>WHERE status='LEASE_DESTROYING' AND lease_uuid=@lease_uuid
+    TopologyService->>CloudSpanner: DELETE claims WHERE status='LEASE_CREATING' AND lease_uuid=@lease_uuid
     TopologyService->>CloudSpanner: DELETE FROM claim_leases WHERE uuid=@lease_uuid
     TopologyService->>CloudSpanner: COMMIT Transaction
     TopologyService-->>Reconciliation: Success
@@ -1020,12 +1156,12 @@ sequenceDiagram
     participant CloudSpanner as Cloud Spanner
 
     User->>Rails: Save Models
-    Rails->>TopologyService: BeginUpdate(creates, destroys)
-    TopologyService->>CloudSpanner: Execute operations successfully
-    TopologyService-->>Rails: BeginUpdateResponse(lease_payload)
-
     Rails->>RailsDB: BEGIN Transaction
     Rails->>RailsDB: Save all changes successfully
+    Rails->>TopologyService: BeginUpdate(creates, destroys)
+    TopologyService->>CloudSpanner: Execute operations successfully
+    TopologyService-->>Rails: BeginUpdateResponse(lease_uuid)
+
     Rails->>RailsDB: Insert lease in cells_outstanding_leases
     Rails->>RailsDB: COMMIT Transaction
 
@@ -1033,11 +1169,12 @@ sequenceDiagram
     Note over Rails: CommitUpdate() call to TS never made
 
     Note over Reconciliation: Background reconciliation detects issue
-    Reconciliation->>TopologyService: ListOutstandingLeases()
+    Reconciliation->>TopologyService: ListLeases()
     TopologyService-->>Reconciliation: Returns lease still outstanding
     Reconciliation->>RailsDB: Check if lease exists locally
     RailsDB-->>Reconciliation: Lease found (should be committed)
 
+    Note over Reconciliation: Local lease older than LEASE_STALENESS_THRESHOLD
     Reconciliation->>TopologyService: CommitUpdate(lease_uuid)
     TopologyService->>CloudSpanner: Process commit operation
     TopologyService-->>Reconciliation: Success
@@ -1060,7 +1197,7 @@ sequenceDiagram
     Rails->>Rails: Retry operation.
 ```
 
-**リカバリ**: 操作は合理的な回数リトライされます。それ以外の場合、調整ジョブが後で処理します。
+**リカバリ**：操作を 1 回再試行します。それでも失敗した場合はユーザーのリクエストを失敗させずにエラートラッキングに報告し、後で調整ジョブが処理します。
 
 ---
 
@@ -1078,13 +1215,12 @@ sequenceDiagram
     Rails->>RailsDB: DELETE lease record
     Note over RailsDB: Delete fails
     RailsDB-->>Rails: ERROR
-    Rails->>Rails: Log warning, continue
 
-    Note over Reconciliation: Background cleanup finds orphaned record
+    Note over Reconciliation: Hourly full scan finds orphaned record
     Reconciliation->>RailsDB: DELETE stale lease records
 ```
 
-**リカバリ**: バックグラウンド調整が最終的に陳腐化したレコードを削除します
+**リカバリ**：バックグラウンド調整の 1 時間ごとの全件スキャンで、作成から 1 時間を超え、かつ Topology Service に存在しないローカルのリースレコードを削除します
 
 ## 高度な動作
 
@@ -1092,15 +1228,16 @@ sequenceDiagram
 
 ```text
 Cell A: BeginUpdate(create email@example.com) → Lease acquired
-Cell B: BeginUpdate(destroy email@example.com) → BLOCKED until Cell A commits/rollbacks
+Cell B: BeginUpdate(create email@example.com) → REJECTED until Cell A rollbacks
 ```
 
 **動作**: アクティブなリースを持つオブジェクトは claim できません。
 
-- **作成**: オブジェクトが存在する場合（リース状態に関係なく）主キー制約で失敗します
+- **作成**：オブジェクトがすでに存在する場合はリースの状態にかかわらず失敗します。ただし、そのオブジェクトがリースされておらず、同じ Cell が所有している場合を除きます
 - **破棄**: オブジェクトに `lease_uuid != NULL` がある場合、条件付き更新で失敗します
-- **時間的ロック**: リースが期限切れになるかコミット/ロールバックされるまで、オブジェクトはロックされたままです
+- **一時的なロック**：リースをコミットまたはロールバックするまで、オブジェクトはロックされたままです
 - **自動リリース**: 陳腐化したリースは調整によってクリーンアップされ、オブジェクトが再び利用可能になります
+- **キューイングなし**：競合するリクエストは直ちに拒否します。Topology Service はリースの解放を待ちません
 
 **例のシナリオ:**
 
@@ -1116,10 +1253,10 @@ User + Email + Route changes → Single batch BeginUpdate() → All-or-nothing s
 
 **例**: メールとルートを持つユーザーを作成する:
 
-1. User モデルがユーザー名 claim を生成します
+1. User モデルがユーザー ID とユーザー名の claim を生成します
 2. Email モデルがメール claim を生成します
-3. Route モデルがパスと名前の claim を生成します
-4. 4 つの claim すべてが単一の BeginUpdate() 呼び出しで送られます
+3. Route モデルがパスの claim を生成します
+4. すべての claim を単一の BeginUpdate() 呼び出しで送信します
 5. すべてのモデルが単一の Rails トランザクションで保存されます
 6. すべての claim が一緒にコミットされます
 
@@ -1131,9 +1268,11 @@ User + Email + Route changes → Single batch BeginUpdate() → All-or-nothing s
 
 - **バッチ処理**: 単一の RPC 呼び出しで複数の claim
 - **効率的なインデックス**: リース操作に最適化された Cloud Spanner インデックス
-- **接続プーリング**: gRPC 接続の再利用
+- **接続の再利用**：プロセスごとに起動時に 1 つの長寿命の gRPC 接続を確立し、キープアライブの ping で接続を維持します
 - **バックグラウンド処理**: 非同期クリーンアップがユーザー操作をブロックしません
 - **制約ベースの競合**: データベースがアプリケーションロジックなしに一意性を処理します
+- **正規化された値**：正規化した値をバイナリ比較して一意性を確認します。SSH キーや GPG キーなどの大きな値は固定長ハッシュで比較し、元の値も保存します
+- **ルーティング時の過去時点の読み取り**：分類処理は最大 15 秒前までのデータを許容して claim を読み取るため、最寄りの Cloud Spanner レプリカがリクエストに応答できます
 
 ### **スケーラビリティ**
 
@@ -1141,6 +1280,7 @@ User + Email + Route changes → Single batch BeginUpdate() → All-or-nothing s
 - **集中調整**: 競合により他の Cell が変更を行うことを防ぎます - クロス Cell 通信はありません
 - **時間制限付きロック**: 陳腐化検出による自動クリーンアップで無期限のブロックを防ぎます
 - **水平スケーリング**: Cloud Spanner は claim ボリュームに合わせてスケールします
+- **同時実行数の制限**：サーキットブレーカーは Topology Service の応答を同時に待つローカルデータベーストランザクションの数を制限します
 
 ## この設計が機能する理由
 
@@ -1154,7 +1294,7 @@ User + Email + Route changes → Single batch BeginUpdate() → All-or-nothing s
 
 - 永続的な競合（重複）はすぐに失敗します
 - 一時的な競合（リース）はリトライできます
-- ユーザーは異なる競合タイプに対して適切なフィードバックを受け取ります
+- 値がすでに使用されている場合はユーザーに知らせます
 
 ### **3. 分散トランザクションなしの一貫性**
 
@@ -1167,7 +1307,7 @@ User + Email + Route changes → Single batch BeginUpdate() → All-or-nothing s
 
 - 明確な障害モードとリカバリ手順
 - 標準的なメトリクスとログを通じて観測可能
-- Rails 主導のクリーンアップと Topology Service の冪等操作によるセルフヒーリング
+- 安全に繰り返せる Topology Service の操作を使い、Rails 主導のクリーンアップで自動復旧します
 - **即時クリーンアップ**: リースはできるだけ早く削除されます - 長引くリースは例外を示します
 
 ### **5. 開発者のエルゴノミクス**
@@ -1185,26 +1325,33 @@ User + Email + Route changes → Single batch BeginUpdate() → All-or-nothing s
 ### **7. 包括的な検証**
 
 - 欠落、余分、異なる claim を検出して修正します
-- 大規模データセットのための効率的なカーソルベースの処理
+- 範囲に基づく処理により、大規模なデータセットを効率的に扱います
 - 最近のレコード保護が進行中の操作への干渉を防ぎます
 - 最適なパフォーマンスのためのハッシュベースの照合
 - データの移行は検証の不可欠な部分です
 
 ## オープン質問と考慮事項
 
+当初の設計で挙がった疑問の一部は、実装を通じて答えが出ました。以下に該当する質問とその回答を記載します。
+
 ### **パフォーマンスの考慮事項**
 
-- **バッチサイズの制限**: パフォーマンスとトランザクションサイズを最適化するためのバッチあたりの最大 claim 数は？
-- **リース期間**: インフライトトランザクションを処理することが保証される陳腐化しきい値は何か？
+- **バッチサイズの上限**：パフォーマンスとトランザクションサイズのバランスを取るには、1 バッチあたりの claim を最大いくつにすべきですか？
+  データ検証プロセスと claim の一括処理では、バッチを最大 2000 レコードに制限し、gRPC メッセージサイズも 10 MB を上限とします。ローカルデータベーストランザクションのバッチには上限がありません。
+- **リース期間**：処理中のトランザクションを考慮すると、リースを古いとみなす適切なしきい値はどれくらいですか？
+  しきい値は 5 分です。リースはローカルコミットの直前に取得し、リクエストは 0.3 秒でタイムアウトするため、処理中のトランザクションがリースを保持する時間はわずかです。
 - **より良いローカルトランザクション検出**: システムはローカルデータベーストランザクションを追跡して Topology Service のリースに添付すべきか？これにより調整プロセスがトランザクションが終了したかどうかを確認できます
-- **接続プーリング**: Rails が Topology Service に維持する並行接続の数は何か、それらを Cell 間でどのように分散させるべきか？
+- **接続プーリング**：Rails は Topology Service への接続を同時にいくつ維持し、Cell 間でどのように配分すべきですか？
+  各 Rails プロセスは長寿命の接続を 1 つ維持します。Cell の同時リクエスト数はサーキットブレーカーで制限します。
 
 ### **セキュリティの考慮事項**
 
 - **認証**: Topology Service は相互 TLS の使用でセキュリティが確保されています
-- **認可**: リクエストの有効性を認可するために、リクエストペイロードの cell_id 以外に追加の認可があるべきか？
+- **認可**：リクエストの正当性を確認するには、リクエストのペイロードの cell_id に加えて別の認可が必要ですか？
+  リクエストのペイロードの `cell_id` は mTLS クライアント証明書の Cell ID と一致する必要があります。管理用証明書では、どの Cell の代理としても操作できます。
 - **監査証跡**: すべての claim 操作はセキュリティ監査とコンプライアンスのためにログ記録すべきか？
-- **レート制限**: 操作のレート制限は何か？
+- **レート制限**：操作のレート制限はどの程度ですか？
+  Rails はサーキットブレーカーで Cell の同時リクエスト数を制限します。
 
 ### **運用上の考慮事項**
 
@@ -1214,10 +1361,12 @@ User + Email + Route changes → Single batch BeginUpdate() → All-or-nothing s
 
 ### **エッジケース**
 
-- **リース陳腐化の競合**: ローカルトランザクション中にリースが陳腐化した場合、許可すべきか拒否すべきか？
+- **リースが古くなる際の競合**：ローカルトランザクションの途中でリースが古くなった場合、その操作を許可すべきですか、それとも拒否すべきですか？
+  ローカルに存在しない古いリースは調整ジョブがロールバックします。その後、同じリースに対する `CommitUpdate()` は `NOT_FOUND` を返し、データ検証プロセスが claim を修正します。
 - **部分的なバッチ失敗**: システムはバッチ操作での部分的な成功をサポートせず、全か無かのセマンティクスのみを維持します
 - **並行調整**: 複数の調整プロセスが同時に実行する場合どうするか？異なる調整プロセスが異なる範囲で作業すべきか？
-- **作成/破棄の競合**: システムが単一バッチで同じ claim の作成と破棄の両方を試みるリクエストをどのように処理すべきか？これにより Topology Service でのコミットとロールバック操作が大幅に複雑になります。これは検証プロセスの一部として claim を修正するために必要かもしれません
+- **作成と削除の競合**：1 つのバッチが同じ claim を作成すると同時に削除しようとするリクエストを、システムはどのように扱うべきですか？
+  Topology Service は削除操作を取り除き、作成操作でその claim のリースを取得せずにその場で更新します。検証プロセスはこの動作を利用して claim を修正します。
 
 ### **将来の拡張**
 
@@ -1242,22 +1391,23 @@ Topology Service はリースをロールバックできません。これによ
 
 Cell のダウンタイムの場合、Cell に属する未処理リースを削除するための管理アクションが必要になります。
 
-これは Cell の廃止とは異なります。この場合、廃止された Cell は Topology Service に情報を保持しないことが期待されています（すべての情報が移行されます）。ただし、廃止は意図的なデータの削除を意味する場合があります。そのような場合、名前を再び利用可能にするために Topology Service に存在する特定の Cell に属するすべてのデータを削除するための管理インターフェースが公開される可能性があります。
+Cell の廃止はこれとは異なります。すべての情報を移行するため、廃止した Cell の情報は Topology Service に残らない想定です。ただし、廃止に伴い意図的にデータを削除する場合もあります。
+名前を再び利用できるようにするため、Topology Service の設定から削除された Cell についても、claim の削除のみを行う `BeginUpdate()` リクエストを受け付けます。このようなリクエストは管理用証明書を使って送信できます。
 
 ### 監査とロギング
 
-リースを説明するデータ構造はフル `lease_payload` を保存します。
-これにより、`lease_payload` が Cell によってペイロードの検証（コミットまたはロールバックの一部として必要な場合）に利用可能になります。
+リースのデータ構造に格納するのは、リースの UUID、作成者、タイムスタンプのみです。リースのペイロードを別途格納することはありません。
+リースに属する claim は、その `lease_uuid` を参照する claim であり、各 claim のステータスが保留中の操作を示します。
 
-これにより、Cell が調整プロセスの一部として未処理リースのすべての変更を検証またはロールバックできます。
+Cell の調整プロセスにペイロードは不要です。未処理のリースに対するすべての変更をコミットするかロールバックするかは、ローカルデータベースにリースが存在するかどうかで判断できます。
 
-また、競合やエッジケースを解決する際の管理インターフェースの一部としてこれらの未処理リースを公開しやすくなります。
+Topology Service は、競合の詳細を含めてリクエストをログに記録します。
 
 ### `CommitUpdate()/RollbackUpdate()` 実行時の競合状態
 
-`CommitUpdate()/RollbackUpdate()` は `after_commit/after_rollback` の一部として日和見的に実行されます。ただし、調整プロセスが同時に実行する可能性があります。これはしばしば発生する可能性があります。
+ローカルデータベーストランザクションの終了直後に `CommitUpdate()/RollbackUpdate()` の実行を試みます。ただし、調整プロセスが同じ操作を同時に実行する可能性があります。
 
-`Rollback` は設計上、陳腐化期間後に実行されます。`after_commit` が実行する時間を確保するために `Commit` に同様のしきい値を導入できます。これにより、これが発生する可能性が大幅に減少します。
+調整プロセスは、リクエスト側が操作を実行する時間を確保するため、リースを古いとみなす期間が過ぎてから `Rollback` と `Commit` のいずれも実行します。これにより、同時実行の可能性は大幅に下がります。実際に同時実行が起きても、後から処理する操作ではリースが見つからず、どの claim も変更せずに `NOT_FOUND` を返します。
 
 ### グローバルレプリケーションレイテンシの隠蔽
 
@@ -1267,7 +1417,9 @@ Cell のダウンタイムの場合、Cell に属する未処理リースを削�
 
 これは `BeginUpdate()` と `CommitUpdate()` の間の期間に、`CommitUpdate()` でクリーンアップされる追加のレコードがリソースを指すことを意味します。これは claim の観点からシステムに副作用をもたらすべきではありません。異なるコミット期待を持つ他のデータのバケットが保存される場合、それに応じてモデル化できます。ただし、ルーティング目的では副作用はなく、ユーザー体験を向上させるだけです。
 
-理由は[こちら](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/14565#note_2628736240)で読むことができます。
+分類処理ではステータスによる claim の絞り込みは行わず、最大 15 秒前までのデータを許容して読み取ります。
+
+理由については、[`BeginUpdate()` の時点で claim をルーティング可能にすることについての議論](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/14565#note_2628736240)を参照してください。
 
 ## 代替アプローチの検討
 

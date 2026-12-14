@@ -1,11 +1,11 @@
 ---
 title: "ハンドブックの方向性"
 upstream_path: /handbook/about/direction/
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-translated_at: "2026-11-01T04:33:53+00:00"
+upstream_sha: "01f835f06db20910292a19bbc4a918173612b28d"
+translated_at: "2026-12-14T21:11:15+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-14T13:46:46+01:00"
 ---
 
 ## 概要 {#overview}
@@ -33,18 +33,46 @@ GitLab では、非同期でのコラボレーションとドキュメンテー�
 - 整理された、最新のコンテンツ
 - 高速で予測可能なデプロイ
 - クリーンでスケーラブルな情報アーキテクチャと最新のコードベース
+- 専門的な技術知識がなくても誰もが貢献できる、エージェントを使った編集
+- よくある編集・保守作業に使えるエージェントスキル
+- GitLab Software Factory による保守作業の自動化
 
 ### 次に何を、なぜ行うか {#whats-next--why}
 
-私たちはハンドブックの高速（パイプライン 10 分未満）かつ安定した（パイプラインの失敗を最小限に抑える）状態の維持に注力しています。
+私たちは、ハンドブックの速度と安定性を保ち、誰もが貢献できるようにすることに注力しています。
+この取り組みの進捗は [FY27 のハンドブック保守エピック](https://gitlab.com/groups/gitlab-com/content-sites/-/work_items/25)で確認できます。
+過去の取り組みは [FY25 と FY26 のエピック](https://gitlab.com/groups/gitlab-com/content-sites/-/work_items/12)にまとめています。
 
-それ以外の事項は検討中です。
+#### FY27 の成果 {#fy27-achievements}
 
-フルタイムの DRI がいないため、以下は保留中です：
+1. **ハンドブックの編集**
+   1. ハンドブックの各プロジェクトに [`AGENTS.md` の指示](https://gitlab.com/gitlab-com/content-sites/docsy-gitlab/-/work_items/36)を整備しました。
+   1. [エージェントを使ったハンドブック編集のユーザーガイド](https://gitlab.com/gitlab-com/content-sites/docsy-gitlab/-/work_items/44)を作成しました。
+   1. ローカルで編集するための [Docker Compose 開発ワークフロー](https://gitlab.com/gitlab-com/content-sites/docsy-gitlab/-/work_items/39)を整備しました。
+   1. ページ名の変更とリダイレクトの追加に使える、初の[エージェントスキル](https://gitlab.com/gitlab-com/content-sites/docsy-gitlab/-/work_items/37)を作成しました。
+1. **CI/CD の効率化**
+   1. CI/CD ジョブの指標を導入しました。
+   1. [Hugo と Docsy のアップグレード](https://gitlab.com/gitlab-com/content-sites/docsy-gitlab/-/work_items/51)により、Hugo のビルド時間を約 10 分から 5 分に短縮しました。
+1. **レビュー** ハンドブックのマージリクエスト向けに [GitLab Duo Code Review の指示](https://gitlab.com/gitlab-com/content-sites/docsy-gitlab/-/work_items/38)を整備しました。
+1. **セキュリティと信頼性** npm の依存パッケージの脆弱性とシークレット検出の誤検知に対処し、Hugo と Docsy をサポート対象のバージョンに更新し、Mermaid のバージョンを固定しました。
 
-- **[読書および共有体験の改善:](https://gitlab.com/groups/gitlab-com/-/epics/326)** コンテンツが主な焦点であり続ける必要がありますが、検索、ナビゲーション、共有がより簡単になるべきです。
-- **[フレッシュネスツール:](https://gitlab.com/groups/gitlab-com/-/epics/325)** コンテンツが関連性があり、最新で、重複していないことを保証し、これらの基準を満たさないコンテンツにフラグを立てるために必要なツールを読者に提供すること。
-- **その他の Issue:** [ハンドブック Issue](https://gitlab.com/gitlab-com/content-sites/handbook/-/issues/)
+#### ロードマップ {#roadmap}
+
+以下は今後の計画です。[DRI とボランティアグループ](/handbook/about/maintenance/#team-structure)が確保できるリソースに応じて変更することがあります。
+
+1. **ハンドブックの利用者向け** ハンドブックを編集しやすくします。
+   1. 技術者以外の利用者もエージェントを使ってローカルで編集できるようにします。
+   1. よくある編集作業に使える[エージェントスキル](https://gitlab.com/gitlab-com/content-sites/docsy-gitlab/-/work_items/37)を増やします。
+   1. ページバンドルのリソースとして、[画像をコンテンツと同じ場所に移動](https://gitlab.com/groups/gitlab-com/content-sites/-/work_items/23)します。
+   1. ページ名の変更やリダイレクトなどに対応できるよう、[GitLab Duo Code Review の指示](https://gitlab.com/gitlab-com/content-sites/docsy-gitlab/-/work_items/65)を改善します。
+1. **ハンドブックのメンテナー向け**
+   1. ハンドブックの各プロジェクト間で[エージェントの指示、スキル、スクリプトの同期を保ちます](https://gitlab.com/gitlab-com/content-sites/docsy-gitlab/-/work_items/52)。
+   1. CODEOWNERS の承認プロセスを改善します。
+   1. [検索を改善](https://gitlab.com/gitlab-com/content-sites/handbook/-/work_items/229)します。
+   1. [チームデータのワーキンググループ](https://gitlab.com/groups/gitlab-com/people-group/-/work_items/118)で `team.yml` への依存関係を解消します。
+   1. 保守作業に Software Factory を導入します。
+
+その他のトピックについては、[ハンドブックの Issue](https://gitlab.com/gitlab-com/content-sites/handbook/-/issues/)を参照してください。
 
 ### 現時点で計画していないこと {#what-is-not-planned-right-now}
 

@@ -3,9 +3,9 @@ title: "CSE チームメンバーのオンボーディング"
 description: "新しい Customer Success Engineers が業務に習熟するまでの流れ。学習モジュールと認定資格、ライブセッション、コールへの同行から独立までの枠組み、マネージャーとバディによる新入社員への支援を説明します。"
 weight: 60
 upstream_path: "/handbook/customer-experience/csm/segment/cse/team-member-onboarding/"
-upstream_sha: "2dbfc49e47c784740ced3e2c617530f365412492"
-lastmod: "2026-10-09T17:05:37Z"
-translated_at: "2026-10-12T00:15:24+00:00"
+upstream_sha: "01f835f06db20910292a19bbc4a918173612b28d"
+lastmod: "2026-12-14T16:39:59Z"
+translated_at: "2026-12-14T21:11:15+00:00"
 translator: codex
 stale: false
 ---
@@ -78,7 +78,7 @@ Revenue Academy の一環として、CSE は役割別のライブのオンライ
 | **セッション 0：One CX** | CX のすべての新入社員（CSM、CSA、CSE、RM、PS Engagement Manager、PS Technical Architect、PS Project Manager）が対象です。顧客ジャーニー全体で Customer Experience の各役割がどのようにつながるか、Self-Guided から Signature までの Success Tiers、Professional Services と Education Services、強力な CX 連携のあり方を示す成功事例、Professional Services、Customer Success、Renewals と 1 つのチームとして働く方法を扱います。形式：約 60 分の事前視聴と、30 分のライブ AMA。 |
 | **セッション 1：多数の顧客へのエンゲージメントとウェビナーの実施** | 形式：ライブデモと発表練習。GitLab における多数の顧客へのエンゲージメントの意味、3 つの CSE 支援モデルと CSM による支援の比較、ウェビナーカレンダー、CSE 主導のウェビナーの構成、5 分間のライブ発表練習とグループからのフィードバックを扱います。 |
 | **セッション 2：業務のリズム、ツール、ヘルス** | 形式：ライブデモと実践的な説明。CSE の典型的な 1 週間、エンゲージメントの依頼プロセスと SLA、ヘルスの監視とエンゲージメントの追跡、Assigned 支援モデルと CSE が Renewals Manager と連携する方法、エンゲージメントを記録する実践演習を扱います。 |
-| **セッション 3：顧客のオンボーディングと導入・活用** | 形式：シナリオに基づくワークショップ。オンボーディング（First Order）支援モデルと初年度の状況確認、導入・活用のヘルス監視、エスカレーションする場合と自分で対応する場合の判断、新規顧客のプロフィールを使ったシナリオ演習を扱います。 |
+| **セッション 3：顧客のオンボーディングと導入・活用** | 形式：シナリオに基づくワークショップ。[オンボーディング（First Order）](/handbook/customer-experience/csm/segment/cse/customer-onboarding/)支援モデルと 0 日目から 150 日目までの状況確認、導入・活用のヘルス監視、エスカレーションする場合と自分で対応する場合の判断、新規顧客のプロフィールを使ったシナリオ演習を扱います。 |
 
 ## マイルストーンとロードマップ {#milestones-and-roadmap}
 

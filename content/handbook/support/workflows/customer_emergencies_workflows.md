@@ -3,11 +3,11 @@ title: 顧客緊急対応業務の遂行方法
 category: On-call
 description: "Support Engineering における顧客緊急対応ローテーションの役割と責任の説明"
 upstream_path: /handbook/support/workflows/customer_emergencies_workflows/
-upstream_sha: "3f489816f1fcde506cae1427b280d744ab382621"
-translated_at: "2026-11-28T06:05:49+09:00"
+upstream_sha: "01f835f06db20910292a19bbc4a918173612b28d"
+translated_at: "2026-12-14T21:05:23+00:00"
 translator: claude
 stale: false
-lastmod: "2026-11-27T16:11:37+11:00"
+lastmod: "2026-12-14T20:05:57Z"
 ---
 
 ## はじめに {#introduction}
@@ -889,7 +889,7 @@ GitLab.com 関連の SIRT 緊急対応については、この [ワークフロ�
 
 SIRT Issue が作成されたら、[優先順位付け SLA](https://internal.gitlab.com/handbook/security/security_operations/sirt/operations/incident_response/customer_incident_response/#prioritisation)を確認し、ログを期待できる時期を顧客に通知します。
 
-顧客が SIRT からのログを緊急に必要とする場合、[Support Manager オンコールを関与させ](../on-call.md#engaging-the-on-call-manager)て、Issue を SIRT でエスカレートすべきかを判断します。
+顧客が SIRT からのログを緊急に必要とする場合、[Support Manager オンコールを関与させ](/handbook/support/on-call/#engaging-the-on-call-manager)て、Issue を SIRT でエスカレートすべきかを判断します。
 
 #### Self-managed SIRT 緊急対応 {#self-managed-sirt-emergency}
 
@@ -907,7 +907,7 @@ Self-managed の SIRT 緊急対応では、問題の影響を抑えてフォレ�
    - 組織が公開アクセスを必要とする場合は、新しいインスタンスが適切に保護された後にネットワークアクセス制限を削除します。
 1. フォレンジックと追加のデータ復旧のために侵害されたインスタンスを保持します。
 
-緊急対応が必要な可能性があることを [Support Manager オンコールに通知](../on-call.md#engaging-the-on-call-manager)してください。個別のケースで SIRT の支援を受けられるか不明な場合は、[Security Engineer オンコールに連絡する](/handbook/security/security-operations/sirt/engaging-security-on-call/#engage-the-security-engineer-on-call)に従い、トリアージ中に Slack で `@sirt-oncall` をメンションして確認してください。通話を提案したり通話に参加したりする前に、Support Manager オンコールに連絡し、チケットを通じて顧客と対応の見通しをすり合わせてください。
+緊急対応が必要な可能性があることを [Support Manager オンコールに通知](/handbook/support/on-call/#engaging-the-on-call-manager)してください。個別のケースで SIRT の支援を受けられるか不明な場合は、[Security Engineer オンコールに連絡する](/handbook/security/security-operations/sirt/engaging-security-on-call/#engage-the-security-engineer-on-call)に従い、トリアージ中に Slack で `@sirt-oncall` をメンションして確認してください。通話を提案したり通話に参加したりする前に、Support Manager オンコールに連絡し、チケットを通じて顧客と対応の見通しをすり合わせてください。
 
 #### 機密の SIRT Issue へのアクセスをリクエストする {#requesting-access-to-a-confidential-sirt-issue}
 

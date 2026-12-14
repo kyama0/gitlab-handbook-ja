@@ -2,11 +2,11 @@
 title: "Infrastructure Security"
 description: "Infrastructure Security は、商用、社内向け、FedRAMP にわたり、GitLab が稼働するクラウド環境を保護します。"
 upstream_path: /handbook/security/product-security/infrastructure-security/
-upstream_sha: 8fce82673398dbfad74c667e7b35eb75d101d55d
-translated_at: "2026-11-14T08:27:14.053995+00:00"
+upstream_sha: "01f835f06db20910292a19bbc4a918173612b28d"
+translated_at: "2026-12-14T21:07:15+00:00"
 translator: claude
 stale: false
-lastmod: "2026-11-09T19:29:06+13:00"
+lastmod: "2026-12-14T11:22:13+13:00"
 ---
 
 Infrastructure Security（InfraSec）は、Platform Security グループに属する [Product Security](/handbook/security/product-security/)内のチームです。
@@ -96,9 +96,15 @@ FedRAMP など、一部の領域には KTLO の業務が十分に多く、その
 | `~"Department::Product Security"` | InfraSec のすべての業務 |
 | `~FY27-Q4`（当該四半期） | デリバリーエピックとデリバリー Issue のみ。計画用エピック、KTLO/BAU エピック、KTLO/BAU の項目には付けません |
 | `~priority::1` から `~priority::4` | KTLO/BAU の項目。[KTLO と BAU の業務の優先順位付け](#prioritising-ktlo-and-bau-work)を参照してください |
-| `~"InfraSec::triage"` | トリアージが必要な新しい依頼 |
+| `~InfraSecEffort::` | KTLO/BAU の項目と依頼に着手するときに付けます。`Trivial`（1 日未満）、`Small`（1〜2 日）、`Medium`（2 日〜1 週間）、`Large`（1〜2 週間）、`Too Large`（2 週間超。分割するか、エピックに格上げします） |
 
 デリバリー業務を次の四半期に持ち越す場合は、新しい四半期のラベルを追加し、古いラベルは履歴として残します。
+
+依頼のトリアージ状況は、作業アイテムのステータスで追跡します。新しい Issue の初期ステータスは `New` で、まだ誰もトリアージしていないことを示します。依頼には `~"InfraSec::triage"` ラベルを使いません。
+
+### 依頼のラベル {#request-labels}
+
+他のチームからの依頼には追加のラベルを付け、依頼の種類、受付経路、他のチームのアイテムで私たちが担当する作業の進捗を示します。詳しくは [Issue のライフサイクル](issue-lifecycle/#request-labels)を参照してください。
 
 ### プロジェクトの責任 {#project-ownership}
 

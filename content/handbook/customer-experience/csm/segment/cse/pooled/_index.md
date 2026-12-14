@@ -3,9 +3,9 @@ title: "CSE Pooled"
 description: "Pooled CSE モデルにおける、CSM または CSA が付いていないアカウント向けのリクエストに応じた技術支援、CSE が扱うトピック、エンゲージメントの進め方を説明します。"
 weight: 20
 upstream_path: /handbook/customer-experience/csm/segment/cse/pooled/
-upstream_sha: 2dbfc49e47c784740ced3e2c617530f365412492
-lastmod: "2026-10-09T17:05:37Z"
-translated_at: "2026-10-12T00:04:07+00:00"
+upstream_sha: 01f835f06db20910292a19bbc4a918173612b28d
+lastmod: "2026-12-14T16:39:59Z"
+translated_at: "2026-12-14T21:11:15+00:00"
 translator: codex
 stale: false
 ---
@@ -18,7 +18,8 @@ Pooled モデルでは、Customer Success Manager（CSM）または Customer Suc
 Pooled は [3 つの CSE 支援モデル](/handbook/customer-experience/csm/segment/cse/)の 1 つであり、最初に導入されたモデルです。
 顧客は AE または RM に、自分たちのために CSE エンゲージメントをリクエストするよう依頼できます。
 [担当 CSE](/handbook/customer-experience/csm/segment/cse/cse-assigned/)が付いているアカウントでは、アカウントチームが代わりにその CSE に
-直接連絡します。
+直接連絡します。[オンボーディング（First Order）](/handbook/customer-experience/csm/segment/cse/customer-onboarding/)を受けている新規顧客の場合、
+150 日目にオンボーディングが終了するまでは、オンボーディングを担当する CSE にリクエストが届きます。
 
 ## CSE が支援できること {#what-cses-can-help-with}
 

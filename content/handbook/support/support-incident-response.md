@@ -2,11 +2,11 @@
 title: サポートインシデント対応フレームワーク
 description: コラボレーション、イテレーション、透明性を通じて重要な瞬間に顧客に成果を届け、インシデントを信頼の機会へと変えます。
 upstream_path: /handbook/support/support-incident-response/
-upstream_sha: 877082e5cd4baeabe3d6e802b3b4b1efdb6573f1
-translated_at: "2026-05-23T00:00:00Z"
+upstream_sha: "01f835f06db20910292a19bbc4a918173612b28d"
+translated_at: "2026-12-14T21:05:23+00:00"
 translator: claude
 stale: false
-lastmod: "2026-05-22T11:27:49+08:00"
+lastmod: "2026-12-14T20:05:57Z"
 ---
 
 ## サポートインシデント対応フレームワーク
@@ -21,7 +21,7 @@ GitLab がインシデントを確実に報告、調査、対応できるよう�
 
 インシデントがサポートからの非標準ワークフローまたはコミュニケーションを必要とする場合、まだ作成されていなければ [Support Response Issue](https://gitlab.com/gitlab-com/support/support-team-meta/-/blob/master/.gitlab/issue_templates/Support%20Response.md) を作成してください。
 
-サポートでオンコールを行う詳細をお探しの場合は、[GitLab Support On-Call Guide](/handbook/support/on-call.md) で必要な情報が見つかるかもしれません。
+サポートでオンコールを行う詳細をお探しの場合は、[GitLab Support On-Call Guide](/handbook/support/on-call/)で必要な情報が見つかるかもしれません。
 
 {{% /alert %}}
 

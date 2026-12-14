@@ -2,11 +2,11 @@
 title: グローバルナレッジベース
 description: GitLab グローバルナレッジベース
 upstream_path: /handbook/support/knowledge-base/
-upstream_sha: a6d55368c73e5825dab217629d9ddb5d23a5fb53
-translated_at: "2026-07-30T06:59:13+09:00"
+upstream_sha: "01f835f06db20910292a19bbc4a918173612b28d"
+translated_at: "2026-12-14T21:05:23+00:00"
 translator: codex
 stale: false
-lastmod: "2026-07-29T12:39:09-04:00"
+lastmod: "2026-12-14T14:26:12-05:00"
 ---
 グローバルナレッジベースは、顧客の問題に対するソリューションを検索可能な形で集約したリポジトリで、ユーザーがサポートに問い合わせることなく素早く回答を見つけられるよう設計されています。
 
@@ -144,6 +144,18 @@ Sync repo でナレッジ記事を作成する方法を見たいですか？ [Le
     1. ナレッジ記事の本文（詳細）を入力します（必要に応じて情報を削除または追加）。
 1. 保存し、コミットしてマージリクエスト（MR）を作成します
 
+## KB Creation Agent を使ってナレッジ記事を作成する方法 {#how-to-create-a-knowledge-article-using-kb-creation-agent}
+
+ナレッジ記事は、人が承認を行う次の 3 ステップで作成します。
+
+1. **計画**：Glean の「Ticket to KB」エージェントまたは `/create-kb` スキルが、サポートチケットをもとに記事の下書きを作成し、重複がないか確認して計画を立てます。コミットする前に、この計画をレビューして承認してください。
+
+2. **作成**：承認後、Duo Developer が記事のリポジトリに記事ファイルとブランチを作成し、コミットしてマージリクエストを開きます。
+
+3. **レビューと公開**：執筆者が記事と MR を確認します。マージには Knowledge Champion の承認が必要です。マージした記事は Support Portal に同期されます。
+
+フロントマターの規則、検証、レビューを含む手順全体は、[ナレッジベース記事の作成ワークフロー](/handbook/support/knowledge-base/article-creation-workflow/)を参照してください。
+
 ### メタデータフィールド {#metadata-fields}
 
 - **Title**: TITLE をナレッジ記事のタイトルに変更します
@@ -161,35 +173,25 @@ Sync repo でナレッジ記事を作成する方法を見たいですか？ [Le
 
 **注意**: その後ワークフローが開始されます - MR が作成され、レビュアーがレビューし、記事が承認されて Sync Repo に追加され、ナレッジベースに表示されます。
 
-## ナレッジ記事を作成するその他の方法
+## Slack を使ってナレッジ記事を作成する方法 {#how-to-create-a-knowledge-article-using-slack}
 
-**オプション 1 - 外部テンプレートのリクエスト**
+ナレッジ記事用の新しい Issue を作成するには、Slack で次のコマンドを使います。
 
-1. [フォルダに移動してテンプレートを選択](https://drive.google.com/drive/folders/1hpHAB51x49bRS1tfUqxiQ56UnlITtFHR) します
-2. テンプレートを使って記事を作成し、ドキュメントを保存します。
-3. ナレッジ Slack チャンネル [#spt_knowledge-base](https://gitlab.enterprise.slack.com/archives/C07QDCG4AGH) を使って記事の作成をリクエストします。{{< member-by-name "Kirsty Allen" >}} にタグ付けしてください。
-4. 記事は Article（Sync）リポジトリに作成され、レビュアーに割り当てられて公開されます。
-5. ロールと権限はそのままです。今日「Reviewer」だった同じ人が、記事を公開する MR の承認権限を持ち続けます。
+```text
+/gitlab gitlab-com/support/articles issue new <add title here>
+ add description here
+```
 
-**オプション 2 - Support Team Meta のテンプレート**
+既存の Issue を更新するには、Slack で次のコマンドを使います。
 
-1. [Support Team Meta](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues) の **テンプレート** を使います。テンプレート名は `knowledge-base-article-request` です。{{< member-by-name "Kirsty Allen" >}} にタグ付けしてください
-2. 記事は Article（Sync）リポジトリに作成され、レビュアーに割り当てられて公開されます。公開時に通知されます。
+```text
+/gitlab gitlab-com/support/articles issue comment  Work item number (shift + Enter) Add the comment
 
-**オプション 3 - Articles リポジトリのテンプレート**
+```
 
-1. [Articles](https://gitlab.com/gitlab-com/support/articles/-/work_items) の **テンプレート** を使います。テンプレート名は `knowledge-base-article-request` です。{{< member-by-name "Kirsty Allen" >}} にタグ付けしてください
-2. 記事は Article（Sync）リポジトリに作成され、レビュアーに割り当てられて公開されます。公開時に通知されます。
+## 近日公開予定：Compass を使ってナレッジ記事を作成する方法 {#coming-soon-how-to-create-a-knowledge-article-using-compass}
 
-**オプション 4 - Slack 経由で作成**
-
-ナレッジに新しい Issue を作成するには、Slack で次のコマンドを使います
-
-- /gitlab gitlab-com/support/articles issue new
-
-既存の Issue を Slack で更新するには、Slack で次のコマンドを使います
-
-- /gitlab gitlab-com/support/articles issue comment  Work item number (shift + Enter) Add the comment
+現在準備中です。
 
 ## 社内ナレッジ記事を閲覧するには
 

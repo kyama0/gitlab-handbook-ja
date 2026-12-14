@@ -4,11 +4,11 @@ description: "IP アドレスのブロックを引き起こした原因を特定
 category: GitLab.com
 subcategory: Troubleshooting
 upstream_path: /handbook/support/workflows/ip-blocks/
-upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
-translated_at: "2026-12-12T08:04:49+09:00"
+upstream_sha: "01f835f06db20910292a19bbc4a918173612b28d"
+translated_at: "2026-12-14T21:05:23+00:00"
 translator: codex
 stale: false
-lastmod: "2026-12-04T22:34:33+13:00"
+lastmod: "2026-12-14T18:27:49+05:30"
 ---
 
 GitLab.com では、リクエストがレート制限を受ける場合（`429 Too Many Requests`）と、IP アドレスが一時的にブロックされる場合（`403 Forbidden`）があります。現在の GitLab.com のレート制限パラメーターは、[GitLab.com のレート制限ドキュメント](https://docs.gitlab.com/user/gitlab_com/rate_limits/)で確認できます。GitLab.com のレート制限に関する正式な情報源は、[インフラストラクチャのレート制限ドキュメント](/handbook/engineering/infrastructure-platforms/rate-limiting/)です。このページでは、Support Engineer がレート制限や IP ブロックの問題を調査する方法を説明します。
@@ -245,9 +245,11 @@ Git over HTTPS やサインインなど一部の未認証リクエストは、�
 
 `unauthenticated_traffic_per_ip` 制限による `429` には `RateLimit-Name` と `Retry-After` ヘッダーがありますが、`RateLimit-Limit`、`RateLimit-Observed`、`RateLimit-Remaining` はありません。
 
-匿名の GraphQL リクエストには、適用開始後は IP アドレスあたり 1 時間に 240 リクエストという専用の制限 `unauthenticated_graphql_traffic_per_ip` が適用されます。
-それまでは 1 時間に 60 リクエストという共通の上限に算入されます。
+匿名の GraphQL リクエスト（`/api/graphql`）には、`unauthenticated_graphql_traffic_per_ip` という専用の制限があり、IP アドレスごとに 1 時間あたり 240 リクエストまで送信できます。
+これらのリクエストは、1 時間あたり 60 リクエストという共通の上限には算入されません。
 GraphQL の制限による `429` には `RateLimit-*` ヘッダーがすべて含まれます。
+カウントは、最初にカウントしたリクエストから 1 時間後にリセットされます。
+`RateLimit-Reset` と `Retry-After` の各ヘッダーが示すのは次の正時なので、実際のリセット時刻とは異なる場合があります。
 
 ### メール検証プロセス {#email-verification-process}
 
