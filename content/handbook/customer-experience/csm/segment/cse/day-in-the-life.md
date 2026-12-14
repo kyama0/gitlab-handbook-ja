@@ -3,9 +3,9 @@ title: "CSE のある 1 日"
 description: "3 つの支援モデルにおける Customer Success Engineer の日々の業務、チームの働き方、成果の測定方法を説明します。"
 weight: 50
 upstream_path: "/handbook/customer-experience/csm/segment/cse/day-in-the-life/"
-upstream_sha: "2dbfc49e47c784740ced3e2c617530f365412492"
-lastmod: "2026-10-09T17:05:37Z"
-translated_at: "2026-10-12T00:15:24+00:00"
+upstream_sha: "01f835f06db20910292a19bbc4a918173612b28d"
+lastmod: "2026-12-14T16:39:59Z"
+translated_at: "2026-12-14T21:11:15+00:00"
 translator: codex
 stale: false
 ---
@@ -33,9 +33,9 @@ CI の導入・活用が停滞していることが分かります。アカウ�
 
 ### オンボーディング支援モデルの場合 {#in-the-onboarding-motion}
 
-先週 GitLab を購入した顧客が、オンボーディングのキックオフを予約しました。AE が商談中に記録した内容を確認し、
-顧客に Onboarding Hub を案内して、年間の目標について合意し、パイロットチームと
-最初の 30 日間の作業を決めます。
+カレンダーには、先週 GitLab を購入した顧客のオンボーディングのキックオフが入っています。商談を担当した AE が成約前に顧客と予約したものです。
+AE と SA が商談中に記録した内容を確認し、顧客とオンボーディングの 4 つの目標と 150 日目までの状況確認の頻度について合意します。
+そのうえで、パイロットチームと最初の 30 日間の作業を決めます。
 
 ## すべてに共通すること {#what-ties-it-together}
 

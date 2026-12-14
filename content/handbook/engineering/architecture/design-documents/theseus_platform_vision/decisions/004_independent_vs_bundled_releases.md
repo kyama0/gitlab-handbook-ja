@@ -4,9 +4,9 @@ owning-stage: ""
 description: "GitLab.com SAAS は Release Framework を介してコンポーネントごとの独立デプロイへ段階的に移行し、Self-Managed は設計上、月次のバンドルメタパッケージを維持する決定。"
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/theseus_platform_vision/decisions/004_independent_vs_bundled_releases/
-upstream_sha: 8451bcaa23ef826bedc5422c87ee89de121dd85b
-lastmod: "2026-06-30T17:42:08+02:00"
-translated_at: "2026-07-14T07:42:19+09:00"
+upstream_sha: "01f835f06db20910292a19bbc4a918173612b28d"
+lastmod: "2026-12-11T10:45:22-06:00"
+translated_at: "2026-12-15T06:08:50+09:00"
 translator: codex
 stale: false
 ---
@@ -17,6 +17,11 @@ stale: false
 ## 状態
 
 **提案中。**
+
+**注記（2026 年 12 月）：** この ADR は、2026 年 6 月の執筆時点で想定していたリリースモデルと、その決定を記録したものです。
+その後、[Cell Manager](https://cell-manager.gitlab.net/)の概念実証で、Cells と Dedicated に GitLab をデプロイする方法の検討が始まりました。
+この取り組みを通じて、特に Cells と Dedicated のデプロイモデルとリリースモデルについて、新たな決定が下される見込みです。
+そうした決定は、この ADR を参照する新しい ADR に記録します。
 
 ## コンテキスト
 

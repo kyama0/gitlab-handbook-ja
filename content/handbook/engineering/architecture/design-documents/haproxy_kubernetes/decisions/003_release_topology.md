@@ -4,9 +4,9 @@ title: 'Kubernetes 上の HAProxy ADR 003：リリース構成'
 description: "Kubernetes 上に存在する HAProxy のリリース、各リリースのサイズ設定、実行するクラスターとノードプール。"
 toc_hide: true
 upstream_path: "/handbook/engineering/architecture/design-documents/haproxy_kubernetes/decisions/003_release_topology/"
-upstream_sha: "c5e5dbe7c3202ba17deed4eaa1f9b5922e8a2240"
-lastmod: "2026-12-10T14:36:00Z"
-translated_at: "2026-12-11T11:35:28+00:00"
+upstream_sha: "01f835f06db20910292a19bbc4a918173612b28d"
+lastmod: "2026-12-14T15:03:05Z"
+translated_at: "2026-12-15T06:08:50+09:00"
 translator: codex
 stale: false
 ---
@@ -20,7 +20,7 @@ stale: false
 - Networking and Incident Management：分割と HPA の設定
 - Fleet Management：統合クラスターのノードプールと、リリースに必要なクラスターの機能
 - Delivery、特に release managers：カナリアのバックエンド、重み、`/chatops gitlab run canary` が Pod 上でも同じように動作すること
-- Environments（kas）：独立した kas リリースと 30 分の猶予期間
+- Environments（kas）：独立した kas リリースとその猶予期間
 
 ## 背景 {#context}
 
@@ -37,7 +37,7 @@ stale: false
 
 ## 決定 {#decision}
 
-プロトコルグループとアドレスごとに 1 つのリリースを作成します。各リリースには独自の `LoadBalancer` Service、ゾーンごとの Deployment（[ADR 004](004_zone_locality.md)）、30 分の終了猶予期間を設定します。環境ごとに 8 つのリリースになります。
+プロトコルグループとアドレスごとに 1 つのリリースを作成します。各リリースには独自の `LoadBalancer` Service、ゾーンごとの Deployment（[ADR 004](004_zone_locality.md)）、30 分（`main-kas` は 60 分）の終了猶予期間を設定します。環境ごとに 8 つのリリースになります。
 
 | リリース | ポート | PROXY プロトコル | 負荷 |
 |---|---|---|---|
@@ -85,7 +85,7 @@ GKE クラスターの要件：
 
 - ゾーンごとに 1 つの専用ノードプールを設け、他の専用プールと同じように taint とラベルを設定します。Pod がノードを必要とする前にすべてのゾーンにノードが存在するよう、最小ノード数は 1 とします。特定のゾーンに固定した Deployment の保留中の Pod がある場合、クラスターオートスケーラーがそのゾーンにノードを追加できるのは、プールがゾーン単位の場合だけです。`ci` リリースには専用のプールがあります（[ADR 007](007_ci_network_placement.md)）。
 - マシンタイプは `gprd` と `gstg` の両方で `c4-standard-8` を使用します。フォールバック用のタイプはありません。
-- プールの最大ノード数は、そのゾーンにあるすべてのリリースの HPA の最大 Pod 数に加え、ロールアウトに伴う追加の Pod も収容できる値にします。リストを更新するとすべての Deployment が一斉に再起動し、ドレイン中の Pod は最長 30 分間、CPU リクエスト分を確保し続けるためです。`gprd` の上限はゾーンあたり 75 ノードです。
+- プールの最大ノード数は、そのゾーンにあるすべてのリリースの HPA の最大 Pod 数に加え、ロールアウトに伴う追加の Pod も収容できる値にします。リストを更新するとすべての Deployment が一斉に再起動し、ドレイン中の Pod は最長 30 分間（`main-kas` は 60 分間）、CPU リクエスト分を確保し続けるためです。`gprd` の上限はゾーンあたり 75 ノードです。
 - Pod はノードラベル `pool-generation` を使ってプールを選択します。マシンタイプ、sysctl の許可リスト、カーネル設定のいずれかを変更するときは、次の番号を付けた新しいプール一式を作成します。
 - プールでは、`nf_conntrack_max` を 1048576 に設定します。各ノードは、そのノード上の Pod のすべての接続を追跡します。
 - プールはクラスターの Pod アドレス範囲を使用します。HAProxy プール専用のセカンダリ範囲を設けると、バックエンドの許可リストで、クラスターの Pod 用 /16 ではなく、HAProxy Pod のみを含む範囲を指定できます。この範囲はプールで変更できません。これは実施しません。バックエンドの許可リストではクラスターの範囲を指定し、クラスターを移動する際はその作業を繰り返します（[ADR 001](001_traffic_cutover.md)）。`ci` Pod には、`ci-gateway` サブネットの Pod アドレス範囲に 2 つ目のアドレスがあります（[ADR 007](007_ci_network_placement.md)）。
@@ -94,7 +94,7 @@ GKE クラスターの要件：
 
 ## 影響 {#consequences}
 
-- VM では 1 つのプロセスですべてのフロントエンドを処理していましたが、各リリースを互いに分離します。あるリリースの設定変更、ロールアウト、トラフィックの急増、スケールダウンは、他のリリースに影響しません。kas Pod は自身の変更時にのみ入れ替え、ドレイン中のプロセスのトンネルを 30 分で打ち切る動作は変えません。ssh は独自の最小レプリカ数を持ちます。
+- VM では 1 つのプロセスですべてのフロントエンドを処理していましたが、各リリースを互いに分離します。あるリリースの設定変更、ロールアウト、トラフィックの急増、スケールダウンは、他のリリースに影響しません。kas の Pod は、そのリリース自体に変更があったときだけ入れ替えます。ドレイン中のプロセスのトンネルを打ち切るまでの時間は、約 46 分でエージェント接続を終了する kas では 60 分、他のリリースでは 30 分です。ssh は独自の最小レプリカ数を持ちます。
 - `main-internal-http` は、内部ロードバランサーの背後に配置する、オリジンプル検証を無効にした `main` 設定です。トラフィックがあるのは 11443 のみです。`main-http` は 11443 のバインドを持たず、Cloudflare のトラフィックのみを処理します。
 - `main-internal-kas` は、Private Service Connect を経由するジョブルーターの Relay 経路用に、PROXY プロトコルを使用せず内部アドレスで稼働させる kas です。両方の環境で、PSC サービスアタッチメントのターゲットはリリースの転送ルールです（[ADR 001](001_traffic_cutover.md)）。Terraform がこの GKE オブジェクトを継続して参照するため、Service を安易に再作成しません。
 - `ci` は `https_git_ci_gateway` フロントエンドだけで構成し、api、git-https、canary、packhorse のバックエンドと ci-gateway 証明書を使用します。VM 群のロードバランサーがこれらのホストに転送していたのは、常に 8989 だけでした。レンダリングされる `main` 設定の残りの部分にはトラフィックがないため、省略します。`ci` は ci-gateway ネットワーク内にあるため、独自のリリースとします（[ADR 007](007_ci_network_placement.md)）。

@@ -1,11 +1,11 @@
 ---
 title: 統合セキュリティリスク管理（USRM）プログラム
 upstream_path: /handbook/security/security-observations-risk-management/
-upstream_sha: 7032d681eb34b7baa363eb97119170b35beb5d76
-translated_at: "2026-07-24T06:08:04+09:00"
+upstream_sha: "01f835f06db20910292a19bbc4a918173612b28d"
+translated_at: "2026-12-14T21:07:15+00:00"
 translator: claude
 stale: false
-lastmod: "2026-07-23T13:34:20-07:00"
+lastmod: "2026-12-14T10:54:21-08:00"
 ---
 
 ## 目的
@@ -30,11 +30,11 @@ lastmod: "2026-07-23T13:34:20-07:00"
 | 8 | [AppSec review findings](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-reviews) | AppSec | TBD | @kylesmith2 | TBD |
 | 9 | [Wiz Findings](https://app.wiz.io/p/production) | InfraSec | TBD | TBD | TBD |
 | 10 | [Threat Intel Recommendations (~TIRec::)](https://gitlab.com/gitlab-com/gl-security/security-operations/leadership/-/wikis/OffSec-Recommendations-Dashboard) | Threat Intel | FY26-Q4 | @madlake | TBD |
-| 11 | Signals Engineering (~SET::Signals-Improvement, SET::Detection-New, SET::Signal-Gap) | Signals Engineering | TBD | TBD |TBD |
+| 11 | Detections Engineering（~"detection-eng::detection-gap"、~"detection-eng::detection-new"、または ~"detection-eng::detection-improvement"） | Detections Engineering | TBD | TBD |TBD |
 | 12 | [GitLab vulnerabilities](https://gitlab.com/gitlab-org/gitlab/-/issues/?sort=created_date&state=opened&label_name%5B%5D=bug%3A%3Avulnerability&first_page_size=100) | AppSec/Multiple | TBD |  TBD | TBD |
 | 13 | Corp Sec Recommendations (~corpsec-metric::consult and ~corpsys-gitlab-com) | CorpSec | TBD |   TBD | TBD |
 | 14 | Trust and Safety Contributions (~"Trust and Safety contribution") | T&S | TBD | TBD |  TBD |
-| 15 | [InfraSec Security Reviews](https://gitlab.com/gitlab-com/gl-security/product-security/infrastructure-security/bau/-/issues/?sort=created_asc&state=all&search=Security+review&first_page_size=100&show=eyJpaWQiOiI0OTYiLCJmdWxsX3BhdGgiOiJnaXRsYWItY29tL2dsLXNlY3VyaXR5L3Byb2R1Y3Qtc2VjdXJpdHkvaW5mcmFzdHJ1Y3R1cmUtc2VjdXJpdHkvYmF1IiwiaWQiOjEzNjYzMDUzOH0%3D) | InfraSec | TBD  | TBD  | USRM |
+| 15 | [InfraSec Security Reviews](https://gitlab.com/gitlab-com/gl-security/product-security/infrastructure-security/bau/-/issues/?sort=created_asc&state=all&search=Security+review&first_page_size=100&show=eyJpaWQiOiI0OTYiLCJmdWxsX3BhdGgiOiJnaXRsYWItY29tL2dsLXNlY3VyaXR5L3Byb2R1Y3Qtc2VjdXJpdHkvaW5mcmFzdHJ1Y3R1cmUtc2VjdXJpdHkvYmF1IiwiaWQiOjEzNjYzMDUzOH0%3D)（~InfraSecRec::） | InfraSec | FY27-Q4 | Finding Coordinator | USRM |
 
 ## 役割と責任
 

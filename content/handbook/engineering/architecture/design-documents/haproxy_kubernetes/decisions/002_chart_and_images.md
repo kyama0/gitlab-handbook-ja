@@ -4,9 +4,9 @@ title: 'Kubernetes 上の HAProxy ADR 002：チャートとイメージ'
 description: "Helm チャート、コンテナイメージ、およびコンテナ向けに変更する HAProxy の設定。"
 toc_hide: true
 upstream_path: "/handbook/engineering/architecture/design-documents/haproxy_kubernetes/decisions/002_chart_and_images/"
-upstream_sha: "c5e5dbe7c3202ba17deed4eaa1f9b5922e8a2240"
-lastmod: "2026-12-10T14:36:00Z"
-translated_at: "2026-12-11T11:35:28+00:00"
+upstream_sha: "01f835f06db20910292a19bbc4a918173612b28d"
+lastmod: "2026-12-14T15:03:05Z"
+translated_at: "2026-12-15T06:08:50+09:00"
 translator: codex
 stale: false
 ---
@@ -92,7 +92,7 @@ graph TB
   指定します。
 - チェック用フロントエンドを無効にし、ロードバランサーの
   ヘルスチェックがそれを検知するのを待ってから、ソフトストップのために `SIGUSR1` を送る
-  preStop フック。終了猶予期間は、`hard-stop-after 30m` をカバーします
+  preStop フック。終了猶予期間は、`hard-stop-after` をカバーします
   （[ADR 008](008_rollouts.md)）。
 
 ### 設定の配置場所 {#where-the-config-lives}

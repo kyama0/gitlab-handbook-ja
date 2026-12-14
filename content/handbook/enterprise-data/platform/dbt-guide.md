@@ -3,9 +3,9 @@ title: "dbt ガイド"
 description: "data build tool (dbt) ガイド"
 math: true
 upstream_path: /handbook/enterprise-data/platform/dbt-guide/
-upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
-lastmod: "2026-12-07T11:00:31+01:00"
-translated_at: "2026-12-09T12:47:33+00:00"
+upstream_sha: "01f835f06db20910292a19bbc4a918173612b28d"
+lastmod: "2026-12-14T07:12:14-07:00"
+translated_at: "2026-12-14T21:07:15+00:00"
 translator: codex
 stale: false
 ---
@@ -271,7 +271,7 @@ make DBT_MODELS="dim_subscription" clone-dbt-select-local-user-noscript
 
 | DAG ID | スケジュール | 説明 | ソース |
 |---|---|---|---|
-| [`dbt_snapshots`](https://gitlab.com/gitlab-data/extract/-/blob/main/dags/transformation/dbt_snapshot.py) | 毎日 07:00 UTC | すべての dbt スナップショットを実行し、レガシースナップショットモデルをビルド・テストします | `dbt_snapshot.py` |
+| [`dbt_commit_hash_setter`](https://gitlab.com/gitlab-data/extract/-/blob/main/dags/transformation/dbt_commit_hash_setter.py) | 毎日 07:00 UTC | Airflow 変数 `dbt_hash` に analytics リポジトリの現在のコミットを設定し、ハッシュを固定する dbt DAG が同じコミットを使ってビルドできるようにします | `dbt_commit_hash_setter.py` |
 | [`dbt_edm_snapshots`](https://gitlab.com/gitlab-data/extract/-/blob/main/dags/transformation/dbt_edm_snapshot.py) | 毎日 17:00 UTC | EDM タグ付きスナップショットを実行し、EDM スナップショットモデルをビルド・テストします | `dbt_edm_snapshot.py` |
 | [`t_gitlab_customers_db_dbt`](https://gitlab.com/gitlab-data/extract/-/blob/main/dags/transformation/gitlab_dot_com_dbt.py) | 毎日 06:30 UTC | GitLab customers データベースのスナップショット、インクリメンタルモデルのリフレッシュ、テストを実行します | `gitlab_dot_com_dbt.py` |
 | [`t_gitlab_com_db_dbt`](https://gitlab.com/gitlab-data/extract/-/blob/main/dags/transformation/gitlab_dot_com_dbt.py) | 1 日 2 回、07:00 と 19:00 UTC | GitLab.com データベースのスナップショット、インクリメンタルモデルのリフレッシュ、テストを実行します | `gitlab_dot_com_dbt.py` |
@@ -298,9 +298,13 @@ make DBT_MODELS="dim_subscription" clone-dbt-select-local-user-noscript
 - **`schedule`** – DAG が実行されるタイミングを定義する cron 式
 - **`exclusion_schedule`** – スキップする日付や曜日を指定する任意の cron 式（例: 毎月の保守のために毎月第 1 日曜日をスキップ）
 - **`warehouse`** – ジョブに使用するデフォルトの Snowflake ウェアハウス
-- **`tasks`** – dbt ステップの順序付きリスト。各ステップは `selector`、任意の `warehouse` 上書き、`resource_types` フィルタ（例: `model`、`snapshot`、`seed`、`test`）を持ちます
+- **`tasks`** – dbt ステップを実行順に並べたリスト。各ステップには `selector` を指定します。必要に応じて、`warehouse` の上書き、`resource_types` フィルター（例：`model`、`snapshot`、`seed`、`test`）、dbt コマンドに `--full-refresh` を追加する `full_refresh` フラグ（デフォルトは `false`）も指定できます
 
-`company_scorecard` パイプラインは、既存のスケジュールと動作を維持しつつ、マニフェストで定義される最初のものです。上記の残りのパイプラインは、時間をかけてマニフェストへ移行し、最終的に個別の DAG ファイルを置き換える予定です。
+現在、マニフェストには `company_scorecard`、`snapshots`、`functions` の各パイプラインを定義しています。従来の `dbt_snapshots` DAG に代わる `snapshots` ジョブは、毎日 07:10 UTC に `daily_snapshots` セレクターを実行し、その後、スナップショットモデルのシード、ビルド、テストを行います。上記の残りのパイプラインも順次マニフェストに移行し、最終的に個別の DAG ファイルを置き換える予定です。
+
+**dbt のコミットハッシュの固定**
+
+マニフェストから生成した DAG など、コミットハッシュを固定する dbt DAG は、Airflow 変数 `dbt_hash` を読み取り、analytics リポジトリの同じコミットをチェックアウトします。専用の `dbt_commit_hash_setter` DAG が毎日 07:00 UTC にこの変数を設定します。これは従来の `dbt_snapshots` DAG 内でハッシュを設定していたときと同じ基準時刻です。ハッシュの設定が先に完了するよう、`snapshots` ジョブの実行時刻は 07:10 UTC に設定しています。2 つの DAG の実行順序はスケジュールだけで決まり、タスク間の依存関係はありません。どちらかのスケジュールを変更する場合も、この間隔を維持してください。
 
 `dbt_jobs_manifest.yml` のジョブエントリの例:
 
