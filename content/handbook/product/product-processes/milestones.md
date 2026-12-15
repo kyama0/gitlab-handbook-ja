@@ -15,18 +15,18 @@ Engineering Manager は、開発成果を届けるためのプログラム管理
 **1 四半期先** に、エンジニアリングチームはプロダクトチームと協力して、次の四半期に必要なすべてのマイルストーンを作成します。標準的な実践として、毎年 5 月にメジャー [リリース](https://about.gitlab.com/releases/) を行います。結果は次のとおりです:
 
 ```text
-XX.0 - 5月
-XX.1 - 6月
-XX.2 - 7月
-XX.3 - 8月
-XX.4 - 9月
-XX.5 - 10月
-XX.6 - 11月
-XX.7 - 12月
-XX.8 - 1月
-XX.9 - 2月
-XX.10 - 3月
-XX.11 - 4月
+XX.0 - May
+XX.1 - June
+XX.2 - July
+XX.3 - August
+XX.4 - September
+XX.5 - October
+XX.6 - November
+XX.7 - December
+XX.8 - January
+XX.9 - February
+XX.10 - March
+XX.11 - April
 ```
 
 マイルストーンの開始日と終了日は次のように定義されます:

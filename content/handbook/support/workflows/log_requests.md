@@ -82,7 +82,7 @@ Support は[インシデント発生時に GitLab がコンタクトを開始し
 
 Slack の #support_leadership にエスカレーションし、`@support-manager-oncall` に連絡してください。
 
-### ログおよびその他の個人データの送信
+### ログおよびその他の個人データの送信 {#sending-logs-and-other-personal-data}
 
 **[アカウント所有権](/handbook/support/workflows/account_verification/)が確認されるまで、ログまたは個人データを共有してはいけません。**
 
