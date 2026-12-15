@@ -40,6 +40,7 @@ scripts/
   sync-upstream.ts        本家の最新を取り込み、翻訳対象を検出
   upload-images-r2.ts     参照画像を R2 へ同期
   check-staleness.ts      原文更新に追随できていない翻訳を列挙
+  check-translations.ts   指定した訳文の構造、リンク、追跡情報を記録済みの原文と照合
   restore-shortcodes.ts   旧 transform-shortcodes が HTML 化したショートコードを {{< … >}} に逆変換（移行用ユーティリティ）
 .agents/
   skills/translate-batch/ Codex 用の翻訳バッチ workflow
@@ -97,6 +98,23 @@ npm run check:staleness
 ```
 
 翻訳規約は [`.claude/translation-glossary.md`](.claude/translation-glossary.md) を唯一の用語集として扱います。Codex では [`.agents/skills/translate-batch/SKILL.md`](.agents/skills/translate-batch/SKILL.md) と [`.codex/agents/translator.toml`](.codex/agents/translator.toml)、Claude Code では [`.claude/agents/translator.md`](.claude/agents/translator.md) を参照してください。レビュー観点は Codex の [`.codex/agents/translation-reviewer.toml`](.codex/agents/translation-reviewer.toml) と Claude Code の [`.claude/agents/translation-reviewer.md`](.claude/agents/translation-reviewer.md) にあります。
+
+### 翻訳の検証
+
+訳文と manifest を更新したら、変更した訳文のパスをまとめて指定します。Node.js、`npm ci` で入る依存パッケージ、Hugo、各訳文の `upstream_sha` とその変更履歴を含む upstream サブモジュールが必要です。
+
+```bash
+npm run check:translations -- content/handbook/about/style-guide.md content/handbook/company/amas.md
+hugo --renderToMemory --quiet
+```
+
+`check:translations` は各訳文の `upstream_sha` 時点の原文を読み、一時ディレクトリで両言語の Markdown を Hugo で変換します。サブモジュールや manifest は変更しません。要確認または未検証のページがあれば終了コード 1 を返します。
+
+- 見出し階層、リスト、引用、表、コードブロック、リンク先、画像パス、ショートコードの引数を比較します。読者向けのラベルは翻訳できます。既存の include 省略はパスで照合します。
+- 対象ページ内のリンクと、他の訳文から対象ページへの Markdown・HTML リンクを調べます。原文で有効な見出し ID が訳文で失われた場合は、対応する見出しに原文の ID を明示します（例 `## 関連リソース {#related-resources}`）。原文から壊れているリンクは変更しません。
+- 原文の SHA-256、最終更新日時、フロントマター、manifest、初訳者を確認します。初訳者の比較元は通常 `HEAD` です。コミット後の PR レビューでは `npm run check:translations -- --base origin/main <訳文パス...>` とします。
+
+この比較ではショートコードを実行しません。動的な表示やリンクはサイト全体のビルドと実際の出力で確認し、意味や文体、例外の妥当性は翻訳レビューで確認します。検証コマンド自体のテストは `npm run test:translations` です。
 
 ## GitHub Actions の依存関係更新
 

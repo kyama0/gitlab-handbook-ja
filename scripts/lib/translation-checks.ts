@@ -1,0 +1,134 @@
+// Render both languages through the same Goldmark version. Keep the probe site
+// independent of the handbook theme, data files and executable shortcodes.
+import { execFileSync } from 'node:child_process';
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
+import { parse } from 'yaml';
+
+export function splitPage(text: string) {
+  const match = /^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/.exec(text);
+  if (!match) throw new Error('YAML frontmatter がありません');
+  return { fm: parse(match[1]) as Record<string, unknown>, body: text.slice(match[0].length) };
+}
+
+export function prepare(body: string) {
+  const shortcodes: string[] = [];
+  // Compare legacy omissions with the matching include path.
+  const md = body.replace(/<!-- include omitted: (\S+) .*?-->/g, '{{% include "$1" %}}')
+    .replace(/\{\{(?:<[\s\S]*?>|%[\s\S]*?%)\}\}/g, tag => {
+      const name = /^\{\{[<%]\s*(\S+)/.exec(tag)?.[1];
+      const label = name === 'panel' ? 'header' : name === 'details' ? 'summary' : name === 'alert' ? 'title' : null;
+      // Only mask the visible label, never the quotes, color, path or other parameters.
+      shortcodes.push(label
+        ? tag.replace(new RegExp(`(\\s${label}=)"(?:[^"\\\\]|\\\\.)+"`), '$1"…"')
+        : tag);
+      return `shortcode-${shortcodes.length}`;
+    });
+  return { md, shortcodes };
+}
+
+export function renderMarkdown(pages: string[]) {
+  const dir = mkdtempSync(path.join(tmpdir(), 'handbook-check-'));
+  try {
+    mkdirSync(path.join(dir, 'layouts/_default'), { recursive: true });
+    mkdirSync(path.join(dir, 'content'));
+    writeFileSync(path.join(dir, 'hugo.json'), JSON.stringify({
+      disableKinds: ['taxonomy', 'term', 'rss', 'sitemap', 'home'],
+      enableEmoji: true,
+      markup: {
+        goldmark: { parser: { attribute: { block: true } }, renderer: { unsafe: true } },
+        highlight: { codeFences: false },
+      },
+    }));
+    writeFileSync(path.join(dir, 'layouts/_default/single.html'), '{{ .Content }}');
+    pages.forEach((md, i) => {
+      // Do not allow page metadata or malformed shortcode examples to configure the probe.
+      const inert = md.replaceAll('{{', '&#123;&#123;');
+      writeFileSync(path.join(dir, `content/p${i}.md`), `---\ntitle: p${i}\n---\n${inert}`);
+    });
+    execFileSync('hugo', ['--quiet'], { cwd: dir });
+    return pages.map((_, i) => readFileSync(path.join(dir, `public/p${i}/index.html`), 'utf8'));
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+}
+
+export function inspectHTML(html: string) {
+  const structure: string[] = [];
+  const ids: string[] = [];
+  const headings: (string | undefined)[] = [];
+  const links: string[] = [];
+  const images: string[] = [];
+  // Only inspect tags emitted by Goldmark and the original inline HTML.
+  for (const [tag, name] of html.matchAll(/<(\/?[\w-]+)\b(?:[^>"']|"[^"]*"|'[^']*')*>/g)) {
+    if (/^\/?(h[1-6]|p|ul|ol|li|blockquote|table|tr|td|th|pre)$/.test(name)) structure.push(name);
+    const attr = (key: string) => new RegExp(`\\s${key}=["']([^"']*)["']`).exec(tag)?.[1];
+    const id = attr('id');
+    if (id) ids.push(id);
+    if (/^h[1-6]$/.test(name)) headings.push(id);
+    const link = name === 'a' && attr('href');
+    const image = name === 'img' && attr('src');
+    if (link) links.push(link);
+    if (image) images.push(image);
+  }
+  const code = [...html.matchAll(/<pre\b[^>]*>([\s\S]*?)<\/pre>/g)].map(m => m[1]);
+  return { structure, ids, headings, links: links.sort(), images: images.sort(), code };
+}
+
+export function comparePages(
+  source: ReturnType<typeof prepare>, target: ReturnType<typeof prepare>,
+  en: ReturnType<typeof inspectHTML>, ja: ReturnType<typeof inspectHTML>,
+  incoming: Iterable<string> = [],
+): string[] {
+  const errors: string[] = [];
+  function compare(label: string, a: string[], b: string[]) {
+    const i = a.findIndex((value, n) => value !== b[n]);
+    if (i === -1 && a.length === b.length) return;
+    const index = i === -1 ? a.length : i;
+    errors.push(`${label} [${index + 1}] ${a[index]?.slice(0, 100) ?? "∅"} → ${b[index]?.slice(0, 100) ?? "∅"}`);
+  }
+  compare('構造', en.structure, ja.structure);
+  compare('リンク', en.links, ja.links);
+  compare('画像', en.images, ja.images);
+  compare('コードブロック', en.code, ja.code);
+  compare('ショートコード', source.shortcodes, target.shortcodes);
+  const required = new Set(incoming);
+  for (const url of en.links) if (url.startsWith('#')) required.add(decodeFragment(url.slice(1)));
+  const explicitIds = (md: string) =>
+    new Set([...md.matchAll(/^#{1,6} .*?\{#([^\s}]+)[^}]*\}\s*$/gm)].map(m => m[1]));
+  const preserved = explicitIds(target.md);
+  for (const id of explicitIds(source.md)) {
+    if (!en.ids.includes(id)) continue;
+    required.add(id);
+    if (!preserved.has(id)) errors.push(`カスタムアンカー {#${id}} がありません`);
+  }
+  for (const id of required) {
+    // Preserve upstream typos, including references that already had no unique target.
+    if (en.ids.filter(value => value === id).length !== 1) continue;
+    const i = en.headings.indexOf(id);
+    if (ja.ids.filter(value => value === id).length !== 1 || (i >= 0 && ja.headings[i] !== id)) {
+      errors.push(`見出し ID #${id} が欠落・重複しているか、別の見出しを指しています`);
+    }
+  }
+  return errors;
+}
+
+function decodeFragment(id: string) {
+  try { return decodeURIComponent(id); } catch { return id; }
+}
+
+// Resolve both Hugo URLs and repository-relative Markdown paths.
+export function resolveFragment(from: string, link: string) {
+  if (!link.includes('#') || link.startsWith('#')) return;
+  let url: URL;
+  const base = 'https://handbook.gitlab.com';
+  try { url = new URL(link, base + '/' + from.replace(/^content\//, '')); } catch { return; }
+  if (url.origin !== base || !url.hash) return;
+  return { target: pageKey(url.pathname), id: decodeFragment(url.hash.slice(1)) };
+}
+
+export function pageKey(file: string) {
+  return file.replace(/^content\//, '/').replace(/\/(?:_?index)\.md$/, '/')
+    .replace(/\/$/, '').replace(/\.md$/, '').replace(/\.html$/, '');
+}
