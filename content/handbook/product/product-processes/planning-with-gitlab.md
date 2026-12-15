@@ -1,11 +1,11 @@
 ---
 title: GitLab を使った作業計画
 upstream_path: /handbook/product/product-processes/planning-with-gitlab/
-upstream_sha: 12c9c6e2b0f46bab342e8bf3c1762c9400af90df
-translated_at: "2026-12-02T06:03:40+09:00"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+translated_at: "2026-12-15T21:08:32+00:00"
 translator: claude
 stale: false
-lastmod: "2026-12-01T02:16:55Z"
+lastmod: "2026-12-15T14:21:57-05:00"
 ---
 
 私たちは GitLab を使って製品戦略をドキュメント化し、バックログを管理しています。このプロセスのカギとなるコンセプトは次のとおりです:
@@ -152,5 +152,7 @@ Issue またはエピックがオープンであることは、その変更を�
 計画プロセスの一環として、グループの優先順位付けされた [Issue ボード](https://docs.gitlab.com/user/project/issue_board/) を維持することが重要です。
 これらのボードは慣例的に `STAGE - GROUP - Planning` と呼ばれ、グループラベルを持つすべての Issue にフィルターし、各マイルストーンを列として構成します（[こちらが例](https://gitlab.com/groups/gitlab-org/-/boards/4873470?label_name[]=group%3A%3Aportfolio%20planning)）。
 
-[マイルストーンの優先順位付け](/handbook/product/product-processes/cross-functional-prioritization/#planning-for-the-milestone) の [DRI](/handbook/people-group/directly-responsible-individuals/) として、計画ボード上のすべての項目がマイルストーンにスケジュールされ、マイルストーン内およびマイルストーン間で優先順位付けされていることを確認する責任があります。これは、現在のマイルストーンの最も低い優先順位は、一般的に次のマイルストーンの最高優先順位になるという意味です。
+グループの[プロダクトの優先順位](/handbook/product/product-processes/cross-functional-prioritization/#cross-functional-milestone-planning)を定める [DRI](/handbook/people-group/directly-responsible-individuals/)として、計画ボードのすべての項目について、各マイルストーン内でもマイルストーンをまたいでも優先順位を付けておく責任があります。これは、現在のマイルストーンの最も低い優先順位は、一般的に次のマイルストーンの最高優先順位になるという意味です。
 この点で、計画演習は近い将来の Issue の完全な優先順位付けです。
+
+Engineering Manager は、マイルストーン計画の策定と各項目のマイルストーンへの割り当てを含め、開発成果を届けるためのプログラム管理に責任を持ちます。[PM の仕事の進め方](/handbook/product/product-management/#how-pms-work)を参照してください。

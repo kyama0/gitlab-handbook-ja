@@ -1,11 +1,11 @@
 ---
 title: "Incident Manager On Call オンボーディング"
 upstream_path: "/handbook/engineering/infrastructure-platforms/incident-management/incident-manager-onboarding/"
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-translated_at: "2026-11-01T08:57:59+00:00"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+translated_at: "2026-12-15T21:12:02+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-30T07:27:29-07:00"
+lastmod: "2026-12-15T14:22:08Z"
 ---
 
 ## はじめに {#introduction}
@@ -67,6 +67,30 @@ Incident Manager として、チームメンバーは GitLab.com および他の
 特別カバレッジ日は Issue の作成によって指定されます。Issue は特定のイベントのスケジュールへのアプローチを示し、ボランティアが名前を追加するためのテーブルを提供します。DRI が明確に記載され、得られたカバレッジを incident.io に転送する責任を持ちます。
 
 Issue で示された特別カバレッジの期間中、incident.io スケジュールにオーバーライドが設定されます。
+
+### 年末年始の当番体制 {#end-of-year-holiday-coverage}
+
+12 月中旬から 1 月上旬にかけて、多くのチームメンバーが休暇を取ります。この期間には Family and Friends Day も複数回あります。IMOC のローテーションではこの間も毎日 24 時間の当番体制が必要なため、事前に計画を立てます。ここでは IMOC の手順を説明します。すべてのローテーションに共通する考え方と日程については、[祝日カバレッジ計画](/handbook/engineering/infrastructure-platforms/incident-management/on-call/holiday-coverage-planning/)を参照してください。
+
+#### IMOC の年末年始の当番を決める手順 {#how-imoc-holiday-coverage-is-planned}
+
+1. **希望シフトの記入。** [Incident Manager Coordinator](/handbook/engineering/infrastructure-platforms/incident-management/#incident-manager-coordinator)が年末年始の当番調整用の Issue を作成し、対象期間のスプレッドシートを共有します。Incident Manager は、Issue に記載された期限までに、自分のローテーションで担当できる枠に名前を記入してください。
+1. **希望シフトのオーバーライド登録。** 締め切り後にシートをロックし、名前が記入されたすべての枠を、incident.io の [Incident Manager - GitLab SaaS](https://app.incident.io/gitlab/on-call/schedules/01K77XZFD7X7E3W8T6GDVMKAFF)のスケジュールにオーバーライドとして登録します。
+1. **空き枠。** 希望者がいない枠は、ローテーションのメンバーで次のように埋めます。
+   1. 通常のローテーションで自分が当番の枠が空いていて、自分の名前をシートに記入していない場合は、そのまま担当します。すでに決まっているシフトが無作為の割り当てに優先します。
+   1. すでにシートに名前を記入している場合は、空き枠の割り当て対象から外れます。
+   1. 残りの枠は、シートに名前を記入しておらず、当日休暇を取っておらず、勤務時間がその枠をカバーする Incident Manager の中から無作為に割り当てます。
+1. **通知。** 空き枠に割り当てられた全員に、年末年始の当番調整用の Issue と [#im-general](https://gitlab.slack.com/archives/C01NY82EJF6)でメンションし、担当する正確な日付と時間を伝えます。
+
+#### 各自が行うこと {#what-you-need-to-do}
+
+- **期限までに Workday の PTO カレンダーを最新の状態にしてください。** 空き枠は勤務可能な人に割り当てるため、Workday に登録されていない休暇は考慮できません。
+- **期限までに、担当できるシフトに自分の名前を記入してください。** 記入しない場合は、空き枠を割り当てられることがあります。
+- 誰がオンコールを担当するかは、**incident.io のスケジュールを正としてください。** ロック後はシートを編集しないでください。担当できなくなった場合は、incident.io で交代をリクエストしてください。
+
+#### Family and Friends Day {#family-and-friends-days}
+
+[Family and Friends Day](/handbook/company/family-and-friends-day/)にオンコールを担当した場合は、その日の代休を取得できます。Family and Friends Day から 30 暦日以内に取得し、Workday に **On-Call Time in Lieu** として登録してください。
 
 ### Incident Manager としてオンボードする {#onboard-as-an-incident-manager}
 

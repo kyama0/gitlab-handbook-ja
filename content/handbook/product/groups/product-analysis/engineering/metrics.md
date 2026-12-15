@@ -2,11 +2,11 @@
 title: "エンジニアリングメトリクス"
 description: 主要なエンジニアリングメトリクスの概要
 upstream_path: /handbook/product/groups/product-analysis/engineering/metrics/
-upstream_sha: 2d1f6094c6d7396f74007d0e3058ac3e143c7e72
-translated_at: "2026-11-23T21:06:25Z"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+translated_at: "2026-12-15T21:09:47+00:00"
 translator: claude
 stale: false
-lastmod: "2026-11-23T11:07:22Z"
+lastmod: "2026-12-15T14:19:50-05:00"
 ---
 
 ## エンジニアリングアナリティクスダッシュボードインベントリ
@@ -35,6 +35,8 @@ Tableau 環境の Engineering プロジェクトにいくつかのダッシュ�
 この一貫したデータセットを使うことで、メトリクスが製品開発と改善にとって最も重要な作業を反映していることを保証できます。
 
 このセクションでは、私たちが使用する 4 つの重要なメトリクスを説明します — **Review Time to Merge (RTTM)**、**Reviewer First Engagement Time (RFET)**、**Merge Request Rates (MR Rates)**、**Mean Time to Merge (MTTM)**。これらのメトリクスは、私たちがどこでうまくいっていて、どこを改善できるかを強調します。
+
+これらの指標はチームがどれだけの成果を届けられるかを測るものです。エンジニア個人のノルマではありません。いずれの指標も、単独で人事評価の判断根拠にはできません。私たちはスループットとサイクルタイムを、品質、セキュリティ、信頼性、利用状況、顧客が得た成果、AI の利用費と併せて評価します。R&D では、採用された変更 1 件あたりのコストを測定できるよう取り組んでいます。これは、アイデアを質の高い変更として本番環境に届けるまでにかかる総コストで、人の作業、AI、インフラにかかる費用や遅延に伴うコストを含みます。
 
 ### Review Time to Merge (RTTM)
 

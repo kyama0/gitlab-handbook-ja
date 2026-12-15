@@ -2,9 +2,9 @@
 title: GitLab におけるプロダクトマネージャーの役割
 description: "このページでは、GitLab でプロダクトマネージャーとして働くための概要と、それに役立つリソースへのリンクを掲載しています。"
 upstream_path: /handbook/product/product-management/product-manager-role/
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-lastmod: "2026-10-30T14:17:26-04:00"
-translated_at: "2026-11-01T08:09:23+00:00"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+lastmod: "2026-12-15T14:03:57-05:00"
+translated_at: "2026-12-15T21:08:32+00:00"
 translator: claude
 stale: false
 ---
@@ -35,10 +35,13 @@ GitLab の Product チームには、さまざまなレベルの[プロダクト
 
 PM としてのあなたの仕事は、[プロダクトマネージャーの責任](/handbook/product/product-management/product-cdf-competencies/)に概説されています。
 
+この役割に期待されることについては、[PM の仕事の進め方](/handbook/product/product-management/#how-pms-work)を参照してください。
+
 ### GitLab で PM として始めるにあたって {#getting-started-as-a-pm-at-gitlab}
 
 最初にすべきことは、以下のハンドブックページに慣れ親しむことです
 
+* [PM の仕事の進め方](/handbook/product/product-management/#how-pms-work)
 * [プロダクト原則](/handbook/product/product-principles/)
 * [プロダクトプロセス](/handbook/product/product-processes/)
 * [Product Manager の責任](/handbook/product/product-management/product-cdf-competencies/)
@@ -55,7 +58,7 @@ PM として、人々から頼まれるすべてのことをやろうとする�
 
 役立つリマインダーをいくつか:
 
-* PM として、あなたは新しいイニシアチブを立ち上げる人です。あなたは何かを期限内に出荷する責任を負っているわけではありませんが、行動を起こし、ディレクションを設定する責任は _あります_。あらゆる場所で活発に動き、過剰に伝え、自分が重要だと思うことをチームやコミュニティの残りのメンバーに売り込んでください。
+* PM として、あなたは新しいイニシアチブを立ち上げる人です。開発成果を届けるためのプログラム管理は Engineering Manager が担います。PM には、行動を起こし、方向性を定め、チームがリリースしたものの利用を広げる _責任があります_。あらゆる場所で活発に動き、過剰に伝え、自分が重要だと思うことをチームやコミュニティの残りのメンバーに売り込んでください。
 * PM として、あなたはエンジニアリングのバーを設定する必要があります。つまり、エンジニアリングや会社の他の部分を後押しするということです。プロダクトが設定するペースについて、エンジニアリングがほとんど不満を漏らすくらいが望ましいのです。私たちのデフォルトの本能はペースを落とすことですが、それに屈してはいけません。
 * PM として、あなたはプロダクトを所有しているわけではありません。他の人にフィードバックを求め、あなたの直接的な介入なしにチームメンバーやコミュニティが提案したり物事を作り出したりできる余地を与えてください。物事が決定され、計画されることを確実にするのがあなたの仕事であり、あらゆるアイデアや変更を考え出すことではありません。
 
@@ -86,19 +89,7 @@ _[ソースファイル](https://docs.google.com/spreadsheets/d/19gAgPJVdXfBpXiF
 
 ### PM が念頭に置いておくべき重要な日付 {#important-dates-pms-should-keep-in-mind}
 
-**毎月 4 日:**
-
-[次のリリース](/handbook/engineering/releases/)に含まれる Issue のドラフト。
-エンジニアリング／UX とのキャパシティおよび技術的な議論を開始します。
-
-**毎月 12 日:**
-
-リリーススコープが確定されます。スコープ内の Issue にマイルストーンを付けます。
-キックオフドキュメントが、含めるべき関連項目で更新されます。
-
-**毎月 15 日:**
-
-グループのキックオフコールが、その日の終わりまでに録画されアップロードされます。
+Engineering Manager は、リリースの範囲やマイルストーン計画を含め、開発成果を届けるためのプログラム管理を担います。PM は、課題の定義、動作するプロトタイプと PRD、顧客からの意見をその計画に取り入れます。また、Research と協力して顧客から得た知見を取り入れながら、プロジェクトのキックオフを進行します。
 
 [プロダクト開発タイムライン](/handbook/engineering/workflow/#product-development-timeline)も参照してください。
 
@@ -142,7 +133,9 @@ _[ソースファイル](https://docs.google.com/spreadsheets/d/19gAgPJVdXfBpXiF
 
 プロダクトマネジメント候補者の面接プロセスにおける独特で重要なステップが、私たちの Deep Dive 面接です。この面接の目標は、候補者が長期的なビジョンと短期的な MVC の両方を、面接そのものの中で口頭で、また 2 つのフォローアップ Issue を通じて文章で伝える能力を理解することです。Issue を読む準備ができたら、フィードバックを提供し、候補者がそのフィードバックにどう反応するかを見る機会となります。
 
-Deep Dive 面接に関する詳細と手順は[こちら](https://gitlab.com/gitlab-com/people-group/hiring-processes/blob/master/Product/DeepDive.md)（社内のみ）で見つけることができます。私たちの採用プロセスに関する情報は、[採用ハンドブックページ](/handbook/hiring/)をご覧ください。 |
+Deep Dive 面接に関する詳細と手順は[こちら](https://gitlab.com/gitlab-com/people-group/hiring-processes/blob/master/Product/DeepDive.md)（社内のみ）で見つけることができます。私たちの採用プロセスに関する情報は、[採用ハンドブックページ](/handbook/hiring/)をご覧ください。
+
+Product Management の採用では、高い基準を設けています。候補者には、同じ立場の人たちの中でも際立つ実績を示すことと、時間のかかるタスクを丸ごとエージェントに委任できることを実証することが求められます。
 
 ## 休暇を取る {#taking-time-off}
 

@@ -1,11 +1,11 @@
 ---
 title: "Plan:Work Items"
 upstream_path: /handbook/product/groups/work-items/
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-translated_at: "2026-11-01T05:08:55+00:00"
+upstream_sha: "d8f01edd369596a3b2897877d21a24d50e5b0550"
+translated_at: "2026-12-15T21:09:47+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-15T14:16:55-05:00"
 ---
 
 ### Plan: Work Items {#welcome}
@@ -52,7 +52,9 @@ GitLab の Issue で質問する際は、まず Product Manager（`@gweaver`）�
 
 #### キャパシティ計画 {#capacity-planning}
 
-今後のリリースのキャパシティを計画する際、私たちは次のことを考慮します。
+Engineering Manager は、開発成果を届けるためのプログラム管理の一環として、キャパシティ計画とマイルストーン計画に責任を持ちます。PM がどのように貢献するかについては、[PM の仕事の進め方](/handbook/product/product-management/#how-pms-work)を参照してください。
+
+EM は、今後のリリースのキャパシティを計画する際、次のことを考慮します。
 
 1. 次のリリース中にチームが稼働できる時間。（休暇を取る人がいるか、ほかに時間を割く必要があるか。）
 1. 現在開発中で、まだ完了していない作業。
@@ -81,7 +83,7 @@ Work Items の Issue 一覧：
 
 - #f_[feature name] という規約で Slack チャンネルを作成します。
 - イテレーションに対応するサブエピックを持つエピック階層を作成し、それぞれを 1 つのマイルストーン内で達成できるようにします。
-- イテレーションを独立して完了できる複数の Issue に分割し、PM が通常どおりスケジュールします。
+- イテレーションを独立して完了できる複数の Issue に分割し、EM が通常どおり各 Issue をマイルストーンに割り当てます。
 - 定期的な「オフィスアワー」の通話など、ほかの活動を設けることもあります。
 
 複雑さが明らかになるにつれて、チームメンバーが協力してイテレーションを継続的に改善します。

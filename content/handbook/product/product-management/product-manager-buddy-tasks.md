@@ -2,11 +2,11 @@
 title: バディタスク
 draft: true
 upstream_path: /handbook/product/product-management/product-manager-buddy-tasks/
-upstream_sha: "ab93800e4c241789ac67785899fa20ffa1eb0854"
-translated_at: "2026-11-05T13:27:46.354529+00:00"
+upstream_sha: "d8f01edd369596a3b2897877d21a24d50e5b0550"
+translated_at: "2026-12-15T21:08:32+00:00"
 translator: codex
 stale: false
-lastmod: "2026-11-04T13:17:02-05:00"
+lastmod: "2026-12-15T14:53:42-05:00"
 ---
 
 1. [ ] - 新しい Product Manager と Day 1 の 1:1 を設定する
@@ -54,18 +54,15 @@ lastmod: "2026-11-04T13:17:02-05:00"
     - Issue - 週次トリアージで見落とされる可能性のある、自分のグループにアサインされた新しい Issue をレビューする習慣を持つとよいです。Issue 作成から 1 〜 2 日以内に、問題や望ましい結果についてユーザーと議論することで、良い会話が生まれることがあります。
     - Slack - 自分のカテゴリ名や競合名などを [Slack アラート](https://slack.com/help/articles/4412437167251-Get-notified-about-topics-you-care-about)のキーワードに追加することは、参加しているチャンネルで浮上してくる課題や潜在顧客などを把握するのに有効です。
     - アナリストレポート - アナリストからのレポートへのアクセスについては、#analyst-relations チャンネルで問い合わせできます。
-1. [ ] - マイルストーンの流れ
+1. [ ] - PM の仕事の進め方とマイルストーンの流れ
+    - [PM の仕事の進め方](/handbook/product/product-management/#how-pms-work)を紹介します。
     - [流れの大まかなタイムライン](/handbook/engineering/workflow/#product-development-timeline)
-    - [プランニング](/handbook/product/product-processes/#planning-issue-for-milestone)
-        - 各マイルストーンで PM 向けにキックオフ Issue が作成・アサインされます。そこに自分のプランニング Issue をリンクし、キックオフコールを録画したら記録してください。
-    - キックオフコール
-        - Designer と一緒に、そのマイルストーンでチームが取り組む Issue について話し合うコールを実施します。`~direction` AND `~Deliverable` の Issue を優先します。
+    - マイルストーン計画
+        - Engineering Manager は、マイルストーン計画、リリースの範囲、`Deliverable` ラベルを含め、開発成果を届けるためのプログラム管理に責任を持ちます。新しく加わった PM には、チームがマイルストーンを計画する方法や、プロダクトの優先事項をその計画にどう反映するかを知るために、早めに EM と話すよう勧めてください。
     - マイルストーン期間中
-        - 開発チームからの質問・通知 や、Issue の進捗を尋ねる顧客・ユーザーからの問い合わせを進めるために、TODO を使っている場合はそれに注意を払います。
+        - 開発チームからのメンションや質問、顧客・ユーザーからの Issue の進捗に関する問い合わせを TODO で受けている場合は、定期的に確認してください。
     - [リリースポスト](https://docs.gitlab.com/development/documentation/release_notes/)
         - 重要な締切として、Technical Writing と PMM のレビューはリリース 2 週間前まで、マージはリリース 7 日前までです。
-    - マイルストーン内で完了しなかった Issue の移動
-        - マイルストーン内で完了しなかった Issue を移動するための [https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/developer-experience/triage-operations/#milestone-reschedule] がありますが、機密 Issue は移動されないため、マイルストーン内でクローズされなかった Issue をレビューするとよいです。
     - レトロスペクティブ
     - [方向性の更新](/handbook/product/product-processes/#managing-your-product-direction)
         - 何かが変化したときに方向性ページを更新するのに「悪いタイミング」はありません。とはいえ、定期的に行われるようにスケジュールするには、リリースのケイデンスは良いタイミングです。

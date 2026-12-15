@@ -1,14 +1,14 @@
 ---
 title: "プロダクトマイルストーン"
 upstream_path: /handbook/product/product-processes/milestones/
-upstream_sha: 1e195b58b9f249ff10bd0e705106c320fee86141
-translated_at: "2026-05-13T12:00:00Z"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+translated_at: "2026-12-15T21:07:10+00:00"
 translator: claude
 stale: false
-lastmod: "2025-10-20T08:52:12-07:00"
+lastmod: "2026-12-15T14:26:26-05:00"
 ---
 
-計画を立てる際、プロダクトマネージャーは GitLab マイルストーンに向けて計画を立てます。ここでは、マイルストーンを作成・維持するプロセスを説明します。
+Engineering Manager は、開発成果を届けるためのプログラム管理の一環として、GitLab のマイルストーンに合わせてデリバリーを計画します。ここでは、マイルストーンを作成・維持するプロセスを説明します。
 
 ## プロダクトマイルストーンの作成
 

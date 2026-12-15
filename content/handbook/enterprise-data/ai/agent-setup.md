@@ -2,9 +2,9 @@
 title: "AI エージェントのセットアップ"
 description: "開発用のエージェント型 AI ツールをセットアップするための Data Team のガイド"
 upstream_path: "/handbook/enterprise-data/ai/agent-setup/"
-upstream_sha: 63a2533c58aee7c0cb8754e06a4a09ec7aa9344a
-lastmod: "2026-10-28T11:12:14-06:00"
-translated_at: "2026-10-29T21:04:02.612725+00:00"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+lastmod: "2026-12-15T15:00:41Z"
+translated_at: "2026-12-15T21:11:07+00:00"
 translator: claude
 stale: false
 ---
@@ -19,7 +19,8 @@ stale: false
 
 - **Claude Code** と **OpenCode** — ターミナルベースの AI コーディングエージェント
 - **Snowflake CLI と dbt MCP サーバー** — エージェントセッション中のデータアクセス
-- **MacWhisper** — 音声ベースのプロンプト入力（任意）
+- **Hex** または **MacWhisper** — プロンプトの音声入力（任意）
+- **Herdr** — コーディングエージェントを実行するターミナルアプリ（任意）
 
 ---
 
@@ -212,8 +213,15 @@ Claude Code で `/mcp`、または OpenCode で `/mcps` を実行します。dbt
 
 ---
 
-## 音声プロンプト入力のための MacWhisper（任意） {#macwhisper-for-voice-prompting-optional}
+## 音声入力（任意） {#voice-dictation-optional}
 
-詳細なプロンプトを打ち込むのは遅いものです。[MacWhisper](https://goodsnooze.gumroad.com/l/macwhisper) は macOS の音声テキスト変換アプリで、コンテキストを説明したり問題を声に出して考えたりするのをはるかに速くします。特に、入力するより考える時間の方が短くなるような長いプロンプトに有効です。
+詳細なプロンプトをキーボードで打ち込むには時間がかかります。考えるよりも入力に時間を取られるような長いプロンプトは、とりわけ音声のほうがずっと速く入力できます。
 
-組み込みの macOS Dictation アプリよりも目に見えて正確で、クラウドベースの文字起こしとは異なり完全にデバイス上で動作するため、データがマシンの外に出ることはありません。
+- [Hex](https://anoma.ly/hex/) — 私たちが使った限りでは MacWhisper より正確で高速です。[Parakeet v3 と Whisper のベンチマーク](https://whispernotes.app/blog/parakeet-v3-default-mac-model)によると、Hex がベースにしている Parakeet v3 は Whisper モデルよりも高速です。GitLab の Mac では Managed Software Center（Self Service）から入手できます。MacWhisper と同様、端末上で動作します。
+- [MacWhisper](https://goodsnooze.gumroad.com/l/macwhisper) — macOS 用の文字起こしアプリで、macOS 標準の音声入力アプリより明らかに正確です。クラウドで文字起こしを行うサービスと異なり、すべての処理が端末上で完結するため、データが外部に送られることはありません。
+
+---
+
+## Herdr（任意） {#herdr-optional}
+
+[Herdr](https://herdr.dev)はコーディングエージェントを実行するためのターミナルアプリです。Data Team では、特にターミナルを中心に作業するメンバーの間で利用が広がっています。どのコーディングセッションからでも、エージェントは他のセッションにコンテキストを送れます。Herdr のすべての操作をコマンドラインインターフェース（CLI）から実行できるため、エージェントやスクリプトからも操作できます。インストール手順は [Herdr のサイト](https://herdr.dev)を参照してください。

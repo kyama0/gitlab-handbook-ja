@@ -2,11 +2,11 @@
 title: Fulfillment ガイド
 description: "Fulfillment サブ部署は、ユーザー購入プロセスに影響を与えるシステム間のインフラストラクチャに責任を持ちます。"
 upstream_path: /handbook/product/groups/fulfillment/
-upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
-translated_at: "2026-12-11T22:17:12+09:00"
+upstream_sha: "d8f01edd369596a3b2897877d21a24d50e5b0550"
+translated_at: "2026-12-15T21:09:47+00:00"
 translator: claude
 stale: false
-lastmod: "2026-12-10T13:51:42-06:00"
+lastmod: "2026-12-15T14:37:04-05:00"
 ---
 
 ## 主要な Fulfillment ドキュメントリンク {#key-fulfillment-documentation-links}
@@ -1239,6 +1239,8 @@ Fulfillment システムは、GitLab 内の多くのコマースアクティビ�
 可能な限り、そのようなロジックを最小化し、アプリケーションコードから削除し、代替のソリューションを探します。
 
 ### 優先順位付けプロセス {#prioritization-process}
+
+Fulfillment は、R&D の優先区分（Foundational、Revenue、Strategic）の中でロードマップの優先順位を決めます。[PM の仕事の進め方](/handbook/product/product-management/#how-pms-work)で説明しているとおり、Product Manager は、新しいプロダクトのビジネスケース、利用拡大と売上で目指す具体的な成果、および粗利益率の目標に責任を持ちます。
 
 私たちのロードマップは、[プロジェクト管理プロセス](/handbook/engineering/development/fulfillment-monetization/#project-management-process)に従って優先順位付けされ、スケジュールされます。マイルストーンの[計画プロセス](/handbook/engineering/development/fulfillment-monetization/#planning)の一部として、このロードマップを毎月更新することを目指しています。
 

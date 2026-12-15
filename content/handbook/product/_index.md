@@ -2,9 +2,9 @@
 title: Product Handbook
 description: "プロダクトハンドブックの内容のほとんどは、GitLab で私たちが_どのように_プロダクトに取り組んでいるかについて述べています。"
 upstream_path: /handbook/product/
-upstream_sha: 0505a0f5a670366af5dd620eb2b9f12ebd7a79fe
-lastmod: 2026-06-12T15:50:01-05:00
-translated_at: "2026-06-12T21:17:57Z"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+lastmod: "2026-12-15T14:53:42-05:00"
+translated_at: "2026-12-15T21:05:25+00:00"
 translator: claude
 stale: false
 ---
@@ -78,6 +78,8 @@ GitLab のプロダクトと私たちのチームがどのように構成され�
 ### **Product Manager の責務**
 
 [プロダクトマネージャーの役割と責務](/job-description-library/product/product-manager)を理解しましょう。
+
+PM に期待されることについては、[PM の仕事の進め方](/handbook/product/product-management/#how-pms-work)を参照してください。
 
 ### **GitLab で Product Manager であるということ**
 

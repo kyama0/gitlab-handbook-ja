@@ -2,11 +2,11 @@
 title: プロダクトマネジメントの学習と能力開発
 description: "このページには、GitLab の Product Manager がスキルを構築するために活用できる社内外のリソースへのリンクを掲載しています。"
 upstream_path: /handbook/product/product-management/learning-and-development/
-upstream_sha: "12c9c6e2b0f46bab342e8bf3c1762c9400af90df"
-translated_at: "2026-12-02T06:03:40+09:00"
+upstream_sha: "d8f01edd369596a3b2897877d21a24d50e5b0550"
+translated_at: "2026-12-15T21:08:32+00:00"
 translator: codex
 stale: false
-lastmod: "2026-12-01T02:16:55Z"
+lastmod: "2026-12-15T14:26:26-05:00"
 ---
 
 {{% include "includes/product/product-handbook-links.md" %}}
@@ -18,6 +18,8 @@ Product L & D Hub のリソースは、Product Manager が自分のペースで�
 ここにあるリソースのほとんどは無料ですが、支払いが必要なコンテンツは [GitLab の払い戻しポリシーに従って払い戻し可能](/handbook/people-group/learning-and-development/growth-and-development/)です。
 
 時間の経過とともに、GitLab のプロダクトマネジメントの [コンピテンシー](/handbook/product/product-management/product-cdf-competencies/)、[CDF](/handbook/product/product-management/product-cdf-competencies/)、[製品開発フロー](/handbook/product-development/how-we-work/product-development-flow/)を直接サポートするコンテンツを追加していきます。進化するプロダクトマネジメントの領域には継続的な学習が必要であり、GitLab は深く学習するために必要な時間も勤務時間の一部として提供することにコミットしています。マネージャーに学習と開発の時間を確保してもらうように依頼することを推奨します。
+
+プロダクトを作る担い手として PM に期待されることについては、[PM の仕事の進め方](/handbook/product/product-management/#how-pms-work)を参照してください。
 
 ## すべての GitLab Product Manager への推奨書籍とトーク {#recommended-books-and-talks-for-all-gitlab-product-managers}
 

@@ -2,14 +2,16 @@
 title: "継続的インタビュー"
 description: "継続的インタビューの目的と、その設定方法について"
 upstream_path: /handbook/product/product-processes/continuous-interviewing/
-upstream_sha: a15c0bfc1dd89fbbe4aff8969605eb60ab63f1ca
-translated_at: "2026-07-17T06:29:12+09:00"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+translated_at: "2026-12-15T21:07:10+00:00"
 translator: codex
 stale: false
-lastmod: "2026-07-16T17:32:42-03:00"
+lastmod: "2026-12-15T14:26:26-05:00"
 ---
 
 [継続的インタビュー](https://medium.com/@ttorres/continuous-interviewing-the-key-to-successful-product-teams-6bf63bfc1936) は、プロダクトマネージャー (PM) がユーザーから継続的に学び、プロダクトディスカバリーに活用できるインサイトを発見できるプロセスです。これらのインタビューは、特定の仮説やリサーチ要求を中心に組み立てられていないため、ほとんどの場合同じスクリプトに従います。ただし、PM は必要に応じてインタビューの潜在的な焦点をシフトし、特定のトピックをより深く掘り下げることができます。
+
+PM には月に少なくとも 10 回、顧客とのミーティングを開くことが求められています。継続的インタビューはそのための方法の 1 つです。[PM の仕事の進め方](/handbook/product/product-management/#how-pms-work)を参照してください。
 
 継続的インタビューはすべての GitLab チームメンバーに開かれています。PM はチームの Slack チャンネルで今後のインタビューについて通知する必要があります。グループ内のすべてのチームメンバーおよび安定したカウンターパートが、時折インタビューに参加し、顧客の問題を直接聞く経験を持つことが推奨されます。
 

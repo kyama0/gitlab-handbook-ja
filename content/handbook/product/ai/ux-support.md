@@ -2,11 +2,11 @@
 title: "AI 支援機能の UX サポート"
 description: "AI 支援機能の UX サポート"
 upstream_path: /handbook/product/ai/ux-support/
-upstream_sha: 1e195b58b9f249ff10bd0e705106c320fee86141
-translated_at: "2026-05-13T22:00:00Z"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+translated_at: "2026-12-15T21:11:07+00:00"
 translator: claude
 stale: false
-lastmod: "2025-07-02T12:41:38-07:00"
+lastmod: "2026-12-15T14:16:55-05:00"
 ---
 
 ## AI 関連 Issue に対する UX サポートの取得
@@ -16,11 +16,11 @@ lastmod: "2025-07-02T12:41:38-07:00"
 [Data Science セクション](/handbook/product/categories/#data-science-section)をサポートする UX チームは小規模ですが、成長中です。私たちは以下のサポートを目指しています。
 
 * AI 機能とユーザーニーズの深い理解を通じて、問題と人間中心のソリューションを確保すること
-* オンボーディング、アクセスと設定、Duo Chat UI などのプラットフォームレベルの AI 機能の UI 設計
+* オンボーディング、アクセスと設定、Duo Chat など、プラットフォームレベルの AI 機能について、動作するプロトタイプを改良してユーザー体験の全体を形にし、本番環境のビジュアルコンポーネントに責任を持つこと
 * AI 領域で効果的に機能するベストデザインプラクティスとリサーチメソッド
 * [Pajamas AI-human interaction](https://design.gitlab.com/usability/ai-human-interaction/) コンポーネントとガイダンスをリードまたはコラボレーションすることで、プラットフォーム全体の一貫性を維持すること
 
-Group Product Designer は、それぞれの領域における AI 機能を、問題とソリューションの検証、デザインアクティビティを含めてサポートします。AI チームの Product Designer は、この領域における意思決定支援とガイダンスを、主にベストプラクティスの観点から提供できます。
+Group Product Designer は、それぞれの領域における AI 機能を、問題とソリューションの検証、デザインを含めてサポートします。デザイナーは、動作するプロトタイプを改良して一貫したユーザー体験に仕上げ、本番環境のビジュアルコンポーネントに責任を持ちます。AI チームの Product Designer は、この領域における意思決定支援とガイダンスを、主にベストプラクティスの観点から提供できます。
 
 ### UX チームから支援を受ける方法
 
@@ -28,7 +28,7 @@ Group Product Designer は、それぞれの領域における AI 機能を、�
 
 **Data Science セクションに所属している、または Group Product Designer がいない場合**:
 
-* 解決すべき問題を含む Issue を作成または更新します
+* 解決すべき課題を記載した Issue を作成または更新し、動作するプロトタイプや PRD があればリンクします
 * UX と UX-AI ラベルを追加します (追加ラベルの理由: すべての Issue を 1 つのボードで簡単に管理できるようにするため)
 * Issue について私たちに伝えます
   * 現在のマイルストーンで必要な場合: Slack #ai-ux-integration で Issue へのリンクを共有

@@ -2,11 +2,11 @@
 title: "AI 支援機能の UX 成熟度ガイドライン"
 description: "UX の観点から AI 支援機能の成熟度を高める方法。"
 upstream_path: /handbook/product/ai/ux-maturity/
-upstream_sha: a15c0bfc1dd89fbbe4aff8969605eb60ab63f1ca
-translated_at: "2026-07-16T21:18:58Z"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+translated_at: "2026-12-15T21:11:07+00:00"
 translator: codex
 stale: false
-lastmod: "2026-07-16T17:32:42-03:00"
+lastmod: "2026-12-15T14:26:26-05:00"
 ---
 
 ## 概要
@@ -27,6 +27,8 @@ AI 支援機能の UX 成熟度を評価するには、[プロダクト開発フ
 | [ソリューションの検証](#validation-solution-validation) | 不要。 | 6 人の社内ユーザーによるソリューション検証。 | 6 人の社外ユーザーによるソリューション検証。 |
 | [改善](#build-improve) | 該当なし (リリース前のデータがない)。 | チームが設定した品質目標が達成されている。 | チームが設定した品質目標が達成されている。 |
 | [AI 出力とユーザビリティの品質](#evaluating-the-quality-of-ai-output) | 不要。 | チームが設定した品質目標が達成されている。 | チームが設定した品質目標が達成されている。 |
+
+これらの基準に加え、主要プロジェクトには必ず、実際に機能を使うカスタマーゼロと、社外のデザインパートナーが必要です。顧客にその機能を業務で頼りにしてもらう前に、GitLab 社内のチームがその機能を使い、価値を実感し、具体的な効果を示す必要があります。社外のデザインパートナーが、一般提供（GA）開始時に対価を払ってもよいと思えるだけの価値を実感していることも必要です。
 
 ### 検証: 問題の検証 {#validation-problem-validation}
 

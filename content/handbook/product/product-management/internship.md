@@ -1,11 +1,11 @@
 ---
 title: Product インターンシップ - ベストプラクティス
 upstream_path: /handbook/product/product-management/internship/
-upstream_sha: 1e195b58b9f249ff10bd0e705106c320fee86141
-translated_at: "2026-05-13T12:00:00Z"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+translated_at: "2026-12-15T21:08:32+00:00"
 translator: claude
 stale: false
-lastmod: "2026-01-23T15:08:44-08:00"
+lastmod: "2026-12-15T14:26:26-05:00"
 ---
 
 このドキュメントでは、Product 部門での [学習のためのインターンシップ](/handbook/people-group/learning-and-development/internship-for-learning/) のベストプラクティスについて説明します。
@@ -35,8 +35,8 @@ Slack の [#product](https://gitlab.slack.com/archives/C0NFPSFA8) チャンネ�
 
 GitLab の [Product Development Flow](/handbook/product-development/how-we-work/product-development-flow/) は、学習のための Product インターンシップを体系的にスコープする方法を提供します。必須ではありませんが、インターンシップで集中するためのトラックを 1 つ選択すると役立ちます。利用可能なトラック:
 
-- [Validation Track](/handbook/product-development/how-we-work/product-development-flow/#validation-track) - PM インターンは、潜在的な顧客の問題に基づいて、新しいアイデアのビジネスケースを開発する方法を学びます。これには、PM インターンが UX と協力して、検証された問題に対するソリューションのデザインを作成するソリューション検証ワークフローも含まれる場合があります。
-- [Build Track](/handbook/product-development/how-we-work/product-development-flow/#build-track) - PM インターンは、Issue を分解し、エンジニアリングと協力して UX デザインを動作するソフトウェアに変える方法を学びます。
+- [Validation Track](/handbook/product-development/how-we-work/product-development-flow/#validation-track) - PM インターンは、潜在的な顧客の問題に基づいて、新しいアイデアのビジネスケースを開発する方法を学びます。これには、PM インターンが検証済みの課題に対して動作するプロトタイプと PRD を作成し、Design と協力してユーザー体験を設計するソリューション検証ワークフローも含まれる場合があります。
+- [Build Track](/handbook/product-development/how-we-work/product-development-flow/#build-track) - PM インターンは、Issue を分解し、エンジニアリングと協力して、合意したプロトタイプを動作するソフトウェアにする方法を学びます。
 
 インターンシップで追求するトラックの選択は、PM インターンの目標に基づくべきです。
 
