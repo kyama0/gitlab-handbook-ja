@@ -41,7 +41,8 @@ export function renderMarkdown(pages: string[]) {
         highlight: { codeFences: false },
       },
     }));
-    writeFileSync(path.join(dir, 'layouts/_default/single.html'), '{{ .Content }}');
+    // Hugo skips zero-byte output for section indexes with only frontmatter.
+    writeFileSync(path.join(dir, 'layouts/_default/single.html'), '<article>{{ .Content }}</article>');
     pages.forEach((md, i) => {
       // Do not allow page metadata or malformed shortcode examples to configure the probe.
       const inert = md.replaceAll('{{', '&#123;&#123;');

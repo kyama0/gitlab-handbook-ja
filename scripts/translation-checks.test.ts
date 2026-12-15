@@ -28,6 +28,11 @@ test('preserve explicit IDs even without references, and do not move a target to
   assert.match(check('## Intro\n\n## Cost', '## 概要 {#cost}\n\n## 費用', ['cost']), /#cost/);
 });
 
+test('a frontmatter-only section index has an empty body, not a missing output file', () => {
+  assert.equal(check('', ''), '');
+  assert.match(check('Intro', ''), /構造/);
+});
+
 test('preserve paragraphs and table cells while allowing sentence changes within a paragraph', () => {
   const en = 'Intro. More.\n\nNext.\n\n|A|B|\n|---|---|\n|1|2|';
   const ja = 'はじめに。\n\n次へ。\n\n|甲|乙|\n|---|---|\n|1|2|';
