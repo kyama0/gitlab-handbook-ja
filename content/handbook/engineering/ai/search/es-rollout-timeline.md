@@ -11,13 +11,13 @@ lastmod: "2025-05-26T20:06:00+02:00"
 ## ステップと強化
 
 - 2019-11-05: [Search セキュリティ rapid action](https://gitlab.com/gitlab-org/gitlab/-/issues/35705) 開始。
-  - Advanced Global Search は、オンライン化の数時間後に HackerOne によって発見された3つのセキュリティ Issue により、直前2か月間で3回の有効化・無効化を経験しました。[12.3.3](https://about.gitlab.com/releases/2019/10/02/security-release-gitlab-12-dot-3-dot-3-released/)、[12.3.5](https://about.gitlab.com/releases/2019/10/07/security-release-gitlab-12-dot-3-dot-5-released/)、[12.4.1/12.3.6](https://about.gitlab.com/releases/2019/10/30/security-release-gitlab-12-dot-4-dot-1-released/) を参照してください。
-  - チームは Issue の発見と修正に体系的なアプローチを取ることを決定しました。
+  - 直前の 2 か月間に、Advanced Global Search の有効化と無効化を 3 回繰り返しました。公開からわずか数時間で、HackerOne がセキュリティ上の問題を 3 件発見したためです。[12.3.3](https://about.gitlab.com/releases/2019/10/02/security-release-gitlab-12-dot-3-dot-3-released/)、[12.3.5](https://about.gitlab.com/releases/2019/10/07/security-release-gitlab-12-dot-3-dot-5-released/)、[12.4.1/12.3.6](https://about.gitlab.com/releases/2019/10/30/security-release-gitlab-12-dot-4-dot-1-released/) を参照してください。
+  - チームは、問題の発見と修正に体系的に取り組むことにしました。
   - [Rapid action 週次アジェンダ](https://docs.google.com/document/d/1PW4x814ItUcgcsz9e6jCu1cTrOeB7zHSjANBiviH6ho/edit#heading=h.mjyv33y6vsrg)。
   - すべてのエンジニアリングの注意（エンジニア2名）がセキュリティ rapid action に集まりました。
 
 - 2019-12-09: [セキュリティ rapid action 完了](https://gitlab.com/gitlab-org/gitlab/-/issues/35705#note_258417259)。
-  - 既知のセキュリティ Issue はすべて修正されました。
+  - 既知のセキュリティ上の問題はすべて修正しました。
   - AppSec チームによって [包括的なテストマトリクスのセット](https://docs.google.com/spreadsheets/d/170VAL071pARoYuhiSAgs6_YSTBRZvATkYiE3mQy9FeE/edit#gid=0) が実行されました。
 
 - 2019-12-16:
@@ -111,7 +111,7 @@ lastmod: "2025-05-26T20:06:00+02:00"
 
 - 2020-06-17: さらに多くのグループが有効化され、有効化されたグループの合計は約 [__64%__](https://gitlab.com/gitlab-com/gl-infra/production/-/issues/2287)。
 
-- 2020-06-23: さらに多くのグループが有効化され、有効化されたグループの合計は約 [__75%__](https://gitlab.com/gitlab-com/gl-infra/production/-/issues/2307)。しかし、このバッチ有効化中に Elasticsearch クラスターで [高 CPU 使用率](https://gitlab.com/gitlab-com/gl-infra/production/-/issues/2318) Issue が発生しました。コードアナライザーの問題のある正規表現が原因と考えられました。
+- 2020-06-23: さらに対象を広げ、全グループの約 [__75%__](https://gitlab.com/gitlab-com/gl-infra/production/-/issues/2307) で有効にしました。ただし、今回の一括有効化の際に、Elasticsearch クラスターで [CPU 使用率が高くなる問題](https://gitlab.com/gitlab-com/gl-infra/production/-/issues/2318)が発生しました。コードアナライザーで使っていた正規表現が原因とみられました。
 
 - 2020-06-24: [問題のある正規表現が修正されました](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/35292)
 
