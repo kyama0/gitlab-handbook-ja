@@ -18,7 +18,7 @@ GitLab の一般的なコミュニケーション実践については [GitLab C
 1. GitLab の [Writing Style Guidelines](/handbook/communication/#writing-style-guidelines)、または
 1. [Documentation Style Guide](https://docs.gitlab.com/ee/development/documentation/styleguide/)。
 
-## 関連リソース
+## 関連リソース {#related-resources}
 
 - [GitLab Communication](/handbook/communication/)
 - [Markdown ガイド](https://handbook.gitlab.com/docs/markdown-guide/)
