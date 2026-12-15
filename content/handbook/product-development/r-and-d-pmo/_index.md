@@ -2,9 +2,9 @@
 title: "R&D PMO"
 description: R&D PMO は、Engineering、Product、Security の各ドメイン領域を横断して活動する Technical Program Manager のチームです。
 upstream_path: /handbook/product-development/r-and-d-pmo/
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-lastmod: "2026-10-30T14:17:26-04:00"
-translated_at: "2026-11-01T05:03:57+00:00"
+upstream_sha: "d8f01edd369596a3b2897877d21a24d50e5b0550"
+lastmod: "2026-12-15T14:24:34-05:00"
+translated_at: "2026-12-15T21:03:49+00:00"
 translator: claude
 stale: false
 ---
@@ -45,6 +45,8 @@ GitLab のバリューは、R&D PMO チームの運営方法の基盤となっ�
 
 詳細は [R&D TPM Job Family](/job-description-library/engineering/technical-program-management/)を参照してください。
 
+Engineering Manager は、自チームの開発成果を届けるためのプログラム管理に責任を持ちます。TPM は、複数のチームや部門にまたがるプログラムやローンチを調整し、関係する各チームでデリバリーを担う Engineering Manager と連携します。
+
 ### チーム構成 {#team-structure}
 
 Program Management Org (PMO) は、Engineering 組織内に拠点を置くクロスファンクショナルなチームです。私たちの業務範囲は主に Engineering、Product、Security にまたがり、一部 GTM とも重なります。個々の TPM はそれぞれの注力領域を持っていますが、共通のプラクティスと基準を確実に保つため、チームとして定期的に足並みを揃えます。
@@ -55,7 +57,7 @@ Program Management Org (PMO) は、Engineering 組織内に拠点を置くクロ
 
 | | Product 注力領域 | Engineering 注力領域  | Security 注力領域  |
 |-----------------|-------------|---------------|---------------|
-| ドメイン専門性の領域（主に注力する対象） | エンドツーエンドの機能デリバリーとローンチ（主にクロスファンクショナルな機能開発）、マネタイズ戦略と実行、ロードマップに反映される顧客エンゲージメントプログラム（例: [Advisory and Executive customer programs](/handbook/marketing/growth-marketing/growth-community-programs/#executive-advisory-board-eab-program)） | スケーラビリティ、品質、レジリエンスに注力する大規模なエンジニアリング主導のプログラム、Dedicated の信頼性向上とマイグレーション、バグのトリアージ/管理 | セキュリティ脆弱性への対応、セキュリティ態勢の改善に注力する大規模なプログラム、コンプライアンス関連の取り組み |
+| ドメイン専門性の領域（主に注力する対象） | 複数チームにまたがる機能の提供とローンチ（主にクロスファンクショナルな機能開発）、マネタイズ戦略と実行、ロードマップに反映される顧客エンゲージメントプログラム（例: [Advisory and Executive customer programs](/handbook/marketing/growth-marketing/growth-community-programs/#executive-advisory-board-eab-program)） | スケーラビリティ、品質、レジリエンスに注力する大規模なエンジニアリング主導のプログラム、Dedicated の信頼性向上とマイグレーション、バグのトリアージ/管理 | セキュリティ脆弱性への対応、セキュリティ態勢の改善に注力する大規模なプログラム、コンプライアンス関連の取り組み |
 | 関連しやすい組織横断領域: | Product、Engineering、Marketing、Sales、CS、Security | Product、CS、Security | Engineering、Security、Legal |
 | 要件 | 一般に、技術的・ビジネス的なニーズを理解した上で、技術系企業での経験があることが求められます。これは個々の TPM の注力領域によって異なる場合があります。 | 一般に、エンジニアリングの学位、または技術系の職務での経験が求められます。これは個々の TPM の注力領域によって異なる場合があります。 | 一般に、セキュリティとコンプライアンスのドメインを理解した上で、技術系企業での経験があることが求められます。これは個々の TPM の注力領域によって異なる場合があります。 |
 
@@ -69,7 +71,7 @@ Program Management Org (PMO) は、Engineering 組織内に拠点を置くクロ
 
 ### TPM サポートのリクエスト {#requesting-tpm-support}
 
-TPM のサポートをお探しの場合は、TPM の割り当てが会社のトップゴールと戦略的優先事項に意図的に沿わせていることにご留意ください。あなたの仕事に対するサポートを検討するには、すでに TPM が割り当てられている関連する会社のゴール/イニシアティブのオーナーと連携するか、TPM マネジメントチーム（Kim Waters または Pallavi Nadella）に連絡してください。
+TPM のサポートを検討する際は、会社の最重要目標と R&D の優先区分（Foundational、Revenue、Strategic）に沿って TPM を割り当てていることに留意してください。あなたの仕事に対するサポートを検討するには、すでに TPM が割り当てられている関連する会社のゴール/イニシアティブのオーナーと連携するか、TPM マネジメントチーム（Kim Waters または Pallavi Nadella）に連絡してください。
 
 プロジェクトのサポートを求めるために、TPM チームの個々のメンバーに直接 DM を送ることはお控えください。これはサポートを得る早道のように見えますが、PMO 全体での適切なリソース配分ができなくなります。マネージャーに連絡することで、あなたのプロジェクトに適しており、かつ新しいことに取り組む余力のあるプログラムマネージャーと組めるようになります。
 

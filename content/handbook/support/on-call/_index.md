@@ -4,11 +4,11 @@ description: >-
   Priority Support をお持ちのお客様に対して、サポートエンジニアリングチームは
   オンコール体制で緊急対応を行います
 upstream_path: /handbook/support/on-call/
-upstream_sha: "01f835f06db20910292a19bbc4a918173612b28d"
-translated_at: "2026-12-14T21:05:23+00:00"
+upstream_sha: "d8f01edd369596a3b2897877d21a24d50e5b0550"
+translated_at: "2026-12-15T21:03:49+00:00"
 translator: codex
 stale: false
-lastmod: "2026-12-14T20:05:57Z"
+lastmod: "2026-12-15T20:21:07+01:00"
 ---
 
 ## GitLab サポートにおけるオンコール
@@ -40,7 +40,7 @@ Support では、オンコールの呼び出しを PagerDuty から incident.io 
 
 ### シフト前に準備する
 
-予定されたオンコールシフトが始まる前に、[Customer Events カレンダー](https://calendar.google.com/calendar/u/0/embed?src=c_8d5a8e9b8c3fc74901bad1799b18e8eafc9e499f7805f9c82f79f9d1e1f9ac4b@group.calendar.google.com) でシフトと重なる可能性のあるお客様の活動を確認してください。お客様がヘルプ要請のためにページしてきた場合に備え、それらのイベントの詳細に慣れておきましょう。
+オンコールのシフトが始まる前に、[Customer Events カレンダー](../workflows/customer_emergencies_workflows.md#customer-events-calendar)で、シフトと重なる可能性があり、緊急対応につながり得る活動を確認してください。該当する活動の詳細を事前に把握しておきます。
 
 **注:** Customer Events カレンダーは、すぐ参照できるよう [#support_self-managed](https://gitlab.enterprise.slack.com/archives/C4Y5DRKLK) Slack チャンネルの上部にもリンクされています。
 

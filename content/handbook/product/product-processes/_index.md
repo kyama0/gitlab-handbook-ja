@@ -3,11 +3,11 @@ title: プロダクトプロセス
 description: >-
   プロダクト組織として、私たちは顧客が愛し価値を見出す製品を開発するための、柔軟でありながら簡潔な製品開発フレームワークを作ることに取り組んでいます。
 upstream_path: /handbook/product/product-processes/
-upstream_sha: "cc6de46eb0003927fce00d6bb2ac38cf31e1cffd"
-translated_at: "2026-11-18T21:13:27+00:00"
+upstream_sha: "d8f01edd369596a3b2897877d21a24d50e5b0550"
+translated_at: "2026-12-15T21:07:10+00:00"
 translator: codex
 stale: false
-lastmod: "2026-11-18T08:57:11-08:00"
+lastmod: "2026-12-15T14:52:39-05:00"
 ---
 
 <!-- include omitted: includes/product/product-handbook-links.md -->
@@ -205,7 +205,7 @@ PM として、私たちは出荷する機能やアップグレードについ�
 
 ### ステージングや他の場所でのリリース候補の QA {#qa-release-candidates-on-staging-and-elsewhere}
 
-機能凍結後、各 Product Manager は自分自身の機能をテストして、可能な限りの品質保証を行い、必要に応じてフォローアップすることが期待されます。
+各チームは自分たちがリリースするものの品質に責任を持ち、Engineering Manager は開発成果を届けるためのプログラム管理を担います。Product Manager は引き続き、[機能アシュアランス](#feature-assurance)の一環としてリリース候補で担当機能をテストし、必要に応じてフォローアップできます。
 
 Product Manager は、リリースマネージャーがリリース候補 (RC) をステージングにデプロイしたら、ステージング環境を使用できます。
 リリースマネージャーは Slack の `#product` チャンネルで新しいリリース候補が利用可能であることを投稿する必要があります。Product Manager は、必要に応じて GKE 上の Kubernetes にプロビジョニングされた GitLab など、他の環境も使用できます。
@@ -214,15 +214,15 @@ Product Manager は、リリースマネージャーがリリース候補 (RC) �
 
 新しい機能が出荷される前に、PM はその機能が元の問題を効果的に解決することを確認するためにテストすべきです。これは品質保証 (QA) についてではなく、開発者が自分のコードの品質に責任を持っているためです。これは機能アシュアランス (FA) についてです。FA は、元の Issue 提案と最終的な実装の間で誤解がある場合があるため必要です。時には、機能が意図された問題を実際には解決していないことがあります。そう見えていたのに、解決策が実装されると意図したほど有用に感じられないことがあります。
 
-開発中に機能をテストできれば (ローカルでブランチをプルダウンするか、レビューアプリを使用)、それは素晴らしいことです。しかし、機能がリリース候補にバンドルされて GitLab.com にデプロイされるまでテストできない場合があります。その場合、最終リリースの前に新しい Issue に対処できるよう、できるだけ早く機能をテストしてください。また、新しいマイルストーンの作業をスケジュールする際は FA サイクルを考慮してください。
+開発中に機能をテストできれば (ローカルでブランチをプルダウンするか、レビューアプリを使用)、それは素晴らしいことです。しかし、機能がリリース候補にバンドルされて GitLab.com にデプロイされるまでテストできない場合があります。その場合、最終リリースの前に新しい Issue に対処できるよう、できるだけ早く機能をテストしてください。また、新しいマイルストーンの作業日程を決める際に、Engineering Manager が FA サイクルを考慮していることを確認してください。
 
 GitLab.com にまだマージされていないコードや、まだ RC の一部ではないコードをテストしたい場合は、ブランチをローカルにプルダウンし、[GitLab](https://gitlab.com/gitlab-org/gitlab-development-kit) Development Kit (GDK) を使ってテストできます。
 
 ### セキュリティ Issue の対応 {#dealing-with-security-issues}
 
-Engineering Manager はバグの優先順位付けの DRI です。これにはセキュリティ Issue が含まれ、これらは Security Team と連携して優先順位が付けられます。Product Manager は、Engineering Manager と協力して `bug::vulnerability` [タイプラベル](/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification)が付いた Issue のマイルストーンを設定し、[Security Team プロセス](/handbook/security/engaging-with-security/#severity-and-priority-labels-on-security-issues)で定義された期日までに出荷されることを保証する必要があります。
+Engineering Manager はバグの優先順位付けの DRI です。これにはセキュリティ Issue が含まれ、これらは Security Team と連携して優先順位が付けられます。Engineering Manager は、Product Manager と協力して `bug::vulnerability` [タイプラベル](/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification)が付いた Issue のマイルストーンを設定し、[Security Team プロセス](/handbook/security/engaging-with-security/#severity-and-priority-labels-on-security-issues)で定義された期日までに出荷されることを保証する必要があります。
 
-Product Manager は[マイルストーン計画](/handbook/product/product-processes/cross-functional-prioritization/#planning-for-the-milestone)の DRI ですが、Engineering Manager が決定するバグおよびメンテナンス Issue の優先順位を尊重する必要があります。そのため、セキュリティ関連 Issue の影響とリスクを深く理解し、マイルストーン作業の優先順位付け時にこれらをバランスさせる必要があります。重大なセキュリティ Issue を期日までに対処するには、1 つまたは複数のマイルストーンで望ましい作業タイプ比率を一時的に調整する必要があるかもしれません。セキュリティ Issue の優先度ラベルと期日指定は、Security Team によって直接管理され、メトリクスと進捗の追跡に使用されるため、Product Manager が変更してはなりません。
+Engineering Manager は、開発成果を届けるためのプログラム管理の一環として、[マイルストーン計画](/handbook/product/product-processes/cross-functional-prioritization/#planning-for-the-milestone)の DRI を務めます。Product Manager は、セキュリティ関連の Issue の影響とリスクを深く理解し、マイルストーンの作業を計画する際に、それらと機能の優先順位とのバランスを取れるよう協力してください。重大なセキュリティ Issue を期日までに対処するには、1 つまたは複数のマイルストーンで望ましい作業タイプ比率を一時的に調整する必要があるかもしれません。セキュリティ Issue の優先度ラベルと期日指定は、Security Team によって直接管理され、メトリクスと進捗の追跡に使用されるため、Product Manager が変更してはなりません。
 
 ### 基礎要件 {#foundational-requirements}
 
@@ -271,13 +271,17 @@ GitLab でステージをまたいで作業する詳細については、[この
 上記の原則とワークフローに従えば、来年の製品の一部について長く詳細な仕様を書くことはなくなります。では、どのように時間を使うべきでしょうか？
 
 時間の大部分 (たとえば 70%) を問題を深く理解することに投資します。
-それから、時間の 10% を _最初のイテレーションのみを対象とする_ 仕様を書くことやコメントへの対応に使い、残りの 20% を促進に使います。
+次に、時間の 10% を、_最初のイテレーションだけを対象とした_ 動作するプロトタイプと PRD の作成、およびコメントへの対応に充てます。残りの 20% は、その機能を周知し、利用を促すために使います。
 
 よく理解した問題は、常に (一見) シンプルまたは明白な解決策を持つはずです。それを最もシンプルな形に削減し (上記参照)、それだけを出荷します。
+
+PM はプロダクトを作る役割を担います。動作するプロトタイプと PRD を通じてプロダクトを定義し、毎月顧客と会い、利用状況を基準に成否を判断します。開発成果を届けるためのプログラム管理は Engineering Manager が担います。[PM の仕事の進め方](/handbook/product/product-management/#how-pms-work)を参照してください。
 
 ### 優先順位付け {#prioritization}
 
 詳細は [Cross-Functional Prioritization ページ](/handbook/product/product-processes/cross-functional-prioritization/)を参照してください。
+
+セキュリティ、データ損失、可用性とパフォーマンスに関する作業（下表の 1〜3 行目にある、必ず優先する項目）を最優先とし、SLO または SLA の期限内にリリースします。それ以外の作業はすべて R&D の優先区分（Foundational、Revenue、Strategic）に基づいて順位を付けます。同じ区分内での順位付けには、下表の 4〜8 行目や、このページで紹介する RICE などのフレームワークを活用できます。
 
 #### 優先順位付けフレームワーク {#prioritization-framework}
 
@@ -345,7 +349,7 @@ Thanks and see you soon :bow:
 
 ### RICE フレームワークの使用 {#using-the-rice-framework}
 
-[RICE](https://www.productplan.com/glossary/rice-scoring-model/)は、Issue のスタックランク付けに役立つ優先順位付けのための有用なフレームワークです。RICE フレームワークは、一見等しい価値に見える多くの Issue を優先順位付けするための優れたツールです。DevOps プラットフォーム全体で作業の優先順位付けにおける明確さと整合性を促進し、異なるチームからのリソースを競合する可能性のある項目の優先順位付けを助けるため、RICE 因子の標準を設定して、RICE に基づくすべての優先順位付け決定が同じメトリクスを使用するようにしました。
+[RICE](https://www.productplan.com/glossary/rice-scoring-model/)は、Issue のスタックランク付けに役立つ優先順位付けのための有用なフレームワークです。RICE フレームワークは、一見等しい価値に見える多くの Issue を優先順位付けするための優れたツールです。DevOps プラットフォーム全体で作業の優先順位付けにおける明確さと整合性を促進し、異なるチームからのリソースを競合する可能性のある項目の優先順位付けを助けるため、RICE 因子の標準を設定して、RICE に基づくすべての優先順位付け決定が同じメトリクスを使用するようにしました。[優先順位付け](#prioritization)で説明している R&D の各優先区分内で、作業に順位を付ける際に RICE を使ってください。
 
 **Reach (リーチ)** ローンチ後の最初の四半期に、何人の顧客が恩恵を受けるか？これを推定するデータソースには、定性的な顧客インタビュー、[Support/CS/Sales](https://10az.online.tableau.com/#/site/gitlab/workbooks/2015827/views)を通じた顧客リクエスト、Issue のアップボート、サーベイなどが含まれます。
 
@@ -406,7 +410,7 @@ Thanks and see you soon :bow:
 - スケジュールされたマイルストーン内で達成できます。大きな Issue は分割して、個々のステップが単一のマイルストーン内で達成できるようにすべきです。
 - [調査参加者への謝礼](/handbook/upstream-studios/research-operations/participation-gratuities/)セクションを参照し、[スタディがインセンティブ配布の対象となるか](/handbook/upstream-studios/research-operations/participation-gratuities/)を確認してください。
 
-優先順位を付けた Issue は、マイルストーンを割り当てることでスケジュールします。詳細は将来のリリースの計画を参照してください。
+優先順位が決まった Issue は、Engineering Manager がマイルストーンに割り当てて作業時期を決めます。詳細は[将来のリリースの計画](#planning-future-release)を参照してください。
 
 #### 非同期 RICE エクササイズ {#async-rice-exercise}
 
@@ -474,7 +478,7 @@ SaaS のために機能を提供する際にはいくつかの特別な考慮事
 Product Manager として、あなたは単一の[グループ](/handbook/company/structure/#product-groups)の[安定したカウンターパート](/handbook/company/structure/#specialist)として割り当てられます。GitLab では、グループとやり取りする際に、独自で非常に有益なガイドラインに従います。これらには以下が含まれます:
 
 1. Product Manager は全体的な作業の優先順位付けの [DRI](/handbook/people-group/directly-responsible-individuals/)ですが、各[作業タイプ](/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification)からの適切な優先順位が考慮されることを保証するため、EM および UX の安定したカウンターパートと協力して働きます (各タイプは異なる DRI を持つため)。Product Manager は全体的な優先順位をコミュニケートする責任があります。
-1. Product Manager は機能作業の「何を」「いつ」を提供します。エンジニアリング (バックエンド、フロントエンド) は「どのように」を提供します。このプロセスは私たちの月次の[プロダクト](/handbook/product-development/how-we-work/product-development-flow/)、[エンジニアリング](/handbook/engineering/workflow/#product-development-timeline)、[プロダクトデザイン](/handbook/upstream-studios/product-design/workflow/)のケイデンスの一部としてドキュメント化されています。グループ内の[これらの各機能について安定したカウンターパートを定義](/handbook/product/categories/)しています。
+1. Product Manager は機能開発で「何を」「なぜ」作るかを示します。Engineering Manager は開発成果を届けるためのプログラム管理の一環として「いつ」を決め、Engineering（バックエンド、フロントエンド）は「どのように」を決めます。このプロセスは私たちの月次の[プロダクト](/handbook/product-development/how-we-work/product-development-flow/)、[エンジニアリング](/handbook/engineering/workflow/#product-development-timeline)、[プロダクトデザイン](/handbook/upstream-studios/product-design/workflow/)のケイデンスの一部としてドキュメント化されています。グループ内の[これらの各機能について安定したカウンターパートを定義](/handbook/product/categories/)しています。
 
 オールリモートの会社として、プロダクト提供プロセス全体での責任に関する明確さは必要性から生まれましたが、それは計り知れない配当をもたらします。利点には以下が含まれます:
 
@@ -487,7 +491,7 @@ Product Manager として、あなたは単一の[グループ](/handbook/compan
 
 #### 優先順位付けから実行へ {#from-prioritization-to-execution}
 
-上記のように、優先順位付けは多面的な問題です。任意のグループの優先順位を、エンジニアリングチームによる行動に変換するには、この多面的な問題を、少なくとも次のリリースサイクルの優先順位のフラットなリストに変換できる必要があります。Product Manager は[これらの優先順位付けの考慮事項をすべて取り入れ](/handbook/product/product-processes/cross-functional-prioritization/#planning-for-the-milestone)、次の優先順位の明確で順序付けされたリストを作成する責任があります。このリストは、各チームが作業についての意思決定を行うための明確なインターフェースとして、[Issue Board](https://docs.gitlab.com/user/project/issue_board/)として表現される必要があります。このリストから、Product Designer、Engineering Manager、Product Manager は、当面取り組むべき項目を決定するために協力できます。
+上記のように、優先順位付けは多面的な問題です。任意のグループの優先順位を、エンジニアリングチームによる行動に変換するには、この多面的な問題を、少なくとも次のリリースサイクルの優先順位のフラットなリストに変換できる必要があります。Product Manager は[これらの優先順位付けの考慮事項をすべて取り入れ](/handbook/product/product-processes/cross-functional-prioritization/#planning-for-the-milestone)、プロダクトの優先事項を明確に順位付けしたリストを作成する責任があります。Engineering Manager はこのリストを使ってマイルストーン計画を立てます。このリストは、各チームが作業についての意思決定を行うための明確なインターフェースとして、[Issue Board](https://docs.gitlab.com/user/project/issue_board/)として表現される必要があります。このリストから、Product Designer、Engineering Manager、Product Manager は、当面取り組むべき項目を決定するために協力できます。こうして策定したマイルストーン計画とその遂行には Engineering Manager が責任を持ちます。
 
 これは項目が厳密な順序で対処されるという意味ではありません - Product Designer、EM、PM は、依存関係、利用可能なスキルセット、および作業の選択について最適な決定をするための時間管理の[岩／小石／砂](https://www.developgoodhabits.com/rock-pebbles-sand/)問題を意識する必要があります。
 
@@ -509,7 +513,7 @@ Engineering Manager と一緒に、あなたは Issue に対して定義され�
 - 顧客への約束を持つ、または多くアップボートされたインフラプロジェクトは、他の顧客約束を示す優先順位を与えられるべき
 - ローンチのためのビジョンまたは方向性の項目
 
-[マイルストーン優先順位付け](/handbook/product/product-processes/cross-functional-prioritization/#planning-for-the-milestone)の DRI として、必要な場合に予測可能性のために優先順位付けすることは Product Manager の仕事です。これは、提供物とその依存関係を優先順位付けし、約束された日付までに合理的に提供できるようにすることで行うべきです。日付に到達するための時間プレッシャーがある場合、PM はまた、エンジニアリングに異常に速く動くことや手抜きをするよう圧力をかけるのではなく、期限を満たすために Issue のスコープを削減することを検討すべきです。
+納期を見通せることが重要な場合は、Product Manager が成果物とその依存項目を優先し、[マイルストーン計画](/handbook/product/product-processes/cross-functional-prioritization/#planning-for-the-milestone)の DRI である Engineering Manager が、約束した期日までに無理なく提供できるように作業を計画します。期限が迫っている場合は、Engineering に無理なスピードや手順の省略を求めず、PM と EM で期日に間に合うよう Issue のスコープを縮小できないか検討してください。
 
 #### モニタリングと KPI 追跡のためのプライベートツールとダッシュボード {#private-tools-and-dashboards-for-monitoring-and-kpi-tracking}
 
@@ -540,7 +544,7 @@ Engineering Manager と一緒に、あなたは Issue に対して定義され�
 
 ### 計画と方向性 {#planning-and-direction}
 
-PM として、あなたは短期マイルストーン (より詳細) と長期戦略 (より広範) の両方、およびそれらの間のすべてを計画する必要があります。
+PM は、短期のマイルストーンに向けて具体的な優先順位を定めるところから、広い視野で長期戦略を担うところまで、その間のすべてを担当します。マイルストーン計画は Engineering Manager が立てます。
 月次マイルストーン計画は GitLab で行われますが、より長期 (1-3 年) の計画は方向性ページで行われます。
 これにより、チームが[プロダクトビジョン](https://about.gitlab.com/direction/#vision)をどのように提供する予定かを社内および社外に効率的にコミュニケートできます。
 
@@ -620,7 +624,7 @@ Product Manager として、これらのつながりを次の場所で強調で�
 
 #### 日付のコミュニケート {#communicating-dates}
 
-Product Manager として、コアジョブは正しい期待を設定することです。私たちは通常、方向性について議論し、Issue にマイルストーンを割り当てることでこれを行います。特定の日付をコミュニケートする必要がある場合、社内で限定的に、または顧客に直接行うことが推奨されます。特定の日付をコミュニケートするときは、[暦年 (CY) の日付](/handbook/communication/#writing-style-guidelines)を使用してください。会計年度 (FY) は会社の外でうまく翻訳されません。
+Product Manager として、コアジョブは正しい期待を設定することです。私たちは通常、方向性や、Engineering Manager が各 Issue に割り当てたマイルストーンについて話し合うことでこれを行います。特定の日付をコミュニケートする必要がある場合、社内で限定的に、または顧客に直接行うことが推奨されます。特定の日付をコミュニケートするときは、[暦年 (CY) の日付](/handbook/communication/#writing-style-guidelines)を使用してください。会計年度 (FY) は会社の外でうまく翻訳されません。
 
 それに応じて、方向性ページは次の 3-4 か月のみ特定の Issue を参照することが期待されます。それを越えるものはすべて、特定の Issue ではなくトピックを議論すべきです。
 
@@ -637,6 +641,8 @@ Product Manager として、コアジョブは正しい期待を設定するこ�
 1. 提供に取り掛かる前に最初の「マイルストーン」を検証することを依然として好むかもしれません。
 1. 最初のビジョンを決して出荷せず、すべてのイテレーション後にビジョンを洗練することはまったく問題ありません。構築されていない機能は、構築されたが使用されない機能よりもはるかに価値があります。
 
+主要プロジェクトでは必ず、カスタマーゼロとデザインパートナーとともに価値を実証します。顧客にそのプロダクトを業務で頼りにしてもらう前に、GitLab 社内のチームが自分たちの作ったものを使い、価値を実感し、具体的な効果を示す必要があります。社外のデザインパートナーが、プロダクトの一般提供（GA）開始時に対価を払ってもよいと思えるだけの価値を実感していることも必要です。無料の試験導入からは有用なフィードバックを得られます。顧客にとって価値のあるものを作れたかどうかは、実際の利用、成果の改善、対価を払う意思で判断できます。
+
 #### 成熟度プラン {#maturity-plans}
 
 各機能またはカテゴリについて、次の[開発ステージ](https://docs.gitlab.com/policy/development_stages_support/)に進むために必要な改善を追跡することが推奨されます。
@@ -649,7 +655,7 @@ Product Manager として、コアジョブは正しい期待を設定するこ�
 
 #### マイルストーンの計画 Issue {#planning-issue-for-milestone}
 
-各マイルストーンについて、計画クワッドが集まり、グループの次のマイルストーンの作業をスコープし計画します。計画は計画 Issue の作成と共に非同期で始まります。計画 Issue は、コミュニケーションと、成功したマイルストーンを計画するために必要なすべてのリソースの SSOT です。チームのニーズに基づいてキュレートされるべきマイルストーンを計画する多くの方法があります。チームに最適なものを作成するのに役立つように、R&D 全体のグループからの計画 Issue の例をいくつか示します。
+各マイルストーンについて、計画クワッドが集まり、グループの次のマイルストーンの作業をスコープし計画します。マイルストーン計画の DRI は Engineering Manager です。計画は計画 Issue の作成と共に非同期で始まります。計画 Issue は、コミュニケーションと、成功したマイルストーンを計画するために必要なすべてのリソースの SSOT です。チームのニーズに基づいてキュレートされるべきマイルストーンを計画する多くの方法があります。チームに最適なものを作成するのに役立つように、R&D 全体のグループからの計画 Issue の例をいくつか示します。
 
 - [Verify::Pipeline Execution](https://gitlab.com/gitlab-org/ci-cd/pipeline-execution/-/blob/main/.gitlab/issue_templates/milestone_planning.md)
 - [Verify::Testing](https://gitlab.com/gitlab-org/ci-cd/testing-group/-/blob/master/.gitlab/issue_templates/ReleasePlan.md)
@@ -661,7 +667,7 @@ Product Manager として、コアジョブは正しい期待を設定するこ�
 
 #### 今後のリリースの管理 {#managing-upcoming-releases}
 
-プロダクトが UX とエンジニアリングと協力して、今後のリリースの Issue のスケジューリングと取り組み方法の詳細については、[プロダクト開発タイムライン](/handbook/engineering/workflow/#product-development-timeline)を参照してください。
+Engineering Manager が Product、UX と協力して今後のリリースの Issue の作業日程を決める方法については、[プロダクト開発タイムライン](/handbook/engineering/workflow/#product-development-timeline)を参照してください。
 
 #### 将来のリリースの計画 {#planning-future-release}
 
@@ -673,7 +679,7 @@ Product Manager として、Issue の順序が優先順位を反映する、完�
 
 ##### マイルストーンでの計画 {#planning-with-milestones}
 
-Product Manager は、Issue がいつスケジュールされ取り組まれるかを示すために、Issue にマイルストーンを割り当てることができます。
+Engineering Manager は、Product Manager とともに定めた優先順位に基づいて Issue をマイルストーンに割り当て、いつその Issue に取り組む見込みかを示します。
 ただし、Issue がマイルストーン内で提供できるかどうかはエンジニアリングチームの決定です。
 より遠いマイルストーンを考慮するにつれて、割り当てられた Issue のスコープと実装タイムラインの確実性はますます曖昧になります。特に、Issue は、異なるマイルストーンの間を行き来する時間をかけて、別のプロジェクトに移動されたり、分解されたり、他の Issue とマージされたりする可能性があります。
 
@@ -706,7 +712,7 @@ Product Manager は、レビュー済みで意味があるが、比較的緊急�
 #### イテレーションの途中でコミットメントをシフトする {#shifting-commitment-mid-iteration}
 
 時には、チームがイテレーションの開始時にコミットした機能／Issue を出荷する能力を変える状況があるかもしれません。これらのステップは、Issue が複数の Issue に分割される場合にも適用されます。
-このようなことが起こると、PM として、影響を受ける Issue とそのマイルストーンが新しい現実を反映するように更新されることを EM カウンターパートと調整する必要があります (例: `deliverable` タグを削除する、`milestone` を更新するなど)。さらに、シフトについてマネージャーに通知します。
+このような場合、EM は影響を受ける Issue とそのマイルストーンを更新して現状を反映させ（例：`deliverable` タグの削除、`milestone` の更新など）、PM は関係者に変更を伝えるのを手伝います。また、変更について自分のマネージャーにも知らせてください。
 
 #### デザインシステムを使用して自律的に作業する {#utilizing-our-design-system-to-work-autonomously}
 
@@ -882,14 +888,14 @@ Field チームに影響するかもしれない製品アナウンスやロー�
 
 #### 顧客ミーティング {#customer-meetings}
 
-私たちが構築した、構築中の、または構築するべきものについて顧客から直接フィードバックを得ることが重要です。それを行ういくつかの機会は[セールスサポートミーティング](#sales-support-meetings)で生じます。PM として、痛みのポイントをよりよく理解するために、専用の[顧客ディスカバリーミーティング](#customer-discovery-meetings)または[継続的インタビュー](/handbook/product/product-processes/continuous-interviewing)も顧客や見込み客と持つべきです。PM として、エンジニアリンググループも顧客から直接聞く機会を提供する必要があります。グループに優しい時間に顧客ミーティングをスケジュールし、招待し、録画とメモを送ってください。顧客とエンゲージする他の方法を探している場合、[GitLab で Product Manager として顧客通話を見つけ、準備し、ナビゲートする方法](https://www.youtube.com/watch?v=HyVR_ybRkCY)に関するビデオがあります。
+私たちが構築した、構築中の、または構築するべきものについて顧客から直接フィードバックを得ることが重要です。それを行ういくつかの機会は[セールスサポートミーティング](#sales-support-meetings)で生じます。PM として、痛みのポイントをよりよく理解するために、専用の[顧客ディスカバリーミーティング](#customer-discovery-meetings)または[継続的インタビュー](/handbook/product/product-processes/continuous-interviewing)も顧客や見込み客と持つべきです。PM は月に少なくとも 10 回は顧客とのミーティングを開き、デザイン、リサーチ、エンジニアリングの担当者とともに、顧客から学び、顧客に製品を販売します。グループに優しい時間に顧客ミーティングをスケジュールし、招待し、録画とメモを送ってください。顧客とエンゲージする他の方法を探している場合、[GitLab で Product Manager として顧客通話を見つけ、準備し、ナビゲートする方法](https://www.youtube.com/watch?v=HyVR_ybRkCY)に関するビデオがあります。
 
 ##### セールスサポートミーティング {#sales-support-meetings}
 
 **ミーティングの前** に、アカウントのセールスリードから、顧客がすでに GitLab に提供した情報を繰り返す必要がないように十分な背景ドキュメンテーションが提供されていることを確認します。
 
 **ミーティング中** は、ほとんどの時間を聞いて情報を取得することに費やします。
-あなたの仕事は GitLab を売ることではありませんが、製品についてもっと情報を提供する時であることは明らかであるべきです。
+GitLab の販売を支援することも PM の役割です。適切なタイミングで製品について詳しく説明できるようにしておいてください。
 
 メッセージの一貫性のために、質問を投げかけ情報を求める際は [Value Drivers](/handbook/sales/command-of-the-message/#customer-value-drivers)フレームワークを利用します。
 
@@ -1048,6 +1054,8 @@ PM として、あなたは最終的に出荷する解決策の品質に責任�
 
 検証トラックの主要なアーティファクトの 1 つは Opportunity Canvas です。Opportunity Canvas は、ドキュメントが進化するにつれて信頼度、仮説、得られた学びについて素早くイテレーションを行うことで、検証トラックにリーンプロダクトマネジメント哲学を導入します。完了時には、ユーザーの痛み、ビジネス価値、特定の問題ステートメントへの制約、優先順位付けの根拠を理解するのに役立つように、関連する Issue とエピックに転送できる簡潔な知識セットとして機能します。検証された Opportunity Canvas と同じくらい価値があるのは、妥当性が否定されたものです。このツールはまた、アイデアの妥当性を素早く否定するためにも有用です。素早く妥当性が否定された問題は、しばしば、ゆっくり検証されるものよりも **より価値があります**。
 
+新しいプロダクトについては、[コストプロファイルとユーザー体験](#cost-profile-and-user-experience)で説明しているビジネスケース、利用拡大と売上で目指す具体的な成果、および粗利益率の目標をキャンバスに記載してください。
+
 機会キャンバスは、すでに明確に定義された [jobs to be done (JTBD)](/handbook/product/ux/ux-resources/#jobs-to-be-done-jtbd)を持つ製品機能または問題には必要ないことに注意してください。問題とその解決策をすでによく理解している状況では、機会キャンバスをスキップしてソリューション検証に直接進むのが適切です。製品の既存の機能について仮定と現在の考えをテストするために機会キャンバステンプレートを使用する価値があるかもしれませんが、必須ではありません。
 
 ##### レビュー {#reviews}
@@ -1091,6 +1099,8 @@ Product Manager は、ステージが持つかもしれない内部顧客を活�
 定期的に (例: 2 週間ごとに) 内部顧客と会い、繰り返し通話を設定し、内部顧客がフィードバックを共有できるよう招待したいと思います。
 
 これは相互のコラボレーションなので、私たちがリリースする新機能について内部顧客に最新情報を提供し、私たち自身のすべての機能を採用するのを助けたいと思います。
+
+社内のチームは、主要プロジェクトのカスタマーゼロでもあります。[提供はディスカバリーに従う](#delivery-follows-discovery)を参照してください。
 
 ### USAT+ レスポンダーへのアウトリーチ {#usat-responder-outreach}
 
@@ -1243,6 +1253,8 @@ Product Manager は、ステージが持つかもしれない内部顧客を活�
 
 すべての Product Manager は、アプリケーションがどのようにホストされているか (self-managed または gitlab.com) に関係なく、製品領域のユーザー体験とコストプロファイルに責任があります。機能がコストの観点から持続不可能な場合、それは SaaS ビジネスのマージンを侵食し、self-managed 顧客の総所有コストを引き上げる可能性があります。機能が遅い場合、それは私たちのユーザーやプラットフォームの他のユーザーの満足度に影響する可能性があります。
 
+PM と Engineering は、提供するプロダクトの採算に責任を持ちます。PM は、新しいプロダクトごとにビジネスケースを明確にし、利用拡大と売上で目指す成果、および粗利益率の目標を明示します。顧客が購入しやすいようにすることも PM の役割です。Engineering の DRI は、価格設定の判断に使う売上原価（COGS）を正確に算定する責任を持ちます。これらの責任は、プロダクトの企画段階からローンチを経て、その後の運用まで続きます。
+
 機能について考えるとき、Product Manager が尋ねるべきいくつかの質問があります:
 
 - 私の製品領域に関連するコストは何か？GitLab.com の各ティアのマージンへの影響は？
@@ -1282,7 +1294,7 @@ PM が機能の運用コストを理解するために活用できるいくつ�
 
 Life Support PM の役割を行うときは、以下のみが期待されます:
 
-- 次の 3 つのマイルストーンの管理
+- 次の 3 つのマイルストーンについて Engineering Manager と連携する
 - グループミーティングまたは非同期ディスカッションチャンネルへの参加
 - 今後のマイルストーンの優先順位付け
 - 今後のマイルストーンの MVC 定義

@@ -2,11 +2,11 @@
 title: Fulfillment セクションの方向性
 description: "GitLab の Fulfillment セクションは、お客様が有料サブスクリプションを購入、アップグレード、ダウングレード、更新できるようにサポートすることに重点を置いています。"
 upstream_path: /handbook/product/groups/fulfillment/direction/fulfillment_section/
-upstream_sha: 1e195b58b9f249ff10bd0e705106c320fee86141
-translated_at: "2026-05-13T12:00:00Z"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+translated_at: "2026-12-15T21:09:47+00:00"
 translator: claude
 stale: false
-lastmod: "2026-04-08T15:49:17+00:00"
+lastmod: "2026-12-15T14:17:45-05:00"
 ---
 
 ## Fulfillment セクションの概要
@@ -53,7 +53,7 @@ GitLab の有料プランは、お客様がソフトウェアをより速く、�
 
 #### 2. 戦略的なフォーカスを推進する
 
-- 全社の戦略および目標との厳密な整合性を維持する
+- R&D の優先区分（Foundational、Revenue、Strategic）を含む全社の戦略と目標に常に沿って行動する
 - 定量的・定性的なデータ (顧客リサーチとフィードバック) を通じて意思決定を検証する
 - 主要な優先事項に明確に整合しない作業には押し戻す
 - チームのキャパシティと戦略的イニシアチブのバランスをとり、品質を維持し燃え尽きを避ける

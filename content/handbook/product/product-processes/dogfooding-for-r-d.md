@@ -1,11 +1,11 @@
 ---
 title: R&D のためのドッグフーディング
 upstream_path: /handbook/product/product-processes/dogfooding-for-r-d/
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-translated_at: "2026-11-01T04:52:13+00:00"
+upstream_sha: "d8f01edd369596a3b2897877d21a24d50e5b0550"
+translated_at: "2026-12-15T21:07:10+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-15T14:21:57-05:00"
 ---
 
 ### あらゆるものをドッグフーディングする {#dogfood-everything}
@@ -33,7 +33,9 @@ GitLab _という会社_ は特定の方法で動きますが、GitLab _とい�
 
 #### R&D チームメンバー向け {#for-rd-team-members}
 
-R&D 組織として、会社全体で当社の製品をドッグフーディングできるようにする責任もあります。これは顧客を理解すること、[私たち自身が愛する製品を提供すること](/handbook/company/mission)、自社製品を使って改善点を浮き彫りにすることと整合しています。。
+R&D 組織として、会社全体で当社の製品をドッグフーディングできるようにする責任もあります。これは顧客を理解すること、[私たち自身が愛する製品を提供すること](/handbook/company/mission)、自社製品を使って改善点を浮き彫りにすることと整合しています。
+
+主要プロジェクトには必ず、実際にプロダクトを使うカスタマーゼロと、社外のデザインパートナーが必要です。顧客にそのプロダクトを業務で頼りにしてもらう前に、GitLab 社内のチームが自分たちの作ったものを使い、価値を実感し、具体的な効果を示す必要があります。社外のデザインパートナーが、プロダクトの一般提供（GA）開始時に対価を払ってもよいと思えるだけの価値を実感していることも必要です。
 
 1. その機能を追跡している Issue に [`Dogfooding`](https://gitlab.com/gitlab-org/gitlab/-/issues/?label_name%5B%5D=Dogfooding)および [`Dogfooding::Promote Feature`](https://gitlab.com/groups/gitlab-com/-/issues?label_name%5B%5D=Dogfooding%3A%3APromote+Feature)ラベルを追加します。Issue 上でフィードバックスレッドが開始されていることを確認してください。
    {{% note %}}

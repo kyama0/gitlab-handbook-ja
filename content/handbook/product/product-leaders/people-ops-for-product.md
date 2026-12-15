@@ -1,11 +1,11 @@
 ---
 title: プロダクトマネジメントのための People Group
 upstream_path: /handbook/product/product-leaders/people-ops-for-product/
-upstream_sha: 1e195b58b9f249ff10bd0e705106c320fee86141
-translated_at: "2026-05-13T12:00:00Z"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+translated_at: "2026-12-15T21:09:47+00:00"
 translator: claude
 stale: false
-lastmod: "2026-03-04T12:15:15-08:00"
+lastmod: "2026-12-15T14:26:26-05:00"
 ---
 
 ## プロダクト固有の「People」プロセス
@@ -22,6 +22,8 @@ People プロセスに関連するその他の情報には、次のものがあ�
 ### 採用と予算に関する議論
 
 R&D Hiring Annual Plan に変更がある場合、その変更は [R&D Headcount Project Issue Tracker](https://gitlab.com/gitlab-headcount/r-and-d-headcount/-/issues) に記録される必要があります。年初に向けて人員枠を前倒しすることを検討するよう依頼された場合は、Issue を作成し、[Finance Business Partner](/handbook/finance/financial-planning-and-analysis/r-and-d-finance/) と CProdO をタグ付けして検討を依頼してください。承認されたら、その Issue を [新しい人員枠テンプレート](https://gitlab.com/gitlab-headcount/r-and-d-headcount/-/blob/main/.gitlab/issue_templates/new_headcount.md) に更新できます。
+
+私たちは採用に高い基準を設けています。個人がもたらした成果を評価する際には、面接担当に指名された人については面接での貢献を、全員についてはメンタリングでの貢献を考慮します。
 
 ### Talent Assessment プロセス
 

@@ -2,11 +2,11 @@
 title: サポートチーム ハンドブック
 description: GitLab サポートチームのハンドブックは、私たちがなぜ・どのようにこの方法で働いているのかを示す中心的なリポジトリです。
 upstream_path: /handbook/support/
-upstream_sha: 2d1f6094c6d7396f74007d0e3058ac3e143c7e72
-translated_at: "2026-11-23T21:06:25Z"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+translated_at: "2026-12-15T21:03:49+00:00"
 translator: codex
 stale: false
-lastmod: "2026-11-23T13:15:34+13:00"
+lastmod: "2026-12-15T20:21:07+01:00"
 ---
 
 ## GitLab サポートチーム ハンドブックへようこそ {#welcome-to-the-gitlab-support-team-handbook}
@@ -331,7 +331,7 @@ GitLab では、公開にできない正当な理由がない限り、[デフォ
 
 - [GitLab サポート](https://calendar.google.com/calendar/embed?src=gitlab.com_9bs159ehrc5tqglur88djbd51k%40group.calendar.google.com) カレンダー ID `gitlab.com_9bs159ehrc5tqglur88djbd51k@group.calendar.google.com`
 - [サポート - 休暇](https://calendar.google.com/calendar/embed?src=gitlab.com_as6a088eo3mrvbo57n5kddmgdg%40group.calendar.google.com) カレンダー ID `gitlab.com_as6a088eo3mrvbo57n5kddmgdg@group.calendar.google.com`
-- [サポート - お客様イベント](https://calendar.google.com/calendar/embed?src=c_8d5a8e9b8c3fc74901bad1799b18e8eafc9e499f7805f9c82f79f9d1e1f9ac4b%40group.calendar.google.com) - 実験的: [support-team-meta#5153](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/5153)を参照
+- [サポート - お客様イベント](https://calendar.google.com/calendar/embed?src=c_8d5a8e9b8c3fc74901bad1799b18e8eafc9e499f7805f9c82f79f9d1e1f9ac4b%40group.calendar.google.com)
 
 これらのカレンダーを GitLab Google Calendar に追加するには、「他のカレンダー」の隣にある「+」をクリックし、「カレンダーを登録」を選択してください。上記の関連する ID を入力してください。これらのカレンダーへのアクセスが必要な場合は、サポートチームメンバーにヘルプを求めてください。
 
