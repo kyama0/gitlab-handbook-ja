@@ -11,6 +11,7 @@
 - Codex の常時ガイダンスはこの `AGENTS.md`。翻訳バッチの再利用ワークフローは `.agents/skills/translate-batch/SKILL.md`、Codex custom agent は `.codex/agents/*.toml` に置く。
 - Claude Code 用の既存資産は `.claude/agents/*.md` と `.claude/skills/**` に残す。片方だけ更新して運用差分を作らないよう、翻訳規約・レビュー観点・helper script の変更は Codex 側と Claude 側の対応関係を確認する。
 - 翻訳・レビューでは必ず `.claude/translation-glossary.md` を参照する。この glossary は Codex と Claude Code の双方で唯一の用語集として扱う。
+- 既訳の上流追従では旧 SHA と対象 SHA の原文を比較し、変更箇所と影響する文脈に絞って更新する。レビュー修正のみの場合は記録済みの原文と追跡情報を維持する。翻訳後に `npm run check:translations -- <訳文パス...>` を実行する。
 - `upstream/` は git submodule。ユーザーが upstream 同期や翻訳バッチを依頼していない限り、submodule pointer を更新・巻き戻ししない。`git status` で `M upstream` が出ていても、まず現在の状態を尊重する。
 - Codex が新規翻訳を作る場合、翻訳ファイルの frontmatter は `translator: codex` とし、`translation-state/manifest.json` の `model` には実際に使った Codex モデル名を記録する。モデル名が取得できない場合は `codex` として記録し、PR 本文にその旨を書く。既存の `translator: claude` は過去翻訳の履歴なので変更しない。
 - Agent 設定・ドキュメントだけを変更した場合、Hugo ビルドは必須ではない。`content/`, `layouts/`, `data/`, `assets/`, `static/`, `config/`, `go.mod`, `go.sum`, `package*.json` を変更した場合は `hugo --renderToMemory --quiet` または CI 相当の検証を行う。
@@ -44,7 +45,7 @@ translation-state/manifest.json # 何がどの upstream SHA で翻訳された�
 CLAUDE.md                      # プロジェクト全体のガイダンス（人間向け）
 ```
 
-レビューする際は **必ず `upstream/` 配下の対応するパスを読んで** 原文と突き合わせてください。原文を見ないレビューは、構造保持違反を誤検出したり、原文の typo を「修正対象」と取り違えたりします。
+レビューでは **`git -C upstream show <upstream_sha>:<相対パス>` で各訳文の記録時点の原文を読みます**。同名、次に旧 `.html.md` を確認します。履歴不足は未検証として明示し、現在の作業ツリーで代用しません。
 
 ## 3. 用語集
 
@@ -94,6 +95,7 @@ CLAUDE.md                      # プロジェクト全体のガイダンス（�
 - **半角スペース整形**: 英数字と日本語の間に半角スペースを 1 つ入れる（例: `GitLabの` → `GitLab の`）。大量変更されることがあるので、行単位 diff だけ見ると別の意味の修正と誤認しないように。
 - **`オール・リモート` → `オールリモート` 等の用語統一**: glossary 反映による一括置換が頻発します。
 - **`index.md` → `_index.md` のリンク修正**: Hugo のセクションインデックス参照を正しい `_index.md` に揃える修正が頻発します（upstream は `_index.md` を使う）。
+- **見出し ID の維持**: 同一ページや別ページから参照される英語見出しの自動生成 ID を保持するため、訳文の対応する見出しに `{#id}` を明示できます。原文で有効だったリンクの移動先を確かめてください。
 
 ## 7. レビューに使ってほしい振る舞いの提案
 
