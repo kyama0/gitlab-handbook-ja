@@ -91,7 +91,7 @@ CSM チームでのインターンシップは通常 3 ヶ月間で、インタ�
 
 1. 顧客コール、チームコール、アカウントチームコールでメンターにシャドウ参加する
 1. 毎週 DevSecOps ライフサイクルの 1 つのステージを深く確認する: Verify
-   1. [製品カテゴリー](https://about.gitlab.com/stages-devops-lifecycle/verify/)を読む
+   1. 1. [製品カテゴリー](https://about.gitlab.com/stages-devops-lifecycle/verify/)を読む
    1. [GitLab CI Fundamentals 学習パス](https://university.gitlab.com/learn/learning-path/gitlab-ci-fundamentals)のモジュール 1〜3 に取り組み始める
    1. 読んだカテゴリーの内容に基づいて、メンターと話し合う準備をする:
       1. このカテゴリーは顧客にどのような価値を提供しますか？

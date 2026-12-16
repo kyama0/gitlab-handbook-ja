@@ -44,7 +44,7 @@ GitLab.com トライアルには [いくつかの制限](https://about.gitlab.co
 
 セールスは Deal Desk と協力し、この [ワークフロー](../../../../sales/field-operations/sales-operations/deal-desk#concurrent-subscriptions) を使用して、トライアル制限のない $0 有料サブスクリプションとなる一時的な Premium または Ultimate サブスクリプションを要求する必要があります。
 
-## トライアルの延長
+## トライアルの延長 {#extending-trials}
 
 セールスは Zendesk チケットを通じて、お見込み顧客の代わりに GitLab.com トライアルの期間を延長するよう要求することがよくあります。これらのチケットは常に GitLab Support End User <gitlab_support@example.com> から発行され、申請者は CC されます。お客様またはセールス担当者が *お客様チケット* でトライアル延長のリクエストを行った場合、トライアル延長のリクエストはセールス担当者が内部リクエストを **必ず** 作成しなければならないと回答すべきです。
 

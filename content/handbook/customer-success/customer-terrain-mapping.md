@@ -39,7 +39,7 @@ lastmod: "2025-01-04T01:51:25+00:00"
 
 背景として、元の CS イネーブルメントセッションも視聴してください — リンクと手順は [テレインマッピングの概要と設計原則（GitLab チームメンバー限定）](https://docs.google.com/document/d/1aphwxd6LwwyfVlqNbbTzLgKyjZEX-jvpmEWEyC4XXQg/edit?usp=sharing)の上部近くに記載されています。
 
-## 顧客テレインマッピングエンゲージメントのカタログ
+## 顧客テレインマッピングエンゲージメントのカタログ {#catalog-of-customer-terrain-mapping-engagements}
 
 準備手順は以下の各項目に含まれています。一部の項目は GitLab チームメンバーのみがアクセスできます。
 

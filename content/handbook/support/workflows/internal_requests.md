@@ -137,7 +137,7 @@ GitLab.com コンソールアクセスを持つエンジニアにアクション
 
 両テンプレートとも [アカウント所有権の確認](/handbook/support/workflows/account_verification) が必要です。アクションが多数のグループメンバーに影響する場合、該当メンバーはエンタープライズユーザーの定義に一致する必要があります。
 
-## GitLab.com コンソールエスカレーション
+## GitLab.com コンソールエスカレーション {#gitlabcom-console-escalation}
 
 API 経由で簡単に実行できないことを確認した後で、GitLab.com コンソールアクセスを持つエンジニアにアクションを依頼するために利用可能なテンプレート:
 

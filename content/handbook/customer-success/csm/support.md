@@ -75,7 +75,7 @@ CSM が Salesforce でアカウントに割り当てられている場合、そ�
 新しいチケットを CSM に通知するメールに含まれる Zendesk チケットリンクは、現在直接チケットにつながっています。過去には、読みにくく時々読み込まれない .json ファイルになっていたことがあります。その場合、いくつかの回避策があります:
 
 1. 代わりに Salesforce ケースリンクを開いてください。チケットに対してアクションを取ることはできませんが、読むことはできます。
-1. Zendesk チケットリンクを開き、.json ではなくチケット自体に移動するよう URL を編集してください。たとえば、https://gitlab.zendesk.com/api/v2/tickets/123456.json がメール内のチケットリンクの形式ですが、`/api/v2` と `.json` を削除して新しいリンク https://gitlab.zendesk.com/tickets/123456 にアクセスすると、直接チケットに移動します。
+1. Zendesk チケットリンクを開き、.json ではなくチケット自体に移動するよう URL を編集してください。たとえば、 https://gitlab.zendesk.com/api/v2/tickets/123456.json がメール内のチケットリンクの形式ですが、`/api/v2` と `.json` を削除して新しいリンク https://gitlab.zendesk.com/tickets/123456 にアクセスすると、直接チケットに移動します。
 1. [Zendesk](https://gitlab.zendesk.com/agent/) に移動してチケットを検索してください（チケット番号をコピーするか、顧客で検索）。
 1. [Redirector Chrome 拡張機能](https://chrome.google.com/webstore/detail/redirector/ocgpenflpmgnfapjedencafcfakcekcd?hl=en) または [Redirector Firefox アドオン](https://addons.mozilla.org/en-US/firefox/addon/redirector/) を取得して、以下の設定をインポートしてください:
 

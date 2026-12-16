@@ -137,7 +137,7 @@ CSM は、[Customer Journey Spreadsheet](https://docs.google.com/spreadsheets/d/
 **この指標が重要な理由:**
 顧客との最初のエンゲージメントにかかった時間を把握するのに役立ちます。エンゲージメントは、顧客との最初の CSM ミーティングとして定義されます。
 
-### タイム・トゥ・ファーストバリュー
+### タイム・トゥ・ファーストバリュー {#time-to-first-value}
 
 **目標:** 30 日
 

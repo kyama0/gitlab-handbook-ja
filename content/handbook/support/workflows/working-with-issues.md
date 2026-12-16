@@ -13,7 +13,7 @@ lastmod: "2026-01-23T15:08:44-08:00"
 
 GitLab Issue を正しく作成、更新、エスカレーションすることは、迅速かつ正確な顧客サポートを提供する上で重要な要素です。サポートチームは、GitLab Issue を扱う際に本ページに記載のプロセスとエスカレーションポイントを使用します。
 
-## Issue の優先順位付け
+## Issue の優先順位付け {#issue-prioritization}
 
 一般的に、Product チームはすべての Issue（顧客リクエストだけでなく）を、Issue のタイプと[製品の方向性](https://about.gitlab.com/direction/)に基づいて[優先順位付け](/handbook/product/product-processes/cross-functional-prioritization/)します。
 

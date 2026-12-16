@@ -356,7 +356,7 @@ Project Health Report は、Mavenlink プロジェクトの右側のフライア
 
 Health Report は 1 日に 1 件のみ追加できます
 
-#### Mavenlink プロジェクトステータス / カラー
+#### Mavenlink プロジェクトステータス / カラー {#mavenlink-project-status-colors}
 
 | Mavenlink Status |  |
 | ------ | ------ |

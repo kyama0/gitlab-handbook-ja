@@ -11,7 +11,7 @@ lastmod: "2025-03-05T11:51:11-08:00"
 
 ## セールス向け情報 - SaaS へのマイグレーションのポジショニング
 
-- [GitLab セルフマネージドから SaaS へのマイグレーション](sm-to-saas/)
+- [GitLab セルフマネージドから SaaS へのマイグレーション](SM-to-SaaS/)
 
 ## マイグレーションスコーピングの詳細 {#migration-scoping-details}
 

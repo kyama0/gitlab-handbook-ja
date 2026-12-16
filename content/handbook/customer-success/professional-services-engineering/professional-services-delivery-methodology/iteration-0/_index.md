@@ -178,12 +178,13 @@ ZenDesk light（読み取り専用）アクセスを持っていない場合:
 ### サポートノートの作成
 
 
-{{% alert title="Note" color="danger" %}}
+{{% alert title="注記" color="danger" %}}
+
 以下の情報は Zendesk Global 専用です。組織が Zendesk US Government を使っている場合は、[#support_operations](https://gitlab.enterprise.slack.com/archives/C018ZGZAMPD) に投稿し、Zendesk US Government で組織ノートを変更する必要があることを明記してください。Salesforce Account または Zendesk Organization のリンクを必ず提供してください（顧客名やその他の機密情報は記載しないでください）。
 
 Customer Support Operations（Zendesk US Government にアクセスできる人々）が完了に向けて協力します。
-{{% /alert %}}
 
+{{% /alert %}}
 
 #### Step 1: 顧客組織を見つける
 

@@ -41,7 +41,7 @@ lastmod: "2026-11-20T16:36:30+13:00"
 
 Owner／Maintainer が許可を提供したら、それが希望であれば元のリクエスターと作業を続行できます。
 
-## アカウントアクセスのリクエスト
+## アカウントアクセスのリクエスト {#account-access-requests}
 
 ユーザーがアカウントへのアクセスを失った場合、まず他のすべてのオプション（SSH リカバリーコード、パスワードリセットなど）を尽くす必要があります。
 
@@ -163,7 +163,7 @@ Support の介入が必要な場合:
 1. UI と admin アカウントを使用して Enterprise ユーザーのプライマリーメールアドレスを更新し、ユーザーのアカウントに Admin Note を追加します。
 1. 変更するユーザー数が手動修正には実用的でない量の場合は、[コンソールエスカレーションリクエスト](https://gitlab.com/gitlab-com/support/internal-requests/-/issues/new?description_template=GitLab.com%20Console%20Escalation) を作成し、[このスニペット](https://gitlab.com/gitlab-com/support/runbooks/-/commit/5870a924c936bf33f7f5a74e49d398b9b87de217) を使用するよう依頼することを検討します。
 
-### グループに所属しているかもしれない／していないかもしれない Enterprise ユーザーからのリクエスト
+### グループに所属しているかもしれない／していないかもしれない Enterprise ユーザーからのリクエスト {#request-from-an-enterprise-user-that-may-or-may-not-be-part-of-the-group}
 
 Enterprise ユーザーは、GitLab サブスクリプションを購入した組織によって管理されるユーザーアカウントを持っています。これは、サポートがトップレベルグループのオーナーの 1 人からの明示的な許可なしにアクションを取らないことを意味します。
 
@@ -214,7 +214,7 @@ Enterprise ユーザーは、GitLab サブスクリプションを購入した�
 1. オーナーの 1 人が承認した場合、該当する場合はセカンダリーと交換することで Enterprise ユーザーのプライマリーメールアドレスを更新します。
 1. ユーザーのアカウントに [Admin Note](/handbook/support/workflows/admin_note) を追加します。
 
-## アカウント所有権の変更
+## アカウント所有権の変更 {#account-ownership-changes}
 
 GitLab とビジネス関係を持つ会社から所有権の変更をリクエストできる条件は限定されています。詳細については [GitLab の Ownership Dispute Policy](https://support.gitlab.com/hc/en-us/articles/11626493890844-GitLab-com-Specific-Support-Policies#ownership-disputes) を参照してください。
 

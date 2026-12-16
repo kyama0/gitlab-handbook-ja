@@ -332,7 +332,7 @@ GitLab を初めて使用する方や「ステージ」という概念が初め�
 
 まず始めに、O'Reilly Learning Platform がチームに提供できるものの簡単なツアーとして、この[短い紹介動画](https://www.loom.com/share/fca91ca4e127494fb5f4130b85eaa9ea)をご覧ください。
 
-ログインがない場合やカスタマーサクセス組織外の場合は、Corporate Learning and Development チームに興味があることをお知らせください。また、jbaca@oreilly.com の Jason Baca に連絡することで、GitLab 価格でシングルライセンスを購入することもできます。
+ログインがない場合やカスタマーサクセス組織外の場合は、Corporate Learning and Development チームに興味があることをお知らせください。また、 jbaca@oreilly.com の Jason Baca に連絡することで、GitLab 価格でシングルライセンスを購入することもできます。
 
 ### O'Reilly Answer Slack ボット
 

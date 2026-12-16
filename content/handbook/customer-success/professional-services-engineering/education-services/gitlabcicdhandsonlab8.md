@@ -25,7 +25,7 @@ Docker は、開発者がコンテナアプリケーションをビルドする�
 
 1. 新しいファイルの本文に以下の内容を貼り付けます。
 
-    ```dockerfile
+    ```Dockerfile
     FROM golang:1.11-alpine as builder
     WORKDIR /usr/build
     ADD main.go .
