@@ -38,6 +38,52 @@ function check(en: string, ja: string, incoming: string[] = []) {
   return comparePages(a, b, source, target, incoming).join('\n');
 }
 
+test('use explicit autolink boundaries for punctuation in prose, including repeated destinations', () => {
+  const url = 'https://example.org/guide/?id=45#part';
+  const en = [
+    `[policy](${url}) (see ${url}).`,
+    `Available here: ${url}; or another option.`,
+    `(ii) as described at ${url};`,
+    `They said "read ${url}"`,
+  ].join('\n\n');
+  const ja = [
+    `[規約](${url})（<${url}>）。`,
+    `<${url}> または別の方法。`,
+    `（ii）<${url}> を参照。`,
+    `「<${url}> を参照」`,
+  ].join('\n\n');
+  assert.equal(check(en, ja), '');
+  assert.match(check(en, ja.replace(`（<${url}>）`, '')), /リンク/);
+  assert.match(check(en, ja + ` <${url}>`), /リンク/);
+  assert.match(check(en, ja.replace(`[規約](${url})`, '[規約](other.md)')), /リンク/);
+});
+
+test('a URL joined to "at" must be present and unchanged in the translation', () => {
+  const en = 'Policy as found athttps://example.org/policy/.';
+  assert.equal(check(en, '規約は <https://example.org/policy/> にあります。'), '');
+  assert.match(check(en, '規約は <https://example.org/policy-v2/> にあります。'), /リンク/);
+  assert.match(check(en, '規約があります。'), /リンク/);
+  assert.match(check('See otherhttps://example.org/policy/.', '<https://example.org/policy/>'), /リンク/);
+});
+
+test('preserve URL data and explicit destinations even if they end in punctuation', () => {
+  const url = 'https://example.org/path';
+  for (const en of [
+    `[link](${url};)`, `<${url};>`, `<a href="${url};">link</a>`,
+    `See ${url};`, `Visit ${url};v=2`, `(see ${url}%22).`,
+    `Read ${url}_(book).`, `[ref]\n\n[ref]: ${url};`,
+  ]) assert.match(check(en, `<${url}>`), /リンク/, en);
+  assert.match(check(`See (${url}).`, `参照 ${url} です。`), /リンク/);
+  assert.match(check(`See (${url}).`, `参照 <${url}/>`), /リンク/);
+  assert.match(check(`See (${url}?id=1#part).`, `<${url}?id=1#other>`), /リンク/);
+  assert.match(check(`See (${url}?id=1#part).`, `<${url}?id=2#part>`), /リンク/);
+});
+
+test('never use a code example as evidence for a new clickable URL', () => {
+  const code = '~~~\n(https://example.org/example).\n~~~';
+  assert.match(check(code + '\n\nText', code + '\n\n<https://example.org/example>'), /リンク/);
+});
+
 test('implicit IDs use Hugo numbering and preserve only resolvable targets', () => {
   const en = '[one](#roles) [two](#roles-1) [upstream typo](#missing)\n\n## Roles\n\n## Roles';
   const ja = '[前](#roles) [後](#roles-1) [原文の誤記](#missing)\n\n## 役割 {#roles}\n\n## 役割 {#roles-1}';

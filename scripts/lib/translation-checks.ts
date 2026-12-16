@@ -4,6 +4,7 @@ import { execFileSync } from 'node:child_process';
 import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
+import { isDeepStrictEqual } from 'node:util';
 import { parse } from 'yaml';
 
 export function splitPage(text: string, options: { upstream?: boolean } = {}) {
@@ -39,7 +40,7 @@ export function prepare(body: string) {
   return { md, shortcodes };
 }
 
-export function renderMarkdown(pages: string[]) {
+export function renderMarkdown(pages: string[], { linkify = true } = {}) {
   const dir = mkdtempSync(path.join(tmpdir(), 'handbook-check-'));
   try {
     mkdirSync(path.join(dir, 'layouts/_default'), { recursive: true });
@@ -48,7 +49,7 @@ export function renderMarkdown(pages: string[]) {
       disableKinds: ['taxonomy', 'term', 'rss', 'sitemap', 'home'],
       enableEmoji: true,
       markup: {
-        goldmark: { parser: { attribute: { block: true } }, renderer: { unsafe: true } },
+        goldmark: { extensions: { linkify }, parser: { attribute: { block: true } }, renderer: { unsafe: true } },
         highlight: { codeFences: false },
       },
     }));
@@ -88,6 +89,55 @@ export function inspectHTML(html: string) {
   return { structure, ids, headings, links: links.sort(), images: images.sort(), code };
 }
 
+function isDelimiter(before: string, end: string, after: string) {
+  if (end === ')') return before.lastIndexOf('(') > before.lastIndexOf(')');
+  if (end === '"') return (before.match(/"/g)?.length ?? 0) % 2 === 1;
+  if (end !== ';') return false;
+  // A separator before a conjunction, or the end of an enumerated clause.
+  return /^[ \t]+(?:or|and)\b/i.test(after) ||
+    (/^[ \t]*\([ivx]+\)\s/i.test(before) && /^[ \t]*(?:\r?\n|$)/.test(after));
+}
+
+// Goldmark can include punctuation in a bare URL. Retry with the exact
+// <URL> from the translation, never by stripping characters from an href.
+function sourceLinks(source: string, target: string, en: string[], ja: string[]) {
+  // A missing space after "at" can hide a dropped URL even with equal hrefs.
+  const joined = /(?:^|\s)athttps?:\/\//.test(source);
+  if (!joined && isDeepStrictEqual(en, ja)) return en;
+  const marked = new Set([...target.matchAll(/<(https?:\/\/[^\s<>]+)>/g)].map(m => m[1]));
+  if (!joined && !marked.size) return en;
+
+  const added: string[] = [];
+  const bare = /(^|[ \t]|(?<!\])\()(at)?(https?:\/\/[^\s<>();"]+)([);".])(?=[.,]?(?:\s|$))/gm;
+  const candidate = source.replace(bare,
+    (match, space: string, at: string | undefined, url: string, end: string, offset: number) => {
+      if (at) {
+        if (end !== '.' || space === '(' || target.includes('at' + url)) return match;
+      } else {
+        if (!marked.has(url)) return match;
+        const start = source.lastIndexOf('\n', offset) + 1;
+        const before = source.slice(start, offset) + space;
+        if (!isDelimiter(before, end, source.slice(offset + match.length))) return match;
+      }
+      added.push(url);
+      return space + (at || '') + '<' + url + '>' + end;
+    });
+  if (!added.length) return en;
+
+  // With bare-URL detection disabled the only difference must be the new
+  // autolinks. This excludes existing Markdown/HTML destinations and code.
+  const [original, revised, translated] = renderMarkdown([source, candidate, target], { linkify: false }).map(inspectHTML);
+  if (!isDeepStrictEqual([...original.links, ...added].sort(), revised.links)) return en;
+  const expected = inspectHTML(renderMarkdown([candidate])[0]).links;
+  if (!isDeepStrictEqual(expected, ja)) return expected;
+  for (const url of added) {
+    const i = translated.links.indexOf(url);
+    if (!marked.has(url) || i < 0) return en;
+    translated.links.splice(i, 1);
+  }
+  return expected;
+}
+
 export function comparePages(
   source: ReturnType<typeof prepare>, target: ReturnType<typeof prepare>,
   en: ReturnType<typeof inspectHTML>, ja: ReturnType<typeof inspectHTML>,
@@ -101,7 +151,7 @@ export function comparePages(
     errors.push(`${label} [${index + 1}] ${a[index]?.slice(0, 100) ?? "∅"} → ${b[index]?.slice(0, 100) ?? "∅"}`);
   }
   compare('構造', en.structure, ja.structure);
-  compare('リンク', en.links, ja.links);
+  compare('リンク', sourceLinks(source.md, target.md, en.links, ja.links), ja.links);
   compare('画像', en.images, ja.images);
   compare('コードブロック', en.code, ja.code);
   compare('ショートコード', source.shortcodes, target.shortcodes);
