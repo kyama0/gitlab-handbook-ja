@@ -160,7 +160,7 @@ Business Development Represenative (BDR) - アウトバウンドリードに焦�
 
 このチームは、GitLab.com および Self-Managed GitLab 顧客への技術サポートを提供します。プランティアに基づくサポートレベルの概要については、[Support ページ](https://about.gitlab.com/support/)をご覧ください。Support → Customer Success Manager (CSM) のエスカレーションプロセスは [こちら](/handbook/customer-experience/csm/escalations/)で確認できます。
 
-セールスサイクル中、セールスの範囲外の質問を持つ潜在的な顧客は、アカウントサイズに応じて異なる方法でクエリをエスカレートできます。
+商談中の見込み顧客から Sales の担当範囲を超える質問があった場合、問い合わせのエスカレーション方法はアカウントの規模によって異なります。
 
    1. Solutions Architect 専属の Strategic/Large アカウントの場合、リクエストをトリアージして開発できるよう [SA に関与](/handbook/solutions-architects/#when-and-how-to-engage-a-solutions-architect) してください。
    1. 技術スタッフが 10 分未満で答えられると思う質問については、#questions Slack チャンネルを使用してください。詳細については、Support ハンドブックの [内部サポート](/handbook/support/internal-support/#should-i-contact-gitlab-support) セクションをご覧ください。
