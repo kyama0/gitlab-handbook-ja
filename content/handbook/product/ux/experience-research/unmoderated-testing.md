@@ -19,7 +19,7 @@ GitLab では、[Solution Validation](/handbook/product/ux/experience-research/s
 
 参考までに、UserTesting.com で実施できる調査の本数は無制限ではないため、UserTesting.com で調査を開始する際はその点を考慮してください。
 
-### 長所と短所
+### 長所と短所 {#pros-and-cons}
 
 モデレーターなしテストの利用には長所と短所があることに留意し、モデレーターなしとモデレートありのどちらを選ぶか判断する前に、それらを検討することが重要です。具体的には次のとおりです。
 

@@ -11,7 +11,7 @@ stale: false
 
 {{% include "includes/product/product-handbook-links.md" %}}
 
-## プロダクトとしての GitLab
+## プロダクトとしての GitLab {#gitlab-the-product}
 
 ### シングルアプリケーション
 
@@ -76,7 +76,7 @@ API における破壊的変更の特別な定義については、以下を参�
 
 `Experiment` または `Beta` 機能については、[Experiment、Beta、Generally Available 機能のサポート](https://docs.gitlab.com/policy/development_stages_support/)を参照してください。
 
-#### 破壊的変更の例外
+#### 破壊的変更の例外 {#exceptions-for-breaking-changes}
 
 **マイナーリリースで破壊的変更を導入することはポリシーに反します**。顧客に支障をきたす可能性があるためです。ただし、いくつかのまれな例外があります。
 
@@ -110,11 +110,11 @@ GitLab 17.0 から、GitLab.com への破壊的変更がロールアウトされ
 
 {{% include "includes/product/syntax-deprection.md" %}}
 
-### 機能の命名
+### 機能の命名 {#naming-features}
 
 新しい機能の命名や[既存機能のリネーム](https://docs.gitlab.com/development/renaming_features/)は、悪名高いほど難しく、多くの意見に敏感です。
 
-#### 名前を選ぶ際の要素
+#### 名前を選ぶ際の要素 {#factors-in-picking-a-name}
 
 - [AWS の命名状況](https://expeditedsecurity.com/aws-in-plain-english/)を避けるため、機能が何であるかを明確に表現する必要があります。
 - 迷ったときは、[ユーザビリティのヒューリスティック](https://www.designprinciplesftw.com/collections/10-usability-heuristics-for-user-interface-design)に従うべきです。
@@ -145,7 +145,7 @@ GitLab 17.0 から、GitLab.com への破壊的変更がロールアウトされ
 
 機能をリネームする際は、ドキュメント、ブログ、ディレクションページ、競合情報の更新も検討する必要があります。
 
-### What's New を使用したユーザーへのアップデートの伝達
+### What's New を使用したユーザーへのアップデートの伝達 {#using-whats-new-to-communicate-updates-to-users}
 
 What's New は、GitLab.com とセルフマネージド GitLab の機能で、各リリースのハイライトを伝達するために使用されます。各メジャーリリース後、リリースから 3〜10 個のハイライトと、それらの使用を開始するための関連ドキュメントへのリンクを含む yaml ファイルが公開されます。
 
@@ -199,7 +199,7 @@ GitLab は常に英語をデフォルトとします。私たちは、ユーザ�
 ユーザーの好みをシステム設定から安全に推測することもできません。
 技術的なユーザーはこれに慣れており、通常はオフィスでの言語が違っても、英語でソフトウェアを書きます。
 
-### パフォーマンス
+### パフォーマンス {#performance}
 
 高速なアプリケーションは、より優れたアプリケーションです。コアなユーザー体験から、統合の構築や API の使用まで、すべてのクエリが高速で、すべてのページが高速にロードされれば、すべてが優れたものになります。新しい機能を構築する際、パフォーマンスは最優先事項であるべきです。
 
@@ -238,7 +238,7 @@ GitLab に新しい機能を追加する際、私たちは顧客のサイクル�
 
 新しいプロジェクトをセットアップし、あらゆる種類のソフトウェアを出荷するために必要なツールのパイプラインを構築する際のすべての摩擦は、GitLab を使うときに消えるはずです。
 
-### 他と上手く連携する
+### 他と上手く連携する {#plays-well-with-others}
 
 私たちは、誰もが常にすべてに GitLab を使うわけではないことを理解しています。特に最初に GitLab を採用するときはそうです。私たちはあなたが GitLab のその部分を愛しているから、GitLab の使用を増やしてほしいと考えています。GitLab は他と上手く連携するため、GitLab の 1 つの部分のみを使用していても、素晴らしい体験になるはずです。
 

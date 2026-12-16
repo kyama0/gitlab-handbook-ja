@@ -190,7 +190,7 @@ Figma のコラボレーションツールを活用して、チームからフ�
 
 成長と開発のリクエストでチームメンバーと作業する際は、[Growth and Development Benefit のガイドライン](/handbook/people-group/learning-and-development/growth-and-development/)を参照してください。
 
-## 人材評価
+## 人材評価 {#talent-assessment}
 
 プロダクトデザインとデザインシステムでは、マネージャーと直属の部下の間で人材評価と成長に関する会話を促進するために、[パフォーマンスファクターワークシート](https://drive.google.com/drive/folders/1KgmIt7Umm0XH2-74jMBpOl67Yko1t2uK)（**🔒 internal only**）を活用しています。これらのワークシートは Google Sheets 形式で利用可能で、年中間および年末レビュー用のタブと、年間を通じての成果、強み、機会をリストアップするタブを含んでいます。
 

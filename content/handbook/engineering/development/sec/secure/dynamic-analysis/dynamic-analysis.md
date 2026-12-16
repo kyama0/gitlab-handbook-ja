@@ -84,71 +84,71 @@ DAST チームは #s_application-security-testing と #sec-section も監視し�
 
 ```mermaid
 timeline
-  title 年次 Kanban セレモニー
-  section Q1 <br> OKR 策定同期
-    M1 <br> マイルストーン計画同期
-          : W1 <br> 週次チーム同期
-          : W2 <br> 週次チーム同期
-          : W3 <br> 週次チーム同期
-          : W4 <br> 週次チーム同期
-    M2 <br> マイルストーン計画同期
-          : W1 <br> 週次チーム同期
-          : W2 <br> 週次チーム同期
-          : W3 <br> 週次チーム同期
-          : W4 <br> 週次チーム同期
-    M3 <br> マイルストーン計画同期
-          : W1 <br> 週次チーム同期
-          : W2 <br> 週次チーム同期
-          : W3 <br> 週次チーム同期
-          : W4 <br> 週次チーム同期
-  section Q2 <br> OKR 策定同期
-    M4 <br> マイルストーン計画同期
-          : W1 <br> 週次チーム同期
-          : W2 <br> 週次チーム同期
-          : W3 <br> 週次チーム同期
-          : W4 <br> 週次チーム同期
-    M5 <br> マイルストーン計画同期
-          : W1 <br> 週次チーム同期
-          : W2 <br> 週次チーム同期
-          : W3 <br> 週次チーム同期
-          : W4 <br> 週次チーム同期
-    M6 <br> マイルストーン計画同期
-          : W1 <br> 週次チーム同期
-          : W2 <br> 週次チーム同期
-          : W3 <br> 週次チーム同期
-          : W4 <br> 週次チーム同期
-  section Q3 <br> OKR 策定同期
-    M7 <br> マイルストーン計画同期
-          : W1 <br> 週次チーム同期
-          : W2 <br> 週次チーム同期
-          : W3 <br> 週次チーム同期
-          : W4 <br> 週次チーム同期
-    M8 <br> マイルストーン計画同期
-          : W1 <br> 週次チーム同期
-          : W2 <br> 週次チーム同期
-          : W3 <br> 週次チーム同期
-          : W4 <br> 週次チーム同期
-    M9 <br> マイルストーン計画同期
-          : W1 <br> 週次チーム同期
-          : W2 <br> 週次チーム同期
-          : W3 <br> 週次チーム同期
-          : W4 <br> 週次チーム同期
-  section Q4 <br> OKR 策定同期
-    M10 <br> マイルストーン計画同期
-          : W1 <br> 週次チーム同期
-          : W2 <br> 週次チーム同期
-          : W3 <br> 週次チーム同期
-          : W4 <br> 週次チーム同期
-    M11 <br> マイルストーン計画同期
-          : W1 <br> 週次チーム同期
-          : W2 <br> 週次チーム同期
-          : W3 <br> 週次チーム同期
-          : W4 <br> 週次チーム同期
-    M12 <br> マイルストーン計画同期
-          : W1 <br> 週次チーム同期
-          : W2 <br> 週次チーム同期
-          : W3 <br> 週次チーム同期
-          : W4 <br> 週次チーム同期
+  title Annual Kanban Ceremonies
+  section Q1 <br> OKR Development Sync
+    M1 <br> Milestone Planning Sync
+          : W1 <br> Weekly Team Sync
+          : W2 <br> Weekly Team Sync
+          : W3 <br> Weekly Team Sync
+          : W4 <br> Weekly Team Sync
+    M2 <br> Milestone Planning Sync
+          : W1 <br> Weekly Team Sync
+          : W2 <br> Weekly Team Sync
+          : W3 <br> Weekly Team Sync
+          : W4 <br> Weekly Team Sync
+    M3 <br> Milestone Planning Sync
+          : W1 <br> Weekly Team Sync
+          : W2 <br> Weekly Team Sync
+          : W3 <br> Weekly Team Sync
+          : W4 <br> Weekly Team Sync
+  section Q2 <br> OKR Development Sync
+    M4 <br> Milestone Planning Sync
+          : W1 <br> Weekly Team Sync
+          : W2 <br> Weekly Team Sync
+          : W3 <br> Weekly Team Sync
+          : W4 <br> Weekly Team Sync
+    M5 <br> Milestone Planning Sync
+          : W1 <br> Weekly Team Sync
+          : W2 <br> Weekly Team Sync
+          : W3 <br> Weekly Team Sync
+          : W4 <br> Weekly Team Sync
+    M6 <br> Milestone Planning Sync
+          : W1 <br> Weekly Team Sync
+          : W2 <br> Weekly Team Sync
+          : W3 <br> Weekly Team Sync
+          : W4 <br> Weekly Team Sync
+  section Q3 <br> OKR Development Sync
+    M7 <br> Milestone Planning Sync
+          : W1 <br> Weekly Team Sync
+          : W2 <br> Weekly Team Sync
+          : W3 <br> Weekly Team Sync
+          : W4 <br> Weekly Team Sync
+    M8 <br> Milestone Planning Sync
+          : W1 <br> Weekly Team Sync
+          : W2 <br> Weekly Team Sync
+          : W3 <br> Weekly Team Sync
+          : W4 <br> Weekly Team Sync
+    M9 <br> Milestone Planning Sync
+          : W1 <br> Weekly Team Sync
+          : W2 <br> Weekly Team Sync
+          : W3 <br> Weekly Team Sync
+          : W4 <br> Weekly Team Sync
+  section Q4 <br> OKR Development Sync
+    M10 <br> Milestone Planning Sync
+          : W1 <br> Weekly Team Sync
+          : W2 <br> Weekly Team Sync
+          : W3 <br> Weekly Team Sync
+          : W4 <br> Weekly Team Sync
+    M11 <br> Milestone Planning Sync
+          : W1 <br> Weekly Team Sync
+          : W2 <br> Weekly Team Sync
+          : W3 <br> Weekly Team Sync
+          : W4 <br> Weekly Team Sync
+    M12 <br> Milestone Planning Sync
+          : W1 <br> Weekly Team Sync
+          : W2 <br> Weekly Team Sync
+          : W3 <br> Weekly Team Sync
+          : W4 <br> Weekly Team Sync
 ```
 
 Dynamic Analysis グループは Kanban 原則に従って作業しており、OKR 策定のための四半期、リリース計画のための月次、エピックと Issue の対応・トリアージ・リファインメント・障害解決のための週次のセレモニーが追加されています。チームがこれらのケイデンスでそれぞれ運営・思考することで、高レベルの階層的目標を効果的に設定し、プロダクトの優先事項が計画され、エピックと Issue の作業が停滞したり見落とされたりすることを防げます。
@@ -161,10 +161,10 @@ Dynamic Analysis グループは Kanban 原則に従って作業しており、O
 
 ```mermaid
 timeline
-  section Q1 <br> OKR 策定同期
-  section Q2 <br> OKR 策定同期
-  section Q3 <br> OKR 策定同期
-  section Q4 <br> OKR 策定同期
+  section Q1 <br> OKR Development Sync
+  section Q2 <br> OKR Development Sync
+  section Q3 <br> OKR Development Sync
+  section Q4 <br> OKR Development Sync
 ```
 
 会計四半期終了の 4 週間前に、ボットがグループの OKR 計画 Issue を自動的に作成してカレンダーイベントをスケジュールします。
@@ -182,24 +182,22 @@ timeline
 - DRI が割り当てられたグループの洗練された OKR
   - 関連するエピックや Issue へのリンク
 
-<span id="milestone-release-planning"></span>
-
-### マイルストーンリリース計画
+### マイルストーンリリース計画 {#milestone-release-planning}
 
 ```mermaid
 timeline
-  section M1 <br> マイルストーン計画同期
-  section M2 <br> マイルストーン計画同期
-  section M3 <br> マイルストーン計画同期
-  section M4 <br> マイルストーン計画同期
-  section M5 <br> マイルストーン計画同期
-  section M6 <br> マイルストーン計画同期
-  section M7 <br> マイルストーン計画同期
-  section M8 <br> マイルストーン計画同期
-  section M9 <br> マイルストーン計画同期
-  section M10 <br> マイルストーン計画同期
-  section M11 <br> マイルストーン計画同期
-  section M12 <br> マイルストーン計画同期
+  section M1 <br> Milestone Planning Sync
+  section M2 <br> Milestone Planning Sync
+  section M3 <br> Milestone Planning Sync
+  section M4 <br> Milestone Planning Sync
+  section M5 <br> Milestone Planning Sync
+  section M6 <br> Milestone Planning Sync
+  section M7 <br> Milestone Planning Sync
+  section M8 <br> Milestone Planning Sync
+  section M9 <br> Milestone Planning Sync
+  section M10 <br> Milestone Planning Sync
+  section M11 <br> Milestone Planning Sync
+  section M12 <br> Milestone Planning Sync
 ```
 
 リリースマイルストーンが開始される 2 週間前に、[Hallway Monitor Bot](#hallway-monitor-bot) がグループの月次リリース計画 Issue を自動的に作成してカレンダーイベントをスケジュールします。この Issue はマイルストーンの Kanban バックログとして機能し、PM の優先事項を EM およびすべての IC と調整します。Issue は 3 つのセクションに分かれています:
@@ -333,17 +331,13 @@ RFH Issue は以下の状況でクローズできます:
 1. スケジュールされたセキュリティ Issue をリファインします。
 1. 自動化やツールの作成または更新を検討します（セキュリティ、メンテナーシップ、サポートに関連するもの！）
 
-<span id="security-vulnerabilities-triaging-process"></span>
-
-### セキュリティ脆弱性トリアージプロセス
+### セキュリティ脆弱性トリアージプロセス {#security-vulnerabilities-triaging-process}
 
 私たちは 2 つのプロジェクトセットで報告された脆弱性のトリアージに責任を持ちます: GitLab が管理するプロジェクトと、依存する可能性があるアップストリームスキャナーソフトウェアです。ただし、状況に応じて異なるプロセスが適用されます。
 
 [Application Security Testing サブ部門の脆弱性管理プロセス](/handbook/engineering/development/sec/secure/#vulnerability-management-process)を参照してください。
 
-<span id="security-policy"></span>
-
-#### セキュリティポリシー
+#### セキュリティポリシー {#security-policy}
 
 CVSS の深刻度と [SLA](/handbook/security/product-security/vulnerability-management/sla/) によって検出結果に優先順位を付けます。`Critical` と `High` から始めますが、[脆弱性](https://gitlab.com/gitlab-org/gitlab/-/issues/?sort=created_date&state=opened&label_name%5B%5D=type%3A%3Abug&label_name%5B%5D=bug%3A%3Avulnerability&label_name%5B%5D=group%3A%3Adynamic%20analysis&label_name%5B%5D=SLA%3A%3ANear%20Breach&first_page_size=100)に接続されていて `SLA::Near Breach` ラベルが付いている Issue も探してください。これらの脆弱性は CVSS スコアが低い場合がありますが、SLA 違反に達すると「期限超過」のセキュリティ Issue としてカウントされ、FedRAMP コンプライアンスに影響します。
 
@@ -379,17 +373,13 @@ Issue トラッカーで以下のラベルフィルターを使用して `SLA::B
 
 [私たちのポリシー](#security-policy)に一致し、関連プロジェクトで報告された項目に集中するためにフィルターを使用した脆弱性レポートを使用します。
 
-<span id="dismissing-a-vulnerability"></span>
-
-#### 脆弱性の却下
+#### 脆弱性の却下 {#dismissing-a-vulnerability}
 
 脆弱性が誤検知であることに疑いがない場合、FedRAMP イメージ（fips）に関連していない限り、「却下」できます。
 脆弱性ステータスオプションから「却下」を選択します。
 最後に、脆弱性ステータス変更通知にコメントして理由を説明してください。
 
-<span id="confirming-a-vulnerability"></span>
-
-#### 脆弱性の確認
+#### 脆弱性の確認 {#confirming-a-vulnerability}
 
 脆弱性が依存関係に影響する場合:
 
@@ -398,9 +388,7 @@ Issue トラッカーで以下のラベルフィルターを使用して `SLA::B
 1. 依存関係のアップグレード/削除を含む新しいバージョンのアナライザーをリリースし、[脆弱性の解決](#resolving-a-vulnerability)プロセスに従います。
 1. 依存関係を更新または削除できない場合は、[状況](/handbook/security/product-security/vulnerability-management/sla-exceptions/#when-is-an-sla-exception-request-appropriate)に基づいて [SLA 例外](/handbook/security/product-security/vulnerability-management/sla-exceptions/#non-fedramp-risk-acceptance--sla-exception-procedure)を要求して SLA を延長することができます。
 
-<span id="resolving-a-vulnerability"></span>
-
-#### 脆弱性の解決
+#### 脆弱性の解決 {#resolving-a-vulnerability}
 
 脆弱性を修正すると、次のスキャンで自動的に「解決済み」ステータスに[移行されます](https://gitlab.com/gitlab-org/security-products/analyzers/analyzers-security-policy-project/-/merge_requests/8)。
 
@@ -425,7 +413,7 @@ Issue トラッカーで以下のラベルフィルターを使用して `SLA::B
 `workflow::refinement` または `workflow::ready for development` カラムに作業項目がほとんどないか全くない場合は、現在の[マイルストーンリリース計画](#milestone-release-planning) Issue の「ブループリントを作成する作業」を確認します。DRI として自分自身を割り当て、この作業を次のマイルストーンのためにブループリントする必要なミーティングをチームとスケジュールします。将来の計画、分解、リファインメントのためのプレースホルダーとして、できるだけ多くの子エピックと Issue を作成することを試みます。これはチームが次の月のこれらの優先事項を達成するための高レベルのアーキテクチャ方向性、実装計画、ニーズについて議論する絶好の機会です。作成されたすべてのブループリント Issue は以下のマイルストーンとラベルを受け取るべきです:
 
 ```text
-/milestone {マッピングから}
+/milestone {from mapping}
 /label ~"section::sec"
 /label ~"devops::application security testing"
 /label ~"group::dynamic analysis"

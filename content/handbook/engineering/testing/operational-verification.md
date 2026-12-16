@@ -18,41 +18,41 @@ lastmod: "2025-10-14T17:59:32+00:00"
 
 ```mermaid
 flowchart TB
-    subgraph Goal["パフォーマンステスト有効化"]
-        Portal["開発者ポータル（セルフサービス）"]
+    subgraph Goal["Performance Testing Enablement"]
+        Portal["Developer Portal (Self-Service)"]
     end
 
-    subgraph P1["柱 1: デプロイ検証"]
-        DV1["インスタンス安定性"]
-        DV2["信頼性チェック"]
+    subgraph P1["Pillar 1: Deployment Verification"]
+        DV1["Instance Stability"]
+        DV2["Reliability Checks"]
     end
 
-    subgraph P2["柱 2: フィーチャーパフォーマンス"]
-        subgraph Load["負荷テスト"]
-            L1["GPT テスト"]
-            L2["リファレンスアーキテクチャ"]
+    subgraph P2["Pillar 2: Feature Performance"]
+        subgraph Load["Load Testing"]
+            L1["GPT Tests"]
+            L2["Reference Architecture"]
         end
-        subgraph Dev["開発者フォーカス"]
-            D1["インストルメントテスト"]
-            D2["コントラクトテスト"]
-            D3["プロファイリング"]
+        subgraph Dev["Developer Focus"]
+            D1["Instrumented Testing"]
+            D2["Contract Testing"]
+            D3["Profiling"]
         end
-        subgraph Exp["探索的"]
-            E1["カオステスト"]
-            E2["What-if シナリオ"]
+        subgraph Exp["Exploratory"]
+            E1["Chaos Testing"]
+            E2["What-if Scenarios"]
         end
     end
 
-    subgraph P3["柱 3: オブザーバビリティ"]
-        O1["テスト環境監視"]
-        O2["本番監視"]
-        O3["パフォーマンス予測"]
+    subgraph P3["Pillar 3: Observability"]
+        O1["Test Environment Monitoring"]
+        O2["Production Monitoring"]
+        O3["Performance Prediction"]
     end
 
-    subgraph P4["柱 4: データストア"]
-        DS1["現実的な顧客モデル"]
-        DS2["データ生成ツール"]
-        DS3["パフォーマンスベースライン"]
+    subgraph P4["Pillar 4: Data Store"]
+        DS1["Realistic Customer Model"]
+        DS2["Data Generation Tools"]
+        DS3["Performance Baselines"]
     end
 
     Portal --> P1

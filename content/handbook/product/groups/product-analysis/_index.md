@@ -13,7 +13,7 @@ lastmod: "2026-05-01T09:23:47-07:00"
 
 Product Data Insights グループは、プロダクトアナリストのチームで構成されています。このグループは Enterprise Data & Insights 組織にレポートし、GitLab プロダクト組織のサポートおよび GitLab 全体のプロダクトデータ関連分析のアナリティクスチームとして機能します。
 
-### チームメンバー
+### チームメンバー {#team-members}
 
 Product Data Insights は小さい（しかし強力な）チームです。プロダクト部門をサポートするため、各アナリストは1つ以上のセクションまたはチームを担当するようアサインされています。
 
@@ -35,7 +35,7 @@ Product Data Insights は小さい（しかし強力な）チームです。プ�
 - [Experimentation Design & Analysis](/handbook/product/groups/product-analysis/experimentation/)
 - [dbt Cheat Sheet for Functional Analysts](/handbook/product/groups/product-analysis/dbt-cheat-sheet/)
 
-## 私たちと一緒に働く
+## 私たちと一緒に働く {#working-with-us}
 
 Product Data Insights グループは2週間のイテレーションで作業します。これによって作業の計画と優先順位付けの方法とタイミングが決まります。イテレーションは木曜日に始まり、水曜日に終わります。
 
@@ -128,7 +128,7 @@ PDI 優先順位ラベルは、トリアージと計画の一環として Produc
 | 21 | 2週間以上 |
 | 34 | 1か月以上 |
 
-#### ベロシティ
+#### ベロシティ {#velocity}
 
 Product Data Insights は、ベロシティを、特定のイテレーション内でチームによって完了した作業量（Issue の重みで計測）と定義しています。これが不完全な測定であることは認識していますが（部分的に完了した Issue や [文書化されていない作業](/handbook/product/groups/product-analysis/#undocumented-requests) は考慮されていません）、チームの出力の大まかな目安です。
 
@@ -161,7 +161,7 @@ Product Data Insights は、作業を2つの異なるバケットにグループ
 
 Product Data Insights チームと一緒に働く際は、次のことに留意してください。
 
-#### スコープクリープ
+#### スコープクリープ {#scope-creep}
 
 [スコープクリープ](https://en.wikipedia.org/wiki/Scope_creep) は誰もが直面する問題です。[チームキャパシティ](/handbook/product/groups/product-analysis/#capacity) はゼロサムゲームであり、1つの Issue でのスコープクリープは、そのイテレーションのために計画された他の作業を完了できなくなることを意味する可能性があることに留意してください。
 
@@ -199,7 +199,7 @@ Product Data Insights チームは、GitLab を横断するその他のプロダ
 
 Issue をオープンすることに加えて、同期と非同期の両方でチームと関わるいくつかの他の方法があります。
 
-### オフィスアワー
+### オフィスアワー {#office-hours}
 
 GitLab を横断するより多くの PM をサポートするため、Product Data Insights チームはオフィスアワーを提供しています。オフィスアワーは隔週水曜日に開催され、<time datetime="16:00">4 pm UTC (11 am ET / 8 am PT)</time> と <time datetime="21:00">9 pm UTC (4 pm ET / 1 pm PT)</time> を交互に行います。私たちの主要ステークホルダーは組織を横断する PM ですが、すべての GitLab チームメンバーが参加することを歓迎します。
 
@@ -297,7 +297,7 @@ SSO を有効にしたユーザーと招待受諾率の関係について分析�
 
 ### Slack
 
-#### チャンネル
+#### チャンネル {#channels}
 
 1. [#data](https://gitlab.enterprise.slack.com/archives/C8D1LGC23) - プロダクトおよび/または Product Data Insights チームに関連するものを含む、あらゆるタイプのデータ質問用
 1. [#data-tableau](https://gitlab.enterprise.slack.com/archives/C03RMCEHVCP) - Tableau に関連するあらゆる質問用

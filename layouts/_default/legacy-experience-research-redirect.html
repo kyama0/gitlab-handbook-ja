@@ -3,9 +3,11 @@
 <html lang="ja">
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="refresh" content="0; url={{ $target }}">
     <link rel="canonical" href="{{ $target }}">
-    <script>window.location.replace({{ $target | jsonify | safeJS }});</script>
+    <script>
+      window.location.replace({{ $target | jsonify | safeJS }} + window.location.hash);
+    </script>
+    <noscript><meta http-equiv="refresh" content="0; url={{ $target }}"></noscript>
     <title>{{ .Title }} は移動しました</title>
   </head>
   <body>

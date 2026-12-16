@@ -11,7 +11,7 @@ lastmod: "2026-07-13T19:21:22+01:00"
 
 GitLab では、UX Research Operations Coordinator が調査をリクエストする人々と密接に協力し、フィードバックを集める対象者が適切であることを確認します。UX Research Operations Coordinator の代理を務める場合は、[Research Operations Coordinator の代理を務める方法](/handbook/upstream-studios/research-operations/research-specialist-fill-in/)のページを参考にしてください。
 
-#### 参加者をどこで見つければよいか分からない場合に参加者を募集する方法
+#### 参加者をどこで見つければよいか分からない場合に参加者を募集する方法 {#how-to-recruit-participants-when-you-arent-sure-where-to-find-them}
 
 1. [ターゲットオーディエンスを特定する](/handbook/product/ux/experience-research/recruiting-participants/#identify-your-target-audience)（つまり、どのような特性を持つべきか？）
 1. [スクリーナーを作成する](/handbook/product/ux/experience-research/recruiting-participants/#craft-your-screener)
@@ -37,7 +37,7 @@ GitLab では、UX Research Operations Coordinator が調査をリクエスト�
 
 *UX Researcher または UX Research Operations Coordinator がプロセス全体を通じてあなたとコラボレーションする場合があり、私たちは常に質問に答える用意があります。*
 
-### ターゲットオーディエンスを特定する
+### ターゲットオーディエンスを特定する {#identify-your-target-audience}
 
 あなたの質問に答えるのに役立つデータを集めることが不可欠です。それを行う唯一の方法は、適切な人々と話すことを確保することです。ターゲットオーディエンスを定義するのに役立つように、以下の質問を自分自身に問いかけてください:
 
@@ -52,7 +52,7 @@ GitLab では、UX Research Operations Coordinator が調査をリクエスト�
 
 職種ではなく、タスクと責任の観点から考えるのが最善です。なぜなら、しばしば人の職種はその人が行うタスクと完全に一致しないからです。
 
-### スクリーナーを作成する
+### スクリーナーを作成する {#craft-your-screener}
 
 スクリーナーには特定の機能があります - それは、あなたのターゲット層である人々を特定することを意図しており、調査で本当に知りたいことを彼らに尋ねることができるようにします。ベストプラクティスは、Google Docs の[Screener Template](https://docs.google.com/document/d/1hMchH7C7Af2jCLeV9SK89F0ajT3m-hojJ0MmZnV5wmE/edit)（内部リンクのみ）をコピーし、すべての質問が最終決定されるまでステークホルダーとコラボレーションすることです。効果的なスクリーナーを書く方法のヒントについては、[このページ](/handbook/product/ux/experience-research/write-effective-screener/)をご覧ください。次に、質問を含む Qualtrics でスクリーナーを作成します。Qualtrics へのアクセス権がない場合は、[リクエストしてください](/handbook/security/corporate/end-user-services/access-requests/access-requests/)。Qualtrics で最終的なスクリーナーが作成され、UX Research Operations Coordinator と共有されるまで、リクルートメントは開始されません。
 
@@ -91,7 +91,7 @@ IP Assignment や GitLab の Individual Contributor License Agreement が必要�
 
 *スクリーナーはアンケートと同じではないことを覚えておくことが重要です。* 答えを知りたいが、その参加者が中に入るかどうかを判断するために厳密に必要ではない余分な質問を積み重ねたい誘惑があるかもしれません。代わりに、これらの質問をディスカッションガイドやスクリプトに含めることから利益を得るでしょう。
 
-### Calendly イベントを作成する
+### Calendly イベントを作成する {#create-a-calendly-event}
 
 参加者をスケジュールするには、Calendly イベントを作成する必要があります。UX Research Operations Coordinator は資格のある参加者に個別のメールを送信し、あなたとの時間を予約するよう依頼します。Calendly を[ここ](/handbook/tools-and-tips/other-apps/#calendly)で設定します。
 
@@ -106,7 +106,7 @@ IP Assignment や GitLab の Individual Contributor License Agreement が必要�
 1. Date Range には、「Edit」をクリックし、ドロップダウンメニューから「Over a Date Range」を選択します。次に、セッションを開催したい日を選択します。ベストプラクティスは、調査セッションを実施するために自分自身に 5〜7 営業日を与えることです。
 1. カレンダーで各日をクリックして、セッションに利用可能な時間を示すことができます。
 
-### リクルートメントリクエスト Issue を開く
+### リクルートメントリクエスト Issue を開く {#open-a-recruitment-request-issue}
 
 リクルートメント Issue を開く前に、すべての資料を準備してください:
 
@@ -151,17 +151,17 @@ UX Research Operations Coordinator は、リクルートメントキャンペー
 
 これらの[リクルートメント方法](/handbook/upstream-studios/research-operations/recruitment-methods/)について詳しく学びます。
 
-#### 参加者のスケジューリング
+#### 参加者のスケジューリング {#scheduling-participants}
 
 スクリーナーが潜在的な参加者に送信されると、UX Research Operations Coordinator は結果を監視し、リクルートメントをリクエストした人と共有します。これは Google スプレッドシートを介して行われます。彼らは、あなたのリクルートメント基準に最も合う潜在的な参加者を提案します。調査の DRI は、招待したい応答から UX Research Operations Coordinator に名前のリストを提供することもできます。
 
 潜在的な参加者が合意されると、UX Research Operations Coordinator は資格のある参加者に Gmail を介してスケジュールメールを送信します。UX Research Operations Coordinator は、予約が行われたかどうかについてタイムリーに更新するのをあなたに頼っています。予約があなたのカレンダーに行われていない場合は、数営業日以内に彼らに知らせる計画を立てる必要があります。そうすれば、リマインダーまたは新しい招待を送れます。彼らはリクエストが満たされるまでこのサイクルを繰り返します。
 
-#### 時間に対して参加者に払い戻しをする
+#### 時間に対して参加者に払い戻しをする {#reimbursing-participants-for-their-time}
 
 リクエストに割り当てられた UX Research Operations Coordinator が参加者への支払いを処理します。ただし、参加者のインセンティブをタイムリーに処理することで参加者にポジティブな体験を提供することを確実にするために、セッション完了から 48 時間以内にコーディネーターに知らせるのはプロジェクトの DRI の責任です。すべての参加者に支払いが行われ、残りのセッションがなくなったら、UX Research Operations Coordinator が Issue を閉じます。
 
-#### UX Research Operations にインセンティブリクエストを提出するタイミングは？
+#### UX Research Operations にインセンティブリクエストを提出するタイミングは？ {#when-do-i-submit-an-incentives-request-with-ux-research-operations}
 
 プロセスを開始するためにリクルートメント Issue を作成したので、これは自動的に行われます; このステップはプロセスの一部としてすでに組み込まれています。つまり、何もする必要がなく、インセンティブは割り当てられた UX Research Operations Coordinator によって自動的に処理されます。
 
@@ -269,7 +269,7 @@ Frontend エンジニアが提出されましたが、それはあまりにも�
 
 **完成したスクリーナーを** [ご覧ください](https://gitlab.eu.qualtrics.com/jfe/preview/SV_cT80heuzGIlAdZH?Q_SurveyVersionID=current&Q_CHL=preview)
 
-### リクルートメントリクエストを開く
+### リクルートメントリクエストを開く {#opening-a-recruitment-request}
 
 上記の会話の多くはリクルートメントリクエストで発生しました。
 

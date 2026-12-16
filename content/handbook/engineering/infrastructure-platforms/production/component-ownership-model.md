@@ -92,7 +92,7 @@ Runway を選択することがこのプロセスより望ましく、可能な�
 
 - **CVSS（共通脆弱性評価システム）**: セキュリティ脆弱性の深刻度を評価するために使用される業界標準のスコアリングシステム（0〜10）。詳細については [FIRST CVSS 仕様](https://www.first.org/cvss/)を参照してください。
 
-## ロール
+## ロール {#roles}
 
 3 つの明確なロールがコンポーネント追加プロセスを推進します。
 それぞれが特定の専門知識をもたらします。
@@ -423,10 +423,10 @@ _注: このセクションは、より広い本番環境レディネスチェ�
 
 **ステージ 2: 開発ステージ**
 
-1. https://gitlab.com/gitlab-com/gl-infra/infra-mgmt でプロジェクトを宣言して、https://gitlab.com/gitlab-com/gl-infra/components に作成します。
+1. https://gitlab.com/gitlab-com/gl-infra/infra-mgmt でプロジェクトを宣言して、 https://gitlab.com/gitlab-com/gl-infra/components に作成します。
    1. Infra-Mgmt は現在セルフサービスの更新に最適化されていませんが、会社内の任意のエンジニアがシステムを通じてプロジェクトを管理できます。
    1. Infra-Mgmt の UX を改善してセルフサービスをより良くする作業は <https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1632> でトラッキングされています。
-1. 新しい空のプロジェクトをクローンし、https://gitlab.com/gitlab-com/gl-infra/common-template-copier の指示に従ってプロジェクトのベーステンプレートを適用します。初期コミットを GitLab にプッシュします。
+1. 新しい空のプロジェクトをクローンし、 https://gitlab.com/gitlab-com/gl-infra/common-template-copier の指示に従ってプロジェクトのベーステンプレートを適用します。初期コミットを GitLab にプッシュします。
 1. モジュールの開発をイテレーション的に進めます。MR レビューはチーム内で実施できます。
 1. Copier テンプレートによって提供されたスキャフォールディングを使用して、インフラのユニットテストを構築します。
 1. Sandbox アカウント、KinD などの開発ツールを使用して変更を統合テストします。

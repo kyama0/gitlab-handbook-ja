@@ -36,7 +36,7 @@ lastmod: "2026-12-04T11:39:43Z"
 
 - GitLab の会計年度は 2 月 1 日から 1 月 31 日まで実行されます。GitLab の会計四半期から月へのマップは [こちら](/handbook/finance/#fiscal-year) のリンクです。
 
-## セクション別にグループ化された分析関連のプロダクトステージトピックについて学ぶ
+## セクション別にグループ化された分析関連のプロダクトステージトピックについて学ぶ {#learn-about-analytics-relevant-product-stage-topics-grouped-by-section}
 
 なぜこれらのグループ化は「Stage」と呼ばれるのか? GitLab では、DevOps ライフサイクルのすべての **ステージ** をサポートする製品を構築しています。
 

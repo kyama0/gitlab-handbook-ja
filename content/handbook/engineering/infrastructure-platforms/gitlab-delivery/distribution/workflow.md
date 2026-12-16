@@ -47,7 +47,7 @@ Distribution チームは Distribution:Build と Distribution:Deploy の 2 つ�
 * セキュアな設定とコミュニケーション
 * 既存ツールへの統合のためのクラウドとプラットフォームのリサーチ
 
-## 作業の優先順位
+## 作業の優先順位 {#work-prioritization}
 
 現在 [Distribution DRI](#distribution-dri) として活動していない Distribution チームメンバーが完了すべき作業の優先順位は以下のとおりです:
 

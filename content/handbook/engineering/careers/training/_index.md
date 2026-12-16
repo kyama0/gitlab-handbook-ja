@@ -37,7 +37,7 @@ GitLab における PostgreSQL クエリ最適化ボット（Joe）の情報: [B
 
 [Frontend Masters](https://frontendmasters.com) では、最新のフロントエンドエンジニアリングコースを通じてスキルを向上させることができます。
 
-チームメンバーは、https://about.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/growth-and-development/ に記載のプロセスに従い、Growth and Development Fund を使用してサブスクリプションを申請できます。
+チームメンバーは、 https://about.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/growth-and-development/ に記載のプロセスに従い、Growth and Development Fund を使用してサブスクリプションを申請できます。
 
 ### GraphQL
 

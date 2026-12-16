@@ -42,11 +42,9 @@ GitLab 自体だけでなく、アプリケーションに対するインサイ�
 
  [Anti-abuse グループ](https://gitlab.com/groups/gitlab-org/software-supply-chain-security/authorization/) は、GitLab で `@gitlab-org/modelops/anti-abuse` とメンションできます。
 
-以下の方々がグループの永続的なメンバーです:
+このグループの常任メンバーは以下のとおりです。
 
-
-<p class="my-3 text-sm text-gray-600 italic">チームメンバー情報は <a href="https://handbook.gitlab.com/handbook/engineering/development/sec/software-supply-chain-security/anti-abuse/#group-members" rel="external noopener">原文 (英語)</a> を参照してください。</p>
-
+{{< team-by-manager-slug manager="jayswain" team="(?i)Engineer(.*)Govern:Anti-abuse" >}}
 
 ## チームミーティング
 

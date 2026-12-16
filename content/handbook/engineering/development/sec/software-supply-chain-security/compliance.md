@@ -70,7 +70,7 @@ Compliance グループのミッションは、GitLab 内で組織のコンプ�
 
 調査が完了したら、私たちは元の媒体でフォローアップします。また、調査が完了したことを示すために、元の Slack メッセージ/Issue コメントに :white_check_mark: リアクションを追加します。
 
-### スパイク
+### スパイク {#spikes}
 
 私たちは[スパイク](/handbook/product/product-processes/#spikes)を使って、調査、プロトタイピング、知識を得るための調査を行い、技術的アプローチのリスクを減らし、要件をより良く理解します。
 
@@ -122,7 +122,7 @@ GitLab の誰もが、[私たちは活動ではなくインパクトを測定す
 - [E2E テストによって提供されるシフトレフトカバレッジ](https://gitlab.com/groups/gitlab-org/-/epics/11644)
 - [E2E テストカバレッジの増加](https://gitlab.com/groups/gitlab-org/quality/quality-engineering/-/epics/9)
 
-## マイルストーン計画
+## マイルストーン計画 {#milestone-planning}
 
 私たちは [Product Development Timeline](/handbook/engineering/workflow/#product-development-timeline)に従って月次サイクルで計画します。私たちの典型的な計画サイクルは以下のようになることが提案されています:
 

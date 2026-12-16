@@ -185,15 +185,15 @@ Git プロジェクトは、おおよそ 3 ヶ月ごとに新しいリリース�
 スクリプトで実装できます:
 
 ```shell
-## origin を更新し、origin/master の新しい変更を取得する
+## Update origin, pulling in new changes for origin/master
 $ git fetch origin
-## トピックブランチに切り替える
+## Switch to the topic branch
 $ git switch topic
-## トピックブランチの現在のルートを見つける。これはフェイクマージの最後の場合があります
+## Find the current root of the topic branch. This could either be the last fake-merge
 $ base=$(git rev-parse ':/Start the merging-rebase')
-## またはトピックブランチと origin/master のマージベースの場合もあります
+## Or it could be the merge-base of origin/master and your topic branch
 $ base=$(git merge-base origin/master topic)
-## トピックブランチを origin/master にリベースする
+## Rebase the topic branch onto origin/master
 $ ./shears.sh --merging --onto origin/master $base
 ```
 
@@ -209,7 +209,7 @@ Git メーリングリストは、パッチシリーズへの返答としてし�
 - フィードバックを受けてから最長でも数日後に新しいバージョンのパッチシリーズを送ってください。これにより、以前のバージョンでのディスカッションがまだ記憶に新しいことが確保されます。さらに、多くのアクティビティを示すパッチシリーズは、他の貢献者からより多くの注目を引く可能性があります。
 - 受け取ったフィードバックにはすぐに、理想的には 2〜3 営業日以内に返答してください。迅速なやり取りは実りある議論に役立ち、勢いを維持することを確保します。
 - 一方、次のバージョンをすぐに送る場合には、すべての小さな誤字の訂正に返答する必要はありません。ただし、次のバージョンを送るまでに時間がかかる場合は、些細な修正を認めつつも、さらにフィードバックを得るまで新しいバージョンの送付を保留することを伝えることが良いでしょう。
-- 他の人の視点を考慮し、[同意の上でコミット](/handbook/values/#disagree-and-commit)する準備をしてください。受けたフィードバックを無視しないでください。そうすることで、その人があなたの将来のパッチシリーズをレビューする可能性が低くなり、フラストレーションにつながります。
+- 相手の立場も考慮し、意見が違っても決定には協力する姿勢を持ちましょう。受け取ったフィードバックを無視すると、相手が不満を感じ、今後あなたのパッチシリーズをレビューしてくれなくなるかもしれません。
 
 ### 良き市民として信頼を築く
 

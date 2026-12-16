@@ -39,7 +39,7 @@ lastmod: "2026-07-20T13:03:25-03:00"
 
 ### GitLab のダークモード設定
 
-認証後、https://gitlab.com/-/profile/preferences にアクセスしてダークモード体験をオンにします。**Appearance** 見出しの下で、**Dark (Experiment)** または（システム設定としてダークモードを使用している場合は）**Auto (Experiment)** を選択してください。
+認証後、 https://gitlab.com/-/profile/preferences にアクセスしてダークモード体験をオンにします。**Appearance** 見出しの下で、**Dark (Experiment)** または（システム設定としてダークモードを使用している場合は）**Auto (Experiment)** を選択してください。
 
 ## ヘルプを得る
 

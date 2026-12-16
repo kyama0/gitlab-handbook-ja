@@ -17,7 +17,7 @@ UX リサーチチームは、消化しやすくアクセスしやすいリサ�
 
 Dovetail の目標は、リサーチの発見を検索可能で、簡潔で、参照しやすくすることです。
 
-### Dovetail を使い始める
+### Dovetail を使い始める {#getting-started-with-dovetail}
 
 1. この [ビデオ](https://dovetailapp.com/help/videos/getting-started-with-dovetail/) を視聴して、10 分以内で Dovetail の基本を学んでください。GitLab が Dovetail プラットフォームをどのように使用し、ナビゲートするかについてのより詳細な概要については、この [プライベート GitLab Unfiltered ビデオ](https://www.youtube.com/watch?v=SnyJDR5yjYU) を視聴してください。
 1. Dovetail の [ビデオハイライトとトランスクリプション機能](https://dovetailapp.com/features/video-audio-transcription-for-research/) について読んでください。
@@ -25,7 +25,7 @@ Dovetail の目標は、リサーチの発見を検索可能で、簡潔で、�
 1. よくある質問については、[Dovetail の Help Center](https://dovetailapp.com/help/) をチェックしてください。
 1. データの整理、タグの使用、ハイライトをインサイトに変える方法の優れた例については、この [プロジェクト](https://dovetailapp.com/projects/7fa7fb97-1c9e-41ab-ad3a-55a32987b048/readme)（社内アクセスのみ）をチェックしてください。
 
-### UX リサーチチームの Dovetail でのインサイト文書化ガイド
+### UX リサーチチームの Dovetail でのインサイト文書化ガイド {#the-ux-research-teams-guide-to-documenting-insights-in-dovetail}
 
 #### プロジェクトの作成
 
@@ -51,7 +51,7 @@ ReadMe ファイルで、プロジェクト名を `Problem or Solution Validatio
 
 {{< youtube "dod5EUYYgDk" >}}
 
-### Dovetail でデータをタグ付けする
+### Dovetail でデータをタグ付けする {#tagging-data-in-dovetail}
 
 Dovetail は、リサーチデータ全体に現れるパターンとテーマを特定し、それをインサイトステートメントに変えるのに役立ちます。すべての生データをインポートしたら、コンテンツをハイライトしてタグ付けする準備が整いました。ハイライトとは、リサーチセッション中に聞いたり観察したりした興味深いもの（例えば、ユーザーのペインポイントやモチベーション）と考えてください。ハイライトには、可能であれば、ハイライトが関連する GitLab の機能/エリア（例: 'Merge Requests'）と、コメントしたペルソナ（例: 'Sasha: Software Developer'）でタグを付けます。
 

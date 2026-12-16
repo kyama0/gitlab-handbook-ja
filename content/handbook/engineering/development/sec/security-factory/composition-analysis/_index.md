@@ -230,7 +230,7 @@ Issue トラッカーで以下のラベルフィルターを使用して `SLA::B
 新しい Dependency Scanner アナライザーは FedRAMP をサポートしているため、Gemnasium は FedRAMP をサポートしなくなりました。したがって、SLA 例外プロセスに従う場合、すべての Gemnasium の脆弱性を `non-FedRAMP findings` として扱ってください。
 プロセスの詳細については [SLA 例外ハンドブックページ](/handbook/security/product-security/vulnerability-management/sla-exceptions.md)を参照してください。
 
-#### 脆弱性のトリアージ
+#### 脆弱性のトリアージ {#triaging-vulnerabilities}
 
 [私たちのポリシー](#security-policy)に一致し、関連プロジェクトで報告された項目に集中するためにフィルターを使用した脆弱性レポートを使用します。
 
@@ -251,7 +251,7 @@ Issue トラッカーで以下のラベルフィルターを使用して `SLA::B
 
 私たちはアップストリームスキャナーで報告された脆弱性をトリアージする容量が限られています。これらのプロジェクトで報告された脆弱性の継続的なトリアージはベストエフォートで行われます。
 
-##### 脆弱性のトリアージ {#triaging-vulnerabilities}
+##### 脆弱性のトリアージ {#triaging-vulnerabilities-1}
 
 [私たちのポリシー](#security-policy)に一致し、関連プロジェクトで報告された項目に集中するためにフィルターを使用した脆弱性レポートを使用します。
 

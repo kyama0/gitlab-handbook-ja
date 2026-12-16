@@ -123,9 +123,12 @@ flowchart TD
 サンプリングされた結果が返ることがあります。
 このダッシュボードを使用して、パス、IP、ソースユーザーエージェント、データセンターなどを検索してください。
 
-{{% details summary="Cloudflare HTTP トラフィック分析を表示するにはクリック" %}}
+<details>
+<summary>Cloudflare HTTP トラフィック分析を表示するにはクリック</summary>
+
 ![Cloudflare HTTP Traffic Analytics](/images/handbook/engineering/infrastructure/rate-limiting/troubleshooting/cloudflare-http-traffic-analytics.jpeg)
-{{% /details %}}
+
+</details>
 
 #### フィルターを追加する
 
@@ -150,9 +153,12 @@ HTTP トラフィックを確認する際に適用できるフィルターが多
 ブロック、チャレンジ、またはスキップされたリクエストの量を表示します。
 このダッシュボードを使用して、Cloudflare ルールがトラフィックをブロックしているかどうか（そして何が）を調査してください。
 
-{{% details summary="Cloudflare セキュリティイベントを表示するにはクリック" %}}
+<details>
+<summary>Cloudflare セキュリティイベントを表示するにはクリック</summary>
+
 ![Cloudflare Security Events](/images/handbook/engineering/infrastructure/rate-limiting/troubleshooting/cloudflare-security-events.jpeg)
-{{% /details %}}
+
+</details>
 
 #### フィルターを追加する
 
@@ -183,11 +189,14 @@ HTTP トラフィックを確認する際に適用できるフィルターが多
 結果の中に特に興味深いものがある場合、
 値にカーソルを合わせると `Filter` または `Exclude` でさらに深く調査できます。
 
-{{% details summary="Cloudflare セキュリティイベントの結果を表示するにはクリック" %}}
+<details>
+<summary>Cloudflare セキュリティイベントの結果を表示するにはクリック</summary>
+
 以下の結果は、潜在的に機密性の高い情報を削除するために編集されています。
 
 ![Cloudflare Security Events Example](/images/handbook/engineering/infrastructure/rate-limiting/troubleshooting/cloudflare-security-events-example.jpeg)
-{{% /details %}}
+
+</details>
 
 ### SSH トラフィック
 
@@ -208,9 +217,12 @@ SSH トラフィックに関する Cloudflare ログのクエリの詳細は [Cl
 他のすべてのオプションを使い果たした後に、
 自動化か人間のリクエストかの可能性を判断するのに役立ちます。
 
-{{% details summary="Cloudflare Bot Analytics を表示するにはクリック" %}}
+<details>
+<summary>Cloudflare Bot Analytics を表示するにはクリック</summary>
+
 ![Cloudflare Bot Analytics Example](/images/handbook/engineering/infrastructure/rate-limiting/troubleshooting/cloudflare-bot-analytics.png)
-{{% /details %}}
+
+</details>
 
 ## HAProxy
 
@@ -218,9 +230,7 @@ HAProxy は `gitlab.com` へのリクエストをスロットリングするた�
 レジストリや Pages に関連するレート制限を調査している場合は、
 [HAProxy Logging runbook](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/frontend/haproxy-logging.md) を参照してください。
 
-<a id="アプリケーション"></a>
-
-## アプリケーション {#application}
+## アプリケーション<a id="アプリケーション"></a> {#application}
 
 GitLab アプリケーションには二つの主要なスロットリングの仕組みがあり、どちらも LabKit を使用します。
 
@@ -355,7 +365,7 @@ Cloudflare、RackAttack、LabKit レートリミッター、または Applicatio
 LabKit はブロックしたリクエストの一部だけをログに記録するため、Workhorse ログに `429` があり、対応する `Rate_Limit_Block` 行がなくても、LabKit レートリミッターがブロックした可能性が高いです。
 同じレート制限の時間枠内で、それより前の同じ IP アドレスまたはユーザーの `Rate_Limit_Block` 行を確認してください。
 
-## さらなる支援の要請
+## さらなる支援の要請 {#requesting-further-assistance}
 
 このトラブルシューティングガイドに従っても探している結果が見つからない場合は、
 以下の機密 Issue テンプレートのいずれかを使って、さらに支援を求めることができます。

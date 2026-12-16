@@ -51,7 +51,7 @@ Category Maturity Scorecard研究の採点を理解するには、[Category Matu
 
 ## Category Maturity Scorecard研究を実行するステップ
 
-### ステップ0: Jobs to be Done (JTBD)
+### ステップ0: Jobs to be Done (JTBD) {#step-0-jobs-to-be-done-jtbd}
 
 Category Maturity Scorecardは、**定義されており確信できる** JTBDに対してエクスペリエンスの質を判断することについてです。JTBDは、製品デザインプロセスの傘下のコンポーネントであり、製品戦略と機能を導くためにそれを使用します。そのため、CM Scorecardプロセスを開始する前に、自信のある1つまたは複数のJTBDが必要です。
 

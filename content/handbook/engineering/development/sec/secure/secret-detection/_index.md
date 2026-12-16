@@ -107,83 +107,83 @@ GitLab には Issue と MR のラベリング規則があります。私たち�
 以下のチェックリストは、リファインメントされている Issue の説明またはコメントにコピーして使用します。これは、すべての関係者に対してリファインメントとリファインメントレビューの進捗を明確にするために使用されます。
 
 ```markdown
-**以下のリストをリファインメントしている Issue にコピーし、適切と判断したものにチェックを入れてください。**
+**Please copy the list below into the issue you are refining, and check them as you deem appropriate.**
 
-#### リファインメント進捗
+#### Refinement Progress
 
-チェックボックスが Issue に関連しない場合は、削除するか取り消し線を引いてください。
+If a checkbox is not relevant for the issue, please remove or strikethrough it.
 
-- [ ] この Issue は解決すべき問題またはタスクを説明しており、確認済みです。
-- [ ] この Issue は問題を解決またはタスクを完了する方法を示した提案または実装計画を説明しています。
-- [ ] この Issue は他のグループからの支援またはサポートを必要とし、Issue の説明にその旨が示されています。
-- [ ] この Issue はアプリケーションのセキュリティやパフォーマンスに影響を与える可能性があり、その懸念が Issue の説明に説明されています。
-- [ ] この Issue は可能な限り最小のイテレーションであり、さらなる分解は必要ありません。
-- [ ] この Issue にはウェイトが設定されており - [この可能な値のリスト](/handbook/engineering/development/sec/secure/workflow/#possible-values)に従って - ~"needs weight" ラベルが削除されています。
-- [ ] この Issue には成功基準が定義されており、Issue の説明に記述されています。
-- [ ] この Issue のラベルは正しいです。
-- [ ] この Issue は、提案/実装計画とウェイトを確認するために別のチームメンバーによってレビューされています。
-- [ ] 最後に、~"workflow::ready for development" ラベルをこの Issue に追加して、自分の担当を外してください。
+- [ ] This issue describes a problem to solve, or a task to complete, and it's confirmed.
+- [ ] This issue describes a proposal or an implementation plan that outlines a way to solve the problem or complete the task.
+- [ ] This issue requires assistance or support from other groups, and it's indicated in the issue description.
+- [ ] This issue could affect application security or performance, and the concern is explained in the issue description.
+- [ ] This issue is the smallest iteration possible and doesn't require further break down.
+- [ ] This issue has weight set - according to [this list of possible values](/handbook/engineering/development/sec/secure/workflow/#possible-values) - and ~"needs weight" label is removed.
+- [ ] This issue has a success criteria defined, and it is outlined in the issue description.
+- [ ] This issue is labeled correctly.
+- [ ] This issue is reviewed by another team member to confirm proposal/implementation plan and weight.
+- [ ] Finally, add ~"workflow::ready for development" label to this issue and unassign yourself.
 
-#### リファインメントレビューガイドライン
+#### Refinment Review Guidelines
 
-このリファインメントをレビューするためにこの Issue が割り当てられた場合は、以下のガイドラインに従ってください。
+If you're assigned this issue to review its refinement, please follow the guidelines below.
 
-1. Issue に記述された提案または実装計画を検証してください。
-1. [この可能な値のリスト](/handbook/engineering/development/sec/secure/workflow/#possible-values)に従って Issue のウェイトを検証してください。
-1. 意見が一致しない場合は、あなたの考え/理由を述べ、この Issue をリファインメントしているエンジニアに通知してください。
-1. 意見の不一致が解決できない場合は、この Issue を次のチームミーティングに持ち込んで議論してください。
+1. Please validate the proposal or the implementation plan described in the issue.
+1. Please validate the weight of the issue according to [this list of possible values](/handbook/engineering/development/sec/secure/workflow/#possible-values).
+1. If in disagreement, please state your thoughts/reasoning and notify the engineer refining this issue.
+1. If the disagreement can't be resolved, please bring this issue to the next team meeting for discussion.
 
-##### Issue の割り当て
+##### Issue Assignmet
 
-Issue は [`triage-ops`](https://gitlab.com/gitlab-org/quality/triage-ops) ボットを使用してエンジニアにランダムに割り当てられます。プロセスは以下のように機能します。
+Issues are assigned randomly to engineers using [`triage-ops`](https://gitlab.com/gitlab-org/quality/triage-ops) bot. The process works like follows:
 
-1. 計画 Issue が作成され、次のマイルストーンのために一定数の Issue が選択されます（以下に定義されたラベルでマークされます）。
-1. 選択された Issue には以下のラベルが付けられます。
+1. Planning issue is created, and a number of issues are selected for the next milestone (marked with labels defined below).
+1. Issues selected are labeled with:
     1. `~"group::secret detection"`
     1. `~"workflow::planning breakdown"`
-1. [スケジュールされたポリシー](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/doc/scheduled/index.md)が、次のマイルストーンが始まる前に毎月トリガーされます（月の第2木曜日、または新しいマイルストーンが始まるちょうど1週間前）。
-1. スケジュールされた操作が実行され、以下を行います。
-    1. 以下の条件で Issue を選択します。
-        1. 状態: `Opened`
-        1. ラベル:
+1. A [scheduled policy](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/doc/scheduled/index.md) is triggered monthly before the upcoming milestone begins (on 2nd Thursday of a month, or exactly one week before the new milestone starts).
+1. The scheduled operation runs and does the following:
+    1. Pick up issues with the following conditions:
+        1. State: `Opened`
+        1. Labels:
             1. `~"group::secret detection"`
             1. `~"workflow::planning breakdown"`
-        1. ウェイト:
-            1. `None`
-        1. マイルストーン:
-            1. Issue にマイルストーンがある。
-            1. Issue のマイルストーンタイトル = [`next_milestone`](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/de25e11d0c006551eaece0dcb95c5b5bf8216b90/lib/milestone_helper.rb#L13-15)。
-    1. アクション:
-        1. Secure:Secret Detection グループのランダムなエンジニアに Issue を割り当てます。
-        1. 以下のラベルを追加します。
-            1. `~"workflow::refinement"`
+        1. Weight:
+            1. `None`.
+        1. Milestone:
+            1. Issue has a milestone.
+            1. Issue's milestone title = [`next_milestone`](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/de25e11d0c006551eaece0dcb95c5b5bf8216b90/lib/milestone_helper.rb#L13-15).
+    1. Actions:
+        1. Assigns the issue to a random engineer from the Secure:Secret Detection group.
+        1. Adds the following labels:
+            1. `~"worfklow::refinement"`
             1. `~"needs weight"`
-        1. 以下のラベルを削除します。
-            1. `~"workflow::planning breakdown"`
-        1. 以下のコメントを追加します。
+        1. Removes the following labels:
+            1. `~"worfklow::planning breakdown"`
+        1. Adds the comment below.
 
-##### コメント
+##### Comment
 
 ```markdown
 Hi #{secret_detection_engineer}
 
-次のマイルストーン #{milestone.succ} の準備として、あなたはこの Issue をリファインメントするために割り当てられました。
+As a preparation for the upcoming milestone #{milestone.succ}, you have been assigned this issue to refine.
 
-プロセスの目標は次のとおりです。
+The goal of the process is to:
 
-- 未解決の質問や懸念を明確にする。
-- 提案または実装計画を追加する。
-- Issue が可能な限り最小のイテレーションであるかを判断し、必要であれば分解する。
-- Issue が他のチームのサポートを必要とするかを判断する。
-- Issue にウェイトを割り当てる。
-- Issue のラベルが正しいことを確認する。
-- Issue が作業可能な状態としてマークされていることを確認する。
+- Clarify any outstanding questions or concerns.
+- Add a proposal or an implementation plan.
+- Determine if the issue is the smallest iteration possible, and break it down if not.
+- Determine if the issue requires support from other teams.
+- Assign a weight to the issue.
+- Ensure the issue is labeled correctly.
+- Ensure issue is marked as ready to be worked on.
 
-リファインメントの進捗を透明に保つために使用する[従うべきステップ](/handbook/engineering/development/sec/secure/secret-detection/#steps)と[チェックリスト](/handbook/engineering/development/sec/secure/secret-detection/#checklist)を確認してください。
+Please check the [steps to follow](/handbook/engineering/development/sec/secure/secret-detection/#steps) and the [checklist](/handbook/engineering/development/sec/secure/secret-detection/#checklist) to use for keeping refinement progress transparent.
 
-ご質問がある場合は、`#g_secure_secret-detection` チャンネルでお気軽にお尋ねください。
+If you have any questions, don't hesitate to ask in `#g_secure_secret-detection` channel.
 
-[ボットポリシー](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/policies/groups/gitlab-org/secret-detection/assign-refinement.yml)
+[Bot policy](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/policies/groups/gitlab-org/secret-detection/assign-refinement.yml).
 
 /assign #{secret_detection_engineer}
 ```

@@ -108,7 +108,7 @@ Secure アナライザーは、サポートされる言語/フレームワーク
 1. OpenShift クラスターにログインしたら、`Operators > Operator Hub` を選択して GitLab Runner Operator をインストールできます。GitLab Runner を検索し、検索結果をクリックして、[こちら](https://docs.gitlab.com/runner/install/operator.html)で説明されているように `Install` ボタンをクリックします。
 1. OpenShift クラスターでランナーをセットアップするには、[operator の README](https://gitlab.com/gitlab-org/gl-openshift/gitlab-runner-operator/-/blob/5f1134143f1b73171a7bb90d48b1fec948360db8/operator.yaml#L380) に含まれる手順に従ってください。
 
-   [gitlab-runner-operator README.md](https://gitlab.com/gitlab-org/gl-openshift/gitlab-runner-operator/-/blob/master/README.md?plain=1#L43) で参照されている[ランナートークン](https://gitlab.com/gitlab-org/gl-openshift/gitlab-runner-operator/-/blob/master/README.md?plain=1#L43)は、GitLab プロジェクトから `CI/CD Settings > Runners > New Runner` を選択することで取得できます。
+   `gitlab-runner-operator README.md` に記載の[ランナートークン](https://gitlab.com/gitlab-org/gl-openshift/gitlab-runner-operator/-/blob/master/README.md?plain=1#L43)は、GitLab プロジェクトで `CI/CD Settings > Runners > New Runner` を選択して取得できます。
 
    ランナーのセットアップには、コマンドラインツール [`oc`（OpenShift クライアント）のインストール](https://docs.redhat.com/en/documentation/red_hat_build_of_microshift/4.12/html/cli_tools/microshift-oc-cli-install#cli-installing-cli_cli-oc-installing)が必要です。`oc` を使用する前に、クラスターに対して認証する必要があります。OpenShift クラスター管理者ユーザー名をクリックし、`Copy login command` を選択することで認証情報を確認できます。デフォルトのランナーセットアップでは、コンテナが root 権限で実行されることに注意してください。root 以外のユーザーへのアクセスを制限するには、以下の設定を提供できます。
 

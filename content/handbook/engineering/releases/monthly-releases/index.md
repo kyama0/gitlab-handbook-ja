@@ -212,7 +212,7 @@ GitLab チームメンバーは [内部 Grafana ダッシュボード「Release 
 
 リリース関連の質問やリクエストについて、Release Manager に個人的にメッセージを送らないでください。代わりに、[#releases](https://gitlab.slack.com/archives/C0XM5UU6B)チャンネルにリクエスト／質問を投稿してください。
 
-### マンスリーリリースに含まれるためには、いつまでに MR をマージする必要がありますか？
+### マンスリーリリースに含まれるためには、いつまでに MR をマージする必要がありますか？ {#when-do-i-need-to-have-my-mr-merged-in-order-for-it-to-be-included-in-the-monthly-release}
 
 > [!WARNING] :warning:
 > MR がマンスリーサイクルの早い段階でマージされるほど、そのマンスリーリリースに含まれる可能性が高くなります。

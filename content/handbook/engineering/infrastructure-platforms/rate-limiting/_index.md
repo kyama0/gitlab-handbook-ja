@@ -314,9 +314,7 @@ GitLab.com は、[プラン別のレート制限](https://docs.gitlab.com/user/g
 現在適用されているプラン別の制限は、[GitLab.com ドキュメント](https://docs.gitlab.com/user/gitlab_com/rate_limits/#rate-limits-by-plan)を確認してください。
 設計については、[ティア別スロットル](https://internal.gitlab.com/handbook/engineering/architecture/design-documents/rate-limiting/tier-aware-throttles/)（社内限定）を参照してください。
 
-<a id="rackattack"></a>
-
-### Rack::Attack によるフォールバック {#rackattack-fallback}
+### Rack::Attack によるフォールバック<a id="rackattack"></a> {#rackattack-fallback}
 
 LabKit への移行が完了するまで、Rack::Attack もインストールされています。
 六つのフィーチャーフラグ `rate_limiter_use_labkit_rack_cohort_<1|2|3>` と `rate_limiter_use_labkit_rack_cohort_<1|2|3>_enforce` によって、スロットルのグループ（コホート）ごとに LabKit が制限を適用するかどうかを制御します。六つともデフォルトで有効です。

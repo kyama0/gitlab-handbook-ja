@@ -18,11 +18,11 @@ lastmod: "2026-03-19T19:48:12+00:00"
 
 詳細については、エンジニアリング内の採用活動への貢献の重要性を強調した[エンジニアリング全体会議の録画（内部）](https://drive.google.com/drive/search?q=title:%222024-04-17%20Sabrina%20on%20hiring%20in%20engineering%22)を参照してください。
 
-## 採用プラクティス
+## 採用プラクティス {#hiring-practices}
 
 内部のベストプラクティスとガイドラインについては、[内部採用リポジトリ](https://gitlab.com/gitlab-com/people-group/hiring-processes/-/tree/master/Engineering)を参照してください。
 
-### R&D 新規ヘッドカウント GHPID リクエスト、バックフィル、異動プロセス
+### R&D 新規ヘッドカウント GHPID リクエスト、バックフィル、異動プロセス {#rd-new-headcount-ghpid-request-backfill--transfer-process}
 
 #### 新規ヘッドカウントとバックフィルプロセス
 

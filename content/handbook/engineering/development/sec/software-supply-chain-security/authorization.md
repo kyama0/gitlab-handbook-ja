@@ -12,7 +12,7 @@ lastmod: "2026-05-04T15:31:56+03:00"
 
 私たちの [プランニング Issue](https://gitlab.com/gitlab-org/software-supply-chain-security/authorization/team-tasks/-/issues?sort=created_date&state=opened&label_name%5B%5D=Planning%20Issue&first_page_size=50) は、現在私たちが取り組んでいることと、次に取り組むことの SSOT です。また、これらを `workflow` の観点から見るための [Issue ボード](https://gitlab.com/gitlab-org/gitlab/-/boards/9750781?milestone_title=Started&label_name[]=group%3A%3Aauthorization) もあります。Issue リストを維持するために、リーダーシップ (EM+PM) がリストをトリアージし続けます。
 
-### ワークフロー
+### ワークフロー {#workflow}
 
 | ラベル | 定義 |
 | ---   | ---        |
@@ -22,7 +22,7 @@ lastmod: "2026-05-04T15:31:56+03:00"
 | `~workflow::solution validation` | 作業開始前にプロダクトのインプットが必要。 |
 | `~workflow::design` | 進行のためにデザインのインプットが必要、もしくは UX が積極的に作業中。 |
 
-## 週次非同期 Issue アップデート
+## 週次非同期 Issue アップデート {#weekly-async-issue-updates}
 
 毎週末、各エンジニアは取り組んでいる Epic/Issue について、以下のテンプレートを使ってアサインされた Issue にコメントすることで簡単な非同期アップデートを提供することが期待されています:
 

@@ -103,7 +103,7 @@ tags = ["gitlab_blocking"]
 しかし、多くの資格情報タイプにはそのような独自のパターンがないため、その正規表現は汎用的になるか、UUID や base32/64 エンコードされた文字列のような標準フォーマットと重なり、ランダムな文字列にマッチします。そのような場合、シークレットの存在を確認するためにシークレットの周囲のコンテキストを活用します。現在、代入のようなパターンをチェックしています。
 
 ```plaintext
-<左辺（LHS）><演算子><右辺（RHS）><終端正規表現>
+<Left Hand Side (LHS)><Operator><Right Hand Side (RHS)><Terminal regex>
 ```
 
 - RHS にはシークレット値のみを含める必要があります（例: GitLab PAT パターン）。
@@ -178,19 +178,19 @@ assignmentContext.keywordGroup = "datadog|dd,api,key"
 #### 修復ガイドのフォーマット
 
 ```markdown
-# <資格情報タイプのわかりやすい名前、例: AWS Session Token>
+# <Human-friendly name of the credential type, e.g., AWS Session Token>
 
-## 説明
+## Description
 
-<資格情報タイプの簡単な説明>
+<A brief description of the credential type>
 
-## 修復
+## Remediation
 
-漏洩したキーに関するセキュリティインシデントの対処に関する一般的なガイダンスについては、GitLab の
-[インターネットへの資格情報の漏洩](https://docs.gitlab.com/ee/security/responding_to_security_incidents.html#credential-exposure-to-public-internet)
-に関するドキュメントを参照してください。
+For general guidance on handling security incidents regarding leaked keys, please see the GitLab
+documentation on
+[Credential exposure to the internet](https://docs.gitlab.com/ee/security/responding_to_security_incidents.html#credential-exposure-to-public-internet).
 
-<資格情報タイプを修復するためのステップ、例: トークンのローテーション>
+<Steps to remediate the credential type, e.g., token rotation>
 ```
 
 #### 修復ガイドファイルのルール

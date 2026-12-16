@@ -57,22 +57,22 @@ lastmod: "2026-11-24T16:46:19+01:00"
 ```mermaid
 flowchart TD
     %% Nodes
-    Prep["準備<br/>（テストと成功基準の定義、アーキテクチャの選択）"]
-    Setup["セットアップ<br/>（GCP、GET 設定、デプロイ、シードデータ）"]
-    baseline{ベースラインが<br>必要？}
-    Baseline_test["ベースラインテスト<br/>（テスト実行、結果キャプチャ）"]
-    Upgrade_test["アップグレードとテスト<br/>（アップグレード、テスト実行、結果キャプチャ）"]
-    Analysis["分析<br/>（比較、文書化、クリーンアップ）"]
-    Upgrade{アップグレード<br>テストが必要？}
+    Prep["Preparation<br/>(Define Test & Success, Choose Architecture)"]
+    Setup["Setup<br/>(GCP, GET Config, Deploy, Seed Data)"]
+    baseline{Need<br>Baseline?}
+    Baseline_test["Baseline Test<br/>(Run Test, Capture Results)"]
+    Upgrade_test["Upgrade & Test<br/>(Upgrade, Run Test, Capture Results)"]
+    Analysis["Analysis<br/>(Compare, Document, Cleanup)"]
+    Upgrade{Need<br>Upgrade Test?}
 
     %% Map
     Prep --> Setup
     Setup --> baseline
-    baseline -->|いいえ| Upgrade_test
-    baseline -->|はい| Baseline_test
+    baseline -->|No| Upgrade_test
+    baseline -->|Yes| Baseline_test
     Baseline_test --> Upgrade
-    Upgrade -- はい -->Upgrade_test
-    Upgrade -- いいえ --> Analysis
+    Upgrade -- Yes -->Upgrade_test
+    Upgrade -- No --> Analysis
     Upgrade_test --> Analysis
 
     %% Links
@@ -90,10 +90,10 @@ flowchart TD
 ```mermaid
 flowchart LR
     %% Nodes
-    Testing["テストの<br/>定義"]
-    Success["成功基準の<br/>特定"]
-    Architecture["リファレンスアーキテクチャの<br/>選択"]
-    Test_image["テストイメージの<br/>特定"]
+    Testing["Define<br/>Testing"]
+    Success["Identify<br/>Success Criteria"]
+    Architecture["Choose<br/>Reference Architecture"]
+    Test_image["Identify<br/>Test Image"]
 
     %% Map
     Testing --> Success
@@ -128,7 +128,7 @@ GPT がテストツールとして選択された場合、[多くのテスト](h
 
 **スコープに不確かな場合**：先に進む前に [Performance Enablement にエスカレーション](#when-to-escalate-to-performance-enablement)してください。
 
-### 成功基準の特定
+### 成功基準の特定 {#identify-success-criteria}
 
 パフォーマンステストを実行するとき、成功がどのようなものかを把握することで、成功と失敗、または無駄な努力の違いが生まれます。努力を導くために成功がどのようなものかを知っておく必要があります。そうしないと、必要な情報をキャプチャできず、テストを再実行しなければならないかもしれません。いくつかの例：
 
@@ -171,7 +171,7 @@ X Large アーキテクチャが提供するもの：
 
 **どれを使用するか不確かな場合**：[X Large](https://docs.gitlab.com/administration/reference_architectures/10k_users/) リファレンスアーキテクチャをデフォルトとする。
 
-### テストイメージの特定
+### テストイメージの特定 {#identify-test-image}
 
 **変更を担当するチームと調整してイメージ URL を取得してください。** 彼らが最新バージョンを持っており、特別な考慮事項を提供できます。
 
@@ -223,8 +223,8 @@ file /tmp/test.deb  # Should show "Debian binary package"
 ```mermaid
 flowchart LR
     %% Nodes
-    GET_prep["GET 設定の<br/>準備"]
-    Test_infra["テストインフラの<br/>セットアップ"]
+    GET_prep["Prepare<br/>GET Configuration"]
+    Test_infra["Setup<br/>Test Infrastructure"]
 
     %% Map
     GET_prep --> Test_infra
@@ -234,7 +234,7 @@ flowchart LR
     click Test_infra "#setup-test-infrastructure"
  ```
 
-### GET 設定の準備
+### GET 設定の準備 {#prepare-get-configuration}
 
 ほとんどの作業は [GET クイックスタートガイド](https://gitlab.com/gitlab-org/gitlab-environment-toolkit/-/blob/main/docs/environment_quick_start_guide.md)でカバーされています。
 
@@ -256,9 +256,9 @@ all:
   # ... rest of file ...
 ```
 
-**GPT テストの場合**：必要なレート制限が無効になっていること、カスタムポストコンフィギュレーションタスクが使用されていることを確認してください。https://gitlab.com/gitlab-com/gl-infra/software-delivery/operate/get-environments/ra-test-environments/-/blob/main/custom_task_files/gitlab_tasks/post_configure.yml#L1-35 で定義されたカスタムタスクが、レート制限を自動で無効にします（https://gitlab.com/gitlab-com/gl-infra/software-delivery/operate/get-environments/ra-test-environments/-/blob/main/configs/reference_architectures/10k/ansible/inventory/vars.yml#L24-40 と https://gitlab.com/gitlab-org/gitlab-environment-toolkit/-/blob/main/docs/environment_advanced.md#custom-tasks を参照）。
+**GPT テストの場合**：必要なレート制限が無効になっていること、カスタムポストコンフィギュレーションタスクが使用されていることを確認してください。 https://gitlab.com/gitlab-com/gl-infra/software-delivery/operate/get-environments/ra-test-environments/-/blob/main/custom_task_files/gitlab_tasks/post_configure.yml#L1-35 で定義されたカスタムタスクが、レート制限を自動で無効にします（<https://gitlab.com/gitlab-com/gl-infra/software-delivery/operate/get-environments/ra-test-environments/-/blob/main/configs/reference_architectures/10k/ansible/inventory/vars.yml#L24-40> と https://gitlab.com/gitlab-org/gitlab-environment-toolkit/-/blob/main/docs/environment_advanced.md#custom-tasks を参照）。
 
-### テストインフラのセットアップ
+### テストインフラのセットアップ {#setup-test-infrastructure}
 
 負荷テストはテスト環境のできるだけ近くから実行することをお勧めします（インターネットレイテンシを含めたテストを検討している場合は除く。これは通常、テストの範囲外です）。
 
@@ -274,8 +274,8 @@ GCP では、`n2-standard-2` VM で十分です。大量のテストを実行す
 ```mermaid
 flowchart LR
     %% Nodes
-    deploy["ベース環境の<br/>デプロイ"]
-    baseline_test["ベースライン<br/>テストの実行"]
+    deploy["Deploy<br/>Base Environment"]
+    baseline_test["Run<br/>Baseline Test"]
 
     %% Map
     deploy --> baseline_test
@@ -310,8 +310,8 @@ flowchart LR
 ```mermaid
 flowchart LR
     %% Nodes
-    deploy["環境の<br/>アップグレード"]
-    test["アップグレード後<br/>テストの実行"]
+    deploy["Upgrade<br/>Environment"]
+    test["Run<br/>Post-Upgrade Test"]
 
     %% Map
     deploy --> test
@@ -342,9 +342,9 @@ flowchart LR
 ```mermaid
 flowchart LR
     %% Nodes
-    compare["結果の比較"]
-    document["調査結果の文書化"]
-    cleanup["クリーンアップ"]
+    compare["Compare Results"]
+    document["Document Findings"]
+    cleanup["Cleanup"]
 
     %% Map
     compare --> document
@@ -363,7 +363,7 @@ flowchart LR
 - パフォーマンスリグレッションを特定する
 - [結果の解釈](#interpreting-the-results)を確認する
 
-### 調査結果の文書化
+### 調査結果の文書化 {#document-findings}
 
 - 結果のサマリーを作成する
 - 懸念のあるメトリクスを記録する
@@ -375,12 +375,12 @@ flowchart LR
   - GET（GitLab Environment Toolkit）の場合
 
     ```bash
-    # Ansible による撤去
+    # Ansible tear down
     cd <ansible_folder_in_GET>
     . ./get-python-env/bin/activate
     ansible-playbook -i environments/<ENV_NAME>/inventory playbooks/uninstall.yml
 
-    # Terraform による撤去
+    # Terraform tear down
     cd <terraform_folder_in_GET>
     terraform destroy
     ```
@@ -391,7 +391,7 @@ flowchart LR
 
 ---
 
-## 環境の立ち上げ
+## 環境の立ち上げ {#stand-up-environment}
 
 ### 環境のデプロイ
 
@@ -436,7 +436,7 @@ docker run -it \
 
 ---
 
-## パフォーマンステストの実行
+## パフォーマンステストの実行 {#running-a-performance-test}
 
 GPT で[テストを実行する](https://gitlab.com/gitlab-org/quality/performance/-/blob/main/docs/k6.md#docker-recommended)のは以下のように簡単です：
 
@@ -461,46 +461,46 @@ docker run -it \
 
 ---
 
-## Master パイプラインからのイメージ URL キャプチャ
+## Master パイプラインからのイメージ URL キャプチャ {#capturing-an-image-url-from-a-master-pipeline}
 
 この例では、[e2e-run-master](https://gitlab.enterprise.slack.com/archives/CNV2N29DM) でのテスト実行からキャプチャしています。
 
-![e2e-run-master Slack チャンネル](https://handbook.gitlab.com/handbook/engineering/testing/self-service-performance-regression-testing/images/slack.png)
+![e2e-run-master Slack チャンネル](./images/slack.png)
 
 `Pipeline` リンクをクリックしてください。
 
-![パイプラインビュー](https://handbook.gitlab.com/handbook/engineering/testing/self-service-performance-regression-testing/images/pipeline.png)
+![パイプラインビュー](./images/pipeline.png)
 
 `GitLab` アップストリームを展開して `build-images` ジョブを見つけてください：
 
-![build-images ステージ](https://handbook.gitlab.com/handbook/engineering/testing/self-service-performance-regression-testing/images/build-images.png)
+![build-images ステージ](./images/build-images.png)
 
 `build-gdk-image` ジョブで、ビルドされた URL が表示されています：
 
-![イメージ URL](https://handbook.gitlab.com/handbook/engineering/testing/self-service-performance-regression-testing/images/master-url.png)
+![イメージ URL](./images/master-url.png)
 
 URL は以下にあります：
 `Built image 'registry.gitlab.com/gitlab-org/gitlab/gitlab-qa-gdk:2fe86491afa3db4d9b48c06302e295f038863c11'`
 
 ---
 
-## ブランチパイプラインからのイメージ URL キャプチャ
+## ブランチパイプラインからのイメージ URL キャプチャ {#capturing-an-image-url-from-a-branch-pipeline}
 
 この例では [rails-next](https://gitlab.com/gitlab-org/gitlab/-/pipelines?page=1&scope=all&status=success&ref=rails-next) パイプラインからイメージをプルしています。
 
-![Rails Next パイプライン](https://handbook.gitlab.com/handbook/engineering/testing/self-service-performance-regression-testing/images/Rails-next-pipeline.png)
+![Rails Next パイプライン](./images/Rails-next-pipeline.png)
 
 ダウンストリームパイプラインを展開してください。
 
-![ダウンストリームパイプライン](https://handbook.gitlab.com/handbook/engineering/testing/self-service-performance-regression-testing/images/downstream-job.png)
+![ダウンストリームパイプライン](./images/downstream-job.png)
 
 `trigger-omnibus` ジョブを開いてください。これでイメージをビルドする別のパイプラインが開きます。
 
-![omnibus パイプライン](https://handbook.gitlab.com/handbook/engineering/testing/self-service-performance-regression-testing/images/ubuntu-branch.png)
+![omnibus パイプライン](./images/ubuntu-branch.png)
 
 アーキテクチャに合わせて `package` ステージの適切なジョブを選択し（ここでは `Ubuntu-24.04-branch` を使用）、アーティファクトを表示してください。
 
-![アーティファクト](https://handbook.gitlab.com/handbook/engineering/testing/self-service-performance-regression-testing/images/artifacts.png)
+![アーティファクト](./images/artifacts.png)
 
 この場合、`pkg` > `ubuntu-noble` というフォルダを数回ナビゲートする必要がありました。
 
@@ -516,7 +516,7 @@ https://gitlab.com/gitlab-org/build/omnibus-gitlab-mirror/-/jobs/12607844542/art
 
 ---
 
-## 結果の解釈
+## 結果の解釈 {#interpreting-the-results}
 
 ベースラインとアップグレード後のテストを実行した後、メトリクスが何を意味するかを理解する必要があります。
 
@@ -598,7 +598,7 @@ https://gitlab.com/gitlab-org/build/omnibus-gitlab-mirror/-/jobs/12607844542/art
 
 ---
 
-## 実際の例
+## 実際の例 {#real-world-examples}
 
 ### Rails 7.2 アップグレードテスト
 
@@ -687,13 +687,13 @@ Ruby 3.3 アップグレードテスト（[#516194](https://gitlab.com/gitlab-or
 
 ---
 
-## 一般的な問題とトラブルシューティング
+## 一般的な問題とトラブルシューティング {#common-issues--troubleshooting}
 
 このセクションは、テスト中に発生した具体的な問題とソリューションが見つかり次第、追加される予定です。トラブルシューティングのガイダンスをここで確認してください。
 
 ---
 
-## Performance Enablement へのエスカレーション時期
+## Performance Enablement へのエスカレーション時期 {#when-to-escalate-to-performance-enablement}
 
 以下の場合は Performance Enablement に連絡してください：
 

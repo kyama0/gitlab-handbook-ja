@@ -71,14 +71,14 @@ Utilization チームは毎週火曜日に Zoom で米国東部時間の午前 9
 これらの更新で使用するテンプレートの例:
 
 ```markdown
-# BE 週次更新 YYYY-MM-DD
+# BE Weekly Update YYYY-MM-DD
 
-* **タイムラインへの確信度**: :thumbsup:
-* **完了率**: X%（Y ウェイトクローズ / Z 総ウェイト）
-* **ブロッカー**: なし
-* **達成事項**:
-  * 3 MR 作成
-  * 1 Issue クローズ
+* **Timeline Confidence**: :thumbsup:
+* **% Complete**: X% (Y weight closed / Z total weight)
+* **Blockers**: None
+* **Accomplishments**:
+  * 3 MRs created
+  * 1 issue closed
 
 cc/ @alex_martin @csouthard
 ```
@@ -86,7 +86,7 @@ cc/ @alex_martin @csouthard
 最初は `% Complete` に以下の式を使用します（5 の倍数に切り捨て）:
 
 ```markdown
-(クローズした Issue ウェイト / 総 Issue ウェイト) * 100
+(issue weight closed / total issue weight) * 100
 ```
 
 #### エンジニアリングマネージャー
@@ -97,15 +97,15 @@ cc/ @alex_martin @csouthard
 
 ```markdown
 
-**クローズした総ウェイト** XX
+**Total Weight Closed** XX
 
-**オープンな総ウェイト** XX（XX 開発中）
+**Total Weight Open** XX (XX in dev)
 
-**クローズした Deliverable ウェイト** XX
+**Deliverable Weight Closed** XX
 
-**オープンな Deliverable ウェイト** X（XX 開発中; X ブロック中）
+**Deliverable Weight Open** X (XX in dev;  X blocked)
 
-**ブロック Issue** X 件（X ウェイト）リンク、説明
+**Blocked Issues** X issue(s) (X weight) link, description
 ```
 
 ##### OKR
@@ -173,9 +173,7 @@ Issue に追加の `~frontend`、`~backend`、`~UX`、または `~documentation`
 
 開発者ツールやテスト戦略のさまざまな種類に関する入力が Issue で必要な場合は、[RFH](/handbook/engineering/infrastructure-platforms/developer-experience/#request-for-help-process) を作成して [Developer Experience](/handbook/engineering/infrastructure-platforms/developer-experience/) チームを関与させてください。
 
-<span id="checklist-for-refining-issues"></span>
-
-#### Issue 精査のチェックリスト
+#### Issue 精査のチェックリスト {#checklist-for-refining-issues}
 
 1. Issue の説明に問題文がありますか？
 1. Issue には、誰でも理解できるほど十分に説明された期待される動作がありますか？
@@ -190,55 +188,53 @@ Issue に追加の `~frontend`、`~backend`、`~UX`、または `~documentation`
 
 このチェックリストの質問に答えることは誰でも参加できますが、最終的な決定は PM と EM に委ねられます。
 
-<span id="updated-refinementestimation-template"></span>
-
-##### 更新された精査/見積もりテンプレート
+##### 更新された精査/見積もりテンプレート {#updated-refinementestimation-template}
 
 ```markdown
-### 精査 / 重み付け
+### Refinement / Weighting
 
 <!--
-開発の準備ができているとは、以下の質問に「はい」と答えることを意味します：
+Ready for development means replying yes to the following questions:
 
-- Issue の説明に問題文がありますか？
-- Issue には、誰でも理解できるほど十分に説明された期待される動作がありますか？
-- Issue はステークホルダー（例: BE、FE、PM、UX、テクニカルライター）を明確に定義していますか？
-- Issue の説明に提案がありますか？
-- Issue には実行すべき仕事に合った適切なラベル付けがありますか？（例: バグ、機能、パフォーマンス）
-- この Issue は十分に小さいですか？そうでない場合は、より小さな Issue に分割してください
-- 正しいドメイン（例：フロントエンド、バックエンド）に割り当てられていますか？そうでない場合は、それぞれのドメインの 2 つの Issue に分割してください
-- Issue は明確で理解しやすいですか？そうでない場合は、さらなる明確化を求め、回答を受け取ったら説明を更新してください
-- 他の Issue との重複がないかレビューされ、必要に応じて対応されていますか？
-- Issue のウェイトはチームの入力と知識に基づいて更新されていますか？
+- Does the issue have a problem statement in the description?
+- Does the issue have the expected behavior described well enough for anyone to understand?
+- Does the issue explicitly define who the stakeholders are (e.g. BE, FE, PM, UX and/or Tech Writer)?
+- Does the issue have a proposal in the description?
+- Does the issue have proper labeling matching the job to be done? (e.g. bug, feature, performance)
+- Is this issue sufficiently small enough? If not, break it into smaller issues
+- Is it assigned to the correct domain (e.g. frontend, backend)? If not, break it into two issues for the respective domains
+- Is the issue clear and easy to understand? If not, try asking further clarification questions and update the description once they are received
+- Has the issue been reviewed for overlap with other issues and addressed as necessary?
+- Are the weights of the issues updated based on team input and knowledge?
 
-2 つ以上の MR が必要な場合は、説明に次のようなテーブルを追加することを検討してください（例：`実装計画` の下）。
+If more than 2 MRs are needed, consider adding a table like the following to the description (e.g. under `Implementation plan`).
 
-| 説明 | MR |
+| Description | MR |
 |-|-|
 |||
 
-ステータスの追跡に役立ちます。
+It will help track the status.
 -->
 
-- [ ] 開発の準備ができている
-- [ ] ウェイトが割り当てられている
-- [ ] MR の数が記載されている
-- [ ] テストの考慮事項が必要
-- [ ] ドキュメントの更新が必要
-- [ ] 現在のマイルストーンの Issue との重複を確認し、「linked」、「blocks」、「is blocked by」としてマークした
+- [ ] Ready for development
+- [ ] Weight is assigned
+- [ ] Number of MRs listed
+- [ ] Needs testing considerations
+- [ ] Needs documentation updates
+- [ ] Reviewed other milestone issues for possible overlap with current one and mark them as "linked", "blocks", or "is blocked by"
 
-**理由：**
+**Reasoning:**
 
 <!--
-この Issue をどのように分解するかについての初期的な考えを追加してください。箇条書きで構いません。
+Add some initial thoughts on how you might break down this issue. A bulleted list is fine.
 
-これはおそらく以下のようなコード変更が必要になります：
+This will likely require the code changes similar to the following:
 
-- ヘックスドライバーをソニックスクリュードライバーに置き換える
-- バックアップを磁気テープに書き直す
-- セマフォフラグを上げて他の人に警告する
+- replace the hex driver with a sonic screwdriver
+- rewrite backups to magnetic tape
+- send up semaphore flags to warn others
 
-以前の例へのリンク。先行技術についての議論。提案されたデザインのシンプルさ/複雑さの例に注目する。
+Links to previous examples. Discussions on prior art. Notice examples of the simplicity/complexity in the proposed designs.
 -->
 ```
 
@@ -256,9 +252,7 @@ Issue に追加の `~frontend`、`~backend`、`~UX`、または `~documentation`
     - `~"workflow::planning breakdown"` - 広範な調査やリサーチが必要な場合。ステータスは変わらず、PM と EM に通知する必要があります。Issue は他のユーザーと協力して Issue の細かい点を明確にしている間はこのワークフローステータスに留まります。
 1. 精査と重み付けが完了したら、Issue から自分を割り当て解除します。
 
-<span id="splitting-issues"></span>
-
-#### Issue の分割
+#### Issue の分割 {#splitting-issues}
 
 Issue にいくつかのコンポーネント（例: `~frontend`、`~backend`、または `~documentation`）がある場合は、別々の実装 Issue に分割することが有用な場合があります。元の Issue は機能に関するすべての議論を保持し、別々の実装 Issue が各分野で行われた作業を追跡するために使用されます。これにより、いくつかの利点があります:
 
@@ -340,9 +334,7 @@ Issue やマージリクエストに適用できるラベルが多数ありま�
 
 スパイクには `spike`、`feature::enhancement`、`type::feature` のラベルが付けられます。依存関係を更新したり、基盤となるライブラリのバージョンをアップグレードするスパイクには `spike`、`maintenance::dependency`、`type::maintenance` のラベルが付けられます。
 
-<span id="estimation"></span>
-
-### 見積もり
+### 見積もり {#estimation}
 
 私たちは、Fulfillment ハンドブックページで提供されている [見積もりルーブリック](/handbook/engineering/development/fulfillment/#estimation) に従い、Issue のウェイトを主に必要な変更の複雑さと幅に関連付けます。
 
@@ -370,7 +362,7 @@ Issue やマージリクエストに適用できるラベルが多数ありま�
 
 ```html
 <details>
-  <summary>見積もり</summary>
+  <summary>Estimate</summary>
   estimate: 2
 </details>
 ```

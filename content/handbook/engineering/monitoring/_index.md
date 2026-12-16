@@ -8,7 +8,7 @@ stale: false
 lastmod: "2026-09-08T14:12:51Z"
 ---
 
-## GitLab.com サービス可用性
+## GitLab.com サービス可用性 {#gitlabcom-service-availability}
 
 GitLab.com の可用性は顧客ごとにモニタリングされています。顧客のダウンタイムを判定するための方法論は、[サービスレベル契約](/handbook/engineering/infrastructure-platforms/service-level-agreement/)に文書化されています。
 このページに記録されている可用性は、選択されたサービスの指標を使用して測定されています。これはカバードエクスペリエンスだけでなく、エラーとレイテンシの両方を対象としています。これは SLA に記載されているものとは異なります。これらの数値は内部的に使用されます。
@@ -111,14 +111,14 @@ GitLab.com サービス可用性定義の計算方法論は、[モニタリン�
 * [GitLab パフォーマンスモニタリングドキュメント](https://docs.gitlab.com/ee/administration/monitoring/performance/#gitlab-performance-monitoring)
 * [アプリケーションのパフォーマンス](/handbook/engineering/performance/)
 
-## 関連動画
+## 関連動画 {#related-videos}
 
 これらの動画は、サーバー、ネットワーク、データベース、セキュリティ、パフォーマンスに関連する障害、欠陥、問題を素早く特定する方法の例を提供します。
 
 * [モニタリングツールプレイリスト](https://www.youtube.com/playlist?list=PL05JrBw4t0KpQMEbnXjeQUA22SZtz7J0e) _(GitLab Unfiltered YouTube アカウントへのアクセス権が必要)_
 * [可視化ツールプレイリスト](https://www.youtube.com/playlist?list=PL05JrBw4t0KrDIsPQ68htUUbvCgt9JeQj) _(GitLab Unfiltered YouTube アカウントへのアクセス権が必要)_
 
-## モニタリング
+## モニタリング {#monitoring}
 
 ### Pingdom 統計
 
@@ -131,7 +131,7 @@ GitLab.com サービス可用性定義の計算方法論は、[モニタリン�
 
 メトリクスの取り込みとクエリには Grafana [Mimir](https://grafana.com/oss/mimir/) を使用しています。Mimir は Prometheus を拡張したオープンソースの分散時系列データベースです。実装の詳細は [Runbook ドキュメント](https://gitlab.com/gitlab-com/runbooks/-/tree/master/docs/mimir?ref_type=heads#architecture) で読めます。
 
-### モニタリングダッシュボード
+### モニタリングダッシュボード {#monitoring-dashboards}
 
 メトリクスは [Grafana](https://dashboards.gitlab.net/) で表示できます。Grafana の [Explore](https://dashboards.gitlab.net/explore) ダッシュボードでは、PromQL を使って Mimir 内のすべてのデータをクエリできます。
 
