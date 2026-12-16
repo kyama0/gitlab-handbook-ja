@@ -3,7 +3,7 @@ title: "セールスマネージャーのベストプラクティス"
 description: "マネジメントを成功させるためには、オンボーディング、Command Plan のレビュー、商談コーチング、戦略的コーチング、キャリア開発、パフォーマンスマネジメントが重要です"
 upstream_path: /handbook/sales/field-operations/field-enablement/sales-manager-best-practices/
 upstream_sha: 1e195b58b9f249ff10bd0e705106c320fee86141
-translated_at: "2026-05-12T00:00:00Z"
+translated_at: "2026-05-12T11:00:00Z"
 translator: claude
 stale: false
 lastmod: "2025-04-01T09:22:28+00:00"
