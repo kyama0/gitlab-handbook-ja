@@ -23,7 +23,7 @@ Salesforce アクセスを自動的に受け取るべきロールについては
 - Salesforce ライセンスハーベスティング - ユーザー管理チームは、最終ログインが 60 日以上前のユーザーレポートを月次で実行します。非アクティビティに基づき、ユーザーリストが OKTA チームに提供されてユーザーが無効化されます。関連する AR Issue が作成され、無効化されたユーザーは `Salesforce Licence Harvesting` Slack チャンネルで通知されます。
 - サービスアカウント - サービスアカウントユーザーは Systems チームによって手動で無効化され、OKTA は連携ユーザーをデプロビジョニングできません。
 
-### Salesforce にインストールされているパッケージ
+### Salesforce にインストールされているパッケージ {#salesforce-installed-packages}
 
 [Internal Handbook](https://internal.gitlab.com/handbook/sales/sales-systems/#sfdc-installed-packages) に移動しました。
 

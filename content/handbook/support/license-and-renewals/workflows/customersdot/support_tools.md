@@ -3,11 +3,11 @@ title: CustomersDot 管理者サポートツール
 category: CustomersDot
 description: L&R リクエストで CustomersDot 管理者サポートツールを使用する方法。
 upstream_path: /handbook/support/license-and-renewals/workflows/customersdot/support_tools/
-upstream_sha: d5f4e694763c3ac443cc3d58c6a9a81bafa06880
-translated_at: "2026-11-02T20:58:49.462247+00:00"
+upstream_sha: 60db84426cd8c717ff0748c78a8b0da9058ab5f0
+translated_at: "2026-12-16T21:04:19.270314+00:00"
 translator: codex
 stale: false
-lastmod: "2026-11-02T12:22:30-08:00"
+lastmod: "2026-12-16T14:33:42-05:00"
 ---
 
 ## 概要 {#overview}
@@ -121,7 +121,7 @@ Support Audit Events ページは、Support Admin Tools 経由で実行された
 
 **重要な制限:**
 
-- 名前空間に CustomersDot のトライアルがすでに存在する場合のみ、トライアルを延長または編集できます。顧客がトライアルを開始していない場合は、グループの請求ページ（https://gitlab.com/groups/[NAMESPACE-PATH]/-/billings）からトライアルを開始するよう依頼してください。
+- 名前空間に CustomersDot のトライアルがすでに存在する場合のみ、トライアルを延長または編集できます。顧客がトライアルを開始していない場合は、グループの請求ページ（<https://gitlab.com/groups/[NAMESPACE-PATH]/-/billings>）からトライアルを開始するよう依頼してください。
 - CustomersDot でトライアルを変更または延長しても、有料プランに合わせた CI 分数の自動増加は行われません。追加の CI 分数が必要な場合は、Set extra CI minutes ツールまたは GitLab Admin を適切に使ってください。
 - 有料サブスクリプション期間の延長（一時的なサブスクリプション延長）は CustomersDot サポートツールではまだ利用できません。これは EPIC [[Phase 2c] Add Support admin capability to extend an almost expiring subscription](https://gitlab.com/groups/gitlab-org/-/work_items/17745)で追跡しています。このような状況では、Account Executive に更新オポチュニティから既存の [SFDC の一時的な更新延長プロセス](/handbook/product/groups/fulfillment/#temporary-renewal-extensions)を使うよう案内してください。
 
@@ -179,10 +179,21 @@ Support Audit Events ページは、Support Admin Tools 経由で実行された
 
 ### GDPR およびデータ主体リクエストの削除ツール {#gdpr-and-data-subject-request-deletion-tool}
 
+>**注:** [GitLab.com アカウント削除のワークフロー](/handbook/support/workflows/account_deletion_access_request_workflows/#step-3-check-non-enterprise-user-paid-subscription-status)と同様に、期限が切れていない有効なサブスクリプションがある場合は、どのデータも削除しないでください。
+
 1. `/admin/customer` に移動します
-2. リスト上部の検索／フィルターボックスにメールアドレスを入力し、Enter を押します。
-3. 一致する行を見つけ、メールアドレスが完全に一致することを確認します。似たアドレスを持つ顧客が複数存在する場合があります。
-4. その行のごみ箱アイコン（**GDPR delete**）をクリックします。顧客の画面を開き、アクションタブから **GDPR delete** を選択することもできます。
+1. リスト上部の検索／フィルターボックスにメールアドレスを入力し、Enter を押します。
+1. 一致する行を見つけ、メールアドレスが完全に一致することを確認します。似たアドレスを持つ顧客が複数存在する場合があります。
+1. アカウントが見つからない場合は、Transcend の該当項目を「Not Found」に設定します。これでリクエストへの対応は完了です。以降の手順には進まないでください。
+1. CustomersDot アカウントが見つかり、かつ `Subscription` バッジが表示されている場合は、次の手順に従います。
+   1. `Zuora Subscriptions` タブをクリックします。
+   1. `End Date` と `Auto-renew` の値を確認します。`Auto-renew` が `Yes` なら自動更新は有効で、それ以外なら無効です。
+   1. **いずれかの**サブスクリプションの `End Date` が将来の日付である場合は、次の手順に従います。
+      1. Transcend でリクエストの `Details` タブに、次の形式でメモを追加します。`Cdot account has active subscription (A-S000xxxx) which expires on 202x-xx-xx; auto-renewal is <dis/en>abled - https://customers.gitlab.com/admin/customer/<ID>`
+      1. Slack の `#help-transcend` チャンネルで Bronwyn Barnett と Stephanie Ebbert の一方または両方をメンションし、リクエストにメモを追加したことを Privacy に知らせます。
+      1. GitLab.com、Zendesk、CustomersDot のアカウントは**いずれも削除しないでください**。以降の手順には進まないでください。
+1. CustomersDot アカウントが見つかったら、サブスクリプションの一覧を確認します。一覧が空の場合、または**すべての**サブスクリプションの `End Date` が過去の日付の場合は、以降の手順に進みます。
+1. メールアドレスが一致する行のごみ箱アイコン（**GDPR delete**）をクリックします。顧客の画面を開き、アクションタブから **GDPR delete** を選択することもできます。
    - 顧客 ID が必要な場合は、リストの ID 列と URL（`/admin/customer/<id>`）に表示されています。
 
 ページのタイトルは「GDPR data deletion」で、**削除は取り消せない**という赤い警告が表示されます。フォームに入力します。
@@ -195,6 +206,7 @@ Support Audit Events ページは、Support Admin Tools 経由で実行された
 3. **Reason**: `DSR` と入力します。
 4. **Type DELETE to confirm**: 大文字で正確に `DELETE` と入力します。
 5. **Permanently delete customer** をクリックします。
+6. 削除に成功したら、[削除の監査イベント](#gdpr-deletion-audit-events)の URL をコピーし、Transcend の該当項目にメモとして貼り付けてから、その項目を「Complete」に設定します。
 
 結果を確認します。
 

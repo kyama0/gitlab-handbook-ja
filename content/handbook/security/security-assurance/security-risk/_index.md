@@ -2,11 +2,11 @@
 title: "Security Risk チーム"
 description: "Security Risk チームのチャーター"
 upstream_path: /handbook/security/security-assurance/security-risk/
-upstream_sha: "ab93800e4c241789ac67785899fa20ffa1eb0854"
-translated_at: "2026-11-05T12:23:25.989927+00:00"
+upstream_sha: "60db84426cd8c717ff0748c78a8b0da9058ab5f0"
+translated_at: "2026-12-16T21:04:19.276146+00:00"
 translator: codex
 stale: false
-lastmod: "2026-11-04T20:19:30+01:00"
+lastmod: "2026-12-15T14:18:27-08:00"
 ---
 ## ミッションステートメント {#mission-statement}
 
@@ -28,7 +28,7 @@ Security Risk チームは、[セキュリティおよびテクノロジーの�
 
 ### サードパーティのセキュリティリスク管理（TPRM） {#tprm}
 
-GitLab は、AI による自動化と継続的なセキュリティモニタリングを通じて、外部関係者と共有される GitLab データのセキュリティを検証する、業界をリードする[サードパーティリスク管理（TPRM）の取り組み](/handbook/security/security-assurance/security-risk/third-party-risk-management)を維持しています。ベンダーのオンボーディングの一環として、チームは[導入後チェックリスト（PIC）](/handbook/security/security-assurance/security-risk/third-party-risk-management/#new-system-onboarding--post-implementation-controls-pic)の実施を促進し、ベンダーとの取引が開始された際に、合意されたセキュリティコントロールが導入されていることを確認します。ベンダー調達フローに TPRM プログラムをシームレスに統合することで、Privacy、Legal、IT、People Operations 間の部門横断的なコラボレーションを可能にし、透明性のあるデータに基づく意思決定、ビジネスとステークホルダーを重視した成果、GitLab の規制上の義務および[コンプライアンス義務](/handbook/security/security-assurance/security-compliance/certifications/)の遵守を促進します。このプログラムを通じて維持されるベンダーとの関係を活用し、組織全体の効率を高めます。
+GitLab は、AI による自動化と継続的なセキュリティモニタリングを通じて、外部関係者と共有される GitLab データのセキュリティを検証する、業界をリードする[サードパーティリスク管理（TPRM）の取り組み](/handbook/security/security-assurance/security-risk/third-party-risk-management/)を維持しています。ベンダーのオンボーディングの一環として、チームは[導入後チェックリスト（PIC）](/handbook/security/security-assurance/security-risk/third-party-risk-management/#new-system-onboarding--post-implementation-controls-pic)の実施を促進し、ベンダーとの取引が開始された際に、合意されたセキュリティコントロールが導入されていることを確認します。ベンダー調達フローに TPRM プログラムをシームレスに統合することで、Privacy、Legal、IT、People Operations 間の部門横断的なコラボレーションを可能にし、透明性のあるデータに基づく意思決定、ビジネスとステークホルダーを重視した成果、GitLab の規制上の義務および[コンプライアンス義務](/handbook/security/security-assurance/security-compliance/certifications/)の遵守を促進します。このプログラムを通じて維持されるベンダーとの関係を活用し、組織全体の効率を高めます。
 
 ### 資産インベントリの支援 {#asset-inventory}
 
@@ -42,7 +42,6 @@ GitLab は、AI による自動化と継続的なセキュリティモニタリ�
 |:----------:|:----------:|
 |[年次リスク評価（ARA）](/handbook/security/security-assurance/security-risk/storm-program/#storm-procedures)     |Kyle Smith|
 |[人工知能のリスク評価](/handbook/security/security-assurance/security-risk/storm-program/#risks-identified-during-risk-assessments)|Ryan Lawson|
-|[ビジネス影響分析（BIA）](/handbook/security/security-assurance/security-risk/storm-program/business-impact-analysis/)|Kyle Smith|
 |[導入後チェックリスト（PIC）](/handbook/security/security-assurance/security-risk/third-party-risk-management/#new-system-onboarding--post-implementation-controls-pic)|Ryan Lawson|
 |[重要システムの階層化（CST）](/handbook/security/security-assurance/security-risk/storm-program/critical-systems/#designating-critical-system-tiers)|Kyle Smith|
 |[統合セキュリティリスク管理（USRM）](/handbook/security/security-observations-risk-management/)|Kyle Smith|
@@ -52,7 +51,7 @@ GitLab は、AI による自動化と継続的なセキュリティモニタリ�
 |[利用規定（AUP）のイテレーション](/handbook/legal/acceptable-use-policy/) | Eric Geving |
 |TPRM データ品質と新たな要件の管理 | Eric Geving |
 |[STORM の指標と報告](/handbook/security/security-assurance/security-risk/storm-program/#risk-tracking-and-reporting)  |Kyle Smith|
-|TPRM の指標と報告     |Ryan Lawson|
+|TPRM の指標と報告|Ryan Lawson|
 |[TPRM アプリケーション統合](/handbook/security/security-assurance/security-risk/third-party-risk-management/#third-party-application-integrations)  |Ryan Lawson|
 
 ### エンゲージメントモデル {#engagement-models}

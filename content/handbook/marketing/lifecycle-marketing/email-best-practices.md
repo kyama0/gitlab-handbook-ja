@@ -5,11 +5,11 @@ twitter_image: '/images/tweets/handbook-marketing.png'
 twitter_site: "@gitlab"
 twitter_creator: "@gitlab"
 upstream_path: /handbook/marketing/lifecycle-marketing/email-best-practices/
-upstream_sha: 45c75393c11589128fb6c8af61ce5be83a8031dd
-translated_at: "2026-05-01T14:48:17Z"
+upstream_sha: 60db84426cd8c717ff0748c78a8b0da9058ab5f0
+translated_at: "2026-12-17T06:07:59+09:00"
 translator: claude
 stale: false
-lastmod: "2025-08-04T16:18:15-07:00"
+lastmod: "2026-12-16T12:40:31+05:30"
 ---
 
 ## 概要
@@ -97,9 +97,9 @@ E メールキャンペーンを送信する前に、次のことを確認して
 * 画像は E メールの目的に資するものにし、目的を損ねるものではない
 * E メールはランディングページではない
 * アクセシビリティを考慮する
-* さまざまなクライアントとモード（ダークモードなど）に対応するため、デザインチームへのヘッダー画像リクエストは透過画像である必要があります。これは、画像が E メールヘッダーに固色の背景なしでは正しく見えないことを意味します。すべてのクライアントで適切にレンダリングされないため、非透過の画像は使用できません。
+* さまざまなメールクライアントや表示モード（ダークモードなど）に対応するため、デザインチームにヘッダー画像を依頼するときは、必ず背景を透過した画像を指定してください。画像を正しく表示するには、メールのヘッダーに単色の背景が必要です。背景が透過していない画像は、一部のクライアントで正しく表示されないため使用できません。
 
-### A/B テストのベストプラクティス
+### A/B テストのベストプラクティス {#ab-testing-best-practices}
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
 テストは [A/B テストトラッカーはこちら](https://docs.google.com/spreadsheets/d/1-XQjw1A_m5N4NaW6Er2TUlMeWPS-vTPJ2cDE9ddFLpg/edit?usp=sharing) に追加してください
@@ -199,7 +199,7 @@ _GitLab ベンチマーク：0.3%_
 
 例：5/950 = 0.5% の配信停止率。
 
-## E メールテンプレート
+## E メールテンプレート {#email-templates}
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
 **詳細および E メールテンプレートの見え方については、[この Issue](https://gitlab.com/gitlab-com/marketing/demand-generation/campaigns/-/issues/3375) を参照してください**

@@ -8,9 +8,9 @@ authors: [ "@vanessaotto" ]
 owning-stage: "~devops::plan"
 toc_hide: true
 upstream_path: "/handbook/engineering/architecture/design-documents/spec_driven_development/workplan-flow/"
-upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
-lastmod: "2026-12-09T11:27:33+01:00"
-translated_at: "2026-12-11T22:13:41+09:00"
+upstream_sha: "60db84426cd8c717ff0748c78a8b0da9058ab5f0"
+lastmod: "2026-12-16T11:29:59+11:00"
+translated_at: "2026-12-17T06:13:53+09:00"
 translator: "codex"
 stale: false
 ---
@@ -69,17 +69,17 @@ sequenceDiagram
 1. ユーザーが **Plan** を選択します。フロントエンドは、`WorkItemGenerateWorkplan` ミューテーションを呼び出します。
 1. `Ai::DuoWorkflows::GenerateWorkplanService` が、ワークアイテムのプロジェクトに対して `workplan/v1` の基盤フローを開始します。フローは、Duo Agent Platform を通じて、CI または Workhorse 上で実行します（[ランタイム](#runtime)を参照）。目標には、対象のワークアイテムのみを指定します。AI Gateway にあるフローのシステムプロンプトで、計画の形式、曖昧さへの対応、質問するタイミングを定義します。
 1. 調査では、GitLab API ツールを通じて要件、コメント、リポジトリの背景情報を収集し、その結果を計画担当に渡します。どちらの段階でも、明確化のための質問を投稿してユーザーにメンションし、`input_required` 状態で一時停止できます。
-1. 明確化のための質問には、ユーザーが返信して **Continue** を選択します。フロントエンドは `WorkItemResumeWorkplan` を呼び出し、Developer 以上のロールを持つユーザーからの有効な返信を転送します。質問として含めるのは、質問のペイロードを持つフローノートのみです。進捗ノートや背景情報のリクエストは除外します。再開にスレッドの解決は必要なく、未回答の質問が再開を妨げることもありません。有効な返信がない場合、フローには、最も妥当と考えられる仮定に基づいて続行するよう指示します。
+1. 明確化のための質問には、ユーザーが返信して **Continue** を選択します。フロントエンドが `WorkItemResumeWorkplan` を呼び出すと、このミューテーションが Developer 以上のロールを持つユーザーからの有効な返信を転送します。質問として含めるのは、質問のペイロードを持つフローノートのみです。進捗ノートや背景情報のリクエストは除外します。再開にスレッドの解決は必要なく、未回答の質問が再開を妨げることもありません。有効な返信がない場合、フローには、最も妥当と考えられる仮定に基づいて続行するよう指示します。
 1. 説明に調査に十分な背景情報がない場合、どちらの段階でも `context_gate` に進みます。ユーザーは説明を追加し、**Continue** を選択します。再開サービスは元の目標を送信するため、調査は、返信がないことを推測の許可と見なすのではなく、更新されたワークアイテムを読み取ります。これは、[マージリクエスト 257208](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/257208)で実装されています。
 1. 計画担当は Workplan を書き込み、完了のコメントを投稿します。準備状況のスコアリングが利用可能な場合、同じフローが[スコアリング段階](readiness.md#computation)に進み、スコアとフィードバックを書き込みます。
 
 ウィジェットは、`generationStatus` を通じて進捗を表示します。値は、`NOT_STARTED`、`GENERATING`、`NEEDS_INPUT`、`COMPLETED`、`CANCELED`、`FAILED` のいずれかです。キャンセルは失敗と区別します（[マージリクエスト 258021](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/258021)）。実行を開始または再開すると、そのセッションを Duo ドロワーで開きます。
 
-Rails はプロジェクトごとにフローのバージョンを選択します。プロジェクトまたはルート名前空間で `dap_software_factory` フィーチャーフラグが有効な場合は、バージョン 1.3.0 を実行します。それ以外の場合は 1.1.0 を実行します（[フローの定義](https://gitlab.com/gitlab-org/gitlab/-/blob/master/ee/app/models/ai/catalog/foundational_flow/workplan/definition.rb)）。バージョン 1.3.0 では、Workplan の並列トラックを子タスクに変換し、依存関係のあるトラック間にブロッキングのリンクを設定します（[マージリクエスト 7807](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/7807)）。トラック間の依存関係が直列につながる場合は分割せず、計画を 1 つのワークアイテムに残します（[マージリクエスト 8171](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/8171)）。
+Rails がフローのバージョンを選択します。デフォルトではすべてのプロジェクトがバージョン 1.3.0 を実行します（[マージリクエスト 278587](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/278587)）。ユーザーに対して `workplan_feedback_loop` フィーチャーフラグを有効にした場合は、2.0.0 を実行します。フラグはデフォルトで無効です。プロジェクトやグループに対して有効にしても、バージョンは変わりません（[マージリクエスト 278589](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/278589)、[フローの定義](https://gitlab.com/gitlab-org/gitlab/-/blob/master/ee/app/models/ai/catalog/foundational_flow/workplan/definition.rb)）。バージョン 1.3.0 と 2.0.0 では、Workplan の並列トラックを子タスクに変換し、依存関係のあるトラック間にブロッキングのリンクを設定します（[マージリクエスト 7807](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/7807)）。トラック間の依存関係が直列につながる場合は分割せず、計画を 1 つのワークアイテムに残します（[マージリクエスト 8171](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/8171)）。親が非公開のワークアイテムなら、子タスクも非公開で作成します（[マージリクエスト 8653](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/8653)）。フローが計画の分割を試みても子タスクを 1 件も作成できなかった場合、結果を知らせるノートでは、部分的な成功ではなく分割の失敗として報告します。フローの実行自体は失敗扱いになりません（[マージリクエスト 8655](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/8655)）。
 
 ## ランタイム {#runtime}
 
-フローは GitLab API ツールを通じてのみリポジトリを読み取るため、`workplan/v1` はコーディング環境を宣言せず、リポジトリのクローンも必要としません。セッションのユーザーに対して `workplan_on_workhorse` フィーチャーフラグが有効な場合、フローはクローンなしで Workhorse 上で実行します。フラグが無効な間は、クローンを伴う CI で実行します。このフラグはデフォルトでは無効で、GitLab のチームメンバーに対しては有効です（[マージリクエスト 267832](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/267832)、[展開を追跡する Issue 639663](https://gitlab.com/gitlab-org/gitlab/-/work_items/639663)）。
+フローは GitLab API ツールを通じてのみリポジトリを読み取るため、`workplan/v1` はコーディング環境を宣言せず、リポジトリのクローンも必要としません。セッションのユーザーに対して `workplan_on_workhorse` フィーチャーフラグが有効な場合、フローはクローンなしで Workhorse 上で実行します。フラグが無効な間は、クローンを伴う CI で実行します。このフラグは `beta` フラグで、GitLab.com では有効、それ以外ではデフォルトで無効です。GA に先立ち `duo_workflow_execute_forward_client_ip` と同時にデフォルトで有効化するまでは、この設定を維持します。後者のフラグにより、IP 制限があるグループでもサーバー側のフローを実行できます。IP 制限を使う GitLab Self-Managed の管理者は、両方のフラグを有効にする必要があります（[マージリクエスト 279955](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/279955)、[Issue 639778](https://gitlab.com/gitlab-org/gitlab/-/work_items/639778)）。Workhorse 上でも CI と同様に Agent Platform フローのモデルと設定を使うため、その設定が無効であれば実行を拒否します（[マージリクエスト 280032](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/280032)）。`gitlab-org/gitlab` での実行時間の中央値は、CI の 8.2 分に対して Workhorse では 5.2 分でした。より小規模なプロジェクトでは、ほとんど差がありませんでした（[マージリクエスト 267832](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/267832)、[展開を追跡する Issue 639663](https://gitlab.com/gitlab-org/gitlab/-/work_items/639663)）。
 
 - どちらのランタイムでも、起動前に実行時の ID とサービスアカウントのプロジェクトメンバー資格を確定します。フローのサービスアカウントがプロジェクトメンバーでない場合に、Workhorse での実行がエラーを知らせずに失敗することはなくなりました（[マージリクエスト 268477](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/268477)）。
 - 再開時はセッション所有者のランタイムに従うため、チームメンバーが **Continue** を選択しても、同じランタイムを使用します。
@@ -91,9 +91,10 @@ Rails はプロジェクトごとにフローのバージョンを選択しま�
 - **ワークアイテムごとに単一のフロー**：1 つのワークアイテムには、終了状態にない Workplan フローを 1 つだけ保持できます。排他的なリースにより、2 つの同時リクエストが両方ともフローを開始することを防ぎます。
 - **ワークアイテム間でのフローの同時実行**：異なるワークアイテムのフローは同時に実行できるため、ユーザーは複数のワークアイテムを並列に詳細化できます。
 - **権限**：生成時と再開時には、`generate_work_item_agent_plan` と `update_work_item` の両方を確認します（[マージリクエスト 259719](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/259719)）。フローの開始に必要な `create_duo_workflow_for_ci` 権限がないユーザーには、`generate_work_item_agent_plan` は付与されません。そのため再開時にも、開始時と同様に、再開するユーザー自身に GitLab Duo のシートがあるか、Duo Agent Platform を利用できるか、フローを実行するための最低限のロールを持っているかを確認します（[マージリクエスト 277349](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/277349)）。再開後のターンは、引き続き元のフロー所有者として実行します。
+- **再開時のチェック**：開始時と同様に、プロジェクトで基盤フローが無効な場合、そのプロジェクトで `workplan/v1` が有効になっていない場合、またはルート名前空間でフローがブロックされている場合は再開を拒否します（[マージリクエスト 277402](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/277402)）。回答が再開時の目標に収まる上限を超える場合は、最新の回答を途中で切らず、直近に回答した質問を優先して目標に含めます（[マージリクエスト 278622](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/278622)）。
 - **回答の資格**：再開サービスが取り込むのは、再開可能なロールと同じ、Developer 以上のロールを持つユーザーの返信だけです。スレッドが解決されたかどうかにかかわらず、有効な返信を収集します。一方、質問カウンターはスレッドの解決状況を使います。両者を整合させる作業は、[Issue 631546](https://gitlab.com/gitlab-org/gitlab/-/work_items/631546)で追跡しています。
 - **プロジェクトのワークアイテムのみ**：フローはプロジェクトのコンテキストで実行するため、グループレベルのワークアイテムには対応していません。
-- **ツールの承認**：フローが使用するツールは事前に承認する必要があるため、フローはツールの承認のために停止しません。承認するツールを限定するために、専用の Workplan ツールが必要になる可能性があります。
+- **ツールの承認**：フローが使用するツールは事前に承認する必要があるため、フローはツールの承認のために停止しません。承認するツールを限定するために、専用の Workplan ツールが必要になる可能性があります。バージョン 1.2.0、1.3.0、2.0.0 の計画担当から汎用の `gitlab_graphql` ツールを外したため、フローが GitLab のデータを読み取る手段はワークアイテム用とリポジトリ用のツールに限られます（[マージリクエスト 8668](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/8668)）。Workplan セッションに内部ノートを渡さないようにする変更はレビュー中です（[マージリクエスト 279033](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/279033)）。
 - **人の入力を求めるゲート**：調査、計画、背景情報の各ゲートでは、外部でのやり取りを使います。ユーザーがワークアイテムで操作し、明示的に再開します。これらは、セッションドロワーでのツール呼び出しの承認や却下を求めるリクエストではありません。
 - **可観測性**：フローには LangSmith による計測を組み込んでいます。追跡イベントは、[Issue 631134](https://gitlab.com/gitlab-org/gitlab/-/work_items/631134)で追跡しています。生成の実行には、独自のワークフローソースタイプである `work_item_workplan`（GraphQL では `WORK_ITEM_WORKPLAN`）を使います。これはフロートリガーや、`work_item_plan_to_merge_request` で追跡する **Implement** への引き渡しとは別です（[マージリクエスト 263691](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/263691)）。再開時には独自のイベントを送信します。このイベントには、実行を開始したユーザーではなく **Continue** を選択したユーザーを記録し、回答を送信したか、回答なしだったか、背景情報のリクエストだったかを示すラベルを付けます（[マージリクエスト 268657](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/268657)）。
 

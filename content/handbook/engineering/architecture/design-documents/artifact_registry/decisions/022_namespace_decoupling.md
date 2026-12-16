@@ -4,9 +4,9 @@ owning-stage: "~devops::package"
 description: "不変なスラッグと仮想アンカータプルを持つ内部ネームスペースエンティティを導入し、Artifact Registry を Rails の内部識別子から切り離す提案"
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/artifact_registry/decisions/022_namespace_decoupling/
-upstream_sha: "3494601596baea9f2d760c9889c6bc09922c66b8"
-lastmod: "2026-12-02T10:24:55+01:00"
-translated_at: "2026-12-09T21:04:00+00:00"
+upstream_sha: "60db84426cd8c717ff0748c78a8b0da9058ab5f0"
+lastmod: "2026-12-16T10:29:37+01:00"
+translated_at: "2026-12-17T06:11:52+09:00"
 translator: claude
 stale: false
 ---
@@ -104,7 +104,10 @@ Self-Managed と Dedicated では、有効化時にグループのアンカー�
 - 使用量上限によるブロック（ネームスペースが使用量上限に達した状態。[ADR-010](010_data_retention.md#usage-limit-block)を参照）。
 
 ある条件を適用または解除しても、ほかの条件は変わらないため、複数の条件を同時に適用できます。
-利用停止中、または使用量上限でブロックされたネームスペースは、読み取り（pull）を提供し、書き込み（push）を拒否します。
+利用停止中のネームスペースは、読み取り（pull）を受け付けますが、push や削除を含むすべての書き込みを拒否します。
+使用量上限でブロックされたネームスペースは、読み取り（pull）と削除を受け付け、それ以外の書き込みをすべて拒否します。
+使用量上限によるブロックだけが適用されている場合、一括削除も可能で、パージ処理が削除済みデータの領域を解放します。
+複数の条件が適用される場合は、最も制限の厳しい条件に従います。そのため、使用量上限によるブロックとほかの条件が同時に適用されているネームスペースは、一括削除を含むすべての削除を拒否します。
 それ以外のイベントや条件では、すべてのサービスを停止します。
 各条件での課金と保持の適用方法は、[ADR-010](010_data_retention.md#billing-and-retention-by-condition)で定めます。
 Artifact Registry は、各条件を保存し、Rails のキャッシュに関係なく、リクエストごとにステータスを適用し、API で公開します（[スラッグの検出](#slug-discovery)を参照）。

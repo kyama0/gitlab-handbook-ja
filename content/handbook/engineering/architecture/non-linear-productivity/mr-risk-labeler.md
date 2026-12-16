@@ -2,9 +2,9 @@
 title: "MR Risk Labeler"
 description: "MR Risk Labeler がマージリクエストを低・中・高リスクに評価する方法と、その評価によるレビュー・承認担当者の変化。"
 upstream_path: /handbook/engineering/architecture/non-linear-productivity/mr-risk-labeler/
-upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
-lastmod: "2026-12-02T18:56:26-06:00"
-translated_at: "2026-12-12T08:13:22+09:00"
+upstream_sha: "60db84426cd8c717ff0748c78a8b0da9058ab5f0"
+lastmod: "2026-12-15T21:45:31-06:00"
+translated_at: "2026-12-17T06:11:52+09:00"
 translator: codex
 stale: false
 ---
@@ -17,7 +17,7 @@ Compliance が支持するエージェントによる承認経路はこれです
 
 ## 評価があなたにとって意味すること {#what-the-rating-means-for-you}
 
-![作成者とリスク別のマージ条件。低リスクの場合、@gitlab-bot が承認し、作成者がメンテナーまたはマージグループのメンバーであれば自分でマージできます。それ以外の作成者の場合はマージ権限を持つ人がレビューなしでマージします。中リスクの場合、メンテナー向けの経路を採用するプロジェクトでは、GitLab Duo、続いて @gitlab-bot が承認した後、メンテナーまたはマージグループのメンバーである作成者が自分でマージできます。それ以外の作成者には人間のメンテナーによる承認が必要です。高リスクの場合、作成者単独でのマージはできず、人間のメンテナーが承認します。](/images/handbook/engineering/architecture/non-linear-productivity/mr-self-merge-risk-matrix.svg)
+![作成者とリスク別のマージ条件。低リスクの場合、@gitlab-bot が承認し、作成者がメンテナーまたはマージグループのメンバーであれば自分でマージできます。それ以外の作成者の場合はマージ権限を持つ人がレビューなしでマージします。中リスクの場合、メンテナー向けの経路では、GitLab Duo、続いて @gitlab-bot が承認した後、メンテナーまたはマージグループのメンバーである作成者が自分でマージできます。それ以外の作成者には人間のメンテナーによる承認が必要です。高リスクの場合、作成者単独でのマージはできず、人間のメンテナーが承認します。](/images/handbook/engineering/architecture/non-linear-productivity/mr-self-merge-risk-matrix.svg)
 
 | 作成者 | 低リスク | 中リスク | 高リスク |
 | --- | --- | --- | --- |
@@ -75,7 +75,7 @@ Compliance が支持するエージェントによる承認経路はこれです
 [`triage-ops`](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/triage/processor/mr_approval_flow/reconcile_approval.rb) が `@gitlab-bot` として承認します。承認の根拠にするのは、`triage-ops` 自身が開始した実行による、現在のコミットの最新評価だけです。プロジェクト別の設定は [`config/mr_approval_flow.yml`](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/config/mr_approval_flow.yml) にあります。評価するマージリクエストの範囲（`scopes`）、`@gitlab-bot` が承認するかどうか（`approve`）、さらに自動マージを設定する範囲（`auto_merge`）を定めます。
 
 - **低リスク：** `@gitlab-bot` が承認します。作成者にマージ権限があれば自分でマージでき、なければ権限を持つ別の人がレビューなしでマージします。プロジェクトの `auto_merge` 設定の対象であれば、`@gitlab-bot` は自動マージも設定します。`gitlab-org/gitlab` ではボットによる依存関係更新のみが対象です。
-- **メンテナー向けの経路：** 低リスクまたは中リスクのマージリクエストで、作成者がプロジェクトの Maintainer または Owner 権限を持つ場合、GitLab Duo が評価対象のコミットを承認した後に `@gitlab-bot` が承認します。ただし、レビュアーが変更を要求しておらず、`@gitlab-bot` または GitLab Duo によるコミットがなく、フォークからのマージリクエストでもないことが条件です。権限は直接付与、親グループからの継承、招待されたグループ経由のいずれでも構いません。`gitlab-org/gitlab` の `master` が対象であれば、マージグループの直接のメンバーもこの経路を利用できます。マージは作成者が実行します。この経路が稼働するのは、`gitlab-org/gitlab` のように `config/mr_approval_flow.yml` で `maintainer_path` を設定したプロジェクトで、かつ `triage-ops` の CI/CD 変数 `MR_RISK_MAINTAINER_PATH` が `1` の場合だけです。[条件の一覧](#can-i-merge-my-own-medium-risk-merge-request)は FAQ を参照してください。
+- **メンテナー向けの経路：** 低リスクまたは中リスクのマージリクエストで、作成者がプロジェクトの Maintainer または Owner 権限を持つ場合、GitLab Duo が評価対象のコミットを承認した後に `@gitlab-bot` が承認します。ただし、レビュアーが変更を要求しておらず、`@gitlab-bot` または GitLab Duo によるコミットがなく、フォークからのマージリクエストでもないことが条件です。権限は直接付与、親グループからの継承、招待されたグループ経由のいずれでも構いません。`gitlab-org/gitlab` の `master` が対象であれば、マージグループの直接のメンバーもこの経路を利用できます。マージは作成者が実行します。`@gitlab-bot` が低リスクのマージリクエストを承認するすべてのプロジェクトでは、`config/mr_approval_flow.yml` で `maintainer_path` も設定しています。ラベラーが本運用に入っていないプロジェクトでは何も自動承認されません。この経路が稼働するのは、`triage-ops` の CI/CD 変数 `MR_RISK_MAINTAINER_PATH` が `1` の場合だけです。[条件の一覧](#can-i-merge-my-own-medium-risk-merge-request)は FAQ を参照してください。
 
 プッシュまたはターゲットブランチの変更があると、承認は直ちに取り消されます。ドラフトへの切り替え、評価ラベルの削除、`~"automation:prevent-risk-flow"` または `~"Community contribution"` の追加でも同様です。メンテナー向けの経路では、GitLab Duo の承認が無効になった場合や、レビュアーが変更を要求した場合にも承認が取り消されます。
 
@@ -105,7 +105,8 @@ Compliance が支持するエージェントによる承認経路はこれです
 
 Maintainer の経路で、以下をすべて満たす場合に限ります。
 
-- プロジェクトでメンテナー向けの経路が有効になっていること。`gitlab-org/gitlab` は該当します。[`config/mr_approval_flow.yml`](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/config/mr_approval_flow.yml) の `maintainer_path` を確認してください。
+- プロジェクトでラベラーが本運用中であること。直近の評価でマージリクエストに `test-` 接頭辞のない[ラベル](#labels)が付いていること。
+- プロジェクトの [`config/mr_approval_flow.yml`](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/config/mr_approval_flow.yml)に `approve: true` と `maintainer_path` が設定されていること。`@gitlab-bot` が低リスクのマージリクエストを承認するすべてのプロジェクトが該当します。
 - `triage-ops` の CI/CD 変数 `MR_RISK_MAINTAINER_PATH` が `1` であること。
 - プロジェクトの Maintainer または Owner 権限があること。直接付与、親グループからの継承、招待されたグループ経由のいずれでも構いません。`gitlab-org/gitlab` の `master` 宛てのマージリクエストでは、マージグループの直接のメンバーも対象です。
 - GitLab 上でターゲットブランチへのマージ権限があること。

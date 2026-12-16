@@ -2,11 +2,11 @@
 title: "Go to Market"
 description: "オペレーション、手順、ドキュメント"
 upstream_path: /handbook/sales/field-operations/gtm-resources/
-upstream_sha: "12c9c6e2b0f46bab342e8bf3c1762c9400af90df"
-translated_at: "2026-12-02T06:06:39+09:00"
+upstream_sha: "60db84426cd8c717ff0748c78a8b0da9058ab5f0"
+translated_at: "2026-12-16T21:06:32.589465+00:00"
 translator: claude
 stale: false
-lastmod: "2026-12-01T02:16:55Z"
+lastmod: "2026-12-16T14:14:35+01:00"
 ---
 
 ---
@@ -911,7 +911,7 @@ Renewal ビジネスは、サブスクリプションに以前支払われたド
     - "No" の場合、参照になる議論は後日再開できます。
   - $25k 未満のオポチュニティ、または Starter エディションについては、標準条件の変更は受け入れられません。
   - 上記の閾値を満たす場合、標準条件の変更リクエストは、[こちら](/handbook/sales/field-operations/order-processing/#process-for-agreement-terms-negotiations-when-applicable-and-contacting-legal) で見つかるプロセスに従って Salesforce で legal ケースを作成して Legal に送信する必要があります。
-  - アカウントが独自のペーパーを使用したい場合、オポチュニティが $100k を超える場合のみリクエストが受け入れられ、リクエストは [こちら](/handbook/sales/field-operations/order-processing/#request-for-gitlab-review-of-customer-edits-to-gitlab-template-or-review-of-customer-agreement-template) で見つかるプロセスに従って Salesforce で Legal ケースを作成して Legal に送信する必要があります。
+  - 顧客が自社の契約書式を使いたい場合、その要望を検討するのは商談金額が 10 万ドルを超える場合に限ります。[顧客による修正案または顧客の契約テンプレートのレビューを GitLab に依頼する手順](/handbook/sales/field-operations/order-processing/#request-for-gitlab-review-customer-edits-to-gitlab-template-or-customer-agreement-template)に従い、Salesforce で Legal ケースを作成して Legal に依頼してください。
 
 **6-Awaiting Signature**: 見込み顧客または顧客が提案で概説された条件に口頭で同意し、署名のために提出しました。
 

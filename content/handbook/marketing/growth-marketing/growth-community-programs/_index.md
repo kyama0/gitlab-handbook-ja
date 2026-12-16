@@ -2,11 +2,11 @@
 title: "Growth Community Programs"
 description: "Growth Community Programs は、関係性を魅力的なストーリーと収益に変え、コミュニティ、戦略的アカウント、アドボカシーを横断する成長の好循環を生み出すことで、将来のお客様を育て、現在のお客様を活性化します。"
 upstream_path: /handbook/marketing/growth-marketing/growth-community-programs/
-upstream_sha: 9e86f098ae65daef23f14ddf0e7d8172bd565a6b
-translated_at: "2026-10-04T21:11:10+00:00"
+upstream_sha: 60db84426cd8c717ff0748c78a8b0da9058ab5f0
+translated_at: "2026-12-17T06:07:59+09:00"
 translator: claude
 stale: false
-lastmod: "2026-10-02T18:07:11Z"
+lastmod: "2026-12-16T00:10:05Z"
 ---
 
 ## チームを紹介
@@ -153,6 +153,10 @@ Growth Community Programs チームは、Content, Brand, and Design とパート
 四半期あたり 3 件のお客様ストーリー、年間 2 件のマーキー動画の制作を目指します。選定と優先順位付けのプロセスにより、適切なストーリーを適切なフォーマットで伝えることができます。選定基準はクロスファンクショナルな協業と戦略的整合性によって決定された GTM ゴールに基づき、アカウントサイズ、ライセンス種別とユーザー数、ユースケースに応じて優先順位を付けます。
 
 > **魅力的なストーリーを持つお客様がいますか?** [Customer Success Story Idea Submission Form](https://docs.google.com/forms/d/e/1FAIpQLSf3ygW-CCJ_I3nZSwvI0ZUxCJt2M3Rrd9B0LF1oTRPc9GujJA/viewform) に記入して、お客様にスポットライトを当てるお手伝いをしてください。
+
+#### カスタマーストーリーの制作手順
+
+カスタマーストーリーの候補を見つけ、優先順位を付け、事例を制作してさらに展開するまでの流れは、[カスタマーストーリーの制作手順](https://drive.google.com/file/d/18QoRqmg2WiRteB6r_OlixukEh5KYNkTM/view?usp=drive_link)をご覧ください。
 
 #### カスタマーストーリーテンプレート {#customer-stories-template}
 

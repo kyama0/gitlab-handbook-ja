@@ -8,9 +8,9 @@ authors: [ "@fredericcaplette" ]
 owning-stage: "~devops::plan"
 toc_hide: true
 upstream_path: "/handbook/engineering/architecture/design-documents/spec_driven_development/readiness/"
-upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
-lastmod: "2026-12-09T11:27:33+01:00"
-translated_at: "2026-12-11T22:13:41+09:00"
+upstream_sha: "60db84426cd8c717ff0748c78a8b0da9058ab5f0"
+lastmod: "2026-12-16T11:29:59+11:00"
+translated_at: "2026-12-17T06:13:53+09:00"
 translator: "codex"
 stale: false
 ---
@@ -31,7 +31,7 @@ SDD の詳細は、[Spec-Driven Development](_index.md)を参照してくださ�
 
 ## スコアリングモデル {#scoring-model}
 
-スコアは、0 〜 100 の数値です。スコアリング段階では、保存済みの Workplan を、ワークアイテムの説明とコメントに照らして評価します。スーパーバイザーは、3 名の評価者による 2 回の評価を調整します。
+スコアは、0 〜 100 の数値です。バージョン 1.1.0 〜 1.3.0 のスコアリング段階では、保存済みの Workplan を、ワークアイテムの説明とコメントに照らして評価します。スーパーバイザーは、3 名の評価者による 2 回の評価を調整します。
 
 1. ルーブリック評価者は、網羅性、根拠、具体性、実現可能性と順序、完全性を採点します。網羅性の評価者は、要件と計画の手順を双方向に対応付けます。反証を試みる評価者は、誤った前提、誤った対象、問題を解決しなくても達成できてしまう成功基準がないか調べます。
 1. 3 名の検証者が、それぞれの発見を突き合わせて再評価します。スーパーバイザーは、修正されたスコアをまとめ、重大な欠陥が残っている可能性がある、または残っていることが確認された場合に、結果に上限を設けます。
@@ -40,9 +40,26 @@ SDD の詳細は、[Spec-Driven Development](_index.md)を参照してくださ�
 
 スーパーバイザーは、影響の大きい順に、Markdown で推奨事項も記述します。推奨事項は最大 3 件とし、一覧を埋めるために問題を作り上げることはしません。ゲートが作動した場合のゲートによる修正事項と、検証者が確認した指摘は、ブロッキングとしてマークします。ブロッキングの項目を先に並べ、3 件に絞る際にはブロッキングでない項目から削り、軽微な短所は省きます。スコアリングを実行するたびにフィードバックを書き込み、実際に有用な推奨事項がない場合は空の文字列を使うため、新しいスコアは常に以前のフィードバックを置き換えます（[マージリクエスト 7554](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/7554)）。実装は、[Workplan のスコアリング設定](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/blob/main/duo_workflow_service/agent_platform/v1/flows/configs/workplan/1.1.0.yml)にあります。さらなる簡素化は、[Issue 2913](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/work_items/2913)で追跡しています。
 
+`workplan_feedback_loop` フィーチャーフラグで有効になるフローのバージョン 2.0.0 では、バージョン 1.1.0 〜 1.3.0 でスーパーバイザーと検証者が行っていた評価を使いません。計画を保存・公開する前に採点します。反証を試みる評価者と採点担当が評価し、あらかじめ定めたルールで判定して、スコア、フィードバック、告知内容を決めます。スコアは 5 項目の評価点の合計で、レビューの結果に応じて上限を設けます。
+
+| レビュー結果 | スコアの上限 |
+| -------------- | --- |
+| 反証を試みる評価者が指摘した欠陥が証拠に基づいて確認され、修正方法が不明 | 20 |
+| 反証を試みる評価者が指摘した欠陥が証拠に基づいて確認され、修正方法が判明 | 50 |
+| 欠陥の有無について結論が出ていないか、採点担当から指摘があり、いずれの場合も証拠がある | 75 |
+| ブロッキングでない指摘が 3 件以上 | 85 |
+| ブロッキングでない指摘が 2 件 | 90 |
+| ブロッキングでない指摘が 1 件 | 95 |
+
+欠陥の有無について結論が出ていない場合や、採点担当から指摘があった場合に、その項目をブロッキングとするのは、採点担当が証拠を示したときだけです。採点担当はアクセス権のあるほかの GitLab プロジェクトも読み取れます（[マージリクエスト 8721](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/8721)）。計画を告知するコメントには、数値の代わりに準備状況のレベルを記載します（[マージリクエスト 8762](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/8762)）。採点のタイミングは[算出](#computation)を参照してください（[マージリクエスト 8642](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/8642)、[バージョン 2.0.0 の Workplan のスコアリング設定](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/blob/main/duo_workflow_service/agent_platform/v1/flows/configs/workplan/2.0.0.yml)）。
+
 ## 算出 {#computation}
 
-スコアリングは、別のワークフローを起動するのではなく、計画担当が計画を書いた後に、[非同期 Workplan フロー](workplan-flow.md)の内部で実行します。スコアリング段階では、保存済みのワークアイテムとシステムノート以外のノートを取得して評価し、スコアとフィードバックのみを書き込みます。計画は書き換えません（[マージリクエスト 7039](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/7039)）。スコアリングに必要な取得が失敗した場合は、スコアリング段階を終了し、正常に書き込まれた計画の生成実行を失敗扱いにはしません。
+スコアリングは、別のワークフローを起動せずに、[非同期 Workplan フロー](workplan-flow.md)の内部で実行します。
+
+バージョン 1.1.0 〜 1.3.0 では、計画担当が計画を書き込んだ後に採点します。スコアリング段階では、保存済みのワークアイテムとシステムノート以外のノートを取得して評価し、スコアとフィードバックのみを書き込みます。計画は書き換えません（[マージリクエスト 7039](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/7039)）。スコアリングに必要な取得が失敗した場合は、スコアリング段階を終了し、正常に書き込まれた計画の生成実行を失敗扱いにはしません。
+
+バージョン 2.0.0 では計画を保存する前に採点します。採点と最大 1 回の修正を終えてから、1 回の `update_work_item` ステップで計画、スコア、フィードバックを一緒に書き込みます。採点に必要なデータの取得に失敗した場合は、スコアなしで計画を書き込みます。いずれかの回でエージェントが失敗した場合や、2 回目の判定に失敗した場合は、実行全体が失敗し、計画を含めて何も書き込みません（[マージリクエスト 8642](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/8642)）。
 
 スコアとフィードバックは Workplan とともに保存し、`readinessScore`、`readinessScoreFeedback`、`readinessScoreFeedbackHtml` を通じて公開します。AI Gateway のワークアイテムツールは、スコアとフィードバックの両方を永続化します（[マージリクエスト 7144](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/7144)）。Duo のワークアイテムツール、MCP、GraphQL など、どの呼び出し元からでも、フィードバックを伴わずにスコアが書き込まれた場合、バックエンドは保存済みのフィードバックを消去します。これにより、新しいスコアの横に以前の推奨事項が残るのを防ぎます（[マージリクエスト 273517](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/273517)）。MCP ワークアイテムツールはスコアに対応しています。フィードバックへの対応は、引き続き [Issue 627234](https://gitlab.com/gitlab-org/gitlab/-/work_items/627234)で別途追跡しています。
 
@@ -64,7 +81,7 @@ Implementation ウィジェットは、ゼロを含む数値のスコアがあ�
 
 スコアがない場合、Readiness セグメントには、実験的な `readinessScoreStatus` フィールドが示すステータスを表示します。このフィールドはスコアと最新の `workplan/v1` の実行に基づき、`EVALUATING`、`EVALUATED`、`FAILED`、`CANCELED`、`NOT_EVALUATED` のいずれかを返します（[マージリクエスト 262079](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/262079)）。フローがスコアを算出している間は **Evaluating...** を表示します。**Evaluation failed**、**Evaluation canceled**、**Not evaluated** の各状態では、再試行の方法をツールチップで案内します（[マージリクエスト 264958](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/264958)、[Issue 642079](https://gitlab.com/gitlab-org/gitlab/-/work_items/642079)）。
 
-このフィールドが `EVALUATING` を返すのは、実行中のフローが計画を書き込んだ後だけです（[マージリクエスト 274505](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/274505)）。そのため、ページを再読み込みすると、スコアの算出中もウィジェットに **Ready for review** と **Implement** が表示されます。計画を再生成するときは、新しい計画が保存されるまで Readiness は非表示です（[マージリクエスト 274908](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/274908)）。実行が失敗またはキャンセルされた後に計画を手動で編集しても、`FAILED` または `CANCELED` を返す場合があります（[Issue 640164](https://gitlab.com/gitlab-org/gitlab/-/work_items/640164)）。
+このフィールドが `EVALUATING` を返すのは、実行中のフローが計画を書き込んだ後だけです（[マージリクエスト 274505](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/274505)）。そのため、ページを再読み込みすると、スコアの算出中もウィジェットに **Ready for review** と **Implement** が表示されます。ここまでの動作はバージョン 1.1.0 〜 1.3.0 のものです。バージョン 2.0.0 では計画とスコアを一緒に書き込むため、**Evaluating...** が表示されるのは一瞬です（[マージリクエスト 8642](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/8642)）。2.0.0 向けにステータスの判定処理を変更する必要があるかどうかは、まだ追跡していません。計画を再生成するときは、新しい計画が保存されるまで Readiness は非表示です（[マージリクエスト 274908](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/274908)）。実行が失敗またはキャンセルされた後に計画を手動で編集しても、`FAILED` または `CANCELED` を返す場合があります（[Issue 640164](https://gitlab.com/gitlab-org/gitlab/-/work_items/640164)）。
 
 ## 動作 {#behavior}
 
@@ -81,6 +98,6 @@ Implementation ウィジェットは、ゼロを含む数値のスコアがあ�
 ## 未解決の質問 {#open-questions}
 
 - 計画生成前にもスコアリングするかどうか。独立した `readiness_score/v1` フロー、その `workItemGenerateReadinessScore` ミューテーション、および `readiness_score_on_workhorse` フラグを削除したため、スコアリングは `workplan/v1` 内でのみ実行します。独立したスコアリングが必要になれば、専用フローを再導入できます（[マージリクエスト 271836](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/271836)）。
-- Workplan フロー自体がフィードバックをどう反映するか。合意した最初のステップでは、人が計画を確認する前にフィードバックを計画担当へ戻し、計画を 1 回改善します（[Issue 3609](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/work_items/3609)）。計画担当は、自分で対応できるフィードバック（`agent_actionable`）を反映し、ユーザーの入力が必要なフィードバック（`user_input_required`）については前提とした内容を Workplan に記録します。その後、フローがもう一度スコアを算出します。新しいフローはバージョン 1.3.0 を基に構築し、2.0.0 として公開します。前提とした内容をユーザーに表示する作業は、[Issue 3920](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/work_items/3920)で追跡しています。人の入力を必要とするフィードバックが残った場合にフローを一時停止することと、その判断にしきい値を用いるかどうかは、[Issue 4009](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/work_items/4009)で検討しています。
+- Workplan フロー自体がフィードバックをどう反映するか。バージョン 2.0.0 では、`workplan_feedback_loop` フィーチャーフラグを有効にすると、人が計画を確認する前に、レビュー結果を再計画担当に 1 回戻します（[Issue 3609](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/work_items/3609)、[マージリクエスト 8642](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/8642)）。最初のレビューにブロッキングの指摘があれば、再計画担当が計画を修正し、修正後の計画を再度レビューして採点します。対象範囲を広げるか、人にしか答えられない質問への回答を得なければ指摘に対応できない場合は、計画を維持し、その判断を「Assumptions」に記録します。フィードバックには計画で前提とした内容を列挙します。このバージョンは 1.3.0 を基にしています。前提とした内容をユーザーに表示する作業は、[Issue 3920](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/work_items/3920)で追跡しています。人の入力を必要とするフィードバックが残った場合にフローを一時停止することと、その判断にしきい値を用いるかどうかは、[Issue 4009](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/work_items/4009)で検討しています。
 - 引き渡し前の警告に対するデフォルトのしきい値。
 - スコアの履歴を保存するか、現在のスコアのみを保存するか。

@@ -2,11 +2,11 @@
 title: "Channel Sales マネージャーオペレーティングリズム"
 description: "成功するマネジメントには、オンボーディング、ジョイントパートナービジネスプランのレビュー、地域セールスリーダーとの連携、コーチング、キャリア開発、パフォーマンスマネジメントが含まれます"
 upstream_path: /handbook/sales/manager-operating-rhythm/channel-sales/
-upstream_sha: 1e195b58b9f249ff10bd0e705106c320fee86141
-translated_at: "2026-05-11T00:00:00Z"
+upstream_sha: 60db84426cd8c717ff0748c78a8b0da9058ab5f0
+translated_at: "2026-12-16T21:04:19.285131+00:00"
 translator: claude
 stale: false
-lastmod: "2024-06-27T22:14:31+00:00"
+lastmod: "2026-12-16T14:14:35+01:00"
 ---
 
 ## 概要
@@ -74,7 +74,7 @@ GitLab Channel Sales チーム内では、半期ごとに個人パフォーマ�
 
 ### チーム評価
 
-最後になりましたが、Channel Sales リーダーはまた、[Performance / Growth Matrix](/handbook/people-group/talent-assessment/#the-performancegrowth-matrix) に従って毎年チームを評価し（リスクのある、およびハイポテンシャルなチームメンバーの特定を含む）、リソースニーズを積極的に特定し、後継者プランを定義します。
+最後になりましたが、Channel Sales リーダーはまた、[Performance / Growth Matrix](/handbook/people-group/talent-assessment/#the-performancegrowth-potential-matrix)に従って毎年チームを評価し（リスクのある、およびハイポテンシャルなチームメンバーの特定を含む）、リソースニーズを積極的に特定し、後継者プランを定義します。
 
 ## 可視性
 

@@ -3,9 +3,9 @@ title: "GitLab ラップトップ管理"
 aliases:
   - /handbook/security/corporate/end-user-services/laptop-management/
 upstream_path: /handbook/eta/corporate-it/end-user-services/laptop-management/
-upstream_sha: "c9949657c5872e30f062664ae031e45198aa8562"
-lastmod: "2026-10-23T12:38:14-05:00"
-translated_at: "2026-10-23T21:05:36+00:00"
+upstream_sha: "60db84426cd8c717ff0748c78a8b0da9058ab5f0"
+lastmod: "2026-12-16T07:26:45-05:00"
+translated_at: "2026-12-17T06:09:44+09:00"
 translator: codex
 stale: false
 ---
@@ -58,7 +58,7 @@ Linux は macOS の代替として利用できますが、サポートが限定�
 
 * **Fleet 登録：** すべての Linux エンドポイントには、[Fleet](#fleet)がインストールされている必要があります。
 * **EDR エージェント：** CrowdStrike または SentinelOne が必要です（Fleet 経由で自動インストールされます）。
-  * **SentinelOne：** オランダ、ドイツ、イタリア、オーストリア、フランス。
+  * **SentinelOne：** オランダ、ドイツ、イタリア、オーストリア。
   * **CrowdStrike：** その他すべての地域。
 * **フルディスク暗号化：** LUKS 暗号化が必要です。
 * **自己管理：** セキュリティパッチとバージョンアップグレードを含め、Linux 環境を維持する責任があります。

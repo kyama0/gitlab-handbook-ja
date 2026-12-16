@@ -1,16 +1,16 @@
 ---
 title: "SentinelOne エンドポイント検出と対応 (EDR)"
 upstream_path: /handbook/security/corporate/systems/sentinelone/
-upstream_sha: "c9949657c5872e30f062664ae031e45198aa8562"
-translated_at: "2026-10-23T21:08:25+00:00"
+upstream_sha: "60db84426cd8c717ff0748c78a8b0da9058ab5f0"
+translated_at: "2026-12-16T21:04:19.279235+00:00"
 translator: codex
 stale: false
-lastmod: "2026-10-23T12:38:14-05:00"
+lastmod: "2026-12-16T07:26:45-05:00"
 ---
 
 ## 概要 {#overview}
 
-GitLab では、オランダ、ドイツ、イタリア、オーストリア、フランスを拠点とするチームメンバーのエンドポイント (チームメンバーのラップトップ) の検出と対応 (EDR) に [SentinelOne](https://www.sentinelone.com/) を使用しています。その他すべてのリージョンのチームメンバーは、EDR エージェントとして CrowdStrike Falcon を使用します。リージョン別の現在の EDR 要件については、[ラップトップ管理ページ](/handbook/eta/corporate-it/end-user-services/laptop-management/)を参照してください。
+GitLab では、オランダ、ドイツ、イタリア、オーストリアを拠点とするチームメンバーのエンドポイント (チームメンバーのラップトップ) の検出と対応 (EDR) に [SentinelOne](https://www.sentinelone.com/)を使用しています。その他すべてのリージョンのチームメンバーは、EDR エージェントとして CrowdStrike Falcon を使用します。リージョン別の現在の EDR 要件については、[ラップトップ管理ページ](/handbook/eta/corporate-it/end-user-services/laptop-management/)を参照してください。
 
 GitLab チームメンバーが GitLab チームメンバーとしての職責を果たすために使用するすべての macOS、Windows、Linux デバイスには、EDR エージェントがインストールされ、機能している必要があります。
 

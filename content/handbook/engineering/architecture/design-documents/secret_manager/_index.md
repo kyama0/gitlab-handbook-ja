@@ -9,11 +9,11 @@ owning-stage: "~devops::security platform"
 participating-stages: []
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/secret_manager/
-upstream_sha: "8fce82673398dbfad74c667e7b35eb75d101d55d"
-translated_at: "2026-11-14T08:53:32.358803+00:00"
+upstream_sha: "60db84426cd8c717ff0748c78a8b0da9058ab5f0"
+translated_at: "2026-12-17T06:13:53+09:00"
 translator: codex
 stale: false
-lastmod: "2026-11-11T10:55:09Z"
+lastmod: "2026-12-16T15:09:45+01:00"
 ---
 
 
@@ -86,6 +86,9 @@ GitLab ユーザーに以下の方法を提供します。
 - [ADR-014: 非 CI/CD ワークロード向けの直接 API アクセス](decisions/014_non_ci_api_access.md)
 - [ADR-015: ローカルサイドカーを介した監査イベントの中継](decisions/015_audit_relay.md)
 - [ADR-016: Cells で Secrets Manager をグローバルサービスとして実行する](decisions/016_cells_global_service.md)
+- [ADR-017: 順序を指定したローリングアップデートで OpenBao をアップグレードする](decisions/017_openbao_upgrades.md)
+- [ADR-020: ロールアウトごとに OpenBao のデプロイ戦略を選択する](decisions/020_openbao_deployment_strategy.md)
+- [ADR-021: OpenBao のリーダー選出で新しいスタンバイを優先する（提案）](decisions/021_openbao_leader_election.md)
 
 ### 廃止済み {#superseded}
 

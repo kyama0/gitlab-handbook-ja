@@ -2,11 +2,11 @@
 title: "Enterprise AI"
 description: "Enterprise AI は、AI ツール、ガバナンス、そしてあらゆる部門で AI の活用を拡大するオペレーティングモデルを担う GitLab の中央プラットフォームチームです。"
 upstream_path: "/handbook/eta/ai/"
-upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
-translated_at: "2026-12-09T12:47:33+00:00"
+upstream_sha: "60db84426cd8c717ff0748c78a8b0da9058ab5f0"
+translated_at: "2026-12-17T06:09:44+09:00"
 translator: codex
 stale: false
-lastmod: "2026-12-05T00:22:20Z"
+lastmod: "2026-12-16T20:32:06+01:00"
 ---
 
 ## Enterprise AI が存在する目的 {#what-enterprise-ai-exists-to-do}
@@ -34,6 +34,10 @@ GitLab とは別に、私たちは異なる種類の業務のために 3 つの 
 - **[Glean](/handbook/eta/ai/tools/glean/)**、社内システム全体でナレッジマネジメントと個人スコープの自動化を担う GitLab のパーソナル AI。
 - **[Claude](/handbook/eta/ai/tools/claude/)**、業務を進めるための GitLab のデスクトップ AI：ドラフト作成、推論、コード、エージェント型タスク。
 - **[Relevance.ai](/handbook/eta/ai/tools/relevance-ai/)**、全社規模の自律エージェントのための GitLab のエージェント型 AI プラットフォーム。
+
+## Enterprise AI が担当する仕事ですか？
+
+自動化に必ずしも AI が必要なわけではありません。依頼を提出する前に、ETA のページの「[ETA のどのチームに依頼すればよいですか？](/handbook/eta/#which-eta-team-should-solve-this)」を確認してください。
 
 ## 私たちへの相談方法 {#how-to-engage-us}
 

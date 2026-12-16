@@ -1,11 +1,11 @@
 ---
 title: リーダーシップ
 upstream_path: /handbook/leadership/
-upstream_sha: 8fce82673398dbfad74c667e7b35eb75d101d55d
-translated_at: "2026-11-14T08:38:42.466927+00:00"
+upstream_sha: 60db84426cd8c717ff0748c78a8b0da9058ab5f0
+translated_at: "2026-12-17T06:07:59+09:00"
 translator: codex
 stale: false
-lastmod: "2026-11-09T11:02:44-05:00"
+lastmod: "2026-12-15T14:04:37-07:00"
 ---
 
 このページはリーダーシップのポインターを掲載しています。
@@ -118,7 +118,6 @@ GitLab のディビジョン README ページを参考のために以下にリ�
 - [Marketing チームの README](/handbook/marketing/readmes/)
 - [Sales チームの README](/handbook/sales/readmes/)
 - [Finance チームの README](/handbook/finance/readmes/)
-- [Legal チームの README](/handbook/legal/readmes/)
 
 ### あなたの README を作成する {#creating-your-readme}
 

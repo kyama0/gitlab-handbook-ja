@@ -2,9 +2,9 @@
 title: "Ecosystem Operations"
 description: "このページは Ecosystem Operations チームのページとして、標準的なチャンネルレポートのリンクとパートナー機会の管理の詳細を提供します。"
 upstream_path: /handbook/sales/field-operations/channel-operations/
-upstream_sha: "ab93800e4c241789ac67785899fa20ffa1eb0854"
-lastmod: "2026-11-04T20:19:30+01:00"
-translated_at: "2026-11-05T13:04:11+00:00"
+upstream_sha: "60db84426cd8c717ff0748c78a8b0da9058ab5f0"
+lastmod: "2026-12-16T14:14:35+01:00"
+translated_at: "2026-12-16T21:06:32.597468+00:00"
 translator: claude
 stale: false
 ---
@@ -386,7 +386,7 @@ GitLab は、問題が発生した場合、パートナーの e-Marketplace 提�
 
 ### パートナー契約に関する Legal リクエスト {#legal-requests-for-partner-contracts}
 
-[パートナー契約への Legal チームの関与](/handbook/legal/customer-negotiations/#to-request-a-legal-review-for-a-channel-partner-contract)をリクエストするプロセスは、Legal チームのハンドブックページで確認できます。パートナー契約に署名してもらうプロセスは、[その他の Legal リクエストのプロセス](/handbook/legal/customer-negotiations/#how-to-reach-legal) とは異なることに注意してください。
+[パートナー契約について Legal チームに対応を依頼する手順](/handbook/sales/field-operations/order-processing/#request-gitlab-partner-agreement)は、ハンドブックの「販売注文の処理」ページで確認できます。パートナー契約の署名を取り付ける手順は、[その他の依頼を Legal に提出する手順](/handbook/legal/customer-negotiations/#how-to-reach-commercial-legal)とは異なります。
 
 ## パートナーのレポーティングとタギング {#partner-reporting-and-tagging}
 
