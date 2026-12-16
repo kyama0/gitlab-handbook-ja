@@ -202,7 +202,7 @@ Cloud Connector のアクセスデータは、インスタンスのローカル�
 
 ### AI gateway
 
-AI gateway は UJWT を発行することができ、これはユーザーが GitLab インスタンスへの呼び出しを最初に経由することなく AI gateway と直接通信するためのものです。これは IJWT の使用に加えて行われます。GitLab インスタンスのみが UJWT をリクエストできますが、これは IJWT でリクエストを行うことで実行されます。AI gateway はその後、インスタンスがユーザーに渡すことができる短命の UJWT を返します。クライアントはこの UJWT を使用して AI gateway と直接通信できます。
+AI gateway は UJWT を発行でき、これはユーザーが GitLab インスタンスへの呼び出しを最初に経由することなく AI gateway と直接通信するためのものです。これは IJWT の使用に加えて行われます。GitLab インスタンスのみが UJWT をリクエストできますが、これは IJWT でリクエストを行うことで実行されます。AI gateway はその後、インスタンスがユーザーに渡すことができる短命の UJWT を返します。クライアントはこの UJWT を使用して AI gateway と直接通信できます。
 
 ```mermaid
 sequenceDiagram

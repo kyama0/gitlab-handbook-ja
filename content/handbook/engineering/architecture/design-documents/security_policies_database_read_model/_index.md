@@ -85,7 +85,7 @@ YAML から DB の承認ルールへポリシーを同期する現在のアー�
 - YAML を変換して `approval_project_rules` に行を作成する
 - オープンなマージリクエストの各 `approval_merge_request_rules` を更新する
 
-YAML からポリシーの正確な差分を効率的に取得することができず（Gitaly への呼び出しが必要、かつ YAML に各ポリシーの一意識別子がない）、承認ルールを削除して再作成しています。
+YAML からポリシーの正確な差分を効率的に取得できず（Gitaly への呼び出しが必要、かつ YAML に各ポリシーの一意識別子がない）、承認ルールを削除して再作成しています。
 
 これを避けるために、ポリシープロジェクトからの読み取りを避けるためにマージリクエスト承認ポリシーの読み取りモデルとして機能する `scan_result_policies` テーブル（`Security::ScanResultPolicyRead` モデル）を作成しました。しかし現在、テーブルに必要なフィールドをすべて保存しているわけではなく、`role_approvers`、`license_state`、`match_on_inclusion`（以前は `match_on_inclusion_license`）のみを保存しています。
 

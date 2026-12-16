@@ -93,7 +93,7 @@ sroqueworcel/test-slsa-sbom@sha256:9bf00f5090086aba643d21f8ed663576855add63b7b78
 
 コントロールプレーン内でアテステーションを実行することで、[プロベナンスは偽造不可能](https://slsa.dev/spec/v1.2/build-requirements#provenance-unforgeable)という要件を満たすことを目指しています：
 
-> プロベナンス内のすべてのフィールドは、信頼できるコントロールプレーン内のビルドプラットフォームによって生成または検証されなければならない。ユーザーが制御するビルドステップは、プロベナンスは本物である（Provenance is Authentic）に記載されている場合を除き、内容を注入または変更することができない。
+> プロベナンス内のすべてのフィールドは、信頼できるコントロールプレーン内のビルドプラットフォームによって生成または検証されなければならない。ユーザーが制御するビルドステップは、プロベナンスは本物である（Provenance is Authentic）に記載されている場合を除き、内容を注入または変更できない。
 
 このトピックの詳細については、[アーキテクチャ決定：SLSA プロベナンスをどこで生成するか？(#537049)](https://gitlab.com/gitlab-org/gitlab/-/work_items/537049) ADR と [Build L3 でのプロベナンスは偽造不可能要件の明確化 (#986)](https://github.com/slsa-framework/slsa/issues/986) を参照してください。
 

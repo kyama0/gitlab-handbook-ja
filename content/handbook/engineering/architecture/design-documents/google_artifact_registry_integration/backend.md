@@ -46,7 +46,7 @@ GAR との連携には、公式の GAR [Ruby クライアント SDK](https://clo
 - [timeout](https://github.com/googleapis/google-cloud-ruby/blob/a64ed1de61a6f1b5752e7c8e01d6a79365e6de67/google-cloud-artifact_registry-v1/lib/google/cloud/artifact_registry/v1/artifact_registry/operations.rb#L646)。
 - [retry_policy](https://github.com/googleapis/google-cloud-ruby/blob/a64ed1de61a6f1b5752e7c8e01d6a79365e6de67/google-cloud-artifact_registry-v1/lib/google/cloud/artifact_registry/v1/artifact_registry/operations.rb#L652)。
 
-これらについては、デフォルト値が問題なければそのまま使用するか、固定値を使用することができます。
+これらについては、デフォルト値が問題なければそのまま使用するか、固定値を使用できます。
 
 ## 新しい権限
 

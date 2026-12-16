@@ -151,7 +151,7 @@ CNG の採用は時間とともに増加するものと思われます。必要�
 
 GitLab HTTP Router などの他のコンポーネントでは、GDK はバージョンをユーザーが直接設定することをサポートしていません。代わりに、[GitLab Release Platform 設計ドキュメントで言及されているバージョンファイル](https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests/7674/diffs#de7f639f645587dc201411c8c0d5a385112b83d2_0_193)と同様の特定のファイルから読み取られます。
 
-サービスが [GitLab Release Platform のリリースマニフェスト](https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests/7674/diffs#de7f639f645587dc201411c8c0d5a385112b83d2_0_191)に統合されている場合、リリースマニフェストを使用して現在チェックアウトされたモノリスの作業コピーに適した CNG イメージを見つけることができます。
+サービスが [GitLab Release Platform のリリースマニフェスト](https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests/7674/diffs#de7f639f645587dc201411c8c0d5a385112b83d2_0_191)に統合されている場合、リリースマニフェストを使用して現在チェックアウトされたモノリスの作業コピーに適した CNG イメージを見つけられます。
 
 サービスが [GitLab Release Platform のリリースマニフェスト](https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests/7674/diffs#de7f639f645587dc201411c8c0d5a385112b83d2_0_191)に統合されていない場合、[CNG イメージを取得できません](https://docs.google.com/document/d/12TZ_z6f_h1dIf8REeUqamfKBzqyIrU7FABtwajyx4uA/edit?usp=sharing)。**この場合、ユーザーはコンテナ化されたサービスの利益を受けられません。**
 

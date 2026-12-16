@@ -245,7 +245,7 @@ Ai::Search::Context.migration_finished?(:backfill_content_to_issue_collection)
 
 ##### 異なるモデル間でのマイグレーション
 
-異なる LLM 間のマイグレーションをダウンタイムなしで簡単に行えるようにする予定です。計画としては、モデルとフィールド名のマッピングのリストを保持します。これにより、現在/有効なモデルを追跡し、バックフィルが完了次第新しいモデルに切り替えることができます。
+異なる LLM 間のマイグレーションをダウンタイムなしで簡単に行えるようにする予定です。計画としては、モデルとフィールド名のマッピングのリストを保持します。これにより、現在/有効なモデルを追跡し、バックフィルが完了次第新しいモデルに切り替えられます。
 
 ```mermaid
 sequenceDiagram
@@ -298,7 +298,7 @@ embeddings = Ai::Search::Context.embeddings(['Abstraction layer'], collection: :
 Ai::Search::Context.collection(:issues).query(prefix: { traversal_ids: '9970-' }, model_version: 0, embeddings: embedding, limit: 5)
 ```
 
-すべてのクエリロジックを Ruby ベースの API で表現するのが難しい場合は、GLQL コンパイラを使用してクエリを AST に変換することも検討できます。現在、GLQL は [Rust で書き直し中](https://gitlab.com/gitlab-org/gitlab-query-language/glql-rust)であり、これを利用すれば抽象化レイヤーの一部としてモノリスに組み込むことができます。GLQL から始めないことにしたのは、他の複雑なプロジェクトへの新たな依存関係を導入することになり、また GLQL のもとの設計目標である「GitLab UI でデータを表示するためのユーザー向けクエリ言語」というユースケースとは合致しないためです。
+すべてのクエリロジックを Ruby ベースの API で表現するのが難しい場合は、GLQL コンパイラを使用してクエリを AST に変換することも検討できます。現在、GLQL は [Rust で書き直し中](https://gitlab.com/gitlab-org/gitlab-query-language/glql-rust)であり、これを利用すれば抽象化レイヤーの一部としてモノリスに組み込めます。GLQL から始めないことにしたのは、他の複雑なプロジェクトへの新たな依存関係を導入することになり、また GLQL のもとの設計目標である「GitLab UI でデータを表示するためのユーザー向けクエリ言語」というユースケースとは合致しないためです。
 
 もう 1 つの代替案は、Elasticsearch が採用しているように JSON オブジェクトを使ってクエリを表現することです。
 ただし、この方法の欠点として、複雑な AND/OR クエリの表現がかなり難しくなります。

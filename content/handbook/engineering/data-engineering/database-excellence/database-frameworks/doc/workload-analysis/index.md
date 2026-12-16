@@ -110,7 +110,7 @@ Marginalia はデータベースクエリにその起源をアノテーション
 
 この情報は `pg_stat_statements` に保持されます。Sidekiq ジョブ、コントローラー、またはコントローラーアクションにわたって集計するために使用できます。
 
-上記と同じ方法論に従いながら、「エンドポイント」（Sidekiq ジョブクラスまたはコントローラーアクション）に基づいて集計することで、同様の方法で問題のあるエンドポイントを見つけることができます。
+上記と同じ方法論に従いながら、「エンドポイント」（Sidekiq ジョブクラスまたはコントローラーアクション）に基づいて集計することで、同様の方法で問題のあるエンドポイントを見つけられます。
 
 これも gitlab-org/database-team/highres-stat-statements に実装されています。上記と同じデータに基づくサンプルレポートはこの[シート](https://docs.google.com/spreadsheets/d/1-NyzDUCXcUqL_LhFCpOgJkrmVbvlp9DlfUrPSLzUThU/edit?usp=sharing)にあります（内部リンク）。
 

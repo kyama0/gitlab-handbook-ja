@@ -61,7 +61,7 @@ LIMIT 10
 ```
 
 `shortened_message` を最も多くのエラーを引き起こしているメッセージに置き換えてください。
-`echo '<base_64_request>' | base64 -D` を使用してリクエストをデコードし、パターンを探すことができます。
+`echo '<base_64_request>' | base64 -D` を使用してリクエストをデコードし、パターンを探せます。
 
 [この動画](https://youtu.be/1GyUera6uH4)では、Snowplow での不良イベントのデバッグセッションを紹介しています。
 

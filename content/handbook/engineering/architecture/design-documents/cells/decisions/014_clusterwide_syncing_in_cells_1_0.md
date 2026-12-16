@@ -113,7 +113,7 @@ plans テーブルは `id`、`name`、`title` カラムを持つシンプルな�
 `subscription_add_ons` テーブルも `id`、`name`、`description` カラムを持つシンプルなテーブルです。
 こちらも `name` カラムに一意インデックスがあります。
 
-`plans` と同様に、`name_uid` カラム戦略を採用するか、テーブルを完全に削除することができます。
+`plans` と同様に、`name_uid` カラム戦略を採用するか、テーブルを完全に削除できます。
 
 #### work_item_types
 

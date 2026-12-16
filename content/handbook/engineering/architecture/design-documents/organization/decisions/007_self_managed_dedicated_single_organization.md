@@ -52,7 +52,7 @@ Self-managedとDedicatedインスタンスでは他のOrganizationの作成は�
 
 ### Self-managedとDedicatedのOrganizationsを完全にバイパスする
 
-Self-managedとDedicatedインスタンスがOrganizationsアーキテクチャをまったく使用しない別個のコードパスを維持することができます。これは以下の理由で却下されました。
+Self-managedとDedicatedインスタンスがOrganizationsアーキテクチャをまったく使用しない別個のコードパスを維持できます。これは以下の理由で却下されました。
 
 - コードベースとデータアクセスパターンが共有されているため、GitLab.comのOrganizationsを誤ってバイパスするリスクがあります。
 - デプロイメントタイプ間で大きなコードの分岐が生じます。

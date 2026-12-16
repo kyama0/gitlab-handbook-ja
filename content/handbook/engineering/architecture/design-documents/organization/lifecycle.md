@@ -21,7 +21,7 @@ lastmod: "2026-11-02T17:39:47+05:30"
 
 ## 概要 {#summary}
 
-Organization は 5 つの状態を遷移します: `unconfirmed` → `confirmed` → `active` → `soft_deleted` → `deletion_in_progress`。オーナーは `active` な Organization をソフト削除でき (UI と public API から非表示になる)、復元することができます。`soft_deleted` な Organization のハード削除へのエスカレーションができるのはインスタンス管理者のみで、ハード削除は取り消し不可能です。すべての遷移は `organization_details` の JSONB カラムに監査記録されます。
+Organization は 5 つの状態を遷移します: `unconfirmed` → `confirmed` → `active` → `soft_deleted` → `deletion_in_progress`。オーナーは `active` な Organization をソフト削除でき (UI と public API から非表示になる)、復元できます。`soft_deleted` な Organization のハード削除へのエスカレーションができるのはインスタンス管理者のみで、ハード削除は取り消し不可能です。すべての遷移は `organization_details` の JSONB カラムに監査記録されます。
 
 私たちは [`state_machine` gem](https://github.com/state-machines/state_machines) を使用し、`Gitlab::TenantContainerLifecycle::Stateful` モジュールを介して `Namespaces::Stateful` と低レベルのインフラを共有しています。根拠については [ADR 009](decisions/009_state_machine.md) を参照してください。
 
@@ -183,7 +183,7 @@ organization_details
 
 ### 並行性とロック {#concurrency-and-locking}
 
-2 人のアクターが同じ Organization を同時に遷移させようとする可能性があります — 例えば、オーナーが復元しようとし、管理者がハード削除しようとする場合などです。現在の方針: `lock_version` での楽観的ロックで十分。すべての遷移は人間が駆動するため、競合はまれであるべきです。実際の競合率が予想より高い場合は、カスタムの悲観的ロックヘルパーを追加するか、悲観的ロックをネイティブにサポートする [AASM](https://github.com/aasm/aasm#pessimistic-locking) に移行することができます。最初のユーザー向けサーフェスがリリースされる前に決定する必要があります。
+2 人のアクターが同じ Organization を同時に遷移させようとする可能性があります — 例えば、オーナーが復元しようとし、管理者がハード削除しようとする場合などです。現在の方針: `lock_version` での楽観的ロックで十分。すべての遷移は人間が駆動するため、競合はまれであるべきです。実際の競合率が予想より高い場合は、カスタムの悲観的ロックヘルパーを追加するか、悲観的ロックをネイティブにサポートする [AASM](https://github.com/aasm/aasm#pessimistic-locking) に移行できます。最初のユーザー向けサーフェスがリリースされる前に決定する必要があります。
 
 ### `confirmed` 状態の失敗からのリカバリ {#recovery-from-confirmed-state-failures}
 

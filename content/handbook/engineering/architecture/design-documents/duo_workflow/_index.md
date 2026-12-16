@@ -375,7 +375,7 @@ Workflow executor が Workflow service への認証に使用する JWT は、こ
 これらの理由から、このユースケースには OAuth がより優れたプロトコルです。OAuth トークンは:
 
 1. 2 時間のみ有効です。
-1. 取り消すことができます。
+1. 取り消せます。
 1. 組み込みのリフレッシュフローを持ちます。
 1. サービス間でアクセスをフェデレートするための確立された認証パターンです。
 
@@ -753,7 +753,7 @@ sequenceDiagram
 }
 ```
 
-この機能は `agent_platform_model_selection` 開発フラグによって制御され、設定の保存には `duo_agent_platform` フィーチャー設定（ID: 16）を使用します。
+この機能は `agent_platform_model_selection` 開発フラグによって制御され、設定の保存には `duo_agent_platform` 機能設定（ID: 16）を使用します。
 
 ## POC - デモ
 

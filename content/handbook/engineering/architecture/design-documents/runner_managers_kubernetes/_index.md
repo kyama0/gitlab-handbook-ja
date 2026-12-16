@@ -500,7 +500,7 @@ Terraform モジュールでランナーインフラを管理するために [GR
 
 - **VM 優先、Kubernetes ネイティブではない。** GRIT の主なユースケースは docker-autoscaler で VM をプロビジョニングすることです。Kubernetes モジュールは存在しますが、GitLab Runner Operator を使用します（Helm チャートより成熟度が低い）。
 
-- **Docker Machine エグゼキューターのサポートなし。** GRIT は docker-autoscaler、instance、shell、kubernetes エグゼキューターをサポートします。私たちは現在 Docker Machine を実行しているシャードがあります。Docker Machine から移行したいと思っていますが、エグゼキューターの移行とデプロイ機構の移行を組み合わせると不必要なリスクが生じます。Helm チャートは Docker Machine をサポートしており、これらの移行を独立して進めることができます。
+- **Docker Machine エグゼキューターのサポートなし。** GRIT は docker-autoscaler、instance、shell、kubernetes エグゼキューターをサポートします。私たちは現在 Docker Machine を実行しているシャードがあります。Docker Machine から移行したいと思っていますが、エグゼキューターの移行とデプロイ機構の移行を組み合わせると不必要なリスクが生じます。Helm チャートは Docker Machine をサポートしており、これらの移行を独立して進められます。
 
 - **Terraform ベース、GitOps ネイティブではない。** GRIT はインフラを管理するために Terraform モジュールを使用します。Kubernetes のターゲットは ArgoCD/GitOps であり、Production Engineering 組織の他の部分と一致しています。
 

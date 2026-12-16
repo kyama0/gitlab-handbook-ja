@@ -231,7 +231,7 @@ LIMIT 20;
 20 rows in set. Elapsed: 0.034 sec. Processed 780.83 thousand rows
 ```
 
-特定のルックアップ（例: `author_id` を使うもの）を改善するために、[データスキッピングインデックス](https://clickhouse.com/docs/optimize/skipping-indexes) を追加することで、追加の最適化を行うことができます。
+特定のルックアップ（例: `author_id` を使うもの）を改善するために、[データスキッピングインデックス](https://clickhouse.com/docs/optimize/skipping-indexes) を追加することで、追加の最適化を行えます。
 
 ```sql
 ALTER TABLE hierarchy_issues ADD INDEX idx_author_id author_id TYPE set(1000) GRANULARITY 1;
@@ -305,7 +305,7 @@ clickhouse:
 **パターン**: 異なる順序キーを持つ重複テーブルに対して、自動システムによりデータを一貫した状態に保つ
 
 Siphon でレプリケーションされるすべてのテーブルは、当初、元のテーブルの設計に基づく順序キーを持つ `ReplacingMergeTree` エンジンを使用します。
-別のアクセスパターン用に最適化されたビューを別の順序キーで作成することが可能です。例えば:
+別のアクセスパターン用に最適化されたビューを別の順序キーで作成できます。例えば:
 
 ```sql
       CREATE TABLE IF NOT EXISTS siphon_label_links

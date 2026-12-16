@@ -222,7 +222,7 @@ _今後は、[__Service Ping__](https://docs.gitlab.com/development/internal_ana
   "--flush-interval-seconds=10",
 ```
 
-`c2d-standard-16` タイプの各ノードを持つ GKE クラスター上で 5 レプリカのステートフルセット（各 2 vCPU、2GB メモリ）を実行する `single-binary` に対して、__取り込み時に毎秒約 6000 件の Snowplow イベントを取り込み、エンリッチし、ClickHouse に永続化することができ、ClickHouse への着地は毎秒約 1600 件__でした。
+`c2d-standard-16` タイプの各ノードを持つ GKE クラスター上で 5 レプリカのステートフルセット（各 2 vCPU、2GB メモリ）を実行する `single-binary` に対して、__取り込み時に毎秒約 6000 件の Snowplow イベントを取り込み、エンリッチし、ClickHouse に永続化でき、ClickHouse への着地は毎秒約 1600 件__でした。
 
 - GitLab の現在の Snowplow インフラストラクチャの運用経験から、プラットフォームの最初のイテレーションはピーク時に 1 分あたり最大 100 万件のイベントで 1 日あたり最大 5 億件のイベントをスケールして処理できることを意図しています。インフラストラクチャのフットプリントの観点から、現在のトラフィック量を現在より合理的に少ないリソースで処理することを目指しています。
 

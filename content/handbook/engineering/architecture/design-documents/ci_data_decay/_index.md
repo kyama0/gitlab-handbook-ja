@@ -54,7 +54,7 @@ GitLab.com のデータベースには 20 億行以上の CI/CD ビルドデー�
 
 CI/CD データは[時間的減衰](../../../../company/working-groups/database-scalability/time-decay/)の影響を受けます。なぜなら、通常、数か月前のパイプラインは頻繁にアクセスされることがないか、もはや関連性がなくなっているからです。数か月以上前のパイプラインの処理へのアクセスを制限することで、このデータをプライマリデータベースから移動し、よりパフォーマンスに優れコスト効率の高い別のストレージに移行できる可能性があります。
 
-すでに[アーカイブされたビルド](https://docs.gitlab.com/ee/administration/settings/continuous_integration.html#archive-jobs#archive-jobs)の処理を防止することが可能です。ビルドがアーカイブされると再試行できなくなりますが、処理のメタデータはすべてデータベースに保持しており、プライマリデータベースで希少なリソースを消費し続けています。
+すでに[アーカイブされたビルド](https://docs.gitlab.com/ee/administration/settings/continuous_integration.html#archive-jobs#archive-jobs)の処理を防止できます。ビルドがアーカイブされると再試行できなくなりますが、処理のメタデータはすべてデータベースに保持しており、プライマリデータベースで希少なリソースを消費し続けています。
 
 CI/CD データストレージのパフォーマンス向上とスケールアップを容易にするために、以下の 3 つのトラックに従いたいと考えています。
 

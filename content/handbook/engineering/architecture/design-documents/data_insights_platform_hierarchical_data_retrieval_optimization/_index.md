@@ -645,6 +645,6 @@ DIP 内のコンポーネントの概要：
 
 ただし、不整合が発生する可能性があるエッジケースが 1 つあります。`hierarchy_issue` マテリアライズドビューで、たとえばサブグループやプロジェクトが階層内で移動された場合など、`traversal_id` カラムが変更されると、その値は既存のレコードに対して自動的に更新されません。
 
-[この Siphon Issue](https://gitlab.com/gitlab-org/analytics-section/siphon/-/issues/118#note_2428293882)で説明されているこの問題を検出して修正するための技術があります。定期的なバックグラウンドワーカーを使用することで、このような階層変更によるデータラグを大幅に減らすことができます。
+[この Siphon Issue](https://gitlab.com/gitlab-org/analytics-section/siphon/-/issues/118#note_2428293882)で説明されているこの問題を検出して修正するための技術があります。定期的なバックグラウンドワーカーを使用することで、このような階層変更によるデータラグを大幅に減らせます。
 
 この問題の詳細については、[このブログ記事](https://clickhouse.com/blog/using-materialized-views-in-clickhouse#materialized-views-and-joins)を参照してください。

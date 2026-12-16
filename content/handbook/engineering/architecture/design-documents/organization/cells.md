@@ -57,7 +57,7 @@ GitLab.comの継続的な成長に伴い、このPostgreSQLデータベースは
 GitLab.comは、より大きなサーバーの購入が容易でなくなる時点に近づいています。
 したがって、[Cells](https://docs.gitlab.com/ee/architecture/blueprints/cells/index.html)アーキテクチャへの移行は、私たちの水平スケーリング戦略への投資です。
 このアーキテクチャは、データベース、Web、Redis、Gitaly、Runners、Sidekiqなど必要なすべてのサービスを含む、多数のほぼ隔離されたGitLabインスタンス（Cellsと呼ばれる）を作成します。
-Cellsの数はビジネスの成長とともに増やすことができます。
+Cellsの数はビジネスの成長とともに増やせます。
 
 Organizationsは、異なるCells間で顧客を分配するための手段となります。
 顧客はUI経由でCellsに露出しない一方で、Organizationsのコンテキストで操作しますが、このアーキテクチャ変更の結果としてサービス可用性の向上から恩恵を受ける可能性があります。

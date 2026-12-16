@@ -56,7 +56,7 @@ lastmod: "2026-06-15T16:29:33+01:00"
     - ドメインコードへの依存を防ぐために、別のプロジェクトに存在できるコードを分離する。
 
 1. [ADR-001: アプリケーションドメインのモジュール化](decisions/001_modular_application_domain.md)? モジュール化から始める
-1. [ADR-002: フィーチャーカテゴリを中心としたバウンデッドコンテキストの定義](decisions/002_bounded_contexts_definition.md)をコードの SSoT として。
+1. コード上では [ADR-002: 機能カテゴリを中心としたバウンデッドコンテキストの定義](decisions/002_bounded_contexts_definition.md) を SSoT とします。
 1. [ADR-003: すべてのモジュールとライブラリへのスチュワードの割り当て](decisions/003_stewardship.md)。
 1. [バウンデッドコンテキストのリストを公開する](https://docs.gitlab.com/ee/development/software_design.html#use-namespaces-to-define-bounded-contexts)。
     - バウンデッドコンテキストの SSoT リストを定義する。

@@ -26,7 +26,7 @@ lastmod: "2025-04-28T10:53:04-07:00"
 
 ## 動機
 
-GitLab CI では、ユーザーが外部ソースから GitLab CI ジョブにシークレットをプルすることができます。これまでサポートされているシークレットマネージャーは HashiCorp Vault と Azure Key Vault です。GCP Secrets Manager はもう一つの主要なシークレットマネージャー製品であり、GCP Secrets Manager をサポートするシークレットマネージャーのリストに追加するための複数のリクエストとフィードバックが寄せられています。
+GitLab CI では、ユーザーが外部ソースから GitLab CI ジョブにシークレットをプルできます。これまでサポートされているシークレットマネージャーは HashiCorp Vault と Azure Key Vault です。GCP Secrets Manager はもう一つの主要なシークレットマネージャー製品であり、GCP Secrets Manager をサポートするシークレットマネージャーのリストに追加するための複数のリクエストとフィードバックが寄せられています。
 
 ### 目標
 
@@ -57,7 +57,7 @@ GCP Secrets Manager は GitLab Runner からのシークレットアクセスリ
 
 CI ジョブはすでに、GitLab インスタンスが発行した ID トークンを含む CI 変数を通じて OIDC をサポートしています。これらの ID トークンには、CI ジョブのコンテキストを説明するクレーム（`group_id`・`group_path`・`project_id`・`project_path` などの詳細を含む）が既に含まれています。
 
-GCP 側では、Workload Identity Federation によって OIDC を使用して外部アイデンティティ（ID トークンで表される）に GCP IAM ロールを付与することができます。Workload Identity Federation を通じて、GCP ユーザーは OIDC クレームで識別される特定のプリンシパルに特定の IAM ロールを付与できます。例えば、特定の `group_id` クレームに GCP Secrets Manager の特定のシークレットセットへのアクセス IAM ロールを付与できます。これにより、GCP ユーザーは GCP Secrets Manager のシークレットに対してきめ細かなアクセス権を付与できます。
+GCP 側では、Workload Identity Federation によって OIDC を使用して外部アイデンティティ（ID トークンで表される）に GCP IAM ロールを付与できます。Workload Identity Federation を通じて、GCP ユーザーは OIDC クレームで識別される特定のプリンシパルに特定の IAM ロールを付与できます。例えば、特定の `group_id` クレームに GCP Secrets Manager の特定のシークレットセットへのアクセス IAM ロールを付与できます。これにより、GCP ユーザーは GCP Secrets Manager のシークレットに対してきめ細かなアクセス権を付与できます。
 
 ### GitLab Rails における CI 設定
 

@@ -296,7 +296,7 @@ mutation newChatMessage {
 
 スラッシュコマンドには `/refactor`、`/fix`、`/test` が含まれます。
 
-スラッシュコマンドは**[セマンティック検索ツール](#duo-semantic-search-tool)**を使用するか、**[コードエンベディング検索サービス](#code-embeddings-search-service)**を直接呼び出してコードエンベディングを検索することができます。
+スラッシュコマンドは**[セマンティック検索ツール](#duo-semantic-search-tool)**を使用するか、**[コードエンベディング検索サービス](#code-embeddings-search-service)**を直接呼び出してコードエンベディングを検索できます。
 
 あるいは、エージェンティック Chat でのみスラッシュコマンドへの追加コンテキストとしてコードベースをサポートすることもできます。
 

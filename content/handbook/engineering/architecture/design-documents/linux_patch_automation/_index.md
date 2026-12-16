@@ -63,7 +63,7 @@ lastmod: "2025-09-09T19:33:15-06:00"
 このワークフローの一般的な流れは以下のようになります:
 
 1. スクリプトはパッチ適用と再起動のケイデンスを定義するサービス設定を検索します。
-    1. これは [service-catalog](https://gitlab.com/gitlab-com/runbooks/-/blob/master/services/service-catalog.yml) から取得するか、スクリプトに対してローカルな設定から取得することができます。
+    1. これは [service-catalog](https://gitlab.com/gitlab-com/runbooks/-/blob/master/services/service-catalog.yml) から取得するか、スクリプトに対してローカルな設定から取得できます。
 1. 各サービスの以前にクローズ（またはオープン）されたパッチ適用通知 Issue を検索します。
 1. 各サービスに関連する脆弱性について [Wiz](../../../business-technology/tech-stack/#wizio) にクエリします。
 1. システムに Critical または High 重大度の脆弱性が見つかり、以前のパッチ適用 Issue のクローズ時間に基づいてパッチ適用期限が来ている場合、脆弱性の発見を添付した新しい Issue を作成します。
