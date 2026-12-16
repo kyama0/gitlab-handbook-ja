@@ -120,4 +120,4 @@ TA は専門知識を活用して信頼を築き、望む成果を達成する�
 - スコーピングから、Transformation や複数ワークストリームのプロジェクトなど、より大規模な契約のデリバリーをリードする方向に移行する。
 - 契約における Discovery と技術的なハードルの解消に注力する。
 - Delivery 中に [Delivery Kits](https://gitlab.com/gitlab-org/professional-services-automation/delivery-kits) がイテレートされることを確実にする。
-- PMO と協力して、プロジェクトステータスが Delivery [Methodology](https://gitlab.com/gitlab-com/customer-success/professional-services-group/ps-leadership-team/ps-delivery-methodology/-/wikis/home) に沿って最新であることを確実にする。
+- PMO と協力し、Delivery [Methodology](https://gitlab.com/gitlab-com/customer-success/professional-services-group/ps-leadership-team/ps-delivery-methodology/-/wikis/home) に沿ってプロジェクトの進捗情報を常に最新の状態に保つ。

@@ -12,7 +12,7 @@ lastmod: "2026-03-04T12:15:15-08:00"
 
 GitLab の Success Tier は、お客様に専任の技術的専門知識、構造化されたイネーブルメントプログラム、強化されたサポートを提供する有料サービスオファリングです。各ティアは、オンデマンドのプールリソースから完全に指定されたチームまで、お客様のニーズの異なるレベルに合わせて設計されています。
 
-Success Tier チームには [Slack チャンネル](https://gitlab.enterprise.slack.com/archives/C05US54ETB3)（内部のみ）で連絡を取ることができます。
+Success Tier チームには [Slack チャンネル](https://gitlab.enterprise.slack.com/archives/C05US54ETB3)（社内限定）で連絡できます。
 
 ティアの価値のポジショニング、ティアの価格設定/見積もり、異議処理に関するコンテンツは、内部ハンドブックページ [Success Services (aka Success Plan Services)](https://internal.gitlab.com/handbook/customer-success/success-services/) を参照してください。
 

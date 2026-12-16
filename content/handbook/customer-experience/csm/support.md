@@ -22,7 +22,7 @@ CSM 関連のハンドブックページについては、[CSM ハンドブッ�
 
 自動化は存在しますが、CSM は顧客が Zendesk への担当者の完全な登録のための追加手順を確実に踏むようにしなければなりません。具体的には、CSM は顧客と協力して Zendesk アカウント下に特定の Zendesk ユーザーを登録し、顧客の担当者が提出するチケットが GitLab サポートチームの[サービスレベル契約（SLA）](https://about.gitlab.com/support/#gitlab-support-service-levels)に従って処理されるようにする必要があります。
 
-新しいチケットに表示される重要な静的メモを追加してサポートチームにコンテキストを提供するには、[サポートハンドブック](/handbook/support/internal-support/#i-want-to-add-important-information-about-the-organizationuser)を確認して、これを顧客の Zendesk 組織に添付するよう依頼してください。
+サポートチームが事情を把握できるよう、新しいチケットに毎回同じ重要事項を表示できます。[サポートハンドブック](/handbook/support/internal-support/#i-want-to-add-important-information-about-the-organizationuser)で手順を確認し、顧客の Zendesk 組織にメモを追加するよう依頼してください。
 
 ### CSM がサポートユーザーを追加するための手順
 
