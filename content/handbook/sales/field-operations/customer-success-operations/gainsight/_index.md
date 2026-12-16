@@ -366,8 +366,8 @@ Salesforce でアカウントレコードが削除またはマージされたと
 
 以下のレポートは、Gainsight の CS Ops ダッシュボードにあります。これらのレポートは、チームのメンバーが毎週レビューするよう促すために、月曜日の朝に CS Ops のメールアドレスに送信されるようにスケジュールされています。
 
-- `Accounts Flagged to Merge`: このレポートは、`Merged?` フィールドがチェックされたアカウントを識別します。このレポートに表示されるアカウントは、レビューして正しいアカウントとマージする必要があります。これは、Gainsight の Data Operations セクションで、`Merge?` = Yes のアカウントにフィルタリングすることで行えます。Gainsight でのアカウントのマージの詳細は、[Gainsight ドキュメンテーションウェブサイト](https://support.gainsight.com/gainsight_nxt/02Data_Management/Managing_Data_in_Gainsight/Company_Merge)で見つけることができます。
-- `Accounts Flagged to Delete`: このレポートは、`Delete?` フィールドがチェックされたアカウントを識別します。これらのアカウントは、Gainsight から完全に削除する必要があります。これは、Gainsight の Data Operations セクションで、`Delete?` = Yes のアカウントにフィルタリングすることで行えます。Gainsight でのアカウントの削除の詳細は、[Gainsight ドキュメンテーションウェブサイト](https://support.gainsight.com/gainsight_nxt/02Data_Management/Managing_Data_in_Gainsight/Data_Operations_-_Old#Delete_Records)で見つけることができます。
+- `Accounts Flagged to Merge`: このレポートは、`Merged?` フィールドがチェックされたアカウントを識別します。このレポートに表示されるアカウントは、レビューして正しいアカウントとマージする必要があります。これは、Gainsight の Data Operations セクションで、`Merge?` = Yes のアカウントにフィルタリングすることで行えます。Gainsight でのアカウントのマージの詳細は、[Gainsight ドキュメンテーションウェブサイト](https://support.gainsight.com/gainsight_nxt/02Data_Management/Managing_Data_in_Gainsight/Company_Merge)で確認できます。
+- `Accounts Flagged to Delete`: このレポートは、`Delete?` フィールドがチェックされたアカウントを識別します。これらのアカウントは、Gainsight から完全に削除する必要があります。これは、Gainsight の Data Operations セクションで、`Delete?` = Yes のアカウントにフィルタリングすることで行えます。Gainsight でのアカウントの削除の詳細は、[Gainsight ドキュメンテーションウェブサイト](https://support.gainsight.com/gainsight_nxt/02Data_Management/Managing_Data_in_Gainsight/Data_Operations_-_Old#Delete_Records)で確認できます。
 
 #### ダッシュボードのリセットに関する GS Admin クイックヒント {#gs-admin-quick-tip-on-resetting-dashboards}
 
@@ -376,7 +376,7 @@ Salesforce でアカウントレコードが削除またはマージされたと
 キャッシュをリセットするには、GS Admin は次のいずれかのアクションを取ることができます:
 
 1. 「Save Layout」の横にある 3 つのドットをクリックし、「Clear State」を選択します。これはキャッシュされた状態をクリアし、次回ユーザーがダッシュボードをロードするときに、ダッシュボードの最新バージョンになります。
-2. GS Admin はダッシュボードにフィルターを追加して削除することができます。フィルターを追加する行為は自動的に状態をクリアします。
+2. GS Admin はダッシュボードにフィルターを追加して削除できます。フィルターを追加する行為は自動的に状態をクリアします。
 
 ## Gainsight の同期タイミング {#gainsight-sync-timing}
 

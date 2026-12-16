@@ -52,7 +52,7 @@ GitLab チームメンバーは、ユーザートラッキング ID を添えて
 
 ### Proxi.id バイパスコード
 
-GitLab チームメンバーは、SSO/メールチェックの代わりに使用できるバイパスコードを Proxi.id チームに依頼するため、gitlab-support@proxi.id にメールすることができます。
+GitLab チームメンバーは、SSO/メールチェックの代わりに使用できるバイパスコードを Proxi.id チームに依頼するため、 gitlab-support@proxi.id にメールできます。
 バイパスコードは 7 日間有効で、Proxi.id UI に送信するための特別なメールアドレスと検証コードが含まれています。
 
 ### 手動コード
@@ -200,7 +200,7 @@ Education サポートプロジェクトでは、次のラベルが使用され�
 
 #### オーナーシップの移行
 
-メンバーが他の人にアカウントのオーナーシップを移行する必要がある場合、[GitLab Customers ポータル](https://customers.gitlab.com/) から、[プロファイルオーナー情報の変更手順](https://docs.gitlab.com/subscriptions/billing_account/#change-profile-owner-information)に従ってこれを行うことができます。
+メンバーが他の人にアカウントのオーナーシップを移行する必要がある場合、[GitLab Customers ポータル](https://customers.gitlab.com/) から、[プロファイルオーナー情報の変更手順](https://docs.gitlab.com/subscriptions/billing_account/#change-profile-owner-information)に従ってこれを行えます。
 
 このタイプの問い合わせには "Change of account ownership" コメントテンプレートを使用して返信できます。
 

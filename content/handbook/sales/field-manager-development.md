@@ -43,7 +43,7 @@ GitLab フィールド組織のすべてのピープルマネージャー
 
 - [Field Manager Development Program Overview](https://youtu.be/oNwqsJV_OmU)（11.5 分）（[スライド](https://docs.google.com/presentation/d/1O2QSZefPxLf_0T6AQO3NWte73z2X357V1PxVV9wQZX4/edit?usp=sharing)）（GitLab 内部限定）
 
-### トップ人材を勝ち取る
+### トップ人材を勝ち取る {#winning-top-talent}
 
 - [The Importance of Winning Top Talent](https://youtu.be/VftKycprJms)（13 分、GitLab 内部限定）
 - [Defining Team Needs](https://youtu.be/3BPjETac8ps)（6 分、GitLab 内部限定）
@@ -56,8 +56,8 @@ GitLab フィールド組織のすべてのピープルマネージャー
 
 - 事前作業: [Field Manager Development Program journey](https://gitlab.edcast.com/journey/field-manager-development-program-journey) のモジュール 1
 - Building High Performing Teams（[スライド](https://docs.google.com/presentation/d/1xEgyPMxNFL7VU5jyGb_-tVykCSNNjpsSh1of6osBq5U/edit?usp=sharing)）（GitLab 内部限定）
-- [Welcome](https://youtu.be/kNa5eJqLHOM) Ryan O'Nell をフィーチャー（6 分）
-- [Field Manager Spotlight: High Performing vs. Low Performing Teams](https://youtu.be/FA3rrxmZVS0) Helen Mason をフィーチャー（4 分、GitLab 内部限定）
+- [Welcome](https://youtu.be/kNa5eJqLHOM) Ryan O'Nell が出演（6 分）
+- [Field Manager Spotlight: High Performing vs. Low Performing Teams](https://youtu.be/FA3rrxmZVS0) Helen Mason が出演（4 分、GitLab 内部限定）
 - ブレイクアウトエクササイズ: [High Performing vs. Low Performing Teams](https://youtu.be/5k6uxPKOzgk)（3 分）
 - [Drexler-Sibbet Team Performance Model Overview](https://youtu.be/EN2clCFoBJk)（3 分）
 - ブレイクアウトエクササイズ: Drexler-Sibbet Team Performance Model
@@ -90,7 +90,7 @@ GitLab フィールド組織のすべてのピープルマネージャー
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/GCxct4CR-To" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-### パフォーマンス管理とフィードバックの提供
+### パフォーマンス管理とフィードバックの提供 {#performance-management-and-giving-feedback}
 
 - 事前作業: [Field Manager Development Program journey](https://gitlab.edcast.com/journey/field-manager-development-program-journey) のモジュール 3
 - Performance Management（[スライド](https://docs.google.com/presentation/d/1Owxaz0VtFHR3FOVFHvYq2GCnStmbWfhhc4CWEMdhcw8/edit?usp=sharing)）（GitLab 内部限定）
@@ -101,7 +101,7 @@ GitLab フィールド組織のすべてのピープルマネージャー
 - Field Manager Spotlight: Giving Feedback
   - [Jennifer Kenney-Smith](https://youtu.be/JrPMBCVEpLk)（12 分）
   - [Reshmi Krishna](https://youtu.be/3q2awSaR_Z8)（13 分）
-- [Performance Management Best Practices](https://youtu.be/mzJ6RZKLUGI) Amy Tisdale（Team Member Relations Specialist）をフィーチャー（26 分）
+- [Performance Management Best Practices](https://youtu.be/mzJ6RZKLUGI) Amy Tisdale（Team Member Relations Specialist）が出演（26 分）
 - グループディスカッション: [Performance Management Lessons Learned](https://youtu.be/CyLdMdwHU1M)（16 分）
 - グループディスカッション: [Tailoring Your Approach to Giving Feedback](https://youtu.be/SDNGXI1TXNQ)（12 分）
 - グループディスカッション: [An Awkward Performance Review](https://youtu.be/4dR__ztGtBA)（5 分）
@@ -123,11 +123,11 @@ GitLab フィールド組織のすべてのピープルマネージャー
 - Recognition, Coaching, and Manager Operating Rhythm（[スライド](https://docs.google.com/presentation/d/15kMGlgIFym6TzeDwayFjExryrIIbbN2Euk1Si2HfL6U/edit?usp=sharing)）（GitLab 内部限定）
 - [Session Intro](https://youtu.be/S4civbLZeLQ)（2 分）
 - [Welcome](https://youtu.be/zHCIEp21Ny8) Michael McBride（GitLab Chief Revenue Officer）から（15 分、GitLab 内部限定）
-- [CRO Leader Perspectives on Coaching](https://youtu.be/vOEf9g4kIvQ) Michelle Hodges（GitLab VP WW Channel Sales）と Nima Badiey（GitLab VP, Alliances）をフィーチャー（11 分、GitLab 内部限定）
-- [Fostering Field Recognition](https://youtu.be/OEU3uMTT35s) Denise Parsonage（Director, People Business Partner）と Monica Jacob（Manager, Field Communications）をフィーチャー（15 分、GitLab 内部限定）
+- [CRO Leader Perspectives on Coaching](https://youtu.be/vOEf9g4kIvQ) Michelle Hodges（GitLab VP WW Channel Sales）と Nima Badiey（GitLab VP, Alliances）が出演（11 分、GitLab 内部限定）
+- [Fostering Field Recognition](https://youtu.be/OEU3uMTT35s) Denise Parsonage（Director, People Business Partner）と Monica Jacob（Manager, Field Communications）が出演（15 分、GitLab 内部限定）
 - [Recent Photo Ice Breaker Activity](https://youtu.be/S08GrUyWT-w)（3.5 分）
 - [When to Coach Breakout Discussions](https://youtu.be/ukShuN0dJHc) Carolyn Bednarz（Director, People Business Partner）が主導（23.5 分、GitLab 内部限定）
-- [Field Manager Spotlight: GROW Model](https://youtu.be/uCuQjwrkNO4) Ed Cepulis（Sr. Director, Channel Programs and Enablement）をフィーチャー（11 分）
+- [Field Manager Spotlight: GROW Model](https://youtu.be/uCuQjwrkNO4) Ed Cepulis（Sr. Director, Channel Programs and Enablement）が出演（11 分）
 - [Role Play Breakout Activity: GROW Coaching Model](https://youtu.be/Yagj9t7BDF4)（35 分、GitLab 内部限定））
 - [Manager Operating Rhythm & Closing](https://youtu.be/q2Z6mviXGjg)（5 分）
   - [Manager Operating Rhythm (MOR)](/handbook/sales/manager-operating-rhythm/) ハンドブックページ

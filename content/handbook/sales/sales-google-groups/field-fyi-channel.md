@@ -22,9 +22,9 @@ lastmod: "2024-06-27T22:14:31+00:00"
 3. すべての #field-fyi メッセージには、承認されたフォーマットのヘッダーが含まれているべきです。詳細は以下の [#field-FYI Post Headers](/handbook/sales/sales-google-groups/field-fyi-channel/#field-fyi-post-headers) セクションをご覧ください。
 4. field-fyi チャネルの周辺的なゴールは、#sales や #customer-success などの他のチャネルのノイズを減らして、それらをより簡単に消費可能にすることです。その結果、このチャネルは、重要なフィールドアナウンスのための Slack の単一の真実の情報源であるべきです。可能であれば他のチャネルへのクロスポストを避けてください。これはより多くのノイズを生み出し、チャネルの目的に反します。
 
-## #field-fyi 投稿ヘッダー
+## #field-fyi 投稿ヘッダー {#field-fyi-post-headers}
 
-チームメンバーのフィードバックに基づいて、各 #field-fyi 投稿には、チームメンバーがオーディエンス、トピック、緊急度/アクションのタイプを素早く識別するのに役立つ太字のヘッダーがあります。ヘッダーは次のフォーマットに従います: `[AUDIENCE] | [TOPIC] | [TYPE] | [URGENCY]`。アナウンスをリクエストする際にこのヘッダーに含める内容とそのフォーマット方法に関する手順は、[Field announcement request issue template](/handbook/sales/field-communications/#requesting-field-announcements) で見つけることができます。
+チームメンバーのフィードバックに基づいて、各 #field-fyi 投稿には、チームメンバーがオーディエンス、トピック、緊急度/アクションのタイプを素早く識別するのに役立つ太字のヘッダーがあります。ヘッダーは次のフォーマットに従います: `[AUDIENCE] | [TOPIC] | [TYPE] | [URGENCY]`。アナウンスをリクエストする際にこのヘッダーに含める内容とそのフォーマット方法に関する手順は、[Field announcement request issue template](/handbook/sales/field-communications/#requesting-field-announcements)で確認できます。
 
 1. オーディエンス
    - All Field (Sales, CS, Channel & Alliances, Ops)

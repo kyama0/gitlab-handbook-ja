@@ -48,7 +48,7 @@ GitLab チーム内のすべての人が、ミーティングやイベントを 
 1. アクセシビリティを向上させるために、[ライブトランスクリプションを有効](/handbook/eta/corporate-it/end-user-services/supported-apps/zoom/zoom-additional-config/#enable-captions-and-live-transcription)にしてください。
 1. **YouTube 動画の説明には機密情報を含めないでください。[非公開動画の説明が公開動画にも反映されてしまう](https://gitlab.com/gitlab-com/business-ops/team-member-enablement/issue-tracker/-/issues/809)バグがあるためです**
 
-### Zoom でのライブストリーム
+### Zoom でのライブストリーム {#livestream-with-zoom}
 
 1. GitLab Unfiltered YouTube チャンネルへのアクセス権を持っていることを確認します。これは、[GitLab Unfiltered アカウント](/handbook/marketing/marketing-operations/youtube/#unable-to-view-a-video-on-youtube)でサインインできることを確認することで確認できます。GitLab Unfiltered で非公開動画にアクセスできない場合は、[アクセス手順](/handbook/marketing/marketing-operations/youtube/#access)に従い、左上隅でサインインしているユーザーが GitLab Unfiltered であり、業務用または個人用のメールアドレスでないことを再確認してください。
 
@@ -102,7 +102,7 @@ GitLab チーム内のすべての人が、ミーティングやイベントを 
 1. Sources ツールから「Video Capture Device」として Web カメラを追加します:
     ![OBS に Web カメラを追加](/images/marketing/marketing-operations/youtube/obs_video_source.png)
 
-## すべて投稿する
+## すべて投稿する {#post-everything}
 
 機密情報を含まないものはすべて YouTube に投稿します。
 これは以下の点で役立つことがわかりました:
@@ -153,7 +153,7 @@ Unfiltered チャンネルの動画について何らかの懸念が提起され
 1. YouTube やその他のパブリックプラットフォームに動画を公開しないでください。
 2. 動画で露呈したシークレットを直ちに失効させてください。
 3. 個人データなどの他の機密情報については、[YouTube Studio の Blur 機能](https://support.google.com/youtube/answer/9057652?hl=en)を使用して情報を隠してください。
-4. すべてのシークレットが失効され、機密情報が隠された後でのみ、動画の公開を進めることができます。
+4. すべてのシークレットが失効され、機密情報が隠された後でのみ、動画の公開を進められます。
 
 ぼかしは、露呈したシークレットを失効させることの代替ではないことを覚えておいてください。常に、ぼかしのみに依存するよりもシークレットを失効させることを優先してください。
 
@@ -248,7 +248,7 @@ GitLab Unfiltered でプライベート動画にアクセスする方法のビ�
 People Operations のトラブルシューティング:
 
 1. チームメンバーが GitLab Unfiltered の招待を受け取っていないと連絡してきた場合、`Manage Permissions` から招待を再送信します
-1. チームメンバーが依然として `Pending Invitations` の下に招待を見ない場合、チームメンバーのメールアドレスに対して `Manage Permissions` セクションで `command f` を行うことで、元の招待を取り消します。メールアドレスの横の `X` をクリックして取り消すことができます。
+1. チームメンバーが依然として `Pending Invitations` の下に招待を見ない場合、チームメンバーのメールアドレスに対して `Manage Permissions` セクションで `command f` を行うことで、元の招待を取り消します。メールアドレスの横の `X` をクリックして取り消せます。
 1. 招待を取り消したら、YouTube Unfiltered ページを閉じて再度開きます。
 1. 再開したら、`Manage Permissions` を選択し、`Add` オプションをクリックしてチームメンバーのメールアドレスを入力することで、チームメンバーを再招待します。
 1. これは [こちら](https://myaccount.google.com/brandaccounts)の `Pending Invitations` セクションに表示されるはずです。
@@ -349,8 +349,8 @@ Unfiltered チャンネルに投稿される定期ミーティングの公開さ
 ## 品質を心配しないでください
 
 1. 最低品質はないので、不適切または機密のものがない限り、私たちの [GitLab Unfiltered YouTube チャンネル](https://www.youtube.com/channel/UCMtZ0sc1HHNtGGWZFDRTh5A?view_as=subscriber)で共有してください。
-1. 会社の全員が、おそらく週に少なくとも 1 回はより多くの人々に関連する会話を持っているので、それを共有してください。
-1. 機密素材がある場合を除き、私たちは常に動画を[限定公開にする](#never-unlisted)代わりに公開でリストアップします。これにより、より多くの人々がコンテンツを見つけることができます。素材が機密である場合、動画をプライベートに設定してください。
+1. 社内の誰もが、週に少なくとも 1 回は、その場にいない人にも関係のある話をしているのではないでしょうか。そうした話はぜひ共有してください。
+1. 機密素材がある場合を除き、私たちは常に動画を[限定公開にする](#never-unlisted)代わりに公開でリストアップします。これにより、より多くの人々がコンテンツを見つけられます。素材が機密である場合、動画をプライベートに設定してください。
 1. 絶対にすべての人にとって興味深いかどうかを心配する必要はありません。何についてのものか分かるように分かりやすいタイトルを付け、視聴すべきかどうかを _彼ら_ に決めさせてください。
 1. すべての参加者が録画していることを認識していることを確認してください。
 1. 録画を開始するときに、それが興味深く共有しても OK だと確信する必要はありません。後で判断できます。

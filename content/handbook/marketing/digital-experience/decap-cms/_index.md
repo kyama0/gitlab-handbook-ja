@@ -63,7 +63,7 @@ flowchart TD
 - Workflow タブのスイムレーン/ボードは、各 MR に付けられているラベルに対応しています。
 - 著者・カテゴリー・タグを追加したい場合は、まず Decap でそれらを作成し、MR を `main` ブランチへマージする必要があります。それが完了すると、その著者・カテゴリー・タグは Decap で記事を作成・編集する際に選択できるようになります。
 
-### ブログ記事にメディアを追加する
+### ブログ記事にメディアを追加する {#adding-media-to-blog-posts}
 
 #### Mermaid チャート
 
@@ -118,7 +118,7 @@ flowchart TD
 ```
 ````
 
-### Web IDE を使ってブログ記事を作成する
+### Web IDE を使ってブログ記事を作成する {#creating-a-blog-post-using-the-web-ide}
 
 1. プロジェクトリポジトリ https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com にアクセスします。
 1. `Edit` ボタンのドロップダウンをクリックし、`Open with Web IDE` を選択します。
@@ -127,7 +127,7 @@ flowchart TD
     - ローカライズされたブログ記事は `content/{{language-code}}` フォルダー配下にあります。例: `content -> fr-fr -> blog`
 1. サイドバーペイン上部の `Add file` ボタンをクリックして新しいファイルを追加します。ファイル名はブログ記事の URL になるので、必ずそれに合わせて命名してください。
     - 既存の YAML ファイル（例: Argo からのもの）がある場合は、選択したフォルダーに直接ドラッグ&ドロップすることもできます。`right click -> rename` で英語版に合わせてファイル名を変更してください。
-1. ここから、既存のブログ記事の YAML ファイルをコピー&ペーストして新しい値を入れるか、[ブログ MR テンプレート](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/blob/main/.gitlab/merge_request_templates/blog-post.md?ref_type=heads)からゼロで始めることができます。
+1. ここから、既存のブログ記事の YAML ファイルをコピー&ペーストして新しい値を入れるか、[ブログ MR テンプレート](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/blob/main/.gitlab/merge_request_templates/blog-post.md?ref_type=heads)からゼロで始められます。
     - ブログ画像は [/public/images/blog/hero-images/](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/tree/main/public/images/blog/hero-images?ref_type=heads) にアップロードするか、Cloudinary から URL をコピーしてください。
 1. 投稿に問題がなければ、左サイドバーの `Source Control` アイコンを選択し、`Commit and push to main` ボタン横のドロップダウンから `Create a new branch and commit` を選択することで Web IDE 経由でマージリクエストを作成できます（`main` には直接コミット&プッシュできません）。
     - デフォルトのブランチ名を使う場合は `Enter` を押すだけです。
@@ -136,9 +136,9 @@ flowchart TD
 
 動画ウォークスルーは[こちら](https://youtu.be/dN1XZjZmJP0)です。
 
-## イベント
+## イベント {#events}
 
-### イベントランディングページにイベントを追加する
+### イベントランディングページにイベントを追加する {#adding-an-event-to-the-events-landing-page}
 
 [about.gitlab.com/events/](https://about.gitlab.com/events/) にイベントを追加するには、Decap または Web IDE を使用できます:
 

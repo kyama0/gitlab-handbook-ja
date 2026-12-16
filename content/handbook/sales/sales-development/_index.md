@@ -1483,7 +1483,7 @@ Nooks のセールスフロアは、オフィスの営業フロアの活気を�
 | アクティビティが Outreach と一致 | SFDC のアクティビティを Outreach のレコードとクロスリファレンス。Outreach は争うべくもない信頼できる情報源 — SFDC のアクティビティは自由に編集できます。 | Outreach は常に最後のバックアップとして使用されます。 |
 | AWA アカウントの RoE 遵守 | アクティビティはチームメンバーに割り当てられたテリトリー内に該当する必要があります。 | パイプラインが正しい地域にカウントされることを保証します。 |
 
-**典型的な赤旗:**
+**よくある要注意の兆候**
 
 - 文書化されたソーシングケースなしで Sales Qualified Source が `SDR Generated` でない
 - 説明なしで AE が作成した商談
@@ -1690,7 +1690,7 @@ Sales Development の見込み客対応の役割では、見込み客との通�
 | SDR | Sales Development Representative — インバウンドにフォーカス。 |
 | TEDD | Technology, Engineering, Development, and Design — 会社で GitLab の最大潜在ユーザー数を推定するために使用。 |
 | UPA | Ultimate Parent Account — SFDC の企業階層内の最上位アカウント。 |
-| Worked in FY | BDR Prospecting Status = Worked in FY。アカウントがこの FY 中に Actively Working で対応されたことを示します。後で Actively Working に戻すことができます。 |
+| Worked in FY | BDR Prospecting Status = Worked in FY。アカウントがこの FY 中に Actively Working で対応されたことを示します。後で Actively Working に戻せます。 |
 | 6QA | 6Sense Qualified Account — インテントシグナルに基づいて 6Sense の認定しきい値に達し、SFDC に自動インポートされたアカウント。 |
 
 ---

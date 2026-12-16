@@ -80,7 +80,7 @@ Highspot ユーザーガバナンスの詳細は、[Highspot Governance Playbook
 1. **Spots** - Spots はアセットフォルダのようなものです。私たちは Spots を使用して、特定のグループや目的のためにコンテンツをトピック、製品、またはイニシアチブごとに整理します。Spots は Highspot の基本的な構成要素です。コンテンツへのユーザーアクセスは Spot レベルで決定されます。Spots の完全なリストは [GitLab Spots](/handbook/sales/field-communications/gitlab-highspot/#official-gitlab-spots)を参照してください。
 1. **SmartPage** - SmartPages はランディングページのようなものです。Content Owners は SmartPages を作成してキュレートされたコンテンツを表示し、フィールドメンバーに指示と CTA を提供できます。SmartPages の例には Revenue Plays、リソースハブ、ツールユーザーガイド、さらには[ホームページ](https://gitlab.highspot.com/)が含まれます！
 1. **Lists & List Groups** - Lists はフィルターとして機能し、必要なコンテンツをより簡単に見つけられるようにします。Lists は親レベルの整理のために List Groups の下に集めることができます。
-1. **検索** - Highspot のすべてのものは検索バーで見つけることができます。検索範囲が広いほど、より多くのプロモートされたコンテンツとハイレベルな結果が表示されます。検索が具体的なほど（例: 「AND」、「OR」、またはクエリの最後に「?」を付けて質問する）、より細かい結果が得られます。より高度な検索手法は[こちら](https://help.highspot.com/hc/en-us/articles/216378503-Advanced-Search-Techniques)で確認できます。
+1. **検索** - Highspot のすべてのものは検索バーで見つけられます。検索範囲が広いほど、より多くのプロモートされたコンテンツとハイレベルな結果が表示されます。検索が具体的なほど（例: 「AND」、「OR」、またはクエリの最後に「?」を付けて質問する）、より細かい結果が得られます。より高度な検索手法は[こちら](https://help.highspot.com/hc/en-us/articles/216378503-Advanced-Search-Techniques)で確認できます。
 1. **3 クリックルール** - 検索モーションを補完するため、Highspot で最も頻繁に利用される項目はホームページから 3 クリックでも見つけられます。このルールに該当しないアセットを見つけた場合は、[Highspot 管理者にお知らせください](https://gitlab.enterprise.slack.com/archives/C02JPV2TSQM)！
 
 ### 主要な役割
@@ -164,13 +164,13 @@ GitLab パートナー向けの Highspot インスタンスのオプションを
 
 **Highspot で業界またはセグメント固有のコンテンツを見つけることはできますか？**
 
-はい！Highspot のタグリストを使用することで、業界またはセグメント固有のコンテンツを素早く見つけることができます。タグリストにより、検索結果と個々の Spots 内で見つかったコンテンツをフィルタリングできます。Highspot 検索フィールドにキーワードを入力して Return キーを押すと、利用可能なすべてのフィルターリストが左側のナビゲーションペインに表示されます。検索仕様に従ってこのナビゲーションバーをフィルタリングしてください。
+はい！Highspot のタグリストを使用することで、業界またはセグメント固有のコンテンツを素早く見つけられます。タグリストにより、検索結果と個々の Spots 内で見つかったコンテンツをフィルタリングできます。Highspot 検索フィールドにキーワードを入力して Return キーを押すと、利用可能なすべてのフィルターリストが左側のナビゲーションペインに表示されます。検索仕様に従ってこのナビゲーションバーをフィルタリングしてください。
 
 特定の Spot（例: Competitive & Marketing Intelligence Spot）を閲覧する際は、Spot をクリックし、左側のナビゲーションペインに表示される適切なフィルターリストを選択してください。コンテンツの閲覧とフィルタリングに関する詳細は、[Highspot Help Center](https://help.highspot.com/hc/en-us/articles/214982023-Browse-and-filter-spots)をご覧ください。
 
 **GitLab のフィールドチームでトレンドまたは人気のコンテンツを見つけるには？**
 
-各 Spot 内の Sort 機能を使用することで、トレンド／人気のコンテンツを素早く見つけることができます。特定の Spot を訪問する際、「Content」ビューに切り替え、ソートオプション（Spot タイトルの下にあります）を使用して、表示を人気順に並べ替えてください。コンテンツはトレンド（過去 2 週間の人気アイテム）と最も人気（全期間で最も人気）でグループ化されます。Spots のソートと閲覧に関する詳細は、[Highspot Help Center](https://help.highspot.com/hc/en-us/articles/214982023-Browse-and-filter-spots)をご覧ください。
+各 Spot 内の Sort 機能を使用することで、トレンド／人気のコンテンツを素早く見つけられます。特定の Spot を訪問する際、「Content」ビューに切り替え、ソートオプション（Spot タイトルの下にあります）を使用して、表示を人気順に並べ替えてください。コンテンツはトレンド（過去 2 週間の人気アイテム）と最も人気（全期間で最も人気）でグループ化されます。Spots のソートと閲覧に関する詳細は、[Highspot Help Center](https://help.highspot.com/hc/en-us/articles/214982023-Browse-and-filter-spots)をご覧ください。
 
 **Highspot での検索はどのように動作しますか？**
 

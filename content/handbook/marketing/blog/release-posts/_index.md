@@ -36,7 +36,7 @@ lastmod: "2026-05-05T22:51:06+00:00"
 - [役立つ参考ページ](/handbook/marketing/blog/release-posts/#pages)
 - [リリースポストのスケジュール](/handbook/marketing/blog/release-posts/managers/)
 
-## スケジュール
+## スケジュール {#schedule}
 
 ハイレベルでは、リリースポストのスケジュールは次のとおりです:
 
@@ -128,7 +128,7 @@ lastmod: "2026-05-05T22:51:06+00:00"
 
 リリースポストマネージャーには、`https://gitlab.com/gitlab-com/www-gitlab-com/` プロジェクトの[Maintainer](https://docs.gitlab.com/user/permissions/#project-permissions) アクセス権限が必要です。アクセスが必要な場合は、[この機密 Issue](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/10031) に従ってリクエストをモデル化してください。
 
-### リリースポストマネージャー
+### リリースポストマネージャー {#release-post-manager}
 
 どのレベルのプロダクトマネージャー（IC またはマネージャー）でも、まだ誰も割り当てられていないリリースに志願できます。IC プロダクトマネージャーがこの機会を活用してリーダーシップスキルを示すことを奨励しますが、マネージャーがこの役割に経験をもたらすことも評価します。
 
@@ -220,9 +220,9 @@ lastmod: "2026-05-05T22:51:06+00:00"
 - テクニカルアドバイザーと協力して [`bundle exec rake release_post:start`](#release-post-branch-creation-rake-task) を実行して X-Y リリースポストをキックオフするか、
 - [リリースポストブランチと必要なディレクトリ／ファイルを手動で作成する](/handbook/marketing/blog/release-posts/manual-release-post-kickoff/) ためのこれらの手順に従ってください
 
-### コミュニケーション
+### コミュニケーション {#communication}
 
-リリースポストマネージャー、テクニカルアドバイザー、テクニカルライター、PMM リードは、リリースポストに関連するが広いチームには関連しないトピックについてコミュニケーションする必要があります。これらのチャットは、Slack の `#release-post-prep` チャンネルで行い、Slack #release-post の広いチームのための気を散らすことや不必要な通知を最小化する必要があります。
+Release Post Manager、Technical Advisor、Technical Writer、PMM Lead の間で、リリースポストに関わるもののチーム全体には関係のない話題を相談する必要があります。こうしたやり取りには Slack の `#release-post-prep` チャンネルを使ってください。#release-post に参加しているほかのメンバーに不要な通知が届いたり、作業の妨げになったりするのを最小限に抑えられます。
 
 リリースポストマネージャーは、リマインダーで最も頻繁に Slack チャンネルに投稿します。そのため、特定の投稿の表現方法についてガイダンスを求める場合は、関連する Slack チャンネルで前のリリースポストマネージャーが投稿したであろうおおよその日付までスクロールすることをお勧めします。ただし、以下にいくつかのベストプラクティスと例を示します:
 
@@ -267,7 +267,7 @@ Developer Advocacy チームは、リリースポストブログのコンテン�
 
 時には、リリースまたはメディア関係を管理する外部の PR およびマーケティング会社が、RPM がリリースポストの「著者」であるため、直接質問で RPM に ping することがあります。これが発生した場合、リリースポストマネージャーは、このコミュニケーションを引き継ぐことができるマーケティング内の誰かを見つける必要があります。
 
-### コンテンツレビュー
+### コンテンツレビュー {#content-reviews}
 
 すべての参加者のさまざまなレビューの期日は、[リリースポスト MR テンプレート](#templates) と[リリースポストアイテム MR テンプレート](#templates) で見つかります。PM 貢献者は、リリースの 1 週間前の木曜日のコンテンツマージ期限後、特にリリース週の月曜日<time datetime="15:00">午後 3 時 UTC（午前 11 時 ET / 午前 8 時 PT）</time>に最終コンテンツアセンブリが発生した後、新しいコンテンツブロックを追加しようとするのを停止することが奨励されます。例外は、影響力の大きい機能に対して行うことができますが、リリース週の前のリリース週の水曜日まで、PM と協力してさらにコンテンツブロックを追加するかどうかは、リリースポストマネージャーの裁量に任されています。
 
@@ -299,7 +299,7 @@ Developer Advocacy チームは、リリースポストブログのコンテン�
 
 リリースポストのイントロダクションコンテンツ（`YYYY-MM-DD-gitlab-X-Y-released.html.md` にあります）は、すべてのリリースポスト全体で標準であるようにテンプレート化されており、`@justinfarris` からの承認なしに変更されるべきではありません。このファイルは、リファレンスと編集のしやすさのために、リリースポスト MR の上部にリンクされています。リリースポストマネージャーは、すべてのプライマリアイテムが承認され、トップ機能が指定されていることを確認し、Product VP にフィードバックを求めます。
 
-## PM 貢献者
+## PM 貢献者 {#pm-contributors}
 
 プロダクトマネージャーは、[コンテンツブロック用の MR を作成し](#content-blocks)、必要な貢献者によって期日までにレビューされることを確認する責任があります。これらは主にプロダクトマネージャーによって追加され、それぞれが[責任を持つ](/handbook/product/categories/#devops-stages) セクションを埋めますが、コミュニティ貢献者を含む誰もが貢献できます。提供されたエピックや注目すべきコミュニティ貢献のためにもコンテンツブロックを追加する必要があります。
 
@@ -332,7 +332,7 @@ Developer Advocacy チームは、リリースポストブログのコンテン�
 発表される機能が外部のビジネスパートナーへの参照を含む場合、MR ドラフト承認を早めに開始する必要があります。そのような例の 1 つは [Cloud Seed](https://about.gitlab.com/releases/2022/10/22/gitlab-15-5-released/#deploy-apps-to-google-cloud-with-gitlab-cloud-seed) です。これらのタイプのアナウンスには、GitLab リーダーシップ、ビジネスパートナー、Legal チームによる追加のレビューが必要です。これらの場合、リリースポストアナウンスを行いたいマイルストーンの少なくとも 1 つのマイルストーンの前に MR レビューを開始するため、`@justinfarris` に連絡してください。
 {{% /alert %}}
 
-### リリースポストアイテムの指示
+### リリースポストアイテムの指示 {#release-post-item-instructions}
 
 #### オプション 1: 自動 MR 作成
 
@@ -372,11 +372,11 @@ Developer Advocacy チームは、リリースポストブログのコンテン�
   - **`git merge` を使用し、`git rebase` を使用しないでください。** リベースは、クリーンなコミット履歴を作る強力なツールですが、`www-gitlab-com` リポジトリ上の協力者数によるコミットの量のため、通常は手動で対処する必要のある多くの競合があります。コンテンツ MR には自分のコンテンツブロックに関連する変更と `features.yml` への 1 つの追加のみを含む必要があるため、マージ競合は最小限であり、通常存在しません。リベースを開始して問題が発生した場合は、いつでも `git rebase --abort` でバックアウトできます。
   - **引用符を閉じることを忘れず、ファイル名を確認し、適切にインデントしてください。** 多くの曖昧なパイプラインエラーは、一般的なコーディングの落とし穴によって引き起こされます。引用符が閉じられていること、参照しているファイルがリストしたファイル名と*完全に*同じ名前を使用していること、各行に正しいインデントが設定されていることを確認してください。
 
-### コンテンツ
+### コンテンツ {#content}
 
 私たちは、人々が新しい機能を理解して採用を増やすのを助けたいと思っています。一般に、リリースポストは、解決すべき問題、解決策、そして顧客が解決策からどのように利益を得るかを簡潔に述べる必要があります。Direction アイテムと Release 機能を必ず参照してください。[Upcoming Releases ページ](https://about.gitlab.com/upcoming-releases/) に表示されるすべてのアイテムは、関連するリリースポストに含める必要があります。
 
-コンテンツブロックを書く際は、リリースポストアイテムの記述が GitLab のコミュニケーション方法と一致するよう、[機能について書く](/handbook/product/product-processes/#writing-about-features) を参照してください。たとえば、私たちは「お知らせできることを嬉しく思います」のようなフォーマルなフレーズを避け、一般的にユーザーに直接「あなたは今 x を行うことができます」と話します。これらのガイドラインへのリンクを確認することで、書きながらトーン／ボイスを合わせることに役立ち、リリースポストアイテムのレビュープロセスをスムーズで迅速にすることができます。
+コンテンツブロックを書く際は、リリースポストアイテムの記述が GitLab のコミュニケーション方法と一致するよう、[機能について書く](/handbook/product/product-processes/#writing-about-features) を参照してください。たとえば、私たちは「お知らせできることを嬉しく思います」のようなフォーマルなフレーズを避け、一般的にユーザーに直接「あなたは今 x を行えます」と話します。これらのガイドラインへのリンクを確認することで、書きながらトーン／ボイスを合わせることに役立ち、リリースポストアイテムのレビュープロセスをスムーズで迅速にすることができます。
 
 PM 貢献者は、リリースの 1 週間前の木曜日の最終マージ期限後、特に午前 8 時 PST（午後 3 時 UTC）に最終コンテンツアセンブリが発生した後、新しいコンテンツブロックを追加することについて裁量を使うことが推奨されます。ただし、次のブログ投稿まで待てない影響力の大きい機能がリリースされた場合、PM はリリースポストマネージャーに連絡して調整する必要があります。リリース週の前のリリース週の水曜日まで、PM と協力してさらにコンテンツブロックを追加するかどうかは、リリースポストマネージャーの裁量に任されています。
 
@@ -390,10 +390,10 @@ PM 貢献者は、リリースの 1 週間前の木曜日の最終マージ期�
 - 顧客または広いコミュニティからの需要が高い（エピック／Issue のディスカッションまたはアップ票で測定）。
 - 機能が現在のマーケティングナラティブまたはキャンペーンに結びついている。
 - すべての `primary` 機能には、`features.yml` に対応するエントリが必要です。
-- ベータ機能はプライマリまたはセカンダリアイテムとして含めることができますが、`Beta` ステータスを明確に反映する必要があります。
+- ベータ機能はプライマリまたはセカンダリアイテムとして含められますが、`Beta` ステータスを明確に反映する必要があります。
 - 実験的機能は、リリースポストのプライマリまたはセカンダリアイテムとして含めるべきではありません。
 
-#### 実験的機能
+#### 実験的機能 {#experimental-features}
 
 リリースポストに実験的機能を含めるには、`unreleased` ディレクトリでリリースポストアイテムを作成するときに、[実験テンプレート](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/release_posts/unreleased/samples/experiment_feature.yml) を使用してください。実験機能は、リリースポストの独自のセクションに表示されます。
 
@@ -457,7 +457,7 @@ Engineering Manager が Issue がクローズされ次第機能ブロックを�
 
 ### リリース日後のマージされたコンテンツブロックの追加、編集、削除 {#adding-editing-removing-after-release-date}
 
-[リリースポスト](/handbook/engineering/releases/) は、ライブになった後でも、機能コンテンツブロックを編集するために変更を加えることができます。
+[リリースポスト](/handbook/engineering/releases/) は、ライブになった後でも、機能コンテンツブロックを編集するために変更を加えられます。
 
 コンテンツブロックを編集するには:
 
@@ -501,7 +501,7 @@ PM は、責任を持つすべてを含めた後、リリースポスト MR の�
 
 アイテムをチェックすることで、PM が時間内に（一般貢献ステージ中に）自分の役割を果たし、レビューを待っていることがリリースポストマネージャーに明確になります。チェックしない場合は、状況がそうでもそうでなくても、時間内に部分を完了しなかったことが暗黙的になります。
 
-すべてのコンテンツがレビュー・完了したら、`Ready` ラベルを追加し、Engineering Manager (EM) にこの Issue を割り当てます。EM は、実装する Issue が GitLab.com にデプロイされ次第マージする責任があり、その後このコンテンツが GitLab.com Release ページに表示され、次のリリースポストに含めることができます。すべてのリリースポストアイテムは、リリースの 1 週間前の木曜日以前にマージする必要があります。機能がリリースの 1 週間前の木曜日の期限までに準備できていない場合、EM はリリースポストアイテムを次のマイルストーンにプッシュする必要があります。
+すべてのコンテンツがレビュー・完了したら、`Ready` ラベルを追加し、Engineering Manager (EM) にこの Issue を割り当てます。EM は、実装する Issue が GitLab.com にデプロイされ次第マージする責任があり、その後このコンテンツが GitLab.com Release ページに表示され、次のリリースポストに含められます。すべてのリリースポストアイテムは、リリースの 1 週間前の木曜日以前にマージする必要があります。機能がリリースの 1 週間前の木曜日の期限までに準備できていない場合、EM はリリースポストアイテムを次のマイルストーンにプッシュする必要があります。
 
 ### PM のためのメモ
 
@@ -517,16 +517,16 @@ MR スレッドのコメントには、できるだけ早く返信してくだ�
 
 リリースポストにコンテンツブロックを追加するのと同時に、`documentation_link` を追加してください。後で追加することにすると、おそらく忘れ、レビュアーがレビュー段階で後で ping し、書く時間、MR をレビュー、承認、マージ、[ドキュメント](https://docs.gitlab.com/) で利用可能になる時間がほとんどなくなります。
 
-## PMM レビュアー
+## PMM レビュアー {#pmm-reviewers}
 
 ### メッセージングレビュー
 
 *各 PM は、リリースポストアイテム MR または `features.yml` への変更のメッセージングについてレビューが必要な場合、PMM カウンターパートに ping する責任があります。*
 
-- MR のアイテムファイルで PM のためにコメントを残してください。PM がコンテキストを持ち、コメントが適切に解決できるよう、参照している行で diff にコメントを残すよう注意してください。
+- MR 内の項目ファイルに、PM 宛てのコメントを残してください。PM が前後の文脈を把握し、指摘に適切に対応できるよう、差分の該当行に直接コメントしてください。
 - 機能の説明に含めるべきものについてはガイドラインとして、[機能について書く](/handbook/product/product-processes/#writing-about-features) を参照してください。
 - これらの機能のメッセージングについて、以下の 5 つの要素を探してください:
-  - **問題／解決策**: これはユーザーの痛みのポイント（問題）と、新しい機能がペイントポイント（問題を解決する）をどのように取り除くかを記述していますか？
+  - **問題／解決策**: ユーザーが何に困っているのか（問題）と、新しい機能がその悩みをどう解消するのか（解決策）の両方を説明していますか？
   - **短く、的確**: これは可能な限り少ない単語で明確に伝えられていますか（できれば 125 単語以下）？
   - **トーンの明確性**: 言語と文の構造は明確で、文法的に正しいですか？ テキストは現在時制で、「user」の代わりに「you」が使用されていますか。
   - **技術的明確性**: 機能の説明は、GitLab に深く精通していない人を含む、さまざまなオーディエンスにとって意味がありますか？
@@ -536,7 +536,7 @@ MR スレッドのコメントには、できるだけ早く返信してくだ�
   - リリースポストのトーンは「私たちは XYZ を出荷できることを嬉しく思います...」のように機能を導入することについてです
   - `features.yml` のトーンは、さまざまな場所で私たちのウェブサイトに表示されるよう、[エバーグリーン](https://web.archive.org/web/20190610215424/https://www.thebalancecareers.com/what-is-evergreen-content-definition-dos-and-don-ts-2316028) であるべきです。
 
-## PMM リード
+## PMM リード {#pmm-lead}
 
 PMM リードは、フィールドおよび PR による消費のためのリリースポストハイライトブラーブを作成する責任があります。
 
@@ -555,7 +555,7 @@ PMM リードは、フィールドおよび PR による消費のためのリリ
 - #sales で共有するために comms にフラグを立てます
 - PR およびフィールドイネーブルメントチームと共有し、リリースポストマネージャーをタグ付けします。
 
-## TW リード
+## TW リード {#tw-lead}
 
 {{% alert title="注" color="info" %}}
 テクニカルライターは、[割り当てられたステージ／グループ](/handbook/product/ux/technical-writing/#assignments-to-devops-stages-and-groups) に従って個々のリリースポストアイテムをレビューします。
@@ -590,11 +590,11 @@ TW リードは以下の最終レビューに責任があります:
 - これはリリースポストアイテムレビューで発生するはずですが、時間があれば、ドキュメントリンクと製品ティアをダブルチェックします。
 - 現在のリリースの非推奨化と削除も、[非推奨化ドキュメント](https://docs.gitlab.com/update/deprecations/) に表示されることを確認します。
 
-イントロダクションを追加するリリースポスト Markdown ファイルに特に注意してください。
-イントロダクションを簡単にレビューしますが、書き方やメッセージングは変更しないでください。
-これらは PMM が所有しているため、不必要な行き来を避けるために任せてください。
-機能の説明が意味をなしていること、アンカーが正常に動作していること、すべての内部リンクが
-相対パスを持つことを確認してください。
+特に注意して確認するのは、導入文を追加するリリースポストの Markdown ファイルです。
+導入文にさっと目を通し、文体や伝えたい内容は変えないでください。
+これらは PMM の担当です。余計なやり取りを避けるため、PMM に任せましょう。
+機能の説明がわかりやすいか、アンカーが正しく機能するか、すべての内部リンクに
+相対パスが使われているかを確認してください。
 
 {{% alert title="注" color="info" %}}
 リリースポストのイントロダクションやその他の部分には、外部の
@@ -611,7 +611,7 @@ TW リードは以下の最終レビューに責任があります:
 
 リリース週の月曜日太平洋時間午前 8 時まで、TW リードはリリースポストに直接変更を加えることができるはずです。その時間後、今後のリリースに変更を含めたい人は、`release-X-Y` ブランチをターゲットとする別の MR で送信する必要がある場合があります。詳細については、[フィーチャーブランチで開発する](https://docs.gitlab.com/topics/git/) を参照してください。
 
-### フロントマター
+### フロントマター {#frontmatter}
 
 [フロントマター](#frontmatter) で:
 
@@ -651,7 +651,7 @@ featured: yes
 
 手順については、GitLab docs [月次リリースプロセス](https://gitlab.com/gitlab-org/technical-writing/docs-gitlab-com/-/blob/main/doc/releases.md) を参照してください。
 
-## TW レビュアー
+## TW レビュアー {#tw-reviewers}
 
 {{% alert title="注" color="info" %}}
 TW レビュアーは [TW リード](#tw-lead) と混同しないでください。
@@ -664,11 +664,11 @@ PM がリリースポストアイテムマージリクエストを作成する�
 - [リリースポストアイテムテンプレート](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/.gitlab/merge_request_templates/Release-Post-Item.md)
 - [**非推奨化** MR テンプレート](https://gitlab.com/gitlab-org/gitlab/-/tree/master/.gitlab/merge_request_templates/Deprecations.md)
 
-### 非推奨化ドキュメントの更新
+### 非推奨化ドキュメントの更新 {#update-the-deprecations-doc}
 
 [非推奨化](https://docs.gitlab.com/update/deprecations/) ドキュメントは [`gitlab/data/deprecations`](https://gitlab.com/gitlab-org/gitlab/-/tree/master/data) 内の .yml ファイルで生成されます。
 
-html ページは自動的に生成されません。非推奨化アイテムのレビュアーとして割り当てられた TW は、ドキュメントをコンパイルするために Rake タスクを実行する必要があります。彼らはまた、ドキュメントが最新であることを確認するため、別のタスクを実行することができます。
+html ページは自動的に生成されません。非推奨化アイテムのレビュアーとして割り当てられた TW は、ドキュメントをコンパイルするために Rake タスクを実行する必要があります。彼らはまた、ドキュメントが最新であることを確認するため、別のタスクを実行できます。
 
 非推奨化 MR の著者はコンテンツを作成する責任がありますが、ドキュメントを更新する責任はありません。
 
@@ -685,7 +685,7 @@ html ページは自動的に生成されません。非推奨化アイテムの
 
 Rake タスクの実行で問題が発生した場合は、[トラブルシューティングの手順](#deprecation-rake-task-troubleshooting) を確認してください。
 
-## Product Design レビュアー
+## Product Design レビュアー {#product-design-reviewers}
 
 {{% alert title="注" color="info" %}}
 Product Designer [DRI](/handbook/people-group/directly-responsible-individuals/) は、[各デザイナーが割り当てられているステージ／グループ](/handbook/product/categories/#devops-stages) に従って個々のリリースポストアイテムをレビューします。
@@ -699,11 +699,11 @@ Product Designer はリリースポストアイテムについて協力し、レ
 - **MVC メッセージング**: 該当する場合は、デザインビジョンや将来のイテレーションを明確にします。これは、[建設中](/handbook/values/#under-construction) のアイテムや、その製品エリアを大幅なレベルで成熟させるのに貢献するアイテムを検討する際に特に重要です。
 - **アーティファクト**: 投稿に含まれる UI 要素（スクリーンショット、GIF）が最新であり、すべての設計変更を反映していることを検証します。モックが使用されていないことを確認します。
 
-## Engineering Manager
+## Engineering Manager {#engineering-managers}
 
 Engineering Manager の責任は、[Engineering Handbook](/handbook/engineering/workflow/release-feature-determination-workflow/) に記述されています。
 
-## テクニカルアドバイザー
+## テクニカルアドバイザー {#technical-advisors}
 
 毎月、リリースポストマネージャーはリリースポストプロセス中の技術的ハードルにヘルプが必要になる場合があります。
 参考のため、テクニカルアドバイザーがリリースポストの文書化された[技術的側面](#technical-aspects) をレビューすることをお勧めします。
@@ -736,7 +736,7 @@ Engineering Manager の責任は、[Engineering Handbook](/handbook/engineering/
 
 インシデントの解決について自分の最善の判断に従い、診断と取られた手順を記録して、リリースポストプロセスと準備を改善できるようにします。この情報を新しい Issue または現在のリリースポスト振り返りの一部としてデポジットします。
 
-#### 自動化
+#### 自動化 {#automation}
 
 私たちは、認識すべき[スケジュール済みパイプラインジョブ](https://gitlab.com/gitlab-com/www-gitlab-com/-/pipeline_schedules) を導入しました:
 
@@ -769,7 +769,7 @@ Engineering Manager の責任は、[Engineering Handbook](/handbook/engineering/
 
 ### テクニカルアドバイザーの役割
 
-テクニカルアドバイザーの役割は、途中で発生するブロッカーに応答する調整役を意味します。彼らは単独で、または他の志願者と協力して、自分が適切と判断する方法でブロッカーを解決することができます。彼らはまた、ブロッカーをクリアし、他の人のアセンブリを調整し、応答タスクを委任する責任もあります。
+テクニカルアドバイザーの役割は、途中で発生するブロッカーに応答する調整役を意味します。彼らは単独で、または他の志願者と協力して、自分が適切と判断する方法でブロッカーを解決できます。彼らはまた、ブロッカーをクリアし、他の人のアセンブリを調整し、応答タスクを委任する責任もあります。
 
 ### オーナーシップ、ポジティブコントロール、意図
 
@@ -834,11 +834,11 @@ Developer Relations Engineering チームは、リリースポストのために
 
 リリースポストマネージャーは Notable Contributor 関連のタスクを持たなくなりました。
 
-### 機能
+### 機能 {#features}
 
 リリースの最も関連する機能は、[プロダクトマネージャー](/handbook/product/categories/#devops-stages) によって投稿に含まれます。関連性と、ブログ投稿のどこに配置するかに従って機能を分類します:
 
-#### トップ機能
+#### トップ機能 {#top-feature}
 
 リリースのトップ機能は Notable Contributor セクションの直後、その他のプライマリ機能の前に言及されます。ドキュメントリンクが必要です。[TW リード](#tw-lead) はこのアイテムのコンテンツに細心の注意を払います。リリースの「ヘッドライン」機能であり、特に正しく取得することが重要だからです。
 
@@ -864,7 +864,7 @@ features:
   top:
 ```
 
-#### プライマリ機能
+#### プライマリ機能 {#primary-features}
 
 より高い影響を持つ機能、トップ機能の後の行に表示されます。
 すべてのリリースポスト[プライマリ機能](#primary-features) は [TW レビュアー](#tw-reviewers) によってレビューされる必要があります。
@@ -886,7 +886,7 @@ features:
   secondary:
 ```
 
-### コンテンツブロック
+### コンテンツブロック {#content-blocks}
 
 ***注:** 「機能ブロック」は現在、コンテンツブロックとして知られています。なぜなら、機能だけではない多くがあるからです。たとえば、アップグレード警告、Omnibus インストーラーの改善、パフォーマンスの強化が含まれます。*
 
@@ -932,7 +932,7 @@ features:
 
 すべての機能名には短く強い名前を使用してください。
 
-#### 機能の可用性
+#### 機能の可用性 {#feature-availability}
 
 正しいバッジ（Free、Premium、Ultimate）を機能に適用し、アドオン（Duo Pro、Duo Enterprise）を指定するには、次のパターンを使用してください。
 
@@ -1113,7 +1113,7 @@ Duo Pro のみが適用される場合、`add_ons: ["Duo Pro"]` を使用しま�
 
 アイコンの表示とともに、`stage` が設定されているため、PM は
 他のユーザーが報告した場合でも、自分のエリアに関連するものを簡単に
-見つけることができます。
+見つけられます。
 
 {{% alert title="注" color="info" %}}
 `team` は、`stage` の優先で 2018 年 12 月に GitLab 11.6 のために
@@ -1121,7 +1121,7 @@ Duo Pro のみが適用される場合、`add_ons: ["Duo Pro"]` を使用しま�
 [それぞれのアイコン](https://gitlab.com/gitlab-com/www-gitlab-com/merge_requests/17210) を導入するフォローアップイテレーションがあります。
 {{% /alert %}}
 
-##### カスタムステージ URL
+##### カスタムステージ URL {#custom-stage-url}
 
 DevOps ライフサイクル以外のステージ、例えば
 他のステージと同じパス
@@ -1144,12 +1144,12 @@ stage_url: '/handbook/product/growth/'
 
 #### 関連 Issue、エピック、マージリクエスト、またはウェブページ
 
-- `issue_url`: 機能が議論および開発されている GitLab.com の Issue へのリンク
-このリンクを使用して、レビュアーは特定の
-機能のステータスを一貫性と追加の参照のためにチェックできます。
-広範なコミュニティが変更についてコンテキストを得られるよう、機密 Issue へのリンクは避けてください。
-これは必須フィールドですが、`mr_url`、`issueboard_url`、または `epic_url` で置き換えることができます。
-常にリンクをシングルクォートで囲んでください（`'https://example.com'`）。複数のリンクが許可されます。
+- `issue_url`: 機能について話し合い、開発を進めている GitLab.com の Issue へのリンクです。
+レビュアーはこのリンクから機能の進捗を確認し、
+記載内容との整合性を確かめたり、関連資料を参照したりできます。
+コミュニティの誰もが変更の背景を確認できるように、機密 Issue へのリンクは避けてください。
+このフィールドは必須ですが、代わりに `mr_url`、`issueboard_url`、`epic_url` のいずれかを使えます。
+リンクは必ずシングルクォートで囲んでください（`'https://example.com'`）。複数のリンクを指定できます。
 - `issueboard_url`: 機能に関連する Issue ボードへのリンク。必須ではありませんが、利用可能です。
 - `mr_url`: 機能を導入した MR へのリンク。必須ではありませんが、利用可能です。
 - `epic_url`: 機能に関連するエピックへのリンク。必須ではありませんが、利用可能です。
@@ -1161,7 +1161,7 @@ stage_url: '/handbook/product/growth/'
 パイプ記号 `|` の下の行にカーソルを置き、1 回インデントします。
 すべての `description` フィールドは [Markdown](https://about.gitlab.com/community/markdown-guide-middleman/) を完全にサポートしており、心配する必要があるのはインデントを尊重することだけです。
 
-### カバー画像のライセンス
+### カバー画像のライセンス {#cover-image-license}
 
 [ブログハンドブック](../../blog/_index.md#preparing-images) に従って 3rd 当事者のカバー画像が使用される場合、カバー画像のソースを提供する必要があります。以下のエントリを入力して、`...release.html.md` ブログ投稿の最後にこの情報を表示します:
 
@@ -1174,7 +1174,7 @@ cover_img:
 
 画像が GitLab によって生成された場合、著作権情報は必要なく、`rebrand_cover_img` を `true` に設定した後に `.html.md` ファイルから削除できます。
 
-### アップグレードに関する重要なメモ
+### アップグレードに関する重要なメモ {#important-notes-on-upgrading}
 
 *Distribution Product Manager によって追加されます。*
 
@@ -1190,7 +1190,7 @@ cover_img:
 
 特定のリリースに関連する情報がない場合、このセクションを投稿に追加しないでください。
 
-### UI 改善、パフォーマンス改善、バグ修正
+### UI 改善、パフォーマンス改善、バグ修正 {#ui-improvements-performance-improvements-and-bug-fixes}
 
 リリースポストは、以下のラベルでフィルタリングされた関連するマイルストーンのクローズされた Issue またはマージリクエストに直接リンクします:
 
@@ -1200,7 +1200,7 @@ cover_img:
 
 [`workflow::complete` ラベルの追加](/handbook/product-development/how-we-work/product-development-flow/#required-statuses-2) を採用している間、`workflow::verification` と `workflow::production` が含まれています。`workflow::complete` は、Issue がユーザーによって配信されたと見なされることを示す望ましいラベルです。
 
-### Omnibus の改善
+### Omnibus の改善 {#omnibus-improvements}
 
 *Distribution Product Manager によって追加されます。*
 
@@ -1244,7 +1244,7 @@ MR に次のラベルを適用します:
 
 MR が承認されたら、マージする前に `Ready` ラベルを追加してください。
 
-### 非推奨化、削除、ブレイキングチェンジ
+### 非推奨化、削除、ブレイキングチェンジ {#deprecations-removals-and-breaking-changes}
 
 非推奨化、削除、ブレイキングチェンジのアナウンスは、[GitLab Docs](https://docs.gitlab.com/update/deprecations/) と、アナウンスの対応するマイルストーンのリリースポストに表示されます。
 
@@ -1264,7 +1264,7 @@ MR が承認されたら、マージする前に `Ready` ラベルを追加し�
     <iframe src="https://www.youtube.com/embed/9gy7tg94j7s" title="Overview of deprecation and removal of features in GitLab releases" frameborder="0" allowfullscreen="true"> </iframe>
 </figure>
 
-#### 非推奨化およびその他の計画されたブレイキングチェンジアナウンス
+#### 非推奨化およびその他の計画されたブレイキングチェンジアナウンス {#deprecations-and-other-planned-breaking-change-announcements}
 
 - 計画された削除日の少なくとも 3 マイルストーン前にプロダクトマネージャーまたは Engineering Manager によって追加され、テクニカルライターによってマージされます。
 
@@ -1324,7 +1324,7 @@ MR が承認されたら、マージする前に `Ready` ラベルを追加し�
 - グループに Support Stable Counterpart がない場合、ステージまたはセクションの Support Counterpart を探してください。なければ、`#support_leadership` Slack チャンネルに準備 Issue（次の行）へのリンクとともに投稿してください。
 - [Support コミュニケーションガイダンス](/handbook/support/internal-support/#contacting-users-about-gitlab-incidents-or-changes) に従って Support Readiness Issue を開いてください。
 
-#### アナウンスエントリの編集
+#### アナウンスエントリの編集 {#editing-an-announcement-entry}
 
 このプロセスはアナウンスエントリの作成と非常に似ています。違いは YAML ファイルがすでに存在することです。
 
@@ -1339,7 +1339,7 @@ MR が承認されたら、マージする前に `Ready` ラベルを追加し�
 
 ---
 
-#### アップグレード
+#### アップグレード {#upgrades}
 
 *プロダクトマネージャーまたは Engineering Manager によって追加され、Engineering Manager によってマージされます。*
 
@@ -1369,7 +1369,7 @@ MR に次のラベルを適用します:
 
 MR が承認されたら、マージする前に `Ready` ラベルを追加してください。
 
-## メジャーリリース
+## メジャーリリース {#major-releases}
 
 メジャーリリースは年に 1 回発生し、新しいバージョン管理サイクルを開始します: 14.0 - 14.10 --> 15.0 など。メジャーリリースのコンテンツへの貢献と管理は、[月次リリース](#schedule) と同じスケジュールに従います。ただし、メジャーリリースのリリースポストマネージャーは、メジャーリリースのための追加のアクティビティとニーズのため、Social、PR、Marketing チームからの追加の調整と通信を期待できます。
 
@@ -1381,13 +1381,13 @@ MR が承認されたら、マージする前に `Ready` ラベルを追加し�
 
 Markdown をサポートするエントリには、すべてのブログ投稿および about.GitLab.com のウェブページで使用される通常の [Markdown Kramdown](https://about.gitlab.com/community/markdown-guide-middleman/) を使用してください。
 
-## 技術的側面
+## 技術的側面 {#technical-aspects}
 
 リリースポストは多くの小さなデータファイルから作成され、テンプレートとヘルパーを使用して最終形式にレンダリングされます。
 
 コンテンツファイルは、[開始](#getting-started) セクションに記述されているように、そのリリースに固有のコンテンツでリリースごとに作成する必要があります。
 
-### 開始方法
+### 開始方法 {#getting-started}
 
 テンプレートとヘルパーファイルは、多くのコンテンツファイルからブログ投稿をレンダリングするのに使用され、ほとんどのリリースで変更する必要はありません。
 
@@ -1432,7 +1432,7 @@ Markdown をサポートするエントリには、すべてのブログ投稿�
 
 時には、セカンダリ機能コンテンツの高さが左または右の列で大幅に長くなり、空白ができることがあります。その場合、エントリの yml ファイルに `force_left: true` または `force_right: true` を追加することで、左から右へまたはその逆へコンテンツのブロックを強制できます。（[この MR を例として参照](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/100024/diffs)）
 
-### リリースポストブランチ作成 Rake タスク
+### リリースポストブランチ作成 Rake タスク {#release-post-branch-creation-rake-task}
 
 リリースポストブランチと、関連するディレクトリ、ファイル、Issue、MR のほとんどは、[`release:start` Rake タスク](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/lib/tasks/release_post.rake) がリリースの 3 週間前の月曜日に自動的に実行されたときに自動的に作成されます。
 スクリプトが実行に失敗するか、パイプラインの問題がある場合は、自分で `bundle exec rake release:start` を実行して以下を発生させることができます:
@@ -1466,7 +1466,7 @@ Markdown をサポートするエントリには、すべてのブログ投稿�
 
 1. スクリプトは、現在の日付とマイルストーンに基づいて、適切な値で `X-Y`、`X_Y`、`YYYY`、`MM`、`DD`、`_MILESTONE_` の出現を更新するために検索と置換を実行します。
 
-### リリースポストアイテムジェネレーター
+### リリースポストアイテムジェネレーター {#release-post-item-generator}
 
 [リリースポストアイテムジェネレーター](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/bin/release-post-item) は、Issue とエピックを使用してリリースポストアイテムの作成を自動化します。Issue とエピックは、何の問題が解決されているか、どのようにかについての真実のソースであり、明確な説明と適切なラベル付けが必要です。スクリプトはこの情報を使用してリリースポストアイテム MR を事前入力します:
 
@@ -1492,7 +1492,7 @@ Markdown をサポートするエントリには、すべてのブログ投稿�
 1. `devops::`、`group::`、`category:`、ティア（例: `GitLab Core`）ラベルが適用されていることを確認します
 1. `release post item::` スコープラベルの 1 つを適用します。これにより、ジェネレータースクリプトが次に実行されるとき（1 時間に 1 回）に Issue がピックアップされます
 
-スクリプトが実行されると、`/gitlab-com/www-gitlab-com` プロジェクトでドラフト MR が開かれ、グループ PM に割り当てられます。そこからその MR の編集とレビューを続けることができます。
+スクリプトが実行されると、`/gitlab-com/www-gitlab-com` プロジェクトでドラフト MR が開かれ、グループ PM に割り当てられます。そこからその MR の編集とレビューを続けられます。
 
 最後のパイプラインがいつ実行されたか（および Issue がピックアップされたか）を確認したい場合は、[スケジュール済みパイプライン](https://gitlab.com/gitlab-com/www-gitlab-com/-/pipeline_schedules) を確認できます。
 
@@ -1529,7 +1529,7 @@ Markdown をサポートするエントリには、すべてのブログ投稿�
 
 スキーマは [Rx](https://rx.codesimply.com/index.html) を使用して実装されています。
 
-### 非推奨化 rake タスクのトラブルシューティング
+### 非推奨化 rake タスクのトラブルシューティング {#deprecation-rake-task-troubleshooting}
 
 rake タスクの実行に問題がある場合は、以下のトラブルシューティング手順を確認できます:
 
@@ -1628,7 +1628,7 @@ Delivery チームは、[パッチ](https://gitlab.com/gitlab-org/release/docs/-
 
 ## 関連
 
-### ページ
+### ページ {#pages}
 
 - [GitLab the product](/handbook/product/categories/gitlab-the-product/#gitlab-the-product)
 - [非推奨化、削除、ブレイキングチェンジに関する一般ガイダンス](https://docs.gitlab.com/development/deprecation_guidelines/)
@@ -1638,7 +1638,7 @@ Delivery チームは、[パッチ](https://gitlab.com/gitlab-org/release/docs/-
 - [GitLab CE と GitLab EE の変更ログ](https://gitlab.com/gitlab-org/gitlab/-/blob/master/CHANGELOG.md)
 - [リリースマネージャー](https://about.gitlab.com/community/release-managers/)
 
-### テンプレート
+### テンプレート {#templates}
 
 - [月次リリースポスト MR テンプレート](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/.gitlab/merge_request_templates/Release-Post.md.erb)
 - [リリースポストアイテム MR テンプレート](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/.gitlab/merge_request_templates/Release-Post-Item.md)

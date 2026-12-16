@@ -28,7 +28,7 @@ GitLab のオープンソースプログラムは、[Developer Relations チー�
 これらの業務は Developer Relations の[チームロードマップ](https://gitlab.com/groups/gitlab-com/marketing/developer-relations/-/roadmap?state=all&sort=START_DATE_ASC&layout=MONTHS&timeframe_range_type=CURRENT_YEAR&progress=COUNT&show_progress=true&show_milestones=false&milestones_type=GROUP&show_labels=true)の一部としてトラッキングしています。
 詳細は [Developer Relations Programs オペレーショナルガイドライン](/handbook/marketing/developer-relations/programs/operational-guidelines/) を参照してください。
 
-## GitLab for Open Source プログラム
+## GitLab for Open Source プログラム {#gitlab-for-open-source-program}
 
 オープンソースプロジェクトに当社の最先端の機能を提供することで、[GitLab for Open Source プログラム](https://about.gitlab.com/solutions/open-source/)は、誰もが貢献できる世界を作るという GitLab のミッションを支えます。
 私たちは GitLab を、オープンソースプロジェクトが成長し繁栄するのに最適な場所にすべく支援します。
@@ -111,7 +111,7 @@ GitLab for Open Source プログラムで付与されたサブスクリプショ
 
 #### GitLab for Open Source プログラムのメンバーはどこでサポートを受けられますか？
 
-GitLab for Open Source プログラムの特典には製品[サポート](https://about.gitlab.com/support/)は含まれませんが、プログラムメンバーはさまざまな方法で GitLab のヘルプを受けることができます。一般的に、次のことをおすすめします:
+GitLab for Open Source プログラムの特典には製品[サポート](https://about.gitlab.com/support/)は含まれませんが、プログラムメンバーはさまざまな方法で GitLab のヘルプを受けられます。一般的に、次のことをおすすめします:
 
 * 即時の対応や機密情報を必要とする質問や問題は、GitLab for Open Source プログラムチーム宛 `opensource@gitlab.com` に送信してください。
 * 一般的な製品関連の質問への回答は、[GitLab Docs](https://docs.gitlab.com/) を確認してください。
@@ -159,7 +159,7 @@ GitLab のオープンソースプログラムチームは、選定された業�
 
 #### GitLab がコンソーシアムに関与することをおすすめするには？
 
-[コンソーシアムメンバーシッププロジェクト](https://gitlab.com/gitlab-com/marketing/developer-relations/open-source-program/consortium-memberships) で Issue を開くことができます。Issue を開く際は、`membership-evaluation` テンプレートを使って構造化してください。
+[コンソーシアムメンバーシッププロジェクト](https://gitlab.com/gitlab-com/marketing/developer-relations/open-source-program/consortium-memberships) で Issue を開けます。Issue を開く際は、`membership-evaluation` テンプレートを使って構造化してください。
 オープンソースプログラムチームのメンバーが、次の基準で申請を評価します。
 申請をレビューする際、これらの観点を念頭に評価します:
 
@@ -217,7 +217,7 @@ GitLab の候補者が推薦されると、Developer Relations チームはポ�
 他の GitLab チームメンバーに選挙を知らせ、キャンペーンを支援するための準備を整えます（例: `#whats-happening-at-gitlab` Slack チャンネルでキャンペーンを発表する）。
 
 **プロモーション**
-ソーシャルメディアチームは選挙通知ニュースをプロモーションすることができます。
+ソーシャルメディアチームは選挙通知ニュースをプロモーションできます。
 彼らに必要なのは、人々を案内する場所だけです。望ましいのは、取締役会を一覧表示する更新されたウェブページか、選挙結果に言及する組織からのソーシャルメディア投稿です。
 
 #### イベントスポンサーシップ

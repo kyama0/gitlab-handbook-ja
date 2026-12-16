@@ -25,7 +25,7 @@ Cognism Web App にログインしたら、まずツール (Salesforce および
 
 ## Cognism へのアクセス方法
 
-Cognism には Okta 経由でアクセスし、Cognism Web App または Cognism Chrome 拡張機能のいずれかで開くことができます。どちらのインターフェースからも Cognism データにアクセスできます。Cognism データは、自動エンリッチメントの基準を満たすリードレコードと、Chrome 拡張機能または Web App から手動でエクスポートされたレコードについて、Salesforce にも書き込まれます。
+Cognism には Okta 経由でアクセスし、Cognism Web App または Cognism Chrome 拡張機能のいずれかで開けます。どちらのインターフェースからも Cognism データにアクセスできます。Cognism データは、自動エンリッチメントの基準を満たすリードレコードと、Chrome 拡張機能または Web App から手動でエクスポートされたレコードについて、Salesforce にも書き込まれます。
 
 ## GitLab で Cognism を利用できるのは誰ですか?
 
@@ -74,7 +74,7 @@ Cognism と Outreach の連携は稼働中で、コンタクトを Outreach に�
 
 リードリストにメールデータポイントが欠けている場合は、この Issue テンプレートを使用して MOps プロジェクトをオープンし、必要な詳細を記入してください。Cognism のデータベースと一致するリードについては、欠けているデータが追加されます。
 
-**注:** メール情報でエンリッチされたすべてのリードは、デフォルトでメール通信からオプトアウトされています。これらはオプトインされておらず、適切な `明示的同意` を得た場合のみ連絡することができます。
+**注:** メール情報でエンリッチされたすべてのリードは、デフォルトでメール通信からオプトアウトされています。これらはオプトインされておらず、適切な `明示的同意` を得た場合のみ連絡できます。
 
 ## Cognism と Workato の自動エンリッチメント
 
@@ -130,7 +130,7 @@ BDR と AE は、オンボーディング中に Lumos 経由で Cognism への�
 
 チームメンバーがアクセスを失った場合や、アクセスの復元が必要な場合は、Lumos 経由で新しいアクセスリクエストを提出してください。
 
-Cognism の問題に関するヘルプは、#mktgops または #sales-tools-support Slack チャンネルで質問するか、help@cognism.com で Cognism Support に直接問い合わせてください。
+Cognism の問題に関するヘルプは、#mktgops または #sales-tools-support Slack チャンネルで質問するか、 help@cognism.com で Cognism Support に直接問い合わせてください。
 
 ### 月次ライセンスレビュー
 

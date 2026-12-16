@@ -13,7 +13,7 @@ lastmod: "2026-10-30T14:17:26-04:00"
 
 *GitLab Field チームには、Enterprise Sales、Commercial Sales、Customer Success、Channel Partners、Alliances、Field Operations といった複数の機能が含まれます。*
 
-- このページは、私たちのホームベースとして機能します。ここから、私たちの部門のすべてのチームからの豊富なリソースを見つけることができます。
+- 部門の情報を探すときは、まずこのページをご覧ください。部門内の各チームが用意したさまざまな資料を見つけられます。
 - Sales チームと協力したいですか？[私たちの働き方](/handbook/sales/#how-we-work)と [チームとのコミュニケーション](/handbook/sales/#communicating-with-the-team)のセクションをご覧ください。
 - 私たちの目標についてもっと知りたいですか？[最新の Objectives and Key Results (OKRs)](https://gitlab.com/gitlab-com/gitlab-OKRs/-/issues/?sort=due_date&state=opened&label_name%5B%5D=Division%253A%253ASales)をチェックしてください。
 
@@ -160,12 +160,12 @@ Business Development Represenative (BDR) - アウトバウンドリードに焦�
 
 このチームは、GitLab.com および Self-Managed GitLab 顧客への技術サポートを提供します。プランティアに基づくサポートレベルの概要については、[Support ページ](https://about.gitlab.com/support/)をご覧ください。Support → Customer Success Manager (CSM) のエスカレーションプロセスは [こちら](/handbook/customer-experience/csm/escalations/)で確認できます。
 
-セールスサイクル中、セールスの範囲外の質問を持つ潜在的な顧客は、アカウントサイズに応じて異なる方法でクエリをエスカレートできます。
+商談中の見込み顧客から Sales の担当範囲を超える質問があった場合、問い合わせのエスカレーション方法はアカウントの規模によって異なります。
 
    1. Solutions Architect 専属の Strategic/Large アカウントの場合、リクエストをトリアージして開発できるよう [SA に関与](/handbook/solutions-architects/#when-and-how-to-engage-a-solutions-architect) してください。
    1. 技術スタッフが 10 分未満で答えられると思う質問については、#questions Slack チャンネルを使用してください。詳細については、Support ハンドブックの [内部サポート](/handbook/support/internal-support/#should-i-contact-gitlab-support) セクションをご覧ください。
    1. デフォルトでは、トライアルライセンスにはサポートは含まれていません。GitLab の評価にサポート専門知識または SLA パフォーマンスの評価が含まれるプロスペクトから連絡があった場合、Sales チームのメンバーとして、トライアルライセンスに一時的なサポートを付与できます。詳細については、[内部サポートハンドブック](/handbook/support/internal-support/#trials-and-prospect-support)をご覧ください。
-   1. 顧客が技術サポートを必要として連絡してきた場合は、すぐに Support Portal (https://support.gitlab.com/) を通じてチケットを開くよう案内してください。顧客の代わりにサポートチケットを開かないでください。詳細は [こちら](/handbook/support/internal-support/#requesting-support-for-customers)です。
+   1. 顧客が技術サポートを必要として連絡してきた場合は、すぐに Support Portal (<https://support.gitlab.com/>) を通じてチケットを開くよう案内してください。顧客の代わりにサポートチケットを開かないでください。詳細は [こちら](/handbook/support/internal-support/#requesting-support-for-customers)です。
    1. Support チケットのエスカレーションについては、[チケットをエスカレーションしたい](/handbook/support/internal-support/#i-want-to-escalate-a-ticket) セクションをご覧ください。
 
 #### Product {#product}

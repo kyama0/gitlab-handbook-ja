@@ -18,7 +18,7 @@ DevOps ソリューションとは：
 - 時間の経過とともに比較的安定している
 - バリュープレイと収益プログラムに沿っている
 
-これらは、私たちが GitLab が解決すると信じている個別の問題であり、顧客が GitLab を選ぶ理由（したがって見込み客に求めるべきもの）です。GitLab がソリューションをどのように使用しているかについての詳細は、[ソリューション市場参入ページ](/handbook/marketing/product-and-technical-marketing/product-and-solution-marketing/usecase-gtm/) で見つけることができます
+これらは、私たちが GitLab が解決すると信じている個別の問題であり、顧客が GitLab を選ぶ理由（したがって見込み客に求めるべきもの）です。GitLab がソリューションをどのように使用しているかについての詳細は、[ソリューション市場参入ページ](/handbook/marketing/product-and-technical-marketing/product-and-solution-marketing/usecase-gtm/)で確認できます
 
 ## コア DevOps ソリューションの市場参入の動き
 

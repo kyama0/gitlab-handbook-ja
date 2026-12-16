@@ -103,11 +103,11 @@ GitLab チームメンバーは、`suppress-contributor-links` ラベルを追�
   - 貢献者は MR で `@gitlab-org/coaches` と入力することでコーチをメンションできます。
 
 現在のマージリクエストコーチのリストは、[チームページ](/handbook/company/team/)で部門フィルタの `Merge Request
-Coach` を選択することで見つけることができます。
+Coach` を選択すると見つかります。
 
 GitLab チームメンバーがコミュニティ貢献に関する質問がある場合は、GitLab Slack の [`#mr-coaching`](https://gitlab.slack.com/archives/C2T9APP9C) チャンネルもあります。
 
-マージリクエストコーチに関する詳細情報 (マージリクエストコーチになる方法を含む) は、[MR コーチライフサイクルページ](/handbook/marketing/developer-relations/engineering/merge-request-coach-lifecycle)で見つけることができます。
+マージリクエストコーチに関する詳細情報 (マージリクエストコーチになる方法を含む) は、[MR コーチライフサイクルページ](/handbook/marketing/developer-relations/engineering/merge-request-coach-lifecycle)で確認できます。
 
 ## GitLab Enterprise Edition (EE) への貢献 {#contributing-to-the-gitlab-enterprise-edition-ee}
 
@@ -152,7 +152,7 @@ GitLab チームメンバーが完了する必要があります:
 Support チームは、24 時間以内に[このワークフロー](/handbook/support/license-and-renewals/workflows/self-managed/creating-wider-community-license)に従って応答します。
 
 {{% alert title="注" color="primary" %}}
-(GitLab チームメンバー) Google Drive で[ここで](https://drive.google.com/drive/u/0/search?q=Wider_EE_Developer_License_Renewal.mov)検索することで、これのビデオを見つけることができます
+(GitLab チームメンバー) Google Drive で[ここで](https://drive.google.com/drive/u/0/search?q=Wider_EE_Developer_License_Renewal.mov)検索することで、これのビデオを見つけられます
 {{% /alert %}}
 
 #### クローズ {#close}
@@ -173,7 +173,7 @@ GitLab への外部貢献はすべて、貢献が行われた場所と誰の代�
 
 Contributor success は、Legal and Corporate Affairs チームを支援して、GitLab が企業 CLA に関連付けられたユーザーのリストを維持できる名前空間の作成と維持を行ってきました。
 
-このグループはここで見つけることができます: https://gitlab.com/gitlab-corporate-cla
+このグループはここで見つけられます: https://gitlab.com/gitlab-corporate-cla
 
 #### 新しいグループの追加 {#adding-a-new-group}
 
@@ -273,7 +273,7 @@ MR をマージしてもらった広範コミュニティメンバーや、マ�
 
 広範コミュニティメンバーがハッカソンをミートアップの一部として含めることに興味がある場合は、[ミートアップ Issue](https://gitlab.com/gitlab-com/marketing/community-relations/evangelist-program/general/issues/new?issuable_template=meetup-organizer)を開く際にこの情報を含めるように依頼してください。Contributor Success チームメンバーがオーガナイザーに連絡し、イベントをサポートするために必要なリソースを提供します。
 
-利用可能なリソースの一部は、[hackathon-in-a-box フォルダ](https://drive.google.com/drive/u/0/folders/1YWb16NAguXq9T5kORhNcXOk3JwdaS4NF)、[GDK チュートリアルプレイリスト](https://www.youtube.com/playlist?list=PL05JrBw4t0KofEeWa9EXUOS8kJHOjIH_W)などで見つけることができます。プログラムマネージャーはオーガナイザーと協力して、初めて/経験の浅い貢献者に良い Issue のリストを作成し、イベント前に参加者と共有する必要があります。また、イベント中にマージリクエストを作成した人に配布できる GitLab グッズについて、オーガナイザーと連携する必要があります。
+利用可能なリソースの一部は、[hackathon-in-a-box フォルダ](https://drive.google.com/drive/u/0/folders/1YWb16NAguXq9T5kORhNcXOk3JwdaS4NF)、[GDK チュートリアルプレイリスト](https://www.youtube.com/playlist?list=PL05JrBw4t0KofEeWa9EXUOS8kJHOjIH_W)などで見つけられます。プログラムマネージャーはオーガナイザーと協力して、初めて/経験の浅い貢献者に良い Issue のリストを作成し、イベント前に参加者と共有する必要があります。また、イベント中にマージリクエストを作成した人に配布できる GitLab グッズについて、オーガナイザーと連携する必要があります。
 
 ### コミュニティオフィスアワー {#community-office-hours}
 
@@ -350,7 +350,7 @@ Contributor Success チームは、広範コミュニティ貢献者のブロッ
 
 ### 広範コミュニティの貢献を求める {#seeking-wider-community-contributions}
 
-支援を求める GitLab チームメンバーは、貢献を求めて広範コミュニティに連絡することができます。より大きなプロジェクトのリクエストに移る前に、明確な実装計画を持つより小さな `quick win` Issue から始めることが推奨されます。
+支援を求める GitLab チームメンバーは、貢献を求めて広範コミュニティに連絡できます。より大きなプロジェクトのリクエストに移る前に、明確な実装計画を持つより小さな `quick win` Issue から始めることが推奨されます。
 
 - [`quick win` Issue の基準](#criteria-for-quick-win-issues)に従って、Issue に `quick win` ラベルを追加します。
 - GitLab Community Discord の [#contribute チャンネル](https://discord.com/channels/778180511088640070/997442331202564176)で Issue を共有します。
@@ -602,7 +602,7 @@ Contributor Success チームは、次のものを削除するために候補プ
 - Star: 11 件から 75 件のマージ済み MR
 - Enthusiast: 5 件から 10 件のマージ済み MR
 
-これらの貢献者向けにカスタマイズされた GitLab グッズが作成され、Printfection で利用可能になります。GitLab チームメンバーは、以下の手順に従って広範コミュニティメンバーに賞を送ることができます。
+これらの貢献者向けにカスタマイズされた GitLab グッズが作成され、Printfection で利用可能になります。GitLab チームメンバーは、以下の手順に従って広範コミュニティメンバーに賞を送れます。
 
 1. 1Password の認証情報を使用して Printfection にログインします。
 1. `Campaigns` の下の `Giveaways` に移動し、新しい `GIVEAWAY CAMPAIGN` を作成します (複数のアイテムを含めたい場合は、`Merchandise` タブの下に[新しい `Kit` を作成する](/handbook/marketing/brand-experience/merchandise-handling/)必要があるかもしれません)。
@@ -662,7 +662,7 @@ gitlab.com 上のプロジェクト (たとえば CE、EE、Omnibus、Shell な�
 - 広範コミュニティコードコントリビューター: 広範コミュニティ貢献者のみを含む (2015 年以降)
 - これらの数値は、マージリクエストがマージされたか、クローズされたか、まだオープンかに関係なく、少なくとも 1 つのマージリクエストを開いた貢献者をカウントします。
 
-- 成功した貢献 (マージリクエストがマージされた) を持つ広範コミュニティコードコントリビューターの数は、Wider Community Dashboard を見ることで見つけることができます。
+- 成功した貢献 (マージリクエストがマージされた) を持つ広範コミュニティコードコントリビューターの数は、Wider Community Dashboard を見ることで見つけられます。
 - 広範コミュニティメンバーの定義を再確認するには、[トップ誤用語ページ](/handbook/communication/top-misused-terms/)を参照してください。
 
 GitLab の貢献者数について人々が尋ねたとき、彼らが総コードコントリビューターまたは広範コミュニティコードコントリビューターについて尋ねているかを明確にするのが最善です。ほとんどの場合、人々は広範コミュニティの数により興味を持つ傾向があります。

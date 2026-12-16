@@ -36,7 +36,7 @@ _このガイドは主に既存の GitLab Services および Reseller Partner �
 4. 「Next」をクリックして情報を入力
 5. フォームを送信してログイン認証情報を受け取る
 
-**お困りですか？** ご質問や問題があれば、partnersupport@gitlab.com にお問い合わせください。
+**お困りですか？** ご質問や問題があれば、 partnersupport@gitlab.com にお問い合わせください。
 
 #### ポータルリソース
 
@@ -60,17 +60,17 @@ _このガイドは主に既存の GitLab Services および Reseller Partner �
 
 ### トレーニングと認定
 
-GitLab トレーニングプログラムは、[GitLab Partner Portal](https://partners.gitlab.com/)から GitLab University にアクセスすることで利用できます。パートナーは、セールス、プリセールス、テクニカル、プロフェッショナルサービストレーニングについて、GitLab プログラム要件を満たすために必要な認定コースとテストを見つけることができます。
+GitLab トレーニングプログラムは、[GitLab Partner Portal](https://partners.gitlab.com/)から GitLab University にアクセスすることで利用できます。パートナーは、セールス、プリセールス、テクニカル、プロフェッショナルサービストレーニングについて、GitLab プログラム要件を満たすために必要な認定コースとテストを見つけられます。
 
 Open Partner と Select Partner のトラックごとに異なる認定要件など、追加情報については [チャネルパートナーのトレーニングと認定](/handbook/resellers/training/) ハンドブックページをご覧ください。
 
 ---
 
-### ディール登録プログラムの概要
+### ディール登録プログラムの概要 {#deal-registration-program-overview}
 
 パートナーの成長と収益性を促進し、チャネルコンフリクトを管理し、セールス機会を追求するための体系的なアプローチを提供するため、GitLab はディール登録手続きを正式化しています。GitLab パートナープログラムのパートナーは、個別のセールス機会（顧客アカウントや結合された機会ではなく）を登録する必要があります。
 
-#### 定義と資格
+#### 定義と資格 {#definitions-and-qualifications}
 
 ディール登録の定義、適格性、資格、およびマージンインセンティブは [GitLab Partner Program Guide](https://partners.gitlab.com/prm/api/objects/v1/asset/vtktpfdn20l5/_view)にあります。
 
@@ -82,7 +82,7 @@ Open Partner と Select Partner のトラックごとに異なる認定要件な
 - **失効**: 承認されたディール登録は、承認日から標準で 90 日で失効します
 - **要件**: GitLab Partner Program Agreement に署名した認定パートナーのみがディールを登録できます。少なくとも 1 名のパートナー従業員が GitLab Foundations for Partners トレーニングを完了する必要があります
 
-#### ディール登録の提出
+#### ディール登録の提出 {#submitting-a-deal-registration}
 
 #### ディール登録の手順
 
@@ -96,7 +96,7 @@ Open Partner と Select Partner のトラックごとに異なる認定要件な
 6. 「Submit the deal」を選択
 7. レビューと承認プロセスを進める
 
-#### Partner Sourced Deal Registration のルール・オブ・エンゲージメント
+#### Partner Sourced Deal Registration のルール・オブ・エンゲージメント {#partner-sourced-deal-registration-rules-of-engagement}
 
 - **Partner Sourced 割引**
   - Partner Sourced 割引が適用された見積もりを受け取るには、パートナーはその機会の Partner Sourced Deal Registration を提出し、GitLab の承認を受ける必要があります。
@@ -122,7 +122,7 @@ Open Partner と Select Partner のトラックごとに異なる認定要件な
 
 ### サービス付帯登録
 
-#### サービス付帯登録の仕組み
+#### サービス付帯登録の仕組み {#how-service-attached-registrations-work}
 
 サービス付帯登録は、パートナーが GitLab 顧客に対して提供するプロフェッショナルまたはアドバイザリーサービス用です。これらの登録は四半期リベートの対象となる場合があり、Professional Services Partner プログラムのコンプライアンス要件を満たすのに役立ちます。
 
@@ -255,7 +255,7 @@ GitLab は Amazon Web Services (AWS) および Google Cloud と緊密に連携�
 
 ---
 
-### Not-for-Resale (NFR) プログラムおよびポリシー
+### Not-for-Resale (NFR) プログラムおよびポリシー {#not-for-resale-nfr-program-and-policy}
 
 GitLab Not-for-Resale (NFR) Program は、認定 GitLab パートナーに GitLab ソリューションへの無償アクセスを提供し、プラットフォームでより多くの専門知識を開発できるようにします。メリットと要件の詳細については [GitLab Partner Program Guide](https://partners.gitlab.com/prm/api/objects/v1/asset/vtktpfdn20l5/_view)をご覧ください。
 
@@ -345,7 +345,7 @@ GitLab は複数のチャネルでパートナーとコミュニケーション�
 - **GitLab ハンドブック**: 会社運営の中央リポジトリ（オープンで透明性）
 - **アーカイブ済みコンテンツ**: ポータルメニューの My News を介してアクセス
 
-**コミュニケーションが受信できていませんか？** Partner Help Desk（PartnerSupport@GitLab.com）にお問い合わせいただき、コミュニケーションに再追加してもらってください。
+**コミュニケーションが受信できていませんか？** Partner Help Desk(PartnerSupport@GitLab.com)にお問い合わせいただき、コミュニケーションに再追加してもらってください。
 
 ---
 

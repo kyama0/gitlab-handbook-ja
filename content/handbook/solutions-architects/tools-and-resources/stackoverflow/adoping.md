@@ -25,7 +25,7 @@ Stack Overflow のトレーニングを参照してください。
 1. 質問のある人は[SME (Subject Matter Expert) Slack チャネル](/handbook/solutions-architects/sa-practices/subject-matter-experts/sme-operations/#sme-channels)のいずれかで質問してください。
 1. 質問するには `/stack ask` プロンプトを使用します。
 1. プロンプト `/slack ask` なしで質問された場合、別の SA や CSM が Slack で質問するように促すか、Slack 上のコンテンツを選択して Stack Overflow アプリで質問として作成できます。
-   - TBD: 質問されたタイミングで Slack ボットを実行し、`/slack search` を起動して Stack の回答を Slack スレッドで提供することが可能です。
+   - TBD: 質問されたタイミングで Slack ボットを実行し、`/slack search` を起動して Stack の回答を Slack スレッドで提供できます。
 1. Stack Overflow が SA または CSM に必要なデータ (Title、Body、Tags) の入力を促します。
 1. Stack が質問が投稿されたことを確認します。
 1. Stack Overflow AI は Stack Overflow KB リポジトリを検索し、SA がアップボートまたは受諾するための回答を、元の質問のスレッドとして Slack に 1 つ以上返します。

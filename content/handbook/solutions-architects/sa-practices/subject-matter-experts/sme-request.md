@@ -20,7 +20,7 @@ lastmod: "2026-10-19T18:59:08+11:00"
 
   ![SME リクエストワークフロー](/images/solution-architects/initiate_sme_request.png)
 
-  * もしくは、ワークフローを少なくとも 1 回開いた後は、Slack のメッセージフィールドに「_/sme_」と入力して Enter を押すと、リクエストフォームを開くことができます。
+  * もしくは、ワークフローを少なくとも 1 回開いた後は、Slack のメッセージフィールドに「_/sme_」と入力して Enter を押すと、リクエストフォームを開けます。
 
   ![スラッシュコマンドによる SME リクエストの代替方法](/images/solution-architects/slash_sme.png)
 

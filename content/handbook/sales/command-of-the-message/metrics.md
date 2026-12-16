@@ -26,7 +26,7 @@ lastmod: "2026-08-27T23:30:57+02:00"
 
 以下のセクションでは、Metrics 会話を解明し、上記で特定された課題を克服するための実践的なヒントを概説します。
 
-## 信頼されるアドバイザーとしての役割を受け入れる
+## 信頼されるアドバイザーとしての役割を受け入れる {#embrace-your-role-as-the-trusted-advisor}
 
 多くの顧客は、なぜ自社の DevOps イニシアチブが望ましいまたは最適な結果を提供していないのかを理解していない可能性があることに留意してください。彼らの診断を支援し、Positive Business Outcomes (PBO) を達成するためのインサイトを先導してください。Nico が初回ディスカバリー会話にどうアプローチするかを聴いてみてください。
 
@@ -74,7 +74,7 @@ Nico Ochoa (Strategic Account Executive, US West) が、ソフトウェアファ
 
 ## エコノミック・メトリクスとテクニカル・メトリクスの違いを知る
 
-### エコノミック・メトリクス
+### エコノミック・メトリクス {#economic-metrics}
 
 **エコノミック・メトリクス** は、ソリューションが顧客の大規模な戦略的イニシアチブにどう繋がるかをハイライトします。
 
@@ -85,7 +85,7 @@ Nico Ochoa (Strategic Account Executive, US West) が、ソフトウェアファ
   - [GitLab Standardized ROI Model](https://docs.google.com/spreadsheets/d/1zYeKV51thbqUjKKQqOtE0a0iVuXBWytc_5ThNV6U_1c/edit?usp=sharing) (GitLab 内部のみ)
   - [Standardized GitLab ROI Model プレゼンテーション](https://docs.google.com/presentation/d/1-Qq6TLpgOuooAlmHj1tumwHxUTK86uWBD_7Lv6K47w8/edit?usp=sharing) (GitLab 内部のみ)
 - [Forrester Total Economic Impact Study](/handbook/marketing/corporate-communications/analyst-relations/forrester-tei/) ハンドブックページをチェック
-  - Forrester アナリストをフィーチャーした [Forrester TEI Report ウェブキャスト](https://youtu.be/J_6QgemCz2E) を見る (1 時間、2020 年 7 月、内部のみ)
+  - Forrester のアナリストが出演する [Forrester TEI Report のウェブキャスト](https://youtu.be/J_6QgemCz2E)を視聴する（1 時間、2020 年 7 月、社内限定）
   - [オンライン Forrester TEI Estimator/Calculator](https://tools.totaleconomicimpact.com/go/gitlab/devopsplatform/index.html) をチェック
   - 上記で参照されたハンドブックページにさらなるリソースあり!
 

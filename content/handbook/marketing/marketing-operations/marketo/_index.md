@@ -165,7 +165,7 @@ Marketing Operations のチームメンバーは、プロセスが正しく実�
 
 2022 年 11 月から、Marketo 内のチームは、期限切れのランディングページや関連性のなくなったスマートキャンペーンを整理する方法として、2022 年初頭に製品に追加された[アセット有効期限機能](https://experienceleague.adobe.com/docs/marketo/using/product-docs/core-marketo-concepts/programs/working-with-programs/local-asset-expiration.html?lang=en#:~:text=Right%2Dclick%20on%20your%20desired,Choose%20an%20expiration%20date)を活用するように移行します。このプロセスの詳細手順は、[キャンペーンとプログラム](/handbook/marketing/marketing-operations/campaigns-and-programs/)ページのハンドブックで確認できます。
 
-2024 年 7 月から、Marketo はアセット有効期限のためにイベントページ（https://about.gitlab.com/events/）にリンクするようになります。これがホームページの代わりに新しいリダイレクトになります。アセット有効期限を活用することで、使用されなくなった各 LP を手動で更新する必要がなくなり、ホームページではなく /events にリダイレクトされるようになります。注意: フォールバックページは、認識できないランディングページの場合と、ランディングページが利用できない場合にのみ使用されます。アセット有効期限を設定せず、より長くページを利用可能にしたい場合は、後で手動でリダイレクトを設定してページを閉じることもできます。
+2024 年 7 月から、Marketo はアセット有効期限のためにイベントページ(https://about.gitlab.com/events/)にリンクするようになります。これがホームページの代わりに新しいリダイレクトになります。アセット有効期限を活用することで、使用されなくなった各 LP を手動で更新する必要がなくなり、ホームページではなく /events にリダイレクトされるようになります。注意: フォールバックページは、認識できないランディングページの場合と、ランディングページが利用できない場合にのみ使用されます。アセット有効期限を設定せず、より長くページを利用可能にしたい場合は、後で手動でリダイレクトを設定してページを閉じることもできます。
 
 ### Marketo の製品データ {#product-data-in-marketo}
 
@@ -648,14 +648,14 @@ Marketo セグメンテーションはスマートリストに似ていますが
 
 ### アカウントベースドマーケティングリスト {#account-based-marketing-list}
 
-ABM リストは、Field Marketing および Marketing Program チームが、Sales によって優先度が高いと判断されたアカウントをターゲットにしてメール/招待状を送信するために、リクエストに応じて構築されます。これらのリストは [Marketo データベース](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SL52943077A1)の DMA フォルダで見つけることができます。
+ABM リストは、Field Marketing および Marketing Program チームが、Sales によって優先度が高いと判断されたアカウントをターゲットにしてメール/招待状を送信するために、リクエストに応じて構築されます。これらのリストは [Marketo データベース](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SL52943077A1)の DMA フォルダで確認できます。
 **MktgOps** チームは、これらのリストの作成と維持を担当しています。
 
 新しい ABM リストが必要な場合は、[ターゲットリスト Issue テンプレート](https://gitlab.com/gitlab-com/marketing/demand-generation/campaigns/-/issues/new#request-confirm-target-list)を使用して Issue を開き、marketing ops をタグ付けしてください。
 
 ### 地理的 DMA リスト {#geographic-dma-list}
 
-地理的 DMA（direct marketing area）は、Field Marketing および Marketing Campaigns チームが、フィールド &/または企業マーケティングイベントに関連するメール/招待状をターゲットに送信するために構築されました。**MktgOps** チームは、これらのリストの作成と維持を担当しています。これらのリストは Marketo の `Database` の `Geographic DMA List` [フォルダ](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SL52900024A1)で見つけることができます。
+地理的 DMA（direct marketing area）は、Field Marketing および Marketing Campaigns チームが、フィールド &/または企業マーケティングイベントに関連するメール/招待状をターゲットに送信するために構築されました。**MktgOps** チームは、これらのリストの作成と維持を担当しています。これらのリストは Marketo の `Database` の `Geographic DMA List` [フォルダ](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SL52900024A1)で確認できます。
 
 新しい DMA リストが必要な場合は、Marketing Operations プロジェクトで Issue を開き、[DMA_request Issue テンプレート](https://gitlab.com/gitlab-com/marketing/marketing-operations/issues/new?issuable_template=dma_request)を活用してください。
 
@@ -676,7 +676,7 @@ Field Marketing および Marketing Campaigns チームは、特定のリージ�
 
 ## Marketo Sales Insight {#marketo-sales-insight}
 
-Marketo Sales Insight（MSI）は、SFDC ユーザーが Marketo が取っているさまざまなアクションと Marketo を介したユーザーアクションを可視化するために使用されます。ユーザーはこのインテリジェンスを使用して、見込み客とより有意義な会話を行い、スコアに基づいてリードに優先順位を付けることができます。詳細については [Marketo のドキュメントページ](https://experienceleague.adobe.com/docs/marketo/using/product-docs/marketo-sales-insight/msi-for-salesforce/features/insights-dashboard-feature-overview.html?lang=en)で読むことができます。
+Marketo Sales Insight（MSI）は、SFDC ユーザーが Marketo が取っているさまざまなアクションと Marketo を介したユーザーアクションを可視化するために使用されます。ユーザーはこのインテリジェンスを使用して、見込み客とより有意義な会話を行い、スコアに基づいてリードに優先順位を付けることができます。詳細については [Marketo のドキュメントページ](https://experienceleague.adobe.com/docs/marketo/using/product-docs/marketo-sales-insight/msi-for-salesforce/features/insights-dashboard-feature-overview.html?lang=en)で読めます。
 
 MSI タブは Leads、Contacts、Accounts のページレイアウトに配置できます。表示されない、またはアクセスしたい場合は、[sales systems Issue](https://gitlab.com/gitlab-com/sales-team/field-operations/systems/-/issues/new)を作成してください。
 

@@ -168,7 +168,7 @@ Account Segmentation（ROE、Territory）、アカウントデータ、アカウ
 
 ##### Slack のベストプラクティス** {#slack-best-practices}
 
-**Slack で DD チームメンバーに直接コンタクトすることは避けてください。** `#sales-support` チャンネルを利用することで、タイムリーなカバレッジを確保し、同様の質問を持つ他の人にも役立ち、当社の **透明性** バリューにアラインします。
+**Slack で DD チームのメンバーに直接連絡するのは避けてください。** `#sales-support` チャンネルを使うと、迅速に対応しやすくなり、同じ疑問を持つ人にも回答が役立ちます。これは GitLab のバリューである **透明性** にもかなっています。
 
 特定の商談やクォートに関する質問がある場合は、商談レベルで Request Support をしてください。
 
@@ -449,7 +449,7 @@ Payment Capture Link 機能は、商談所有者が First Order ディールで�
 
 1. **支払い取得リンクは支払いリンクですか?** いいえ、これは厳密には支払い情報を取得するためのリンクです。実際の支払いは後の日に行われます（後述の質問で説明します）。
 1. **顧客が支払い取得リンクのフォームを正常に完了したときに通知を受け取れますか?** 商談所有者であれば、支払い情報が正常に取得されたことを伝える通知が SFDC で表示されるはずです。
-1. **顧客が支払い取得リンクを使いたくない場合は?** 何らかの理由で顧客にクレジットカード支払い詳細を提出してもらえない場合は、ワイヤー支払いに切り替えることができます。
+1. **顧客が支払い取得リンクを使いたくない場合は?** 何らかの理由で顧客にクレジットカード支払い詳細を提出してもらえない場合は、ワイヤー支払いに切り替えられます。
 1. **支払い取得リンクの仕組みを顧客にいつ説明すべきですか?** 支払い情報を提供するまでライセンスを受け取れないことを含め、支払い取得リンクがどう機能するかを事前に顧客に伝えることをおすすめします。
 1. **ディールのどの時点で支払い取得リンクを送信すべきですか?** 注文書も送る場合は、顧客にとってスムーズなプロセスになるよう、注文書と支払い取得リンクを共有するタイミングを考慮してください。
 1. **このツールを使う顧客は請求書を受け取りますか? どのように支払われますか?** このツールを使用するすべての顧客は、商談ステータスが closed won に更新されてから 24 時間以内に請求書を受け取ります。顧客は自動支払いの設定のため、支払いは通常、請求書の期日の真夜中に取得済みクレジットカード経由で行われます。
@@ -949,10 +949,10 @@ SuperSonics の請求とサブスクリプション管理のエクスペリエ�
 
 ### PS Travel & Expense プロセス（2026 年 2 月 6 日から有効） {#ps-travel--expense-process-effective-february-6th-2026}
 
-- すべての標準 PS SKU には、オンラインサービスの説明内に当社のオンライン [T&E ポリシー](https://about.gitlab.com/professional-services/skus/travel-and-expense/)への参照が直接含まれるようになりました（例: https://about.gitlab.com/professional-services/skus/cicd-workshop/）。
+- すべての標準 PS SKU には、オンラインサービスの説明内に当社のオンライン [T&E ポリシー](https://about.gitlab.com/professional-services/skus/travel-and-expense/)への参照が直接含まれるようになりました（例: <https://about.gitlab.com/professional-services/skus/cicd-workshop/>）。
 - T&E を請求するために PS クォートで T&E が必要なくなりました - この SKU は本日付で非表示となっています。GitLab は引き続き、PS チームの月次/四半期レポートからの実際の経費に基づいて、後払いで顧客に請求します（これは常に当社の慣行でした）
 - すべてのカスタム SOW には T&E 請求文言が含まれているべきです - SOW を作成する際にこれを管理するのは PS Engagement Manager の責任です。
-- 例外: 標準パッケージの SKU（T&E 金額を含むカスタム SOW ではない）を販売する際、顧客が PO 目的で T&E SKU を注文書に必要とする場合は、Opportunity オブジェクト上の「Request Support」ワークフローを使って Deal Desk のケースを作成してください。Deal Desk が注文書を編集して以下の文言を含めます: 「For purposes of this Order Form, a Travel and Expense (T&E) budget of [$X,XXX.00] is included and should be reflected in the Customer's corresponding Purchase Order. Additional terms governing travel and expenses are available at: https://about.gitlab.com/professional-services/skus/travel-and-expense/」
+- 例外: 標準パッケージの SKU（T&E 金額を含むカスタム SOW ではない）を販売する際、顧客が PO 目的で T&E SKU を注文書に必要とする場合は、Opportunity オブジェクト上の「Request Support」ワークフローを使って Deal Desk のケースを作成してください。Deal Desk が注文書を編集して以下の文言を含めます: 「For purposes of this Order Form, a Travel and Expense (T&E) budget of [$X,XXX.00] is included and should be reflected in the Customer's corresponding Purchase Order. Additional terms governing travel and expenses are available at: <https://about.gitlab.com/professional-services/skus/travel-and-expense/>」
 - 今後この手作業を回避するため、Professional Services は QTC チームと連携して、正しいクォーティングと請求設定を持つ新しい Travel & Expense Budget SKU を作成しています。
 
 ### 顧客が間違った製品を買った {#my-customer-bought-the-wrong-product}
@@ -1045,7 +1045,7 @@ Deal Desk は Sales、Legal、Revenue と密に協力し、すべてのブッキ
   - 2025-08-06 以降の新状態: 支払いスケジュールに関係なく、複数年ディールは「1 Year」SKU（例: SaaS - Premium - 1 Year）を活用するべきです。Payment Schedule フィールドを使用して常に支払いスケジュール（前払いまたは年次払い）を指定します。
   - なぜこの変更を行ったか:
     - 複数年注文書では、ディールがフラットで実際にはランプしていない場合でも、常に年単位の内訳が表示されます。年次コストを表示するために注文書を編集してもらうために Deal Desk に連絡する必要がなくなります!
-    - 複数年クォートがフラットで実際にはランプしていない場合、後の変更で Contract Reset なしにランピングクォートに変えることができます。
+    - 複数年クォートがフラットで実際にはランプしていない場合、後の変更で Contract Reset なしにランピングクォートに変えられます。
   - これらの変更の詳細については、[Ecosystem、変更、複数年のクォーティングのデモ + 概要動画](https://gitlab.highspot.com/items/68843276d73abc59374fb9ec?lfrm=shp.0)を参照してください。  
 
 複数年ディールの ARR 計算の詳細については、[ARR in Practice](https://internal.gitlab.com/handbook/sales/annual-recurring-revenue-arr/)を参照してください。
@@ -1158,7 +1158,7 @@ Deal Desk は Sales、Legal、Revenue と密に協力し、すべてのブッキ
 
 #### 廃止（返金）商談の作成 {#creating-decommission-opportunties}
 
-Deal Desk は、Sales Assisted と Web Direct の両方の注文に対して Decommission（返金）商談 を作成します。すべての返金リクエストは AR チーム（AR@gitlab.com）に送るべきです。承認されると、AR チームは Sales Support（Deal Desk）にタグして返金商談の作成を依頼します。次に Deal Desk が Billing Ops チームに連絡し、Billing Ops チームが Zuora で返金を処理します。
+Deal Desk は、Sales Assisted と Web Direct の両方の注文に対して Decommission（返金）商談 を作成します。すべての返金リクエストは AR チーム(AR@gitlab.com)に送るべきです。承認されると、AR チームは Sales Support（Deal Desk）にタグして返金商談の作成を依頼します。次に Deal Desk が Billing Ops チームに連絡し、Billing Ops チームが Zuora で返金を処理します。
 
 #### Salesforce Contact レコードに「GitLab Admin」を追加する {#adding-gitlab-admin-to-a-salesforce-contact-record}
 

@@ -13,14 +13,14 @@ lastmod: "2026-03-30T23:39:38+00:00"
 
 毎月 GitLab は、GitLab リリース投稿で取り上げる GitLab 著名貢献者として、1 人または複数のコミュニティ貢献者を表彰します。
 これは以前は GitLab MVP ("Most Valuable Person") として知られていました。
-ノミネーションはローリングプロセスであり、貢献者はいつでもノミネートされサポートされることができます。
+推薦は随時受け付けているので、いつでも貢献者を推薦したり、ほかの人の推薦に賛同したりできます。
 GitLab 著名貢献者は、GitLab リリース投稿、Slack、Discord で表彰されます。
 著名貢献者には、プロフィール用の達成バッジと、貢献を祝う GitLab グッズクレジットも贈られます。
 
 - [GitLab 著名貢献者](https://contributors.gitlab.com/docs/notable-contributors)の殿堂リスト
 - GitLab ブログの[リリース投稿](https://about.gitlab.com/releases/categories/releases/)
 
-## GitLab 著名貢献者を選定するワークフロー
+## GitLab 著名貢献者を選定するワークフロー {#workflow-for-selecting-gitlab-notable-contributor}
 
 1. [ローリング GitLab 著名貢献者ノミネーション Issue](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues/?label_name%5B%5D=Notable%20contributor%20nominations) は、メジャーリリースサイクル全体 (例: 18.0 から 18.11) で使用されます。コミュニティ貢献者はいつでもこの Issue に追加できます。
 1. [`notable_contributor_workflow_tracker.md` Issue テンプレート](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/blob/main/.gitlab/issue_templates/notable_contributor_workflow_tracker.md?ref_type=heads)を使用して、選定プロセス中に従う手順のチェックリストを含む Issue を作成します。
@@ -103,7 +103,7 @@ GitLab 著名貢献者は、GitLab リリース投稿、Slack、Discord で表�
 1. Discord の `#announcements` チャンネルでメッセージを共有し、ノミネーションやサポートを追加した広範コミュニティのメンバーに感謝します。
 1. ノミネーション Issue とノミネートされたスレッドを更新して、受賞者を文書化します。
 
-### 著名貢献者の適格性
+### 著名貢献者の適格性 {#notable-contributor-eligibility}
 
 - Contributor Success チームが GitLab 著名貢献者賞の選定について最終決定を行います。
 - Contributor Success チームは、適切に応じて 1 人または複数の著名貢献者を考慮します。
@@ -112,7 +112,7 @@ GitLab 著名貢献者は、GitLab リリース投稿、Slack、Discord で表�
 - 貢献者は、現在のリリースサイクルに貢献したかどうかに関わらずノミネートできます。貢献者は、以前および継続中の GitLab への貢献に対して表彰されます。
   - 例: 以前のリリース作業で選ばれた [15.8 著名貢献者](https://about.gitlab.com/releases/2023/01/22/gitlab-15-8-released/#mvp) と、安定した貢献で選ばれた [15.7 著名貢献者](https://about.gitlab.com/releases/2022/12/22/gitlab-15-7-released/#mvp) を参照してください。
 
-### 著名貢献者の書き上げ文
+### 著名貢献者の書き上げ文 {#notable-contributor-write-up-blurb}
 
 `data/release_posts/x_y/mvp.yml` マージリクエストを使用して、著名貢献者の受賞者、ノミネーター、および他のチームメンバーと著名貢献者の書き上げを共同作成します。
 
@@ -155,7 +155,7 @@ We only have a few days to put this together. If we don't hear back or you don't
 Finally we will work to get your GitLab swag sent over soon!
 ```
 
-## 著名貢献者報酬の送付
+## 著名貢献者報酬の送付 {#sending-notable-contributor-rewards}
 
 著名貢献者を選定し、[著名貢献者を選定するワークフロー](#workflow-for-selecting-gitlab-notable-contributor)を進めた後:
 

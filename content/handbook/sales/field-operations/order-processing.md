@@ -376,7 +376,7 @@ f
 - 時々、顧客は GitLab にベンダー登録文書の完了をリクエストすることがあります。これは通常、調達グループが新しいベンダーをシステムに追加するために必要です。
 - Sales Team メンバーは、以下のステップに従ってそのようなフォームを完了する責任があります:
 
-1. フォームのできるだけ多くを完了します。この情報の多くは、GitLab ハンドブックで公開されています。役立つ情報は、[会社情報](https://gitlab.com/gitlab-com/finance/wikis/company-information)ページと、Zuora クォートを介して生成された任意の直接取引の注文書の最終ページで見つけることができます;
+1. フォームのできるだけ多くを完了します。この情報の多くは、GitLab ハンドブックで公開されています。役立つ情報は、[会社情報](https://gitlab.com/gitlab-com/finance/wikis/company-information)ページと、Zuora クォートを介して生成された任意の直接取引の注文書の最終ページで見つけられます;
 1. GitLab ハンドブックで利用できない情報についてのみ、Deal Desk（SFDC のサポートケース経由）に相談します。Deal Desk チームは、関連するハンドブック情報や、質問を支援できるチームを指し示すのに役立ちます。ただし、これらのフォームを最初から最後まで入力および管理することは営業担当者の責任であることに注意してください。
 1. 法的条項や質問については、レビューと承認のために [Legal ケースを開いてください](/handbook/sales/field-operations/order-processing/#contact-legal);
 注: GitLab はベンダー登録フォームの追加条項に同意しません。当事者は、(a) 当事者間で合意された Order Form、および/または (b) GitLab と見込み客/顧客によって締結された確定的な契約に、提供する製品とサービスに関連するすべての適用条件を持つことになります。
@@ -395,7 +395,7 @@ GitLab の連署が必要なすべての契約 / 合意は、GitLab Contract Man
 
 注: 非常に少ないケースで、顧客は電子署名ツールのために、署名のために GitLab Legal スタンプ付きの PDF を使用することを拒否する場合があります。これが該当する場合、署名対象の契約を提供し、署名権限を持つ個人に以下の情報を通知してください: (I) 顧客のツールセットが GitLab Legal スタンプの使用を禁止していることの概要、および (II) 契約 / 合意が交渉された SFDC ケースへのリンク。この情報があれば、署名権限を持つ GitLab 個人は、実行のためにリクエストされたバージョンと、ケースで Legal によって承認された最新バージョンを比較できます。
 
-署名権限マトリックスはこちらで見つけることができます: /handbook/finance/authorization-matrix/
+署名権限マトリックスはこちらで確認できます: /handbook/finance/authorization-matrix/
 
 **署名のプロセス**
 交渉が完了し、デジタルスタンプが契約 / 合意の最終バージョンに付与されたら:
@@ -446,7 +446,7 @@ SaaS SLA 補遺を注文書に追加するには、クォートのすべての�
         *(i) アカウントの Visual Compliance セクションが「Pending」と表示されているかチェックします - システムが初期チェックを実行して更新するまで 15-30 分待ちます。ただし、Visual Compliance が潜在的な「該当」を見つけた場合、以下に従ってクリアされます
         *(ii) アカウントの Visual Compliance セクションが「Yellow」または「Red」と表示されている場合 - Legal チームがコンプライアンスを保証するためにアカウントを手動でレビューしています。これは 1 日に 3 回行われ、アカウントを自動的に更新します - 同じ日にアカウントを再度確認してください
         *(iii) アカウントが即座のアクションを必要とする場合（例: 取引のクロージング）、アカウントで Chatter メッセージを開き、「@legal」とメッセージします - 受信時に Legal チームが即座にレビューし、Visual Compliance で更新します - 変更は 15-30 分で更新されるはずです
-    1. Visual Compliance セクションが更新されたら、すべてのアカウント機能が戻り、進めることができます
+    1. Visual Compliance セクションが更新されたら、すべてのアカウント機能が戻り、進められます
 
 </details>
 
@@ -462,9 +462,9 @@ SaaS SLA 補遺を注文書に追加するには、クォートのすべての�
 
 Sales Team Member は、(i) GitLab テンプレートの編集可能なバージョン、(ii) 契約交渉のエンゲージメント、(iii) 顧客 / オポチュニティに関連する一般的な質問の支援のリクエストを行うために、以下のワークフローに従います。
 
-GitLab Legal をエンゲージするプロセスのプレゼンテーション概要は、[**こちら**](https://docs.google.com/presentation/d/1lesWNvPAFd1B3RuCgKsqQlE85ZEwLuE01QpVAKPhQKw/edit#slide=id.g5d6196cc9d_2_0)で見つけることができます
+GitLab Legal をエンゲージするプロセスのプレゼンテーション概要は、[**こちら**](https://docs.google.com/presentation/d/1lesWNvPAFd1B3RuCgKsqQlE85ZEwLuE01QpVAKPhQKw/edit#slide=id.g5d6196cc9d_2_0)で確認できます
 
-ビデオチュートリアルは [**こちら**](https://www.youtube.com/watch?v=CIWdsqRX7E0&amp=&feature=youtu.be)で見つけることができます
+ビデオチュートリアルは [**こちら**](https://www.youtube.com/watch?v=CIWdsqRX7E0&amp=&feature=youtu.be)で確認できます
 
 Slack で #Legal を介して直接 Legal に連絡できます
 
@@ -677,7 +677,7 @@ GitLab と顧客の間の署名された合意に従ってクォートに割引�
 
 **クォートの承認をリクエストするには、上記のステップに従ってください: [標準クォートの承認](/handbook/sales/field-operations/order-processing/#standard-quote-approval)**
 
-**Channel Approvers:** 地域 Channel Approvers に関する詳細は[こちら](/handbook/sales/field-operations/channel-operations/#channel-approvals)で見つけることができます。
+**Channel Approvers:** 地域 Channel Approvers に関する詳細は[こちら](/handbook/sales/field-operations/channel-operations/#channel-approvals)で確認できます。
 
 承認リクエストのエスカレーションが必要な場合は、[Deal Desk に連絡してください](/handbook/sales/field-operations/sales-operations/#how-to-communicate-with-us)。Deal Desk は該当する承認をオーバーライドするか、必要な当事者から承認を求めるのを支援します。
 
@@ -1154,7 +1154,7 @@ AWS Private Offer 取引には、クォート作成からオポチュニティ�
 
 取引のクロージング:
 
-1. 取引クロージャ時に、Order Management は、新しいサブスクリプションに適用される [ブッキングポリシー](/handbook/sales/field-operations/order-processing/#bookings-policy)に従って、Quote と Opportunity の Start Date を調整します。**Order Management は、AWS によるマージンを反映するように価格も更新します。これにより、最終的な Net ARR が削減されます。このマージンに関する詳細情報は[こちら](https://docs.google.com/document/d/1-CH-uH_zr0qaVaV1QbmVZ1rF669DsaUeq9w-q1QiKPE/edit?ts=5d6ea430#heading=h.f8920bj8v6l9)で見つけることができます。**
+1. 取引クロージャ時に、Order Management は、新しいサブスクリプションに適用される [ブッキングポリシー](/handbook/sales/field-operations/order-processing/#bookings-policy)に従って、Quote と Opportunity の Start Date を調整します。**Order Management は、AWS によるマージンを反映するように価格も更新します。これにより、最終的な Net ARR が削減されます。このマージンに関する詳細情報は[こちら](https://docs.google.com/document/d/1-CH-uH_zr0qaVaV1QbmVZ1rF669DsaUeq9w-q1QiKPE/edit?ts=5d6ea430#heading=h.f8920bj8v6l9)で確認できます。**
 1. AWS アカウントは永久に通知を送らない設定になっており、作成された請求書は AWS に送信されないことに注意してください。
 1. 顧客が Self-Managed を購入した場合、ライセンスキーファイルは自動的にクォートの 'Sold To' コンタクトに送信されます。顧客が SaaS を購入した場合、サブスクリプションは自動的にブッキング時に使用のために送信/更新されます。注: AWS（または任意のリセラー）を通じて購入された SaaS サブスクリプションは、エンドユーザーが Customer Portal にアクセスできないため、通常、サポート介入が必要です。GitLab Support は、サポート経由でチケットでサポートに連絡するようユーザーに指示する購入メールにメッセージを含みます。
 対応：Opportunity Owner：オポチュニティが Closed Won になってから 2 日以内に顧客がライセンスを受け取ることを確認します。顧客がライセンスの詳細を受け取っていない場合は、グローバル顧客向けの [L&R 社内リクエストフォーム](https://gitlab-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=22783840298780)、または **GitLab Support Internal Requests for Federal customers** リクエストオプションを使用してリクエストを作成し、SaaS または Self-Managed に該当する社内リクエストの種類を選択してください。
@@ -1190,7 +1190,7 @@ GCP Private Offer 取引には、クォート作成からオポチュニティ�
 
 取引のクロージング:
 
-1. 取引クロージャ時に、Order Management は、Quote と Opportunity の Start Date をトランザクション日（トランザクションメール受信日）と一致するように調整します。**Order Management は、GCP によるマージンを反映するように価格も更新します。これにより、最終的な Net ARR が削減されます。このマージンに関する詳細情報は[こちら](https://docs.google.com/document/d/1-CH-uH_zr0qaVaV1QbmVZ1rF669DsaUeq9w-q1QiKPE/edit?ts=5d6ea430#heading=h.f8920bj8v6l9)で見つけることができます。**
+1. 取引クロージャ時に、Order Management は、Quote と Opportunity の Start Date をトランザクション日（トランザクションメール受信日）と一致するように調整します。**Order Management は、GCP によるマージンを反映するように価格も更新します。これにより、最終的な Net ARR が削減されます。このマージンに関する詳細情報は[こちら](https://docs.google.com/document/d/1-CH-uH_zr0qaVaV1QbmVZ1rF669DsaUeq9w-q1QiKPE/edit?ts=5d6ea430#heading=h.f8920bj8v6l9)で確認できます。**
 1. GCP アカウントは永久に通知を送らない設定になっており、作成された請求書は GCP に送信されないことに注意してください。
 1. 顧客が Self-Managed を購入した場合、ライセンスキーファイルは自動的にクォートの 'Sold To' コンタクトに送信されます。顧客が SaaS を購入した場合、サブスクリプションは自動的にブッキング時に使用のために送信/更新されます。注: GCP（または任意のリセラー）を通じて購入された SaaS サブスクリプションは、エンドユーザーが Customer Portal にアクセスできないため、通常、サポート介入が必要です。GitLab Support は、サポート経由でチケットでサポートに連絡するようユーザーに指示する購入メールにメッセージを含みます。
 対応：Opportunity Owner：オポチュニティが Closed Won になってから 2 日以内に顧客がライセンスを受け取ることを確認します。顧客がライセンスの詳細を受け取っていない場合は、グローバル顧客向けの [L&R 社内リクエストフォーム](https://gitlab-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=22783840298780)、または **GitLab Support Internal Requests for Federal customers** リクエストオプションを使用してリクエストを作成し、SaaS または Self-Managed に該当する社内リクエストの種類を選択してください。
@@ -1531,7 +1531,7 @@ PO 文書があり、顧客が GitLab に PO 番号を請求書に追加する�
 - SaaS:
   - SaaS 取引の場合、利用権は Quote Start Date にプロビジョニングされ、顧客が利用できるようになります。
 
-顧客に送信されるライセンスメールは、Salesforce で Contact レコードに対する Activity としてキャプチャおよび保存されます。このアクティビティは Account レコードにも関連付けられ、Account レベルの「Activity History」リストの下で見つけることができます。
+顧客に送信されるライセンスメールは、Salesforce で Contact レコードに対する Activity としてキャプチャおよび保存されます。このアクティビティは Account レコードにも関連付けられ、Account レベルの「Activity History」リストの下で確認できます。
 
 タスクタイトルを探してください: `Email: Your GitLab License File` または `Email: Your GitLab Activation Code`
 
@@ -1539,7 +1539,7 @@ PO 文書があり、顧客が GitLab に PO 番号を請求書に追加する�
 
 私たちの [ライセンスと更新のワークフローページ](/handbook/support/license-and-renewals/workflows/)をチェックしてください
 
-このページで、最も一般的な質問/エラーのいくつかへの回答を見つけることができます:
+このページで、最も一般的な質問/エラーのいくつかへの回答を見つけられます:
 
 - ライセンスファイルが間違ったコンタクトに送信された場合 - グローバル顧客向けの [L&R 社内リクエストフォーム](https://gitlab-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=22783840298780)、または **GitLab Support Internal Requests for Federal customers** リクエストオプションを使用してリクエストを作成し、SaaS または Self-Managed に該当する社内リクエストの種類を選択してください
 - ライセンスファイルが正しいユーザー数をカバーしている、または考慮されていないトゥルーアップがあった

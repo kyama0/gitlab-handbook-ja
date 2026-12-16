@@ -77,7 +77,7 @@ Developer Relations チームは、いくつかの[主要パフォーマンス�
 
 ## <i class="fas fa-object-group fa-fw"></i> チームロゴ {#team-logos}
 
-GitLab Developer Relations チームのロゴは、Google Drive で `gitlab-devrel-logo` を検索することで `.png` および `.svg` 形式で見つけることができます。
+Google Drive で `gitlab-devrel-logo` を検索すると、GitLab Developer Relations チームのロゴが `.png` と `.svg` の両形式で見つかります。
 
 ## <i class="fas fa-receipt"></i> チーム予算 {#team-budgets}
 
