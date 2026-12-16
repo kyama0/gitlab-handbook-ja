@@ -256,7 +256,7 @@ all:
   # ... rest of file ...
 ```
 
-**GPT テストの場合**：必要なレート制限が無効になっていること、カスタムポストコンフィギュレーションタスクが使用されていることを確認してください。 https://gitlab.com/gitlab-com/gl-infra/software-delivery/operate/get-environments/ra-test-environments/-/blob/main/custom_task_files/gitlab_tasks/post_configure.yml#L1-35 で定義されたカスタムタスクが、レート制限を自動で無効にします（<https://gitlab.com/gitlab-com/gl-infra/software-delivery/operate/get-environments/ra-test-environments/-/blob/main/configs/reference_architectures/10k/ansible/inventory/vars.yml#L24-40> と https://gitlab.com/gitlab-org/gitlab-environment-toolkit/-/blob/main/docs/environment_advanced.md#custom-tasks を参照）。
+**GPT テストの場合**：必要なレート制限が無効になっていること、カスタムポストコンフィギュレーションタスクが使用されていることを確認してください。 https://gitlab.com/gitlab-com/gl-infra/software-delivery/operate/get-environments/ra-test-environments/-/blob/main/custom_task_files/gitlab_tasks/post_configure.yml#L1-35 で定義されたカスタムタスクが、レート制限を自動で無効にします（<https://gitlab.com/gitlab-com/gl-infra/software-delivery/operate/get-environments/ra-test-environments/-/blob/main/configs/reference_architectures/10k/ansible/inventory/vars.yml#L24-40> と <https://gitlab.com/gitlab-org/gitlab-environment-toolkit/-/blob/main/docs/environment_advanced.md#custom-tasks> を参照）。
 
 ### テストインフラのセットアップ {#setup-test-infrastructure}
 
