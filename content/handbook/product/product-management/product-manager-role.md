@@ -2,9 +2,9 @@
 title: GitLab におけるプロダクトマネージャーの役割
 description: "このページでは、GitLab でプロダクトマネージャーとして働くための概要と、それに役立つリソースへのリンクを掲載しています。"
 upstream_path: /handbook/product/product-management/product-manager-role/
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-lastmod: "2026-10-30T14:17:26-04:00"
-translated_at: "2026-11-01T08:09:23+00:00"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+lastmod: "2026-12-15T14:03:57-05:00"
+translated_at: "2026-12-15T21:08:32+00:00"
 translator: claude
 stale: false
 ---
@@ -35,10 +35,13 @@ GitLab の Product チームには、さまざまなレベルの[プロダクト
 
 PM としてのあなたの仕事は、[プロダクトマネージャーの責任](/handbook/product/product-management/product-cdf-competencies/)に概説されています。
 
+この役割に期待されることについては、[PM の仕事の進め方](/handbook/product/product-management/#how-pms-work)を参照してください。
+
 ### GitLab で PM として始めるにあたって {#getting-started-as-a-pm-at-gitlab}
 
 最初にすべきことは、以下のハンドブックページに慣れ親しむことです
 
+* [PM の仕事の進め方](/handbook/product/product-management/#how-pms-work)
 * [プロダクト原則](/handbook/product/product-principles/)
 * [プロダクトプロセス](/handbook/product/product-processes/)
 * [Product Manager の責任](/handbook/product/product-management/product-cdf-competencies/)
@@ -50,12 +53,12 @@ PM としてのあなたの仕事は、[プロダクトマネージャーの責�
 
 GitLab のプロダクトマネージャーとして、あなたのプロダクトスコープは膨大です! 最初は気が遠くなるかもしれませんが、GitLab はあなたが成功できるように、プロセスと組織を絶えずイテレーションしています。すべてはドラフトなので、物事を改善するためにプロポーザルを作成してください。
 
-PM として、人々から頼まれるすべてのことをやろうとすると、極端に忙しくなる可能性があります。これはこの役割に対する私たちの期待ではありません。
-私たちは、あなたが巧みに優先順位をつけ、Manager of One であることを期待しています。そして、あなたの[コアの責任](/job-description-library/product/product-manager/#what-pms-own)が何であるかを覚えておいてください! もし To-Do に溺れていることに気づいたら、一歩下がって優先順位をつけ、押し返し、最も重要なことにエネルギーを集中させてください。PM が何を所有するかの詳細については、[Product Manager の職種ファミリー](/job-description-library/product/product-manager/#what-pms-own)を参照してください。
+PM として周りから頼まれたことをすべて引き受けようとすると、手が回らなくなりかねません。私たちが PM に期待しているのは、すべての依頼を引き受けることではありません。
+Manager of One として、何を優先するかを的確に判断してください。自分の[主な責任](/job-description-library/product/product-manager/#what-pms-own)も忘れずに！ To-Do に追われていると感じたら、いったん立ち止まって優先順位を見直し、必要なら依頼を断って、最も重要なことに力を注ぎましょう。PM の担当範囲の詳細は、[Product Manager の職種説明](/job-description-library/product/product-manager/#what-pms-own)を参照してください。
 
 役立つリマインダーをいくつか:
 
-* PM として、あなたは新しいイニシアチブを立ち上げる人です。あなたは何かを期限内に出荷する責任を負っているわけではありませんが、行動を起こし、ディレクションを設定する責任は _あります_。あらゆる場所で活発に動き、過剰に伝え、自分が重要だと思うことをチームやコミュニティの残りのメンバーに売り込んでください。
+* PM として、あなたは新しいイニシアチブを立ち上げる人です。開発成果を届けるためのプログラム管理は Engineering Manager が担います。PM には、行動を起こし、方向性を定め、チームがリリースしたものの利用を広げる _責任があります_。あらゆる場所で活発に動き、過剰に伝え、自分が重要だと思うことをチームやコミュニティの残りのメンバーに売り込んでください。
 * PM として、あなたはエンジニアリングのバーを設定する必要があります。つまり、エンジニアリングや会社の他の部分を後押しするということです。プロダクトが設定するペースについて、エンジニアリングがほとんど不満を漏らすくらいが望ましいのです。私たちのデフォルトの本能はペースを落とすことですが、それに屈してはいけません。
 * PM として、あなたはプロダクトを所有しているわけではありません。他の人にフィードバックを求め、あなたの直接的な介入なしにチームメンバーやコミュニティが提案したり物事を作り出したりできる余地を与えてください。物事が決定され、計画されることを確実にするのがあなたの仕事であり、あらゆるアイデアや変更を考え出すことではありません。
 
@@ -63,12 +66,12 @@ PM として、人々から頼まれるすべてのことをやろうとする�
 
 * 最初にすべきことは、このページとこのページからリンクされているページを注意深く読むことです。
 * ほとんどの答えは[ハンドブック](/handbook/)にも記載されています。答えが見つからない場合は、ぜひプロポーザルを追加してください!
-* プロダクトに関連する質問は `#product` Slack チャンネルで尋ねることができます。
+* プロダクトに関連する質問は `#product` Slack チャンネルで尋ねられます。
 * 一般的な質問は `#questions` で尋ねるべきです。
 * Git 固有の質問は `#git-help` で尋ねるべきです。
 * MR に問題がある場合は、`#mr-buddies` で尋ねてください。
 * HR の質問は Compass で尋ねるべきです。
-* リリース投稿関連のことはすべて、[リリース投稿ハンドブック](https://docs.gitlab.com/development/documentation/release_notes/)および `#release-post` で見つけることができます。
+* リリース投稿に関する情報はすべて、[リリース投稿のハンドブック](https://docs.gitlab.com/development/documentation/release_notes/)と `#release-post` で確認できます。
 
 ### 職務要件 {#job-requirements}
 
@@ -86,19 +89,7 @@ _[ソースファイル](https://docs.google.com/spreadsheets/d/19gAgPJVdXfBpXiF
 
 ### PM が念頭に置いておくべき重要な日付 {#important-dates-pms-should-keep-in-mind}
 
-**毎月 4 日:**
-
-[次のリリース](/handbook/engineering/releases/)に含まれる Issue のドラフト。
-エンジニアリング／UX とのキャパシティおよび技術的な議論を開始します。
-
-**毎月 12 日:**
-
-リリーススコープが確定されます。スコープ内の Issue にマイルストーンを付けます。
-キックオフドキュメントが、含めるべき関連項目で更新されます。
-
-**毎月 15 日:**
-
-グループのキックオフコールが、その日の終わりまでに録画されアップロードされます。
+Engineering Manager は、リリースの範囲やマイルストーン計画を含め、開発成果を届けるためのプログラム管理を担います。PM は、課題の定義、動作するプロトタイプと PRD、顧客からの意見をその計画に取り入れます。また、Research と協力して顧客から得た知見を取り入れながら、プロジェクトのキックオフを進行します。
 
 [プロダクト開発タイムライン](/handbook/engineering/workflow/#product-development-timeline)も参照してください。
 
@@ -136,13 +127,15 @@ _[ソースファイル](https://docs.google.com/spreadsheets/d/19gAgPJVdXfBpXiF
 
 ### プロダクトマネージャーのオンボーディングバディ {#product-manager-onboarding-buddy}
 
-オンボーディングの一環として、新入社員には[オンボーディングバディ](/handbook/people-group/general-onboarding/onboarding-buddies/)が割り当てられます。プロダクトマネージャーのオンボーディングバディとして、新入社員と共有すべき多くのプロセスとリソースがあります。プロダクトマネージャー固有のタスクとリソースのリストは[こちら](https://gitlab.com/gitlab-com/content-sites/handbook/-/blob/main/content/handbook/product/product-management/product-manager-role/product-manager-buddy-tasks.md)で見つけることができます。
+オンボーディングの一環として、新入社員には[オンボーディングバディ](/handbook/people-group/general-onboarding/onboarding-buddies/)が割り当てられます。プロダクトマネージャーのオンボーディングバディとして、新入社員と共有すべき多くのプロセスとリソースがあります。プロダクトマネージャー固有のタスクとリソースのリストは[こちら](https://gitlab.com/gitlab-com/content-sites/handbook/-/blob/main/content/handbook/product/product-management/product-manager-role/product-manager-buddy-tasks.md)で確認できます。
 
 ## プロダクトマネジメント候補者の面接 {#interviewing-product-management-candidates}
 
 プロダクトマネジメント候補者の面接プロセスにおける独特で重要なステップが、私たちの Deep Dive 面接です。この面接の目標は、候補者が長期的なビジョンと短期的な MVC の両方を、面接そのものの中で口頭で、また 2 つのフォローアップ Issue を通じて文章で伝える能力を理解することです。Issue を読む準備ができたら、フィードバックを提供し、候補者がそのフィードバックにどう反応するかを見る機会となります。
 
-Deep Dive 面接に関する詳細と手順は[こちら](https://gitlab.com/gitlab-com/people-group/hiring-processes/blob/master/Product/DeepDive.md)（社内のみ）で見つけることができます。私たちの採用プロセスに関する情報は、[採用ハンドブックページ](/handbook/hiring/)をご覧ください。 |
+Deep Dive 面接に関する詳細と手順は[こちら](https://gitlab.com/gitlab-com/people-group/hiring-processes/blob/master/Product/DeepDive.md)（社内のみ）で確認できます。私たちの採用プロセスに関する情報は、[採用ハンドブックページ](/handbook/hiring/)をご覧ください。
+
+Product Management の採用では、高い基準を設けています。候補者には、同じ立場の人たちの中でも際立つ実績を示すことと、時間のかかるタスクを丸ごとエージェントに委任できることを実証することが求められます。
 
 ## 休暇を取る {#taking-time-off}
 
@@ -165,7 +158,7 @@ Deep Dive 面接に関する詳細と手順は[こちら](https://gitlab.com/git
 
 Issue を作成することに加えて、あなたが離れる前に全員が同じ認識を持っていることを確実にするために、専用の引き継ぎミーティングを持つことが役立つ場合があります。
 
-カバレッジタスクの割り当てのために部門横断的なチームメイトのキャパシティを検討する際は、マネージャーや Quad のメンバーと協力することが推奨されます。たとえば、PM、EM、PD は、顧客やユーザーを含む自分たちのプロダクト領域に関する共有知識を持っているため、互いをカバーし合うのが最適ですが、UX のチームメイトは PM 固有の責任をカバーする余力や専門知識を持っているとは限りません。あるいは、PM のマネージャーや同じステージの別の PM がカバレッジを支援する方が良い場合もあります。チームやマネージャーをまたいで必要な会話を持つよう計画してください。
+ほかの職種のメンバーに業務を代わってもらう余裕があるかどうかは、マネージャーや Quad のメンバーと一緒に検討することをお勧めします。たとえば、PM、EM、PD は担当領域やその顧客、ユーザーについて共通の知識があるので、お互いに業務を代行できるのが理想です。ただし、UX のメンバーに PM 特有の業務を引き受ける余裕や専門知識があるとは限りません。PM のマネージャーや同じステージの別の PM に頼むほうがよい場合もあります。関係するチームやマネージャーと事前に話し合う時間を設けましょう。
 
 ### 休暇からの復帰 {#returning-from-time-off}
 

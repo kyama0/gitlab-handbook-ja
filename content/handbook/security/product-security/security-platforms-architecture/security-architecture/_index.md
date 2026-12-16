@@ -313,7 +313,7 @@ Application Security チームは、ソースコードのライフサイクル�
 
 #### 例 {#examples-6}
 
-- 偵察により、攻撃者は公にドキュメント化されていないサーバーを見つけることができます。これらのサーバーは脆弱なコンポーネントを公開し、東西方向への侵害につながる可能性があります。
+- 偵察により、攻撃者は公にドキュメント化されていないサーバーを見つけられます。これらのサーバーは脆弱なコンポーネントを公開し、東西方向への侵害につながる可能性があります。
 - 管理者セクションへのパスを変更しても、攻撃者が最終的にそれを見つけることを防ぐことはできません。
 
 #### リンク {#links-6}
@@ -427,7 +427,7 @@ Application Security チームは、ソースコードのライフサイクル�
 
 ## 結果の測定 {#measuring-results}
 
-TODO（https://gitlab.com/gitlab-com/gl-security/product-security/security-architecture/general/-/issues/49 で議論中）
+TODO（<https://gitlab.com/gitlab-com/gl-security/product-security/security-architecture/general/-/issues/49> で議論中）
 
 ## 参考文献 {#references}
 

@@ -21,7 +21,7 @@ AMA（Ask Me Anything）とは、チームメンバーが特定の個人また�
 | ------------------ | --- | ------------ | --------------- | -------------- |
 | AMA with the CEO | EBA to CEO | 月次 | N/A | EBA to CEO |
 
-## AMA をリクエストする
+## AMA をリクエストする {#request-an-ama}
 
 - EBA チームは GitLab Team Meetings カレンダーとそのイベントを管理しています。
 - EBA チームは Group Conversations と AMA のモデレーションを行います。
@@ -39,7 +39,7 @@ AMA（Ask Me Anything）とは、チームメンバーが特定の個人また�
     - ホスト
     - モデレーター
     - アジェンダリンク
-    - 出席者（カレンダー招待が特定のチーム宛か、gitlab-team-members@gitlab.com 宛かを指定）
+    - 出席者（カレンダーの招待先が特定のチームか gitlab-team-members@gitlab.com かを指定）
     - この通話が「open to friends and family」かどうかの確認
 1. EBA は EBA Zoom アカウントでイベントを作成し、GitLab team meetings カレンダーに追加します。
     - EBA は説明欄に AMA ドキュメントのリンクを追加し、指定された出席者を会議に招待します。

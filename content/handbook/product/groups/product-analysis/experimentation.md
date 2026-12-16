@@ -296,7 +296,7 @@ variant のサンプルサイズを GitLab ユーザーの総人口と比較し�
 
 ## 追加のリソース {#additional-resources}
 
-ハンドブックと GitLab ドキュメントの全体で実験に関する追加のリソースを見つけることができます。
+ハンドブックと GitLab ドキュメントの全体で実験に関する追加のリソースを見つけられます。
 チェックするべきページがいくつかあります:
 
 - [Growth が実験を開始する方法](/handbook/product/groups/growth/#how-growth-launches-experiments)

@@ -26,7 +26,7 @@ lastmod: "2026-07-20T13:03:25-03:00"
 
 ### スケジュールされた UX Issue をステージグループに伝える
 
-チームのプランニング Issue に`User Experience`セクションを追加することを検討してください（[例 1](https://gitlab.com/gitlab-org/ci-cd/release-group/release/-/issues/53#user-experience-roller_coaster)、[例 2](https://gitlab.com/gitlab-org/ci-cd/release-group/release/-/issues/59#research-sleuth_or_spy)）。このセクションには、マイルストーンのアクティブなデザイン項目（リサーチプロジェクト、Deferred UX、UI polish、Pajamas コンポーネントなど）を含めることができます。プロダクトデザイナーの[プランニングとキャパシティ](/handbook/upstream-studios/product-design/workflow/capacity-management)について詳しく学んでください。
+チームのプランニング Issue に`User Experience`セクションを追加することを検討してください（[例 1](https://gitlab.com/gitlab-org/ci-cd/release-group/release/-/issues/53#user-experience-roller_coaster)、[例 2](https://gitlab.com/gitlab-org/ci-cd/release-group/release/-/issues/59#research-sleuth_or_spy)）。このセクションには、マイルストーンのアクティブなデザイン項目（リサーチプロジェクト、Deferred UX、UI polish、Pajamas コンポーネントなど）を含められます。プロダクトデザイナーの[プランニングとキャパシティ](/handbook/upstream-studios/product-design/workflow/capacity-management)について詳しく学んでください。
 
 プランニング Issue にデザインの問題を含めることで、デザインの取り組みが可視化され、`workflow::problem validation`、`workflow::design`、`workflow::solution validation`の段階でクロスファンクショナルなコラボレーションが促進されます。
 
@@ -190,7 +190,7 @@ Figma のコラボレーションツールを活用して、チームからフ�
 
 成長と開発のリクエストでチームメンバーと作業する際は、[Growth and Development Benefit のガイドライン](/handbook/people-group/learning-and-development/growth-and-development/)を参照してください。
 
-## 人材評価
+## 人材評価 {#talent-assessment}
 
 プロダクトデザインとデザインシステムでは、マネージャーと直属の部下の間で人材評価と成長に関する会話を促進するために、[パフォーマンスファクターワークシート](https://drive.google.com/drive/folders/1KgmIt7Umm0XH2-74jMBpOl67Yko1t2uK)（**🔒 internal only**）を活用しています。これらのワークシートは Google Sheets 形式で利用可能で、年中間および年末レビュー用のタブと、年間を通じての成果、強み、機会をリストアップするタブを含んでいます。
 

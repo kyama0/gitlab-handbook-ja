@@ -56,7 +56,7 @@ GitLab.com で使用される短期飽和メトリクスモデルは、各リソ
 
 しきい値はケースバイケースで決定され、リソースによって異なります。一部はほぼ 100% に近い場合もありますが、リソースの性質、飽和時の障害モード、必要な対応時間によって、それよりもはるかに低い場合もあります。リソースは水平スケーラブルかどうかに分類されます。水平スケーラブルなリソースは一般的にキャパシティプランニングの観点から優先度が低いとみなされる一方、（たとえばプライマリ PostgreSQL インスタンスの CPU のような）水平スケーラブルでないリソースは、対処のためにより長期的な戦略が必要なため、キャパシティプランニングプロセスでより高い優先度とみなされます。
 
-### Tamland による予測
+### Tamland による予測 {#forecasting-with-tamland}
 
 Tamland は予測モデルの生成に [Facebook Prophet](https://facebook.github.io/prophet/) を利用しています。Prophet は日次、週次、月次、年次のトレンドを分析してデータの将来のトレンドを予測します。
 
@@ -75,7 +75,7 @@ Tamland は幅広い予測範囲を提示しようとします。飽和につい
 1. 公開プロジェクトでは、Issue またはコメントの機密性を有効にする
 1. GitLab Unfiltered に公開する録画には *プライベート* のラベルを付ける
 
-## GitLab.com キャパシティプランニング
+## GitLab.com キャパシティプランニング {#gitlabcom-capacity-planning}
 
 ### ワークフロー
 
@@ -94,7 +94,7 @@ Tamland は幅広い予測範囲を提示しようとします。飽和につい
    1. 正当な予測を該当するサービスオーナーに割り当てて、レビューと対応を依頼する（以下参照）。
    2. [GitLab SaaS 可用性](/handbook/engineering/#saas-availability-weekly-standup)ミーティングで報告するための最も重要な飽和点を、完全に飽和した場合の影響とその対処の難しさに基づいて選択する。このような Issue を示すために、週次トリアージ時に `~"SaaS Weekly"` ラベルを適用する。
    3. モデルのフィットが不正確または予測が不明瞭な予測をレビューし、品質改善に取り組む。これらの Issue には `~capacity-planning::tune model` ラベルを付け、サービスオーナーに直接割り当てない。モデルの調整はドメインの洞察から大きな恩恵を受けるため、Scalability エンジニアはサービスオーナーを巻き込んで詳細情報を収集する。
-   4. 品質評価のためのフィードバックコメントを残す。詳細は以下の[品質評価とユーザーフィードバック](#品質評価とユーザーフィードバック)を参照。
+   4. 品質評価のためのフィードバックコメントを残す。詳細は以下の[品質評価とユーザーフィードバック](#quality-assessment-and-user-feedback)を参照。
 
 #### サービスオーナー
 
@@ -165,7 +165,7 @@ Scalability:Frameworks チームはキャパシティプランニング Issue �
 * [優先度順の Issue](https://gitlab.com/gitlab-com/gl-infra/capacity-planning/-/issues/?sort=label_priority&state=opened)
 * [スコープ付き優先度ラベル](https://gitlab.com/gitlab-com/gl-infra/capacity-planning/-/labels?subscribed=&search=capacity-planning%3A%3Apriority)
 
-#### 品質評価とユーザーフィードバック
+#### 品質評価とユーザーフィードバック {#quality-assessment-and-user-feedback}
 
 生成する予測の品質を判断するために、予測とキャパシティ警告を使用するすべての人からのフィードバックを収集・活用しています。
 
@@ -264,7 +264,7 @@ Dedicated キャパシティプランニングは初期段階にあり、この�
 
 [gitlab-com/gl-infra/capacity-planning#364](https://gitlab.com/gitlab-com/gl-infra/capacity-planning/-/issues/364)
 
-redis-cache の CPU 利用率を削減するために、一部の操作を redis-cache から新しい redis-repository-cache インスタンスに分割しました。キャパシティプランニングの警告により数週間前から計画しており、redis-cache の CPU 飽和に関する本番ページが発生した翌日にロールアウトすることができました。
+redis-cache の CPU 利用率を削減するために、一部の操作を redis-cache から新しい redis-repository-cache インスタンスに分割しました。キャパシティプランニングの警告により数週間前から計画しており、redis-cache の CPU 飽和に関する本番ページが発生した翌日にロールアウトできました。
 
 もしキャパシティプランニングのステップがなければ、この問題をはるかに遅れて気付き、高プレッシャーな環境で緩和策を急いで実装しなければならなかったかもしれません。代わりに、既存のタイムラインをわずかに前倒しし、クリーンなソリューションで解決できました。
 

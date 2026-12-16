@@ -51,7 +51,7 @@ lastmod: "2025-10-22T18:20:43+00:00"
 
 ### Value Stream Analytics
 
-Value Stream Analytics（VSA）は、マネージャーやリーダーシップがアクセラレーター開発プロセスについて実行可能なインサイトを得るためのソリューションです。VSA により、ワークロードのバランスをとり、ボトルネックを特定することができます。
+Value Stream Analytics（VSA）は、マネージャーやリーダーシップがアクセラレーター開発プロセスについて実行可能なインサイトを得るためのソリューションです。VSA により、ワークロードのバランスをとり、ボトルネックを特定できます。
 
 - [Accelerator Development](https://gitlab.com/gitlab-com/customer-success/success-services/csa/-/value_stream_analytics)
 
@@ -314,7 +314,7 @@ Value Stream Analytics（VSA）は、マネージャーとリーダーシップ�
 
 リーダーシップは、VSA データを使用して異なるステージ（例: `workflow| in progress`、`workflow| in review`）の平均サイクルタイムを特定し、アクセラレーターがデリバリーの準備ができる時期を予測できます。
 
-- **例**: 過去のデータを分析することで、リーダーシップはアクセラレーターが通常 `workflow| planning breakdown` から `workflow| ready for development` に移動するのに 2 週間かかると見積もることができます。このインサイトは、顧客に対する現実的なデリバリータイムラインを設定するのに役立ちます。
+- **例**: 過去のデータを分析することで、リーダーシップはアクセラレーターが通常 `workflow| planning breakdown` から `workflow| ready for development` に移動するのに 2 週間かかると見積もれます。このインサイトは、顧客に対する現実的なデリバリータイムラインを設定するのに役立ちます。
 
 #### 3. **ボトルネックの特定**
 

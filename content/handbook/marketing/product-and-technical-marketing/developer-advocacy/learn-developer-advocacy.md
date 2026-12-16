@@ -40,7 +40,7 @@ stale: false
 
 ## <i class="fa-solid fa-newspaper" aria-hidden="true"></i> デベロッパーアドボカシーを実践として学ぶ {#learn-more-about-developer-advocacy-as-a-practice}
 
-具体的なエリア定義を含む良い概要は、[DevRel Notebook](https://github.com/konradsopala/devrel-notebook)で見つけることができます。[DevRel Resources](https://devrelresourc.es/)は DevRel に関するリソースの包括的なコレクションです。私たちは[ソーシャルメディア](/handbook/marketing/product-and-technical-marketing/developer-advocacy/social-media/)でデベロッパーアドボカシー、リレーションズ、エバンジェリズムの友人たちとも交流しています。
+具体的なエリア定義を含む良い概要は、[DevRel Notebook](https://github.com/konradsopala/devrel-notebook)で確認できます。[DevRel Resources](https://devrelresourc.es/)は DevRel に関するリソースの包括的なコレクションです。私たちは[ソーシャルメディア](/handbook/marketing/product-and-technical-marketing/developer-advocacy/social-media/)でデベロッパーアドボカシー、リレーションズ、エバンジェリズムの友人たちとも交流しています。
 
 私たちの KPI とプロセスは、業界のベストプラクティスに従っています。新しいアイデアやさまざまな戦略を定期的にイテレーションしています。次の記事は、デベロッパーアドボカシーの新しい方法を探るのに役立つでしょう:
 

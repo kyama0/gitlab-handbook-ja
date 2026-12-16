@@ -35,7 +35,7 @@ lastmod: "2026-09-13T04:09:59-04:00"
 1. **チームメンバー：** 該当する場合はあなたのロケーションの[通知期間](/handbook/people-group/contracts-probation-periods/#probation-period)を確認し、Workday で辞任を提出する際に通知期間を考慮してください。
 1. **チームメンバー：** Workday にアップロードするための辞任届を作成してください。PEO や第三者雇用主を通じて雇用されている場合は、辞任届のコピーを PEO の担当者にも送付してください。
 
-### 辞任
+### 辞任 {#resignation}
 
 1. **チームメンバー：** 「辞任の提出方法」の[ジョブエイド](https://docs.google.com/document/d/1AVHHBKd6dtyn0DOl4_UydbdEhectLpH5aMh17r9Sg_4/edit)のガイドラインに従って、Okta からアクセス可能な Workday で直接辞任を提出してください。
 1. **チームメンバー：** Workday で辞任が提出された後、マネージャーは Workday であなたのオフボーディングを完了するリクエストを受け取ります。退職が完了すると、最終支払、継続的な福利厚生の提供、デバイスの返却などの追加のオフボーディング情報に関するオフボーディングパケットを受け取ることが期待できます。
@@ -78,7 +78,7 @@ UAE の労働ビザで PEO/EOR に所属しているチームメンバーが辞�
 1. **People Business Partner：** マネージャーが提出した退職の詳細をレビューし、Workday でポジションをクローズするためのプロンプトを Workday のインボックスで受け取ります。雇用の最終日を含む詳細に同意する場合は `Approve` をクリックしてください。さらに議論が必要だと感じる場合は、マネージャーおよび／またはチームメンバーとの sync を手配し、さらなるレビューのために退職を差し戻すこともできます。
 1. **People Ops：** トランザクションが完全に承認されると、Workday のインボックス内で退職の通知を受け取ります。
 
-### オフボーディング
+### オフボーディング {#offboarding}
 
 1. **People Ops：** Workday の退職レポートに示された最終勤務日の[事前に決定された時間](/handbook/people-group/offboarding/offboarding_standards/#notice-of-offboarding)に、オフボーディングの親ケースと子ケースが Compass で作成されます。すべてのシステムオーナーには、子ケース作成の通知メールが届き、チームメンバーのアクセスを取り消せるようになります。
 1. **Deprovisioner（システム）：** Compass で子ケースが届き、チームメンバーのアクセスがオフボードされたことが示され、あなたのアプリケーションから削除する必要があります。
@@ -87,7 +87,7 @@ UAE の労働ビザで PEO/EOR に所属しているチームメンバーが辞�
     - 子ケース内のタスクに対応し、完了したらケースをクローズしてアクセス削除の完了を示します。
     - 子ケースは 5 日後に自動的にクローズされます。
 
-## 非自発的な退職
+## 非自発的な退職 {#involuntary-terminations}
 
 **注：** 非自発的な退職は、Workday でプロセスを開始する Team Member Relations（TMR）**のみ**が進めます。
 チームメンバーの非自発的なオフボーディングは決して簡単ではありません。私たちはこのプロセスを可能な限り人間味のあるものにするために、ガイドラインと情報を作成しました。以下に概説するポイントに加え、[underperformance](/handbook/leadership/underperformance/)に関するガイドラインも必ず参照してください。
@@ -226,7 +226,7 @@ Separation and Release of Claims Agreements は***すべての***オフボーデ
 - この特定のシステム／ツールへのチームメンバーアクセスを取り消しました
 - 確認した結果、このチームメンバーにはこの特定のシステム／ツールへのアクセスは付与されていませんでした。
 
-## GitLab Alumni プログラム
+## GitLab Alumni プログラム {#gitlab-alumni-program}
 
 すべての自発的な退職者は、特に明記されない限り、Slack チャネル `#gitlab-alumni` への追加対象です。非自発的な退職者は、Team Member Relations が別途明記しない限り、alumni チャネルの対象にはなりません。
 Workday での退職トランザクションで提供されるオフボーディング詳細により適格性が判断され、後に IT と共有されます。
@@ -257,9 +257,9 @@ GitLab の[Code of Business Conduct and Ethics](https://ir.gitlab.com/governance
 
 ### 2. 主要ステークホルダーに通知
 
-主要ステークホルダーへのコミュニケーションは、1:1 の通知、および／または一般的な認知のためにチーム固有のチャネルにアップデートを投稿することで行えます。主要ステークホルダーは、退職するチームメンバーが非常に密接に働いている個人（通常は日々の仕事で）で、彼らの仕事においてチームメンバーの退職の影響を感じることになります。主要ステークホルダーのマネージャーも認知を確保するためにコミュニケーションループに含める必要があります。
+主な関係者には、個別に知らせるか、広く周知するためにチーム専用のチャンネルに投稿します。両方を併用しても構いません。ここでいう主な関係者とは、退職するチームメンバーと日頃から密に働いていて、退職によって業務に影響を受ける人のことです。関係者のマネージャーにも状況が伝わるよう、連絡先に含めてください。
 
-主要ステークホルダーをオフボーディングのループに含めることが不可欠です：
+オフボーディングにあたって主な関係者にも必ず情報を共有するのは、次の目的のためです。
 
 1. 今後の計画を伝達する
 1. ビジネスの継続性と透明性を確保する
@@ -272,7 +272,7 @@ GitLab の[Code of Business Conduct and Ethics](https://ir.gitlab.com/governance
 
 ### 3. 適切なチームチャネルでアナウンス
 
-[オフボーディング Issue](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates/-/blob/main/.gitlab/issue_templates/offboarding.md) で簡潔に説明されているように、GitLab は人が退職する理由について、その時に常に完全なコンテキストを提供できるわけではありません。
+[オフボーディング Issue](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates/-/blob/main/.gitlab/issue_templates/offboarding.md) でも触れているとおり、GitLab が退職の時点でその理由や背景をすべて説明できるとは限りません。
 
 ただし、手順で言及されているように、[自発的オフボーディング](/handbook/people-group/offboarding#voluntary-offboarding)については、チームメンバーは自分の退職に関するメッセージをチームや他の主要なステークホルダーと共有するために、マネージャーと協力してメッセージングできます。
 
@@ -297,26 +297,26 @@ I want to share that [team member's name] ([group] [role]) will be leaving GitLa
 
 マネージャーは、退職するチームメンバーをより広い部門に通知する方法として、自分の部門のチャネルにメッセージを投稿することを検討すべきです。
 
-### 何を共有するか
+### 何を共有するか {#what-do-we-share}
 
 ```text
 I want to share that [team member's name] ([group] [role]) will be leaving GitLab, and [his/her/their] last day is (date of their last day). I would like to take this opportunity to thank (team member's name) for their contributions and wish them all the best for the future. If you have questions about tasks or projects that need to be picked up, please let me know. If you have questions or concerns, please bring them up with your manager. 
 ```
 
 場合によっては、チームメンバーが退職した理由についてさらに明確化されないことがあります。懸念がある場合は、マネージャーに対処してもらえます。
-すべての退職に対する敬意ある扱いを維持することに基づき、異なるレベルの透明性が存在します。チームメンバーが去ることは、ある人にとっては学習の機会かもしれませんが、誰にとってもゴシップのポイントになるべきではありません。マネージャーは、学習の機会とプライバシーの期待のバランスをとり、質問がある場合は People Business Partner に相談する必要があります。
+退職する一人ひとりに敬意を払うため、どこまで情報を共有できるかは状況によって異なります。チームメンバーの退職から何かを学べる人もいるでしょう。ただし、誰もそれをうわさ話の種にしてはいけません。マネージャーは、学びの機会と本人が望むプライバシーの両方に配慮し、疑問があれば担当の People Business Partner に相談してください。
 
-## 離職率データ
+## 離職率データ {#turnover-data}
 
 GitLab の[離職率データ](https://10az.online.tableau.com/#/site/gitlab/workbooks/2024177?:origin=card_share_link)は社内でのみ閲覧可能です。
 
-## オフボーディングタスクの管理
+## オフボーディングタスクの管理 {#managing-the-offboarding-tasks}
 
 ### オフボーディング Issue
 
 すべてのツールの deprovisioning を追跡するために、[オフボーディング標準](/handbook/people-group/offboarding/offboarding_standards/)に従ってオフボーディング Issue を開いてください。
 
-### GitLab への所有物の返却
+### GitLab への所有物の返却 {#returning-property-to-gitlab}
 
 オフボーディングの一環として、1,000 USD を超える価値の GitLab の所有物はすべて GitLab に返却する必要があります。
 
@@ -347,7 +347,7 @@ Navan Expense から誰かを削除するには、[Navan Expense](https://app.na
 
 ## 失業保険申請
 
-### 米国における失業保険申請
+### 米国における失業保険申請 {#unemployment-claims-in-the-us}
 
 米国では、失業保険は自身に過失なく職を失った GitLab のチームメンバーに給付を提供します。目的は、特定の要件を満たす従業員に一時的な経済的援助を提供することです。
 

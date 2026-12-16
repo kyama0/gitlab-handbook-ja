@@ -2,11 +2,11 @@
 title: "Create:Code Review グループ"
 description: Create:Code Review グループは、Create ステージの Code Review グループに属するすべてのプロダクトカテゴリを担当しています。
 upstream_path: /handbook/engineering/devops/create/code-review/
-upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
-translated_at: "2026-12-11T22:15:33+09:00"
+upstream_sha: "01f835f06db20910292a19bbc4a918173612b28d"
+translated_at: "2026-12-15T06:08:50+09:00"
 translator: claude
 stale: false
-lastmod: "2026-12-11T09:06:47Z"
+lastmod: "2026-12-14T18:04:39Z"
 ---
 
 Create:Code Review グループは、[DevOps ライフサイクル](/handbook/product/categories/#devops-stages)の [Create ステージ](/handbook/product/categories/#create-stage)の [Code Review グループ](/handbook/product/categories/#code-review-group)に属するプロダクトカテゴリのすべての側面を担当しています。
@@ -16,11 +16,6 @@ Create:Code Review グループは、[DevOps ライフサイクル](/handbook/pr
 ### サブ部門固有のページ
 
 - [バックエンド](/handbook/engineering/devops/create/code-review/backend/)
-
-### カテゴリパフォーマンス指標
-
-- [コードレビューカテゴリ MAU](https://internal.gitlab.com/handbook/company/performance-indicators/product/dev-section/#createcode-review---category-mau---unique-users-using-merge-requests)（内部のみ）
-- [Editor Extension カテゴリ MAU](https://internal.gitlab.com/handbook/company/performance-indicators/product/dev-section/#createcode-review---editor-extension---category-mau)（内部のみ）
 
 ## ミーティング
 

@@ -140,7 +140,7 @@ GitLab の内部サービスアーキテクチャは、この提案では規定�
 - [クラウドネイティブファーストリファレンスアーキテクチャ](https://gitlab.com/groups/gitlab-com/gl-infra/software-delivery/framework/-/epics/36)
 - [クラウドネイティブへの経路を進む: アプローチ評価](https://gitlab.com/groups/gitlab-org/-/epics/17606)
 
-## 提案
+## 提案 {#proposal}
 
 このセグメンテーションの実装には実際的な意味があります。Advanced に価値を持たせるためにクラウドネイティブデプロイを強制することを目指しているわけではありません。この懸念に対処するために、既存のモノリスが既存のサービスを提供し、Kubernetes にデプロイされた補足コンポーネントに接続できる混合環境を促進する必要があります。これは Foundation と Advanced の橋渡しとして機能し、お客様が必要なプラットフォーム（Kubernetes）を提供して拡張された Advanced 機能コンポーネントをそこにデプロイすることで、既存の Omnibus を真にスケーラブルな環境に拡張できます。
 
@@ -218,7 +218,7 @@ Omnibus の既存スコープは極めて限定的な形でのみ成長し、Fou
 重要な注意点: Advanced に提供された機能は、多くの場合 Omnibus 内のクライアント設定が必要です。
 その設定の実装は引き続き行われます。これは機能の_運用_ではなく、機能の_使用_を促進するためのものです。
 
-### Omnibus-Adjacent Kubernetes（OAK）
+### Omnibus-Adjacent Kubernetes（OAK） {#omnibus-adjacent-kubernetes-oak}
 
 [Omnibus-Adjacent Kubernetes (OAK)](../omnibus_adjacent_kubernetes/_index.md) は、GitLab インスタンスによる排他的な使用を意図した _単一テナント、単一アプリケーション_ の Kubernetes クラスターです。
 GitLab は Kubernetes 環境へのワークロードの管理とデプロイに使用される tier-0 サービスであることが多いため、懸念事項の分離を強く推奨します。
@@ -271,20 +271,20 @@ Advanced の最初期・最もシンプルな形では、すべての Foundation
 %%{ init: { 'flowchart': { 'curve': 'linear' } } }%%
 flowchart TB
 
-    subgraph OAK["OAK 経由の Advanced"]
+    subgraph OAK["Advanced via OAK"]
         direction LR
 
         subgraph k8s[Kubernetes]
             direction TB
             byok["Bring your own K8s"]
-            ek8s["組み込み Kubernetes (将来)"]
+            ek8s["Embedded Kubernetes (future)"]
 
             byok -- or --- ek8s
         end
 
         k8s --> ob[OpenBao]
         k8s --> siphon
-        k8s --> ns["新しい、unnamed サービス"]
+        k8s --> ns["New, unnamed service"]
 
         helm -.-> k8s
         helm -.-> ob
@@ -305,7 +305,7 @@ flowchart TB
         obgl --> gitaly
         obgl --> gitlab-shell
 
-        localstore[(ローカルストレージ)]
+        localstore[(Local Storage)]
         gitaly -->localstore
         puma -->localstore
         sidekiq -->localstore
@@ -314,8 +314,8 @@ flowchart TB
         postgres -->localstore
     end
 
-    traffic((トラフィック)) --> nginx
-    obgl <-. 検出 & 同期 .-> k8s
+    traffic((traffic)) --> nginx
+    obgl <-. discovery & sync .-> k8s
 ```
 
 #### クラウドネイティブ GitLab への移行
@@ -342,12 +342,12 @@ flowchart TB
         obgl --> redis
         obgl --> gitaly
 
-        gitaly --> localstore[(ローカルストレージ)]
+        gitaly --> localstore[(Local Storage)]
         postgres --> localstore
         redis -->localstore
     end
 
-    subgraph OAK["Foundation と Advanced"]
+    subgraph OAK["Foundation and Advanced"]
         direction LR
 
         k8s[Kubernetes]
@@ -358,21 +358,21 @@ flowchart TB
         k8s --> gitlab-shell
         k8s --> ob[OpenBao]
         k8s --> siphon
-        k8s --> ns["新しい、unnamed サービス"]
+        k8s --> ns["New, unnamed service"]
         k8s --> ingress
 
         helm --> k8s
 
     end
 
-    subgraph esvc[外部サービス]
+    subgraph esvc[External Services]
         direction TB
-        objstore["オブジェクトストレージ"]
+        objstore["Object Storage"]
         elastic[ElasticSearch]
     end
 
-    obgl <-. 検出 & 同期 .-> k8s
-    traffic((トラフィック)) --> ingress
+    obgl <-. discovery & sync .-> k8s
+    traffic((traffic)) --> ingress
 
     sidekiq --> esvc
     puma --> esvc
@@ -391,35 +391,35 @@ flowchart TB
 %%{ init: { 'flowchart': { 'curve': 'linear' } } }%%
 flowchart TB
 
-    subgraph Kubernetes["Foundation と Advanced"]
+    subgraph Kubernetes["Foundation and Advanced"]
         direction LR
         k8s[Kubernetes]
         k8s --> puma
         k8s --> registry
         k8s --> sidekiq
-        k8s -. 理想 .-> gitaly_cn["gitaly
-            (クラウドネイティブ)"]
+        k8s -. Ideal .-> gitaly_cn["gitaly
+            (cloud native)"]
         k8s --> pages[GitLab Pages]
         k8s --> gitlab-shell
         k8s --> ob[OpenBao]
         k8s --> siphon
-        k8s --> ns["新しい、unnamed サービス"]
+        k8s --> ns["New, unnamed service"]
         k8s --> ingress
         helm --> k8s
     end
 
-    subgraph Foundation["Foundation (オプション)"]
+    subgraph Foundation["Foundation (optional)"]
         direction LR
         obgl[Omnibus GitLab]
-        obgl -.  使用する場合 .-> gitaly
-        gitaly -.-> localstor[(ローカルストレージ)]
+        obgl -.  If used .-> gitaly
+        gitaly -.-> localstor[(Local Storage)]
     end
 
-    obgl <-. 検出 & 同期 .-> k8s
+    obgl <-. discovery & sync .-> k8s
 
-    subgraph esvc[外部サービス]
+    subgraph esvc[External Services]
         direction TB
-        objstore["オブジェクトストレージ"]
+        objstore["Object Storage"]
         pgsq[("PostgreSQL")]
         redis[(Redis)]
         elastic[ElasticSearch]
@@ -498,7 +498,7 @@ Kubernetes のリリースは[年 3 回](https://kubernetes.io/releases/release/
 
 - GKE は GKE の[リリースチャネルを説明](https://cloud.google.com/kubernetes-engine/docs/release-schedule)しており、約 1 年を追加する「Extended」チャネルを含みます。
 - AWS は「標準サポート」と 1 年を追加する「拡張サポート」を[詳述](https://docs.aws.amazon.com/eks/latest/userguide/kubernetes-versions.html)しています。
-- Azure は[長期サポート](https://learn.microsoft.com/en-us/azure/aks/supported-kubernetes-versions?tabs=azure-cli#long-term-support-lts)として 1 年を追加することを[明示的に説明](https://learn.microsoft.com/en-us/azure/aks/supported-kubernetes-versions)しています。
+- Azure は[長期サポート](https://learn.microsoft.com/en-us/azure/aks/supported-kubernetes-versions?tabs=azure-cli#long-term-support-lts) https://learn.microsoft.com/en-us/azure/aks/supported-kubernetes-versions) でサポート期間が 1 年延びることを[明示的に説明](https://learn.microsoft.com/en-us/azure/aks/supported-kubernetes-versions)しています。
 
 Helm v3 はサポートされる Kubernetes バージョンとして [`n-3` を定義](https://helm.sh/docs/topics/version_skew/)しています。
 
@@ -650,7 +650,7 @@ Omnibus GitLab にこの方法で strangler fig パターンを実装するこ�
 
 ## Omnibus GitLab の廃止
 
-選択すれば、Omnibus を完全に廃止することができます。主要な発表後に主要バージョンの作成を停止します。クラウドネイティブデプロイへの移行ツールを提供し、基本的にすべての既存のお客様に移行を強制します。
+選択すれば、Omnibus を完全に廃止できます。主要な発表後に主要バージョンの作成を停止します。クラウドネイティブデプロイへの移行ツールを提供し、基本的にすべての既存のお客様に移行を強制します。
 事実上、「すべての中の母」的な破壊的変更です。
 
 これはお客様ベースとオープンコア製品のスチュワードとしての私たちのコミュニティに対して、はるかに有害であると判断されました。

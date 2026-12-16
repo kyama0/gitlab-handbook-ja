@@ -23,7 +23,7 @@ lastmod: "2025-01-04T01:51:25+00:00"
 
 Cloudflare Workers は、優先度の低い要件である `self-managed` を除き、私たちの [requirements](../http_routing_service.md#requirements) をすべて満たします。
 
-Cloudflare Workers の詳細な分析は <https://gitlab.com/gitlab-org/gitlab/-/issues/433471#results> で読むことができます。
+Cloudflare Workers の詳細な分析は <https://gitlab.com/gitlab-org/gitlab/-/issues/433471#results> で読めます。
 
 ## 結果
 

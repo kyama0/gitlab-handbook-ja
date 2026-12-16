@@ -144,7 +144,7 @@ Mavenlink のメンバーは、プロジェクト参加者にならなくても�
 - [ ] Project Schedules- Master Planning、更新の送信
 - [ ] Project Health Status
 - [ ] Forecast のレビュー
-- [ ] プロジェクトのタッチベースコール（該当する場合）
+- [ ] プロジェクトの進捗を確認する通話（該当する場合）
   - プロジェクトに応じて、社内コールおよび／または顧客コールになる場合があります
 - [ ] Project Definition / Issue Tracking / Customer Updates
 
@@ -356,7 +356,7 @@ Project Health Report は、Mavenlink プロジェクトの右側のフライア
 
 Health Report は 1 日に 1 件のみ追加できます
 
-#### Mavenlink プロジェクトステータス / カラー
+#### Mavenlink プロジェクトステータス / カラー {#mavenlink-project-status-colors}
 
 | Mavenlink Status |  |
 | ------ | ------ |

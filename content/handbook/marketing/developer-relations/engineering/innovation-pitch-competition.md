@@ -21,7 +21,7 @@ lastmod: "2026-03-19T19:48:12+00:00"
 * GitLab チームメンバーで構成される審査員が、トップピッチを選定しました。
 * このコンペティションを運営するフルフィルメントパートナーは [DevPost](https://gitlab.devpost.com) でした。
 * 受賞者は、[YouTube のイノベーションピッチコンペティションフィナーレライブストリーム](https://www.youtube.com/watch?v=b62uClk-wN4)で発表されました。
-* 選ばれた一部の貢献は、イベント後のフォローアップ投資を受けることができます (参考: [Deep Dive](https://docs.google.com/document/d/1Hx990RwTzFpp3Z6xWNy-Tvs6bblyeXFhAu9SmO9gMiM/edit?usp=sharing) セッション)。
+* 選ばれた一部の貢献は、イベント後のフォローアップ投資を受けられます (参考: [Deep Dive](https://docs.google.com/document/d/1Hx990RwTzFpp3Z6xWNy-Tvs6bblyeXFhAu9SmO9gMiM/edit?usp=sharing) セッション)。
 * イテレーション、コンテキスト、将来的に使用される可能性のある基礎資料を詳述した[詳細な背景ドキュメント](https://docs.google.com/document/d/1k8EE3reAqewBa_wpY9N3mGowqm8fHqQXq7M1ftxRHH0/edit)がまとめられています。さらに、別のドキュメントには、12 月から 3 月までの[コンペティションの DRI の責任](https://docs.google.com/document/d/1ca9J7CouVL3t0M8F4Xis2vGej0MaceJzNsyNrpuwFTY/edit?usp=sharing)が、To-Do リストとさまざまなサポートドキュメントへの多数のリンクとともに概説されています。
 
 ## 参加者の適格性基準

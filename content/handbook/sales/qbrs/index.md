@@ -97,7 +97,7 @@ Field Manager QBR は通常、地域ごとに編成され、ASM／マネージ�
 
 ![QBR Structure Pyramid](/images/sales/qbrs/QBR_Structure_Pyramid.png)
 
-### Field Manager QBR の参加 - バーチャル
+### Field Manager QBR の参加 - バーチャル {#field-manager-qbr-participation---virtual}
 
 Field Manager QBR にはビジネス全体のマネージャー、リーダーシップ、デリゲートが含まれます:（リーダーシップ QBR や CS QBR の参加詳細については下記を参照）
 
@@ -190,7 +190,7 @@ Field Manager QBR にはビジネス全体のマネージャー、リーダー�
 
 可能な限り、QBR 計画チームは、1) 出張に抵抗があるか、2) 対面参加が許可されていないチームメンバーがバーチャルで対面 QBR に参加し、Field Manager QBR に貢献できるようにします。
 
-## QBR ベストプラクティス
+## QBR ベストプラクティス {#qbr-best-practices}
 
 ### マネージャー／ASM／RD／AVP のためのベストプラクティス
 
@@ -204,7 +204,7 @@ Field Manager QBR にはビジネス全体のマネージャー、リーダー�
 1. すべての AVP／RD／ASM は、自分のセッションの他の QBR デッキを事前に読むべきです。質問は事前に調整用ノートドキュメントに残すべきです。
    1. RD／AVP は自チームの QBR 要請をレビューし、Field Manager QBR セッションでレビューする優先順位付きリストを事前に準備すべきです。（詳細については下記の [Field Operations QBR Request Intake Process](/handbook/sales/qbrs/#intake) を参照してください。）
 
-### 出席者のためのベストプラクティス
+### 出席者のためのベストプラクティス {#best-practices-for-attendees}
 
 1. 時間通りに参加し、混乱を避けるためマイクをミュートにしてください。
 1. QBR セッションでは積極的に参加してください。可能ならビデオオンで参加し、専門領域／チームに関する質問に答え、ディスカッションに参加してください。
@@ -237,7 +237,7 @@ Field Manager QBR にはビジネス全体のマネージャー、リーダー�
       1. QBR デッキに含まれるべき QBR 要請の作成。
    1. これらのチャネルは QBR 完了後 60 日以内にアーカイブされます。
 
-### QBR メモ取り
+### QBR メモ取り {#qbr-note-taking}
 
 メモの目的は、QBR 中の *会話* から生まれる意味のある洞察 — 質問と回答、フィードバック、要請など — を要約し記録することです。
 
@@ -268,7 +268,7 @@ A: QBR で積極的な参加者として機能するために、セッション�
    1. ボーナス: 要請に対して作成された Issue がある場合は、デッキにリンクしてください！
 1. 要請はクロスファンクショナルなチームに焦点を当てるべきです。標準的な業務として四半期内に対処できる「セールス内部」の要請は避けてください。
 
-### インテーク
+### インテーク {#intake}
 
 1. ASM は、QBR の一環として、リーダーシップとサポートチームへのトップ要請を共有することが奨励されます。要請はセグメントリーダーシップによって優先順位付けされてから Sales Ops に渡されます。
    1. エンタープライズ要請優先順位付けプロセス
@@ -283,13 +283,13 @@ A: QBR で積極的な参加者として機能するために、セッション�
 1. Field Operations は、最後の QBR から 3 週間以内に、統合された QBR 要請とそれぞれの次のステップのリストを共有します。
 1. 各要請の DRI は、QBRR 要請に関連する新しい Issue を作成するか、既存の Issue を特定して更新する責任を負います。
    1. リーダー／マネージャーは、最終リストに含まれなかった要請について、リクエスター との 1:1 でアクションをどう／取るべきか／取るべきでないかを判断するため議論することが奨励されます。
-   1. 注: Rep は QBR 以外の任意のタイミングで [このテンプレート](https://gitlab.com/gitlab-com/sales-team/field-operations/sales-operations/-/issues/new?issuable_template=FieldOpsQBR) を使用して Field Ops に要請を行うことができます／すべきです。
+   1. 注: 営業担当者は QBR の時期にかかわらず、いつでも [このテンプレート](https://gitlab.com/gitlab-com/sales-team/field-operations/sales-operations/-/issues/new?issuable_template=FieldOpsQBR)を使って Field Ops に依頼できます。必要なときは QBR を待たずに依頼してください。
 
 ### 実行と追跡
 
 すべての新しい QBR 要請は、DRI のチームプロジェクト内で Issue として追跡・管理され、グローバルな `QBR` ラベルと年／四半期固有の `FYxx-Qx QBR` ラベルが付与され、要請が適切に分類されてレビューされるようにします。
 
-## サンプル Field Manager QBR ロールアウト - バーチャル
+## サンプル Field Manager QBR ロールアウト - バーチャル {#sample-field-manager-qbr-roll-out---virtual}
 
 以下はバーチャル QBR で従う Field Manager QBR 計画と実行プロセスのサンプルロールアウトです。このプロセスは、フィールドリーダーシップのフィードバックと優先順位に基づいて変更される可能性があります。質問がある場合は #field-enablement-team にご連絡ください。
 

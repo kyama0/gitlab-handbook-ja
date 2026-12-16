@@ -2,11 +2,11 @@
 title: サポートチーム ハンドブック
 description: GitLab サポートチームのハンドブックは、私たちがなぜ・どのようにこの方法で働いているのかを示す中心的なリポジトリです。
 upstream_path: /handbook/support/
-upstream_sha: 2d1f6094c6d7396f74007d0e3058ac3e143c7e72
-translated_at: "2026-11-23T21:06:25Z"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+translated_at: "2026-12-15T21:03:49+00:00"
 translator: codex
 stale: false
-lastmod: "2026-11-23T13:15:34+13:00"
+lastmod: "2026-12-15T20:21:07+01:00"
 ---
 
 ## GitLab サポートチーム ハンドブックへようこそ {#welcome-to-the-gitlab-support-team-handbook}
@@ -91,7 +91,7 @@ GitLab サポートは、参加者とのシャドーペアリングセッショ�
 
 ##### 緊急コールへの参加 {#join-an-emergency-call}
 
-参加する素晴らしい方法の一つは、お客様の緊急コールに参加することです。PagerDuty アラートを確認するために `#support_self-managed` を監視できます。または、PagerDuty へのアクセス権がある場合は、[シャドーローテーション](/handbook/support/on-call/#your-first-on-call-shift)にスケジュールされることができます。
+参加のきっかけとしてお勧めなのが、お客様との緊急通話への同席です。`#support_self-managed` で PagerDuty のアラートを確認できます。PagerDuty へのアクセス権がある場合は、[シャドーローテーション](/handbook/support/on-call/#your-first-on-call-shift)の予定に加えてもらうこともできます。
 
 ### チームメンバー全員をサポートする方法 -- ヘルピングヒエラルキー {#how-our-team-helps-fellow-team-members-at-all-levels--helping-hierarchy}
 
@@ -331,7 +331,7 @@ GitLab では、公開にできない正当な理由がない限り、[デフォ
 
 - [GitLab サポート](https://calendar.google.com/calendar/embed?src=gitlab.com_9bs159ehrc5tqglur88djbd51k%40group.calendar.google.com) カレンダー ID `gitlab.com_9bs159ehrc5tqglur88djbd51k@group.calendar.google.com`
 - [サポート - 休暇](https://calendar.google.com/calendar/embed?src=gitlab.com_as6a088eo3mrvbo57n5kddmgdg%40group.calendar.google.com) カレンダー ID `gitlab.com_as6a088eo3mrvbo57n5kddmgdg@group.calendar.google.com`
-- [サポート - お客様イベント](https://calendar.google.com/calendar/embed?src=c_8d5a8e9b8c3fc74901bad1799b18e8eafc9e499f7805f9c82f79f9d1e1f9ac4b%40group.calendar.google.com) - 実験的: [support-team-meta#5153](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/5153)を参照
+- [サポート - お客様イベント](https://calendar.google.com/calendar/embed?src=c_8d5a8e9b8c3fc74901bad1799b18e8eafc9e499f7805f9c82f79f9d1e1f9ac4b%40group.calendar.google.com)
 
 これらのカレンダーを GitLab Google Calendar に追加するには、「他のカレンダー」の隣にある「+」をクリックし、「カレンダーを登録」を選択してください。上記の関連する ID を入力してください。これらのカレンダーへのアクセスが必要な場合は、サポートチームメンバーにヘルプを求めてください。
 
@@ -362,7 +362,7 @@ GitLab では、公開にできない正当な理由がない限り、[デフォ
 
 ### 週次ミーティング {#weekly-meetings}
 
-サポートチームは毎週いくつかのミーティングを行っています。これらにより調整が可能になり、一緒に成長することができます。各ミーティングは独自のアジェンダを持ち、毎週異なるチームメンバーがリードします。
+サポートチームは毎週いくつかのミーティングを行っています。これらにより調整が可能になり、一緒に成長できます。各ミーティングは独自のアジェンダを持ち、毎週異なるチームメンバーがリードします。
 
 議論はタイムゾーンに関わらずチーム全体がコラボレーションできるよう、Issue やマージリクエストで行うよう奨励されています。
 
@@ -435,9 +435,9 @@ Senior/Staff Support Engineer のオフィスアワーで期待できること�
 
 #### SWIR の読み方・聞き方 {#how-to-readlisten-to-the-swir}
 
-- [SWIR プロジェクト](https://gitlab.com/gitlab-com/support/readiness/support-week-in-review)の `SWIR::Digest` ラベルがついた [より最近の Issue](https://gitlab.com/gitlab-com/support/readiness/support-week-in-review/-/issues/?sort=created_date&state=all&label_name%5B%5D=SWIR%3A%3ADigest&first_page_size=20)を表示することで、サポート週次レビューを読むことができます。
-- このラベルを購読すると、最新の SWIR が生成されたときに通知を受けることができます。
-- 2022/07/01 以降に録音されたオーディオエディションについては、それぞれの Issue 内に SWIR のオーディオエディションへのリンクがあります（[SAFE フレームワーク](/handbook/legal/safe-framework/)に準拠するためです）。すべてのオーディオエディションのアーカイブは Google Drive の [サポート週次レビュー - オーディオエディションフォルダ](https://drive.google.com/drive/search?q=support%20week%20in%20review%20-%20audio%20edition)（内部のみ）で見つけることができます。
+- [SWIR プロジェクト](https://gitlab.com/gitlab-com/support/readiness/support-week-in-review)の `SWIR::Digest` ラベルがついた [より最近の Issue](https://gitlab.com/gitlab-com/support/readiness/support-week-in-review/-/issues/?sort=created_date&state=all&label_name%5B%5D=SWIR%3A%3ADigest&first_page_size=20)を表示することで、サポート週次レビューを読めます。
+- このラベルを購読すると、最新の SWIR が生成されたときに通知を受けられます。
+- 2022/07/01 以降に録音されたオーディオエディションについては、それぞれの Issue 内に SWIR のオーディオエディションへのリンクがあります（[SAFE フレームワーク](/handbook/legal/safe-framework/)に準拠するためです）。すべてのオーディオエディションのアーカイブは Google Drive の [サポート週次レビュー - オーディオエディションフォルダ](https://drive.google.com/drive/search?q=support%20week%20in%20review%20-%20audio%20edition)（内部のみ）で確認できます。
 
 チームの誰でも共有することをお勧めします。
 
@@ -461,7 +461,7 @@ SWIR Issue は、GitLab プロジェクトで独自のタグやラベルを持�
 `Manager Attention` という 1 つのラベルは、Support Manager が特に認識しておくべきポリシーの変更やその他のトピックに使用されます。[`Manager Attention` ラベル](https://gitlab.com/gitlab-com/support/readiness/support-week-in-review/-/labels?search=manager+attention)を
 見つけて購読できます。
 
-自動生成された SWIR の起源については、[この Issue](https://gitlab.com/gitlab-com/support/support-team-meta/issues/1394)で読むことができます。
+自動生成された SWIR の起源については、[この Issue](https://gitlab.com/gitlab-com/support/support-team-meta/issues/1394)で読めます。
 
 ### クロスデパートメントロール {#cross-department-roles}
 

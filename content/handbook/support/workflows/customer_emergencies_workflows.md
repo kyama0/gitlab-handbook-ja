@@ -3,11 +3,11 @@ title: 顧客緊急対応業務の遂行方法
 category: On-call
 description: "Support Engineering における顧客緊急対応ローテーションの役割と責任の説明"
 upstream_path: /handbook/support/workflows/customer_emergencies_workflows/
-upstream_sha: "3f489816f1fcde506cae1427b280d744ab382621"
-translated_at: "2026-11-28T06:05:49+09:00"
+upstream_sha: "01f835f06db20910292a19bbc4a918173612b28d"
+translated_at: "2026-12-14T21:05:23+00:00"
 translator: claude
 stale: false
-lastmod: "2026-11-27T16:11:37+11:00"
+lastmod: "2026-12-14T20:05:57Z"
 ---
 
 ## はじめに {#introduction}
@@ -323,7 +323,7 @@ CEOC として、緊急対応を以下の段階で解決するために、顧客
 
 ##### (オプション) オンコールの Support Manager に連絡する {#optional-contact-the-on-call-support-manager}
 
-いつでも、追加サポートを見つけるためのアドバイスや助けがほしい場合は、[オンコールの Support Manager に連絡](/handbook/support/on-call/#engaging-the-on-call-manager)してください。オンコールマネージャーはあなたをサポートするためにいます。マネージャーは必要に応じて追加の Support Engineer を見つけることができます。これにより、複数の人を通話に参加させることで複雑な緊急対応を扱いやすくし、責任を共有できます (たとえば、1 人が Slack でメモを取り、もう 1 人が通話で口頭でコミュニケーションを取る)。マネージャーは週末もオンコールしているため、いつでも助けを求めることができます。
+いつでも、追加サポートを見つけるためのアドバイスや助けがほしい場合は、[オンコールの Support Manager に連絡](/handbook/support/on-call/#engaging-the-on-call-manager)してください。オンコールマネージャーはあなたをサポートするためにいます。マネージャーは必要に応じて追加の Support Engineer を見つけられます。これにより、複数の人を通話に参加させることで複雑な緊急対応を扱いやすくし、責任を共有できます (たとえば、1 人が Slack でメモを取り、もう 1 人が通話で口頭でコミュニケーションを取る)。マネージャーは週末もオンコールしているため、いつでも助けを求めることができます。
 
 #### 複数の同時緊急対応の処理 {#handling-multiple-simultaneous-emergencies}
 
@@ -393,7 +393,7 @@ Primary と Secondary の担当者は、[APAC のスケジュール](#ceoc-hando
 - 通話の主題について、(おそらく) ほとんど事前通知がない
 - 望ましい最終状態は、機能するシステムである
 
-通話に同伴する同僚を見つけるよう試みてください。通話の 2 人目はメモを取り、解決策を検索し、Slack で追加の助けを求め、システムやネットワーク関連の問題があった場合に共同ホストの役割を引き受けることができます。Slack であなたとアイデアを議論して確認することもできます。
+通話に同伴する同僚を見つけるよう試みてください。通話の 2 人目はメモを取り、解決策を検索し、Slack で追加の助けを求め、システムやネットワーク関連の問題があった場合に共同ホストの役割を引き受けられます。Slack であなたとアイデアを議論して確認することもできます。
 
 通話中、顧客との関係を確立しようとしてください。顧客の状況に共感し、協力的なトーンを設定してください。
 
@@ -505,7 +505,7 @@ Subject Matter Expert (SME) にエスカレートするには、Slack で `/inc 
 
 ほとんどの Tier 2 SME ローテーションは 24x5 カバレッジ (月曜〜金曜) を提供します。週末のエスカレーションは可用性が限られる場合があります。エスカレートする前に、必ず特定のチームの [カバレッジ](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/#active-tier-2-rotations)の詳細を確認してください。
 
-SME にエスカレートする際は、状況の変化に応じて、SME が引き続き積極的に参加する必要があるかを確認してください。問題が SME の専門領域から離れた場合は、必要に応じて再度関与できる状態を保ちながら、積極的な参加から離れられるかをこちらから尋ねてください。これにより、顧客とサポートの両方にとっての集中を維持し、ノイズを減らすことができます。
+SME にエスカレートする際は、状況の変化に応じて、SME が引き続き積極的に参加する必要があるかを確認してください。問題が SME の専門領域から離れた場合は、必要に応じて再度関与できる状態を保ちながら、積極的な参加から離れられるかをこちらから尋ねてください。これにより、顧客とサポートの両方にとっての集中を維持し、ノイズを減らせます。
 
 ヘルプが必要な機能や対象領域の責任者である関連チームを特定するのに役立つ [Engineering Directory](#engineering-directory)を参照することもできます。
 
@@ -620,7 +620,7 @@ Support Manager オンコールは常にあなたを支援するために対応�
 1. [GitLab.com アカウントがリンクされていることを確認するためのこれらのステップ](https://docs.gitlab.com/subscriptions/customers_portal/#change-the-linked-account)に従います。
 1. [リンクされた namespace を更新するためのこれらのステップ](https://docs.gitlab.com/subscriptions/gitlab_com/#change-the-linked-namespace)に従います。
 
-顧客の CustomersDot アカウントが GitLab.com アカウントにリンクされていない (CustomersDot アカウントの `uid` と `Gitlab user` が空) 場合、顧客に代わってアクションを取る必要があるなら、回避策として [サブスクリプションの強制関連付け](/handbook/support/license-and-renewals/workflows/customersdot/support_tools#force-associate)を試すことができます。
+顧客の CustomersDot アカウントが GitLab.com アカウントにリンクされていない (CustomersDot アカウントの `uid` と `Gitlab user` が空) 場合、顧客に代わってアクションを取る必要があるなら、回避策として [サブスクリプションの強制関連付け](/handbook/support/license-and-renewals/workflows/customersdot/support_tools#force-associate)を試せます。
 
 これらのいずれも顧客の問題を解決しない場合、[オンコールの Support Manager に連絡](#optional-contact-the-on-call-support-manager)してさらなるガイダンスを要請してください。
 
@@ -721,7 +721,7 @@ GitLab.com でインシデントが発生し、ステータスページに掲載
 1. [インシデントが宣言されている](/handbook/support/workflows/cmoc_workflows/#how-incidents-are-declared)こと、およびインシデントが積極的に作業されていることを確認します。
 1. ステータスページにまだ更新がない場合は、[CMOC](/handbook/support/workflows/cmoc_workflows/#how-incidents-are-declared)に緊急性を提唱します。
 1. チケットの特定に役立つユニークなタグを選びます。インシデント番号の使用が一般的です。たとえば: `incident-12345`
-1. ステータスページのインシデント、Twitter の `@gitlabstatus`、本番 Issue を指す一括応答を作成します。これらのいずれかがまだ利用できない場合、顧客に情報を伝えるためにそれなしで応答を送信できます。それらは将来の更新に含めることができます。
+1. ステータスページのインシデント、Twitter の `@gitlabstatus`、本番 Issue を指す一括応答を作成します。これらのいずれかがまだ利用できない場合、顧客に情報を伝えるためにそれなしで応答を送信できます。それらは将来の更新に含められます。
    - ドラフトした応答を `#support_gitlab-com` および最初の応答を提供している他の人と共有またはコーディネートします。インシデントについて非緊急のチケットも発生している可能性があります。同じ応答を使用することで、私たち全員が問題に関する顧客の問い合わせに応答する効率が向上します。
 1. 少なくとも **1 つ** のチケットのタグフィールドに入力して送信することでタグを作成します。これを行わないと、Zendesk の一括編集ビューで利用可能として表示されません。
 1. Zendesk 検索を使用して顧客が発生させた緊急対応を特定します:
@@ -889,7 +889,7 @@ GitLab.com 関連の SIRT 緊急対応については、この [ワークフロ�
 
 SIRT Issue が作成されたら、[優先順位付け SLA](https://internal.gitlab.com/handbook/security/security_operations/sirt/operations/incident_response/customer_incident_response/#prioritisation)を確認し、ログを期待できる時期を顧客に通知します。
 
-顧客が SIRT からのログを緊急に必要とする場合、[Support Manager オンコールを関与させ](../on-call.md#engaging-the-on-call-manager)て、Issue を SIRT でエスカレートすべきかを判断します。
+顧客が SIRT からのログを緊急に必要とする場合、[Support Manager オンコールを関与させ](/handbook/support/on-call/#engaging-the-on-call-manager)て、Issue を SIRT でエスカレートすべきかを判断します。
 
 #### Self-managed SIRT 緊急対応 {#self-managed-sirt-emergency}
 
@@ -907,7 +907,7 @@ Self-managed の SIRT 緊急対応では、問題の影響を抑えてフォレ�
    - 組織が公開アクセスを必要とする場合は、新しいインスタンスが適切に保護された後にネットワークアクセス制限を削除します。
 1. フォレンジックと追加のデータ復旧のために侵害されたインスタンスを保持します。
 
-緊急対応が必要な可能性があることを [Support Manager オンコールに通知](../on-call.md#engaging-the-on-call-manager)してください。個別のケースで SIRT の支援を受けられるか不明な場合は、[Security Engineer オンコールに連絡する](/handbook/security/security-operations/sirt/engaging-security-on-call/#engage-the-security-engineer-on-call)に従い、トリアージ中に Slack で `@sirt-oncall` をメンションして確認してください。通話を提案したり通話に参加したりする前に、Support Manager オンコールに連絡し、チケットを通じて顧客と対応の見通しをすり合わせてください。
+緊急対応が必要な可能性があることを [Support Manager オンコールに通知](/handbook/support/on-call/#engaging-the-on-call-manager)してください。個別のケースで SIRT の支援を受けられるか不明な場合は、[Security Engineer オンコールに連絡する](/handbook/security/security-operations/sirt/engaging-security-on-call/#engage-the-security-engineer-on-call)に従い、トリアージ中に Slack で `@sirt-oncall` をメンションして確認してください。通話を提案したり通話に参加したりする前に、Support Manager オンコールに連絡し、チケットを通じて顧客と対応の見通しをすり合わせてください。
 
 #### 機密の SIRT Issue へのアクセスをリクエストする {#requesting-access-to-a-confidential-sirt-issue}
 

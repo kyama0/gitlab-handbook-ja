@@ -1,11 +1,11 @@
 ---
 title: 統合セキュリティリスク管理（USRM）プログラム
 upstream_path: /handbook/security/security-observations-risk-management/
-upstream_sha: 7032d681eb34b7baa363eb97119170b35beb5d76
-translated_at: "2026-07-24T06:08:04+09:00"
+upstream_sha: "01f835f06db20910292a19bbc4a918173612b28d"
+translated_at: "2026-12-14T21:07:15+00:00"
 translator: claude
 stale: false
-lastmod: "2026-07-23T13:34:20-07:00"
+lastmod: "2026-12-14T10:54:21-08:00"
 ---
 
 ## 目的
@@ -30,11 +30,11 @@ lastmod: "2026-07-23T13:34:20-07:00"
 | 8 | [AppSec review findings](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-reviews) | AppSec | TBD | @kylesmith2 | TBD |
 | 9 | [Wiz Findings](https://app.wiz.io/p/production) | InfraSec | TBD | TBD | TBD |
 | 10 | [Threat Intel Recommendations (~TIRec::)](https://gitlab.com/gitlab-com/gl-security/security-operations/leadership/-/wikis/OffSec-Recommendations-Dashboard) | Threat Intel | FY26-Q4 | @madlake | TBD |
-| 11 | Signals Engineering (~SET::Signals-Improvement, SET::Detection-New, SET::Signal-Gap) | Signals Engineering | TBD | TBD |TBD |
+| 11 | Detections Engineering（~"detection-eng::detection-gap"、~"detection-eng::detection-new"、または ~"detection-eng::detection-improvement"） | Detections Engineering | TBD | TBD |TBD |
 | 12 | [GitLab vulnerabilities](https://gitlab.com/gitlab-org/gitlab/-/issues/?sort=created_date&state=opened&label_name%5B%5D=bug%3A%3Avulnerability&first_page_size=100) | AppSec/Multiple | TBD |  TBD | TBD |
 | 13 | Corp Sec Recommendations (~corpsec-metric::consult and ~corpsys-gitlab-com) | CorpSec | TBD |   TBD | TBD |
 | 14 | Trust and Safety Contributions (~"Trust and Safety contribution") | T&S | TBD | TBD |  TBD |
-| 15 | [InfraSec Security Reviews](https://gitlab.com/gitlab-com/gl-security/product-security/infrastructure-security/bau/-/issues/?sort=created_asc&state=all&search=Security+review&first_page_size=100&show=eyJpaWQiOiI0OTYiLCJmdWxsX3BhdGgiOiJnaXRsYWItY29tL2dsLXNlY3VyaXR5L3Byb2R1Y3Qtc2VjdXJpdHkvaW5mcmFzdHJ1Y3R1cmUtc2VjdXJpdHkvYmF1IiwiaWQiOjEzNjYzMDUzOH0%3D) | InfraSec | TBD  | TBD  | USRM |
+| 15 | [InfraSec Security Reviews](https://gitlab.com/gitlab-com/gl-security/product-security/infrastructure-security/bau/-/issues/?sort=created_asc&state=all&search=Security+review&first_page_size=100&show=eyJpaWQiOiI0OTYiLCJmdWxsX3BhdGgiOiJnaXRsYWItY29tL2dsLXNlY3VyaXR5L3Byb2R1Y3Qtc2VjdXJpdHkvaW5mcmFzdHJ1Y3R1cmUtc2VjdXJpdHkvYmF1IiwiaWQiOjEzNjYzMDUzOH0%3D)（~InfraSecRec::） | InfraSec | FY27-Q4 | Finding Coordinator | USRM |
 
 ## 役割と責任
 
@@ -57,7 +57,7 @@ lastmod: "2026-07-23T13:34:20-07:00"
 | **高（Priority 2）** | VP レベル | VP レベル（発信元のセキュリティチームから） |
 | **重大（Priority 1）** | VP レベル | VP レベル（発信元のセキュリティチームから） |
 
-## 手順
+## 手順 {#procedure}
 
 USRM のワークフローは以下の通りです:
 
@@ -86,11 +86,11 @@ Security の各チームには、独自に定義されたワークフローが�
 
 **主要なガイドライン:**
 
-- 既存の Issue テンプレートを持つチームは、必要なすべての USRM フィールドとラベルが含まれている場合は、そのまま使用を続けることができます
+- 既存の Issue テンプレートを持つチームは、必要なすべての USRM フィールドとラベルが含まれている場合は、そのまま使用を続けられます
 - 既存のテンプレートがないソースには USRM テンプレートを使用すべきです
 - 使用されるテンプレートにかかわらず、すべての発見事項には追跡とレポート作成のために必要な USRM ラベルが含まれている必要があります
 
-#### 発見事項記述のドラフト作成ガイダンス
+#### 発見事項記述のドラフト作成ガイダンス {#drafting-finding-description-guidance}
 
 記述には、発見事項に関する誰が、何を、いつ、どこで、なぜ、どのように、を含めるべきです。レビューステップとして、この発見事項について何も知らなかった場合、その発見事項、特定された方法、および目標への影響を理解できるでしょうか？以下の 4Cs モデルの活用を検討してください:
 
@@ -99,7 +99,7 @@ Security の各チームには、独自に定義されたワークフローが�
 - Cause - 観察事項の根本原因
 - Consequence - 目標／資産への実際または潜在的な影響
 
-Prod Sec 部門の追加の役立つリスクドラフト作成ガイダンスは [こちら](/handbook/security/product-security/security-platforms-architecture/risk-register/well-articulated-prodsec-risks/#what-makes-a-well-articulated-risk) で見つけることができます。
+Prod Sec 部門の追加の役立つリスクドラフト作成ガイダンスは [こちら](/handbook/security/product-security/security-platforms-architecture/risk-register/well-articulated-prodsec-risks/#what-makes-a-well-articulated-risk)で確認できます。
 
 #### 必須ラベル {#required-labels}
 
@@ -199,7 +199,7 @@ Prod Sec 部門の追加の役立つリスクドラフト作成ガイダンス�
 - 達成可能 – 利用可能なリソース、スキル、制約を考慮した現実的なもの。
 - 実行可能 – 何を、誰によって、いつ行う必要があるかを明確に述べる。
 
-Red Team の追加の役立つガイダンスは [こちら](/handbook/security/security-operations/red-team/how-we-operate/#security-recommendations-across-gitlab) で見つけることができます。
+Red Team の追加の役立つガイダンスは [こちら](/handbook/security/security-operations/red-team/how-we-operate/#security-recommendations-across-gitlab)で確認できます。
 
 ### 修復計画
 
@@ -429,7 +429,7 @@ Finding Coordinator は、発見事項がアクティブで最新の状態を保
 
 ---
 
-#### USRM ラベルリファレンス
+#### USRM ラベルリファレンス {#usrm-label-reference}
 
 | ラベル | 適用する時 | 削除する時 |
 |-------|---------------|----------------|
@@ -440,7 +440,7 @@ Finding Coordinator は、発見事項がアクティブで最新の状態を保
 
 ---
 
-#### 必須 USRM 発見事項ポリシー
+#### 必須 USRM 発見事項ポリシー {#required-usrm-finding-policies}
 
 USRM 発見事項の品質を改善し、エスカレーションを可能にするため、以下のチェックが自動化（トリアージボット）またはエージェントによって定期的に実施されます:
 

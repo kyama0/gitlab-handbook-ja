@@ -1,11 +1,11 @@
 ---
 title: Growth セクションの仕組み
 upstream_path: /handbook/product/groups/growth/
-upstream_sha: cc6de46eb0003927fce00d6bb2ac38cf31e1cffd
-translated_at: "2026-11-18T21:13:27+00:00"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+translated_at: "2026-12-15T21:09:47+00:00"
 translator: codex
 stale: false
-lastmod: "2026-11-18T08:57:11-08:00"
+lastmod: "2026-12-15T14:09:57-05:00"
 ---
 
 ## 概要
@@ -92,7 +92,7 @@ Weekly Growth Meeting に加え、Growth チームメンバーは以下の定例
     1. 目標: Growth / Application Security の安定したカウンターパートの月次ディスカッション
     1. アジェンダ: [リンク](https://drive.google.com/drive/search?q=type:document%20title:%22Growth%20section%20and%20appsec%22)
 
-## Growth が実験を開始する方法
+## Growth が実験を開始する方法 {#how-growth-launches-experiments}
 
 Growth セクションは製品実験と A/B テストを開始する最初のグループの一つであるため、実験に興味のある他のチームがより早く始められるように、現在のツーリングとプロセスを以下のガイドとドキュメントのリストにまとめました。
 
@@ -132,7 +132,7 @@ Growth は製品のエリアを所有しませんが、GitLab アプリケーシ
 
 #### UX の働き方
 
-ハンドブックの [Product Design セクション](/handbook/product/ux/)で説明されている [プロダクトデザイナーのワークフロー](/handbook/upstream-studios/product-design/workflow/)と [UX リサーチャーのワークフロー](/handbook/upstream-studios/experience-research/)に従います。Growth デザイナーとして、[実験ワークフロー](/handbook/engineering/development/growth/experimentation/)に従って、デザイン変更のインパクトを徹底的に測定します。さらに:
+ハンドブックの [Product Design セクション](/handbook/product/ux/)で説明されている [プロダクトデザイナーのワークフロー](/handbook/upstream-studios/product-design/workflow/)と [UX リサーチャーのワークフロー](/handbook/upstream-studios/experience-research/)に従います。Growth デザイナーとして、[実験ワークフロー](/handbook/engineering/development/growth/experimentation/)に従って、デザイン変更のインパクトを徹底的に測定します。Growth のデザイナーは、動作するプロトタイプを改良し、ユーザー体験の全体を形にします。エンジニアとデザイナーは合意したプロトタイプをもとに本番用のコードを作成し、本番環境のビジュアルコンポーネントにはデザイナーが責任を持ちます。さらに、次のように進めます。
 
 - 全員が何をしているかを確認できるように Issue ボードがあります。計画 Issue で Issue ボードを参照してください。たとえば、これは [Acquisition Planning Issue のテンプレート](https://gitlab.com/gitlab-org/growth/team-tasks/-/blob/master/.gitlab/issue_templates/growth_acquisition_planning_template.md)です。
 - Issue には `UX`、`devops::growth`、`group::` で**ラベル**を付けます。
@@ -141,12 +141,12 @@ Growth は製品のエリアを所有しませんが、GitLab アプリケーシ
 - Acquisition、Conversion、Expansion、Retention の 4 つの growth グループの計画と優先順位付けを支援するために**マイルストーン**を使用します。
   - PM は [実験用 ICE スコア](https://docs.google.com/spreadsheets/d/1yvLW0qM0FpvcBzvtnyFrH6O5kAlV1TEFn0TB8KM-Y1s/edit#gid=0)を提供し、他の Issue には [優先度ラベル](https://docs.gitlab.com/development/labels/#priority-labels)を使用します。
   - プロダクトデザイナーは、作業を提供する予定のマイルストーン (1-2 マイルストーン前、または数ヶ月先のアイテムについてはバックログ) を適用します。たとえば、現在のマイルストーンでデザイナーが実行できない Issue の場合、Issue に次のマイルストーンを追加することができ、これは PM に作業がいつ提供されるかを伝えます。
-  - PM が計画されたマイルストーンについて懸念を持つ場合、プロダクトデザイナーや他の Growth PM とトレードオフを議論します。
-- キャパシティをよりよく見積もり、現実的に作業を分割し、マイルストーンでどれだけの作業を引き受けられるかについて PM にいくらかの洞察を与えるために、UX Issue 重みを使用します。
+  - マイルストーン計画には Engineering Manager が責任を持ちます。計画したマイルストーンについて PM または EM に懸念があれば、Product Designer や他の Growth PM とトレードオフを議論します。
+- キャパシティをよりよく見積もり、現実的に作業を分割し、マイルストーンでどれだけの作業を引き受けられるかを EM と PM が把握できるようにするために、UX 作業の Issue に設定した重みを使用します。
   - UX 作業用の Issue に `UX` のラベルを付け、Issue の重みを評価します。**8** より大きい Issue はさらに分割する必要があります。
   - UX 重みを Issue に追加するには、`design weight` で始まるスコープ付きラベルを使用します。
-  - UX 作業がエンジニアリングに移行する準備ができたら、ワークフローラベル `workflow::planning breakdown` を適用します。
-- 実験の設計用に [Figma テンプレート](https://www.figma.com/file/e8tj8XvblnhDlix83FUSij/Growth-Experiment-Design-Template?node-id=1%3A42)があります。Figma デザインのタイトルは実験名と一致させ、実験 Issue を Figma ファイルにリンクする必要があります。バリアントの準備ができたら、「All the variants」ページに control とバリアントを追加し、必要に応じてコンテキストを提供します。同じエリアで複数の実験を実施している場合、同じ Figma ファイルを使用することを検討しますが、実験設計ごとに異なるページを含めます。
+  - チームがユーザー体験について合意し、実装計画を立てる準備ができたら、ワークフローラベル `workflow::planning breakdown` を適用します。
+- 実験のバリアントを検討する際は、必要に応じて [Figma テンプレート](https://www.figma.com/file/e8tj8XvblnhDlix83FUSij/Growth-Experiment-Design-Template?node-id=1%3A42)を使えます。使用する場合は、Figma デザインのタイトルを実験名と一致させ、実験 Issue を Figma ファイルにリンクする必要があります。バリアントの準備ができたら、「All the variants」ページに対照群と各バリアントを追加し、必要に応じてコンテキストを提供します。同じエリアで複数の実験を実施している場合、同じ Figma ファイルを使用することを検討しますが、実験設計ごとに異なるページを含めます。
 
 #### UX Definition of Done (DoD)
 
@@ -159,8 +159,8 @@ Growth は製品のエリアを所有しませんが、GitLab アプリケーシ
 - 選択された解決策のプロトタイプまたはモックが完了し、Issue のドキュメントとコンテンツを通じて、それらが開発の準備ができていることが明らかである
 - 解決策の以前のバージョンとディスカッションは「Draft」とラベル付けされ、Epic の説明には表示されない
 - 変更がコピーを含む場合、~"Technical Writing" と ~"UI text" ラベルが追加されている
-- デザインスペックがデザインに追加されている。gitlab-ui の関連コンポーネントへのリンクを試みる
-- Pajamas にないデザインパターンの場合 (まれに使用)、詳細な実装注釈が含まれ、エンジニアリングがレビューしている
+- チームがプロトタイプに合意した後で Engineering と一緒に仕様を作成し、仕様から gitlab-ui の関連コンポーネントにリンクしている
+- Pajamas にないデザインパターンを例外的に使用する場合は、共同で作成した仕様にその内容を記載し、Engineering がレビューしている
 - 新しいデザインパターンやドキュメント更新のためのフォローアップ Issue がデザインシステムプロジェクトに作成されている
 - UX Issue がクローズされ、SSOT (epic) が完成したデザインへのリンクとともに更新され、主要な決定のためのデザインの理由も含まれる
 - MVC エンジニアリング Issue が更新され、~"workflow::planning breakdown" のラベルが付けられている
@@ -191,7 +191,7 @@ UX 改善をいくつかのテーマで追跡するためにラベルを使用�
 - [新規ユーザーのオンボーディング](https://gitlab.com/groups/gitlab-org/-/issues?label_name%5B%5D=UX+Team%3A+Easy+Onboarding+Theme)
 - [簡単なアップグレードフロー](https://gitlab.com/groups/gitlab-org/-/issues?label_name%5B%5D=UX+Team%3A+Easy+Upgrades+Theme)
 
-### 他の Product チームとのコラボレーションプロセス
+### 他の Product チームとのコラボレーションプロセス {#collaboration-process-with-other-product-teams}
 
 [このプロセス](https://gitlab.com/gitlab-org/growth/team-tasks/-/issues/233)を使用して、growth と product チームがビジネスインパクトを最大化しながら、緊密なコラボレーションを確保するようにします。
 
@@ -219,11 +219,11 @@ UX 改善をいくつかのテーマで追跡するためにラベルを使用�
         - 非同期キャッチアップ用のドキュメントの作成 ([テンプレート](https://docs.google.com/document/d/1r83O5AAo_o46ics-BF6NV_eIr1yR7KkKCarfc8kbFgM/edit?usp=sharing)) と、関係者全員に取り組んでいる内容を共有するように促すカレンダーイベント。
     - UX リサーチャーは、その研究がクロスステージで関連する場合、ステージグループと研究結果を共有する必要があります。
 
-#### Learn GitLab プロジェクトへの貢献
+#### Learn GitLab プロジェクトへの貢献 {#contributing-to-the-learn-gitlab-project}
 
 Learn GitLab プロジェクトは、新規ユーザーを GitLab にオンボードするために利用され、GitLab プラットフォーム内でユーザーとそのチームを成功に導くのに役立つセルフペースの Issue を含んでいます。現在、Learn GitLab プロジェクトには、新しい無料 SaaS サインアップ用と新しい SaaS トライアルサインアップ用の 2 つの別個のプロジェクトがあります。growth チームはこの体験への改善を引き続き積極的に実験しています。Learn GitLab プロジェクトのいずれかへの改善を貢献したい場合は、この [Issue](https://gitlab.com/gitlab-com/Product/-/issues/2239) で概説されている手順に従って行うことができます。
 
-### Growth RADCIE と DRI
+### Growth RADCIE と DRI {#growth-radcie-and-dris}
 
 GitLab の [DACI](/handbook/people-group/directly-responsible-individuals/#dri-accountable-consulted-informed-daci) アプローチに合わせて、以下のタスクの DRI は次のようになります:
 

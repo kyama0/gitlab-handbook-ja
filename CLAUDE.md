@@ -16,6 +16,7 @@ hugo --logLevel info                     # 詳細ログ付きビルド
 npm run sync:upstream                    # git submodule pull + manifest と比較して変更ファイルをリスト
 npm run upload:images                    # アップストリーム画像を R2 に同期; R2_* の環境変数が必要
 npm run check:staleness                  # アップストリームのハッシュがずれた翻訳をリスト
+npm run check:translations -- <訳文パス...> # 記録済み SHA の原文と構造・リンク・追跡情報を比較
 npm run backfill:lastmod                 # manifest と翻訳フロントマターに upstream の最終更新日 (upstream_committed_at / lastmod) を埋める
 npm run restore:shortcodes -- <file>     # 旧 transform-shortcodes で HTML 化されたショートコードを {{< … >}} に逆変換
 
@@ -73,10 +74,11 @@ upstream と同じファイル名・同じ相対パスです（旧 Astro 時代�
 実翻訳のシステムプロンプト・ワークフローは Codex では `.agents/skills/translate-batch/SKILL.md` と `.codex/agents/translator.toml`、Claude Code では `.claude/agents/translator.md`（`translator` サブエージェント）にあります。レビュー側は Codex では `.codex/agents/translation-reviewer.toml`、Claude Code では `.claude/agents/translation-reviewer.md` です。手動で翻訳を編集する際もこの規約に従ってください:
 
 - Markdown 構造、コードブロック、Hugo ショートコード（`{{< ... >}}`、`{{% ... %}}`）は **原文と完全に同じ形のまま** 保持します（HTML に展開しない）。開きと閉じのペアを必ず揃える。
-- 見出しの `## 見出し {#custom-id}` 構文は Goldmark で動くのでそのまま保持。
-- 一人称は「私たち」。指示形は「〜します」。
-- **用語選択は [.claude/translation-glossary.md](.claude/translation-glossary.md) を唯一の情報源とする**。固有名詞（GitLab, Slack, Workday, Okta, Snowplow など）の英語維持、`DRI` / `iteration` → `イテレーション` / `handbook` → `ハンドブック` / `feature` → `機能` / `all-remote` → `オールリモート` / `Separation of Duty` → `職務分掌` などの指定訳、表記揺れ防止のための半角スペースルール、よくある誤訳の回避はすべて glossary に集約しています。翻訳・レビューで新しい訳ぶれを発見したら glossary を更新してください。
-- フロントマター: `title` と `description` のみ翻訳し、その他のキー（`cascade`, `menu`, `weight`, `canonical_path`, `linkTitle`, `manualLinkRelref`, `no_list`, `aliases` など）は原文のまま保持します。追跡用フィールド（`upstream_path`, `upstream_sha`, `lastmod`, `translated_at`, `translator`, `stale`）は常に追加します。Codex 生成なら `translator: codex`、Claude Code 生成なら `translator: claude` とします。`lastmod` は `upstream_sha` 時点で原文を最後に変更した upstream コミットの ISO 8601 タイムスタンプで、ページに表示される最終更新日が翻訳コミット日ではなく原文の更新日になるようにします（manifest 側は `upstream_committed_at` という名前で同値を保持）。
+- 明示された見出し ID に加え、同一・他ページから参照される自動生成 ID も必要に応じて `{#id}` で維持します。読者向けの `panel` の `header` と `details` の `summary` は翻訳し、日本語版がない既存の `<!-- include omitted: ... -->` は維持します。
+- 一人称は個人の「私」とチームの「私たち」を区別し、明らかな主語は省略できます。段落内で自然な語順に整え、規定や手順では行為者、義務の強さ、条件と例外を保ちます。
+- 既訳の更新では記録済み SHA の原文と対象 SHA の原文を比較し、変更箇所と影響する周辺だけを更新します。レビューには `git -C upstream show <upstream_sha>:<相対パス>` を使い、履歴不足は未検証とします。
+- **用語選択は [.claude/translation-glossary.md](.claude/translation-glossary.md) を唯一の情報源とする**。固有名詞（GitLab, Slack, Workday, Okta, Snowplow など）の英語維持、`DRI` / `iteration` → `イテレーション` / `handbook` → `ハンドブック` / `feature` → `機能` / `all-remote` → `オールリモート` / `Separation of Duty` → `職務分掌` などの指定訳、表記揺れ防止のための半角スペースルール、よくある誤訳の回避はすべて glossary に集約しています。新しい訳ぶれは候補として報告し、用語集の更新は翻訳と別のコミットにします。
+- フロントマター: `title` と `description` のみ翻訳し、その他のキー（`cascade`, `menu`, `weight`, `canonical_path`, `linkTitle`, `manualLinkRelref`, `no_list`, `aliases` など）は原文のまま保持します。追跡用フィールド（`upstream_path`, `upstream_sha`, `lastmod`, `translated_at`, `translator`, `stale`）は常に追加します。新規作成時は Codex なら `translator: codex`、Claude Code なら `translator: claude` とし、既訳の更新では元の初訳者を保持します。`lastmod` は `upstream_sha` 時点で原文を最後に変更した upstream コミットの ISO 8601 タイムスタンプで、ページに表示される最終更新日が翻訳コミット日ではなく原文の更新日になるようにします（manifest 側は `upstream_committed_at` という名前で同値を保持）。
 - サイト上の免責事項に「正確性については英語の原文を参照してください」と記載しています — 翻訳は法的に厳密である必要はありませんが、原文にない内容を持ち込むべきではありません。
 
 ## デプロイ & インフラ

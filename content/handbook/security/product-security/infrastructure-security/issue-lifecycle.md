@@ -2,14 +2,32 @@
 title: InfraSec Issue ライフサイクル
 description: このページでは、InfraSec の Issue を作成からクローズまで管理するための構造化されたプロセスを概説します。Issue のトリアージ、優先順位付け、バックログのチェック、クローズなどの明確なステージを含み、体系的なラベル付けとワークフローを通じて効率的なトラッキング、タイムリーな解決、説明責任を確保します
 upstream_path: /handbook/security/product-security/infrastructure-security/issue-lifecycle/
-upstream_sha: 1e195b58b9f249ff10bd0e705106c320fee86141
-translated_at: "2026-05-09T17:22:11Z"
+upstream_sha: "01f835f06db20910292a19bbc4a918173612b28d"
+translated_at: "2026-12-14T21:07:15+00:00"
 translator: claude
 stale: false
-lastmod: "2025-08-27T18:17:37+00:00"
+lastmod: "2026-12-14T11:22:13+13:00"
 ---
 
 Issue を作成からクローズまで管理することは、それらが体系的に対処されることを保証する基本的なプロセスです。Issue のライフサイクルは通常、チームメンバーまたは利害関係者が Issue を作成し、解決すべき問題、機能拡張、またはタスクを詳述するときに始まります。Issue は、解決またはクローズされる前に、トリアージや進行中などのさまざまなステージを経て進行します。このワークフローにより、作業の透明な追跡、チームメンバー間の説明責任、ソリューション提供への構造化されたアプローチが可能になります。各ステージは、Issue が効率的に処理され、コラボレーションが促進され、すべての懸念事項に時間どおりに対処されることを保証する上で重要です。
+
+## 依頼のラベル {#request-labels}
+
+他のチームからの依頼には、追加のラベルをいくつか付けます。私たちが自ら始めた作業にも、`~"InfraSecIntake::Internal"` を付けたら同じようにラベルを付けます。これらのラベルは、受け付けた作業の種類とその受付経路を示します。wiz-tracker の `Maintenance` Issue など、受付経路のラベルがない BAU の Issue には、従来のラベルを引き続き使います。これらのラベルを設けた理由は[依頼ラベルの設計](https://gitlab.com/gitlab-com/gl-security/product-security/infrastructure-security/team-charter/-/blob/main/designs/2026-11_infrasec-request-labels.md)に記載されています。
+
+| ラベル | ラベルが示すもの | 適用するタイミング |
+|-------|------------------|------------------|
+| `~InfraSecWork::` 依頼の種類：`SecurityReview`、`ProductionReadinessReview`、`ToolSupport`、`AuditEvidence`、`InfraChange`、`OtherRequest`、`OutOfScope` | 依頼の種類 | トリアージ時に付け、後で別の種類の依頼だと分かったら変更します。他のチームまたは SIRT が担当する作業には `OutOfScope` を付け、担当先に案内します |
+| `~InfraSecIntake::`：`Template`、`Slack`、`Ping`、`Internal` | 受付経路 | 私たちのチームの Issue にのみ、トリアージ時に付けます。依頼テンプレートから作成した Issue には `Template`、Slack のスレッドから作成した Issue には `Slack`、他のチームのアイテムで受けた依頼のために別途作成した Issue には `Ping`、私たちが自ら始めた作業には `Internal` を付けます |
+| `~InfraSecAsk::`：`Pinged`、`Acknowledged`、`Done`、`Converted` | 他のチームの Issue または MR で私たちが担当する作業の進捗 | 他のチームのアイテムにのみ付けます。ステータスはそのチームが管理します。依頼を受けたら `Pinged`（通知が自動化されるまでは手動で設定）、返答したら `Acknowledged`、担当分が完了したら `Done`、作業を InfraSec の Issue に移したら `Converted` を付けます。`Done` と `Converted` はアイテムに残します。`Done` と `OutOfScope` が両方付いていれば、私たちの担当外です |
+| `~InfraSecRec::`：`Control`、`Process` | 推奨する変更の種類 | レビューで見つかった指摘を担当チームに引き渡す際、指摘ごとに付けます |
+| `~infrasec-agent:<agent>` と `~InfraSecAutonomous` | 対応したエージェントと、人の関与なしでアイテムを解決したかどうか | 各エージェントのリリース前にラベルを作成し、エージェント自身が付けます。手動では付けないでください |
+
+`InfraSecWork::` は依頼の内容を示します。FedRAMP などのプログラムや、計画的に取り組む規模に発展した依頼は、親エピックで確認できます。依頼には、従来の BAU 用の `InfraSecWork` の値（`Project`、`Maintenance`、`FedRAMP` など）を使わないでください。
+
+他のチームのアイテムで受けた依頼に回答したり、別の担当先に案内したりした場合は、そのアイテムに `InfraSecWork::` の種類と `InfraSecAsk::Done` を付けます。依頼を独立した Issue に切り出す場合は、新しい InfraSec の Issue に種類を付けます。
+
+他のチームのアイテムに付けるのは、`InfraSecWork::`、`InfraSecAsk::`、`InfraSecRec::`、エージェントのラベル、および `InfraSecAutonomous` のみです。`~"Infrastructure Security Team"`、`InfraSecIntake::`、`InfraSecEffort::` は付けないでください。
 
 ## Issue ステージ
 

@@ -4,11 +4,11 @@ description: "GitLab Support が gitlab.com のログから顧客に提供でき
 category: GitLab.com
 subcategory: Security
 upstream_path: /handbook/support/workflows/log_requests/
-upstream_sha: 5b8afe7d206f5c195e463506206021ee3c9a4491
-translated_at: "2026-05-08T00:00:00Z"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+translated_at: "2026-12-15T21:03:49+00:00"
 translator: claude
 stale: false
-lastmod: "2026-03-30T11:16:15+00:00"
+lastmod: "2026-12-15T09:27:56+08:00"
 ---
 
 ## GitLab.com のログリクエスト
@@ -82,17 +82,17 @@ Support は[インシデント発生時に GitLab がコンタクトを開始し
 
 Slack の #support_leadership にエスカレーションし、`@support-manager-oncall` に連絡してください。
 
-### ログおよびその他の個人データの送信
+### ログおよびその他の個人データの送信 {#sending-logs-and-other-personal-data}
 
 **[アカウント所有権](/handbook/support/workflows/account_verification/)が確認されるまで、ログまたは個人データを共有してはいけません。**
 
 [ログリクエスト](/handbook/security/customer-requests/)などのために Security Incident Response Team (SIRT) が引き出した[個人データ](/handbook/support/workflows/personal_data_access_account_deletion/)情報は、以下のガイドラインに沿って圧縮しパスワード保護した状態でリクエスト者に届ける必要があります。
 
-- パスワードは、数字、小文字、大文字を含む 10 文字以上のランダムな文字列にする必要があります。
+- パスワードには、数字、英小文字、英大文字、記号を含む 24 文字以上のランダムな文字列を使用してください。
 - パスワード保護されたファイルは ZenDesk チケットに添付してください。
   - `zip -er [TicketNumber].zip filename` コマンドまたは他の暗号化ツールを使用してファイルを暗号化します。
-  - 1Password を使用して暗号化用のランダムなセキュアパスワードを生成します。
-  - パスワードは 1Password に `[ticket number].zip` として保存します。
+  - 1Password で暗号化用の安全なパスワードをランダムに生成し、自分の `Employee` 保管庫に `[ticket number].zip` という名前で保存します。
+    - どのアイテムカテゴリにも保存できます。最も簡単なのは `Password` です。
   - [1Password の Share Items 機能](https://support.1password.com/share-items/)を使用して、顧客にパスワードを共有します。共有するパスワードアイテムに顧客のメールアドレスを追加します。
   - 共有期間を 7 日間に設定します。
   - 共有されたパスワードは 7 日間で期限切れになるため、今後アクセスが必要な場合はローカルに記録する必要があることを顧客に伝えます。

@@ -13,7 +13,7 @@ lastmod: "2024-11-01T18:42:22+00:00"
 
 ## 目標
 
-Docker は、開発者がコンテナアプリケーションをビルドするために広く使用されるプラットフォームです。CI/CD のビルドプロセスの一部として Docker コンテナを生成することができます。このラボでは、プロジェクトの `Dockerfile` を定義し、`.gitlab-ci.yml` ファイルに統合する方法を学びます。
+Docker は、開発者がコンテナアプリケーションをビルドするために広く使用されるプラットフォームです。CI/CD のビルドプロセスの一部として Docker コンテナを生成できます。このラボでは、プロジェクトの `Dockerfile` を定義し、`.gitlab-ci.yml` ファイルに統合する方法を学びます。
 
 ### タスク A: `Dockerfile` の追加
 
@@ -25,7 +25,7 @@ Docker は、開発者がコンテナアプリケーションをビルドする�
 
 1. 新しいファイルの本文に以下の内容を貼り付けます。
 
-    ```dockerfile
+    ```Dockerfile
     FROM golang:1.11-alpine as builder
     WORKDIR /usr/build
     ADD main.go .

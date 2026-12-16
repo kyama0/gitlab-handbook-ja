@@ -21,7 +21,7 @@ lastmod: "2026-02-12T13:14:13+00:00"
 - 上流と下流の体験を検討する。例えば、Auto DevOps を使用して GitLab ユーザーが継続的インテグレーションをより簡単に開始できるようにすることで、Verify 体験を強化する。
 - 新たな市場トレンドを特定する。例えば、顧客が DevOps を採用する成熟度に関心を示している場合、GitLab が機械学習や AI を使用して人々の成熟度をコーチする方法を発見する。
 
-### GitLab は戦略的調査をどのように考えていますか？
+### GitLab は戦略的調査をどのように考えていますか？ {#how-does-gitlab-think-about-strategic-research}
 
 **戦略的調査とは、以下のような調査です:**
 
@@ -62,12 +62,12 @@ lastmod: "2026-02-12T13:14:13+00:00"
 
 **最近のプロジェクトからの戦略的調査の例:**
 
-1. [Release Manager Persona Addition](https://gitlab.com/gitlab-org/ux-research/-/issues/316)は、[Roles and Personas ページ](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/roles-personas/)の更新につながったクロスステージおよびマルチグループの戦略的調査の取り組みの素晴らしい例でした。これは Ops セクション全体にプラスの影響を与え、Ultimate ティアで新しい対象者にリーチするのに役立ちました。
+1. [Release Manager Persona Addition](https://gitlab.com/gitlab-org/ux-research/-/issues/316)は、[Roles and Personas ページ](/handbook/product/personas/)の更新につながったクロスステージおよびマルチグループの戦略的調査の取り組みの素晴らしい例でした。これは Ops セクション全体にプラスの影響を与え、Ultimate ティアで新しい対象者にリーチするのに役立ちました。
 1. [KubeCon Ops Product Direction Survey](https://gitlab.com/gitlab-org/ux-research/-/issues/1740)は、Ops 内の[将来の製品ロードマップ](https://about.gitlab.com/blog/2022/05/31/the-kubecon-summary-from-a-product-perspective/)に情報を提供できた大規模なプロジェクトでした。これは、GitLab ユーザーにとって最も困難な CI/CD ワークフローについて貴重なフィードバックを取得し、ユーザーが理想的なシークレットソリューションについて持っている好みを学習することで行われました。
 
 ### 戦略的調査の成果
 
-戦略的調査からの成果は、Issue、ドキュメントへの変更、およびカテゴリ方向ページ（1 年と 3 年のビジョンを含む）への公開された変更で見つけることができます。例えば:
+戦略的調査からの成果は、Issue、ドキュメントへの変更、およびカテゴリ方向ページ（1 年と 3 年のビジョンを含む）への公開された変更で見つけられます。例えば:
 
 - [GitLab Stage Group 1-year Plans](https://about.gitlab.com/direction/ops/#one-year-plans)
 - [GitLab 3-year strategy](https://about.gitlab.com/direction/#3-year-strategy)

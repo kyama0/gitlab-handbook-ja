@@ -37,13 +37,13 @@ GitLab における PostgreSQL クエリ最適化ボット（Joe）の情報: [B
 
 [Frontend Masters](https://frontendmasters.com) では、最新のフロントエンドエンジニアリングコースを通じてスキルを向上させることができます。
 
-チームメンバーは、https://about.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/growth-and-development/ に記載のプロセスに従い、Growth and Development Fund を使用してサブスクリプションを申請することができます。
+チームメンバーは、 https://about.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/growth-and-development/ に記載のプロセスに従い、Growth and Development Fund を使用してサブスクリプションを申請できます。
 
 ### GraphQL
 
 私たちは GitLab において GraphQL を REST API と並行して使用しており、時間の経過とともに GraphQL API への新機能追加を増やしています。
 
-GraphQL API は[コミュニティメンバー](https://docs.gitlab.com/ee/development/contributing/)を含む誰でも拡張できます。GraphQL に関する質問を喜んでサポートしてくれる有志のチームメンバーがいます。GitLab の Issue またはマージリクエスト内で `@gitlab-org/graphql-experts` をメンションして連絡することができます。
+GraphQL API は[コミュニティメンバー](https://docs.gitlab.com/ee/development/contributing/)を含む誰でも拡張できます。GraphQL に関する質問を喜んでサポートしてくれる有志のチームメンバーがいます。GitLab の Issue またはマージリクエスト内で `@gitlab-org/graphql-experts` をメンションして連絡できます。
 
 GitLab における GraphQL の詳細情報は以下をご覧ください:
 

@@ -1,11 +1,11 @@
 ---
 title: プロダクトマネージャー向けティアリング戦略とガイダンス
 upstream_path: /handbook/product/product-processes/tiering-guidance-for-features/
-upstream_sha: 839c14e40e08e6fd4099a01ee623aaf85faafd12
-translated_at: "2026-06-01T21:12:29Z"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+translated_at: "2026-12-15T21:08:32+00:00"
 translator: claude
 stale: false
-lastmod: "2026-06-01T12:55:15+02:00"
+lastmod: "2026-12-15T14:53:42-05:00"
 ---
 
 このページについて
@@ -65,6 +65,8 @@ Issue に該当するティアを示すには、ティアに関連付けられ�
 ## 収益への影響をどう考慮するか
 
 ### 収益を促進する
+
+PM と Engineering は、提供するプロダクトの採算に責任を持ちます。PM は、新しいプロダクトごとにビジネスケースを明確にし、利用拡大と売上で目指す成果、および粗利益率の目標を明示し、顧客が購入しやすいようにします。Engineering の DRI は、価格設定の判断に使う売上原価（COGS）を正確に算定する責任を持ちます。
 
 プロダクトマネージャーは、GitLab の価格設定モデルに従って、自分のステージと GitLab の他のステージ全体の戦略と戦術に精通し、活用すべきです。役立つ例をいくつか示します:
 

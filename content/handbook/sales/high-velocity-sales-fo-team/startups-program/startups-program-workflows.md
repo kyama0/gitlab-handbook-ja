@@ -107,7 +107,7 @@ GitLab for Startups プログラムメンバーは、このプログラムが 12
 
 **Sales Case Routing Sheet を使用する**
 
-このシートは[こちら](https://docs.google.com/spreadsheets/d/1etzGAGH4n-pzA52xka_VAymMYSE44UBySblXhAEh6rM/edit?gid=0#gid=0)で見つけることができます
+このシートは[こちら](https://docs.google.com/spreadsheets/d/1etzGAGH4n-pzA52xka_VAymMYSE44UBySblXhAEh6rM/edit?gid=0#gid=0)で確認できます
 
 - Sales Case Routing を通じて提供される手順に従って、これらのスタートアップ企業を適格化するステージを決定してください。
 

@@ -20,7 +20,7 @@ lastmod: "2026-08-27T23:30:57+02:00"
 - **質問する（Question）**
   - 適切と思われる場合は[質問](https://changingminds.org/techniques/questioning/questioning.htm)をしてください。一般的に、オープンエンドな質問が情報を引き出すのに最善です。これは相手に関心を示すだけでなく、販売を進めるためのより多くの情報をもたらします。
   - 質問するときは、相手が考えていること、感じていることに関する追加情報を与えるボディランゲージにも注意深く目を向けてください。
-  - 答えられる異論がさらにあるかどうかを見るために、「[バケツを傾けるテクニック（tip the bucket）](https://changingminds.org/disciplines/sales/objection/tip_the_bucket.htm)」も使うことができます。
+  - 答えられる異論がさらにあるかどうかを見るために、「[バケツを傾けるテクニック（tip the bucket）](https://changingminds.org/disciplines/sales/objection/tip_the_bucket.htm)」も使えます。
 - **考える（Think）**
   - 一旦立ち止まって考え、相手の異論に対してどの[テクニック](https://changingminds.org/disciplines/sales/objection/objection_handling.htm)が最適かを判断します。練習を重ねることで、これらのテクニックは自然なものになっていきます。
 - **対応する（Handle）**

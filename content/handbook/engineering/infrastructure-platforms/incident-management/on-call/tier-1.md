@@ -1,9 +1,9 @@
 ---
 title: オンコールプロセスとポリシー - Tier 1
 upstream_path: "/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-1/"
-upstream_sha: "2acb6a36f5913874b3efaee9e3cfab167323ea96"
-lastmod: "2026-12-03T19:17:19-08:00"
-translated_at: "2026-12-05T09:32:34+00:00"
+upstream_sha: "d8f01edd369596a3b2897877d21a24d50e5b0550"
+lastmod: "2026-12-15T14:22:08Z"
+translated_at: "2026-12-15T21:12:02+00:00"
 translator: claude
 stale: false
 ---
@@ -40,6 +40,30 @@ SRE EOC は、共有インフラストラクチャやプラットフォームサ
 1. 要求された本番情報の収集
 1. `@sre-oncall` Slack メンションへの対応
 1. デプロイ問題に関してリリースマネージャーを支援すること
+
+#### 年末年始の当番体制 {#end-of-year-holiday-coverage}
+
+12 月中旬から 1 月上旬にかけて、多くのチームメンバーが休暇を取ります。この期間には Family and Friends Day も複数回あります。SRE EOC のローテーションではこの間も毎日 24 時間の当番体制が必要なため、事前に計画を立てます。ここでは EOC の手順を説明します。すべてのローテーションに共通する考え方と日程については、[祝日カバレッジ計画](./holiday-coverage-planning.md)を参照してください。
+
+##### EOC の年末年始の当番を決める手順 {#how-eoc-holiday-coverage-is-planned}
+
+1. **希望シフトの記入。** [EOC Coordinator](/handbook/engineering/infrastructure-platforms/incident-management/#engineer-on-call-coordinator)が年末年始の当番調整用の Issue を作成し、対象期間のスプレッドシートを共有します。EOC は、Issue に記載された期限までに、自分のローテーションで担当できる枠に名前を記入してください。
+1. **希望シフトのオーバーライド登録。** 締め切り後にシートをロックし、名前が記入されたすべての枠を、incident.io の [SRE EOC](https://app.incident.io/gitlab/on-call/schedules/01K5YWAGZ7YCQGAG7ATQ9XQWHW)のスケジュールにオーバーライドとして登録します。
+1. **空き枠。** 希望者がいない枠は、ローテーションのメンバーで次のように埋めます。
+   1. 通常のローテーションで自分が当番の枠が空いていて、自分の名前をシートに記入していない場合は、そのまま担当します。すでに決まっているシフトが無作為の割り当てに優先します。
+   1. すでにシートに名前を記入している場合は、空き枠の割り当て対象から外れます。
+   1. 残りの枠は、シートに名前を記入しておらず、当日休暇を取っておらず、勤務時間がその枠をカバーする EOC の中から無作為に割り当てます。
+1. **通知。** 空き枠に割り当てられた全員に、年末年始の当番調整用の Issue と [#eoc-general](https://gitlab.enterprise.slack.com/archives/C07G9CP5XRR)でメンションし、担当する正確な日付と時間を伝えます。
+
+##### 各自が行うこと {#what-you-need-to-do}
+
+- **期限までに Workday の PTO カレンダーを最新の状態にしてください。** 空き枠は勤務可能な人に割り当てるため、Workday に登録されていない休暇は考慮できません。
+- **期限までに、担当できるシフトに自分の名前を記入してください。** 記入しない場合は、空き枠を割り当てられることがあります。
+- 誰がオンコールを担当するかは、**incident.io のスケジュールを正としてください。** ロック後はシートを編集しないでください。担当できなくなった場合は、incident.io で交代をリクエストしてください。
+
+##### Family and Friends Day {#family-and-friends-days}
+
+[Family and Friends Day](/handbook/company/family-and-friends-day/)にオンコールを担当した場合は、その日の代休を取得できます。Family and Friends Day から 30 暦日以内に取得し、Workday に **On-Call Time in Lieu** として登録してください。
 
 ### GitLab Dedicated Platform
 

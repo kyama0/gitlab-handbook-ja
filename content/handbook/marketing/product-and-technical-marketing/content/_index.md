@@ -184,7 +184,7 @@ GitLab ブログの投稿は、教育したり、楽しませたり、ストー�
 
 ホワイトペーパーは、キャンペーンの検討段階または購入段階で見込み顧客を教育することを目的とした、技術的で焦点を絞ったトピック研究です。ホワイトペーパーは、詳細で技術的なトーンで問題と解決策の事例を提供します。コンテンツチームメンバーは、対象オーディエンスに適した技術基準にコンテンツが達するように、アセットを研究し執筆する際に Product Marketing のカウンターパートと密接に協力する必要があります。
 
-技術知識のある GitLab チームメンバーは誰でもホワイトペーパーを執筆し、コンテンツチームと協力することができます。ホワイトペーパーの執筆に興味がある場合は、[Content Ops Issue](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/content-strategy-and-ops/content-ops)を送信してアイデアを説明するか、[#content](https://gitlab.slack.com/archives/C2R1NED61) Slack チャンネルに投稿してください。可能な場合、ホワイトペーパーは特定のユースケースに関連し、キャンペーンをサポートする必要があります。
+技術知識のある GitLab チームメンバーは誰でもホワイトペーパーを執筆し、コンテンツチームと協力できます。ホワイトペーパーの執筆に興味がある場合は、[Content Ops Issue](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/content-strategy-and-ops/content-ops)を送信してアイデアを説明するか、[#content](https://gitlab.slack.com/archives/C2R1NED61) Slack チャンネルに投稿してください。可能な場合、ホワイトペーパーは特定のユースケースに関連し、キャンペーンをサポートする必要があります。
 
 **例:**
 

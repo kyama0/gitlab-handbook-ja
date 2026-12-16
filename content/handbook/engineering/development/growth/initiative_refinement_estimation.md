@@ -149,7 +149,7 @@ Growth はチーム全体から各業務の担当者を選ぶため、エンジ�
 非同期で働くチームは、全員が同じ時刻に集まる定例ミーティングだけにリファインメントを頼ることはできません。エンジニアが定期的に [Growth エピックボード](https://gitlab.com/groups/gitlab-org/-/epic_boards/2079888)と[業務キューボード](#work-queue-boards)を確認し、リファインメント中の項目に継続して取り組みます。エピックが `Refinement` ステータスに入ったら、内容をレビューし、不明点を質問し、技術的な実現可能性を評価して、提案された方針にフィードバックを返します。これを主導するのは、そのエピックの [Engineering のカウンターパート](#initiative-counterparts)で、通常は Engineering DRI も務めます。ほかのエンジニアも、リファインメントを通じて関心や理解が深まったら、レビュアーとして参加するか、実装 Issue を引き取ることが推奨されます。各自が積極的に懸念を挙げ、代替案を提案し、エピックの内容を十分に理解できるようにして、作業の分割と実装に協力することが目標です。
 
 <!-- markdownlint-disable-next-line MD051 : the anchor is valid; lint miscomputes it because of the {.h5} heading attribute -->
-同様に、[業務キューボード](#work-queue-boards)は `Refinement` と `Ready for Development` ステータスにある Issue についてモニタリングされるべきです。リファインメント中の Issue には重みの見積もりと技術的フィードバックが必要です。開発準備完了の Issue は即座に引き取り可能です。これらの列を定期的にスキャンすることで、エンジニアは今後の業務の認識を維持し、専門知識や関心に合致する Issue を特定し、パイプラインを動かし続けることができます。
+同様に、[業務キューボード](#work-queue-boards)は `Refinement` と `Ready for Development` ステータスにある Issue についてモニタリングされるべきです。リファインメント中の Issue には重みの見積もりと技術的フィードバックが必要です。開発準備完了の Issue は即座に引き取り可能です。これらの列を定期的にスキャンすることで、エンジニアは今後の業務の認識を維持し、専門知識や関心に合致する Issue を特定し、パイプラインを動かし続けられます。
 
 現在、チームは ~"Growth::Driving First Orders" ラベルの付いた業務を優先すべきです。これらは即時対応が必要な高優先度の項目です。
 

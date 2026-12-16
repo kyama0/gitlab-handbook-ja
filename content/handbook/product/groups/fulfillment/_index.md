@@ -2,11 +2,11 @@
 title: Fulfillment ガイド
 description: "Fulfillment サブ部署は、ユーザー購入プロセスに影響を与えるシステム間のインフラストラクチャに責任を持ちます。"
 upstream_path: /handbook/product/groups/fulfillment/
-upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
-translated_at: "2026-12-11T22:17:12+09:00"
+upstream_sha: "d8f01edd369596a3b2897877d21a24d50e5b0550"
+translated_at: "2026-12-15T21:09:47+00:00"
 translator: claude
 stale: false
-lastmod: "2026-12-10T13:51:42-06:00"
+lastmod: "2026-12-15T14:37:04-05:00"
 ---
 
 ## 主要な Fulfillment ドキュメントリンク {#key-fulfillment-documentation-links}
@@ -397,7 +397,7 @@ CustomersDot はプロビジョニング時に適格性を検証します。サ�
 Support Operations が処理するチームメンバーライセンスプロセスでは、Self-managed インスタンスで GitLab Premium または Ultimate をテストまたは使用するチームメンバー向けに従来型ライセンスファイルを生成できます。このライセンスタイプは GitLab Duo と互換性がありません。
 
 - GitLab Duo のテストには、ステージングクラウドライセンスをチームメンバーに提供できます。Slack チャンネル [#g_provision](https://gitlab.enterprise.slack.com/archives/C01BPM66KNE)でリクエストを提出してください。
-- 特定の状況に限り、GitLab Duo のテストに本番クラウドライセンスが必要な場合、$0 サブスクリプションを作成することができます。Slack チャンネル [#sales-support](https://gitlab.enterprise.slack.com/archives/CNLBL40H4)で Order Management チームに相談してください。
+- 特定の状況に限り、GitLab Duo のテストに本番クラウドライセンスが必要な場合、$0 サブスクリプションを作成できます。Slack チャンネル [#sales-support](https://gitlab.enterprise.slack.com/archives/CNLBL40H4)で Order Management チームに相談してください。
 - 従来型ライセンスは有効期限まで有効ですが、クラウドライセンスは Zuora と CustomersDot 内でアクティブなステージングまたは本番データが必要です。ステージングリフレッシュ中にアクセスを失った場合は、#g_provision に連絡してください。
 
 ## 一時的な更新延長 {#temporary-renewal-extensions}
@@ -412,7 +412,7 @@ Self Managed 延長に関する注意:
 - 生成される一時ライセンスは、顧客のベースプラン (Premium または Ultimate) 用のみとなります。顧客が GitLab Duo Pro または GitLab Duo Enterprise アドオンを持っている場合、一時更新ライセンスがインスタンスに適用されると Duo アクセスを失います。
 - SM 顧客は、一時延長がまだアクティブな場合、更新されたライセンスキーの同期がブロックされる可能性があるため、更新が成功した時にアクティベーションコードまたはライセンスキーを手動でインスタンスに適用する必要がある場合があります。
 
-この機能に関する追加のコンテキストは[こちら](https://gitlab.com/groups/gitlab-org/-/epics/10173)で見つけることができます。一時的な更新延長に関連するサブスクリプションイベントの[視覚的タイムライン](https://gitlab.com/groups/gitlab-org/-/epics/10173#timeline-of-events)も含まれます。
+この機能に関する追加のコンテキストは[こちら](https://gitlab.com/groups/gitlab-org/-/epics/10173)で確認できます。一時的な更新延長に関連するサブスクリプションイベントの[視覚的タイムライン](https://gitlab.com/groups/gitlab-org/-/epics/10173#timeline-of-events)も含まれます。
 
 この機能に関するフィードバックは [この Issue](https://gitlab.com/gitlab-org/fulfillment/meta/-/issues/1728)で共有してください。
 
@@ -1239,6 +1239,8 @@ Fulfillment システムは、GitLab 内の多くのコマースアクティビ�
 可能な限り、そのようなロジックを最小化し、アプリケーションコードから削除し、代替のソリューションを探します。
 
 ### 優先順位付けプロセス {#prioritization-process}
+
+Fulfillment は、R&D の優先区分（Foundational、Revenue、Strategic）の中でロードマップの優先順位を決めます。[PM の仕事の進め方](/handbook/product/product-management/#how-pms-work)で説明しているとおり、Product Manager は、新しいプロダクトのビジネスケース、利用拡大と売上で目指す具体的な成果、および粗利益率の目標に責任を持ちます。
 
 私たちのロードマップは、[プロジェクト管理プロセス](/handbook/engineering/development/fulfillment-monetization/#project-management-process)に従って優先順位付けされ、スケジュールされます。マイルストーンの[計画プロセス](/handbook/engineering/development/fulfillment-monetization/#planning)の一部として、このロードマップを毎月更新することを目指しています。
 

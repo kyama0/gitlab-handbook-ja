@@ -3,7 +3,7 @@ title: "GiveLab ボランティアイニシアチブ"
 description: "GitLab のボランティア機会である GiveLab をご紹介します"
 upstream_path: /handbook/people-group/givelab-volunteer-initiatives/
 upstream_sha: 1e195b58b9f249ff10bd0e705106c320fee86141
-translated_at: "2026-05-13T22:00:00Z"
+translated_at: "2026-05-14T00:00:00Z"
 translator: claude
 stale: false
 lastmod: "2026-03-04T12:15:15-08:00"
@@ -19,7 +19,7 @@ GiveLab の詳細については、[ESG ハンドブックページ](/handbook/l
 
 ### 過去の GiveLab および関連アクティビティ
 
-### GitLab Donation Drive
+### GitLab Donation Drive {#gitlab-donation-drives}
 
 2020 年の最初の `GitLab Donation Drive` は、GitLab チームメンバーが 1 週間で[米国フードバンク](https://www.feedingamerica.org/find-your-local-foodbank)に 5,000 食を寄付するという内部チャレンジとして始まりました。このイニシアチブは急速に勢いを増し、19 か国にわたって 10 万食以上が寄付されました。2021 年のキャンペーンは、Global Volunteer Month の一環として、時間の寄付を含むあらゆる種類の寄付を含めるよう拡大しました。
 
@@ -35,7 +35,7 @@ GiveLab の詳細については、[ESG ハンドブックページ](/handbook/l
 
 ### Rails Girls
 
-GitLab は、テクノロジー領域における女性のためのツールの提供とコミュニティ感覚の創出を目指す組織である [Rails Girls](https://railsgirls.com/kumasi_2020.html) を複数回にわたって支援してきました。これにより、彼女たちは知識ベースを成長させ、アイデアを構築することができます。最も最近支援されたイベントは `Rails Girls Kumasi` [Ruby on Rails Workshop](https://railsgirls.com/kumasi_2020.html) です。GitLab alumni の Abubakar Siddiq Ango の活動を見るには、必ずこの [GitLab Unfiltered](https://www.youtube.com/watch?v=E5pe2jrOZpc) 動画をご確認ください！
+GitLab は、テクノロジー領域における女性のためのツールの提供とコミュニティ感覚の創出を目指す組織である [Rails Girls](https://railsgirls.com/kumasi_2020.html) を複数回にわたって支援してきました。これにより、彼女たちは知識ベースを成長させ、アイデアを構築できます。最も最近支援されたイベントは `Rails Girls Kumasi` [Ruby on Rails Workshop](https://railsgirls.com/kumasi_2020.html) です。GitLab alumni の Abubakar Siddiq Ango の活動を見るには、必ずこの [GitLab Unfiltered](https://www.youtube.com/watch?v=E5pe2jrOZpc) 動画をご確認ください！
 
 ### 最近のチームメンバーの参加
 

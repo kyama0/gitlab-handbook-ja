@@ -167,7 +167,7 @@ RAID（Risks、Actions、Issues、Decisions）フレームワークは、プロ�
 - ビジネス開発機会の記録
 - 将来のエンゲージメントのための組織知識の構築
 
-プロジェクトのマイルストーンで発生し顧客とレビューされるカスタマーレトロスペクティブとは異なり、社内レトロスペクティブは、プロセスを改善するために必要な改善点をキャプチャし、チームの勝利を祝う方法として機能します。
+プロジェクトの節目にお客様と一緒に行う振り返りとは別に、社内でも振り返りを行います。業務の進め方をどう改善できるかを書き留め、チームの成果を一緒に喜ぶためです。
 
 ### 社内レトロスペクティブのセットアップ
 
@@ -239,7 +239,7 @@ RAID（Risks、Actions、Issues、Decisions）フレームワークは、プロ�
    - 実装のオーナーを割り当てる
    - 完了のための現実的なタイムラインを設定
 
-社内レトロスペクティブの例は [こちら](https://gitlab.com/gitlab-com/customer-success/professional-services-group/ww-consulting/ps-plan/-/issues/18060)] にあります。実施中および完了した社内レトロのリストは、「PS-Plan」GitLab プロジェクト内で「Titles」と「Internal Retro」というテキストを検索することで見つけることができます。
+社内レトロスペクティブの例は [こちら](https://gitlab.com/gitlab-com/customer-success/professional-services-group/ww-consulting/ps-plan/-/issues/18060)] にあります。実施中および完了した社内レトロのリストは、「PS-Plan」GitLab プロジェクト内で「Titles」と「Internal Retro」というテキストを検索すると見つかります。
 
 ### ナレッジ共有
 

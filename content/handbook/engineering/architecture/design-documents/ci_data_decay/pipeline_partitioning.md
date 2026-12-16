@@ -92,7 +92,7 @@ WITH tables AS (SELECT table_name FROM information_schema.tables WHERE table_nam
 
 CI/CD 関連のデータベーステーブルが約 50 個ある中で、当初は 6 つのパーティショニングのみに関心があります。最も重要なテーブルをイテレーティブにパーティショニングから開始できますが、必要に応じて残りのテーブルのパーティショニング戦略も持つべきです。この文書はこの戦略を捉え、できるだけ多くの詳細を説明し、エンジニアリングチーム間でこの知識を共有するための試みです。
 
-## どのように CI/CD データをパーティショニングするか？
+## どのように CI/CD データをパーティショニングするか？ {#how-do-we-want-to-partition-cicd-data}
 
 CI/CD テーブルをイテレーションでパーティショニングしたいと考えています。初期の 6 つのテーブルすべてを一度にパーティショニングするのは難しいかもしれないため、イテレーティブな戦略が必要になる場合があります。また、必要に応じて残りのデータベーステーブルをパーティショニングするための戦略も持ちたいと思っています。
 
@@ -167,13 +167,13 @@ PostgreSQL は、すべてのパイプラインリソースについて同時に
 
 パーティショニングされたテーブルは**ルーティング**テーブルと呼ばれ、クエリ分析のための自動ツール構築に役立てるために `p_` プレフィックスを使用します。
 
-テーブルパーティションは**パーティション**と呼ばれ、例えば `ci_builds_101` のように物理的なパーティション ID をサフィックスとして使用できます。既存の CI テーブルは新しいルーティングテーブルの**ゼロパーティション**になります。特定のテーブルに選択した[パーティショニング戦略](#cicd-データをどのようにパーティショニングするか)によっては、1 つの物理パーティションあたり多くの論理パーティションを持つことが可能です。
+テーブルパーティションは**パーティション**と呼ばれ、例えば `ci_builds_101` のように物理的なパーティション ID をサフィックスとして使用できます。既存の CI テーブルは新しいルーティングテーブルの**ゼロパーティション**になります。特定のテーブルに選択した[パーティショニング戦略](#how-do-we-want-to-partition-cicd-data)によっては、1 つの物理パーティションあたり多くの論理パーティションを持つことが可能です。
 
 ### 最初のパーティションの付加とロックの取得
 
 テーブルを[パーティショニング](https://gitlab.com/gitlab-org/gitlab/-/issues/378644)した際に、`PostgreSQL` はテーブルとそれが外部キーで参照する他のすべてのテーブルに対して `AccessExclusiveLock` を必要とすることを学びました。これにより、マイグレーションがアプリケーションのビジネスロジックとは異なる順序でロックを取得しようとした場合にデッドロックが発生する可能性があります。
 
-この問題を解決するために、さらなるデッドロックエラーを回避するための**優先度ロック戦略**を導入しました。これにより、ロックの順序を定義し、ロックを取得するかリトライを使い果たすまで積極的にリトライを続けることができます。このプロセスは最大 40 分かかる場合があります。
+この問題を解決するために、さらなるデッドロックエラーを回避するための**優先度ロック戦略**を導入しました。これにより、ロックの順序を定義し、ロックを取得するかリトライを使い果たすまで積極的にリトライを続けられます。このプロセスは最大 40 分かかる場合があります。
 
 この戦略を使用して、低トラフィック期間（[UTC 00:00 以降](https://dashboards.gitlab.net/d/web-main/web-overview?orgId=1&viewPanel=537181794&from=now-2d&to=now)）に 15 回のリトライ後に `ci_builds` テーブルのロックを正常に取得することができました。
 
@@ -222,7 +222,7 @@ SELECT * FROM ci_builds WHERE partition_id IN (
 
 ## パーティショニングされたデータへのアクセス
 
-GitLab のほとんどの場所で、パーティショニングされたデータがアーカイブされているかどうかにかかわらず、アクセスすることが可能です。マージリクエストページでは、マージリクエストが数年前に作成されたものであっても常にパイプラインの詳細を表示します。`ci_partitions` はパイプライン ID とその `partition_id` を関連付けるルックアップテーブルであり、パイプラインデータが格納されているパーティションを見つけられるため、これが可能です。
+GitLab のほとんどの場所で、パーティショニングされたデータがアーカイブされているかどうかにかかわらず、アクセスできます。マージリクエストページでは、マージリクエストが数年前に作成されたものであっても常にパイプラインの詳細を表示します。`ci_partitions` はパイプライン ID とその `partition_id` を関連付けるルックアップテーブルであり、パイプラインデータが格納されているパーティションを見つけられるため、これが可能です。
 
 パイプライン・ビルド・アーティファクトなどの検索へのアクセスを制限する必要があります。すべてのパーティションを検索することは効率的でないため、アーカイブされたパイプラインデータを検索するより良い方法を見つける必要があります。UI と API でアーカイブされたデータにアクセスするための異なるアクセスパターンを持つ必要があります。
 
@@ -278,7 +278,7 @@ end
 
 #### 同じパーティション ID を共有するルーティングテーブル間
 
-同じパイプライン階層の一部であるリレーションの場合、外部キー制約を定義するために `partition_id` 列を共有することができます:
+同じパイプライン階層の一部であるリレーションの場合、外部キー制約を定義するために `partition_id` 列を共有できます:
 
 ```plaintext
 p_ci_pipelines:
@@ -446,32 +446,32 @@ _古い_データを `ci_pipelines_m1`（マイナス 1）パーティション�
 
 ```mermaid
 gantt
-  title CI データパーティショニングのタイムライン
+  title CI Data Partitioning Timeline
   dateFormat  YYYY-MM-DD
   axisFormat  %m-%y
 
-  section フェーズ 0
-    データパーティショニング戦略の構築 :done, 0_1, 2022-06-01, 90d
-  section フェーズ 1
-    最大の CI テーブルをパーティショニング :1_1, after 0_1, 200d
-    最大テーブルのパーティショニング完了 :milestone, metadata, 2023-03-01, 1min
-    100GB 以上のテーブルのパーティショニング完了 :milestone, 100gb, after 1_1, 1min
-  section フェーズ 2
-    SQL クエリへのパーティショニングキー追加 :2_1, 2023-01-01, 120d
-    緊急パーティションデタッチが可能に :milestone, detachment, 2023-04-01, 1min
-    すべての SQL クエリがパーティションにルーティングされる :milestone, routing, after 2_1, 1min
-  section フェーズ 3
-    新しいデータアクセスパターンの構築 :3_1, 2023-05-01, 120d
-    非アクティブデータ用の新しい API エンドポイントの作成 :milestone, api1, 2023-07-01, 1min
-    既存の API エンドポイントへのフィルタリング追加 :milestone, api2, 2023-09-01, 1min
-  section フェーズ 4
-    時間的減衰メカニズムの導入 :4_1, 2023-08-01, 120d
-    非アクティブパーティションの読み取り停止 :milestone, part1, 2023-10-01, 1min
-    データベースクラスターのパフォーマンス向上 :milestone, part2, 2023-11-01, 1min
-  section フェーズ 5
-    自動パーティショニングメカニズムの導入 :5_1, 2023-09-01, 120d
-    新しいパーティションの自動作成 :milestone, part3, 2023-12-01, 1min
-    セルフマネージドインスタンスへのパーティショニングの提供 :milestone, part4, 2024-01-01, 1min
+  section Phase 0
+    Build data partitioning strategy :done, 0_1, 2022-06-01, 90d
+  section Phase 1
+    Partition biggest CI tables :1_1, after 0_1, 200d
+    Biggest table partitioned :milestone, metadata, 2023-03-01, 1min
+    Tables larger than 100GB partitioned :milestone, 100gb, after 1_1, 1min
+  section Phase 2
+    Add paritioning keys to SQL queries :2_1, 2023-01-01, 120d
+    Emergency partition detachment possible :milestone, detachment, 2023-04-01, 1min
+    All SQL queries are routed to partitions :milestone, routing, after 2_1, 1min
+  section Phase 3
+    Build new data access patterns :3_1, 2023-05-01, 120d
+    New API endpoint created for inactive data :milestone, api1, 2023-07-01, 1min
+    Filtering added to existing API endpoints :milestone, api2, 2023-09-01, 1min
+  section Phase 4
+    Introduce time-decay mechanisms :4_1, 2023-08-01, 120d
+    Inactive partitions are not being read :milestone, part1, 2023-10-01, 1min
+    Performance of the database cluster improves :milestone, part2, 2023-11-01, 1min
+  section Phase 5
+    Introduce auto-partitioning mechanisms :5_1, 2023-09-01, 120d
+    New partitions are being created automatically :milestone, part3, 2023-12-01, 1min
+    Partitioning is made available on self-managed :milestone, part4, 2024-01-01, 1min
 ```
 
 ## 結論

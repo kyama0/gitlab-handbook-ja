@@ -14,7 +14,7 @@ GCP サービスとの統合の必要性を示した [ADR-002](../002_gcp_kms) �
 
 ## コンテキスト
 
-GitLab では、GitLab Rails 周辺のサテライトサービスを通常 Go で構築します。これは特に、並行処理とキャッシュを多用するサービスに適した技術選択です。キャッシュは非同期で無効化/更新することができます。
+GitLab では、GitLab Rails 周辺のサテライトサービスを通常 Go で構築します。これは特に、並行処理とキャッシュを多用するサービスに適した技術選択です。キャッシュは非同期で無効化/更新できます。
 
 Go ベースの [GCP KMS](https://cloud.google.com/kms/docs/reference/libraries#client-libraries-usage-go) クライアントライブラリも KMS にアクセスするための信頼できるインターフェースを提供しているようです。
 

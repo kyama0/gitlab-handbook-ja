@@ -1,9 +1,9 @@
 ---
 title: "Analytics Section"
 upstream_path: /handbook/product/groups/analytics/
-upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
-lastmod: "2026-12-04T18:49:25+01:00"
-translated_at: "2026-12-05T08:19:01+00:00"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+lastmod: "2026-12-15T14:17:45-05:00"
+translated_at: "2026-12-15T21:09:47+00:00"
 translator: claude
 stale: false
 ---
@@ -39,7 +39,7 @@ stale: false
 
 Analytics Section 内の [プロダクトグループ](/handbook/company/structure/#product-groups) は、[プロダクトカテゴリーページ](/handbook/product/categories/#analytics-section)に概説されています。
 
-Product 部門は、開発チームメンバーのヘッドカウントをプロダクトグループに配分することで、セクション内の[投資](https://internal.gitlab.com/handbook/product/investment/)を決定します。その際、私たちは次の原則に従います。
+セクション内の[投資](https://internal.gitlab.com/handbook/product/investment/)は、R&D の優先区分（Foundational、Revenue、Strategic）に従い、各プロダクトグループの開発チームメンバーの人員枠として配分します。その際、私たちは次の原則に従います。
 
 - すべてのプロダクトグループは、3 つの主要な DRI（Product Manager、Product Designer、Engineering Manager）の間で少なくとも 1:1:1 の比率を維持します。
 - 各プロダクトグループに少なくとも 6 名の開発者（FE + BE）を維持するよう努めます

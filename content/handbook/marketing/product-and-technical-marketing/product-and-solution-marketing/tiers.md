@@ -1,11 +1,11 @@
 ---
 title: "GitLab ティア"
 upstream_path: /handbook/marketing/product-and-technical-marketing/product-and-solution-marketing/tiers/
-upstream_sha: 2964a66da5fafba0461d1476fa91593397881853
-translated_at: "2026-09-04T16:06:09+09:00"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+translated_at: "2026-12-15T21:11:07+00:00"
 translator: claude
 stale: false
-lastmod: "2026-08-27T23:30:57+02:00"
+lastmod: "2026-10-15T09:46:28-04:00"
 ---
 
 ## 概要
@@ -129,7 +129,7 @@ GitLab には 3 つのティアがあります: Free、Premium、Ultimate。デ�
 
 ### すでに無料ティアがあるのに、なぜ無料トライアルを提供するのか？
 
-トライアルにより、ユーザーは GitLab Ultimate のすべての機能にアクセスできます。Free プラン（self-managed と SaaS）のユーザーは、無制限の期間、限られた機能セットにアクセスできます。トライアルユーザーは、限られた期間（30 日間）、すべての機能セットにアクセスできます。
+トライアルにより、ユーザーは GitLab Ultimate のすべての機能にアクセスできます。Free プラン（self-managed と SaaS）のユーザーは、無制限の期間、限られた機能セットにアクセスできます。トライアルユーザーは、30 日間に限り、Ultimate のすべての機能を利用できます。
 
 | ライセンスタイプ | 機能 | 期間 |
 | ------------ | -------- | ----------- |

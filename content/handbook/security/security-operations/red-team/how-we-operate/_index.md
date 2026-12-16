@@ -54,7 +54,7 @@ lastmod: "2026-11-16T14:31:44+01:00"
 
 私たちはしばしば [Detection Engineering](../../detection-engineering/) および [Security Incident Response Team (SIRT)](../../sirt/) と協力して、発見事項、攻撃手順、検知とアラートをレビューします。
 
-#### GitLab 全体のセキュリティ推奨事項
+#### GitLab 全体のセキュリティ推奨事項 {#security-recommendations-across-gitlab}
 
 推奨事項は GitLab 内のどのグループに対しても提起でき、組織全体でセキュリティ改善のための柔軟なシステムを作成します。推奨事項を提起するときは:
 
@@ -154,7 +154,7 @@ Issue がクローズされると、最終的な結果を表す 2 つ目のラ�
 
 GitLab のマネージャーは、いつでも[「レッドチーム開示リクエスト」を送信](https://gitlab.com/gitlab-com/gl-security/security-operations/redteam/redteam-internal/red-team-operations/-/issues/new?issuable_template=request-for-disclosure)できます。リクエストに進行中のレッドチームオペレーションに関連する証拠が含まれている場合、上記の Slack チャンネルで次のステップを議論します。
 
-このプロセスについては、エンゲージメントルールの[「開示リクエスト」セクション](rules-of-engagement#requests-for-disclosure)で詳しく読むことができます。
+このプロセスについては、エンゲージメントルールの[「開示リクエスト」セクション](rules-of-engagement#requests-for-disclosure)で詳しく読めます。
 
 ### レッドチームはこの質問にどのように応答するか
 

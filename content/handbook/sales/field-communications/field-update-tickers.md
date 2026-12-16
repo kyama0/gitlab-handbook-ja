@@ -3,7 +3,7 @@ title: "Field Update Tickers"
 description: "Field Update Tickers は、フィールド向けの関連アップデートを週次でまとめた要約です。"
 upstream_path: /handbook/sales/field-communications/field-update-tickers/
 upstream_sha: 1e195b58b9f249ff10bd0e705106c320fee86141
-translated_at: "2026-05-12T00:00:00Z"
+translated_at: "2026-05-13T00:00:00Z"
 translator: claude
 stale: false
 lastmod: "2024-11-01T18:42:22+00:00"
@@ -34,7 +34,7 @@ Update Ticker の使い方:
 現在のイテレーションでは、Update Tickers にはフィールド組織内の各地域（AMER、EMEA、APJ）を対象とした情報とアップデートが含まれています。Update Tickers は非同期のコミュニケーションチャネルで、チームとの同期ミーティングを置き換えるものではありません。関連する Update Ticker は次の方法で活用できます:
 
 1. 簡単に参照・アクセスできるよう、関連する Ticker へのリンクをチームミーティングのアジェンダに追加します。
-2. Ticker から情報を取り出し、必要に応じてチームミーティング、Slack チャネル、または 1:1 ミーティングで強調します。あなたはチームのことを最もよく理解しているので、追加の考慮事項や指示を加えることができます。
+2. Ticker から情報を取り出し、必要に応じてチームミーティング、Slack チャネル、または 1:1 ミーティングで強調します。あなたはチームのことを最もよく理解しているので、追加の考慮事項や指示を加えられます。
 
 ## フォーマット
 

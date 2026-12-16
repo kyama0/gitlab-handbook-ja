@@ -66,13 +66,18 @@ GitLab データ品質プログラムは6つの主要な次元で品質を測定
 
 ### データ品質 Issue の報告方法
 
-{{% details summary="<b>ステップ 1: データ品質 Issue を作成する</b>" %}}
+<details>
+<summary><b>ステップ 1: データ品質 Issue を作成する</b></summary>
+
 1. GitLab の [Analytics プロジェクト](https://gitlab.com/gitlab-data/analytics/-/issues)に移動します
 2. 「新しい Issue」をクリックし、**[Report] Data Quality Issue** を選択して適用します
 3. 既存の Issue を変換する場合は `/label ~"Data Quality Issue"` を使用します
-{{% /details %}}
 
-{{% details summary="<b>ステップ 2: 必要な情報を入力する</b>" %}}
+</details>
+
+<details>
+<summary><b>ステップ 2: 必要な情報を入力する</b></summary>
+
 #### Issue の分類と深刻度
 
 Issue テンプレートで定義されているビジネスへの影響に基づいて、適切な深刻度レベル（Sev1〜4）を選択してください。
@@ -97,11 +102,14 @@ Issue テンプレートで定義されているビジネスへの影響に基�
 
 Issue テンプレートで提供されているシステムおよびドメインのチェックボックスを記入してください:
 
-- **主な影響を受けるシステム** - Issue が発生するすべてのシステムを選択します
+- **主に影響を受けるシステム** - 問題が発生しているシステムをすべて選択します
 - **影響を受けるデータドメイン** - どのビジネスドメインが影響を受けているかを識別します
-{{% /details %}}
 
-{{% details summary="<b>ステップ 3: ラベルを適用する</b>" %}}
+</details>
+
+<details>
+<summary><b>ステップ 3: ラベルを適用する</b></summary>
+
 クイックラベルコマンドを使用してください:
 
 ```bash
@@ -113,19 +121,25 @@ Issue テンプレートで提供されているシステムおよびドメイ�
 ```bash
 /label ~"Data Quality Issue" ~"Sev2" ~"Champion: Sales" ~"Team: Analytics Engineering" ~"DQ-Accuracy" ~"RC::Data-Integration" ~"workflow::1 - triage & validation"
 ```
-{{% /details %}}
 
-{{% details summary="<b>ステップ 4: 関連する Issue をリンクする</b>" %}}
+</details>
+
+<details>
+<summary><b>ステップ 4: 関連する Issue をリンクする</b></summary>
+
 - 類似した問題について既存のデータ品質 Issue を検索します
 - 関連するエピックが存在する場合はリンクします
 - パターンや繰り返し発生する Issue を記録します
-{{% /details %}}
+
+</details>
 
 ### データ品質 Issue ワークフロー
 
 **検出 → トリアージ＆検証 → 調査 → 解決 → 防止 → 完了**
 
-{{% details summary="<b>トリアージプロセス</b>" %}}
+<details>
+<summary><b>トリアージプロセス</b></summary>
+
 **Issue トリアージ担当者の場合:**
 
 1. **深刻度の検証** - ビジネスへの影響と一致していることを確認します
@@ -134,7 +148,8 @@ Issue テンプレートで提供されているシステムおよびドメイ�
 4. **Issue タイプに基づいた DRI の割り当て**
 5. **ワークフロー状態の設定** - 適切なステージに移動します
 6. **コミュニケーション** - Sev1/Sev2 の場合は Slack で通知します
-{{% /details %}}
+
+</details>
 
 ### データ品質 Issue 管理ワークフロー
 
@@ -158,7 +173,9 @@ Issue テンプレートで提供されているシステムおよびドメイ�
 
 ### 防止フレームワーク
 
-{{% details summary="<b>防止スコアリング</b>" %}}
+<details>
+<summary><b>防止スコアリング</b></summary>
+
 解決された各 Issue に防止スコア（1〜5）を割り当てます:
 
 |スコア|定義|必要なアクション
@@ -180,9 +197,12 @@ Issue テンプレートで提供されているシステムおよびドメイ�
 |RC::Technical-Implementation|3〜4|コードレビュー・リファクタリング
 |RC::Data-Integration|2〜3|クロスシステム検証
 |RC::Source-System|1〜2|外部監視・ベンダーコミュニケーション
-{{% /details %}}
 
-{{% details summary="<b>解決チェックリスト</b>" %}}
+</details>
+
+<details>
+<summary><b>解決チェックリスト</b></summary>
+
 Issue テンプレートで提供されている解決チェックリストのすべての項目を完了し、以下を確認してください:
 
 - 根本原因が適切な RC ラベルで文書化されている
@@ -192,7 +212,8 @@ Issue テンプレートで提供されている解決チェックリストの�
 - ステークホルダーに通知されている
 
 *完全なチェックリストについては、データ品質 Issue テンプレートを参照してください。*
-{{% /details %}}
+
+</details>
 
 ### インシデントへのエスカレーション
 

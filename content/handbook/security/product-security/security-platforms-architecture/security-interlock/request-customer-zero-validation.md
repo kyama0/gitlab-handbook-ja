@@ -11,9 +11,9 @@ lastmod: "2025-07-30T19:17:03+02:00"
 
 ## Customer Zero の概要
 
-Customer Zero バリデーションは、Product Security チームが新しいセキュリティ機能の最初の顧客として行動するプロセスです。私たちの仮説はシンプルです: **GitLab のセキュリティ機能を効果的に使うことができれば、私たちの顧客の多くも使うことができます。**
+Customer Zero バリデーションは、Product Security チームが新しいセキュリティ機能の最初の顧客として行動するプロセスです。私たちの仮説はシンプルです: **GitLab のセキュリティ機能を効果的に使うことができれば、私たちの顧客の多くも使えます。**
 
-これらのリクエストを追跡する Issue ボードは [こちら](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engagements/product-security-requests/-/boards/9306316) で見つけることができます。
+これらのリクエストを追跡する Issue ボードは [こちら](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engagements/product-security-requests/-/boards/9306316)で確認できます。
 
 ## リクエストタイプ {#request-types}
 

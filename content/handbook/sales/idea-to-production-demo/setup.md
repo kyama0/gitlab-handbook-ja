@@ -163,7 +163,7 @@ OpenShift Origin の最新の安定リリースを使用してデモを実行し
 
 このスクリプトは cluster up スクリプトを実行することによって、Docker を使用して OpenShift Origin を起動します。これを使用してストレージをプロビジョニングし、デモを実行できるようにクラスター上のユーザー権限を更新します。
 
-セットアップスクリプトを実行せず、すでに OpenShift クラスターセットアップを持っている場合、スクリプトが何をするかを[以下](#gitlab-plugin-install-source)で概説しているので、クラスターに同様の変更を加えることができます。
+セットアップスクリプトを実行せず、すでに OpenShift クラスターセットアップを持っている場合、スクリプトが何をするかを[以下](#gitlab-plugin-install-source)で概説しているので、クラスターに同様の変更を加えられます。
 
 1. セットアップスクリプトを取得し、ターミナルから新しいディレクトリで:
    - Linux:
@@ -253,7 +253,7 @@ OpenShift Origin の最新の安定リリースを使用してデモを実行し
    oc-cluster plugin-install gitlab
    ```
 
-   plugin-install 中に何が起こるかは[以下](#gitlab-plugin-install-source)で読むことができます。
+   plugin-install 中に何が起こるかは[以下](#gitlab-plugin-install-source)で読めます。
 
 これにより OpenShift デモに使用できるテンプレートへのリンクが出力されます。また、デモに入力する必要のある 2 つのホスト名も出力します。
 
@@ -308,7 +308,7 @@ export OC_CLUSTER_ROUTING_SUFFIX=apps.127.0.0.1.xip.io
 oc-cluster up
 ```
 
-## GitLab プラグインインストールソース
+## GitLab プラグインインストールソース {#gitlab-plugin-install-source}
 
 ストレージと権限をプロビジョニングするためにインストールする GitLab プラグインは次のようになります:
 

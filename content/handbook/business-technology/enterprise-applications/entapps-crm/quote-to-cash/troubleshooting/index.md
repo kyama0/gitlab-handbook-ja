@@ -60,7 +60,7 @@ lastmod: "2026-08-27T23:30:57+02:00"
 
 顧客は、前年より少ない人数であっても、希望する人数で更新することができます。ただし、トゥルーアップ分は全額支払う必要があります。
 
-購入に必要なライセンス数の確認に問題がある顧客には、[スクリーンショットをリクエスト](/handbook/business-technology/enterprise-applications/entapps-crm/quote-to-cash/troubleshooting/#how-to-ask-the-customer-for-a-screenshot-needed-for-users-over-license-with-self-managed)するか、[バージョンアプリケーション](https://version.gitlab.com/)から利用状況 Ping データにアクセスすることができます。
+購入に必要なライセンス数の確認に問題がある顧客には、[スクリーンショットをリクエスト](/handbook/business-technology/enterprise-applications/entapps-crm/quote-to-cash/troubleshooting/#how-to-ask-the-customer-for-a-screenshot-needed-for-users-over-license-with-self-managed)するか、[バージョンアプリケーション](https://version.gitlab.com/)から利用状況 Ping データにアクセスできます。
 利用状況 Ping を通じたデータが利用できない場合は、インスタンスで利用状況 Ping が無効になっていると考えられ、手動でこの情報を取得する必要があります。
 
 **顧客の質問: 管理者ダッシュボードの「Maximum Users」と「Users」に差異があるのはなぜですか？（セルフマネージド）**
@@ -90,7 +90,7 @@ lastmod: "2026-08-27T23:30:57+02:00"
 - 修正されたライセンスキーがメールで送付されます
 >>>
 
-## ライセンス
+## ライセンス {#licenses}
 
 ### ライセンスとは何ですか？
 
@@ -123,7 +123,7 @@ lastmod: "2026-08-27T23:30:57+02:00"
 
 `License Issue` テンプレートを使用して [Issue を開いてください](https://gitlab.com/gitlab-com/support/internal-requests/issues/new?issuable_template=license%20issue)。
 
-### license.gitlab を使用したセルフマネージドインスタンスのライセンスオーナーを変更するにはどうすればよいですか？
+### license.gitlab を使用したセルフマネージドインスタンスのライセンスオーナーを変更するにはどうすればよいですか？ {#how-do-i-change-the-license-owner-for-self-managed-instances-with-licensegitlab}
 
 2 つの方法があります:
 
@@ -389,7 +389,7 @@ GitLab.com の個人ユーザーは、ユーザー設定に移動し、一番下
 顧客への案内:
 
 >>>
-`AR@gitlab.com` に直接連絡することで、この請求を取り消すことができます
+`AR@gitlab.com` に直接連絡することで、この請求を取り消せます
 
 1. 請求書を添付します
 1. 2 回目の請求が誤購入であったことを説明して返金を申請します

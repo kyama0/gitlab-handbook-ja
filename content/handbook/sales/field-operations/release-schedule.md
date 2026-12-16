@@ -51,7 +51,7 @@ Field Communications は、影響範囲に基づいて各更新を評価し、�
 
 ### Spekit のオペレーション/プロセス/ツール更新テンプレート
 
-Spekit へのアクセス権がある場合は、テンプレートを[こちら](https://app.spekit.co/app/wiki/?type=object%2Cfield_value%2Cbusiness_term%2Casset&topic=4cfd134c-8f0d-4e21-8eb5-b2816ead2d88&tag=Changes%2FAnnouncements%20Drafts&expanded=true)で見つけることができます。アクセス権がない場合は、以下の更新テンプレートを確認し、Field Announcement Request の Issue を作成する際にこのテンプレートを完成させるために必要なすべての情報を提供していることを確認してください。
+Spekit へのアクセス権がある場合は、テンプレートを[こちら](https://app.spekit.co/app/wiki/?type=object%2Cfield_value%2Cbusiness_term%2Casset&topic=4cfd134c-8f0d-4e21-8eb5-b2816ead2d88&tag=Changes%2FAnnouncements%20Drafts&expanded=true)で確認できます。アクセス権がない場合は、以下の更新テンプレートを確認し、Field Announcement Request の Issue を作成する際にこのテンプレートを完成させるために必要なすべての情報を提供していることを確認してください。
 
 > - **Title:** 変更が何であるかを説明する詳細なタイトル
 > - **Summary:** 変更の概要。何が変更されるか、なぜ変更されるかを必ず述べてください。

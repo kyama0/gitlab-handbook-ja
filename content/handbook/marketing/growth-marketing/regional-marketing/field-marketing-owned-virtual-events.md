@@ -116,7 +116,7 @@ Webcast Zoom ライセンスは一度に 1 つのセッションでのみ使用�
 
 ## リハーサルの開催
 
-Webcast 用に各スタッフ参加者に提供される Zoom リンクは、各参加者がリハーサルにログインするために利用するリンクと同じです。リハーサルでは別の Zoom セットアップや異なる Zoom 参加者リンクは必要ありません。Zoom Webcast ライセンステンプレートでは `enable practice session` が選択されており、本番 Webcast の前にリハーサルを開催することができます。練習セッションを実行するために追加の作業は必要ありません。
+Webcast 用に各スタッフ参加者に提供される Zoom リンクは、各参加者がリハーサルにログインするために利用するリンクと同じです。リハーサルでは別の Zoom セットアップや異なる Zoom 参加者リンクは必要ありません。Zoom Webcast ライセンステンプレートでは `enable practice session` が選択されており、本番 Webcast の前にリハーサルを開催できます。練習セッションを実行するために追加の作業は必要ありません。
 
 ## Webcast {#webcasts-1}
 
@@ -277,7 +277,7 @@ Host は数名以上にしないことが推奨されます。ミーティング
 - `{{my.emailConfirmationButtonCopy}}` - メール確認用のコピー（On Demand 時）。`Watch now` のままにしておきます
 - `{{my.formButtonCopy}}` - フォームボタン用のコピー。`Register now` のままにしておきます（On Demand に切り替えると `Watch now` に変更されます）
 - `{{my.formHeader}}` - フォームのヘッダー用のコピー。`Save your spot today!` のままにしておきます（On Demand に切り替えると `View the webcast today!` に変更されます）
-- `{{my.heroImage}}` - ランディングページのフォームの上に表示する画像 - この機能はもはや使用していません。このイベント用に特別な画像が作成されていない限り、ランディングページの変数で画像トークンを削除することができます。
+- `{{my.heroImage}}` - ランディングページのフォームの上に表示する画像 - この機能はもはや使用していません。このイベント用に特別な画像が作成されていない限り、ランディングページの変数で画像トークンを削除できます。
 - `{{my.introParagraph}}` - 承認された[文字数制限](https://docs.google.com/spreadsheets/d/13APTi8qTeFmvGcURrp9ywvl3zTxWU2cQ_ePX9S81Fao/edit#gid=1092923472)に従い、ランディングページとナーチャリングメールで使用するイントロ段落
 - `{{my.2ndparagraph}}` - ランディングページとメール用の 2 つ目の段落
 - `{{my.ondemandUrl}}` - 初回登録ページのセットアップでは更新をスキップ（On Demand 切り替え時に更新）。`https://` も `lb_email=`（メールトラッキング部分）も含まない Pathfactory リンク
@@ -394,7 +394,7 @@ Host は数名以上にしないことが推奨されます。ミーティング
 
 ##### 連携に失敗した場合
 
-上記の項目を確認してもまだ連携が失敗している場合は、[**こちらの Issue**](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/3135#note_376120284) で修正方法の手順を確認してください。問題が続く場合、誤った Interesting Moment が SFDC にプッシュされるのを避けるため、Marketo プログラムを事前にセットアップすることができます。これらの手順はこちらです。連携の問題が引き続き発生する場合は、`#mktgops` Slack チャンネルで Marketing Ops に連絡してください。
+上記の項目を確認してもまだ連携が失敗している場合は、[**こちらの Issue**](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/3135#note_376120284) で修正方法の手順を確認してください。問題が続く場合、誤った Interesting Moment が SFDC にプッシュされるのを避けるため、Marketo プログラムを事前にセットアップできます。これらの手順はこちらです。連携の問題が引き続き発生する場合は、`#mktgops` Slack チャンネルで Marketing Ops に連絡してください。
 
 ### 参加者招待の再送信
 

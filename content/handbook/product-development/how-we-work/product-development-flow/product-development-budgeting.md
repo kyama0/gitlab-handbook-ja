@@ -1,9 +1,9 @@
 ---
 title: プロダクト開発の予算策定プロセス
 upstream_path: /handbook/product-development/how-we-work/product-development-flow/product-development-budgeting/
-upstream_sha: cc6de46eb0003927fce00d6bb2ac38cf31e1cffd
-lastmod: "2026-11-18T08:57:11-08:00"
-translated_at: "2026-11-18T21:13:27+00:00"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+lastmod: "2026-12-15T14:28:57-05:00"
+translated_at: "2026-12-15T21:05:25+00:00"
 translator: claude
 stale: false
 ---
@@ -14,7 +14,7 @@ stale: false
 
 | DRI | タスク |
 | --- | --- |
-| [プロダクトマネージャー](/job-description-library/product/product-manager/) | プロダクトマネージャーは、将来の投資候補について事前に計画を立てます。これは [`potential investment` Issue テンプレートを使って Issue を作成すること](https://gitlab.com/gitlab-com/Product/-/issues/new?issuable_template=Investment-Case)で、すぐに実行可能なビジネスケースのリストを事前に用意するという形を取ります。これらの提案を作成する際は、[product designer](/handbook/upstream-studios/operations/#product-design)、[experience researcher](/handbook/upstream-studios/operations/#ux-research)、[Tech Writer](/handbook/marketing/product-and-technical-marketing/technical-writing/#headcount-planning) など、さまざまなギアリング比率を考慮します。 |
+| [プロダクトマネージャー](/job-description-library/product/product-manager/) | プロダクトマネージャーは、将来の投資候補について事前に計画を立てます。これは [`potential investment` Issue テンプレートを使って Issue を作成すること](https://gitlab.com/gitlab-com/Product/-/issues/new?issuable_template=Investment-Case)で、すぐに実行可能なビジネスケースのリストを事前に用意するという形を取ります。各ビジネスケースでは、利用拡大と売上で目指す成果、および粗利益率の目標を明示します。Engineering の DRI は、価格設定の判断に使う売上原価（COGS）を正確に算定する責任を持ちます。投資を要請する際は、R&D の優先区分（Foundational、Revenue、Strategic）に沿って行います。これらの提案を作成する際は、[product designer](/handbook/upstream-studios/operations/#product-design)、[experience researcher](/handbook/upstream-studios/operations/#ux-research)、[Tech Writer](/handbook/marketing/product-and-technical-marketing/technical-writing/#headcount-planning)など、さまざまなギアリング比率を考慮します。 |
 | プロダクトマネージャー | Issue テンプレートを使用して非公開の Issue を作成し、適切な開発ディレクター、UX のステーブルカウンターパートなどを必要に応じてタグ付けすることで、PM チームおよび Engineering チームと協働します。 |
 | セクションリーダー | セクション内の提案から精査された次の投資要望について、優先順位を付けたリストを維持します。 |
 

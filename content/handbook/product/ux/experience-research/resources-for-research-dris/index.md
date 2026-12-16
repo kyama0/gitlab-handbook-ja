@@ -80,7 +80,7 @@ GitLab は async-first（非同期優先）かつ remote-first の企業です�
 **5. 支払い**
 
 - セッションまたは調査の完了から 1〜2 営業日以内に、Research DRI は Research Operations チーム、および自分自身が UXR でない場合はパートナーを組んだ UX Researcher に通知する必要があります。
-- DRI が UX Researcher である場合、リードした調査のインセンティブを支払うことができます。
+- DRI が UX Researcher である場合、リードした調査のインセンティブを支払えます。
 - DRI が UX Researcher でない場合、Research Operations チームがインセンティブを支払います。
 
 **6. 分析とレポート**

@@ -38,7 +38,7 @@ SA を使用したすべての Commercial Sales のセールスエンゲージ�
 
 コマーシャルアカウントに対して、特定の基準を満たし、顧客と GitLab チームの両方に大きなメリットをもたらすような場合を除き、現在は顧客向けの Slack チャンネルを提供していません。
 
-既存アカウントのチャンネル作成とアクセスのプロビジョニングを行う前に、そのアカウントの CSM がその作成と使用を承認する必要があります。[アクセスリクエスト](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues?sort=created_date&state=opened&first_page_size=100)を通じて新しい Slack チャンネルをプロビジョニングすることができます。
+既存アカウントのチャンネル作成とアクセスのプロビジョニングを行う前に、そのアカウントの CSM がその作成と使用を承認する必要があります。[アクセスリクエスト](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues?sort=created_date&state=opened&first_page_size=100)を通じて新しい Slack チャンネルをプロビジョニングできます。
 
 顧客がアップグレードのために GitLab を評価中または POV を実施中の場合、一時的な Slack チャンネルを作成することも価値がありますが、チャンネルはプロジェクト完了から 90 日以内またはプロジェクト完了時に閉鎖する必要があります。SA がチャンネルの作成と使用を承認する必要があり、これはプリセールスプロセス中のみ使用されることを前提としています。
 

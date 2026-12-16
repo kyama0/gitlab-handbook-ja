@@ -11,7 +11,7 @@ lastmod: "2026-01-14T07:59:50-06:00"
 
 ## GitLab 製品トレーニングの概要
 
-ソリューションアーキテクト、カスタマーサクセスマネージャー、またはプロフェッショナルサービスエンジニアとして、製品および関連する業界トピックについて継続的に学習することが重要です。このハンドブックページでは、スピードアップのために使用することを推奨する集約されたリソースのダッシュボードを提供します。カスタマーサクセスチームメンバー向けにこれらのリソースを集約・開発しましたが、十分に汎用的な内容であるため、すべてのチームメンバーやパートナーがここで公開している教育・イネーブルメントリソースから恩恵を受けることができます。
+ソリューションアーキテクト、カスタマーサクセスマネージャー、またはプロフェッショナルサービスエンジニアとして、製品および関連する業界トピックについて継続的に学習することが重要です。このハンドブックページでは、スピードアップのために使用することを推奨する集約されたリソースのダッシュボードを提供します。カスタマーサクセスチームメンバー向けにこれらのリソースを集約・開発しましたが、十分に汎用的な内容であるため、すべてのチームメンバーやパートナーがここで公開している教育・イネーブルメントリソースから恩恵を受けられます。
 
 ## GitLab の機能とユースケースの概要
 
@@ -23,7 +23,7 @@ GitLab を初めて使用する方や「ステージ」という概念が初め�
 
 ステージを理解した上でさらに深く学びたい場合は、[製品カテゴリのハンドブックページ](/handbook/product/categories/)で各ステージの詳細、特に[階層](/handbook/product/categories/#hierarchy)と[DevOps ステージ](/handbook/product/categories/#devops-stages)を参照してください。
 
-教育とイネーブルメントの目的では、顧客が目にする DevOps ステージに焦点を当てます。[成長ステージ](/handbook/product/categories/#growth-stage)、[フルフィルメントステージ](/handbook/product/categories/#fulfillment-stage)、[イネーブルメントステージ](/handbook/product/categories/#enablement-stage)、[シングルエンジニアグループステージ](/handbook/product/categories/#single-engineer-groups-section)など、GitLab のビジネスを成功させるための追加ステージもあります。これらは必ずしも DevOps ステージではありませんが、エンジニアリング部門と製品部門が一貫性のためにステージの用語を使用しています。**これらのステージの学習に時間を費やす必要はなく、必要が生じた場合に後から検索して情報を見つけることができます。**
+教育とイネーブルメントの目的では、顧客が目にする DevOps ステージに焦点を当てます。[成長ステージ](/handbook/product/categories/#growth-stage)、[フルフィルメントステージ](/handbook/product/categories/#fulfillment-stage)、[イネーブルメントステージ](/handbook/product/categories/#enablement-stage)、[シングルエンジニアグループステージ](/handbook/product/categories/#single-engineer-groups-section)など、GitLab のビジネスを成功させるための追加ステージもあります。これらは必ずしも DevOps ステージではありませんが、エンジニアリング部門と製品部門が一貫性のためにステージの用語を使用しています。**これらのステージの学習に時間を費やす必要はなく、必要が生じた場合に後から検索して情報を見つけられます。**
 
 ## GitLab 製品トピック
 
@@ -332,7 +332,7 @@ GitLab を初めて使用する方や「ステージ」という概念が初め�
 
 まず始めに、O'Reilly Learning Platform がチームに提供できるものの簡単なツアーとして、この[短い紹介動画](https://www.loom.com/share/fca91ca4e127494fb5f4130b85eaa9ea)をご覧ください。
 
-ログインがない場合やカスタマーサクセス組織外の場合は、Corporate Learning and Development チームに興味があることをお知らせください。また、jbaca@oreilly.com の Jason Baca に連絡することで、GitLab 価格でシングルライセンスを購入することもできます。
+ログインがない場合やカスタマーサクセス組織外の場合は、Corporate Learning and Development チームに興味があることをお知らせください。また、 jbaca@oreilly.com の Jason Baca に連絡することで、GitLab 価格でシングルライセンスを購入することもできます。
 
 ### O'Reilly Answer Slack ボット
 

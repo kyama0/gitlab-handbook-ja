@@ -1,11 +1,11 @@
 ---
 title: "GitLab 開発におけるフィーチャーフラグ"
 upstream_path: /handbook/product-development/how-we-work/product-development-flow/feature-flag-lifecycle/
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-translated_at: "2026-11-01T08:39:41+00:00"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+translated_at: "2026-12-15T21:05:25+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-15T14:28:57-05:00"
 ---
 
 **注意**：
@@ -128,7 +128,7 @@ GitLab 開発でフィーチャーフラグを始める概要については、[
 1. コード内にフィーチャーフラグ定義を作成し、フォローアップのロールアウト Issue を作成する：
    1. [フィーチャーフラグを作成](https://docs.gitlab.com/ee/development/feature_flags/#create-a-new-feature-flag)します。
    1. [テンプレートを使ってフィーチャーフラグロールアウト Issue を作成](https://docs.gitlab.com/ee/development/feature_flags/#development-type)します（必要に応じて）。
-   1. フィーチャーフラグロールアウト Issue で EM/PM を 通知して、スケジュール/計画/洗練してもらいます。
+   1. フィーチャーフラグロールアウト Issue で EM に連絡し、日程の調整や計画の作成・見直しを依頼します。PM にもメンションして状況を共有します。
    1. EM とエンジニアは協働してフィーチャーフラグのロールアウト計画を最終化します。フィーチャーフラグロールアウトテンプレートのすべての手順がすべてのフィーチャーフラグに必須というわけではありません。
 
 ### 開発 {#development}
@@ -218,7 +218,7 @@ graph TD
 
 フィーチャーフラグのロールアウトには、内部 GitLab システムへのアクセスが必要です。この制限のため、コミュニティコントリビューションには、フィーチャーフラグの [ロールアウト](#rollout)を行う GitLab チームメンバーからの支援が必要です。
 
-[計画](#planning)フェーズの間、レビューを実行する MR Coach または GitLab チームメンバーが、フィーチャーフラグロールアウト Issue で EM と PM を 通知して、スケジュール/計画/洗練してもらうことが不可欠です。また、フィーチャーフラグを使用する最終的な MR でフィーチャーフラグロールアウト Issue をタグ付けし、ロールアウトがまもなく必要になることを EM と PM が認識できるようにすべきです。
+[計画](#planning)フェーズの間、レビューを担当する MR Coach または GitLab チームメンバーは、フィーチャーフラグのロールアウト Issue で必ず EM に連絡し、日程の調整や計画の作成・見直しを依頼してください。また、フィーチャーフラグを使用する最終的な MR でフィーチャーフラグロールアウト Issue をタグ付けし、ロールアウトがまもなく必要になることを EM と PM が認識できるようにすべきです。
 
 ## ダッシュボードとメトリクス {#dashboard--metrics}
 

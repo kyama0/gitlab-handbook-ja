@@ -84,7 +84,7 @@ Growth Marketing の OKR は CMO の OKR からカスケードされます
 ## Growth Marketing への連絡方法
 
 <!-- DO NOT CHANGE THIS ANCHOR -->
-Slack の [#marketing_integratedmarketing](https://gitlab.slack.com/archives/C03HJQW0DLZ) チャンネルで私たちを見つけることができます。
+Slack の [#marketing_integratedmarketing](https://gitlab.slack.com/archives/C03HJQW0DLZ) チャンネルで私たちを見つけられます。
 
 ## Growth Marketing 内のミーティングのケイデンス
 

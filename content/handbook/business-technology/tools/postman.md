@@ -23,6 +23,6 @@ Postman には、[Environments](https://learning.postman.com/docs/sending-reques
 
 この機能を使用すると、認証情報の漏洩などのリスクが伴うことは明らかです。残念ながら、変数をユーザーに公開せずに環境を共有する方法はありません。そのため、推奨されるアプローチは、本番環境の認証情報が含まれる Postman 環境を**絶対に**共有しないことです。
 
-本番環境の認証情報を Environment で使用する必要がある場合は問題ありませんが、共有ワークスペースには含めないようにしてください。その他の非本番環境については、他の開発者が素早く簡単に使用できるよう、それらの環境への閲覧者アクセスを共有することができます。
+本番環境の認証情報を Environment で使用する必要がある場合は問題ありませんが、共有ワークスペースには含めないようにしてください。その他の非本番環境については、他の開発者が素早く簡単に使用できるよう、それらの環境への閲覧者アクセスを共有できます。
 
 [Postman ドキュメント](https://learning.postman.com/docs/sending-requests/variables/managing-environments/#working-with-environments-as-a-team)には、チームで環境を管理する方法に関するさらなるガイダンスが含まれています。

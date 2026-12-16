@@ -42,7 +42,7 @@ Testing Features の有効化を選択する個人は、お客様を本契約の
 ## 2. ライセンス、範囲、および TESTING FEATURES の利用
 
 
-2.1. 本契約の条項に従い、GitLab はお客様に、内部利用のために該当する Testing Feature(s) を使用する非独占的かつ譲渡不能なライセンスを付与します。Testing Features は、Free Software（https://about.gitlab.com/handbook/legal/subscription-agreement/ で入手可能で本契約に参照により組み込まれる GitLab Subscription Agreement（「GLSA」）における定義による）を構成し、GLSA の該当条項（GLSA 第 5 条、第 7 条、第 10.2 条、第 14.2 条を含むがこれらに限定されない）に従います。本契約で定義されていない大文字始まりの用語は GLSA における意味を有します。
+2.1. 本契約の条項に従い、GitLab はお客様に、内部利用のために該当する Testing Feature(s) を使用する非独占的かつ譲渡不能なライセンスを付与します。Testing Features は、Free Software（<https://about.gitlab.com/handbook/legal/subscription-agreement/> で入手可能で本契約に参照により組み込まれる GitLab Subscription Agreement（「GLSA」）における定義による）を構成し、GLSA の該当条項（GLSA 第 5 条、第 7 条、第 10.2 条、第 14.2 条を含むがこれらに限定されない）に従います。本契約で定義されていない大文字始まりの用語は GLSA における意味を有します。
 
 
 2.2. お客様は、該当する Testing Feature について次のことを認めます: (i) 商業的に利用可能となっていないこと、(ii) 不安定であり、パフォーマンスや安定性の問題を引き起こす可能性があること、(iii) 正常に動作しない可能性があること、および (iv) エラー、設計上の欠陥、その他の問題が含まれる可能性があること。GitLab には、Testing Feature を Generally Available Feature としてリリースする義務はありません。
@@ -54,7 +54,7 @@ Testing Features の有効化を選択する個人は、お客様を本契約の
 2.4. お客様による該当する Testing Feature の使用およびアクセスは、もっぱらお客様自身のリスクにおいて行われます。お客様は次のことを認めます: (i) お客様は、該当する Testing Feature を使用して生成された AI Assisted の成果物（ソースコードを含む）について責任を負うこと。これには、(a) AI Assisted 成果物の目的に対する適合性および正確性を検証すること、ならびに (b) AI Assisted Testing Features による提案またはお客様の成果物への提案をお客様が取り込むこと、を含みます。また、(ii) Testing Feature(s) は予期しない結果、データの破損または喪失、その他の損失または損害を引き起こす可能性があること。お客様は、Testing Features のソースコードを複製、改変、修正、リバースエンジニアリング、または導出を試みてはなりません。
 
 
-2.5. Testing Period は発効日に開始し、(i) Testing Period の終了、または (ii) GitLab が該当する Testing Feature を Generally Available Feature として提供すること、のいずれか早い時点で自動的に満了します。GitLab が Testing Feature を Generally Available Feature に移行した場合、お客様の継続利用は、https://about.gitlab.com/terms/ で入手可能な GLSA、または GitLab Software（Generally Available Feature を含む）の使用を規定する両当事者間のその他の別個の書面による契約により規定される該当する料金および商業条件に従います。
+2.5. Testing Period は発効日に開始し、(i) Testing Period の終了、または (ii) GitLab が該当する Testing Feature を Generally Available Feature として提供すること、のいずれか早い時点で自動的に満了します。GitLab が Testing Feature を Generally Available Feature に移行した場合、お客様の継続利用は、 https://about.gitlab.com/terms/ で入手可能な GLSA、または GitLab Software（Generally Available Feature を含む）の使用を規定する両当事者間のその他の別個の書面による契約により規定される該当する料金および商業条件に従います。
 
 
 2.6. GitLab は、GitLab Software、Testing Feature(s)、およびそれらに関連する Feedback に関連するすべての所有権および知的財産権を保持します。お客様は Testing Features によって処理される入力（「Input」）を提供し、Input に基づいて Testing Features によって生成および返却される出力（「Output」）を受け取ることができます。適用法令で許容される範囲において、Input と Output はいずれも、GLSA で定義される Customer Content を構成します。
@@ -63,7 +63,7 @@ Testing Features の有効化を選択する個人は、お客様を本契約の
 ## 3. フィードバック
 
 
-お客様による該当する Testing Feature の使用、テスト、および評価の一環として、お客様は Testing Feature の使用に関する提案、アイデア、機能拡張要求、その他の推奨事項（「Feedback」）を提供することができ、ここに当該 Feedback に関するすべての権利を取消不能に GitLab に譲渡します。両当事者は、公開の GitLab Issue の利用を含め、Testing Period 中の Feedback を交換するための適切なケイデンス、プロセス、および方法について相互に合意します（メールで十分）。GitLab は、Feedback を制限なく、かつお客様に対する義務なく使用することができます。
+お客様による該当する Testing Feature の使用、テスト、および評価の一環として、お客様は Testing Feature の使用に関する提案、アイデア、機能拡張要求、その他の推奨事項（「Feedback」）を提供でき、ここに当該 Feedback に関するすべての権利を取消不能に GitLab に譲渡します。両当事者は、公開の GitLab Issue の利用を含め、Testing Period 中の Feedback を交換するための適切なケイデンス、プロセス、および方法について相互に合意します（メールで十分）。GitLab は、Feedback を制限なく、かつお客様に対する義務なく使用できます。
 
 
 ## 4. 機密保持
@@ -87,7 +87,7 @@ Testing Features の有効化を選択する個人は、お客様を本契約の
 ## 7. 解約
 
 
-他方当事者への書面による通知（メールで十分）により、いずれの当事者も、便宜上、直ちに本契約を解約することができます。Testing Period が終了したか、または Testing Feature が Generally Available Feature になった場合、お客様は、Testing Feature の継続利用に追加料金が発生し、GLSA または GitLab Software の使用を規定する両当事者間の別個の書面による契約に従うことを認めます。本契約の満了または解約時には、本契約に基づいて付与されたすべてのライセンスは自動的に終了し、お客様は直ちに Testing Feature のすべての使用を中止するものとします。第 2.5 条、第 4 条、第 5 条、第 6 条、第 7 条は、本契約の解約または満了後も存続します。
+他方当事者への書面による通知（メールで十分）により、いずれの当事者も、便宜上、直ちに本契約を解約できます。Testing Period が終了したか、または Testing Feature が Generally Available Feature になった場合、お客様は、Testing Feature の継続利用に追加料金が発生し、GLSA または GitLab Software の使用を規定する両当事者間の別個の書面による契約に従うことを認めます。本契約の満了または解約時には、本契約に基づいて付与されたすべてのライセンスは自動的に終了し、お客様は直ちに Testing Feature のすべての使用を中止するものとします。第 2.5 条、第 4 条、第 5 条、第 6 条、第 7 条は、本契約の解約または満了後も存続します。
 
 
 ## 8. 雑則

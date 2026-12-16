@@ -35,7 +35,7 @@ TA チームは、[MEDDPICC](/handbook/sales/meddppicc/) セールスクオリ�
    - お客様が PS チームの価値、私たちが提供できるもの、そして私たちが GitLab サブスクリプション購入から価値実現を推進するために一般的にどのように支援できるかを理解していることを確認する。
    - 私たちが時間の 80% で行いたいことを一般的な方法でポジショニングし、必要になるまで詳細な技術スコーピングを避ける。
    - TA を関与させる前に、顧客の期待を実用的なソリューションと整合させる支援をする。
-1. Engagement Manager (EM) が TA とエンゲージするには、SFDC の Opportunity とスコーピング Issue が作成されている必要があります。さらに、スコーピング Issue で、EM は `current customer pain points` と `technical or organizational constraints` を明確に説明できなければなりません。これらが揃っていない場合、TA は内部または顧客対面のコールに参加する前に、この情報を収集するよう EM に押し戻すことができます。
+1. Engagement Manager (EM) が TA とエンゲージするには、SFDC の Opportunity とスコーピング Issue が作成されている必要があります。さらに、スコーピング Issue で、EM は `current customer pain points` と `technical or organizational constraints` を明確に説明できなければなりません。これらが揃っていない場合、TA は内部または顧客対面のコールに参加する前に、この情報を収集するよう EM に押し戻せます。
 
 ### Subject Matter Expertise の確立
 

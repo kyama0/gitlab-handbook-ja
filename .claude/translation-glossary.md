@@ -9,7 +9,8 @@ GitLab Handbook 日本語訳の **唯一の用語集**。Codex の `.codex/agent
 ## 1. 基本方針
 
 - 原文の Markdown 構造、コードブロック、Hugo ショートコード (`{{< ... >}}` / `{{% ... %}}`) は **原文と完全に同じ形のまま** 保持する。HTML への展開は禁止。
-- **一人称は「私たち」**。指示形は「〜します」調。「である」調と「です/ます」調を混在させない。
+- 一人称は話者に合わせる。個人の `I / me / my` は「私」、組織やチームの `we / us / our` は「私たち」を基本とする。個人 README や引用の中でも単数と複数を区別し、誰を指すか明らかなら主語や所有格を省く。
+- 本文は「です・ます」調、操作手順は「〜します」「〜してください」を基本とする。引用や個人 README は第 8 章も参照。
 - 固有名詞・製品名・サービス名・部門名はすべて **英語のまま**。
 - 翻訳ファイルの frontmatter は `title` と `description` のみ翻訳し、その他のキーは原文のまま保持する。
 - 原文にない内容を持ち込んだり、原文のニュアンスを薄めたり強めたりしない。意訳は「同じことを自然な日本語で言い直す」こと。
@@ -21,7 +22,7 @@ GitLab Handbook 日本語訳の **唯一の用語集**。Codex の `.codex/agent
 | 種別 | 例 |
 | --- | --- |
 | プロダクト・社名 | GitLab, Slack, Salesforce, NetSuite, Workday, Okta, Snowplow, Tableau, Coupa, Zip, Zuora, Workato, Navan, Glean, Boardvantage, DocuSign |
-| GitLab 用語 | DRI, MR/PR, CI/CD, OKR, MVC, GitLab.com, Issue (※後述), Merge Request, Epic |
+| GitLab 用語 | DRI, MR/PR, CI/CD, OKR, MVC, GitLab.com, Issue（第 3 章参照）。画面上のラベルをそのまま示す場合は Merge Request, Epic なども原文表記 |
 | 役職・組織名 | Corporate Development, Corporate Development Champion, Corporate Development Deal Process Manager, Product Champion, Engineering Champion, Director of Legal, CLO, CFO, CEO, CPO, CTO, CRO, VP of People-Ops, Sr. Director (Corporate Development), Manager of One |
 | フレームワーク | ITIL, SOX, SOC, WCAG, FIRE (Financial Independence, Retire Early), GAAP |
 | 略語・ID | EULA, TOS, T&C, NDA, ARR, MRR, SKU, SLA, ETA, AOP, EBA, ERG, TMRG, IRP, BCP, OAuth, MNDA |
@@ -32,14 +33,17 @@ GitLab Handbook 日本語訳の **唯一の用語集**。Codex の `.codex/agent
 
 ## 3. 一般用語（指定訳）
 
-原文の表現が複数あっても、翻訳側ではこの列の表記に統一する。
+前後の文、操作対象、リンク先を確認して語義を決める。同じ意味の用語は下表に統一する。大文字・小文字だけで判定しない。複合語（`feature flag` など）を先に確認する。
 
 | 原文 | 訳語 | 備考 |
 | --- | --- | --- |
-| iteration | イテレーション | カタカナ。GitLab バリュー由来 |
+| iteration | イテレーション | GitLab のバリューや開発サイクル。一般的な反復動作なら「繰り返し」、改善を繰り返す文脈なら「改善を重ねる」など |
 | handbook | ハンドブック | カタカナ。`Handbook` も同じ |
 | merge request | マージリクエスト | 文中。`MR` は英語のまま |
-| issue | Issue | **英語のまま** 大文字始まり。GitLab 用語として |
+| issue | Issue | GitLab で作成・割り当て・クローズする対象。一般名詞は「問題」「課題」「相談事項」など |
+| pipeline | パイプライン | CI/CD の場合。営業や採用では「商談の進捗」「候補者群」など、何を管理しているかで判断 |
+| stage | ステージ | CI/CD の場合。正式な組織名は英語を保ち、一般的な工程は「段階」など |
+| slack | Slack | サービス名の場合。日程や工数の余裕を指す場合は「余裕」「余力」など |
 | epic | エピック | カタカナ |
 | team member | チームメンバー | カタカナ |
 | all-remote | オールリモート | 「完全リモート」「リモートオンリー」は不可 |
@@ -64,11 +68,24 @@ GitLab Handbook 日本語訳の **唯一の用語集**。Codex の `.codex/agent
 
 ## 4. 文体・助詞
 
+- 段落全体の意味をつかんでから、日本語の読者が一読して理解できる語順に組み替える。同一段落内では文の分割・統合ができる。段落、リスト項目、表のセルをまたいで情報を移さない。
+- 慣用句や比喩は文脈上の意味と語気を伝える。不要なカタカナ語を避け、重複する主語や所有格を省く。行為者、対象、因果関係は変えない。
 - 「〜することができる」は冗長。可能な限り「〜できる」に短縮。
 - 「〜というもの」「〜において」「〜に関して」「〜に対して」は削れるなら削る。
-- 受動態の多用（"is reviewed and updated" → 「レビューされ、更新されます」）よりも、能動態化やリスト化（「年に 1 回、または組織変更時にレビューおよび更新します」）を優先。
-- 抽象的な無生物主語 ("This process ensures ...") を直訳しない。「このプロセスにより〜が保証されます」など、日本語として自然な主述に組み替える。
+- 受動態や無生物主語を自然な日本語に組み替える（`The handbook enables you to …` → 「ハンドブックがあれば〜できます」）。原文で不明な行為者を推測で補わない。
 - 「彼」「彼女」「男性/女性」など、原文がジェンダーニュートラル（they, team member）なときに性別を限定する語を使わない。
+
+### 業務手順・規定の読み方
+
+実行者、承認者、適用対象、条件・例外、否定の範囲を文ごとに確かめる。期限と期間を区別し、起算日、営業日と暦日、タイムゾーン、数値、単位、割合、金額を変えない。
+
+| 原文 | 文脈に応じた訳し分け |
+| --- | --- |
+| must / required | 義務は「〜する必要があります」「必須です」 |
+| should | 推奨は「〜することをお勧めします」「〜するのが望ましいです」。予測は「〜するはずです」 |
+| may | 許可は「〜しても構いません」、可能性は「〜する場合があります」 |
+| must not / should not | 禁止は「〜してはいけません」、控えることの推奨は「〜を避けることをお勧めします」 |
+| unless / only if | 例外は「〜の場合を除き」、必要条件は「〜の場合に限り」 |
 
 ## 5. タイポグラフィ・記号
 
@@ -83,8 +100,11 @@ GitLab Handbook 日本語訳の **唯一の用語集**。Codex の `.codex/agent
 ## 6. Markdown / Hugo の扱い
 
 - 見出しに付いた Hugo のカスタムアンカー (`## 見出し {#custom-id}`) は **必ず保持**。
+- 原文で自動生成される見出し ID も、同じページや他ページから参照されていれば保持する。翻訳で ID が変わる場合は、原文の Hugo 出力で確認した ID を訳文の見出しに明示する（`## 関連リソース {#related-resources}`）。同名見出しの連番も照合し、既存リンクや明示 ID を書き換えない。原文から壊れているリンクは補修しない。
 - リスト記法は原文と一致させる（`+1.` のような原文 typo もそのまま保持。「Markdown 構造は原文と完全に同じ形のまま」の原則）。
 - ショートコード属性 (`{{% alert color="info" %}}`, `{{% panel header="..." header-bg="danger" %}}` 等) は **全パラメータ保持**。属性が欠落していたら upstream から復元する。
+- `panel` の `header`、`details` の `summary`、`alert` の `title` など読者向けの文言は翻訳し、既訳を英語に戻さない。`header-bg`、`color`、パス、識別子、引用符など構文や動作に関わる部分は保持する。
+- 既訳の `<!-- include omitted: ... -->` は、対応する `assets/includes/` の日本語版を確認できた場合に限り呼び出しに戻す。英語だけの間はコメントを維持し、新たな省略を勝手に作らない。
 - 翻訳側で `{{% panel %}}` などを HTML `<div>` ブロックに展開しない。すでに展開されているものは upstream を見て shortcode 表記に戻す。
 - `<i class="fas fa-..." id="..."></i>` のアイコン HTML、`<link rel="stylesheet" ...>` の CSS 参照行も原文どおり保持。
 - リンクの URL は書き換えない。`/handbook/...` 形式の絶対パスに置き換えたり、相対パスを絶対化したりしない。
@@ -98,7 +118,7 @@ GitLab Handbook 日本語訳の **唯一の用語集**。Codex の `.codex/agent
 - `upstream_sha` — 翻訳時の upstream submodule HEAD のコミット SHA
 - `lastmod` — `upstream_sha` 時点で原文を最後に変更した upstream コミットの ISO 8601 タイムスタンプ
 - `translated_at` — 翻訳実施日時 (ISO 8601)
-- `translator` — 翻訳実施者識別子（Codex で生成した場合は `codex`、Claude Code で生成した場合は `claude`）
+- `translator` — 初訳者。新規作成時は Codex なら `codex`、Claude Code なら `claude`。既訳の更新では元の値を保持する。今回の翻訳モデルは manifest の `model` に記録する。
 - `stale` — `true` / `false`（manifest 判定に従う）
 
 原文 frontmatter にあった以下は **必ず保持**: `cascade`, `menu`, `weight`, `canonical_path`, `linkTitle`, `manualLinkRelref`, `no_list`, `aliases`, `job`（個人 README）。
@@ -112,6 +132,10 @@ GitLab Handbook 日本語訳の **唯一の用語集**。Codex の `.codex/agent
 
 | 原文 | NG 訳 | OK 訳 | 注意点 |
 | --- | --- | --- | --- |
+| About me | 私たちについて | 私について | 同じ README 内の `we` はチームを指すことがある |
+| the full context of the issue | Issue の全体的なコンテキスト | 相談内容の背景 | Legal チームへの相談の文脈。`open an issue` は「Issue を作成する」 |
+| taking chances and planning aspirationally | チャンスを取り、野心的に計画する | リスクを取り、高い目標を掲げて計画を立てる | 目標と実現可能性を論じる文脈 |
+| you should get a notification | 通知を受け取ることをお勧めします | 通知が届くはずです | シフト開始時のシステムの動作予測 |
 | Newark, Delaware (the first state) | ニュージャージー州のデラウェア州（最初の州）のニューアーク | デラウェア州（合衆国で最初の州）のニューアーク | "the first state" は Delaware の通称。Newark は DE / NJ 双方にあるが、原文の `, Delaware` で DE と確定 |
 | Director of Legal, Corporate | Director of Legal、Corporate、または〜 | Director of Legal, Corporate または〜 | カンマで 2 つの役職に分けず、1 つの役職名として扱う |
 | Main POC for acquired team | 買収チームの主要 POC | 被買収チームの主要 POC | acquired team = 被買収側のチーム |

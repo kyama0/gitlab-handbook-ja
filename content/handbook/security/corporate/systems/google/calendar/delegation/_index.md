@@ -10,7 +10,7 @@ lastmod: "2025-01-09T01:20:19+00:00"
 
 ## 概要
 
-他のチームメンバーに、自分のカレンダー上のイベント管理を許可することができます。これは Executive Business Administrator や、オフボーディング済みのチームメンバーのカレンダーイベントに変更を加える必要があるマネージャーにとって特に役立ちます。
+他のチームメンバーに、自分のカレンダー上のイベント管理を許可できます。これは Executive Business Administrator や、オフボーディング済みのチームメンバーのカレンダーイベントに変更を加える必要があるマネージャーにとって特に役立ちます。
 
 - [ベンダードキュメント](https://support.google.com/a/users/answer/168126)
 - [ベンダードキュメント](https://support.google.com/calendar/answer/37082)

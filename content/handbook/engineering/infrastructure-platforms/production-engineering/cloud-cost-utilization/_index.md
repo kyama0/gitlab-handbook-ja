@@ -1,11 +1,11 @@
 ---
 title: "Cloud Cost Utilization チーム"
 upstream_path: "/handbook/engineering/infrastructure-platforms/production-engineering/cloud-cost-utilization/"
-upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
-translated_at: "2026-12-05T09:36:40+00:00"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+translated_at: "2026-12-15T21:11:07+00:00"
 translator: codex
 stale: false
-lastmod: "2026-12-04T19:47:53+10:00"
+lastmod: "2026-12-15T16:25:31+01:00"
 ---
 
 [Cloud Cost Utilization の職務](../../../../../job-description-library/engineering/infrastructure/site-reliability-engineer#finops)は、サイトリライアビリティエンジニアリング（SRE）とソフトウェアエンジニアリング（SWE）の両方の経験を持ち、これらのスキルを活用してクラウドサービスとデータリソースの財務運営を最適化します。この技術的専門知識により、財務目標との整合を確保するだけでなく、大規模な運用での効率を推進できます。クラウドのコスト構造、インフラストラクチャ、データ管理、および自動化に対するチームの深い理解により、コスト配分から詳細な分析まで、クラウド消費のライフサイクル全体を管理しながら、現代のクラウド環境で求められる高い信頼性とパフォーマンスの基準を維持しています。
@@ -83,14 +83,15 @@ DM やアドホックなリクエストは重複した作業や文脈の見落�
 
 - **作業リクエスト：** すべてのタスクとリクエストは[GitLab の Issue](https://gitlab.com/gitlab-com/gl-infra/finops/team/-/issues/new?description_template=issue)で追跡する必要があります。これにより、リクエストの明確なドキュメント化、優先順位付け、追跡が可能になります。
 - **ロードマップ**：[ロードマップ](https://gitlab.com/gitlab-com/gl-infra/finops/team/-/issues/198)は毎週更新されます。
+- **プロダクト**：私たちは Ledger と Backstage - The Engineering Portal を運営しています。リクエストを受けてからリリースするまでの流れは、[プロダクトの運営方法](product-management)で説明しています。
 
 ## ステークホルダーの教育 {#educating-stakeholders}
 
 - ステークホルダーには、データリポジトリにアクセスし、ユースケースとビューの所有権を持つことを奨励します。私たちは有用と判断したデータが[データウェアハウス](../../../../enterprise-data/platform/_index.md)に入るよう最善を尽くします。
 
-> **重要：** Cloud Cost Utilization チームは、他のチームのためのダッシュボード（Tableau を含む）を作成・維持しません。これはビジネスステークホルダーが持つ深いドメイン知識が必要なためです。ビジネス全体のダッシュボードを作成することは、小規模なチームにとってスケーラブルではなく、コスト分析と最適化というコア責任から離れてしまいます。
+> **重要：** 私たちは他のチーム向けに、Ledger と Backstage - The Engineering Portal の 2 つのプロダクトを開発・運営しています。両プロダクトへのリクエストはすべて[プロダクトの運営プロセス](product-management)に沿って扱います。これらのプロダクトの範囲外で、個別の要望に応じたダッシュボード（Tableau を含む）は作成しません。こうしたダッシュボードを作るには事業部門のステークホルダーが持つ専門知識が必要で、少人数のチームで全社の個別要望に応じることは困難です。
 
-- 私たちは必要なデータの基盤を提供しますが、可視化とダッシュボード作成は、特定のニーズとデータの文脈を最もよく理解しているチームの責任です。
+- 私たちはデータ基盤と 2 つのプロダクトを提供します。その他の可視化は、それぞれのニーズとデータの背景を最もよく理解しているチームが担当します。
 
 📊 **Tableau についての支援が必要ですか？** Data チームは[Tableau を始めるためのドキュメント](../../../../enterprise-data/organization/programs/data-for-product-managers/index.md)を提供しています。
 

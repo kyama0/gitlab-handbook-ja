@@ -8,11 +8,9 @@ translator: claude
 stale: false
 ---
 
-*Deprecated 2026-03-30*
+*2026 年 3 月 30 日に廃止*
 
-**PLEASE READ THIS AGREEMENT CAREFULLY BEFORE USING ACCESSING OR CONSUMING THE SOFTWARE OR SERVICES FROM GITLAB. BY CLICKING YOUR ASSENT BELOW OR USING, ACCESSING OR CONSUMING THE GITLAB SOFTWARE OR SERVICES, YOU SIGNIFY YOUR ASSENT TO AND ACCEPTANCE OF THIS AGREEMENT AND ACKNOWLEDGE YOU HAVE READ AND UNDERSTAND THE TERMS. AN INDIVIDUAL ACTING ON BEHALF OF AN ENTITY REPRESENTS THAT HE OR SHE HAS THE AUTHORITY TO ENTER INTO THIS AGREEMENT ON BEHALF OF THAT ENTITY. IF YOU DO NOT ACCEPT THE TERMS OF THIS AGREEMENT, THEN YOU MUST NOT USE, ACCESS OR CONSUME THE GITLAB SOFTWARE OR SERVICES**
-
-（本契約は GitLab からのソフトウェアまたはサービスを使用、アクセス、消費する前によくお読みください。下記の同意をクリックするか、GitLab ソフトウェアまたはサービスを使用、アクセス、消費することにより、本契約に同意し受諾したものとみなされ、利用規約を読み理解したことを認めるものとします。事業体を代表して行動する個人は、その事業体に代わって本契約を締結する権限を有することを表明します。本契約の条件を受諾しない場合は、GitLab ソフトウェアまたはサービスを使用、アクセス、消費してはなりません。）
+**GitLab のソフトウェアやサービスにアクセスしたり、利用したりする前に、本契約をよくお読みください。下の同意ボタンをクリックした場合や、GitLab のソフトウェアやサービスにアクセスしたり、利用したりした場合は、本契約に同意してこれを受諾し、各条項を読んで理解したことを認めるものとします。組織を代表して行動する方は、その組織に代わって本契約を締結する権限があることを表明するものとします。本契約の条件に同意しない場合は、GitLab のソフトウェアやサービスへのアクセスや利用は認められません。**
 
 ## Technology Partner Agreement
 
@@ -46,7 +44,7 @@ stale: false
 
 ### 2. **PURPOSE（目的）**
 
-2.1 本契約の条件、ならびに GitLab Alliance Partner Program に定められ GitLab の単独裁量により決定される参加の適格要件その他前提条件に従うことを条件として、Partner は、Partner プラットフォーム、ソフトウェア、および／またはソリューション（「**Partner Product(s)**」）上または内に、GitLab 顧客が GitLab ソフトウェアおよび／または GitLab ブランド製品もしくはサービス（「**GitLab Product(s)**」）から情報を要求したり、アクティビティを有効化したりできるようにするインテグレーション（「**Partner Integration**」）を作成することができます。
+2.1 本契約の条件、ならびに GitLab Alliance Partner Program に定められ GitLab の単独裁量により決定される参加の適格要件その他前提条件に従うことを条件として、Partner は、Partner プラットフォーム、ソフトウェア、および／またはソリューション（「**Partner Product(s)**」）上または内に、GitLab 顧客が GitLab ソフトウェアおよび／または GitLab ブランド製品もしくはサービス（「**GitLab Product(s)**」）から情報を要求したり、アクティビティを有効化したりできるようにするインテグレーション（「**Partner Integration**」）を作成できます。
 
 2.2 Partner が GitLab Alliance Partner Program に定められた完全な参加要件を満たし、かつ下記第 4 条に従うことを条件として、両当事者は、各当事者がそれぞれの会社の商標およびマーケティング販促資料に関する一定の限定的なライセンスを相互に交換することを希望し、これにより各当事者が Partner Integration と、それに対応する GitLab Product(s) の価値を宣伝できるようにします。
 
@@ -58,13 +56,13 @@ stale: false
 
 3.3 GitLab Developer Resources にアクセスおよび使用するにあたり、Partner は本契約および GitLab Alliance Partner Program に記載されたプログラムガイドライン（「**Program Guidelines**」）の条件に従うことに合意します。Partner は以下を行わないこと（また第三者に行わせないこと）に合意します：(a) 関連する GitLab Products とともに、かつ GitLab Alliance Partner Program に従う以外の目的で GitLab Developer Resources を使用すること；(b) GitLab Developer Resources を変更または派生著作物を作成すること；(c) GitLab Developer Resources を任意の第三者条件に服させる行為を行うこと；(d) GitLab により書面で明示的に許可された場合を除き、Partner Integration を通じて GitLab Products の要素をコピー、フレーム化、表示すること、または GitLab Products の機能や機能性を実質的に複製する Partner Integration(s) とともに GitLab Developer Resources を使用すること；(e) GitLab Developer Resources（GitLab により提供される任意のアクセスキーを含む）をコピー、配布、販売、サブライセンス、レンタル、リースすること、またはホスティング、サービスプロバイダーその他類似の目的でそれらを使用すること；または (f) 競合分析のために GitLab Developer Resources にアクセスすること、または GitLab Products に関するパフォーマンス情報（稼働率、応答時間、および／またはベンチマーク）を流布すること。
 
-3.4 Partner および GitLab は、GitLab Free Software が、購入された GitLab Software には存在しない機能、特性、メンテナンス、サポート、その他の制限を有する可能性があることを認識し、これに同意します。GitLab の Alliance Program および NFR ライセンス適格性の詳細については、https://handbook.gitlab.com/handbook/alliances/ を参照してください。Partner が、GitLab の単独裁量により決定される Alliance Program の適格要件を満たした場合、GitLab Free Software の付与および使用は、https://about.gitlab.com/handbook/legal/subscription-agreement/ に掲載されている GitLab の Subscription Agreement の該当条件に従います。
+3.4 Partner および GitLab は、GitLab Free Software が、購入された GitLab Software には存在しない機能、特性、メンテナンス、サポート、その他の制限を有する可能性があることを認識し、これに同意します。GitLab の Alliance Program および NFR ライセンス適格性の詳細については、 https://handbook.gitlab.com/handbook/alliances/ を参照してください。Partner が、GitLab の単独裁量により決定される Alliance Program の適格要件を満たした場合、GitLab Free Software の付与および使用は、 https://about.gitlab.com/handbook/legal/subscription-agreement/ に掲載されている GitLab の Subscription Agreement の該当条件に従います。
 
 ### 4. **OWNERSHIP RIGHTS & TRADEMARKS（所有権および商標）**
 
 4.1 Partner が本契約を遵守し、Partner Integration の認証を含む GitLab Alliance Partner Program の要件を満たすことを条件として、両当事者は、第 4.2 条で想定される本契約に基づき指定された Collateral または Trademarks の使用、および他方当事者により書面で承認されたその他の使用を含め、GitLab Products および Partner Products のプロモーションおよび共同販売のために、書面で相互に合意した別途の契約または本契約への修正書を締結することを選択できます。
 
-4.2 各当事者の Trademarks の使用は、他方当事者に提供される、商標保有者の商標使用ガイドラインおよびロゴ使用ガイドラインに従うものとし、各当事者はその商標に関連する信用を維持するために他方と協力するものとします。Partner は、https://about.gitlab.com/handbook/marketing/brand-and-digital-design/#brand-guidelines（随時更新）に掲載されている GitLab の商標使用ガイドラインに従うものとし、GitLab の事前の書面による同意（メールで足ります）を含みます。
+4.2 各当事者の Trademarks の使用は、他方当事者に提供される、商標保有者の商標使用ガイドラインおよびロゴ使用ガイドラインに従うものとし、各当事者はその商標に関連する信用を維持するために他方と協力するものとします。Partner は、 https://about.gitlab.com/handbook/marketing/brand-and-digital-design/#brand-guidelines （随時更新）に掲載されている GitLab の商標使用ガイドラインに従うものとし、GitLab の事前の書面による同意（メールで足ります）を含みます。
 
 4.3 本第 4 条に定める場合を除き、いずれの当事者またはその各 Affiliate(s) も、他方当事者の事前の書面による同意なく、本契約に関する、または両当事者間の関係の存在に関する発表、声明、プレスリリース、その他の広報またはマーケティング資料を発出または公開してはならず、また他方当事者の Trademarks、サービスマーク、商号、ロゴ、ドメイン名、その他の出所、提携、スポンサーシップの表示を使用してはなりません。
 
@@ -90,7 +88,7 @@ stale: false
 
 6.2 Initial Term の経過後、いずれの当事者も他方当事者に対し 60 日前の書面通知をもって本契約を終了できます。いずれの当事者も、他方当事者が本契約に基づく義務に違反し、非違反当事者からの通知受領後 30 日以内にその違反を是正しなかった場合、書面通知をもって直ちに本契約を終了できます。違反通知を提供する当事者は、通知の中で違反の主張を合理的詳細をもって記載しなければなりません。さらに、いずれの当事者も、他方当事者が破産申立てまたはその支払不能に関する手続もしくは債権者のための譲渡の対象となった場合、他方当事者への書面通知をもって直ちに本契約を終了できます。
 
-6.3 GitLab はまた、以下の場合に Partner による GitLab Developer Resources の使用を停止し、または直ちに本契約を終了することができます：(a) 法律により要求される場合；(b) GitLab が GitLab Developer Resources、GitLab Products、または GitLab Alliance Partner Program の提供を中止する場合；または (c) 本契約の継続が法的または事業上の責任を生じさせ、もしくはその製品、サービス、評判、ユーザーに害を及ぼす可能性があると GitLab が判断する場合。
+6.3 GitLab はまた、以下の場合に Partner による GitLab Developer Resources の使用を停止し、または直ちに本契約を終了できます：(a) 法律により要求される場合；(b) GitLab が GitLab Developer Resources、GitLab Products、または GitLab Alliance Partner Program の提供を中止する場合；または (c) 本契約の継続が法的または事業上の責任を生じさせ、もしくはその製品、サービス、評判、ユーザーに害を及ぼす可能性があると GitLab が判断する場合。
 
 6.4 本契約の終了に際し、Partner による GitLab Developer Resources（関連するアクセスキーおよびクレデンシャルを含む）および GitLab Trademarks の使用権は直ちに終了し、Partner はそのようなすべての使用を停止しますが、本契約の他のすべての条項は存続します。GitLab は、本契約に定めるとおり、本契約の終了または停止から生じる義務または責任を負いません。
 
@@ -114,7 +112,7 @@ stale: false
 
 8.2 EXCEPT AS EXPRESSLY STATED HEREIN, ANYTHING PROVIDED IN CONNECTION WITH THIS AGREEMENT, INCLUDING, WITHOUT LIMITATION, GITLAB FREE SOFTWARE, IS PROVIDED "AS-IS", WITHOUT ANY WARRANTIES OF ANY KIND. EACH PARTY DISCLAIMS ANY IMPLIED WARRANTIES, INCLUDING, WITHOUT LIMITATION, ANY IMPLIED WARRANTIES OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE.
 
-8.3 Partner は、Partner Integration および Partner Integration と GitLab Products および／または GitLab Developer Resources との任意の派生物／組み合わせから生じる、または Partner Integration のエンドユーザーまたは第三者ディストリビューターとの Partner の関係または相互作用から生じる、請求、損失、コスト、費用（合理的な弁護士費用を含む）、損害、責任に対し、GitLab およびその Affiliates ならびに各々の取締役、役員、従業員、代理人、契約者、エンドユーザー、ライセンシーを補償し、（GitLab の要請があれば）防御し、無害化します。GitLab は自己の費用で自己の弁護士による請求の防御および和解に参加することができ、Partner は GitLab の事前の書面による同意（不合理に保留されない）なく請求を和解させてはなりません。
+8.3 Partner は、Partner Integration および Partner Integration と GitLab Products および／または GitLab Developer Resources との任意の派生物／組み合わせから生じる、または Partner Integration のエンドユーザーまたは第三者ディストリビューターとの Partner の関係または相互作用から生じる、請求、損失、コスト、費用（合理的な弁護士費用を含む）、損害、責任に対し、GitLab およびその Affiliates ならびに各々の取締役、役員、従業員、代理人、契約者、エンドユーザー、ライセンシーを補償し、（GitLab の要請があれば）防御し、無害化します。GitLab は自己の費用で自己の弁護士による請求の防御および和解に参加でき、Partner は GitLab の事前の書面による同意（不合理に保留されない）なく請求を和解させてはなりません。
 
 ### 9. **LIMITATIONS OF LIABILITY（責任の制限）**
 

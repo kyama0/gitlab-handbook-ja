@@ -45,7 +45,7 @@ lastmod: "2026-02-16T09:47:39+01:00"
 
 これはプロジェクトの Maintainer 以上のロールを持つユーザーのみが変更でき、プロジェクトを無効化する際の推奨される方法です。
 
-特定のプロジェクトに対して `pre_receive_secret_detection_push_check` フィーチャーフラグがオンの場合、プロジェクトのセキュリティ設定ページからそのプロジェクトのシークレットプッシュ保護を切り替えることができます。
+特定のプロジェクトに対して `pre_receive_secret_detection_push_check` フィーチャーフラグがオンの場合、プロジェクトのセキュリティ設定ページからそのプロジェクトのシークレットプッシュ保護を切り替えられます。
 手順は[進行中のドキュメント MR](https://gitlab.com/gitlab-org/gitlab/-/blob/05d3748d29a047946b173af51141137fafb049a8/doc/user/application_security/secret_detection/pre_receive/index.md#enable-pre-receive-secret-detection-for-a-specific-project) に記載されていますが、最終的にはドキュメントに追加される予定です。
 
 フィーチャーフラグと設定の両方がオンの場合、そのプロジェクトへの git プッシュにシークレットが含まれていると停止されます。テストとして、ターミナル、Web IDE などから GitLab PAT 形式のダミー値をプッシュすると拒否されるはずです。

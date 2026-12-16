@@ -150,39 +150,39 @@ Issue の進捗を伝えるために [Issue のヘルスステータス機能](h
 
 ---
 
-**担当終了エンジニア:** [1 番目のリアクションローテーションエンジニア、2 番目のリアクションローテーションエンジニア]
+**Outgoing Engineers:** [1st reaction rotation eng., 2nd reaction rotation eng.]
 
-**担当開始エンジニア:** [1 番目のリアクションローテーションエンジニア、2 番目のリアクションローテーションエンジニア]
+**Incoming Engineers:** [1st reaction rotation eng., 2nd reaction rotation eng.]
 
 ---
 
-#### **進行中のタスクと Issue**
+#### **Ongoing Tasks and Issues**
 
-1. **セキュリティタスク:**
-   - **脆弱性:**
-     - [Issue #1234](Issue へのリンク): 脆弱性の説明、現在のステータス、次のステップ。
-   - **セキュリティ自動化の失敗:**
-     - [Automation Job #9012](ジョブへのリンク): 失敗の説明、実施した初期トラブルシューティング手順、次のステップ。
-   - **依存関係の更新:**
-     - [Dependency Update #3456](更新へのリンク): 説明、現在のステータス、依存関係更新の次のステップ。
+1. **Security Tasks:**
+   - **Vulnerabilities:**
+     - [Issue #1234](link to issue): Description of the vulnerability, current status, and next steps.
+   - **Security Automation Failures:**
+     - [Automation Job #9012](link to job): Description of the failure, any initial troubleshooting steps taken, and next steps.
+   - **Dependency Updates:**
+     - [Dependency Update #3456](link to update): Description, current status, and next steps for updating the dependency.
 
-2. **サポートタスク:**
-   - **サポートリクエスト:**
-     - [Request #7890](リクエストへのリンク): 進行中のサポートリクエストの説明、現在のステータス、リクエスターとのコミュニケーション。
-   - **Slack チャンネル監視:**
-     - #g_ast-composition-analysis: 最近の議論のサマリー、未解決の質問、保留中のアクション。
-     - #s_ast-alerts: 最近のアラートのサマリー、未解決の Issue、保留中のアクション。
+2. **Support Tasks:**
+   - **Support Requests:**
+     - [Request #7890](link to request): Description of the support request in progress, current status, and any communication with the requester.
+   - **Slack Channels Monitoring:**
+     - #g_ast-composition-analysis: Summary of recent discussions, any unresolved questions, and pending actions.
+     - #s_ast-alerts: Summary of recent alerts, any unresolved issues, and pending actions.
 
-3. **メンテナンスタスク:**
-   - **コミュニティコントリビューション:**
-     - [Merge Request #6789](MR へのリンク): コントリビューションの説明、現在のステータス、次のステップ。
-   - **スケジュールされたバグとメンテナンス Issue:**
-     - [Issue #3456](Issue へのリンク): Issue の説明、現在のステータス、次のステップ。
+3. **Maintenance Tasks:**
+   - **Community Contributions:**
+     - [Merge Request #6789](link to MR): Description of the contribution, current status, and next steps.
+   - **Scheduled Bugs and Maintenance Issues:**
+     - [Issue #3456](link to issue): Description of the issue, current status, and next steps.
 
-#### **追加メモ**
+#### **Additional Notes**
 
-1. **次のエンジニアに関連する追加コンテキストまたはメモ:**
-   - 追加メモ。
+1. **Any additional context or notes relevant to the next engineer:**
+   - Additional Note.
 
 ```
 
@@ -228,7 +228,7 @@ Issue トラッカーで以下のラベルフィルターを使用して `SLA::B
 新しい Dependency Scanner アナライザーは FedRAMP をサポートしているため、Gemnasium は FedRAMP をサポートしなくなりました。したがって、SLA 例外プロセスに従う場合、すべての Gemnasium の脆弱性を `non-FedRAMP findings` として扱ってください。
 プロセスの詳細については [SLA 例外ハンドブックページ](/handbook/security/product-security/vulnerability-management/sla-exceptions.md)を参照してください。
 
-#### 脆弱性のトリアージ
+#### 脆弱性のトリアージ {#triaging-vulnerabilities}
 
 [私たちのポリシー](#security-policy)に一致し、関連プロジェクトで報告された項目に集中するためにフィルターを使用した脆弱性レポートを使用します。
 
@@ -249,7 +249,7 @@ Issue トラッカーで以下のラベルフィルターを使用して `SLA::B
 
 私たちはアップストリームスキャナーで報告された脆弱性をトリアージする容量が限られています。これらのプロジェクトで報告された脆弱性の継続的なトリアージはベストエフォートで行われます。
 
-##### 脆弱性のトリアージ {#triaging-vulnerabilities}
+##### 脆弱性のトリアージ {#triaging-vulnerabilities-1}
 
 [私たちのポリシー](#security-policy)に一致し、関連プロジェクトで報告された項目に集中するためにフィルターを使用した脆弱性レポートを使用します。
 
@@ -266,11 +266,11 @@ Issue トラッカーで以下のラベルフィルターを使用して `SLA::B
 
 ##### 却下できる低リスクの検出結果
 
-CVSS での深刻度の一般的な設定方法と、自動スキャナーがアプリケーションのすべてのコンテキストを持っていないため、他の環境やシナリオでは高リスクでも、私たちのユーザーには低リスクな検出結果が多くあります。コンテナはユーザープロジェクトからのコードを取り込み、そのユーザーは開発者アクセス権を持っており、コンテナは一時的で特定のパイプラインに関連しています。
+CVSS は汎用的な基準で深刻度を評価し、自動スキャナーもアプリケーションの利用状況をすべて把握できるわけではありません。そのため、別の環境や使い方ではリスクの高い検出結果でも、私たちのユーザーにとってはリスクが低いことがよくあります。コンテナが取り込むのは、ユーザー自身が開発者権限を持つプロジェクトのコードです。コンテナは一時的なもので、特定のパイプラインにひも付いています。
 
 他のケースでは、検出結果がアップストリームの依存関係またはオペレーティングシステムに関連しており、修正が利用不可能で、修正の計画もない場合があります。blocked または blocked upstream ラベルを使用してこれらの Issue をマークしてください。
 
-Issue が数リリースの間ブロックされており低リスクの場合、理由についてのメモとともに検出結果を却下することができます。関連する Issue がある場合は、アプリケーションセキュリティチームに特定の理由を通知して Issue をクローズします（該当する場合）。将来的には、これらの検出結果に関連するすべてのものを、クローズされる際に won't fix または blocked としてタグ付けしたいと思いますが、現在は Issue でのみ利用可能で検出結果には適用されません。
+Issue が数リリースの間ブロックされており低リスクの場合、理由についてのメモとともに検出結果を却下できます。関連する Issue がある場合は、アプリケーションセキュリティチームに特定の理由を通知して Issue をクローズします（該当する場合）。将来的には、これらの検出結果に関連するすべてのものを、クローズされる際に won't fix または blocked としてタグ付けしたいと思いますが、現在は Issue でのみ利用可能で検出結果には適用されません。
 
 以下のクラスのコンテナスキャン脆弱性は低リスクと考えられます:
 
@@ -312,7 +312,7 @@ Issue が数リリースの間ブロックされており低リスクの場合�
 /label ~security ~"type::bug" ~"bug::vulnerability"
 /label ~"section::sec" ~"devops::application security testing" ~"group::composition analysis"
 
-<!-- 影響を受けるプロジェクトに応じて: -->
+<!-- depending on the affected project: -->
 /label ~"Category:Software Composition Analysis"
 /label ~"Category:Container Scanning"
 ```
@@ -333,8 +333,8 @@ Issue が作成されたら、追跡を容易にするために[脆弱性のリ�
 
     ```text
     <!--
-    以下の深刻度の 1 つを選択
-    参照: https://handbook.gitlab.com/handbook/product-development/how-we-work/issue-triage/#severity
+    Select one of the following severities
+    Ref: https://handbook.gitlab.com/handbook/product-development/how-we-work/issue-triage/#severity
     -->
     /label ~"severity::1"
     /severity S1
@@ -349,8 +349,8 @@ Issue が作成されたら、追跡を容易にするために[脆弱性のリ�
     /severity S4
 
     <!--
-    以下の優先度の 1 つを選択
-    参照: https://handbook.gitlab.com/handbook/product-development/how-we-work/issue-triage/#priority
+    Select one of the following priorities
+    Ref: https://handbook.gitlab.com/handbook/product-development/how-we-work/issue-triage/#priority
     -->
     /label ~"priority::1"
     /label ~"priority::2"
@@ -360,7 +360,7 @@ Issue が作成されたら、追跡を容易にするために[脆弱性のリ�
     /label ~"section::sec" ~"devops::application security testing" ~"group::composition analysis" ~"type::bug" ~"bug::availability"
 
     <!--
-    以下のカテゴリの 1 つを選択
+    Select one of the following categories
     -->
     /label ~"Category:Dependency Scanning"
     /label ~"Category:Container Scanning"

@@ -205,7 +205,7 @@ Stitch と Fivetran は、データパイプラインの開始を自分自身で
 
 ## <i class="fas fa-clock fa-fw -text-orange"></i>オーケストレーション {#orchestration}
 
-私たちは、オーケストレーションのために Kubernetes 上の Airflow を使用しています。具体的なセットアップ／実装は [こちら](https://gitlab.com/gitlab-data/data-image)で見つけることができます。詳細については、[データインフラストラクチャ](/handbook/enterprise-data/platform/infrastructure/)ページも参照してください。
+私たちは、オーケストレーションのために Kubernetes 上の Airflow を使用しています。具体的なセットアップ／実装は [こちら](https://gitlab.com/gitlab-data/data-image)で確認できます。詳細については、[データインフラストラクチャ](/handbook/enterprise-data/platform/infrastructure/)ページも参照してください。
 
 ## <i class="fas fa-database fa-fw -text-purple"></i>データウェアハウス {#data-warehouse}
 
@@ -647,7 +647,7 @@ Permifrost を実行する前に、まず Snowflake でユーザーとロール�
 
 `📚 roles_yaml_snowflake_provisioning` CI ジョブは、1Password に保存され CI 環境変数として設定された Project Access Token を使用して、`roles.yml` への変更を MR にコミットして戻します。
 
-PAT は `snowflake_provisioning_automation` という名前で、analyticsapi@gitlab.com アカウントを使用して、['GitLab Data Team' プロジェクト](https://gitlab.com/gitlab-data/analytics)で作成されました。
+PAT は `snowflake_provisioning_automation` という名前で、 analyticsapi@gitlab.com アカウントを使用して、['GitLab Data Team' プロジェクト](https://gitlab.com/gitlab-data/analytics)で作成されました。
 
 #### snowflake_users.yml - ファイル末尾の問題 {#snowflake_usersyml---end-of-file-issue}
 
@@ -792,7 +792,7 @@ bi ツーリングのテストに使用される `bi_tool_eval` データベー�
 
 ##### Snowflake Data Share {#snowflake-data-share}
 
-Snowflake データ共有により、データベース、テーブル、セキュアビューなどのさまざまな Snowflake オブジェクトを 1 つの Snowflake アカウントから別のアカウントに共有することができます。Snowflake 共有は、Inbound と Outbound の両方になり得ます。GitLab で使用されている Inbound 共有は、Zuora Revenue などのサードパーティデータソースにアクセスするためのものです。ここで従われているメカニズムは直接共有で、データプロバイダーが特定のデータベースオブジェクトを当社の Snowflake アカウントに共有します。
+Snowflake データ共有により、データベース、テーブル、セキュアビューなどのさまざまな Snowflake オブジェクトを 1 つの Snowflake アカウントから別のアカウントに共有できます。Snowflake 共有は、Inbound と Outbound の両方になり得ます。GitLab で使用されている Inbound 共有は、Zuora Revenue などのサードパーティデータソースにアクセスするためのものです。ここで従われているメカニズムは直接共有で、データプロバイダーが特定のデータベースオブジェクトを当社の Snowflake アカウントに共有します。
 Outbound 共有は、私たちのデータをサードパーティと共有したい場合です。これには、サードパーティアカウント内に snowflake オブジェクトの outbound 共有を作成し、共有する必要がある snowflake オブジェクト（テーブル、ビュー、データベースなど）へのアクセスを外部アカウントに、Web インターフェイスまたは SQL を使用して付与することが含まれます。
 
 Snowflake データ共有は、`raw` レイヤーの拡張として見なすことができますが、シャードされ（さらに）、異なるアカウントにあります。私たちは Snowflake データ共有をデータをコピーする必要があるソースとは見ません。むしろ、`raw` レイヤーと同じように Snowflake データ共有に直接接続します（つまり、dbt で）。このアプローチにより、余分なプロセスの作成を回避でき、パイプラインがより効率的になります。
@@ -855,7 +855,7 @@ Snowflake データ共有は、`raw` レイヤーの拡張として見なすこ�
 
 この場合、STATIC データベースに新しいテーブルを作成し、`BULK UPLOAD` / `COPY` コマンドを介してそこにデータをロードしました。次に、このモデルは `PREP` レイヤーに公開されました。最終モデルは、`UNION` ステートメントを介してこのテーブルから読み取ります。
 
-この方法では、`STATIC` データベースにデータを持ち、データソースの完全リフレッシュを実行しても、この手動でアップロードされたレコードセットを含めることができます。
+この方法では、`STATIC` データベースにデータを持ち、データソースの完全リフレッシュを実行しても、この手動でアップロードされたレコードセットを含められます。
 
 この実装の例は以下にあります:
 
@@ -909,7 +909,7 @@ dbt snapshots によって生成および維持されるテーブルは、生の
 
 ### バックアップ {#backups}
 
-データプラットフォームレベルでのデータバックアップのスコープは、レポート作成と分析の目的でデータの継続性と可用性を確保することです。Snowflake または私たちの Snowflake プラットフォームでデータに予期せぬ状況が発生した場合、GitLab データチームはデータを希望する状態に回復および復元することができます。私たちのバックアップポリシーでは、予期せぬイベントのリスクと緩和されたソリューションの影響のバランスを見つけようとしました。
+データプラットフォームレベルでのデータバックアップのスコープは、レポート作成と分析の目的でデータの継続性と可用性を確保することです。Snowflake または私たちの Snowflake プラットフォームでデータに予期せぬ状況が発生した場合、GitLab データチームはデータを希望する状態に回復および復元できます。私たちのバックアップポリシーでは、予期せぬイベントのリスクと緩和されたソリューションの影響のバランスを見つけようとしました。
 
 注: （Snowflake）データプラットフォームは、コンプライアンス理由などのため、上流のソースシステムに対するデータアーカイブソリューションとして機能しません。データプラットフォームは、上流のソースシステムで利用可能だったまたは利用可能になっているデータに依存しています。
 
@@ -1426,7 +1426,7 @@ Google Studio でアーティファクトを作成する GitLab チームメン�
 現時点では（さらなるイテレーションと変更の対象）、ステップは以下です:
 
 1. Sales Analyst が Python ノートブック（サンプルノートブック）で作業し、プロダクション用に準備します（セル実行結果がクリアされ、ローカル変数／シークレットが残っていないことなどを確認します）
-2. Sales Analyst は、ノートブックを実行すべきスケジュールに応じて、対応するフォルダにノートブックとそのそれぞれのクエリをアップロードします。https://gitlab.com/gitlab-data/analytics/-/tree/master/sales_analytics_notebooks の下にある利用可能なスケジュール（およびしたがってフォルダ）は:
+2. Sales Analyst は、ノートブックを実行すべきスケジュールに応じて、対応するフォルダにノートブックとそのそれぞれのクエリをアップロードします。 https://gitlab.com/gitlab-data/analytics/-/tree/master/sales_analytics_notebooks の下にある利用可能なスケジュール（およびしたがってフォルダ）は:
 
     * daily - 日次 6AM
     * weekly - 毎週月曜日 6AM
@@ -1435,7 +1435,7 @@ Google Studio でアーティファクトを作成する GitLab チームメン�
 
 これは、各スケジュールに対する 1 つの主要 DAG（合計 4 つ）を作成することで実装されており、そのスケジュールに対するノートブック数と同じだけのタスクで構成されます。新しいタスクは、ノートブックがリポジトリにコミットされるときに、DAG に動的に追加されます。
 
-DAG のコードは [gitlab-data/analytics プロジェクトの Sales Analytics DAG](https://gitlab.com/gitlab-data/analytics/-/tree/master/dags/sales_analytics)で見つけることができます。
+DAG のコードは [gitlab-data/analytics プロジェクトの Sales Analytics DAG](https://gitlab.com/gitlab-data/analytics/-/tree/master/dags/sales_analytics)で確認できます。
 
 #### 例 {#example}
 
@@ -1445,7 +1445,7 @@ DAG のコードは [gitlab-data/analytics プロジェクトの Sales Analytics
 
 このデータを Tableau で利用可能にするには、プロダクションデータベースのビューとして公開するため、`PROD.WORKSPACE_SALES` スキーマの下に `dbt` モデルを書く必要があります。
 
-そのため、Sales Analyst は、[gitlab-data/analytics](https://gitlab.com/gitlab-data/analytics)プロジェクトに直接 MR をオープンするか、このプロジェクトで Issue を作成して、データプラットフォームエンジニアが必要な dbt モデルを実装することができます。
+そのため、Sales Analyst は、[gitlab-data/analytics](https://gitlab.com/gitlab-data/analytics)プロジェクトに直接 MR をオープンするか、このプロジェクトで Issue を作成して、データプラットフォームエンジニアが必要な dbt モデルを実装できます。
 
 これらのスケジュールの希望する曜日／時間を変更するには、Sales Analyst は [gitlab-data/analytics](https://gitlab.com/gitlab-data/analytics)プロジェクトで Issue をオープンできます。
 
@@ -1500,7 +1500,7 @@ GCP チームは、ユーザー／GCP プロジェクトの作成をサポート
 [Sales Systems](/handbook/sales/field-operations/sales-systems/)チームは、Snowflake に対して 1 日に複数回同じクエリを実行し、そのデータを Salesforce にロードする必要があります。
 
 データチームは、Sales Analytics チームがデータをマニュアルでダウンロードして Salesforce にアップロードする代わりにこのプロセスを自動化できるように、API ユーザーを提供しました。
-このユースケースの詳細は、元の Issue [#15456](https://gitlab.com/gitlab-data/analytics/-/issues/15456)で見つけることができます。
+このユースケースの詳細は、元の Issue [#15456](https://gitlab.com/gitlab-data/analytics/-/issues/15456)で確認できます。
 
 データベースから引き出されたデータは、リクエストされたデータのみを厳密に公開するビューにカプセル化されており、sales systems チームは Snowflake API 経由でこのビューを直接クエリします。
 このユースケースのために Snowflake で `SALES_SYSTEMS_SNOWFLAKE_API_ROLE` という新しいロールが特定的に作成され、基礎となるビューに対する読み取りアクセスのみを持つように設定されています。

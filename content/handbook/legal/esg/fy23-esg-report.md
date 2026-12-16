@@ -118,7 +118,7 @@ GitLab の[ミッション](/handbook/company/mission/#mission)、誰もが貢�
 
 私たちの[価値観ベースの柱](/handbook/people-group/team-member-relations/#team-member-relations-philosophy)は、タレントマネジメントへのアプローチにも及びます。透明性は GitLab における私たちの価値観、文化、タレントマネジメントの重要な要素であり、GitLab でのオープンポジションの共有方法、[ベネフィット](/handbook/total-rewards/)、[ジョブディスクリプション](/job-description-library/)の明確さ、[オンボーディング](/handbook/people-group/general-onboarding/)と[オフボーディング](/handbook/people-group/offboarding/)手順、さまざまな内部グループとの接続の促進などに適用されます。私たちの[People Group](/handbook/people-group/)は、GitLab のミッションをサポートする専任チームで、GitLab にトップタレントをもたらし、チームメンバーがスキルセットを開発し微調整し、キャリアをさらに発展させるのをサポートしています。GitLab チームメンバーの学習体験を促進し、集中化するために、学習管理ソフトウェアである[LevelUp](/handbook/people-group/learning-and-development/level-up/)を通じて開発機会を提供しています。People Group はまた、チームメンバーがつながり、懸念を共有し、サポートを求めるためのリソースを提供しています。これにより、安全で透明性のある作業環境の作成に貢献しています。
 
-GitLab におけるタレントマネジメントの成功は、人材の採用と定着の管理の成功の直接の結果です。FY23 では、一貫した面接体験を確保し、多様な人々の参加を増やし、長期的なパートナーシップを確立し、リクルートメントのベストプラクティスを正式化するための新規および改良ポリシーを確立しました。リクルートメントプロセスを強化することで、私たちは強力なタレントパイプラインを構築し続けることができます。GitLab に入社したら、私たちはチームメンバーのスキル、教育、経験の開発と強化を優先します。
+GitLab におけるタレントマネジメントの成功は、人材の採用と定着の管理の成功の直接の結果です。FY23 では、一貫した面接体験を確保し、多様な人々の参加を増やし、長期的なパートナーシップを確立し、リクルートメントのベストプラクティスを正式化するための新規および改良ポリシーを確立しました。リクルートメントプロセスを強化することで、私たちは強力なタレントパイプラインを構築し続けられます。GitLab に入社したら、私たちはチームメンバーのスキル、教育、経験の開発と強化を優先します。
 
 **リーダーの育成**
 
@@ -142,7 +142,7 @@ FY23 で、私たちは[82% の参加率](/handbook/people-group/engagement/#fy2
 
 (UN SDG #5、8、10)
 
-[Diversity, Inclusion, and Belonging](/handbook/company/culture/inclusion/#what-we-are-doing-with-diversity-inclusion--belonging)（DIB）は GitLab の成功の基本であり、そのため、私たちのコアバリューの 1 つです。私たちは、私たちが行うすべてに Diversity, Inclusion, and Belonging の価値観を組み込んでいます – それは GitLab の一側面ではなく、それは GitLab です。グローバル企業として、私たちはユーザーを代表するチームを目指しています。そのため、私たちは、自然に透明性があり、誰もが歓迎されている空間を醸成する仕事環境を作ることを目指しています。私たちは、人々が完全な自分自身でいられ、能力の最大限まで貢献できる仕事文化を促進することを固く信じています。人々が本物の自分を持ってきて歓迎されていると感じるとき、人々は私たちの価値観を受け入れて貢献し、コラボレートします。本物のコラボレーションは、革新的なソリューションと強化された効率性をもたらし、顧客のニーズに応えることを可能にします。
+[Diversity, Inclusion, and Belonging](/handbook/company/culture/inclusion/#what-we-are-doing-with-diversity-inclusion--belonging)（DIB）は GitLab の成功に欠かせない、私たちのコアバリューの 1 つです。DIB は GitLab そのものであり、私たちはあらゆる活動にこのバリューを取り入れています。世界中で事業を展開する企業として、ユーザーの多様性を反映したチームを目指しています。そのために、透明性が高く、誰もが歓迎される職場づくりに取り組んでいます。誰もが自分らしく働き、持てる力を存分に発揮できる文化を育てることが大切だと確信しています。ありのままの自分を受け入れてもらえると感じると、人は私たちのバリューを実践し、進んで力を貸し合うようになります。心から協力し合うことで、斬新な解決策が生まれ、仕事の効率も上がり、お客様のニーズに応えられます。
 
 GitLab では、誰もが貢献できると考えています。これが DIB への私たちのアプローチを形作っています。Diversity, Inclusion and Belonging Team は、A.D.A.P.T の頭字語に基づくスケーラブルな戦略を構築しています。これは、Action、Do Good、Accountable、Policies、Transparency を意味します。
 
@@ -375,7 +375,7 @@ GitLab は、チームメンバーが合法かつ倫理的にビジネスを行�
 
 ### お問い合わせ {#contact}
 
-GitLab の ESG レポートとデータに関する質問については、ESG@GitLab.com にお問い合わせください。
+GitLab の ESG レポートとデータに関する質問については、 ESG@GitLab.com にお問い合わせください。
 
 ### 将来予想に関する記述 {#forward-looking-statement}
 

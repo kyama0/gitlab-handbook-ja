@@ -100,7 +100,7 @@ Issue の仕様をより明確にする必要があります。
 
 私たちは[当事者意識](/handbook/company/operating-principles/#ownership-mindset)という行動原則に従います。作業に最も近い人が、その作業について意思決定し、結果に責任を持ちます。また、私たち自身の活動量ではなく、[顧客の成果](/handbook/company/operating-principles/#customer-outcomes)で自分たちを評価します。
 スケジュールされていない重要な作業を見つけたら、[スケジュールへの追加を依頼](/handbook/engineering/workflow/#requesting-something-to-be-scheduled)するか、
-自分で提案に取り組むことができます。自分にアサインし、[#g_work_items](https://gitlab.slack.com/archives/g_work_items)で共有してください。
+自分で提案に取り組めます。自分にアサインし、[#g_work_items](https://gitlab.slack.com/archives/g_work_items)で共有してください。
 
 ## 便利なリンク {#useful-links}
 

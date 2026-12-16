@@ -24,7 +24,7 @@ lastmod: "2025-04-28T10:53:04-07:00"
 
 ## 動機
 
-セルフホスト LLM モデルにより、顧客は [GitLab Duo 機能](https://docs.gitlab.com/ee/user/ai_features.html)のためのエンタープライズホスト LLM バックエンドへのリクエストのエンドツーエンドの送信を管理し、すべてのリクエストを自社のエンタープライズネットワーク内に保持することができます。GitLab はデフォルトの LLM バックエンドとして GitLab の外部でホストされている Google Vertex と Anthropic を提供しています。GitLab Duo 機能の開発者は AI Gateway 経由で他の LLM の選択肢にアクセスできます。モデルとリージョンの情報の詳細については[こちら](https://gitlab.com/groups/gitlab-org/-/epics/13024#current-feature-outline)を参照してください。
+セルフホスト LLM モデルにより、顧客は [GitLab Duo 機能](https://docs.gitlab.com/ee/user/ai_features.html)のためのエンタープライズホスト LLM バックエンドへのリクエストのエンドツーエンドの送信を管理し、すべてのリクエストを自社のエンタープライズネットワーク内に保持できます。GitLab はデフォルトの LLM バックエンドとして GitLab の外部でホストされている Google Vertex と Anthropic を提供しています。GitLab Duo 機能の開発者は AI Gateway 経由で他の LLM の選択肢にアクセスできます。モデルとリージョンの情報の詳細については[こちら](https://gitlab.com/groups/gitlab-org/-/epics/13024#current-feature-outline)を参照してください。
 
 ### 目標
 

@@ -206,7 +206,7 @@ GitLab AI Gateway と Duo Workflow Service は、独自の専用データスト�
 
 Dedicated の顧客の場合、データは GitLab Dedicated の既存のテナント隔離境界を通じて隔離されます。LangGraph チェックポイントを含むワークフロー状態は、顧客の隔離されたデータベースと Git リポジトリのインフラストラクチャ内に保存されます。
 
-#### データ転送
+#### データ転送 {#data-transfer}
 
 クライアントと GitLab Dedicated インスタンスの間で転送中のすべてのデータは暗号化されます。
 
@@ -375,7 +375,7 @@ Workflow executor が Workflow service への認証に使用する JWT は、こ
 これらの理由から、このユースケースには OAuth がより優れたプロトコルです。OAuth トークンは:
 
 1. 2 時間のみ有効です。
-1. 取り消すことができます。
+1. 取り消せます。
 1. 組み込みのリフレッシュフローを持ちます。
 1. サービス間でアクセスをフェデレートするための確立された認証パターンです。
 
@@ -517,7 +517,7 @@ POC と調査については <https://gitlab.com/gitlab-org/gitlab/-/issues/4583
 
 ### 脅威モデリング
 
-詳細かつ最新の脅威モデリングについては、https://gitlab.com/gitlab-com/gl-security/product-security/appsec/threat-models/-/blob/master/gitlab-org/AI%20features/Duo%20Workflow.md を参照してください。
+詳細かつ最新の脅威モデリングについては、 https://gitlab.com/gitlab-com/gl-security/product-security/appsec/threat-models/-/blob/master/gitlab-org/AI%20features/Duo%20Workflow.md を参照してください。
 
 ### ローカル実行のセキュリティに関する考慮事項
 
@@ -581,7 +581,7 @@ UI の状態は、UI の状態変化と API レスポンスの間の競合状態
 
 主要なアーキテクチャパターンは、入力を必要とするユーザー操作はすべて `INPUT_REQUIRED` ステータスを通過することです。これは、ツールの承認、プランの確認、その他の対話的な決定のいずれであっても、ワークフローが実行を一時停止してユーザーのレスポンスを待つための一貫したメカニズムを提供します。
 
-ローカルで実行される（IDE 実行）Flow については、アーキテクチャはワークフローを再開する前に `DuoWorkflowEvent` がキューに入れられることを期待します。このイベントは、ユーザーのレスポンスまたは入力を提供することで意思決定プロセスを導き、workflow service が適切に実行を続けるために必要なコンテキストを持つことを保証します。
+ローカル（IDE）で Flow を実行する場合、ワークフローの再開前に `DuoWorkflowEvent` をキューに入れる設計です。このイベントを通じてユーザーの回答や入力をワークフローサービスに渡します。サービスはその情報をもとに次の処理を判断し、実行を続けます。
 
 対照的に、Duo Agentic Chat はこのパターンに従いませんが、これはほぼ間違いなく望ましいアプローチです。いずれは、Flow は Duo Chat と同様のパターンを使用するように移行されるべきです。
 
@@ -623,7 +623,7 @@ Workflow の **エージェント** は、簡略化した見方では、**プロ
 
 ツール承認システムは、ツールのバケットに _agent privileges_ という名前が付けられた、バケットアプローチに基づいています。各バケットは、実装されたすべてのツールのサブセットを概説し、ユーザーは[次のセクション](#how-agent-tool-set-is-being-defined-for-each-workflow-run)で概説するプロセスに従って、それらを完全に利用可能にするか、条件付きで利用可能にできます。_Agent privileges_ は Duo Workflow Service 内の [`tools_registry`](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/blob/5e242511c27d6d981dc29f3e1871882b00dcea8f/duo_workflow_service/components/tools_registry.py#L76) で定義され、GitLab Rails の [`Workflow`](https://gitlab.com/gitlab-org/gitlab/blob/13461f57b9f087055e23651eead75cdc716c1cbb/ee/app/models/ai/duo_workflows/workflow.rb#L41) モデルに反映されます。
 
-#### 各ワークフロー実行に対してエージェントのツールセットがどのように定義されるか
+#### 各ワークフロー実行に対してエージェントのツールセットがどのように定義されるか {#how-agent-tool-set-is-being-defined-for-each-workflow-run}
 
 1. エンジニアは、ワークフローの実装中に、モデルに付与される可能性のあるすべてのツールを列挙することで、エージェントのツールセットを定義します。
 1. ワークフロー実行の作成時に、ワークフローの GitLab API [エンドポイント](https://gitlab.com/gitlab-org/gitlab/blob/467a527a7a78f45dddf547ebb86c63c6239f34f0/ee/lib/api/ai/duo_workflows/workflows.rb#L84)に `agent_privileges` を伴うリクエストが行われます。これは、ステップ 1 でエンジニアが定義したツールセットの完全な範囲を、ユーザーが付与した _agent privileges_ によって制約されるサブセットに制限します。さらに、その API リクエストには `pre_approved_agent_privileges` が含まれることがあり、これにより、エージェントは列挙されたバケットのツールを承認を求めることなく使用できます。
@@ -753,7 +753,7 @@ sequenceDiagram
 }
 ```
 
-この機能は `agent_platform_model_selection` 開発フラグによって制御され、設定の保存には `duo_agent_platform` フィーチャー設定（ID: 16）を使用します。
+この機能は `agent_platform_model_selection` 開発フラグによって制御され、設定の保存には `duo_agent_platform` 機能設定（ID: 16）を使用します。
 
 ## POC - デモ
 

@@ -328,9 +328,9 @@ Mac Runners の標準ベンチマークは [`XcodeBenchmark`](https://gitlab.com
 
 ## Runner ベンディングマシン（AWS Cloud Formation テンプレート）
 
-Partner Solution グループは、AWS での Runner デプロイ用の厳選された AWS Cloud Formation テンプレートのコレクションを ["Runner Vending Machine"](https://gitlab.com/guided-explorations/aws/gitlab-runner-autoscaling-aws-asg#easy-buttons-provided) として管理しています。
-Runner の動作やデプロイ方法を変更する際はループに入れて、これらのテンプレートを最新の状態に保てるよう連絡してください。
-担当者は [DarwinJS](https://gitlab.slack.com/team/UPCBGABMK) です。
+Partner Solution グループは、AWS に Runner をデプロイするための AWS Cloud Formation テンプレートを厳選し、["Runner Vending Machine"](https://gitlab.com/guided-explorations/aws/gitlab-runner-autoscaling-aws-asg#easy-buttons-provided)という名前で管理しています。
+テンプレートを最新の状態に保てるよう、Runner の動作やデプロイ方法を変更するときは、Partner Solution グループにも随時情報を共有しましょう。
+連絡窓口は [DarwinJS](https://gitlab.slack.com/team/UPCBGABMK)です。
 
 ## シークレット
 

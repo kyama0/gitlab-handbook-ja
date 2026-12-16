@@ -24,7 +24,7 @@ lastmod: "2026-12-11T14:01:52-08:00"
 | チケットを見たい | [Light Agent Zendesk アカウント](#requesting-a-zendesk-light-agent-account)を取得します。 |
 | 顧客がチケットを開けない（または閉じられる）  | 顧客が [サポート連絡先](https://about.gitlab.com/support/managing-support-contacts/#managing-contacts)であることを確認します。あるいは、[Zendesk にログインできない](#if-a-customer-cannot-login-to-gitlab-support-zendesk--customer-portal)のかもしれません。  |
 | 顧客がチケットについて質問している | Light Agent アカウントで Zendesk のチケットステータスを確認します。アサインされている Support Engineer に連絡するか、顧客の質問を社内ノートとして追加します。必要に応じて [Support Ticket Attention Request（STAR）](#i-want-to-escalate-a-ticket)を開けます。チケットがない場合は、[新しく開きます](#requesting-support-for-customers)。|
-| 顧客が [緊急事態](https://about.gitlab.com/support/definitions/#Definitions%20of%20Support%20Impact)に遭遇している！ | サポート対象の顧客が緊急サポートを依頼する必要がある場合、まず [緊急サポートの利用方法](https://about.gitlab.com/support/#how-to-trigger-emergency-support)に記載されているサポートポータルフォームから行うべきです。フォームが利用できない、または顧客が連絡できない場合は、**新しい** [メール](https://internal.gitlab.com/handbook/support/workflows/raising-an-emergency)（社内）を送ることもできます。問題がサポートの緊急事態の定義に該当しない場合は、[STAR](#i-want-to-escalate-a-ticket)を開くことができます。 |
+| 顧客が [緊急事態](https://about.gitlab.com/support/definitions/#Definitions%20of%20Support%20Impact)に遭遇している！ | サポート対象の顧客が緊急サポートを依頼する必要がある場合、まず [緊急サポートの利用方法](https://about.gitlab.com/support/#how-to-trigger-emergency-support)に記載されているサポートポータルフォームから行うべきです。フォームが利用できない、または顧客が連絡できない場合は、**新しい** [メール](https://internal.gitlab.com/handbook/support/workflows/raising-an-emergency)（社内）を送ることもできます。問題がサポートの緊急事態の定義に該当しない場合は、[STAR](#i-want-to-escalate-a-ticket)を開けます。 |
 | 顧客にサブスクリプションやライセンスの問題がある  | まず[リクエストの担当窓口](#who-owns-my-license-or-renewal-request)を確認してください。見積もり、注文、延長、0 ドルのサブスクリプションは、SFDC の **Request Support** から Deal Desk / Sales Support に依頼します。Support はライセンスの再送や、承認済みのライセンスやサブスクリプションを利用できない問題に対応します。顧客に[チケットを開いて](#requesting-support-for-customers)もらってください。顧客がチケットを開けない場合は、[L&R 社内リクエスト](#internal-requests)を開いてください。 |
 
 これは網羅的なリストではありません。サポートチームが対応すると思われるその他のものについては、目次を確認するか、このページを検索してください。
@@ -57,7 +57,7 @@ GitLab サポートの Slack チャンネルは、GitLab サポートのさま�
     - **注:** 顧客がすでにライセンス/サブスクリプションを所有しており、それを適用する際にエラーが発生している場合は、顧客が直接私たちにサポートチケットを開くのが最善です。
     - **注:** フォームを送信するには、[Zendesk Light Agent アカウント](#requesting-a-zendesk-light-agent-account)が必要です。すべての GitLab チームメンバーがリクエストできます。このアカウントにより、チームメンバーは Zendesk で顧客チケットを表示し、サポートチームにメモを残すこともできます。
 
-1. 顧客にチケットを開くよう依頼することが状況を悪化させるような繊細なケースでは、[Zendesk グローバル社内リクエストフォーム](https://gitlab-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=22783651259548)を介して顧客の代理でサポートチケットを開くことができます。これを行うには、`Customer Support Internal Requests` を選択し、次に `What is this request concerning?` ドロップダウンで `Create a support ticket on behalf of a prospect or customer` を選択します。提供できる情報を可能な限り使ってすべての必須フィールドを埋めてください。
+1. 顧客にチケットを開くよう依頼することが状況を悪化させるような繊細なケースでは、[Zendesk グローバル社内リクエストフォーム](https://gitlab-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=22783651259548)を介して顧客の代理でサポートチケットを開けます。これを行うには、`Customer Support Internal Requests` を選択し、次に `What is this request concerning?` ドロップダウンで `Create a support ticket on behalf of a prospect or customer` を選択します。提供できる情報を可能な限り使ってすべての必須フィールドを埋めてください。
    - **注:** このプロセスは以下には **使用しないでください**:
      - 組織のサポート連絡先の追加。この場合、顧客は自分でサポートチームに直接連絡する必要があります。
      - L&R 社内リクエスト。
@@ -490,8 +490,8 @@ Infrastructure チームが GitLab.com の管理者であり、製品の調整�
 
 ### 組織/ユーザーに関する重要な情報を追加したい {#i-want-to-add-important-information-about-the-organizationuser}
 
-Zendesk には組織とユーザーノートを保存する機能があります。Zendesk のトリガーを使用して、これらをその組織またはユーザーが送信した各チケットに入れます。組織またはユーザーのチケットに含めたい重要な情報がある場合は、組織の ID（Zendesk の組織の URL から ID をコピーすることで見つけることができます）を [こちら](https://gitlab.com/gitlab-com/support/zendesk-global/organizations/-/tree/master/organizations)で検索して MR を作成し、関連する組織のファイルに必要な変更を加えてください。
-情報が特定の期間のみ有効かどうかを必ず示してください。これによりノートにその事実を含めることができます。
+Zendesk には組織とユーザーノートを保存する機能があります。Zendesk のトリガーを使用して、これらをその組織またはユーザーが送信した各チケットに入れます。組織またはユーザーのチケットに含めたい重要な情報がある場合は、組織の ID（Zendesk の組織の URL から ID をコピーすると見つかります）を [こちら](https://gitlab.com/gitlab-com/support/zendesk-global/organizations/-/tree/master/organizations)で検索して MR を作成し、関連する組織のファイルに必要な変更を加えてください。
+情報が特定の期間のみ有効かどうかを必ず示してください。これによりノートにその事実を含められます。
 
 追加したいかもしれないノートの例:
 

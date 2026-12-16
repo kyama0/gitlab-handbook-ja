@@ -19,7 +19,7 @@ lastmod: "2025-01-09T01:20:19+00:00"
 
 >**注:** このワークフローは、ユーザーが GitLab.com の **有料サブスクリプションを保有している** 場合にのみ適用されます。
 
-1. 顧客の Salesforce アカウントを見つけます。正しい文字列は `001` で始まり、Zendesk の組織[1] の下、Zendesk チケットに自動的に投稿されたメモにリンクされている[2]、または CustomersDot[3] の **Edit** インターフェースから見つけることができます ([スクリーンショット](#screenshots) は下記)。Salesforce アカウントレコードの URL は次のようになります: `https://gitlab.my.salesforce.com/0014M00001hHV5CQAW`。
+1. 顧客の Salesforce アカウントを見つけます。正しい文字列は `001` で始まり、Zendesk の組織[1] の下、Zendesk チケットに自動的に投稿されたメモにリンクされている[2]、または CustomersDot[3] の **Edit** インターフェースから見つけられます ([スクリーンショット](#screenshots) は下記)。Salesforce アカウントレコードの URL は次のようになります: `https://gitlab.my.salesforce.com/0014M00001hHV5CQAW`。
 
 1. "Google Docs, Notes, & Attachments" セクションで、"Attach File" をクリックしてファイルをレコードにアップロードします。
 

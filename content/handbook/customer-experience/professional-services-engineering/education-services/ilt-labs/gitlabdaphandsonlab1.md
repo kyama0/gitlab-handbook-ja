@@ -2,11 +2,11 @@
 title: "GitLab Duo Agent Platform - ハンズオンラボ: 基盤フローを使用する"
 description: "このハンズオンガイドでは、GitLab で基盤フローを使用する基本を説明します。"
 upstream_path: /handbook/customer-experience/professional-services-engineering/education-services/ilt-labs/gitlabdaphandsonlab1/
-upstream_sha: 7a2e264cb798305fd5c92b586ef9fe633a730244
-translated_at: "2026-09-27T06:13:05+00:00"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+translated_at: "2026-12-15T21:11:07+00:00"
 translator: claude
 stale: false
-lastmod: "2026-09-24T21:34:11+02:00"
+lastmod: "2026-12-15T09:29:24-05:00"
 ---
 
 > 完了までの推定時間: 20 分
@@ -35,7 +35,7 @@ lastmod: "2026-09-24T21:34:11+02:00"
 
 このラボでは、エージェントが対象とするための現実的なコードベースを与えるために、事前にビルドされたサンプルプロジェクトを使用します。自分の名前空間にフォークすることで、ソースに影響を与えずに自由に変更できる個人用のコピーを取得できます。
 
-1. GitLab Swag Shop プロジェクト（https://ilt.gitlabtraining.cloud/professional-services-classes/templates/gitlab-swag-shop）に移動します。
+1. 次の URL から GitLab Swag Shop プロジェクトに移動します。 https://ilt.gitlabtraining.cloud/professional-services-classes/templates/gitlab-swag-shop
 
 1. 右上のコーナーで **Fork** をクリックします。
 
@@ -51,7 +51,7 @@ lastmod: "2026-09-24T21:34:11+02:00"
 
 まず、基盤フローが有効になっていることを確認する必要があります。この設定により、GitLab Duo がグループ内のプロジェクトで、ブランチの作成やマージリクエストの生成などのワークフローを自動化できるようになります。
 
-1. **Swag Shop DAP Workshop** プロジェクトで、**Settings > General** に移動します。
+1. **GitLab Swag Shop Flows** プロジェクトで、**Settings > General** に移動します。
 
 1. **GitLab Duo features** セクションを展開します。
 

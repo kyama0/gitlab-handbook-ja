@@ -6,7 +6,7 @@ title: パッケージアーティファクトの取り込み
 status: proposed
 creation-date: "2024-09-25"
 authors: [ "@idawson" ]
-coaches: []
+coaches: [ "" ]
 dris: [ "@idawson", "@gonzoyumo", "@dabeles" ]
 owning-stage: "~devops::application security testing"
 participating-stages: []
@@ -113,9 +113,9 @@ For long pages, consider creating a table of contents.
 2. 2 つのサブグループを作成する:
     1. `gitlab.com/gitlab-oss-package-research/source/`
     2. `gitlab.com/gitlab-oss-package-research/tools/`
-3. GitLab.com でこのサービスをデプロイするための新しいプロジェクトを作成する（https://gitlab.com/gitlab-org/secure/vulnerability-research/oss-package-research）。
+3. GitLab.com でこのサービスをデプロイするための新しいプロジェクトを作成する(https://gitlab.com/gitlab-org/secure/vulnerability-research/oss-package-research)。
 4. サービスをデプロイするための Terraform モジュールを構築する。
 5. API サービスを作成し、パッケージプロセッサ用に既に作成されたコードを取り込む。
 6. GLAD に存在するすべてのパッケージから始めて、新しいネームスペースに追加する。
 7. プルダウンされたパッケージに対してツール（Libbehave）を実行し、`gitlab.com/gitlab-oss-package-research/tools/<pkg>/` グループに各バージョンの結果を保存する。
-8. ユニークな脆弱性ページごとに advisories.gitlab.com を更新して、Libbehave の出力も含める。例えば、pypi の requests Python パッケージの v1.0.0 に対するアドバイザリが存在する場合、`https://gitlab.com/gitlab-oss-package-research/tools/pypi/requests/-/libbehave/libbehave.json?refs=v1.0.0)` に単純な HTTP リクエストを送信し、JSON 出力をアドバイザリページの出力に直接含めることができます。
+8. ユニークな脆弱性ページごとに advisories.gitlab.com を更新して、Libbehave の出力も含める。例えば、pypi の requests Python パッケージの v1.0.0 に対するアドバイザリが存在する場合、`https://gitlab.com/gitlab-oss-package-research/tools/pypi/requests/-/libbehave/libbehave.json?refs=v1.0.0)` に単純な HTTP リクエストを送信し、JSON 出力をアドバイザリページの出力に直接含められます。

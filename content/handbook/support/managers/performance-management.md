@@ -68,7 +68,7 @@ Support Engineer にとってのパフォーマンス不足とは、Engineer が
 
 あなたとマネージャーが合意したら、次のステップは以下のとおりです。
 
-- [Team Member Relations Partner をループに入れる](/handbook/leadership/underperformance/#loop-in-the-team-member-relations-partner)
+- [Team Member Relations Partner にも状況を共有する](/handbook/leadership/underperformance/#loop-in-the-team-member-relations-partner)
 - 直属の部下と話し合いを持つ:
   - [GitLab のフィードバック提供のガイドライン](/handbook/people-group/guidance-on-feedback/#all-feedback)と、受け取った追加のトレーニングをレビューする
   - チームメンバーが現在標準のパフォーマンスを発揮していないことを示す具体的な行動を特定したことを伝える (具体的な例を含む)

@@ -107,7 +107,7 @@ Self Managed サブスクリプション - [How to Add User](https://docs.gitlab
 
 Q: **お客様のサブスクリプションがいつ更新の時期になるかをどう確認できますか？**
 
-A: Account の Next Renewal Date フィールドをチェックすることで、お客様がいつ更新の時期になるかを見つけることができます。Account に複数の Subscription がある場合は、関連する Renewal Opportunity に移動し、Subscription Renewal Date を確認できます。
+A: Account の *Next Renewal Date* フィールドで、お客様の次回更新日を確認できます。Account に複数の Subscription がある場合は、該当する *Renewal Opportunity* を開き、*Subscription Renewal Date* を確認してください。
 
 Q: **お客様が GitLab.com ユーザーアカウントを Customers Portal ユーザーアカウントに正常にリンクしたかどうかをどう確認できますか？**
 

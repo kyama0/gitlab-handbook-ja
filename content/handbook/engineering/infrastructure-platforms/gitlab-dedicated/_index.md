@@ -163,7 +163,7 @@ GitLab Dedicated チームと連携するには：
     - [#g_dedicated-us-pubsec](https://gitlab.slack.com/archives/C03R5837WCV)
   - ソーシャルチャンネル [#g_dedicated-team-social](https://gitlab.slack.com/archives/C03QBGQ3K5W) は、チームとカジュアルに交流したい方なら誰でもアクセスできます
 
-### 緊急の可用性またはセキュリティイベント
+### 緊急の可用性またはセキュリティイベント {#urgent-availability-or-security-events}
 
 [Sev-1 または Sev-2 インシデント](/handbook/engineering/infrastructure-platforms/incident-management/#severities) の場合は、GitLab Dedicated のオンコールエンジニアに *ページ* してください。これをいつ使用するかについての詳細なガイダンスは[こちら](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/runbooks/on-call.md#what-is-an-emergency) で確認できます。
 
@@ -182,7 +182,7 @@ GitLab Dedicated チームと連携するには：
    1. Description: レポートの情報と連絡方法を入力
    1. *Urgency*、*Priority*、*Assign To* は設定しない
 
-### エスカレーションポリシー
+### エスカレーションポリシー {#escalation-policy}
 
 顧客サポート Issue のエスカレーションに関しては、Dedicated 顧客は優先サポートを受けるため、[Support が提供する](https://about.gitlab.com/support/definitions/#definitions-of-support-impact) セベリティの定義と同じものに従います。[可用性またはセキュリティ sev-1](/handbook/product-development/how-we-work/issue-triage/#severity) イベントの場合のみ、Support レベルで Sev-1 にエスカレーションできます。「通常業務」の設定変更は sev-1 にエスカレーションできません。sev-1 の場合は、これらのインシデントが顧客への可用性 SLA コミットメントに影響する可能性があるため、オンコールエンジニアを関与させます。Sev-2 以下は通常の営業時間中にチームが対応します。サポートチケットの一環として特定された修正が即座に適用される必要がある場合は「緊急メンテナンス」と見なされ、通常のメンテナンスウィンドウ外で実施できます。その他すべての修正は次回の利用可能なメンテナンスウィンドウ中に行われます。
 
@@ -197,7 +197,7 @@ Dedicated 内で現在サポートされていない機能をリクエストす�
 
 - オンボーディング中（インスタンス引き渡し前）
   - プラットフォームにオンボーディングする新しい顧客をサポートするために、SRE を 1 名配置します。SRE はオンボーディング日（顧客契約に記載されている `start date`）の 1 週間前から対応可能で、環境に必要な設定変更を行います。
-  - オンボーディング中に設定変更をリクエストするには、共有コラボレーションプロジェクトで新しい Issue を開くことができます。PM が顧客のリクエストを受け取り、Dedicated チームプロジェクト内で Issue を作成し、プロジェクトワークフローに従ってラベルを付け、担当の SRE を `@`メンションします。SRE は Issue を自分に割り当てて変更を実施します。
+  - オンボーディング中に設定変更をリクエストするには、共有コラボレーションプロジェクトで新しい Issue を開けます。PM が顧客のリクエストを受け取り、Dedicated チームプロジェクト内で Issue を作成し、プロジェクトワークフローに従ってラベルを付け、担当の SRE を `@`メンションします。SRE は Issue を自分に割り当てて変更を実施します。
   - なお、オンボーディング中の設定変更は、まだ契約上の開始日前であるため、Dedicated チームにエスカレーションできません。[エスカレーションポリシー](#escalation-policy) の詳細については以下を参照してください。
 - インスタンス引き渡し後
   - `start date` 後に必要な設定変更は、次の利用可能な週次メンテナンスウィンドウでバッチ処理されます。メンテナンスウィンドウ開始の 2 営業日前が変更の締め切りです。
@@ -280,10 +280,10 @@ GitLab Dedicated はテナント環境に対する厳格な[アクセス制御](
 ### GitLab Dedicated への製品修正の迅速な取り込み
 
 
-{{% alert title="Note" color="info" %}}
+{{% alert title="注記" color="info" %}}
+
 このセクションは、GitLab Dedicated インシデント管理プロセスページが利用可能になった際にそこへ移動される予定です。
 {{% /alert %}}
-
 
 製品修正が GitLab Dedicated のインシデントや
 [顧客エスカレーション](#escalation-policy) を解決するために導入されることがあります。
@@ -294,7 +294,7 @@ GitLab Dedicated はテナント環境に対する厳格な[アクセス制御](
 [バックポートリクエストプロセス](/handbook/engineering/releases/backports/) を使用して
 製品修正を許容できる時間枠内に GitLab Dedicated 環境にデプロイできる GitLab バージョンへのバックポートをリクエストしてください。
 
-## 作業方法
+## 作業方法 {#how-we-work}
 
 GitLab Dedicated は GitLab 内および広い市場で高い注目を集めています。また、複雑なサービス提供でもあります。その結果、Dedicated チームは自チームの作業と外部・内部のステークホルダーの期待を管理する必要があります。以下のセクションでは、チームが効率的かつ効果的に作業するために採用したプロセスとツールについて説明します。
 
@@ -304,7 +304,7 @@ GitLab Dedicated は GitLab 内および広い市場で高い注目を集めて�
 
 以下のプロセスはすべてのチームメンバーが理解し、自分たちで責任を持つことが重要です。
 
-### ミーティングと定期通話
+### ミーティングと定期通話 {#meetings-and-scheduled-calls}
 
 私たちは、[プロジェクト管理セクション](#project-management) で説明されているプロジェクト Issue トラッカー内で非同期的に作業することを優先しています。
 
@@ -358,7 +358,7 @@ GitLab の [機密レベル](/handbook/communication/confidentiality-levels/) �
 | 公開コラボレーション | Issue（SIRT Issue を含む）、エピック、録画通話へのコラボレーション | <ul><li>顧客名を公開で使用することを避ける。代わりに内部メモを使用するか、誰もが Switchboard にアクセスできるわけではないことを覚えておきながら、識別に役立つアクセス可能な内部リンクを提供する</li><li>録画通話で顧客名が言及された場合、動画をプライベートに設定し、YouTube の説明に理由を記載する</li></ul> |
 | 実装レベル | Tech Stack 内でコードネームを tenant_id にマッピングする必要がある場合 | <ul><li>このユースケースには内部コードネームを使用する。</li><li>Switchboard が内部コードネームの SSOT。</ul></li> |
 
-### GitLab グループ階層
+### GitLab グループ階層 {#gitlab-group-hierarchy}
 
 GitLab Dedicated プロジェクトに携わるチームメンバーを論理的に整理するために [GitLab グループ](https://docs.gitlab.com/ee/user/group/#groups) を使用しています。
 グループは以下のユースケースをカバーしています：
@@ -373,7 +373,7 @@ GitLab Dedicated プロジェクトに携わるチームメンバーを論理的
     - `reviewers` GitLab グループアクセスは、永続的なチームメンバー、外部コントラクター、借用中のチームメンバーなどに付与されます。この GitLab グループタイプはマージ権限のないユーザーを区別するために使用されます。初期レビューはこのグループにリクエストすることが推奨されます。例えば、クイックアクション `/assign_reviewer @gitlab-dedicated/switchboard/reviewers` を使用します
     - `maintainers` GitLab グループは永続的なチームメンバーのみに付与されます。このグループにはマージ権限があり、[CODEOWNERS 承認ルール](https://docs.gitlab.com/ee/user/project/codeowners/#code-owners) を通じてアクセスが付与されます。チームメンバーは [Dedicated Maintainer Training](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/.gitlab/issue_templates/maintainer_training.md)（内部のみ）で定義された要件を満たした後、`maintainer` サブグループにオンボーディングされます
 
-### プロジェクト管理
+### プロジェクト管理 {#project-management}
 
 作業を整理するためにエピック、Issue、Issue/エピックボードを使用しており、これらは互いを補完し合います。
 
@@ -385,7 +385,7 @@ GitLab Dedicated プロジェクトに携わるチームメンバーを論理的
 1. [Switchboard エピック（現在の四半期にスコープ）](https://gitlab.com/groups/gitlab-com/gl-infra/gitlab-dedicated/-/epics/405)
 1. [US Public Sector エピック](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/876)
 
-#### エピック階層
+#### エピック階層 {#epic-hierarchy}
 
 より大きなエピックを小さな部分に分割するためにサブエピックを使用します。
 
@@ -421,7 +421,7 @@ click J "https://gitlab.com/groups/gitlab-com/gl-infra/gitlab-dedicated/-/epics/
 
 1. エンジニアリングエピック DRI は [GitLab Dedicated エピック](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/479) の子エピック内に記載されています。
 
-#### エピックオーナーの責任
+#### エピックオーナーの責任 {#epic-owner-responsibilities}
 
 DRI は以下を行う必要があります：
 
@@ -431,14 +431,14 @@ DRI は以下を行う必要があります：
 
 プロジェクト全体を通じて、DRI はエピックの説明と構造を継続的に調整して、プロジェクトの現在の状態を最新に保つ必要があります。
 
-#### エピック構造
+#### エピック構造 {#epic-structure}
 
 各エピックと子サブエピックには以下が含まれている必要があります：
 
 **説明**（TBD エピックテンプレートを作成）
 
 1. このエピックに責任を持つ **DRI**。
-1. エピックを理解しようとしている人々にコンテキストを提供するための問題ステートメントを含む **背景**。
+1. **背景**。エピックの趣旨が伝わるように、どのような問題を解決したいのかを明記します。
 1. エピックの具体的な目標の **終了基準**。
 1. **ステータス yyyy-mm-dd** は説明の最後の見出しである必要があります。
     1. これにより、エピックに関心のある人々が、エピックに添付されたすべてのコメントや Issue を読まずに最新のステータスを確認できます。
@@ -500,10 +500,10 @@ Dedicated チームのプロジェクトはアジャイル的な方法論を使�
 1. Issue を正しいエピックに追加する。
 
 ```txt
-# 正しい親エピックを確認する。
+# Ensure the correct parent epic.
 /epic &XXX
 
-# プロジェクトラベルでラベル付けする。
+# Label with a project label.
 # /label ~"Hosted Runners for GitLab Dedicated"
 
 /label ~"group::environment automation" ~"workflow-infra::Triage"
@@ -516,11 +516,11 @@ Issue ボードはすべての進行中の作業の進捗を追跡します。
 
 単一のボードでは、Issue を `workflow-infra::Triage` から `workflow-infra::Done` 状態に移動させることが目標です。各ワークフローラベルは [ワークフローラベル](#workflow-labels) セクションで説明されている特別な意味を持っています。
 
-### ステータス更新
+### ステータス更新 {#status-updates}
 
 GitLab Dedicated に関連するすべての作業のステータスは、トップレベルの [GitLab Dedicated エピック](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/479) の説明に一目でわかるように維持されています。
 
-#### ステータス更新プロセス
+#### ステータス更新プロセス {#status-update-process}
 
 両方のエンジニアリングクロスファンクショナル DRI は、[プラットフォームのプロジェクト管理](/handbook/engineering/infrastructure-platforms/project-management/#project-management-in-platforms) との整合性を確保するために、以下のプロセスに従って DRI のエピックの週次更新を提供する必要があります：
 
@@ -541,7 +541,7 @@ GitLab Dedicated に関連するすべての作業のステータスは、トッ
 
 1. ステータス更新は翌週のイニシアチブステータス更新とイニシアチブレポートに組み込まれます。
 
-#### ステータス更新の自動化
+#### ステータス更新の自動化 {#status-update-automation}
 
 ステータス更新は、[エピック Issue サマリープロジェクト](https://gitlab.com/gitlab-com/gl-infra/epic-issue-summaries) を実行しているボットを使用して自動生成され、[GitLab Dedicated トップレベルエピック](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/479) の説明に追加されます。
 
@@ -585,7 +585,7 @@ GitLab Dedicated に関連するすべての作業のステータスは、トッ
 
 誰でも Dedicated のブループリントに貢献できます。マージ前に必ず Staff+ の承認があることを確認してください。
 
-### マージリクエスト
+### マージリクエスト {#merge-requests}
 
 GitLab Dedicated チームは [マージリクエストから始める](/handbook/communication/#start-with-a-merge-request) というカンパニーの原則を尊重しています。
 
@@ -618,7 +618,7 @@ GitLab Dedicated チームは [マージリクエストから始める](/handboo
 1. 迅速な修正がより多くの問題を引き起こし、元の変更のコンテキストで追跡しにくい迅速な修正の連鎖を生み出すことは珍しくありません。
 1. 他のチームメンバーが修正の可用性に依存していない場合、レッドビルドを引き起こした問題の修正はよりストレスが少なくなります。
 
-#### MR レビュアー
+#### MR レビュアー {#merge-request-reviewers}
 
 GitLab Dedicated は、[コードレビューガイドラインドキュメント](https://docs.gitlab.com/ee/development/code_review.html#dogfooding-the-reviewers-feature) に文書化されている標準的な GitLab の実践と同じパターンで作成者/レビュアーの割り当てを行います。
 
@@ -633,7 +633,7 @@ GitLab Dedicated は、[コードレビューガイドラインドキュメン�
     - プロジェクトを進め続けるために、1 営業日以内にレビューリクエストに応答し、2 営業日以内にレビューを完了することを目指してください。
     - レビュアーがタイムラインを守れない場合、または他のレビューリクエストが多すぎる場合は、他の人にレビューを引き受けてもらうように依頼しても構いません。
 
-#### MR のスレッドを解決する
+#### MR のスレッドを解決する {#resolving-threads-on-a-merge-request}
 
 MR 作成者として、レビュアーが返答する機会を得る前にディスカッションを解決済みとしてマークしないでください。一般的に、レビュアーが MR をまだ承認していない場合で、スレッドが些細でない場合は、そのコメントを解決済みとしてマークせず、次のレビューラウンド中にレビュアーが返答を確認して適切に解決できるようにしてください。レビュアーが MR を承認したが、コメントが未解決のままである場合は、マージ前にコメントを解決することが一般的に許容されます。
 
@@ -656,7 +656,7 @@ MR 作成者として、レビュアーが返答する機会を得る前にデ�
 1. 回避策を説明するコードにコメントを追加し、フォローアップ Issue へのリンクを追加する。例えば [`pyyaml` バグの回避策](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/instrumentor/-/merge_requests/1873/diffs)
 1. 一時的な回避策がメンテナンスウィンドウ中に SRE がスクリプトを実行する場合は、triage-ops の [tooling-upgrade-toil](https://gitlab.com/gitlab-com/gl-infra/triage-ops/-/blob/master/policies/gitlab-dedicated/tooling-upgrade-toil.yml#L55) ポリシーにアクションを追加する
 
-### ラベル
+### ラベル {#labels}
 
 よく使用されるラベル：
 
@@ -668,7 +668,7 @@ MR 作成者として、レビュアーが返答する機会を得る前にデ�
 
 `group::environment automation` ラベルは、グループレベルのラベルが適用されたチームに適用可能な Issue をより簡単にフィルタリングできるようにするために使用されます。
 
-#### エピックラベル
+#### エピックラベル {#epics-labels}
 
 エピックと子エピックには以下のラベルを含める必要があります：
 
@@ -677,7 +677,7 @@ MR 作成者として、レビュアーが返答する機会を得る前にデ�
 1. 関連するすべての GitLab Dedicated チームラベル
 1. エピックが `workflow-infra::In Progress` とラベル付けされている場合、エピック DRI によってヘルスステータスラベルを適用する必要があります。（`health::on track`、`health::needs attention`、`health::at risk`。このラベルはステータス更新の一部として定期的に更新されます。）
 
-#### ワークフローラベル
+#### ワークフローラベル {#workflow-labels}
 
 作業の異なる段階を追跡するためにスコープされたワークフローラベルを活用しています。
 

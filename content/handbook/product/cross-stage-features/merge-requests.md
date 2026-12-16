@@ -2,11 +2,11 @@
 title: マージリクエスト体験における協業
 description: "マージリクエスト体験に貢献するための協業プロセスとドキュメント"
 upstream_path: /handbook/product/cross-stage-features/merge-requests/
-upstream_sha: 1e195b58b9f249ff10bd0e705106c320fee86141
-translated_at: "2026-05-13T12:00:00Z"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+translated_at: "2026-12-15T21:09:47+00:00"
 translator: claude
 stale: false
-lastmod: "2025-07-02T12:41:38-07:00"
+lastmod: "2026-12-15T14:16:55-05:00"
 ---
 
 ## 背景 {#background}
@@ -98,7 +98,7 @@ MR 体験のいくつかの領域は、さまざまなグループからイン�
 | Design | R | A | あなたのグループはこのフェーズで必要な作業を行う **Responsible** ですが、私たちは成果に対して **Accountable** です。つまり成果を承認します。これは、私たちが最終的に、_ユーザー_ だけでなく、変更によって影響を受けたり将来それを活用したい _他のコントリビューター_ にとっても、一貫性のある MR 体験に責任を負っているからです。 |
 | Solution validation | R | A | 前のフェーズと同じです。 |
 | Plan | R,A | C | 私たちはあなたのグループが物事を分解し、他のグループとの調整を行うのを支援します (例えば、別のグループが同時に「競合する」変更を入れている可能性があります)。 |
-| Develop & Test | R | A | _Design_ フェーズと同様に、私たちは _開発者_ 体験にも責任を負っているため、このフェーズでも **Accountable** です。これは、私たちが「[ドメインエキスパート](https://docs.gitlab.com/development/code_review/#domain-experts) を持つメンテナーへの要請をデフォルトにする」ためです ([コードレビューガイドライン](https://docs.gitlab.com/development/code_review/#the-responsibility-of-the-reviewer) より)。 |
+| Develop & Test | R | A | _Design_ フェーズと同様に、私たちは _開発者_ 体験にも責任を負っているため、このフェーズでも **Accountable** です。個々のマージリクエストのレビューは、[リスクに基づくレビューモデル](/handbook/engineering/workflow/code-review/#risk-based-review)と[コードレビューガイドライン](https://docs.gitlab.com/development/code_review/)に従います。 |
 | Launch | R,A | I |  |
 | Improve | R,A | I |  |
 | **(オプション) 新しいコントリビューションフレームワークの開始** | R | A | 製品開発フローの最中または後で、[新しいコントリビューションフレームワークが必要な場合](#need-for-a-contribution-framework)、あなたのグループはそれを開始する **Responsible** を持ちます。私たちはフレームワークを承認し、将来のコントリビューターが持続可能に活用できることを確保します。 |

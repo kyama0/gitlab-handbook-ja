@@ -39,7 +39,7 @@ lastmod: "2026-10-30T14:17:26-04:00"
 ### 事前作業とミーティング開始 {#pre-work-and-meeting-kick-off}
 
 1. 事前読み取り/視聴または事前作業の資料は、少なくとも 24 時間前に参加者にメールで送信してください。
-1. ミーティングのホスト（[DRI](/handbook/people-group/directly-responsible-individuals/)）はミーティングの最初の 1 〜 2 分で重要なポイントとコンテキストを要約することができますが、[ミーティングのほとんどはプレゼンテーションであるべきではありません](/handbook/communication/#few-meetings-with-presentations)。
+1. ミーティングの主催者（[DRI](/handbook/people-group/directly-responsible-individuals/)）は、冒頭の 1 〜 2 分で要点と背景を説明しても構いません。ただし、[ミーティングをプレゼンテーションの場にするのは例外にとどめましょう](/handbook/communication/#few-meetings-with-presentations)。
 1. 質問は予定されたミーティング時間の前に書き留めてリストにしてください。これにより質問の質が向上する傾向があります。
 
 ### ミーティング中のメモ取りと構造 {#note-taking-and-structure-during-the-meeting}

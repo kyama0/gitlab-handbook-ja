@@ -33,4 +33,4 @@ Staff+ エンジニアとして、エンジニアリングで起きているこ�
 
 ## ブッククラブ
 
-私たちはブッククラブを開催しました: [The Staff Engineer's Path](https://gitlab.com/gitlab-com/books-clubs/combined-book-clubs/-/issues/45)（内部リンク）。そこでさらなるリソースを見つけることができます。
+私たちはブッククラブを開催しました: [The Staff Engineer's Path](https://gitlab.com/gitlab-com/books-clubs/combined-book-clubs/-/issues/45)（内部リンク）。そこでさらなるリソースを見つけられます。

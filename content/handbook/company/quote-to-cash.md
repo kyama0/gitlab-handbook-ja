@@ -289,7 +289,7 @@ Zuora は[Zuora のビリングオブジェクトモデル](https://knowledgecen
 
 ![Zuora Salesforce ERD](/images/company/zuora_salesforce_erd.jpeg)
 
-### 請求アカウントマスターデータオブジェクト
+### 請求アカウントマスターデータオブジェクト {#billing-account-master-data-object}
 
 `BillingAccount`は、支払い顧客の最も重要なアカウント情報（連絡先情報、支払い条件、支払い方法など）を保持するコアビジネスエンティティです。この情報は、サブスクリプション、修正、請求書や支払いなどのトランザクションを追跡するために使用されます。このマスターデータオブジェクトのデータは、有料顧客の請求情報をよりよく理解するため、いくつかの GTM、製品使用状況、データサイエンスの傾向モデルで積極的に使用されています。
 
@@ -360,11 +360,11 @@ Zuora のデータ構造をより反映させるために、CustomersDot のデ�
 - `vat_code`
 - `salesforce_account_id`
 
-さらに、`CustomersDotBillingAccount`と`CustomersDotUser`モデル間に結合テーブル（例：`billing_account_memberships`テーブル）を追加することで、`CustomersDotBillingAccount`が複数の`CustomersDotUser`を持てるようになります。同様に、`CustomersDotUser`は多くの`CustomersDotBillingAccount`に関連付けることができます。
+さらに、`CustomersDotBillingAccount`と`CustomersDotUser`モデル間に結合テーブル（例：`billing_account_memberships`テーブル）を追加することで、`CustomersDotBillingAccount`が複数の`CustomersDotUser`を持てるようになります。同様に、`CustomersDotUser`は多くの`CustomersDotBillingAccount`に関連付けられます。
 
-このデータ構造で、CDot は`CustomersDotBillingAccount`と`CustomersDotUser`のデータ構造を、CDot のユーザーが`ZuoraAccount`のサブスクリプションを表示/管理するためのアクセス権を持つべきかどうかを判断する方法として考慮する必要があります。CDot は Zuora に依存して、`ZuoraAccount`のコンタクトが誰であるか、およびそのメタデータ（名前、住所など）のソースオブトゥルースを提供することができます。
+このデータ構造で、CDot は`CustomersDotBillingAccount`と`CustomersDotUser`のデータ構造を、CDot のユーザーが`ZuoraAccount`のサブスクリプションを表示/管理するためのアクセス権を持つべきかどうかを判断する方法として考慮する必要があります。CDot は Zuora に依存して、`ZuoraAccount`のコンタクトが誰であるか、およびそのメタデータ（名前、住所など）のソースオブトゥルースを提供できます。
 
-現在、CDot はサブスクリプションアカウントに関連する SoldTo コンタクト用の`CustomersDotUser`レコードを作成します。このエピックでは、同じサブスクリプションアカウントの BillTo コンタクト用にも`CustomersDotUser`レコードを作成することができますが、これは要件ではありません。これにより、両方のタイプのコンタクトが CDot にログインしてアカウントのサブスクリプションを管理できるようになります。
+現在、CDot はサブスクリプションアカウントに関連する SoldTo コンタクト用の`CustomersDotUser`レコードを作成します。このエピックでは、同じサブスクリプションアカウントの BillTo コンタクト用にも`CustomersDotUser`レコードを作成できますが、これは要件ではありません。これにより、両方のタイプのコンタクトが CDot にログインしてアカウントのサブスクリプションを管理できるようになります。
 
 #### CustomersDot User をなぜ CustomersDot BillingAccount と多数関連付けられるようにするのか？
 
@@ -415,7 +415,7 @@ CustomersDot の唯一のサインインオプションとして GitLab.com SSO 
 
 Quote to Cash システムから Snowflake へデータを抽出し、dbt を使用してレポートと分析のためのデータモデルに変換します。
 
-#### データアーキテクチャ計画
+#### データアーキテクチャ計画 {#data-architecture-plan}
 
 Fulfillment チームは Quote 2 Cash システム、特に CustomersDot を、より高い信頼性、持続可能性、柔軟性を促進する方法で再アーキテクチャを進めています。新しいアーキテクチャの重要な成果の 1 つは、CustomerDot、Zuora、Salesforce 間で同じ顧客定義を持つことです。この定義は Zuora の BillingAccount に基づいており、顧客のキーは billing_account_id です。CustomersDot データテーブルに顧客定義を整合させるために、Snowflake と dbt のデータモデルを再アーキテクチャする必要があります。Zuora と Salesforce システムをモデル化して構築されたデータモデルは正しい顧客定義を持っており、現時点ではそれらのモデルの再アーキテクチャは不要です。
 

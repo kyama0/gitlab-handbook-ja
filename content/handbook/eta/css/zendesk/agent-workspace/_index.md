@@ -101,7 +101,7 @@ Enhance Writing では、チケットコメントの展開、簡略化、トー�
 
 ## 検索
 
-上部ナビゲーションバーの検索アイコンをクリックすると、グローバル検索インターフェースが開き、エージェントは Zendesk 全体でチケット、ユーザー、組織を見つけることができます。[Zendesk Support の高度な検索を使用する](https://support.zendesk.com/hc/en-us/articles/4408835086106-Using-Zendesk-Support-advanced-search)を参照してください。
+上部ナビゲーションバーの検索アイコンをクリックすると、グローバル検索インターフェースが開き、エージェントは Zendesk 全体でチケット、ユーザー、組織を見つけられます。[Zendesk Support の高度な検索を使用する](https://support.zendesk.com/hc/en-us/articles/4408835086106-Using-Zendesk-Support-advanced-search)を参照してください。
 
 ## プロフィールメニュー
 
@@ -139,7 +139,7 @@ Zendesk アプリはエージェントの機能を拡張し、コンテキスト
 
 [ビュー内のチケットを操作する](https://support.zendesk.com/hc/en-us/articles/4408829483930-Accessing-your-views-of-tickets)を参照してください。
 
-## チケットを翻訳する
+## チケットを翻訳する {#translating-tickets}
 
 ### 概要
  

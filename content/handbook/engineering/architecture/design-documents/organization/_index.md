@@ -147,7 +147,7 @@ Organization 内で User がどのように管理されるかの詳細につい�
 
 ## 可視性 {#visibility}
 
-Organization はパブリックまたはプライベートにできます。パブリックな Organization は誰もが見ることができます。パブリックおよびプライベートな Group と Project を含めることができます。プライベートな Organization は、その Organization の Organization user だけが見ることができます。プライベートな Group と Project のみを含めることができます。
+Organization はパブリックまたはプライベートにできます。パブリックな Organization は誰もが見ることができます。パブリックおよびプライベートな Group と Project を含められます。プライベートな Organization は、その Organization の Organization user だけが見ることができます。プライベートな Group と Project のみを含められます。
 
 将来的には、Organization は Group と Project に対する内部（internal）可視性設定を追加で持つようになります。これにより、そこに含まれる User だけが見られる内部 Organization を導入できます。これは、Organization に属する User だけが次のものを見られることを意味します。
 
@@ -266,8 +266,8 @@ Organization user 管理とダッシュボードを含む、Organization のユ�
   - Organization はパブリックまたはプライベートにできます。
   - Default Organization はパブリックです。
   - `/explore` のような Organization 固有でないエンドポイントへのリクエストは、デフォルトで default organization になります。このようなエンドポイントを代わりに Nil コンテキストへ解決すべきかどうかは、ルートごとに決める必要がある未解決事項です。詳しくは[リクエストコンテキスト](contexts.md)を参照してください。
-  - パブリックな Organization は誰もが見ることができます。パブリックおよびプライベートな Group と Project を含めることができます。
-  - プライベートな Organization は、その Organization に属する User だけが見ることができます。プライベートまたは内部の Group と Project のみを含めることができます。
+  - パブリックな Organization は誰もが見ることができます。パブリックおよびプライベートな Group と Project を含められます。
+  - プライベートな Organization は、その Organization に属する User だけが見ることができます。プライベートまたは内部の Group と Project のみを含められます。
 - **ユーザー**
   - [ユーザータイプと権限](#user-types-and-permissions)
   - Organization を作成すると、作成した User が Organization Administrator に任命されます。

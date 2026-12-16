@@ -40,7 +40,7 @@ Cells Fastboot のオフサイトでは、Cells に関連した [Reference Archi
 
 ### Reference Architecture にどんな変更が加えられるか？
 
-Reference Architecture を変更するためには、いくつかの異なる種類の変更を加えることができます。
+Reference Architecture を変更するためには、いくつかの異なる種類の変更を加えられます。
 
 1. **形状の変更**: GitLab.com にのみ必要なコンポーネント（例: SaaS 固有のロギングおよびアナリティクスコンポーネント）の追加が含まれる場合があります。
    GitLab.com の製品オファリングと self-managed のオファリングの違いが、アーキテクチャの変更を必要とする可能性があります。

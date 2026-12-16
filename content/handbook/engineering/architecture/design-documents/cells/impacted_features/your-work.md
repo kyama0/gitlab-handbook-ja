@@ -22,7 +22,7 @@ Your Work は Organization にスコープされます。
 
 ## 1. 定義
 
-`gitlab.com/dashboard/` にアクセスすると、ユーザーは[アクセス可能なアイテムのフォーカスビュー](https://docs.gitlab.com/ee/tutorials/left_sidebar/index.html#use-a-more-focused-view)を見つけることができます。
+`gitlab.com/dashboard/` にアクセスすると、ユーザーは[アクセス可能なアイテムのフォーカスビュー](https://docs.gitlab.com/ee/tutorials/left_sidebar/index.html#use-a-more-focused-view)を見つけられます。
 この概要には以下に関するダッシュボードが含まれています:
 
 - プロジェクト

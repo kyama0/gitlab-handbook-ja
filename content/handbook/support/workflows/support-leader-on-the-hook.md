@@ -3,9 +3,9 @@ title: Support Leader on the Hook (SLOTH 🦥) の役割
 category: On-call
 description: "Support Engineering における Support Leader on the Hook (SLOTH 🦥) ローテーションの役割と責任を説明します"
 upstream_path: /handbook/support/workflows/support-leader-on-the-hook/
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-lastmod: "2026-10-30T14:17:26-04:00"
-translated_at: "2026-11-01T07:24:53.853824+00:00"
+upstream_sha: "01f835f06db20910292a19bbc4a918173612b28d"
+lastmod: "2026-12-14T14:25:13+11:00"
+translated_at: "2026-12-14T21:05:23+00:00"
 translator: claude
 stale: false
 ---
@@ -49,25 +49,17 @@ SLOTH は一般的に以下に責任を持ちます。
 
 [緊急の可能性がある状況](/handbook/support/workflows/emergency_exception_workflow#examples-of-situations-that-might-or-might-not-qualify-for-an-exception)および[緊急ではない状況](/handbook/support/workflows/emergency_exception_workflow#situations-that-are-not-emergencies)のさらなる例を参照してください。
 
-### APAC の週末におけるバックアップエンジニアのページング {#paging-backup-engineers-on-weekends-in-apac}
+### APAC で緊急対応が重なった場合 {#concurrent-emergencies-in-apac}
 
-APAC リージョンには、週末オンコール時間帯に同時並行の緊急事態が発生した場合に連絡可能な [**バックアップエンジニア**](/handbook/support/workflows/customer_emergencies_workflows)のプールがあります。
+APAC の CEOC シフトでは、エンジニアが **Primary** と **Secondary** を 1 人ずつ担当します。平日の Secondary は CEOC のエンジニアです。土曜日と日曜日は、その日に勤務しているシフトエンジニアが Secondary を担当します。手順の詳細は、[APAC で緊急対応が重なった場合](/handbook/support/workflows/customer_emergencies_workflows/#concurrent-emergencies-in-apac)を参照してください。
 
-あなたが SLOTH で、同時並行の緊急事態が発生した場合、PagerDuty 経由でエスカレートされた Support Engineer On-call からページが送られます。その後、現状を確認し **バックアップエンジニア** をページングする必要があるかを判断します。必要な場合は、SLOTH が **バックアップエンジニア** を **手動でページング** します。この時点で、すべてのバックアップエンジニアに通知が飛びます。ページを受領して支援するのは 1 名のバックアップエンジニアだけで十分であり、**バックアップエンジニア** がページに応答できることは期待されていません。
+SLOTH は次の場合に対応します。
 
-バックアッププールをページングするには、以下のいずれかを行います。
+1. **Primary と Secondary の両方が緊急対応中の場合**、どちらかが PagerDuty で新しい呼び出しに対して **Escalate** を選択します。SLOTH は `Customer Emergency Rotation` エスカレーションポリシーの次のレベルにあたるため、PagerDuty から呼び出しを受けます。Slack で APAC Support チームに応援を呼びかけ、新しい緊急対応を担当するエンジニアを見つけてください。
+1. **オンコールの Secondary がいない場合**も、PagerDuty ではレベル 2 に Secondary が表示されます。誰かが **Escalate** を選択すると、SLOTH が呼び出されます。
+1. **シフトエンジニアが週末の担当日に対応できない場合**、そのエンジニアは APAC の両方の Secondary スケジュールで PagerDuty の標準のオーバーライドレイヤーに登録されているため、自分でオーバーライドを削除します。その後、`#spt_shift` で SLOTH に連絡し、その週末の Primary にも共有します。他のチームメンバーに Secondary の代わりを依頼してください。誰も対応できない場合、その日のエスカレーションは SLOTH に直接届きます。誰が代わりを務めるか、または代わりがいないことを Primary に知らせてください。
 
-1. 任意の Slack チャンネルで `/pd trigger` コマンドを使用し、現在のサポートエンジニアのリストに通知する新規インシデントを作成する。または
-1. PagerDuty で直接 `+ New Incident` を作成する。
-
-プロンプトが表示されたら、以下を更新します。
-
-- **Impacted Service:** Customer Emergencies - APAC Backup Pool
-- **Title:** Duplicate emergency - ZD#123456
-- **Description:** 緊急事態の簡単な要約を提供する。
-- *Assign To: と Priority: は空欄のままにする。*
-
-*詳細については [STM#4583](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/4583)を参照してください。*
+背景と現在の担当者一覧は [STM#7702](https://gitlab.com/gitlab-com/support/support-team-meta/-/work_items/7702)を参照してください。
 
 ## 営業時間内における Support Ticket Attention Requests の処理 {#handling-support-ticket-attention-requests-during-business-hours}
 

@@ -79,7 +79,7 @@ Application Securityチームメンバーが取り組んでいるIssueは**以�
 
 ### 作業タイプラベル {#work-type-labels}
 
-作業タイプラベルにより、私たちが時間を費やしている場所を理解し、より効率的になる必要のある場所を見つけることができます。各Application Securityチームメンバーは、時間を費やしているすべてのIssueに適切な作業タイプラベルを追加する責任があります。
+作業タイプラベルにより、私たちが時間を費やしている場所を理解し、より効率的になる必要のある場所を見つけられます。各Application Securityチームメンバーは、時間を費やしているすべてのIssueに適切な作業タイプラベルを追加する責任があります。
 
 私たちの `AppSecWorkType` ラベルの完全なリストは[こちら](./metrics/capacity.md#type-of-work-classification)で利用可能です。
 

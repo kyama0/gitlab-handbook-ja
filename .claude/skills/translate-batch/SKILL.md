@@ -5,7 +5,7 @@ description: GitLab Handbook (handbook.gitlab.com) の英語原文を日本語�
 
 # GitLab Handbook 日本語翻訳バッチ
 
-リポジトリ `/home/yamazaki/projects/gitlab-handbook-ja` で作業し、upstream で pending になっているファイルを翻訳・更新し、PR を 1 つ作成して、CodeRabbit レビュー対応 → マージまで自己完結で行う。
+実行中のリポジトリルートで作業し、upstream で pending になっているファイルを翻訳・更新し、PR を 1 つ作成して、CodeRabbit レビュー対応 → マージまで自己完結で行う。
 
 ## 前提リソース
 
@@ -41,7 +41,7 @@ npm run sync:upstream 2>/dev/null | grep -E '\[(new|modified)\]'
 1. `[modified]` (既訳の上流追従)
 2. `[new]` (新規翻訳)
 
-件数の上限はないが、translator サブエージェントには 1 回の呼び出しでまとめて渡しすぎると content filter / token 上限に引っかかりやすい。**目安として 5〜10 ファイル / 呼び出し**に抑え、長文の `_index.md` を複数含む場合は 3〜5 件まで減らす。必要なら複数バッチに分けて逐次起動する (並列起動は manifest 衝突するので避ける)。
+PR 全体を `CLAUDE.md` の上限（関連ファイルを含めて 150 ファイル以内）に収める。translator サブエージェントには 1 回の呼び出しでまとめて渡しすぎると content filter / token 上限に引っかかりやすい。**目安として 5〜10 ファイル / 呼び出し**に抑え、長文の `_index.md` を複数含む場合は 3〜5 件まで減らす。必要なら複数バッチに分けて逐次起動する (並列起動は manifest 衝突するので避ける)。
 
 **重要な落とし穴**:
 
@@ -50,6 +50,10 @@ npm run sync:upstream 2>/dev/null | grep -E '\[(new|modified)\]'
 - `[new]` でも実は既訳ファイルが存在することがある (manifest 抜けのみ)。`find content/handbook/<file> -name '*.md'` で実在確認推奨。
 - `sync:upstream` が空 (pending ゼロ) なら no-op。Hugo クリーンビルドだけ確認して終了し、PR は作らないこと。
 
+#### 既訳を更新する場合
+
+編集前の訳文、記録済み `upstream_sha`、今回の対象 SHA を translator に渡す。`git -C upstream show <sha>:<相対パス>` で両時点の原文を比較し、変更箇所とその影響範囲を更新する。旧 `.html.md` も各 SHA で確認する。履歴不足は未処理とし、作業ツリーで代用しない。既訳の `translator`、レビュー済みの訳語、参照される見出し ID、日本語版がない既存の include 省略を維持する。レビュー修正だけなら追跡情報は更新しない。
+
 ### ステップ 3: translator サブエージェントの呼び出し
 
 `Agent` ツールで `subagent_type=translator` を指定。プロンプト本文には:
@@ -57,9 +61,9 @@ npm run sync:upstream 2>/dev/null | grep -E '\[(new|modified)\]'
 - 現在のブランチ名と base ブランチ名
 - 翻訳対象ファイルのリスト (相対パス、`upstream/` 配下から読む旨を明記)
 - 各ファイルへの指示 (翻訳して `content/handbook/` に書き出す、manifest entry を追加/更新)
-- フロントマター必須フィールド: `upstream_path`, `upstream_sha` (= `git -C upstream rev-parse HEAD`), `translated_at` (ダブルクォート付きの ISO8601), `translator: claude`, `stale: false`
-- `model: claude-opus-4-7`
-- `input_hash` = `sha256sum upstream/<path>`
+- フロントマター必須フィールド: `upstream_path`, `upstream_sha`（新規バッチは `git -C upstream rev-parse HEAD`、引き継ぎ時は PR の対象 SHA）, `lastmod`（原文の最終更新時刻）, `translated_at` (ダブルクォート付きの ISO8601), `translator`（新規は `claude`、既訳は初訳者を保持）, `stale: false`
+- `model` は今回使用した実モデル名。`upstream_committed_at` は `lastmod` と一致させる
+- `input_hash` は記録する `upstream_sha` 時点の原文の SHA-256
 - 期待値: 「manifest entries N → N+X」
 - ショートコード `{{< ... >}}` `{{% ... %}}` は原文のまま保持
 - **manifest の既存キー順序は絶対にソートしない**
@@ -101,7 +105,11 @@ translator サブエージェントは出力 **32K token** の上限があり、
 
 ### ステップ 4: 検証
 
-translator が完了したら、commit する前に **必ず以下を全件確認**:
+翻訳変更時は新規バッチ・既存 PR の引き継ぎとも、以下を必ず行う。
+
+1. `npm run check:translations -- <訳文パス...>` で全対象を検証する。原文で解決していたフラグメントの移動先も確認する。
+2. `translation-reviewer` に対象パスと検証結果を渡し、全対象を各 `upstream_sha` の原文と突き合わせる。利用できない場合は親が同じ観点で別途レビューし、代行を明記する。
+3. 親が必要な修正を行い、修正箇所の再レビュー・再検証を行う。未検証の項目を合格扱いせず、結果を PR 本文と最終報告に残す。
 
 ```bash
 # 1. 全 modified ファイルが期待 upstream_sha とタイムスタンプになっているか
@@ -144,9 +152,10 @@ echo "exit=$?"
 git add translation-state/manifest.json content/handbook/<関連ディレクトリ>
 git commit -m "translation: <短い要約>
 
-Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>"
+Co-Authored-By: <実行した Claude モデル名> <noreply@anthropic.com>"
 git push -u origin translation/batch-${NEXT_DATE}-${NEXT_N}
 
+# 検証済みの項目だけ [x] とし、未実施項目には理由を書く。
 gh pr create --base main --title "translation: batch ${NEXT_DATE}-${NEXT_N} (...)" \
   --body "## Summary
 - N ファイル翻訳/更新
@@ -154,9 +163,11 @@ gh pr create --base main --title "translation: batch ${NEXT_DATE}-${NEXT_N} (...
 - base = \`main\`
 
 ## Test plan
-- [x] manifest entries == content/ ファイル数
-- [x] hugo --renderToMemory --quiet がエラーなく完了
-- [x] フロントマター追跡フィールド付与確認
+- [ ] check:translations
+- [ ] translation-reviewer
+- [ ] manifest entries と対象ファイルを照合
+- [ ] hugo --renderToMemory --quiet がエラーなく完了
+- [ ] フロントマター追跡フィールド付与確認
 
 🤖 Generated with [Claude Code](https://claude.com/claude-code)"
 
@@ -170,6 +181,13 @@ Codex は PR 作成後に自動でレビューを実施するが、レビュー�
 
 ## ヘルパースクリプト
 
+Claude Code でも `.agents/skills/translate-batch/scripts/` と同じ実装を使う。新規翻訳と上流追従では実行したモデルを指定し、取得できず `claude` と記録した場合は PR 本文に明記する。
+
+```bash
+export CLAUDE_TRANSLATION_MODEL=<実モデル名またはclaude>
+python3 .claude/skills/translate-batch/scripts/update_manifest_entries.py <訳文パス...>
+```
+
 ### manifest 修復 (entries < content count のとき)
 
 ```bash
@@ -182,7 +200,10 @@ python3 .claude/skills/translate-batch/scripts/repair_manifest.py
 
 upstream に `*.html.md` があるが翻訳が `.md` で存在する場合、manifest に upstream パスをキーとする alias entry を追加して `sync:upstream` の `[new]` を消す。content path フィールド (`path`) は `.md` のままにする。
 
-`scripts/add_html_md_aliases.py` の冒頭 `MAPPINGS` リストを編集して対象を列挙してから実行する。
+```bash
+python3 .claude/skills/translate-batch/scripts/add_html_md_aliases.py \
+  content/handbook/<path>.html.md content/handbook/<path>.md upstream/content/handbook/<path>.html.md
+```
 
 ## ステップ 6: Codex レビュー対応とマージ (自己完結)
 
@@ -252,6 +273,7 @@ cd /tmp && rm -rf pr${PR_NUM} && \
   git clone https://github.com/kyama0/gitlab-handbook-ja.git pr${PR_NUM} \
     -b <PR の head branch> --single-branch --depth 5
 cd pr${PR_NUM}
+git submodule update --init upstream
 
 # 未解決スレッド一覧:
 gh api graphql -f query='
@@ -266,19 +288,19 @@ gh api graphql -f query='
 }' --jq '.data.repository.pullRequest.reviewThreads.nodes[] | select(.isResolved==false) | "ID:\(.id)\n\(.path):\(.line)\n\(.comments.nodes[0].body[0:600])\n==="'
 ```
 
-各指摘について、まず **対応の要否を判断する**。判断材料として、まず upstream にも同じ問題があるか確認する:
+修正する場合は push 前に対象ページの自動検証と翻訳レビューを再実行する。各指摘について、まず **対応の要否を判断する**。判断材料として、まず upstream にも同じ問題があるか確認する:
 
 ```bash
 # 翻訳側の問題箇所
 grep -n "<問題箇所>" content/handbook/<path>.md
 # upstream の同箇所
-grep -n "<英語の対応表現>" /home/yamazaki/projects/gitlab-handbook-ja/upstream/content/handbook/<path>.md
+git -C upstream show "<upstream_sha>:content/handbook/<path>.md" | grep -n "<英語の対応表現>"
 ```
 
 **対応要否の判定基準:**
 
 - **対応不要** (例: upstream にも同じ問題が存在する連続カンマ・未閉じ `**`・broken markdown link・二重ハッシュ・孤立した英単語など、翻訳側で原文に無い修正を入れたくないもの、または指摘自体が誤検出と判断できるもの) → **修正はしない**。スレッドに「対応不要と判断した理由」をコメントして resolve する。
-- **対応必要** (見出し ID 抜け、未来日付 translated_at、`merge request` → `マージリクエスト` 用語ズレ、HTML/Markdown 構造崩れ、誤訳など、翻訳側で直すべきもの) → 修正してコミット・プッシュ。スレッドに「対応内容」をコメントして resolve する。
+- **対応必要** (見出し ID 抜け、未来日付 translated_at、本文で `merge request` が未訳などの用語違反（指定訳は「マージリクエスト」、略語 `MR` は維持）、HTML/Markdown 構造崩れ、誤訳など、翻訳側で直すべきもの) → 修正してコミット・プッシュ。スレッドに「対応内容」をコメントして resolve する。
 
 #### よくある修正パターン
 
@@ -287,7 +309,7 @@ grep -n "<英語の対応表現>" /home/yamazaki/projects/gitlab-handbook-ja/ups
    # 該当行を Read で確認してから Edit
    # 例: ### 見出し → ### 見出し {#anchor-id}
    ```
-   body 側のリンク `[text](#anchor-id)` に合わせて見出しに `{#anchor-id}` を付ける。複数同名の重複は `{#anchor-id-phase-1}` `{#anchor-id-phase-2}` のように一意化する。
+   同一・他ページからの参照を調べ、原文で解決する ID を連番も含めて確認し、該当見出しに `{#anchor-id}` を付ける。リンク URL は変えない。
 
 2. **未来日時の `translated_at`**
    ```bash
@@ -337,7 +359,7 @@ git commit -m "fix: address Codex review for PR #${PR_NUM}
 - <変更点 1>
 - <変更点 2>
 
-Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>"
+Co-Authored-By: <実行した Claude モデル名> <noreply@anthropic.com>"
 git push origin <PR の head branch>
 ```
 

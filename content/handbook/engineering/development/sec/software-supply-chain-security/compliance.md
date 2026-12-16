@@ -70,7 +70,7 @@ Compliance グループのミッションは、GitLab 内で組織のコンプ�
 
 調査が完了したら、私たちは元の媒体でフォローアップします。また、調査が完了したことを示すために、元の Slack メッセージ/Issue コメントに :white_check_mark: リアクションを追加します。
 
-### スパイク
+### スパイク {#spikes}
 
 私たちは[スパイク](/handbook/product/product-processes/#spikes)を使って、調査、プロトタイピング、知識を得るための調査を行い、技術的アプローチのリスクを減らし、要件をより良く理解します。
 
@@ -122,7 +122,7 @@ GitLab の誰もが、[私たちは活動ではなくインパクトを測定す
 - [E2E テストによって提供されるシフトレフトカバレッジ](https://gitlab.com/groups/gitlab-org/-/epics/11644)
 - [E2E テストカバレッジの増加](https://gitlab.com/groups/gitlab-org/quality/quality-engineering/-/epics/9)
 
-## マイルストーン計画
+## マイルストーン計画 {#milestone-planning}
 
 私たちは [Product Development Timeline](/handbook/engineering/workflow/#product-development-timeline)に従って月次サイクルで計画します。私たちの典型的な計画サイクルは以下のようになることが提案されています:
 
@@ -208,7 +208,7 @@ GitLab の誰もが、[私たちは活動ではなくインパクトを測定す
 
 **最終目標が定義され、** すべての直接のステークホルダーが「はい、これは開発の準備ができている」と言う状態です。一部の Issue はすぐにそこに到達し、一部は何度かのやりとりを必要とします。
 
-目標は、エンジニアがバイインを持ち、ロードマップにつながりを感じることです。エンジニアリングを早期に含めることで、プロセスははるかに自然でスムーズになります。そのために、Engineering Manager、エンジニア、デザイナーは Issue から直接ピングできます。
+目指すのは、エンジニアがロードマップに納得し、自分もその実現に関わっていると感じられることです。早い段階からエンジニアに参加してもらうと、手順全体がずっと自然に、滞りなく進みます。そのために、Issue で Engineering Manager やエンジニア、デザイナーに直接メンションできます。
 
 implementation フェーズに移行するには、すべての Issue が Implementation Plan と Weight を持つべきです
 
@@ -293,7 +293,7 @@ Issue の作業を開始できる前に、予備調査の後にまずそれを�
 ```
 
 [DRI](/handbook/people-group/directly-responsible-individuals/) は、Issue を `workflow::scheduling` に移動させる前に、関連する counterpart（Quality、UX など）とドメインエキスパート（database、backend、frontend）をピングします。これにより、作業が始まる前に、ドメインエキスパートが実装プランを承認したり、潜在的な落とし穴や懸念を提起したりする機会が得られます。
-開発実装プランのドメインエキスパートレビューについて、些細な変更の場合は、関連する compliance 開発チームメンバーの誰からでも承認を求められます。トピックに関するコンテキストを持つ人を見つけるよう努めてください。些細でない変更の場合は、Issue のコメントで該当グループ（`@gitlab-org/software-supply-chain-security/compliance/engineering`）をタグ付けして、関連する compliance バックエンドまたはフロントエンド、あるいはその両方のチームメンバー全員から意見を求めるべきです。実装が些細か些細でないかの判断は、DRI と最初にレビューを依頼されたドメインエキスパートの裁量によります。
+開発の実装計画をドメインエキスパートにレビューしてもらう際、軽微な変更であれば、関係する compliance 開発チームの誰に承認を依頼しても構いません。できるだけ、その件の背景に詳しい人を探してください。軽微とはいえない変更については、Issue のコメントで該当グループ（`@gitlab-org/software-supply-chain-security/compliance/engineering`）をタグ付けし、compliance のバックエンド、フロントエンド、またはその両方のうち、変更に関わるチームのメンバー全員に意見を求めましょう。実装が軽微かどうかは、DRI と、最初にレビューを依頼されたドメインエキスパートが判断します。
 
 Issue が見積もられたら、`workflow::scheduling` に移動してマイルストーンを割り当て、最終的に `workflow::ready for development` にできます。
 

@@ -1,32 +1,32 @@
 ---
 title: "プロダクトマイルストーン"
 upstream_path: /handbook/product/product-processes/milestones/
-upstream_sha: 1e195b58b9f249ff10bd0e705106c320fee86141
-translated_at: "2026-05-13T12:00:00Z"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+translated_at: "2026-12-15T21:07:10+00:00"
 translator: claude
 stale: false
-lastmod: "2025-10-20T08:52:12-07:00"
+lastmod: "2026-12-15T14:26:26-05:00"
 ---
 
-計画を立てる際、プロダクトマネージャーは GitLab マイルストーンに向けて計画を立てます。ここでは、マイルストーンを作成・維持するプロセスを説明します。
+Engineering Manager は、開発成果を届けるためのプログラム管理の一環として、GitLab のマイルストーンに合わせてデリバリーを計画します。ここでは、マイルストーンを作成・維持するプロセスを説明します。
 
 ## プロダクトマイルストーンの作成
 
 **1 四半期先** に、エンジニアリングチームはプロダクトチームと協力して、次の四半期に必要なすべてのマイルストーンを作成します。標準的な実践として、毎年 5 月にメジャー [リリース](https://about.gitlab.com/releases/) を行います。結果は次のとおりです:
 
 ```text
-XX.0 - 5月
-XX.1 - 6月
-XX.2 - 7月
-XX.3 - 8月
-XX.4 - 9月
-XX.5 - 10月
-XX.6 - 11月
-XX.7 - 12月
-XX.8 - 1月
-XX.9 - 2月
-XX.10 - 3月
-XX.11 - 4月
+XX.0 - May
+XX.1 - June
+XX.2 - July
+XX.3 - August
+XX.4 - September
+XX.5 - October
+XX.6 - November
+XX.7 - December
+XX.8 - January
+XX.9 - February
+XX.10 - March
+XX.11 - April
 ```
 
 マイルストーンの開始日と終了日は次のように定義されます:

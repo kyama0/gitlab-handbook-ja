@@ -12,7 +12,7 @@ lastmod: "2026-09-24T21:34:11+02:00"
 
 GitLab の Success Tier は、お客様に専任の技術的専門知識、構造化されたイネーブルメントプログラム、強化されたサポートを提供する有料サービスオファリングです。各ティアは、オンデマンドのプールリソースから完全に指定されたチームまで、お客様のニーズの異なるレベルに合わせて設計されています。
 
-Success Tier チームには [Slack チャンネル](https://gitlab.enterprise.slack.com/archives/C05US54ETB3)（内部のみ）で連絡を取ることができます。
+Success Tier チームには [Slack チャンネル](https://gitlab.enterprise.slack.com/archives/C05US54ETB3)（社内限定）で連絡できます。
 
 ティアの価値のポジショニング、ティアの価格設定/見積もり、異議処理に関するコンテンツは、内部ハンドブックページ [Success Services (aka Success Plan Services)](https://internal.gitlab.com/handbook/customer-experience/success-services/) を参照してください。
 
@@ -61,7 +61,7 @@ Accelerator は、お客様の CSA によって提供される 12 週間の構�
 
 > Customer Success は、お客様の環境を直接操作することは許可されていません。私たちはベストプラクティス、アーキテクチャガイダンスを提供し、特定のお客様のニーズに合わせて採用とサクセスプランをカスタマイズすることはできますし、実際にしています。お客様が GitLab にオーダーメイドのソリューションを開発したり、構成を積極的に変更または管理したりすることを必要とする場合、私たちは [Professional Services](/handbook/customer-experience/professional-services-engineering/) チームを巻き込む必要があります。
 
-Success Tier に含まれる Education Services は、1 日のインストラクター主導トレーニングと、トレーニング認定試験バウチャーの大幅な数を網羅しています。これにより、特定の Accelerator の実行をトレーニングと認定に整列させて、チームが GitLab がもたらすコストメリットを推進する準備と能力を確保することができます。
+Success Tier に含まれる Education Services は、1 日のインストラクター主導トレーニングと、トレーニング認定試験バウチャーの大幅な数を網羅しています。これにより、特定の Accelerator の実行をトレーニングと認定に整列させて、チームが GitLab がもたらすコストメリットを推進する準備と能力を確保できます。
 
 ### Success Tier のリソースとサポート
 
@@ -91,11 +91,8 @@ Regional Champion は、Success Tier のポジショニングに関するエキ�
 ##### 地域連絡先
 
 - **EMEA**: {{< member-by-gitlab "kgoossens" >}}
-
 - **AMER**: {{< member-by-gitlab "Tiffanymcatee.gitlab" >}}
-
 - **APJ**: {{< member-by-gitlab "catherineballantyne" >}}
-
 - **エスカレーション**: {{< member-by-gitlab "kgeorgeson" >}}
 
 
@@ -103,10 +100,10 @@ Regional Champion は、Success Tier のポジショニングに関するエキ�
 
 ```mermaid
 graph LR
-    A[注文書を受領] --> B[<b>ウェルカムメールを送信</b><br><i>リソース確定から 24 時間以内</i>]
-    B --> C[<b>社内アカウントチームへ引き継ぎ</b><br><i>最初の 1 週間以内</i>]
-    C --> D[<b>顧客キックオフコール</b><br><i>最初の 1～2 週間以内</i>]
-    D --> E[<b>Accelerator を開始]
+    A[Order Form Received] --> B[<b>Welcome Email Sent</b><br><i>24hrs after resources identified</i>]
+    B --> C[<b>Internal Account Team Handover</b><br><i>within first week</i>]
+    C --> D[<b>Customer Kick-Off Call</b><br><i>within first 1 to 2 weeks</i>]
+    D --> E[<b>Accelerator Begins]
 ```
 
 完全に新規ではないアカウントをオンボーディングしている可能性があることに注意してください。アカウントチームとのスムーズなコラボレーションとハンドオーバーを確保するため、責任マトリックスの[Issue](https://gitlab.com/gitlab-com/customer-success/success-services/csa/-/issues/16)を参照することをお勧めします。
@@ -129,7 +126,7 @@ graph LR
       - アカウントコンテキストおよび技術ドキュメンテーションテンプレート
          1. このテンプレートは、アカウントオンボーディング中に収集された重要なお客様の情報、技術的構成、ステークホルダー、戦略的目的のドキュメンテーションを標準化し、CS チームメンバー間での効果的なハンドオフを可能にし、一貫したナレッジキャプチャを確保するのに役立ちます。
          2. [この内部テンプレート](https://docs.google.com/document/d/1uIcF7sBN84vyyfzikmMm_GrDgcjOyhB8SVkkWYque78/edit?usp=sharing)を利用し、お客様のニーズにカスタマイズしてください
-            - ヒント: キックオフコールの前に、アカウントチーム（SA、CS）とプレイバック/ウォークスルーミーティングを設定して理解を検証することができます
+            - ヒント: キックオフコールの前に、アカウントチーム（SA、CS）とプレイバック/ウォークスルーミーティングを設定して理解を検証できます
          3. このテンプレートは、ビジネスドライバー、技術要件、ステークホルダーの優先順位を、容易に検証および拡張できる標準化された形式でキャプチャすることで、ディスカバリーワークショップとコラボレーションプロジェクトの基盤を作成し、アカウントの理解を構造化して SA/CS チームにプレイバックするのに役立ちます。
 
 2. カスタマーキックオフコール

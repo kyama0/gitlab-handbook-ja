@@ -54,7 +54,7 @@ GitLab は、登録非営利組織に対して年間最大 5,000 シートの寄
 
 #### 3. ボランティア活動およびチームメンバーエンゲージメント {#3-volunteerism-and-team-member-engagement}
 
-GitLab は、チームメンバーが関心を持つ活動に参加することを奨励しています。GitLab の ESG または[Diversity, Inclusion and Belonging](/handbook/company/culture/inclusion/)（DIB）Teams は随時、全社的なボランティアイベントを企画し、GitLab が主催するイベントにボランティア要素を含める場合があります。GitLab チームメンバーおよび[チームメンバーリソースグループ](/handbook/company/culture/inclusion/tmrg-tmag/)（TMRG）は、ボランティア活動を通じて支援する組織を提案することができます。
+GitLab は、チームメンバーが関心を持つ活動に参加することを奨励しています。GitLab の ESG または[Diversity, Inclusion and Belonging](/handbook/company/culture/inclusion/)（DIB）Teams は随時、全社的なボランティアイベントを企画し、GitLab が主催するイベントにボランティア要素を含める場合があります。GitLab チームメンバーおよび[チームメンバーリソースグループ](/handbook/company/culture/inclusion/tmrg-tmag/)（TMRG）は、ボランティア活動を通じて支援する組織を提案できます。
 
 ### 除外事項 {#exclusions}
 
@@ -66,7 +66,7 @@ GitLab は一般的に政治や宗教について公開の場で議論するこ�
 
 ### 権限委任 {#delegations}
 
-Chief Legal Officer は、本方針に規定される承認権限を委任することができます。委任を有効とするためには、委任の期間は 90 日を超えてはならず、委任の書面による通知が必要です。
+Chief Legal Officer は、本方針に規定される承認権限を委任できます。委任を有効とするためには、委任の期間は 90 日を超えてはならず、委任の書面による通知が必要です。
 
 ### 本方針の変更 {#changes-to-this-policy}
 

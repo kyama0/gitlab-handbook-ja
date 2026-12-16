@@ -16,12 +16,18 @@
                     のように env var で R2 公開 URL を指定
                     (R2 には scripts/upload-images-r2.ts で同期済み)
 
-   protocol-relative (//foo) や絶対 URL (https://...)、相対パス
-   (./foo, ../foo) はそのまま (Hugo のデフォルト挙動)。
+   翻訳ページの ./images/ のうち、ページに同梱されていない画像は
+   英語版のページを基準に解決する。R2 の同期対象は static/images/ のみ。
+   その他の相対パス、//foo、https://... はそのまま保持する。
 */}}
 {{- $dst := .Destination -}}
 {{- $base := strings.TrimSuffix "/" (site.Params.imageBaseUrl | default "https://handbook.gitlab.com") -}}
 {{- if and (hasPrefix $dst "/") (not (hasPrefix $dst "//")) -}}
   {{- $dst = printf "%s%s" $base $dst -}}
+{{- else if and (hasPrefix $dst "./images/") .Page.Params.upstream_path -}}
+  {{- $relative := strings.TrimPrefix "./" $dst -}}
+  {{- if not (.Page.Resources.Get $relative) -}}
+    {{- $dst = printf "https://handbook.gitlab.com%s/%s" (strings.TrimSuffix "/" .Page.Params.upstream_path) $relative -}}
+  {{- end -}}
 {{- end -}}
 <img src="{{ $dst | safeURL }}" alt="{{ .PlainText }}"{{ with .Title }} title="{{ . | safeHTML }}"{{ end }}>

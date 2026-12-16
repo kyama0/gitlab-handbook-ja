@@ -27,7 +27,7 @@ TA チームは、[MEDDPICC](/handbook/sales/meddppicc/) セールスクオリ�
 - Engagement Manager がお客様が現在直面している技術的課題のスコーピングを支援する。
 - 成果物と労力レベルを含む Statement of Work (SOW) を承認する。
 
-## Architect とのエンゲージメント
+## Architect とのエンゲージメント {#engage-with-an-architect}
 
 ### 一般的なエンゲージメントルール
 
@@ -35,7 +35,7 @@ TA チームは、[MEDDPICC](/handbook/sales/meddppicc/) セールスクオリ�
    - お客様が PS チームの価値、私たちが提供できるもの、そして私たちが GitLab サブスクリプション購入から価値実現を推進するために一般的にどのように支援できるかを理解していることを確認する。
    - 私たちが時間の 80% で行いたいことを一般的な方法でポジショニングし、必要になるまで詳細な技術スコーピングを避ける。
    - TA を関与させる前に、顧客の期待を実用的なソリューションと整合させる支援をする。
-1. Engagement Manager (EM) が TA とエンゲージするには、SFDC の Opportunity とスコーピング Issue が作成されている必要があります。さらに、スコーピング Issue で、EM は `current customer pain points` と `technical or organizational constraints` を明確に説明できなければなりません。これらが揃っていない場合、TA は内部または顧客対面のコールに参加する前に、この情報を収集するよう EM に押し戻すことができます。
+1. Engagement Manager (EM) が TA とエンゲージするには、SFDC の Opportunity とスコーピング Issue が作成されている必要があります。さらに、スコーピング Issue で、EM は `current customer pain points` と `technical or organizational constraints` を明確に説明できなければなりません。これらが揃っていない場合、TA は内部または顧客対面のコールに参加する前に、この情報を収集するよう EM に押し戻せます。
 
 ### Subject Matter Expertise の確立
 
@@ -120,4 +120,4 @@ TA は専門知識を活用して信頼を築き、望む成果を達成する�
 - スコーピングから、Transformation や複数ワークストリームのプロジェクトなど、より大規模な契約のデリバリーをリードする方向に移行する。
 - 契約における Discovery と技術的なハードルの解消に注力する。
 - Delivery 中に [Delivery Kits](https://gitlab.com/gitlab-org/professional-services-automation/delivery-kits) がイテレートされることを確実にする。
-- PMO と協力して、プロジェクトステータスが Delivery [Methodology](https://gitlab.com/gitlab-com/customer-success/professional-services-group/ps-leadership-team/ps-delivery-methodology/-/wikis/home) に沿って最新であることを確実にする。
+- PMO と協力し、Delivery [Methodology](https://gitlab.com/gitlab-com/customer-success/professional-services-group/ps-leadership-team/ps-delivery-methodology/-/wikis/home) に沿ってプロジェクトの進捗情報を常に最新の状態に保つ。

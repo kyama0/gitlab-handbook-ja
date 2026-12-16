@@ -2,7 +2,7 @@
 title: チームメンバーソーシャルメディアポリシー
 description: チームメンバーソーシャルメディアポリシー
 twitter_image: "/images/opengraph/handbook/social-marketing/team-member-social-media-policy.png"
-twitter_image_alt: GitLab ソーシャルメディアポリシー
+twitter_image_alt: GitLab Social Media Policy
 upstream_path: /handbook/marketing/team-member-social-media-policy/
 upstream_sha: 1e195b58b9f249ff10bd0e705106c320fee86141
 translated_at: "2026-05-14T00:00:00Z"
@@ -17,7 +17,7 @@ lastmod: "2026-02-09T20:42:10+00:00"
 
 チームメンバーは個人的に自分のソーシャルメディアの存在に責任を負います。彼らのソーシャルメディア活動は、勤務中であろうとなかろうと、会社または個人のデバイスを使用していようと、自分の名前で投稿していようと匿名で投稿していようと、GitLab を反映します。オンラインで公開されたものはすべて公開かつ永続的であり、後で削除または編集されても同様です。何かを投稿することに疑問がある場合は、一時停止して考えてください。あなたの言葉はあなた自身と GitLab の両方を代表するので、議論ではなく建設的な関与に焦点を当ててください。
 
-GitLab は、ソーシャルメディアプラットフォームと実践が進化するにつれて、このポリシーを更新する場合があります。事前通知なしに変更を行うことができますが、更新とその発効日についての透明なコミュニケーションを約束します。
+GitLab は、ソーシャルメディアプラットフォームと実践が進化するにつれて、このポリシーを更新する場合があります。事前通知なしに変更を行えますが、更新とその発効日についての透明なコミュニケーションを約束します。
 
 ## 適用範囲
 

@@ -102,4 +102,4 @@ Data Analytics において、文脈がすべてです。文脈は、Data Analys
 
 `Presentation` ステップでは、Data Analyst が強力な**データビジュアライゼーション**を駆使した**データストーリーテリング**の能力を発揮します。Data Analyst は、[実用的なビジネスインサイトをパッケージ化してステークホルダーに効果的に伝えることが重要](https://www.forbes.com/sites/evamurray/2019/01/28/how-data-visualization-supports-communication/#3a8d1972cced)であることを認識しています。実際、ビジネスパートナー（すべての GitLab チームメンバー）がデータを信頼できるよう、詳細な根拠を示すドリルダウン付きのビジネスインテリジェンス（BI）ダッシュボードなどのデータソリューションが強固なデータ品質チェックを持つことと同様に重要です。
 
-Data Analytics の素晴らしい点は、各インサイトが追加のビジネス上の問いの連鎖を生み出すべきであり、それによって `Data Analysis Process` が再びサイクルすることができるという点です。
+Data Analytics の素晴らしい点は、各インサイトが追加のビジネス上の問いの連鎖を生み出すべきであり、それによって `Data Analysis Process` が再びサイクルできるという点です。

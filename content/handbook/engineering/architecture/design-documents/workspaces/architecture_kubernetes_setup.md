@@ -123,7 +123,7 @@ GitLabWorkspacesProxy ..> WorkspaceN : "5.3. Forward traffic\nfor workspace N"
 
 #### GitLab Agent for Workspaces（agentw）を使用する場合
 
-NOTE: 以下の図は HTTP トラフィックのフローのみを示しています。SSH トラフィックのフローは調査が必要であり、https://gitlab.com/groups/gitlab-org/-/epics/13984 に依存します。
+NOTE: 以下の図は HTTP トラフィックのフローのみを示しています。SSH トラフィックのフローは調査が必要であり、 https://gitlab.com/groups/gitlab-org/-/epics/13984 に依存します。
 
 ```plantuml
 @startuml
@@ -290,7 +290,7 @@ end loop
 
 ## Rails と agentk 間のメッセージ種別
 
-agentk は Rails にさまざまな種類のメッセージを送信して、異なる情報を伝えることができます。agentk が送信するメッセージの種類によって、Rails の応答内容が変わります。
+agentk は Rails にさまざまな種類のメッセージを送信して、異なる情報を伝えられます。agentk が送信するメッセージの種類によって、Rails の応答内容が変わります。
 
 メッセージの種類は以下のとおりです:
 

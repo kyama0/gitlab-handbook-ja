@@ -69,36 +69,36 @@ PREP レポートには GitLab.com（SaaS）とセルフマネージドデプロ
 **例：**
 
 ```plaintext
-SaaS コンテキスト: p95 レイテンシは 450ms（本番閾値: < 1s）✓
-セルフマネージドコンテキスト: p95 レイテンシは 520ms（200 RPS / 10,000 ユーザーデプロイのリファレンスベンチマーク: < 800ms）✓
-バリアンス: セルフマネージドはバックグラウンド負荷最適化がないため若干高い
-結論: 機能は両方のデプロイタイプに対して準備ができている
+SaaS Context: p95 latency is 450ms (production threshold: < 1s) ✓
+Self-Managed Context: p95 latency is 520ms (reference benchmark for a 200 RPS / 10,000 user deployment: < 800ms) ✓
+Variance: Self-managed is slightly higher due to no background load optimization
+Conclusion: Feature is ready for both deployment types
 ```
 
 このアプローチにより、PREP レポートが 1 つだけでなく、デプロイのコンテキスト全体でのレディネスを示すことが確保されます。
 
-## SLI コンポーネントデシジョンツリー
+## SLI コンポーネントデシジョンツリー {#sli-component-decision-tree}
 
 ```mermaid
 graph TD
-    WORK["機能が行う作業の種類は？"] --> HTTP["HTTP リクエスト<br/>Web または API"]
-    WORK --> BACK["バックグラウンドジョブ<br/>非同期処理"]
-    WORK --> DB["データベース操作<br/>直接 DB アクセス"]
-    WORK --> SEARCH["検索操作<br/>Elasticsearch"]
-    WORK --> AI["AI/LLM 操作<br/>言語モデル"]
+    WORK["What type of work does your feature do?"] --> HTTP["HTTP Request<br/>Web or API"]
+    WORK --> BACK["Background Job<br/>Async Processing"]
+    WORK --> DB["Database Operation<br/>Direct DB Access"]
+    WORK --> SEARCH["Search Operation<br/>Elasticsearch"]
+    WORK --> AI["AI/LLM Operation<br/>Language Model"]
 
-    HTTP --> HTTP_TYPE{"どのような<br/>HTTP 操作？"}
-    HTTP_TYPE -->|GraphQL| GRAPHQL_SLI["GraphQL クエリ SLI<br/>api.jsonnet"]
-    HTTP_TYPE -->|Web ページ| RAILS_WEB["Rails リクエスト SLI<br/>web.jsonnet"]
-    HTTP_TYPE -->|API エンドポイント| RAILS_API["Rails リクエスト SLI<br/>api.jsonnet"]
+    HTTP --> HTTP_TYPE{"What sort of<br/>HTTP operation?"}
+    HTTP_TYPE -->|GraphQL| GRAPHQL_SLI["GraphQL Query SLI<br/>api.jsonnet"]
+    HTTP_TYPE -->|Web Page| RAILS_WEB["Rails Request SLI<br/>web.jsonnet"]
+    HTTP_TYPE -->|API Endpoint| RAILS_API["Rails Request SLI<br/>api.jsonnet"]
 
-    BACK --> SIDEKIQ["Sidekiq 実行 SLI<br/>sidekiq.jsonnet"]
+    BACK --> SIDEKIQ["Sidekiq Execution SLI<br/>sidekiq.jsonnet"]
 
-    DB --> CLIENT_DB["クライアントデータベース<br/>トランザクション SLI<br/>patroni.jsonnet"]
+    DB --> CLIENT_DB["Client Database<br/>Transaction SLI<br/>patroni.jsonnet"]
 
-    SEARCH --> GLOBAL_SEARCH["グローバル検索 SLI<br/>search.jsonnet"]
+    SEARCH --> GLOBAL_SEARCH["Global Search SLI<br/>search.jsonnet"]
 
-    AI --> AI_SLI["LLM 操作 SLI<br/>ai-assisted.jsonnet"]
+    AI --> AI_SLI["LLM Operation SLI<br/>ai-assisted.jsonnet"]
 
     style GRAPHQL_SLI fill:#e1f5ff
     style RAILS_WEB fill:#e1f5ff
@@ -129,7 +129,7 @@ graph TD
 | グローバル検索 SLI | [グローバル検索 SLI](#global-search-sli) | 検索レイテンシ、インデックスサイズ |
 | LLM 操作 SLI | [AI/LLM 操作 SLI](#aillm-operation-slis) | TTFT、完了レイテンシ |
 
-## メトリクス選択ガイド
+## メトリクス選択ガイド {#metrics-selection-guide}
 
 機能がマッピングするサービスを特定したら、以下の適切なセクションを使用して、本番 SLI が何を測定しているか、PREP テスト中に何の基礎メトリクスを収集すべきかを理解してください。
 
@@ -137,7 +137,7 @@ graph TD
 
 **閾値についての注記：** 各セクションに示されている本番の値は、本番で何が許容可能かを理解するための参照点です。テスト環境は本番と完全に一致しませんが、これらは重要なパフォーマンス特性を理解するのに役立ちます。テスト結果を解釈する際のコンテキストとして使用してください。
 
-## パーセンタイルメトリクスの理解：p90 対 p95 対 p99
+## パーセンタイルメトリクスの理解：p90 対 p95 対 p99 {#understanding-percentile-metrics-p90-vs-p95-vs-p99}
 
 異なるツールとサービスは異なるパーセンタイルを測定します。違いを理解することで、コンテキストに適切なメトリクスを選択できます：
 
@@ -166,7 +166,7 @@ graph TD
 - `overrides` パラメータはサービス固有の閾値を設定する（例：`monitoringThresholds: { apdexScore: 0.99 }`）
 - `capacityPlanning` セクションは監視する基礎メトリクスを特定する
 
-SLI を特定したら、[メトリクスカタログ](https://gitlab.com/gitlab-com/runbooks/-/tree/master/metrics-catalog/services)内の対応するサービス jsonnet ファイルの `capacityPlanning` セクションを見ることで、監視する基礎メトリクスを見つけることができます。
+SLI を特定したら、[メトリクスカタログ](https://gitlab.com/gitlab-com/runbooks/-/tree/master/metrics-catalog/services)内の対応するサービス jsonnet ファイルの `capacityPlanning` セクションを見ることで、監視する基礎メトリクスを見つけられます。
 たとえば、[`api.jsonnet` の `capacityPlanning` セクション](https://gitlab.com/gitlab-com/runbooks/-/blob/master/metrics-catalog/services/api.jsonnet#L298)では以下を特定しています：
 
 - `ruby_thread_contention` - Ruby スレッドがブロックされているかを監視する
@@ -197,7 +197,7 @@ SLI を特定したら、[メトリクスカタログ](https://gitlab.com/gitlab
 - **PREP で測定すべきもの** - 主要な SLI を維持できることを証明する基礎メトリクス
 - **例** - テスト方法を示す具体的なシナリオ
 
-### HTTP リクエスト SLI（Rails リクエスト、GraphQL クエリ）
+### HTTP リクエスト SLI（Rails リクエスト、GraphQL クエリ） {#http-request-slis-rails-request-graphql-query}
 
 **適用対象：** Web ページ、API エンドポイント、GraphQL クエリ
 
@@ -240,7 +240,7 @@ SLI を特定したら、[メトリクスカタログ](https://gitlab.com/gitlab
 - すべてのリクエストが正しいデータを返すことを確認する
 - リソース枯渇がないように CPU / メモリを監視する
 
-### Sidekiq ジョブ SLI（実行とキューイング）
+### Sidekiq ジョブ SLI（実行とキューイング） {#sidekiq-job-slis-execution--queueing}
 
 **適用対象：** バックグラウンドジョブ、非同期ワーカー、スケジュールされたタスク
 
@@ -303,7 +303,7 @@ SLI を特定したら、[メトリクスカタログ](https://gitlab.com/gitlab
 - すべてのジョブが正常に完了して正しい結果を生成することを確認する
 - リソース枯渇がないように CPU / メモリを監視する
 
-### データベーストランザクション SLI
+### データベーストランザクション SLI {#database-transaction-sli}
 
 **適用対象：** 直接のデータベース操作を実行する機能
 
@@ -341,7 +341,7 @@ SLI を特定したら、[メトリクスカタログ](https://gitlab.com/gitlab
 - クエリが正しい結果を返してデータの一貫性を保つことを確認する
 - 接続プールの使用率を監視してクエリ実行計画をレビューする
 
-### グローバル検索 SLI
+### グローバル検索 SLI {#global-search-sli}
 
 **適用対象：** Elasticsearch またはグローバル検索機能を使用する機能
 
@@ -380,11 +380,11 @@ SLI を特定したら、[メトリクスカタログ](https://gitlab.com/gitlab
 - 検索が新しいフィールドで正しい結果を返すことを確認する
 - Elasticsearch リソース使用量とインデックスサイズを監視する
 
-### AI/LLM 操作 SLI
+### AI/LLM 操作 SLI {#aillm-operation-slis}
 
 **適用対象：** 言語モデルや AI サービスを呼び出す機能
 
-**重要：** AI 機能の設計によって、異なる側面を測定することができます：
+**重要：** AI 機能の設計によって、異なる側面を測定できます：
 
 - **チャット / ストリーミング機能** - Time to First Token (TTFT) を優先する。ユーザーはレスポンスをどれだけ早く見られるかに基づいてレスポンシブネスを認識するため
 - **完了ベースの機能** - 全体の完了レイテンシを優先する。ユーザーが結果を見る前に操作全体が完了しなければならないため
@@ -484,7 +484,7 @@ PREP レポートに文書化する：「[SLI] に対して測定したが、機
 
 **それでも重要なもの：** クエリパターン、アルゴリズムの複雑さ、リソーススケーリングの動作
 
-## セルフマネージドメトリクスソース
+## セルフマネージドメトリクスソース {#self-managed-metrics-sources}
 
 機能がセルフマネージドデプロイをサポートしていることを確認するために、以下によってパフォーマンスベースラインを確立してください：
 

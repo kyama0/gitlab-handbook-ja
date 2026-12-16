@@ -1,11 +1,11 @@
 ---
 title: "R&D Interlock"
 upstream_path: /handbook/product-development/how-we-work/r-and-d-interlock/
-upstream_sha: e6de02eba910babdd302a4f920edec669cff51cf
-translated_at: "2026-08-15T06:20:45+09:00"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+translated_at: "2026-12-15T21:05:25+00:00"
 translator: claude
 stale: false
-lastmod: "2026-08-14T14:39:01+02:00"
+lastmod: "2026-12-15T14:32:40-05:00"
 ---
 
 **R&D Interlock プロセス**は、Product Management、User Experience、Engineering の各チームをロードマップ計画と実行調整の上で整合させるために使われます。インターロックは 3 つの主要な要素から構成されます：
@@ -15,6 +15,8 @@ lastmod: "2026-08-14T14:39:01+02:00"
 - [R&D Alignment Process](#rd-alignment-process) は、次の実行四半期に向けて整合を作り出すためのプロセスとタイムラインを提供します。
 
 整合プロセスは、プロダクト主導とエンジニアリング主導のイニシアチブを横断する共同アプローチを概説し、さまざまなステークホルダーとの明確なコミュニケーションチャネルを担保します。
+
+R&D の優先順位は、Foundational、Revenue、Strategic の 3 つの優先区分に基づいて決めます。これらの区分は、以前インターロック項目の整理に使っていた投資テーマに代わるものです。EM は、開発成果を届けるためのプログラム管理を担い、インターロックのエピック、マイルストーン、ヘルスステータスを最新の状態に保ちます。PM は、プロダクト主導のイニシアチブごとに、ビジネスケースと、利用拡大および売上で目指す成果に責任を持ちます。
 
 注：FY26 の残り（2026 年 1 月まで）、チームは 2 か月ごとに 1 四半期を計画する加速計画に参加します。私たちの目標は、業界全体のトレンドと GitLab に類似した成熟しつつある SaaS 企業に整合した 4 四半期のロードマップを提供することです。1 月末にこれを達成したら、3 か月ごとに 1 四半期を計画する通常の計画ケイデンスに移行します。
 
@@ -46,7 +48,7 @@ lastmod: "2026-08-14T14:39:01+02:00"
   - 外部には伝えられない
   - Engineering の外部に依存関係を持たない
 
-各 Product または Engineering の VP の承認がない限り、エンジニア 20 人あたり最大 1 x（P1 または E1）と 2 x（P2 または E2）の制限があり、主要投資領域（SCM、CI、Security、Compliance、Planning、Duo など）ごとに最低 1 x P2 があります。
+Product または Engineering の担当 VP の承認がある場合を除き、エンジニア 20 人あたり、P1 または E1 は合わせて最大 1 件、P2 または E2 は合わせて最大 2 件です。
 
 Product と Engineering の間にクリーンな整合（「インターロック」）を作るには、ユーザー要件と焦点を絞った品質改善および本質的な技術的取り組みを統合する、構造化された計画方法論が必要です。このフレームワークは、プロダクト主導イニシアチブ（P1/P2/P3）が明示的なリソース配分パラメータで動作するデュアルトラックシステムを確立します。P1 は計画されたスコープの 100% を 100% の確実性で提供するためのエンジニアリングキャパシティを受け取り、外部コミュニケーションでフルに可視化されます。P2 は計画されたスコープの 100% を 80% の確実性で提供するためのエンジニアリングリソースが配分され、両者には定義された受け入れ基準があります。P3 の取り組みは、キャパシティが許す場合に 50% の信頼度を目標として、反復的な開発サイクルを通じて実装されます。この体系的なアプローチは、コミットされた機能性と実行の間の追跡可能な関係を作りつつ、適切なリソース配分を担保します。
 
@@ -443,7 +445,7 @@ P1/E1 および P2/E2 の優先順位を持つコミット済み機能につい�
 ## ベストプラクティス
 
 1. **エピックの量ではなく事業目標との整合に集中する**
-R&D Interlock 項目は、投資テーマに直接結びつく必要があります。各投資テーマには最大 8 件の R&D Interlock 項目を持たせるべきです。事業目標および目標と最も整合しているものに集中してください。整合を確認するため、直接リーダーシップと協働してください。
+R&D Interlock の項目は、R&D の優先区分（Foundational、Revenue、Strategic）に直接結び付ける必要があります。事業の目的と目標に最も合致するものに集中し、リーダーと直接連携して認識が一致していることを確認してください。
 2. **インターロックキャパシティ**
 インターロック項目は、最大でもチームのキャパシティの 70% をカバーするべきです。事業ニーズの変化、リソース、R&D 優先順位を完了するために追加の帯域を必要とする可能性のあるキャパシティの課題により、これより高くすることは推奨しません。チームに優先業務を遂行する余地があることを担保してください。
 3. **コミットメントを念頭に置く**
@@ -466,9 +468,9 @@ R&D Interlock 項目は、投資テーマに直接結びつく必要がありま
         <td>
             <ol>
                 <li><strong>PM または EM：</strong>インターロックテンプレートを使用してエピックを作成する</li>
-                <li><strong>PM：</strong>初期エピック説明、カスタマーインパクト、ARR 見積もりを追加する</li>
-                <li><strong>PM：</strong>"Interlock status::New/Proposal in progress" ラベルを適用する</li>
-                <li><strong>PM：</strong>セクション、ステージ、グループラベルを適用する</li>
+                <li><strong>PM：</strong>エピックの初期説明、顧客への影響、利用拡大と売上で目指す成果を明示したビジネスケースを追加する</li>
+                <li><strong>EM：</strong>"Interlock status::New/Proposal in progress" ラベルを適用する</li>
+                <li><strong>EM：</strong>セクション、ステージ、グループラベルを適用する</li>
                 <li><strong>PM：</strong>エピックで EM と UX をメンションし、コラボレーションを開始する - 初期スコープ、実現可能性、UX リソースニーズについて合意する</li>
                 <li><strong>UX：</strong>設計のスコープと実現可能性についてインプットを提供する</li>
             </ol>
@@ -490,7 +492,7 @@ R&D Interlock 項目は、投資テーマに直接結びつく必要がありま
                 <li><strong>UX：</strong>設計の複雑さ評価とリソースニーズを追加する</li>
                 <li><strong>PM + EM + UX：</strong>エピックで協働する（コメントまたは同期ミーティング）</li>
                 <li><strong>PM、EM または UX：</strong>選択肢を確認し、"Interlock status::Ready for review with alignment across the PM, EM and UX" に更新する</li>
-                <li><strong>PM または EM：</strong>適切な優先順位ラベル（P1/P2/P3 または E1/E2/E3）を追加する</li>
+                <li><strong>EM：</strong>適切な優先順位ラベル（P1/P2/P3 または E1/E2/E3）を追加する</li>
                 <li><strong>PM：</strong>GPM／Director をメンションしてレビューを依頼する</li>
             </ol>
         </td>
@@ -543,7 +545,7 @@ R&D Interlock 項目は、投資テーマに直接結びつく必要がありま
         <td>
             <ol>
                 <li><strong>VP：</strong>エピックの詳細をレビューし、割り当てを優先順位付けする</li>
-                <li><strong>VP：</strong>関連する投資テーマ配下のすべてのエピックをレビューする。コミットメントが 8 件以下であることを担保する。それより多い場合は、事業ニーズに対して再優先順位付けし、事業目標に対してそれほど重要ではない Issue にインターロック非必須ラベルを追加する。</li>
+                <li><strong>VP：</strong>R&amp;D の優先区分（Foundational、Revenue、Strategic）に照らしてすべてのエピックをレビューする。事業ニーズに合わせて優先順位を見直し、事業目標に照らして重要度の低い Issue にインターロック非必須ラベルを追加する。</li>
                 <li><strong>VP：</strong>コメントを使って質問する。</li>
                 <li><strong>VP：</strong>Issue が "Interlock status::Non-essential" ラベルでラベル付けされている場合、根拠を説明するコメントを残す。</li>
                 <li><strong>VP：</strong>承認された場合、"Interlock status::VP approved" に更新する</li>
@@ -582,16 +584,18 @@ R&D Interlock 項目は、投資テーマに直接結びつく必要がありま
 
 ### R&D Interlock Process Review
 
-次の 2 四半期にインターロックされたエピックについて、**PM + EM** は以下を行います：
+次の 2 四半期にインターロックされたエピックについて、**EM** は以下を行います：
 
 - 項目をレビューし、デリバリーの信頼度を検証する
   主要な依存関係またはリスクがある場合、管理してレビューと再スケジュールのためにリーダーに懸念を提示する
 - 適切なデリバリーマイルストーンが割り当てられていることを担保する
 - ヘルスステータスラベルが更新されており正確であることを担保する
 
+**PM** は、ビジネスケースと、利用拡大および売上で目指す成果が引き続き妥当かどうかを確認します。
+
 ### このプロセスを使わない場合
 
-すべての作業がこのインターロックプロセスを通る必要はありません。クロスファンクショナルな整合、重要なリソースのコミットメント、または市場参入の調整を必要としない通常の開発作業は、標準のワークストリームエピックと Issue を引き続き使えます。R&D Interlock プロセスは、GitLab プラットフォーム全体の投資領域ごとの高優先度の事業目標に専属するものです。
+すべての作業がこのインターロックプロセスを通る必要はありません。クロスファンクショナルな整合、重要なリソースのコミットメント、または市場参入の調整を必要としない通常の開発作業は、標準のワークストリームエピックと Issue を引き続き使えます。R&D Interlock プロセスは、GitLab プラットフォーム全体を対象に、Foundational、Revenue、Strategic の各優先区分のうち、特に優先度の高い事業目標にのみ適用します。
 
 ### メリット
 
@@ -634,7 +638,7 @@ R&D Interlock プロセス経由で提案された作業は、以下のメリッ
    1. なぜか説明する内部コメントを追加する（[commitment change request](#commitment-change-requests) テンプレートを使用している場合、変更ラベルを削除してください）。
    1. {{< label name="Interlock status::Canceled" color="#d77092" >}} ラベルを追加する。
    1. GTM ラベルを削除する。
-   1. オプションで、investment ラベルを削除する。
+   1. 廃止された `Investment theme` ラベルがあれば、すべて削除する。
    1. その他のすべてのインターロック関連ラベルは保持する。
 
 ### ラベルガイド {#labels-guide}
@@ -648,7 +652,7 @@ R&D Interlock プロセス経由で提案された作業は、以下のメリッ
 | Interlock priority |  {{< label name="Interlock Priority::E1" color="#cd5b45" >}} <br> {{< label name="Interlock Priority::E2" color="#cd5b45" >}} <br> {{< label name="Interlock Priority::E3" color="#cd5b45" >}} <br> {{< label name="Interlock Priority::P1" color="#cc338b" >}} <br> {{< label name="Interlock Priority::P2" color="#cc338b" >}}  <br> {{< label name="Interlock Priority::P3" color="#cc338b" >}} | Interlock Priority ラベルは、プロダクト主導（P1/P2/P3）およびエンジニアリング主導（E1/E2/E3）両方のイニシアチブについて、信頼度とコミットメントレベルを示す。<br><br> - P1/E1 は、完全なリソースコミットメントでデリバリーへの 100% の信頼度を示す。 <br> - P2/E2 は、デリバリーへの 80% の信頼度を示す。 <br>- P3/E3 は、50% の信頼度を示し、P1/P2 または E1/E2 項目がリスクにある場合は優先度を下げられる可能性がある。 <br><br> プロダクト優先順位（P）ラベルはカスタマー対面機能に使用され、エンジニアリング優先順位（E）ラベルは内部可視性のみの技術改善に使用される。 |
 | Go-to-market tier | {{< label name="GTM tier::Tier 1" color="#067aef" >}} <br> {{< label name="GTM tier::Tier 2" color="#067aef" >}}  <br> {{< label name="GTM tier::Tier 3" color="#067aef" >}}  | GTM ティアラベルは、カスタマーやステークホルダーに外部的に伝えられるプロダクト主導イニシアチブのサブセットに適用される。Go-To-Market の優先順位と可視性を表す：<br><br> - Tier 1：capability の GA、カスタマーリファレンス、差別化のストーリーを必要とする。デリバリーの最高の信頼度が必要で、外部に伝えられるコミットメントである <br> - Tier 2：ストーリーを結びつけるのに役立つ主要機能の更新を含む。これらは戦略性は低いと見なされるが、ブログ記事やメディアインタビューに値する場合がある。正式な早期アクセスまたはベータプログラムを経る必要はないが、要件ではなく「より良い」としてカスタマーリファレンス付きで広く利用可能である必要がある。カスタマーに伝えられる高信頼度の項目が必要 <br> - Tier 3：外部に伝えられる可能性のある方向性項目。通常の月次リリース項目で、完全な GTM モーションは正当化されないが、月次リリースノートや潜在的にブログ記事などのコミュニケーションには含めるべきである。 <br><br> GTM ティアはコラボレーションフェーズで議論され、その後、第 10 週の GTM Alignment Discussion でマーケティングとセールスのリーダーシップによって最終化される。GTM 優先順位ティアは、優先順位の逆転を避けるため、対応するプロダクト優先順位（P1-P3）より高くなることはない。 |
 | [Feature release state](https://docs.gitlab.com/development/documentation/experiment_beta/) | {{< label name="Feature state::Experiment" color="#dc143c" >}} <br> {{< label name="Feature state::Beta" color="#dc143c" >}} <br> {{< label name="Feature state::GA" color="#dc143c" >}} | 該当する場合、リリース時の目標機能状態を示す。作業項目のタイトルと一致する。フィルタリングにクリティカル |
-| Investment theme | {{< label name="Investment theme::AI across SDLC" color="#1b694f" >}} <br> {{< label name="Investment theme::Core DevOps" color="#1b694f" >}}  <br> {{< label name="Investment theme::Security & Compliance" color="#1b694f" >}} | FY26 の会社戦略で概説された会社の戦略的投資領域に作業をつなげる。主要な会社イニシアチブの進捗を追跡するためのフィルタリングを可能にする |
+| 投資テーマ（廃止） | {{< label name="Investment theme::AI across SDLC" color="#1b694f" >}} <br> {{< label name="Investment theme::Core DevOps" color="#1b694f" >}}  <br> {{< label name="Investment theme::Security & Compliance" color="#1b694f" >}} | このラベルは廃止されました。新しいエピックには付けないでください。以前は、FY26 の会社戦略における投資領域と作業を結び付けるために使用していました。現在は R&D の優先区分（Foundational、Revenue、Strategic）が投資領域に代わっています。既存のエピックには引き続きこのラベルが付いている場合があります。 |
 | Subscription tier | {{< label name="GitLab Free" color="#8e44ad" >}} <br> {{< label name="GitLab Premium" color="#8e44ad" >}} <br> {{< label name="GitLab Ultimate" color="#8e44ad" >}} | 機能を含む GitLab サブスクリプションティアを指定する。市場参入活動の計画に役立つ |
 | Platform | {{< label name="platform: GitLab.com" color="#f2be02" light="true" >}} <br> {{< label name="platform: dedicated" color="#f2be02" light="true" >}} <br> {{< label name="platform: dedicated for gov" color="#f2be02" light="true" >}} <br> {{< label name="platform: self-managed" color="#f2be02" light="true" >}} | 機能が利用可能になるデリバリープラットフォームを示す |
 | Quarters | {{< label name="FY27::Q1" color="#cc338b" >}} <br> {{< label name="FY27::Q2" color="#cc338b" >}} <br> {{< label name="FY27::Q3" color="#cc338b" >}} <br> *シリーズで他のラベルも利用可能....* | 計画と追跡のための目標デリバリー四半期を示す。時間枠でフィルタリングするのにクリティカル |
@@ -686,7 +690,7 @@ Plan ステージには、このインターロックプロセスを直接改善
    - **A：** インターロック議論にはデフォルトで [内部ノート](https://docs.gitlab.com/user/discussions/#add-an-internal-note) を使ってください。実装が非公開であるべき場合は、[エピックを機密にする](https://docs.gitlab.com/user/group/epics/manage_epics/#make-an-epic-confidential)。
 
 1. **Q：** EM と PM のどちらがインターロック計画用のエピック作成を担当しますか？
-   - **A：** インターロックエピックの作成は PM が主要 DRI であり、P 優先順位については EM、E 優先順位ではその逆と協働します。
+   - **A：** どちらも作成できます。開発成果を届けるためのプログラム管理は EM が担うため、P と E のどちらの優先順位でも、EM がエピックのデリバリーの詳細、マイルストーン、ヘルスステータスを最新の状態に保ちます。P の優先順位では、PM がビジネスケース、顧客への影響、利用拡大と売上で目指す具体的な成果を記載します。
 
 1. **Q：** インターロック後にタイムラインを調整する方法が明確ではありません。どうすればいいですか？ デリバリータイムラインを前倒しまたは後ろ倒しできますか？
    - **A：** チームは、必要な調整について [変更リクエスト](#commitment-change-requests) を使うべきです。適切なリーダーシップの承認を得て、デリバリーを前倒しまたは後ろ倒しに更新できます。

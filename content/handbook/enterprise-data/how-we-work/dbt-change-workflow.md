@@ -21,19 +21,19 @@ flowchart LR
     direction LR
     subgraph Plan
         direction TB
-        a("スコープの定義") --> b("テストの定義") --> c("環境の
-        定義")
+        a("Define Scope") --> b("Define Tests") --> c("Define
+        Environment")
 
     end
     subgraph Create
         direction TB
-        d("ローカル環境の
-        構築") --> e("コードの変更") <--> f("ローカルでのテスト")
+        d("Build
+        Local Environment") --> e("Change Code") <--> f("Test Locally")
     end
     subgraph Verify
         direction TB
-        g("リモート環境の
-        構築") --> h("リモートでのテスト") --> i("レビュー")
+        g("Build
+        Remote Environment") --> h("Test Remotely") --> i("Review")
     end
   end
   Plan --> Create
@@ -129,17 +129,17 @@ flowchart LR
 
 #### 統合テスト
 
-統合テストは、変更されたモデルが他のモデルの動作に悪影響を与えないことを確認します。変更されたモデルに依存するモデルはすべてビルドされ、変更されたモデルの統合テストの一部としてコンポーネントテストが実行される必要があります。ただし、すべての依存モデルの順次ビルド時間が過度に長い場合（1 時間以上の実行時間）、依存モデルのサブセットを選択することができます。モデルのサブセットを選択する場合、最長または最も重要なパスを選択しながら順次ビルド時間を最小化する必要があります。また、変更が新しい列の追加など新しい追加の場合、次の例外を除いて統合テストを省略できます。
+統合テストは、変更されたモデルが他のモデルの動作に悪影響を与えないことを確認します。変更されたモデルに依存するモデルはすべてビルドされ、変更されたモデルの統合テストの一部としてコンポーネントテストが実行される必要があります。ただし、すべての依存モデルの順次ビルド時間が過度に長い場合（1 時間以上の実行時間）、依存モデルのサブセットを選択できます。モデルのサブセットを選択する場合、最長または最も重要なパスを選択しながら順次ビルド時間を最小化する必要があります。また、変更が新しい列の追加など新しい追加の場合、次の例外を除いて統合テストを省略できます。
 
 - 下流モデルがインクリメンタルとして設定されており、スキーマ変更時に append_new_column や sync_all_columns が設定されていない場合
 
-変更されたモデルのすべてのインクリメンタルな下流モデルで、エラーを防ぐためにリフレッシュが必要なものは、以下の dbt コマンドで見つけることができます。
+変更されたモデルのすべてのインクリメンタルな下流モデルで、エラーを防ぐためにリフレッシュが必要なものは、以下の dbt コマンドで確認できます。
 
 ```console
 dbt list -s <changed model>+,config.materialized:incremental --output name --resource-type model --exclude config.on_schema_change:sync_all_columns config.on_schema_change:append_new_columns
 ```
 
-変更されたモデルのすべての下流モデルは、以下の dbt コマンドで見つけることができます。
+変更されたモデルのすべての下流モデルは、以下の dbt コマンドで確認できます。
 
 ```console
 dbt list -s <changed model>+ --output name --resource-type model
@@ -327,7 +327,10 @@ dbt build -s pump_disaster_relief_fund
 
 組み込みのテストに加えて、以下のクエリを使用して変更をテストしました。
 
-{{% details summary="SQL" %}}
+<details>
+
+<summary>SQL</summary>
+
 ```sql
 SET query_id = (
   SELECT QUERY_ID
@@ -367,7 +370,8 @@ WITH compare AS (
 SELECT count(*) from compare
 
 ```
-{{% /details %}}
+
+</details>
 
 #### 検証
 

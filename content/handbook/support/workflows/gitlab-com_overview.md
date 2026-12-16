@@ -75,6 +75,6 @@ GitLab.com では、GitLab（会社）がインスタンスの管理者です。
 
 オーナーが、会社のドメインのプライマリメールアドレスを持つアカウントへのアクセスを要求しているが、上記の 2 番目に挙げた条件のいずれも *満たしていない* 場合、私たちはアカウントをユーザーに帰属するものとして扱う必要があります。この場合、オーナーが取れる手段は、ユーザーの *プライマリメール* をチケットの CC として追加することだけで、その後ユーザー自身がアカウントを検証します。
 
-関連情報は Zendesk GitLab Super App: User Lookup、GitLab admin、または API で見つけることができます。サブスクリプション情報は CustomersDot でも追加で確認できます。
+関連情報は Zendesk GitLab Super App: User Lookup、GitLab admin、または API で見つけられます。サブスクリプション情報は CustomersDot でも追加で確認できます。
 
 {{% include "includes/engineering/support-quick-reference.md" %}}

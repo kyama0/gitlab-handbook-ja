@@ -55,7 +55,7 @@ ProofPointからのフィッシングシミュレーションメールは、GitL
 
 #### トレーニングモジュール
 
-私たちのフィッシングパートナーであるProofPointは、リンクがクリックされた際に割り当てられるトレーニングモジュールをキュレーションしホストしています。トレーニングは、フィッシングを検出・報告する実世界の例を強化・提供するように設計されています。受け取ってからすぐにトレーニングを完了することを強く推奨します。これにより、将来フィッシング試行を見つける準備をより強化することができます。トレーニングモジュールは短くインタラクティブで、awareness@securityeducation.com から送信されます。
+私たちのフィッシングパートナーであるProofPointは、リンクがクリックされた際に割り当てられるトレーニングモジュールをキュレーションしホストしています。トレーニングは、フィッシングを検出・報告する実世界の例を強化・提供するように設計されています。受け取ってからすぐにトレーニングを完了することを強く推奨します。これにより、将来フィッシング試行を見つける準備をより強化することができます。トレーニングモジュールは短くインタラクティブで、 awareness@securityeducation.com から送信されます。
 
 ![Training assignment](/images/security/security-assurance/GitLabSecurityPhishingTraining.png)
 
@@ -65,7 +65,7 @@ ProofPointからのフィッシングシミュレーションメールは、GitL
 
 | アクション                                 | アウトカム |
 | -------------------------------------- | ------- |
-| PhishArm経由または直接phishing@gitlab.comへメールを送信 | これ以上のアクションなし。 |
+| PhishArm経由または直接 phishing@gitlab.com へメールを送信 | これ以上のアクションなし。 |
 | メールに対して何もしなかった             | これ以上のアクションなし。   |
 | リンクをクリックした                    | トレーニングが割り当てられる  |
 
@@ -134,7 +134,7 @@ ProofPointからのフィッシングシミュレーションメールは、GitL
 
 - すべてのフィードバックは[このIssue](https://gitlab.com/gitlab-com/gl-security/security-assurance/governance/phishing/-/issues/10)で歓迎・推奨されます。プログラムを継続的に改善する唯一の方法はフィードバックです。
 
-## 基本的なフィッシング攻撃を識別する方法
+## 基本的なフィッシング攻撃を識別する方法 {#how-to-identify-a-basic-phishing-attack}
 
 リンク付きのメールを受け取ったときは、マウスをリンクの上にホバーするか、メールのソースを表示してリンクの真の宛先を確認してください。
 
@@ -205,7 +205,7 @@ Gmailを使ってGitLabのセキュリティチームに添付ファイルとし
 1. `Forward as attachment`を選択
 1. `phishing@gitlab.com`に送信
 
-### CEOおよび役員詐欺
+### CEOおよび役員詐欺 {#ceo--executive-fraud}
 
 CEO（および役員チーム）は、現金を送金するためのメール、ギフトカードを要求するテキストメッセージ、または[CEO詐欺やCEOスキャム](https://www.knowbe4.com/ceo-fraud)のような感じがする他のものを送信しません。これらのタイプのスピア攻撃イベントは、私たちが成長するにつれてより一般的になります。異常なリクエストは#ceo Slackチャンネルで自由に確認してください。
 
@@ -224,7 +224,7 @@ GitLabのCEOから潜在的なフィッシングメールやテキスト[\(smish
 LinkedIn上でGitLabで働いていると主張する人物がいる場合:
 
 1. LinkedInプロフィールに認証バッジを探してください。`GitLab: Verified using work email`と表示されているはずです。
-1. 現在のチームメンバーの単一の真実の源であるWorkdayで名前を調べてください。卒業生やまだGitLabに参加していない人はWorkdayに表示されないことに注意してください。
+1. 在籍中のチームメンバーの正式な情報源である Workday で、対象者の名前を検索してください。退職者や入社前の人は Workday に表示されません。
 
 プロフィールに不正確な情報があると思われる場合は、[他のメンバーのLinkedInプロフィールにある不正確な情報を報告](https://www.linkedin.com/help/linkedin/answer/a1337291)してください。ユーザーが疑わしい仕事関連のメッセージで連絡してきた場合は、[`/security` Slackコマンドを使用](/handbook/security/security-operations/sirt/engaging-security-on-call/#engage-the-security-engineer-on-call)してください。
 
@@ -232,7 +232,7 @@ LinkedIn上でGitLabで働いていると主張する人物がいる場合:
 
 フィッシングや他のソーシャルエンジニアリング攻撃はメール経由で送信されるだけではありません。
 疑わしいテキスト/SMSメッセージ、LinkedInのようなソーシャルメディアプラットフォーム上の奇妙なダイレクトメッセージ、または電話を受けるかもしれません。仕事関連の場合は、[`/security` Slackコマンドを使用](/handbook/security/security-operations/sirt/engaging-security-on-call/#engage-the-security-engineer-on-call)してください。
-不確かであるか、些細だと感じても、いつでも#security Slackチャンネルで尋ねることができます。
+不確かであるか、些細だと感じても、いつでも#security Slackチャンネルで尋ねられます。
 
 ### 追加の質問、コメント、懸念事項？
 

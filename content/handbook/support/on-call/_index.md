@@ -4,11 +4,11 @@ description: >-
   Priority Support をお持ちのお客様に対して、サポートエンジニアリングチームは
   オンコール体制で緊急対応を行います
 upstream_path: /handbook/support/on-call/
-upstream_sha: a6d55368c73e5825dab217629d9ddb5d23a5fb53
-translated_at: "2026-07-29T21:19:18Z"
+upstream_sha: "d8f01edd369596a3b2897877d21a24d50e5b0550"
+translated_at: "2026-12-15T21:03:49+00:00"
 translator: codex
 stale: false
-lastmod: "2026-07-29T12:39:09-04:00"
+lastmod: "2026-12-15T20:21:07+01:00"
 ---
 
 ## GitLab サポートにおけるオンコール
@@ -24,7 +24,9 @@ lastmod: "2026-07-29T12:39:09-04:00"
 
 私たちはオンコールを真剣に捉えています。第一応答者が十分速く応答できなかった場合に、別のチームメンバーにアラートが届くよう、[エスカレーションポリシー](https://gitlab.pagerduty.com/escalation_policies#PKV6GCH) が整備されています。これらのポリシーが発動することは想定されていませんが、極端で予測不可能な状況に備えるためのものです。
 
-## サポート オンコールの期待事項
+Support では、オンコールの呼び出しを PagerDuty から incident.io に移行しています。必要なアクセス権とその取得方法は、[Support の incident.io アクセスガイド](/handbook/support/on-call/incident-io-access/)を参照してください。
+
+## サポート オンコールの期待事項 {#expectations-for-support-on-call}
 
 ### 警戒し、対応可能であること
 
@@ -38,7 +40,7 @@ lastmod: "2026-07-29T12:39:09-04:00"
 
 ### シフト前に準備する
 
-予定されたオンコールシフトが始まる前に、[Customer Events カレンダー](https://calendar.google.com/calendar/u/0/embed?src=c_8d5a8e9b8c3fc74901bad1799b18e8eafc9e499f7805f9c82f79f9d1e1f9ac4b@group.calendar.google.com) でシフトと重なる可能性のあるお客様の活動を確認してください。お客様がヘルプ要請のためにページしてきた場合に備え、それらのイベントの詳細に慣れておきましょう。
+オンコールのシフトが始まる前に、[Customer Events カレンダー](../workflows/customer_emergencies_workflows.md#customer-events-calendar)で、シフトと重なる可能性があり、緊急対応につながり得る活動を確認してください。該当する活動の詳細を事前に把握しておきます。
 
 **注:** Customer Events カレンダーは、すぐ参照できるよう [#support_self-managed](https://gitlab.enterprise.slack.com/archives/C4Y5DRKLK) Slack チャンネルの上部にもリンクされています。
 
@@ -46,7 +48,7 @@ lastmod: "2026-07-29T12:39:09-04:00"
 
 ### コミュニケーション
 
-**関連ステークホルダーを巻き込む**: e-group、CSM、[ASE (担当サポートエンジニア)](enhanced-support-offerings/offering-assigned-support-engineer/emergencies.md)、専門家、サポートリーダーシップに至るまで、お客様や運用上の緊急事態は周知される必要があります。詳細な注意事項については、お使いのローテーション固有のワークフローを確認してください。
+**関連ステークホルダーを巻き込む**: e-group、CSM、[ASE (担当サポートエンジニア)](../enhanced-support-offerings/offering-assigned-support-engineer/emergencies.md)、専門家、サポートリーダーシップに至るまで、お客様や運用上の緊急事態は周知される必要があります。詳細な注意事項については、お使いのローテーション固有のワークフローを確認してください。
 
 **注:** 別の GitLab チーム (SIRT チームなど) を代表して GitLab ユーザーに連絡を取る必要が生じる場合があります。これらのリクエストに対応するには、[通知送付ワークフロー](/handbook/support/workflows/sending_notices) に従ってください。
 
@@ -167,7 +169,7 @@ PagerDuty スケジュールを四半期途中で変更する必要がある場�
 
 PagerDuty スケジュールに変更を加えるには、影響を受ける参加者と変更について議論するための support team meta Issue を作成してください。どの変更を行うかが決まったら、お住まいのリージョンの DRI であるマネージャーをメンションして、PagerDuty に変更を反映してもらいます。
 
-#### 初めてのオンコールシフト
+#### 初めてのオンコールシフト {#your-first-on-call-shift}
 
 初めてのオンコールシフトを迎える新しいチームメンバーへ。あなたの [Support オンボーディング Issue](https://gitlab.com/gitlab-com/support/support-training/-/blob/main/.gitlab/issue_templates/New-Support-Team-Member-Start-Here.md) には、プロセスに慣れるために現在のオンコール担当者をシャドーすることを提案するセクションがあります。シャドーシフトを完了したら、マネージャーと協力して自分をオンコールローテーションに追加してもらいます。最初のオンコール週には、緊急事態が起きたときに助けてもらえるよう、Onboarding Buddy にセカンダリとして待機してもらうことをおすすめします。
 
@@ -177,7 +179,7 @@ PagerDuty スケジュールに変更を加えるには、影響を受ける参�
 
 セカンダリとして同僚と一緒に作業したい場合は、チームメンバーやマネージャーと相談し、役割を共有することを好むパートナーを見つけてください。週中で一緒に働き、好きなように PagerDuty を更新できます (オプションの例: 1 日を朝と夕方に分割する、交互の日に当たる、プライマリとセカンダリで作業する)。マネージャーは、このように働きたい人をペアリングするのに積極的に協力できます。
 
-#### オンコール業務のスワップ
+#### オンコール業務のスワップ {#swapping-on-call-duty}
 
 同僚とオンコール業務をスワップするには:
 
@@ -190,7 +192,7 @@ PagerDuty スケジュールに変更を加えるには、影響を受ける参�
 
 完全な手順は [PagerDuty ドキュメント](https://support.pagerduty.com/main/docs/edit-schedules#create-overrides) を参照してください。
 
-#### APAC での考慮事項
+#### APAC での考慮事項 {#considerations-in-apac}
 
 ##### シフトは火曜日に始まり月曜日に終わる
 
@@ -220,7 +222,7 @@ GitLab PTY Ltd NZ に雇用されているチームメンバーは、ニュー�
 
 オンコールシフトが始まると、シフトが始まったという通知 (PagerDuty の設定によりメールまたはテキスト) を受け取るはずです。
 
-### オンコールシフトの終了
+### オンコールシフトの終了 {#ending-your-on-call-shift}
 
 シフトが終わる前に、引き継ぐ必要のあるタスクは何かを考え、ローテーションの次のエンジニアにそれらを積極的にコミュニケーションするようにしてください。
 これは、[次のオンコール サポートエンジニアを巻き込み](#engaging-the-next-on-call-support-engineer)、進行中のトラブルシューティングコールに次のオンコール担当者を参加させることを意味するかもしれません。あるいは、フォローアップアクションを伴うシチュエーションで、自分が処理した内容について手順や文脈を提供することを意味するかもしれません。例えば:
@@ -271,7 +273,7 @@ GitLab PTY Ltd NZ に雇用されているチームメンバーは、ニュー�
 - [Customer Emergencies - AMER Group 2](https://gitlab.pagerduty.com/schedules/P9FKYZC)
 - [Customer Emergencies - AMER Group 3](https://gitlab.pagerduty.com/schedules/PP28N7L)
 
-判断に迷った場合は、いつでも `#support_leadership` で尋ねることができます。
+判断に迷った場合は、いつでも `#support_leadership` で尋ねられます。
 
 ### オンコール マネージャーの確認 {#determining-the-on-call-manager}
 
@@ -287,7 +289,7 @@ GitLab PTY Ltd NZ に雇用されているチームメンバーは、ニュー�
 - [Support Manager - EMEA](https://gitlab.pagerduty.com/schedules/PXQ2ZAZ)
 - [Support Manager - AMER](https://gitlab.pagerduty.com/schedules/PTI56V1)
 
-判断に迷った場合は、いつでも `#support_leadership` で尋ねることができます。
+判断に迷った場合は、いつでも `#support_leadership` で尋ねられます。
 
 ### 次のオンコール サポートエンジニアを巻き込む {#engaging-the-next-on-call-support-engineer}
 
@@ -338,7 +340,7 @@ Support Manager オンコールを PagerDuty 経由でページすべきなの�
 
 オンコール中に通常の作業場所以外で予定があるかもしれないことを理解しています。その結果、コンピュータにインターネットサービスを提供するために自分の電話を使う **必要がある** 場合は、追加データ料金を経費レポートに含められます。
 
-## PagerDuty 連絡先情報を最新に保つ
+## PagerDuty 連絡先情報を最新に保つ {#keeping-the-pagerduty-contact-up-to-date}
 
 PagerDuty の電話と SMS の通知はさまざまな電話番号から届く可能性があるため、ページの見逃しを避けるためにこれを最新に保つことが重要です。最新の vCard をダウンロードする、または自動更新される PagerDuty 連絡先をデバイスにセットアップするには、[この PagerDuty ドキュメントページ](https://support.pagerduty.com/main/docs/notification-phone-numbers) を使用してください。
 

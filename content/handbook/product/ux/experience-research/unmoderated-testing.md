@@ -9,7 +9,7 @@ stale: false
 lastmod: "2026-02-12T13:14:13+00:00"
 ---
 
-GitLab では、[Solution Validation](/handbook/product/ux/experience-research/solution-validation-and-methods/) における一部のモデレーターなしテストに [UserTesting.com](https://www.usertesting.com/) を使っています。モデレーターなしユーザビリティテストは、ユーザーから評価フィードバックを非常に素早く得ることを可能にし、より独立した方法で（より少ないリソースで）素早くイテレーションを回せるようにしてくれます。
+GitLab では、[Solution Validation](/handbook/product/ux/experience-research/solution-validation-and-methods/) で実施するモデレーターなしのテストの一部に [UserTesting.com](https://www.usertesting.com/) を使っています。モデレーターなしのユーザビリティテストでは、ユーザーからすぐに評価を得られます。そのため、ほかの人に頼らずに進めやすく、少ないリソースでイテレーションを速められます。
 
 ### モデレーターなしユーザビリティテストとは何ですか？
 
@@ -19,7 +19,7 @@ GitLab では、[Solution Validation](/handbook/product/ux/experience-research/s
 
 参考までに、UserTesting.com で実施できる調査の本数は無制限ではないため、UserTesting.com で調査を開始する際はその点を考慮してください。
 
-### 長所と短所
+### 長所と短所 {#pros-and-cons}
 
 モデレーターなしテストの利用には長所と短所があることに留意し、モデレーターなしとモデレートありのどちらを選ぶか判断する前に、それらを検討することが重要です。具体的には次のとおりです。
 
@@ -30,7 +30,7 @@ GitLab では、[Solution Validation](/handbook/product/ux/experience-research/s
   - スケジュール調整や謝礼の調整が不要
   - 多様な参加者パネルが大規模に利用可能
 - 短所:
-  - 参加者と会話して軌道修正したり、タスクを理解しているか確認することができない
+  - 参加者と会話して軌道修正したり、タスクを理解しているか確認できない
   - タスク／指示／質問が明確に作成されている必要がある
 
 **モデレートあり**

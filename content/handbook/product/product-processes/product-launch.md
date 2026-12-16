@@ -2,11 +2,11 @@
 title: 新製品導入 (NPI) プロセス
 description: GitLab で製品やサービスをローンチする方法。
 upstream_path: /handbook/product/product-processes/product-launch/
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-translated_at: "2026-11-01T08:35:16+00:00"
+upstream_sha: d8f01edd369596a3b2897877d21a24d50e5b0550
+translated_at: "2026-12-15T21:08:32+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-15T14:53:42-05:00"
 ---
 
 {{% include "includes/product/product-handbook-links.md" %}}
@@ -62,6 +62,8 @@ NPI プロセスを開始するには、DRI は次のことを伝える必要が
 
 DRI は、NPI Planning Info Sheet（テンプレートは未確定、確定次第リンク予定）に基づいてビジネスプランを作成し、ローンチする特定の製品またはサービスをどのように定義したかを伝える必要があります。この時点ではすべての詳細が揃っていない場合があります。このリソースを出発点として活用し、プロジェクトの過程で部門横断的に解決する必要があるものをあなたとステークホルダーが理解できるようにしてください。
 
+主要プロジェクトには必ず、実際にプロダクトを使う[カスタマーゼロ](/handbook/product/product-processes/customer-0/)と、社外のデザインパートナーが必要です。社外のデザインパートナーが、プロダクトの一般提供（GA）開始時に対価を払ってもよいと思えるだけの価値を実感している必要があります。
+
 理想的にはこの時点で価格構造を既に知っているはずですが、もしそうでなければ、Pricing Committee との会話が必要です:
 
 1. Justin Farris の [EBA](/handbook/eba/#executive-business-administrator-team)に連絡して Pricing Committee（現在 Sean Hall と Justin Farris）との時間を予約する
@@ -80,6 +82,8 @@ SteerCo と会うには、Natalie Pinto または Lee Work に連絡してくだ
 ### ステップ 3: 製品/サービスまたは SKU をローンチするための DRI と Program Manager をアサインする {#step-3-assign-a-dri-and-program-manager-to-launch-the-productservice-or-sku}
 
 NPI SteerCo によって承認されたら、プロジェクトには DRI と Program Manager の両方が必要です。**DRI** は機能またはサービスの戦略を推進し、主要な business owner です。これは新しい製品、サービス、または SKU を要求する人物です。この人物は、初期のビジネスプランの提供と、ローンチがビジネス目標を満たすことを保証する責任があります。
+
+PM は、プロダクトのビジネスケース、利用拡大と売上で目指す具体的な成果、および粗利益率の目標に責任を持ち、顧客がそのプロダクトを購入しやすいようにします。Engineering の DRI は、価格設定の判断に使う売上原価（COGS）を正確に算定する責任を持ちます。これらの責任は、プロダクトの企画段階からローンチを経て、その後の運用まで続きます。
 
 **Program Manager** は、NPI プロセスに必要な複数の並列ワークストリームを調整し、指揮します。Program Manager は Product 部門からアサインできます。Professional Services チームは、Professional Services の SKU 追加または変更をプログラム管理できます。場合によっては、DRI と Program Manager は同じ人物かもしれません。
 
@@ -109,7 +113,7 @@ Program Manager は、チームが成功できるように準備されている�
 
 ## フェーズ 2: プロジェクト実行とローンチ {#phase-2-project-execution-and-launch}
 
-NPI プロジェクトのこのフェーズは、一般的にステークホルダーチームによって扱われます。彼らは自分のタスク／ニーズの主題専門家であり、それに応じて作業を管理することを信頼できます。これらのステークホルダーは、自分の機能に必要な関連成果物を作成します。例: GTM プラン、マーケティングメッセージとビジョン、パートナープラン、イネーブルメント資料、セールス予測、ホスティング／インフラコスト、サポート／PS コストを含む粗利益率予測など。
+NPI プロジェクトのこのフェーズは、一般的にステークホルダーチームによって扱われます。彼らは自分のタスク／ニーズの主題専門家であり、それに応じて作業を管理することを信頼できます。これらのステークホルダーは、自分の機能に必要な関連成果物を作成します。例: GTM プラン、マーケティングメッセージとビジョン、パートナープラン、イネーブルメント資料、売上予測、ホスティングやインフラ、サポートや PS の費用など、原価算定に必要なデータが挙げられます。PM は粗利益率の目標に、Engineering の DRI は売上原価の算定に責任を持ちます。
 
 Program Manager と DRI は、定義されたタイムラインに対して作業が順調に進むようにチームと継続的に協力する必要があります。Program Manager はまた、必要に応じて意思決定と問題解決を促進するためにチームと協力する必要があります。NPI プロジェクトは非常に複雑である可能性があり、チームは定期的に課題を議論する必要があります。
 
@@ -119,7 +123,7 @@ Program Manager と DRI は、定義されたタイムラインに対して作�
 
 ## フェーズ 3: フィードバック {#phase-3-feedback}
 
-新機能またはサービスがローンチされたら、Business Owner と Program Manager は [レトロスペクティブ](/handbook/engineering/careers/management/group-retrospectives/)を開催する必要があります。これにより将来の NPI プロジェクトへの情報提供を行い、イテレーションと改善を続けることができます。
+新機能またはサービスがローンチされたら、Business Owner と Program Manager は [レトロスペクティブ](/handbook/engineering/careers/management/group-retrospectives/)を開催する必要があります。これにより将来の NPI プロジェクトへの情報提供を行い、イテレーションと改善を続けられます。
 
 チームはまた、必要に応じてローンチ後に顧客の視点／フィードバックに関するインプットでフォローアップする必要があります。
 

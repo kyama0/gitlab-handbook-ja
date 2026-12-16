@@ -11,7 +11,7 @@ lastmod: "2026-04-13T21:20:34+02:00"
 
 ## ミッション
 
-Security Policies グループのミッションは、セキュリティチームとコンプライアンスチームに組織全体でセキュリティコントロールを適用する手段を提供することです。私たちのチームが開発したツールにより、お客様はセキュリティスキャンを適用・自動化し、リポジトリへの提案された変更についてセキュリティ承認を必須とすることで、セキュリティリスクを防止できます。私たちのビジョンと方向性の包括的な理解については、https://about.gitlab.com/direction/security_risk_management/security_policies/security_policy_management/ のDirection ページをご覧ください。
+Security Policies グループのミッションは、セキュリティチームとコンプライアンスチームに組織全体でセキュリティコントロールを適用する手段を提供することです。私たちのチームが開発したツールにより、お客様はセキュリティスキャンを適用・自動化し、リポジトリへの提案された変更についてセキュリティ承認を必須とすることで、セキュリティリスクを防止できます。私たちのビジョンと方向性の包括的な理解については、 https://about.gitlab.com/direction/security_risk_management/security_policies/security_policy_management/ のDirection ページをご覧ください。
 
 ### GitLab のために推進しているお客様のアウトカム
 
@@ -24,7 +24,7 @@ Security Policies グループのミッションは、セキュリティチー�
 
 * Slack チャンネル：`#g_srm_security_policies`
 * Slack エイリアス：@govern_security_policies_be、@govern_security_policies_fe
-* Google グループ：sec-govern-security-policies@gitlab.com
+* Google グループ： sec-govern-security-policies@gitlab.com
 
 ## 作業の進め方
 
@@ -47,7 +47,7 @@ Security Policies グループは主に GitLab の[プロダクト開発フロ�
 
 現在のワークフローは[ワークフローページ](/handbook/engineering/development/sec/security-risk-management/security-policies/workflow/)にフローチャートとして可視化されています。
 
-機能の取り組み方に関する現在のプロセスは[フィーチャープロセスページ](/handbook/engineering/development/sec/security-risk-management/security-policies/feature_process/)にあります。
+機能の取り組み方に関する現在のプロセスは[機能開発の手順をまとめたページ](/handbook/engineering/development/sec/security-risk-management/security-policies/feature_process/)にあります。
 
 #### MR レビュー
 

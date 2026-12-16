@@ -11,7 +11,7 @@ lastmod: "2025-07-19T10:54:34-07:00"
 
 ## ビジョン
 
-GitLab 自体だけでなく、アプリケーションに対するインサイダー脅威フィーチャーを提供することが目標です。悪意のある活動、偶発的なリスク、侵害されたユーザーアカウントやインフラコンポーネント、GitLab プラットフォームの異常な使用、および実行可能な修復手順が可能なさまざまな高リスク動作を積極的に特定するのに役立ちます。
+GitLab 自体だけでなく、アプリケーションに対するインサイダー脅威機能を提供することが目標です。悪意のある活動、偶発的なリスク、侵害されたユーザーアカウントやインフラコンポーネント、GitLab プラットフォームの異常な使用、および実行可能な修復手順が可能なさまざまな高リスク動作を積極的に特定するのに役立ちます。
 
 ## 方向性
 
@@ -42,11 +42,9 @@ GitLab 自体だけでなく、アプリケーションに対するインサイ�
 
  [Anti-abuse グループ](https://gitlab.com/groups/gitlab-org/software-supply-chain-security/authorization/) は、GitLab で `@gitlab-org/modelops/anti-abuse` とメンションできます。
 
-以下の方々がグループの永続的なメンバーです:
+このグループの常任メンバーは以下のとおりです。
 
-
-<p class="my-3 text-sm text-gray-600 italic">チームメンバー情報は <a href="https://handbook.gitlab.com/handbook/engineering/development/sec/software-supply-chain-security/anti-abuse/#group-members" rel="external noopener">原文 (英語)</a> を参照してください。</p>
-
+{{< team-by-manager-slug manager="jayswain" team="(?i)Engineer(.*)Govern:Anti-abuse" >}}
 
 ## チームミーティング
 
@@ -72,11 +70,11 @@ AMER フレンドリーと AMER/APAC フレンドリーの時間帯を交互に�
 
 ### アビューズメンテナンス
 
-Anti-abuse チームは [Trust and Safety](/handbook/security/security-operations/trustandsafety/) と密接に協力して、プラットフォームでの不正使用を軽減します。Trust and Safety が不正使用軽減の取り組みを支援するために私たちのチームに [フィーチャーやメンテナンスをリクエスト](https://gitlab.com/gitlab-org/modelops/anti-abuse/team-tasks/-/issues/new?issuable_template=abuse_maintenance) することは珍しくありません。優先されたリクエストは [アビューズメンテナンスエピック](https://gitlab.com/groups/gitlab-org/-/issues/?sort=updated_desc&state=opened&label_name%5B%5D=group%3A%3Aanti-abuse&or%5Blabel_name%5D%5B%5D=workflow%3A%3Aready%20for%20development&or%5Blabel_name%5D%5B%5D=workflow%3A%3Ain%20dev&or%5Blabel_name%5D%5B%5D=workflow%3A%3Ascheduling&epic_id=773187&first_page_size=20) で整理されています。
+Anti-abuse チームは [Trust and Safety](/handbook/security/security-operations/trustandsafety/) と密に連携し、プラットフォーム上の不正利用を減らす取り組みを進めています。その一環で、Trust and Safety から私たちのチームに[機能開発や保守の依頼](https://gitlab.com/gitlab-org/modelops/anti-abuse/team-tasks/-/issues/new?issuable_template=abuse_maintenance)が寄せられることもよくあります。優先して対応する依頼は[不正利用対策の保守用エピック](https://gitlab.com/groups/gitlab-org/-/issues/?sort=updated_desc&state=opened&label_name%5B%5D=group%3A%3Aanti-abuse&or%5Blabel_name%5D%5B%5D=workflow%3A%3Aready%20for%20development&or%5Blabel_name%5D%5B%5D=workflow%3A%3Ain%20dev&or%5Blabel_name%5D%5B%5D=workflow%3A%3Ascheduling&epic_id=773187&first_page_size=20)にまとめています。
 
 #### Pipeline Validation Service の責任
 
-[PVS](https://gitlab.com/gitlab-org/modelops/anti-abuse/pipeline-validation-service) は Anti-abuse チームが所有する内部サービスです。ヒューリスティックベース（テキストマッチングなど）と動作ベースのルール（重複ビルドなど）の組み合わせです。[Trust and Safety チーム](/handbook/security/security-operations/trustandsafety/) がこのサービスを最も活用しており、フィーチャーリクエストの顧客として機能します。
+[PVS](https://gitlab.com/gitlab-org/modelops/anti-abuse/pipeline-validation-service) は Anti-abuse チームが所有する内部サービスです。ヒューリスティックベース（テキストマッチングなど）と動作ベースのルール（重複ビルドなど）の組み合わせです。[Trust and Safety チーム](/handbook/security/security-operations/trustandsafety/) がこのサービスを最も活用しており、機能リクエストの顧客として機能します。
 
 #### ヒューリスティックルール
 

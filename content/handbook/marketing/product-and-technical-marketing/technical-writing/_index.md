@@ -366,7 +366,7 @@ Technical Writers が[有給休暇](/handbook/people-group/time-off-and-absence/
 - [Reviewer Roulette](https://gitlab-org.gitlab.io/gitlab-roulette/?sortKey=stats.avg7&order=-1&visible=maintainer%7Cdocs)
   で Technical Writer を選び、Issue またはマージリクエストでメンションまたはアサインします。
 - Slack の [`#docs`](https://gitlab.slack.com/archives/C16HYA2P5)チャンネルに依頼を投稿します。
-  対応可能な Technical Writer が自ら引き受けることができます。
+  対応可能な Technical Writer が自ら引き受けられます。
 - 具体的で時間的制約のある進行中の作業については、事前に調整した Technical Writer を
   Issue またはマージリクエストでメンションします。
 

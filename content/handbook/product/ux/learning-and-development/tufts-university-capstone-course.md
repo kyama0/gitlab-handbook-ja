@@ -132,7 +132,7 @@ Tufts 大学のキャップストーンコースプロジェクトのプロジ�
 
 - Legal と協力して、学生が[私たちの SAFE フレームワークのガイドラインに従う NDA](https://drive.google.com/file/d/1nvSBG_rA1_bEN0z8kTyQ30uIks_HhNL9/view?usp=drive_link) に署名するようにする（:lock: 社内限定）。学生が 1 月にプロジェクトを選択したら、NDA を正式に発行するために、`@ktesh` にプロジェクトの開始日と終了日、プロジェクトトピックの簡単な説明、およびすべての学生のメールを連絡するのがベストです。
 - キャップストーンプロジェクトの進捗を追跡するために、[Tufts 大学グループ](https://gitlab.com/tufts-university) で指定のサブグループとパブリックプロジェクトを作成する。学生に学校のメールで GitLab アカウントを作成するよう促し、プロジェクトに `owners` として招待する。これにより、彼らは GitLab の動作と、解決する問題に慣れることができます。これは、プロジェクトを完了するために必要なリソースやマテリアルにアクセスする場所にもなります。インスピレーションのために[このプロジェクト](https://gitlab.com/tufts-university/tufts-university-capstone) を確認してください。
-- 学生との日々のコミュニケーションのための Slack チャンネルを作成する。[このSlack リクエスト](https://gitlab.com/gitlab-com/team-member-epics/access-requests/issues/new?issuable_template=Slack_Request) フォームを使用して Slack チャンネルに外部ユーザーを含めることができます。[このアクセスリクエスト Issue](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/20173) も参考に使用できます。
+- 学生との日々のコミュニケーションのための Slack チャンネルを作成する。[このSlack リクエスト](https://gitlab.com/gitlab-com/team-member-epics/access-requests/issues/new?issuable_template=Slack_Request) フォームを使用して Slack チャンネルに外部ユーザーを含められます。[このアクセスリクエスト Issue](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/20173) も参考に使用できます。
 - 選択されたプロジェクト提案の要約を書き出し、学生が学ぶ概念をよりよく理解するために役立つリソースをリンクする。インスピレーションのために[この markdown ファイル](https://gitlab.com/tufts-university/tufts-university-capstone/-/blob/main/resources.mde) を確認してください。
 - ボランティアと学生のための週次チェックインミーティング時間をスケジュールする
 - 学生が何を期待するかわかるよう、週次チェックインのアジェンダドキュメントを作成する。インスピレーションのために[このアジェンダ](https://docs.google.com/document/d/1vz6VfQZm6awRlu9p5GCZHxGbU_rbK1vMx1C_eFZJKyc/edit?usp=sharing) を確認してください。
@@ -156,4 +156,4 @@ Tufts 大学のキャップストーンコースプロジェクトのプロジ�
 - 学生の結果の書き出しを [GitLab UX リサーチプロジェクト](https://gitlab.com/gitlab-org/ux-research) と [gitLab-org/gitlab プロジェクト](https://gitlab.com/gitlab-org/gitlab/) で共有する。インスピレーションのために、[このリサーチサマリー](https://gitlab.com/gitlab-org/ux-research/-/issues/2909) と[機能提案](https://gitlab.com/gitlab-org/gitlab/-/issues/465571) を確認してください。
 - 現在および過去のボランティアと連携して、翌年のプロジェクトリードが誰になるかを決める。
 
-質問がある場合は Slack で `@gdoyle` または `@clavimoniere` に連絡してください。FAQ を含む詳細情報は[こちら](https://docs.google.com/document/d/1jA93GJCnmLdleKZjSunEqlHv3wSXTjLLvMNq9alXgf0/edit?usp=sharing) で見つけることができます。
+質問がある場合は Slack で `@gdoyle` または `@clavimoniere` に連絡してください。FAQ を含む詳細情報は[こちら](https://docs.google.com/document/d/1jA93GJCnmLdleKZjSunEqlHv3wSXTjLLvMNq9alXgf0/edit?usp=sharing)で確認できます。

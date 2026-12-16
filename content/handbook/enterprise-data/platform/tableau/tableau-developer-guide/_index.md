@@ -117,7 +117,7 @@ Cloud/Tableau Online/ウェブブラウザ（すべて同じ）でデータソ�
 
 </details>
 
-### パブリッシュ済みダッシュボードのエラーを回避するためのロール名埋め込みワークフロー
+### パブリッシュ済みダッシュボードのエラーを回避するためのロール名埋め込みワークフロー {#workflow-for-embedding-your-rolename-to-avoid-errors-in-published-dashboards}
 
 これは、ロール名がパブリッシュ済みダッシュボードに適切に埋め込まれていることを確認するプロセスです。これには 2 つの重要なステップがあり、この順序でそれらに従うことで次の 2 つのエラーを回避できます：
 
@@ -134,7 +134,7 @@ Cloud/Tableau Online/ウェブブラウザ（すべて同じ）でデータソ�
 
 このステップでロール名を埋め込み忘れた場合、ユーザーはダッシュボードへのアクセスを許可する代わりに、Snowflake へのサインインを求められるか、エラーが送信されます。
 
-### Snowflake アクセスのない他のユーザーがワークブックを編集できる接続タイプの作成
+### Snowflake アクセスのない他のユーザーがワークブックを編集できる接続タイプの作成 {#creating-connection-types-that-allow-others-without-snowflake-access-to-edit-the-workbook}
 
 パブリッシュ済み接続、またはワークブック内のローカルエクストラクト接続を使用すると、Snowflake アクセスを持たない他のユーザーがワークブックを編集できるようになります。ワークブックがローカルライブ接続を使用してパブリッシュされた場合、ワークブックを編集したいエクスプローラーは自分の資格情報を使用して Snowflake にサインインする必要があります。これは、ローカルライブ接続を持つワークブックを編集しようとした場合にエディターが表示される画面です。
 
@@ -184,7 +184,7 @@ Tableau へのアクセス時にエラー画面が表示されていますか？
 
 **解決策:** ワークブックの所有者に連絡して支援を求めてください。このようなエラーを解決する最も簡単な方法は、データソースまたはワークブックのローカルコピーを Tableau Desktop にダウンロードし、そこでフィールドを削除または置換することです。
 
-## ハンドブックへの埋め込み
+## ハンドブックへの埋め込み {#embedding-in-the-handbook}
 
 [GitLab Tableau](https://10az.online.tableau.com/#/site/gitlab)（内部サイトのみ）のチャートとダッシュボードは、ドキュメントページでチームとビジュアルコンテンツを共有するために GitLab ハンドブックに埋め込むことができます。
 
@@ -258,22 +258,22 @@ Development プロジェクトにパブリッシュされたすべてのワー�
 
 ```mermaid
   flowchart LR
-    A["1.開発者が Tableau ワークブックまたはデータソースを Development フォルダにパブリッシュする"]
-    B["2.開発者が Production への昇格をリクエストする <a href='https://gitlab.com/gitlab-data/tableau/-/issues/new'><u>GitLab Issue</u></a> を作成する。*Issue テンプレートを使用: Tableau Publish to Production"]
-    C["3.開発者がコンテンツが昇格基準を満たすことを確認する"]
-    D["4.部門プロジェクトリードが Issue をレビューして検証する"]
-    E["5.プロジェクトリードが Production にパブリッシュする"]
+    A["1.Developer publishes Tableau workbook or data source to a Development Folder"]
+    B["2.Developer creates a <a href='https://gitlab.com/gitlab-data/tableau/-/issues/new'><u>GitLab issue</u></a> requesting to promote to Production. *Use the issue template: Tableau Publish to Production"]
+    C["3.Developer confirms the content meets promotion criteria"]
+    D["4.Department Project Lead reviews issue and validates"]
+    E["5.Project Lead Publishes to Production"]
 
     A
-    subgraph コンテンツ作成
+    subgraph Create Content
     A
     end
     A ---> B
-    subgraph 検証と承認
+    subgraph Verifications and Approvals
     B ---> C ---> D
     end
     D ---> E
-    subgraph デプロイ
+    subgraph Deploy
     E
     end
 ```
@@ -290,7 +290,7 @@ Development プロジェクトにパブリッシュされたすべてのワー�
 
 ## ワークブックとデータソースの説明
 
-Tableau でワークブックまたはデータソースに説明を追加すると、コンテキストを提供し、ユーザーがコンテンツの目的を素早く把握できるようにすることで、明瞭さと使いやすさが向上します。説明は簡潔にし、理想的には 1〜2 文にし、コンテンツの意図するユースケースを明確に概説してください。
+Tableau のワークブックやデータソースに説明を添えると、ユーザーが背景や目的をすぐに把握でき、使いやすくなります。どのような場面で使うものかを、できれば 1〜2 文で簡潔に説明してください。
 
 説明の追加方法：
 
@@ -313,13 +313,13 @@ Tableau でワークブックまたはデータソースに説明を追加する
 
 このファイルを見つけるには、「パブリック向け GitLab マーケティングウェブサイトのリポジトリ（ドキュメントとハンドブックの改善を含む）」である GitLab-com リポジトリに移動します。[リポジトリ](https://gitlab.com/gitlab-com/www-gitlab-com)から「ファイルを探す」を見つけて、探しているファイル名を貼り付けます。この例では、`developer_relations_department` を貼り付けます。
 
-これにより、探している yml ファイルが表示されます。ここから、以下の手順に従ってファイルを変更し、探している Tableau ビュー（ダッシュボードまたはシート）を含めることができます。ビューを埋め込む際は[埋め込み手順](/handbook/enterprise-data/platform/tableau/tableau-developer-guide/#embedding-in-the-handbook)に従ってください。
+これにより、探している yml ファイルが表示されます。ここから、以下の手順に従ってファイルを変更し、探している Tableau ビュー（ダッシュボードまたはシート）を含められます。ビューを埋め込む際は[埋め込み手順](/handbook/enterprise-data/platform/tableau/tableau-developer-guide/#embedding-in-the-handbook)に従ってください。
 
 リマインダー: *ビューを埋め込む場合（ログインが必要）、ページの上部の URL ではなく、ビューの右上にある「共有」ボタンから URL をコピーしてください。Tableau チャートの埋め込みは GitLab 内部ハンドブックのみが対象です。*
 
 ### YML
 
-ハンドブックリポジトリの `data/performance_indicators.yml` ファイルは、パフォーマンスインジケーターコンテンツを含むハンドブックページを自動的に生成するシステムの基盤となっています。構造はチャートのリストを取ることができ、各チャートはフィルターとパラメーターのリストを取ることができます。次の例は、データファイルに必要な情報を追加する方法を示しています：
+ハンドブックのリポジトリにある `data/performance_indicators.yml` は、パフォーマンス指標を掲載するページの自動生成に使われます。このファイルにはグラフを一覧で指定でき、グラフごとにフィルターとパラメーターのリストを設定できます。必要な情報をデータファイルに追加する例を示します。
 
 ```yml
 - name: MR Rate
