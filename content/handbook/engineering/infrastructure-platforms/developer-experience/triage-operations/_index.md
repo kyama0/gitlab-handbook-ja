@@ -2,11 +2,11 @@
 title: "トリアージ運用"
 description: "GitLab でトリアージされていない Issue を処理するための自動化とツール"
 upstream_path: "/handbook/engineering/infrastructure-platforms/developer-experience/triage-operations/"
-upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
-translated_at: "2026-12-12T07:58:30+09:00"
+upstream_sha: "60db84426cd8c717ff0748c78a8b0da9058ab5f0"
+translated_at: "2026-12-17T06:11:52+09:00"
 translator: codex
 stale: false
-lastmod: "2026-12-11T09:42:13-06:00"
+lastmod: "2026-12-16T15:45:45+01:00"
 ---
 
 GitLab のすべてのチームメンバーは Issue をトリアージできます。[トリアージされていない Issue](/handbook/product-development/how-we-work/issue-triage/#triaging-issues) の数を少なく保つことはメンテナビリティにとって不可欠であり、私たちの共同責任です。
@@ -267,7 +267,6 @@ graph LR
     ANYONE_NOTE[Anyone posts a note]
     AUTOMATED_THANK(["1. Post a 'Thank you' note<br/>2. Add the `Community contribution` label<br />3. Add the `workflow::in dev` label<br />4. Assign MR to its author"])
     WORKFLOW_READY_FOR_REVIEW_LABEL{"Was the<br />`workflow::ready for review`<br />label added?"}
-    AUTOMATED_REVIEWER_REQUEST_GENERIC(["If reviewers are present, ask them to review.<br />Otherwise, ask (and assign) an MR coach<br />(selected based on group label) to review"])
     AUTOMATED_REVIEW_DOC{"Does the MR touches<br/>documentation files?"}
     AUTOMATED_REVIEWER_REQUEST_DOC(["Post a note asking a<br />technical writer to review"])
     AUTOMATED_REVIEW_UX{"Does the MR has<br />the `UX` label?"}
@@ -280,7 +279,7 @@ graph LR
 
     AUTOMATED_LABEL_COMMAND_REPLY(["Add the requested label"])
     AUTOMATED_HELP_COMMAND_REPLY(["Ask (and assign as reviewer)<br />an MR coach for help"])
-    AUTOMATED_REVIEW_COMMAND_REPLY(["Add the `workflow::ready for review` label"])
+    AUTOMATED_REVIEW_COMMAND_REPLY(["1. Add the `workflow::ready for review` label<br />2. Request a review from the named reviewers,<br />or through the contributor platform"])
     AUTOMATED_FEEDBACK_COMMAND_REPLY(["Post the feedback in the<br />`#mr-feedback` Slack channel"])
 
     MR_INITIAL -.-> MR_OPENED
@@ -289,12 +288,12 @@ graph LR
     MR_OPENED ----> AUTOMATED_THANK
     MR_UPDATED -.-> WORKFLOW_READY_FOR_REVIEW_LABEL
     MR_UPDATED -.-> AUTOMATED_HACKATHON_LABEL
+    MR_UPDATED -.-> AUTOMATED_REVIEW_UX
     MR_MERGED & MR_CLOSED ----> AUTOMATED_FEEDBACK_REQUEST
     MR_AUTHOR_NOTE -.-> WHAT_AUTHOR_NOTE
     ANYONE_NOTE -.-> WHAT_ANYONE_NOTE
 
-    WORKFLOW_READY_FOR_REVIEW_LABEL ---> |Yes| AUTOMATED_REVIEWER_REQUEST_GENERIC
-    WORKFLOW_READY_FOR_REVIEW_LABEL -.-> |Yes| AUTOMATED_REVIEW_DOC & AUTOMATED_REVIEW_UX
+    WORKFLOW_READY_FOR_REVIEW_LABEL -.-> |Yes| AUTOMATED_REVIEW_DOC
     AUTOMATED_REVIEW_DOC -->|Yes| AUTOMATED_REVIEWER_REQUEST_DOC
     AUTOMATED_REVIEW_UX -->|Yes| AUTOMATED_REVIEWER_REQUEST_UX
     AUTOMATED_HACKATHON_LABEL --->|Yes| AUTOMATED_HACKATHON_LABEL_ADDITION
@@ -310,7 +309,7 @@ graph LR
     class AUTOMATED_REVIEW_UX,AUTOMATED_REVIEWER_REQUEST_DOC,AUTOMATED_REVIEWER_REQUEST_UX triageOpsClass;
     class AUTOMATED_FEEDBACK_COMMAND_REPLY,AUTOMATED_HACKATHON_LABEL triageOpsClass;
     class AUTOMATED_HACKATHON_LABEL_ADDITION,WHAT_AUTHOR_NOTE,WHAT_ANYONE_NOTE triageOpsClass;
-    class WORKFLOW_READY_FOR_REVIEW_LABEL,AUTOMATED_REVIEWER_REQUEST_GENERIC triageOpsClass;
+    class WORKFLOW_READY_FOR_REVIEW_LABEL triageOpsClass;
 ```
 
 #### コミュニティコントリビューションお礼ノート {#community-contribution-thank-you-note}
@@ -323,18 +322,6 @@ graph LR
   * `Community contribution` および `workflow::in dev` ラベルを追加する
   * MR を著者に割り当てる
 * プロセッサ: <https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/triage/processor/community/thank_contribution.rb>
-
-#### 自動レビューリクエスト {#automated-review-request}
-
-* 自動化条件:
-  * `workflow::ready for review` ラベルが追加された
-  * MR に `Community contribution` ラベルが設定されている
-  * MR が <https://gitlab.com/gitlab-org/distribution/monitoring/-/raw/master/lib/data_sources/projects.yaml> にリストされているディストリビューションプロジェクトでオープンされていない
-  * MR が外部レビュープロセスを持つプロジェクトでオープンされていない（プロセッサで定義）
-* 自動化アクション:
-  * MR にすでにレビュアーがいる場合は、レビューを実施・再割り当て・`workflow::in dev` ラベルを設定するよう促す
-  * MR にレビュアーがいない場合は、MR のグループ（またはランダムなコーチ）に基づいてコーチに通知し割り当てる（レビュアーとして）。レビュー・再割り当て・`workflow::in dev` ラベルの設定を促す
-* プロセッサ: <https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/triage/processor/community/automated_review_request_generic.rb>
 
 #### ドキュメントコントリビューションの自動レビューリクエスト {#automated-review-request-for-doc-contributions}
 
@@ -351,9 +338,10 @@ graph LR
 #### UX コントリビューションの自動レビューリクエスト {#automated-review-request-for-ux-contributions}
 
 * 自動化条件:
-  * `workflow::ready for review` ラベルが追加された
+  * MR が更新された
   * MR に `Community contribution` ラベルが設定されている
   * MR に `UX` ラベルが設定されている
+  * MR がドラフトではない
   * UX レビューを求める既存のノートがない
 * 自動化アクション:
   * `#ux-community-contributions` Slack チャンネル（内部）に UX レビュアーに非下書き MR のレビューを依頼する Slack メッセージを投稿する
@@ -374,11 +362,14 @@ graph LR
 
 * 自動化条件:
   * `@gitlab-bot ready [@user1 @user2 ...]`・`@gitlab-bot review [@user1 @user2 ...]`・または `@gitlab-bot request_review [@user1 @user2 ...]` で始まる新しい MR ノート
-  * ノートが MR の著者またはチームメンバーによって投稿された
+  * ノートを投稿したのが MR の作成者、担当者、レビュアー、チームメンバー、またはコミュニティフォークのメンバーである
 * 自動化アクション:
   * MR に `workflow::ready for review` ラベルを追加する
-  * 提供されたユーザー（任意の GitLab コミュニティメンバー）をレビュアーとして割り当てる。そうでない場合はランダムな MR coach をレビュアーとして選ぶ
-* レート制限: 著者/MR ごとに 1 時間に 1 回、またはチームメンバー/MR ごとに 1 時間に 100 回
+  * 引数がない場合は、[コントリビュータープラットフォーム](https://contributors.gitlab.com/)にレビューを依頼する。プラットフォームのマージリクエスト管理ページと同様に、まず GitLab Duo に依頼し、Duo がレビューを終えた後に再度依頼があれば、人間のレビュアーに依頼する。プラットフォームから依頼の確認が返らない場合は、マージリクエスト管理ページへのリンクを返信する
+  * 引数がある場合は、指定されたユーザー（任意の GitLab コミュニティメンバー）にレビューを依頼する。すでにレビューを完了した人には再度依頼する。新たに追加したレビュアーには、レビューするか、別の人に割り当てるか、すでにレビューを終えていれば提出するよう促す
+  * MR にまだ変更がない場合は、5 分待ってからレビューを依頼する
+  * 独自のレビュープロセスがあるプロジェクトでは、人間のレビュアーには依頼せず、レビューの依頼方法を返信する
+* レート制限: 1 人・1 MR につき 1 時間に 5 回。コマンドでレビュアーを指定した場合、または MR にまだ変更がない場合は 1 時間に 1 回。チームメンバーの場合は 1 人・1 MR につき 1 時間に 100 回
 * プロセッサ: <https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/triage/processor/community/command_mr_request_review.rb>
 
 #### リアクティブ `unassign_review` コマンド {#reactive-unassign_review-command}
@@ -608,7 +599,7 @@ Issue に `Seeking community contributions` ラベルが設定されているが
 #### アイドル状態のコミュニティマージリクエストにラベルを付ける {#label-idle-community-merge-requests}
 
 * 自動化条件:
-  * `Community contribution` ラベルを持ち、28 日を超えて人間のインタラクションがないマージリクエスト
+  * `Community contribution` ラベルを持ち、7 日を超えて人間のインタラクションがないマージリクエスト
 * 自動化アクション:
   * `idle` ラベルが適用される
 * 例: <TBD>
@@ -617,42 +608,37 @@ Issue に `Seeking community contributions` ラベルが設定されているが
 #### ステールなコミュニティマージリクエストにラベルを付ける {#label-stale-community-merge-requests}
 
 * 自動化条件:
-  * `Community contribution` ラベルを持ち、120 日を超えて人間のインタラクションがないマージリクエスト
+  * `Community contribution` ラベルを持ち、30 日を超えて人間のインタラクションがないマージリクエスト
 * 自動化アクション:
   * `stale` ラベルが適用される
 * 例: <TBD>
 * ポリシー: <https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/policies/stages/hygiene/label-idle-community-mrs.yml>
 
-#### `stale` なコミュニティマージリクエストに EM を通知する {#nudge-ems-on-community-merge-requests-that-are-stale}
+#### レビューを待ち続けているコミュニティマージリクエストについて EM に通知する {#nudge-ems-on-community-merge-requests-that-are-still-waiting-for-a-review}
 
 * 自動化条件:
-  * `Community contribution` および `stale` ラベルを持つマージリクエスト
+  * MR に `Community contribution` と `automation:reviewers-reminded` の両ラベルがあり、`automation:prevent-auto-close` と `automation:stale-reminded` のどちらのラベルもない
+  * 人間のレビュアーのうち、少なくとも 1 人がまだレビューを提出していない
+  * 過去 14 日間、MR で人による操作がなく、レビュアーへのリマインダーから少なくとも 7 日が経過している
+  * MR が作成者の対応待ちではない。具体的には、ドラフトではなく、マージコンフリクト、失敗したパイプライン、変更要求がいずれもなく、人間のレビュアーが少なくとも 1 人いる
 * 自動化アクション:
-  * Engineering Manager に通知し、GitLab チームメンバーが作業を引き継ぐか、マージリクエストをクローズするかを決定するよう求める
-* 例: <TBD>
+  * グループの Engineering Manager（グループが不明な場合は `@gitlab-org/developer-relations/contributor-success`）に通知し、状況に応じて次のいずれかの対応を依頼する。対応できるレビュアーを探す、作成者の対応が必要なら **Request changes** を選んでレビューを提出するようレビュアーに依頼する、または不要になった MR をクローズする
+  * `automation:stale-reminded` ラベルを付ける
 * ポリシー: <https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/policies/stages/hygiene/nudge-stale-community-contributions.yml>
-
-#### レビューを待っているコミュニティマージリクエストに関連コーチを通知する {#nudge-relevant-coach-on-community-merge-requests-that-are-waiting-for-a-review}
-
-* 自動化条件:
-  * `Community contribution` および `workflow::ready for review` ラベルを持ち、`automation:reviewers-reminded` ラベルのないマージリクエスト
-  * 前日（1 日の非アクティブの後）から MR に活動がない
-  * MR にレビュアーが割り当てられていない
-* 自動化アクション:
-  * MR のグループ（またはランダムなコーチ）に基づいてコーチに通知し割り当てる（レビュアーとして）。レビュー・再割り当て・`workflow::in dev` ラベルの設定を促す
-* 例: <https://gitlab.com/gitlab-org/gitlab-pages/-/merge_requests/788#note_1011327312>
-* ポリシー: <https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/policies/community/hygiene/ping-inactive-reviewers.yml>
 
 #### レビューを待っているコミュニティマージリクエストに割り当てられたレビュアーを通知する {#nudge-assigned-reviewers-on-community-merge-requests-that-are-waiting-for-a-review}
 
 * 自動化条件:
-  * `Community contribution` および `workflow::ready for review` ラベルを持ち、`automation:reviewers-reminded` ラベルのないマージリクエスト
-  * 過去 7 日間 MR に活動がない
-  * MR にレビュアーが割り当てられている
+  * MR に `Community contribution` ラベルがあり、`automation:reviewers-reminded` ラベルがない
+  * 人間のレビュアーのうち、少なくとも 1 人がまだレビューを提出していない
+  * 過去 7 日間、MR で人による操作がない
+  * MR が作成者の対応待ちではない。具体的には、ドラフトではなく、マージコンフリクト、失敗したパイプライン、変更要求がいずれもなく、人間のレビュアーが少なくとも 1 人いる
+  * MR が <https://gitlab.com/gitlab-org/distribution/monitoring/-/raw/master/lib/data_sources/projects.yaml> にリストされているディストリビューションプロジェクトでオープンされていない
 * 自動化アクション:
-  * 現在のレビュアーにレビュー・再割り当て・`workflow::in dev` ラベルの設定を促す
-* 例: <https://gitlab.com/gitlab-org/gitlab-runner/-/merge_requests/3460#note_1011327399>
+  * まだレビューを提出していないレビュアーに、レビューするか、別の人に割り当てるか、すでにレビューを終えていれば提出するよう促す
+  * `automation:reviewers-reminded` ラベルを付ける
 * ポリシー: <https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/policies/community/hygiene/ping-inactive-reviewers.yml>
+* 人間のレビュアーに再度レビューを依頼したとき、人間のレビュアーの承認が取り消されたとき、または最後の人間のレビュアーが外れたときに、`automation:reviewers-reminded` と `automation:stale-reminded` の両ラベルを削除し、リマインダーとエスカレーションを最初からやり直します。<https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/triage/processor/community/reset_review_state.rb>
 
 #### Issue とマージリクエストの影響を評価する {#assess-the-impact-of-issues-and-merge-requests}
 

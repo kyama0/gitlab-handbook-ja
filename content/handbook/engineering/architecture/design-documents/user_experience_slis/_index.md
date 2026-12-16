@@ -9,11 +9,11 @@ owning-stage: "~team::Observability"
 participating-stages: []
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/user_experience_slis/
-upstream_sha: d5f4aa38819ae2b572eb32e0d967394d0361a975
-translated_at: "2026-04-27T00:00:00Z"
+upstream_sha: "60db84426cd8c717ff0748c78a8b0da9058ab5f0"
+translated_at: "2026-12-17T06:11:52+09:00"
 translator: claude
 stale: false
-lastmod: "2026-01-20T14:36:38+01:00"
+lastmod: "2026-12-16T12:40:31+05:30"
 ---
 
 <!-- vale gitlab.FutureTense = NO -->
@@ -26,7 +26,7 @@ lastmod: "2026-01-20T14:36:38+01:00"
 ## 用語集
 
 - **SLI**: [サービスレベル指標](https://en.wikipedia.org/wiki/Service_level_indicator)（Service Level Indicator）は、サービスプロバイダーが顧客に提供するサービスレベルの指標です。
-- **アプリケーション SLI**: アプリケーション側で定義された SLI です。アプリケーションが apdex とエラー率に対して何が「良好」かを決定します。SLI はランブックリポジトリでの監視のためにサービスに関連付けられています。https://docs.gitlab.com/ee/development/application_slis/
+- **アプリケーション SLI**: アプリケーション側で定義された SLI です。アプリケーションが apdex とエラー率に対して何が「良好」かを決定します。SLI はランブックリポジトリでの監視のためにサービスに関連付けられています。<https://docs.gitlab.com/ee/development/application_slis/>
 - **Apdex（アプリケーションパフォーマンスインデックス）**: GitLab のユーザーエクスペリエンス SLI のコンテキストでは、許容できる時間内に何かが完了することです。例えば、プッシュの変更が 30 秒以内にマージリクエスト上で表示されること。
 - **ユーザージャーニー**: ユーザーが製品、サービス、ブランドに関与する際に経験するすべてのチェックポイント、インタラクション、感情を示す包括的な可視化またはマップです。初期認知から購入以降までを含みます。GitLab では、ユーザーがアプリケーション内で行う旅を指します。複数のエクスペリエンスを含む場合があります。例: プロジェクトの作成 → Issue の作成 → マージリクエストの作成。
 - **カバードエクスペリエンス**: SLA によってカバーされているユーザーエクスペリエンスの一部。現在、すべてのカバードエクスペリエンスがユーザーエクスペリエンス SLI として定義されているわけではありません。これを改善することを目指す必要があります。
@@ -104,8 +104,8 @@ erDiagram
 ## スコープ外
 
 1. 他のプロジェクトはユーザーエクスペリエンス SLI の恩恵を受ける可能性がありますが、この提案のスコープには含まれません。例えば:
-    - 重要なユーザーパスが十分にテストされ監視されていることを確保する（例: https://gitlab.com/groups/gitlab-org/quality/-/epics/144）。ユーザーエクスペリエンス SLI は、重要なユーザーパスのエンドツーエンドテストカバレッジのギャップを特定するのに役立つデータを提供できます。
-    - ユーザーエクスペリエンスを使用してサービスレベルアグリーメントに情報提供する（https://gitlab.com/gitlab-com/gl-infra/mstaff/-/issues/423）
+    - 重要なユーザーパスが十分にテストされ監視されていることを確保する（例: <https://gitlab.com/groups/gitlab-org/quality/-/epics/144>）。ユーザーエクスペリエンス SLI は、重要なユーザーパスのエンドツーエンドテストカバレッジのギャップを特定するのに役立つデータを提供できます。
+    - ユーザーエクスペリエンスを使用してサービスレベルアグリーメントに情報提供する（<https://gitlab.com/gitlab-com/gl-infra/mstaff/-/issues/423>）
 2. ユーザーエクスペリエンストラッカーの実装。新しいサービスを実装するための[提案](next_step.md)があります。
 
 PS: 次のステップを以下の[エピック](https://gitlab.com/groups/gitlab-com/gl-infra/observability/-/work_items/10)で収集・計画しています。

@@ -2,11 +2,11 @@
 title: ASE アカウントのオンボーディング
 description: ASE サービスを新規に利用するアカウントをオンボーディングするためのワークフロー
 upstream_path: "/handbook/support/enhanced-support-offerings/offering-assigned-support-engineer/ase-workflows-and-standards/customer-onboarding/"
-upstream_sha: "0b4843d337f9f8173d56982fff942cb2b5a78543"
-translated_at: "2026-09-11T13:07:53+00:00"
+upstream_sha: "60db84426cd8c717ff0748c78a8b0da9058ab5f0"
+translated_at: "2026-12-16T21:04:19.273465+00:00"
 translator: claude
 stale: false
-lastmod: "2026-09-10T12:19:48-07:00"
+lastmod: "2026-12-15T15:49:34-08:00"
 ---
 
 ## 概要
@@ -17,9 +17,9 @@ lastmod: "2026-09-10T12:19:48-07:00"
 
 お客様が利用する環境に応じて、適切なプラットフォームのトレーニングを完了していることを確認してください。例は次のとおりです。
 
-1. [GitLab Dedicated](https://gitlab.com/gitlab-com/support/support-training/-/blob/main/.gitlab/issue_templates/GitLab%20Dedicated.md?ref_type=heads)
-1. [GitLab.com / SaaS](https://gitlab.com/gitlab-com/support/support-training/-/blob/main/.gitlab/issue_templates/GitLab-com%20SaaS%20Basics.md?ref_type=heads)
-1. [Self-Managed](https://gitlab.com/gitlab-com/support/support-training/-/blob/main/.gitlab/issue_templates/Self-Managed%20Basics.md?ref_type=heads)
+1. [GitLab Dedicated](https://gitlab.com/gitlab-com/support/support-training/-/issues/new?issue[title]=GitLab%20Dedicated&issuable_template=GitLab%20Dedicated)
+1. [GitLab.com / SaaS](https://gitlab.com/gitlab-com/support/support-training/-/issues/new?issue[title]=GitLab-com%20SaaS%20Basics&issuable_template=GitLab-com%20SaaS%20Basics)
+1. [Self-Managed](https://gitlab.com/gitlab-com/support/support-training/-/issues/new?issue[title]=Self-Managed%20Basics&issuable_template=Self-Managed%20Basics)
 
 ## お客様とのコミュニケーション
 

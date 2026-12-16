@@ -3,9 +3,9 @@ title: "ラップトップのオフボーディングと返却"
 aliases:
   - /handbook/security/corporate/end-user-services/laptop-management/laptop-offboarding-returns/
 upstream_path: /handbook/eta/corporate-it/end-user-services/laptop-management/laptop-offboarding-returns/
-upstream_sha: "c75ccd81af7d76262c8cb188bf7e7e2a7f838894"
-lastmod: "2026-07-28T15:04:15+01:00"
-translated_at: "2026-07-31T07:37:15+09:00"
+upstream_sha: "60db84426cd8c717ff0748c78a8b0da9058ab5f0"
+lastmod: "2026-12-16T18:17:46+09:00"
+translated_at: "2026-12-17T06:09:44+09:00"
 translator: codex
 stale: false
 ---
@@ -19,7 +19,7 @@ GitLab の裁量により、会社支給デバイスは以下の条件で無償�
 * ラップトップが少なくとも 3 年間使用され、更新が承認されている
 * 早期交換の場合に、チームメンバーが古いラップトップを保持する EUS の許可を得ている
 * 元チームメンバーが、オフボーディング時点でラップトップを少なくとも 1 年間アクティブに使用している
-* 元チームメンバーが、オフボーディング時点でデバイスの使用期間が 1 年未満の場合に、古いラップトップを保持する PeopleOps と EUS の承認を得ている
+* 元チームメンバーがラップトップを実際に使用した期間が 1 年未満で、在職中の勤務状況に問題がなく、そのラップトップを退職後も保有することについて People Business Partner（PBP）と Corp IT の両方から承認を得ている
 
 {{% alert title="**重要**" color="warning" %}}
 
@@ -45,7 +45,7 @@ GitLab の裁量により、以下の条件で会社支給デバイスの返却�
 
 >チームメンバーが、調査、不正行為、正当な理由による解雇、[GitLab の Code of Business Conduct & Ethics](https://ir.gitlab.com/governance/governance-documents/default.aspx)の違反、その他の法的またはセキュリティ関連の照会に関与している場合、ラップトップを購入または無償で保持するオプションが無効になることがあります。
 
-チームメンバーがオフボーディング時点で暦年 1 年を完了していない、または過去 1 年以内にラップトップ更新を受けている場合、GitLab の裁量により、GitLab から現在の正味価格でラップトップを購入するオプションがあります。チームメンバーがオフボーディング時点でラップトップを 1 年以上使用している場合、GitLab の裁量により、ラップトップを無償で保持することを選択できます。オフボーディングプロセス中に速やかに会社と協力し、ラップトップのワイプを可能にし、適用される法的義務で必要な場合は保全目的のイメージ取得を可能にすることが条件です。GitLab が保全目的でチームメンバーのコンピューターのイメージを作成する必要がある場合、前払い済みパッケージでコンピューターを GitLab Corporate Security に送るか、[Backblaze](/handbook/security/corporate/systems/backblaze/)を介してリモートで実施できます。
+チームメンバーがオフボーディング時点で暦年 1 年を完了していない、または過去 1 年以内にラップトップ更新を受けている場合、GitLab の裁量により、GitLab から現在の正味価格でラップトップを購入するオプションがあります。オフボーディング時点でチームメンバーがそのラップトップを使用した期間が 1 年を超えている場合、GitLab の裁量により、ラップトップを無償で保持することを選択できます。オフボーディングプロセス中に速やかに会社と協力し、ラップトップのワイプを可能にし、適用される法的義務で必要な場合は保全目的のイメージ取得を可能にすることが条件です。GitLab が保全目的でチームメンバーのコンピューターのイメージを作成する必要がある場合、前払い済みパッケージでコンピューターを GitLab Corporate Security に送るか、[Backblaze](/handbook/security/corporate/systems/backblaze/)を介してリモートで実施できます。
 
 チームメンバーがラップトップを購入したいと考え、会社が同意した場合は、プロセスを開始するため laptops@gitlab.com にメールを送る必要があります。購入する場合、Manager of IT または Lead IT Analyst が承認し、決定された価格を記載したメールをチームメンバーに送れます。チームメンバーが購入を進めることを決めた場合、経理部門が支払い情報について連絡します。
 

@@ -2,11 +2,11 @@
 title: Select パートナー
 description: "Select パートナー向けのサポート固有の情報"
 upstream_path: /handbook/support/partnerships/select/
-upstream_sha: d717b9da633f2989a0b1854384a69a0c31bae680
-translated_at: "2026-11-07T00:43:27.870106+00:00"
+upstream_sha: 60db84426cd8c717ff0748c78a8b0da9058ab5f0
+translated_at: "2026-12-16T21:04:19.267352+00:00"
 translator: claude
 stale: false
-lastmod: "2026-11-05T15:34:25-05:00"
+lastmod: "2026-12-16T12:40:31+05:30"
 ---
 
 Select パートナーは招待制であり、GitLab に関する専門性により多くの投資を行い、GitLab を中心とするサービスプラクティスを発展させ、GitLab 製品のリカーリングレベニュー（継続的売上）のさらなる拡大が期待されるパートナーに限定されます。

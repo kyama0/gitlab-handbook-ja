@@ -2,11 +2,11 @@
 title: Tenant Services チーム
 description: "Tenant Services チームに関する情報"
 upstream_path: /handbook/engineering/infrastructure-platforms/tenant-scale/tenant-services/
-upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
-translated_at: "2026-12-05T09:38:22+00:00"
+upstream_sha: 60db84426cd8c717ff0748c78a8b0da9058ab5f0
+translated_at: "2026-12-17T06:09:44+09:00"
 translator: claude
 stale: false
-lastmod: "2026-12-04T17:01:55-08:00"
+lastmod: "2026-12-16T18:52:30Z"
 ---
 
 ## ビジョン
@@ -18,7 +18,7 @@ GitLab の Act 2 R&D 原則では、各チームが最初のコミットから�
 
 ## チームメンバー
 
-{{< team-by-manager-slug "jarv" >}}
+{{< team-by-manager-slug manager="apaliwal3" department="Async Team" >}}
 
 ## 働き方
 

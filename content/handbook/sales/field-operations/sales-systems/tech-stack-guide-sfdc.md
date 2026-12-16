@@ -2,11 +2,11 @@
 title: "Salesforce Tech Stack ガイド"
 description: "Salesforce がどのように実装されているかのリファレンス。"
 upstream_path: /handbook/sales/field-operations/sales-systems/tech-stack-guide-sfdc/
-upstream_sha: 4684d72f27f3401d3ae72a26d72ae46eaeaab929
-translated_at: "2026-10-18T21:05:51Z"
+upstream_sha: 60db84426cd8c717ff0748c78a8b0da9058ab5f0
+translated_at: "2026-12-16T21:04:19.291419+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-16T19:52:00+02:00"
+lastmod: "2026-12-16T14:14:35+01:00"
 ---
 
 ## Salesforce Tech Stack ガイド
@@ -15,7 +15,7 @@ lastmod: "2026-10-16T19:52:00+02:00"
 
 ### 実装
 
-Salesforce は複数のモジュールとインストール済みの[パッケージ](/handbook/sales/field-operations/sales-systems/salesforce-config/#installed-packages)で構成されています。
+Salesforce は複数のモジュールとインストール済みの[パッケージ](/handbook/sales/field-operations/sales-systems/salesforce-config/#salesforce-installed-packages)で構成されています。
 
 ### システム図
 

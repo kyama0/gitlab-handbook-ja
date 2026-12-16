@@ -8,9 +8,9 @@ authors: [ "@fredericcaplette" ]
 owning-stage: "~devops::plan"
 toc_hide: true
 upstream_path: "/handbook/engineering/architecture/design-documents/spec_driven_development/downstream_consumers/"
-upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
-lastmod: "2026-12-09T11:27:33+01:00"
-translated_at: "2026-12-11T22:10:32+09:00"
+upstream_sha: "60db84426cd8c717ff0748c78a8b0da9058ab5f0"
+lastmod: "2026-12-16T11:29:59+11:00"
+translated_at: "2026-12-17T06:13:53+09:00"
 translator: "claude"
 stale: false
 ---
@@ -31,7 +31,7 @@ Workplan が存在するとき、ユーザーは Implementation ウィジェッ�
 
 Duo Developer は、Workplan を主要な仕様として扱います。ワークアイテムの説明とコメントは、追加の背景情報としてのみ使用します。また、[準備状況](readiness.md)のフィードバックの各項目を、ブロッキングでないものも含め、解決すべき指摘として扱います。各項目について、解決するか、解決しなかった理由をマージリクエストの説明に記載します（[マージリクエスト 265980](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/265980)）。
 
-前提条件として、Duo Agent Platform のリモートフローを有効にする必要があります。Developer フローが設定されていない場合、**Implement** ボタンは無効になり、ツールチップが表示されます（[Issue 629904](https://gitlab.com/gitlab-org/gitlab/-/work_items/629904)）。
+前提条件として、Duo Agent Platform のリモートフローを有効にする必要があります。**Implement** または **Update implementation** を選択すると、GitLab Credits も確認します。クレジットがない場合はクレジットに関するアラートを表示し、そこにフォーカスを移します。セッションは開始しません。クレジットの確認処理自体が失敗した場合はフローを開始します（[マージリクエスト 278545](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/278545)）。Developer フローが設定されていない場合、**Implement** ボタンは無効になり、ツールチップが表示されます（[Issue 629904](https://gitlab.com/gitlab-org/gitlab/-/work_items/629904)）。
 
 クローズされたワークアイテムでは、ウィジェットと Workplan パネルの両方で **Implement** ボタンを非表示にします（[マージリクエスト 261747](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/261747)）。Developer フローの開始には CI フローの権限も必要です。GitLab Duo の共通フローアクションが `createDuoWorkflowForCiAllowed` を確認するため、CI フローを開始できないユーザーには **Implement** を表示しません（[Issue 644266](https://gitlab.com/gitlab-org/gitlab/-/work_items/644266)）。
 

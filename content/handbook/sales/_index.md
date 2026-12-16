@@ -2,11 +2,11 @@
 title: "セールス"
 description: "GitLab Field チームには、Enterprise Sales、Commercial Sales、Customer Success、Channel Partners、Alliances、Field Operations といった複数の機能が含まれます"
 upstream_path: /handbook/sales/
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-translated_at: "2026-11-01T08:44:52.736278+00:00"
+upstream_sha: "60db84426cd8c717ff0748c78a8b0da9058ab5f0"
+translated_at: "2026-12-16T21:04:19.282307+00:00"
 translator: claude
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-16T14:14:35+01:00"
 ---
 
 ## Sales チームのホームページへようこそ {#welcome-to-the-sales-team-homepage}
@@ -72,8 +72,8 @@ lastmod: "2026-10-30T14:17:26-04:00"
 | ------ | ------ | ------ | ------ |
 | [Deal Desk：見積に関する支援](/handbook/sales/field-operations/order-processing/#assistance-with-quotes) | [Business Operations ハンドブック](/handbook/business-technology/) | [Legal との連携 - セールス](/handbook/legal/customer-negotiations/) |  |
 | [Deal Desk：承認プロセス](/handbook/sales/field-operations/order-processing/#deal-desk-approval-process) | [Data チームハンドブック](/handbook/enterprise-data/) | [Legal ページ](/handbook/legal/) |  |
-| [Zuora への見積送付](/handbook/sales/field-operations/order-processing/#step-8--sending-the-quote-to-zuora) | [データ品質プロセス](/handbook/enterprise-data/data-governance/data-quality/) | [ディールでの Legal への依頼](/handbook/sales/field-operations/order-processing/#process-for-agreement-terms-negotiations-when-applicable) |  |
-| [返金の開始方法](/handbook/finance/accounting/#7-invoice-cancellations-and-refunds) | [IT Ops ハンドブック](/handbook/eta/corporate-it/end-user-services/access-requests/) |  |  |
+| [Zuora への見積送付](/handbook/sales/field-operations/order-processing/#quote-configuration) | [データ品質プロセス](/handbook/enterprise-data/data-governance/data-quality/) | [ディールでの Legal への依頼](/handbook/sales/field-operations/order-processing/#process-for-agreement-terms-negotiations-when-applicable-and-contacting-legal) |  |
+| [返金の開始方法](/handbook/finance/accounting/#invoice-cancellations-and-refunds) | [IT Ops ハンドブック](/handbook/eta/corporate-it/end-user-services/access-requests/) |  |  |
 |  | [アクセスリクエスト](https://gitlab.com/gitlab-com/team-member-epics/access-requests) |  |  |
 
 ## 私たちは誰か {#who-we-are}

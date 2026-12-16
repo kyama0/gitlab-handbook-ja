@@ -2,11 +2,11 @@
 title: "Commercial Sales 商談ステージ"
 description: "セールスステージのアクティビティと終了基準"
 upstream_path: /handbook/sales/commercial/comm-sales-opp-stages/
-upstream_sha: "ab93800e4c241789ac67785899fa20ffa1eb0854"
-translated_at: "2026-11-05T13:11:15.190926+00:00"
+upstream_sha: "60db84426cd8c717ff0748c78a8b0da9058ab5f0"
+translated_at: "2026-12-17T06:07:59+09:00"
 translator: claude
 stale: false
-lastmod: "2026-11-04T20:19:30+01:00"
+lastmod: "2026-12-16T14:14:35+01:00"
 ---
 
 ## <i class="fas fa-users fa-fw"></i>なぜセールスステージが重要か？ {#why-are-sales-stages-so-important}
@@ -221,7 +221,7 @@ Sales Development の商談はインバウンドの関心またはアウトバ�
 
 - $50K 未満: SA と AE は取引クロージャー時に [デジタルオンボーディング](/handbook/sales/field-operations/customer-success-operations/cs-ops-programs/#digital-customer-programs) メールを受け取るコンタクトの準備を始められる
 - ビジネス条件への合意 (すべてのプロポーザルは標準の [GitLab Terms](https://about.gitlab.com/terms/#subscription/) を含むべき)
-- アカウントが自社の契約書式を使用したい場合、商談が $100k 超の場合のみリクエストが検討され、リクエストは [こちら](/handbook/sales/field-operations/order-processing/#request-for-gitlab-review-of-customer-edits-to-gitlab-template-or-review-of-customer-agreement-template) のプロセスに従って SalesForce で Legal ケースを作成して Legal に送られるべき
+- 顧客が自社の契約書式を使いたい場合、その要望を検討するのは商談金額が 10 万ドルを超える場合に限ります。[顧客による修正案または顧客の契約テンプレートのレビューを GitLab に依頼する手順](/handbook/sales/field-operations/order-processing/#request-for-gitlab-review-customer-edits-to-gitlab-template-or-customer-agreement-template)に従い、Salesforce で Legal ケースを作成して Legal に依頼してください。
 - 商談クローズ時に顧客がリファレンス可能になるかを判断
 - 価格/最終条件交渉
 - パートナーを活用して取引クローズを支援するか、Partner Sourced 取引のクローズをサポート

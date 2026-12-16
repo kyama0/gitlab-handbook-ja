@@ -2,11 +2,11 @@
 title: "オペレーション/プロセス/ツール更新のための Spekit"
 description: "RSOE は Spekit ツールを使用して、オペレーション、プロセス、および/またはツールの変更について Field チームに更新を伝えます。"
 upstream_path: /handbook/sales/field-operations/release-schedule/
-upstream_sha: a6d55368c73e5825dab217629d9ddb5d23a5fb53
-translated_at: "2026-07-30T08:03:43+09:00"
+upstream_sha: 60db84426cd8c717ff0748c78a8b0da9058ab5f0
+translated_at: "2026-12-16T21:04:19.288508+00:00"
 translator: claude
 stale: false
-lastmod: "2026-07-28T15:04:15+01:00"
+lastmod: "2026-12-16T14:14:35+01:00"
 ---
 
 ## オペレーション/プロセス/ツール更新における Spekit の活用方法
@@ -45,8 +45,8 @@ Field Communications は、影響範囲に基づいて各更新を評価し、�
 1. すべての Spek は、システムのクラッターを避けるために、特に指定がない限り、アナウンス日から 6 ヶ月で期限切れに設定されます。
    1. Spek の作成者は、GitLab YYY-MM-DD 形式で Spek 内のカスタムフィールドに Spek の有効期限を追加する必要があります。
 1. メール通知機能は、Field チームに対するノイズを増やしすぎないように、現時点では活用しません。これは後日再評価される可能性があります。
-1. Spotlight は、無視されたりネイティブツールの通知と間違えられたりしないように、[GitLab ブランドのイメージ](/handbook/sales/field-operations/release-schedule/#gitlab--branded-imagery-in-spekit) を組み込む必要があります。
-1. Field チームへの過負荷を避けるため、Spekit で 1 週間に 1〜2 件以上の Spotlight を送信すべきではありません。週の上限に達した場合、Field Comms は次週への持ち越しを助言します。[四半期末の静寂期間](/handbook/sales/field-communications/#field-comms-quiet-periods)中は Spotlight を送信すべきではありません。例外は優先度に基づいて検討されますが、推奨されません。
+1. Spotlight が無視されたり、ツール標準の通知と間違えられたりしないように、[GitLab ブランドの画像](/handbook/sales/field-operations/release-schedule/#gitlab-branded-imagery-in-spekit)を使うことをお勧めします。
+1. Field チームに負担をかけすぎないよう、Spekit で送信する Spotlight は週に 1 〜 2 件までに抑えてください。週の上限に達した場合、Field Comms は次週への持ち越しを助言します。[四半期末の静寂期間](/handbook/sales/field-communications/#field-comms-quiet-periods)中は Spotlight を送信すべきではありません。例外は優先度に基づいて検討されますが、推奨されません。
 1. 更新がページの特定の部分（例: 新しいフィールド）に関連する場合、既存のものをオーバーライドしない限り、可視性を高めるために spek を埋め込むのがデフォルトとなります。
 
 ### Spekit のオペレーション/プロセス/ツール更新テンプレート
@@ -62,7 +62,7 @@ Spekit へのアクセス権がある場合は、テンプレートを[こちら
 > - **Timeline:** この変更に関連する時間制限/終了日などはありますか、それとも今後常時適用されるものですか？ --> Time-bound / Evergreen
 >   - Time-bound の場合 --> 終了日/期間を提供してください
 
-### Spekit における GitLab ブランドのイメージ
+### Spekit で使う GitLab ブランドの画像 {#gitlab-branded-imagery-in-spekit}
 
 クリエイターは、Spekit で Spotlight を構築する際に使用する 6 つのカスタム画像から選択できます。これらの画像は[こちらの Drive ファイル](https://drive.google.com/drive/folders/11GwsupAb3dayfSSP_SZ_w0w7KkkPsXIc?usp=sharing)で見つけることができ、以下で構成されています:
 

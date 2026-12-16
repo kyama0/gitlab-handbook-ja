@@ -8,9 +8,9 @@ authors: [ "@fredericcaplette", "@vanessaotto" ]
 owning-stage: "~devops::plan"
 toc_hide: true
 upstream_path: "/handbook/engineering/architecture/design-documents/spec_driven_development/workplan/"
-upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
-lastmod: "2026-12-10T10:45:12+01:00"
-translated_at: "2026-12-11T22:13:41+09:00"
+upstream_sha: "60db84426cd8c717ff0748c78a8b0da9058ab5f0"
+lastmod: "2026-12-16T11:29:59+11:00"
+translated_at: "2026-12-17T06:13:53+09:00"
 translator: "codex"
 stale: false
 ---
@@ -92,8 +92,8 @@ Workplan の内容または準備状況スコアを書き込んだ場合も、AI
 1. **ライセンス対象機能**：Workplan は Premium と Ultimate ティアで利用でき、`ai_workflows` のライセンス対象機能を再利用します。
 1. **ワークアイテムタイプ**：Issue とタスクです。子タスクを持つ Issue も含みます。
 1. **ユーザーの権限**：Workplan の閲覧には `read_work_item_agent_plan` が必要です。Planner、Reporter およびそれ以上のロールに付与され、Guest と監査担当者は対象外です。計画には内部ノートの内容が含まれる場合があるため、内部ノートを閲覧できないユーザーにはこの権限を認めません。Workplan のシステムノートにも同じチェックを適用します。Workplan の編集時と AI 計画の有効化時には、この権限と `update_work_item` の両方を確認するため、Guest ロールの作成者や担当者は計画を変更できません。生成時と再開時には、Developer 以上に付与される `generate_work_item_agent_plan` と `update_work_item` の両方を確認します（[マージリクエスト 259719](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/259719)、[Issue 634208](https://gitlab.com/gitlab-org/gitlab/-/work_items/634208)、[Issue 627951](https://gitlab.com/gitlab-org/gitlab/-/work_items/627951)）。生成時には CI フローの権限 `create_duo_workflow_for_ci` も確認し、現在は Developer 以上が必要です。フロントエンドはワークアイテムの `userPermissions` から `generateWorkItemAgentPlan` を読み取ります（[マージリクエスト 278820](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/278820)）。値が false の場合、**Plan**、**Generate**、**Try again**、**Regenerate**、**Create manually** は非表示になり、ハンドラーも実行の開始を拒否します。`create_duo_workflow_for_ci` がなければこの権限も認められないため、GitLab Duo のシートを持たない Developer にもこの制限が適用されます（[マージリクエスト 271330](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/271330)、[マージリクエスト 271359](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/271359)）。**Continue** も非表示となり、ウィジェットには GitLab Duo フローを開始できる人が実行を続けられる旨が表示されます（[マージリクエスト 273601](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/273601)）。
-1. **Duo の利用可否**：Workplan の生成には、Duo Agent Platform と `workplan/v1` の基盤フローが利用可能である必要があります。Workplan の生成が利用できない場合、**Plan** と、ウィジェットの **Generate**、**Continue**、**Try again**、**Regenerate workplan** の各アクションは無効になり、その理由を説明するポップオーバーを表示します。手動のアクションは引き続き利用できます（[Issue 629825](https://gitlab.com/gitlab-org/gitlab/-/work_items/629825)、[マージリクエスト 262899](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/262899)）。Generate Workplan はベータ版のフローです。生成するには、グループでベータ機能と実験的な機能を有効にする必要もあります。GitLab Self-Managed の場合はインスタンスで有効にします（[マージリクエスト 276745](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/276745)、[マージリクエスト 276829](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/276829)）。
-1. **GitLab Credits**：**Plan**、**Generate**、**Try again**、**Continue**、**Regenerate** は有効なまま、選択時に GitLab Credits を確認します。クレジットがない場合はワークアイテムの本文にクレジットに関するアラートを表示し、そこにフォーカスを移します。セッションは開始されません（[マージリクエスト 273702](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/273702)）。ベータ版のフローがクレジットを消費しない間もこのチェックを適用すべきかは、引き続き検討中です。
+1. **Duo の利用可否**：Workplan の生成には、Duo Agent Platform と `workplan/v1` の基盤フローが利用可能である必要があります。Workplan の生成が利用できない場合、**Plan** と、ウィジェットの **Generate**、**Continue**、**Try again**、**Regenerate workplan** の各アクションは無効になり、その理由を説明するポップオーバーを表示します。ポップオーバーには、GitLab Duo、フロー実行、基盤フロー、Generate Workplan フローのうち、最初にチェックを通過しなかった項目を表示します。フローが見つからない場合は、直近の変更がまだプロジェクトに反映されていない可能性を示し、トラブルシューティングの該当項目へのリンクを表示します（[マージリクエスト 277296](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/277296)）。手動のアクションは引き続き利用できます（[Issue 629825](https://gitlab.com/gitlab-org/gitlab/-/work_items/629825)、[マージリクエスト 262899](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/262899)）。Generate Workplan はベータ版のフローです。生成するには、グループでベータ機能と実験的な機能を有効にする必要もあります。GitLab Self-Managed の場合はインスタンスで有効にします（[マージリクエスト 276745](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/276745)、[マージリクエスト 276829](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/276829)）。
+1. **GitLab Credits**：**Plan**、**Generate**、**Try again**、**Continue**、**Regenerate** は有効なまま、選択時に GitLab Credits を確認します。クレジットがない場合はワークアイテムの本文にクレジットに関するアラートを表示し、そこにフォーカスを移します。セッションは開始されません（[マージリクエスト 273702](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/273702)）。ベータ版のフローはクレジットを消費しませんが、開始するにはクレジットが必要です。ユーザー向けドキュメントにも、Workplan の生成と再生成の前提条件としてクレジットを記載しています（[マージリクエスト 279517](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/279517)）。
 
 未完了のフォローアップは、次のとおりです。
 

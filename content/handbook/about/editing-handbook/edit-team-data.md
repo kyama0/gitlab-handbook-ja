@@ -2,9 +2,9 @@
 title: "チームメンバーデータを編集する"
 description: "ハンドブックのページやツールにデータを提供する、チームメンバーデータのエントリを確認・更新する方法。"
 upstream_path: "/handbook/about/editing-handbook/edit-team-data/"
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-lastmod: "2026-10-30T15:54:36+01:00"
-translated_at: "2026-11-01T08:39:41+00:00"
+upstream_sha: "60db84426cd8c717ff0748c78a8b0da9058ab5f0"
+lastmod: "2026-12-15T23:17:56+01:00"
+translated_at: "2026-12-17T06:11:52+09:00"
 translator: codex
 stale: false
 ---
@@ -211,6 +211,20 @@ Workday の同期が管理するフィールドが記載されています。
   ```text
   This is expected. The job title comes from Workday and is updated there separately.
   ```
+
+### マージリクエストの差分やコメントが表示されない場合 {#when-the-merge-request-diff-or-comments-dont-load}
+
+GitLab.com のボット対策のチェックにより、www-gitlab-com のマージリクエストで差分やコメントが表示されず、代わりにエラーバナーが表示されることがあります。次の手順でチェックを通過してください。
+
+1. マージリクエストの **Changes** タブを開きます。
+
+   ![Changes タブを選択したマージリクエストのタブ一覧](/images/handbook/about/editing-handbook/team-data-mr-changes-tab.png)
+
+1. ページを再読み込みします（macOS では <kbd>Command</kbd>+<kbd>R</kbd>、Windows と Linux では <kbd>Control</kbd>+<kbd>R</kbd>）。ブラウザーにセキュリティ確認ページが表示され、チェックが完了すると次の画面に進みます。
+
+   ![確認に成功したことを示すメッセージが表示された GitLab.com のセキュリティ確認ページ](/images/handbook/about/editing-handbook/team-data-mr-bot-verification.png)
+
+1. 差分を確認する場合は差分に、コメントを確認する場合は **Overview** タブに戻ります。
 
 ## Workday でチームデータの設定を更新する {#update-your-team-data-settings-in-workday}
 
