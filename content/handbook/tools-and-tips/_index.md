@@ -577,7 +577,7 @@ GitLab Availability Calendar は、GitLab を効果的にスケーリングす�
 
 勤務時間を設定するには、`Settings` -> `General` -> `Working Hours & Location` に進みます。`Working location` はここで、または `All day` 行の丸みのあるボタンをクリックして直接カレンダーで設定できます。Settings には便利な `Copy to all` オプションもあります。
 
-すべての GitLab チームメンバーがリモートで働くため、`Home` は曖昧な選択肢です。人々は旅行する可能性があり、タイムゾーンに関するコンテキストを提供しないからです。よろしければ、`Somewhere else`（Settings 内）または `Edit pencil` -> `+` -> `Another location`（丸みのあるボタンから）を選択して、`City, State, Country (GMT-#)` のような形式に設定し、旅行時やタイムゾーン変更時に最新の状態に保つことで、計画とタイムゾーンの理解に役立ちます。
+GitLab では全員がリモートで働き、移動することもあるので、`Home` だけではどのタイムゾーンにいるのかわかりません。よければ、Settings の `Somewhere else` を選ぶか、丸みのあるボタンから `Edit pencil` -> `+` -> `Another location` と進み、`City, State, Country (GMT-#)` のように設定してください。旅行中や時差が変わったときにも更新しておくと、ほかの人がタイムゾーンを把握して予定を立てやすくなります。
 
 #### GitLab Team Meetings カレンダー {#gitlab-team-meetings-calendar}
 

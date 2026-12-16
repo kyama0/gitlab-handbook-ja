@@ -272,7 +272,7 @@ GitLab の[Code of Business Conduct and Ethics](https://ir.gitlab.com/governance
 
 ### 3. 適切なチームチャネルでアナウンス
 
-[オフボーディング Issue](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates/-/blob/main/.gitlab/issue_templates/offboarding.md) で簡潔に説明されているように、GitLab は人が退職する理由について、その時に常に完全なコンテキストを提供できるわけではありません。
+[オフボーディング Issue](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates/-/blob/main/.gitlab/issue_templates/offboarding.md) でも触れているとおり、GitLab が退職の時点でその理由や背景をすべて説明できるとは限りません。
 
 ただし、手順で言及されているように、[自発的オフボーディング](/handbook/people-group/offboarding#voluntary-offboarding)については、チームメンバーは自分の退職に関するメッセージをチームや他の主要なステークホルダーと共有するために、マネージャーと協力してメッセージングできます。
 
@@ -304,7 +304,7 @@ I want to share that [team member's name] ([group] [role]) will be leaving GitLa
 ```
 
 場合によっては、チームメンバーが退職した理由についてさらに明確化されないことがあります。懸念がある場合は、マネージャーに対処してもらえます。
-すべての退職に対する敬意ある扱いを維持することに基づき、異なるレベルの透明性が存在します。チームメンバーが去ることは、ある人にとっては学習の機会かもしれませんが、誰にとってもゴシップのポイントになるべきではありません。マネージャーは、学習の機会とプライバシーの期待のバランスをとり、質問がある場合は People Business Partner に相談する必要があります。
+退職する一人ひとりに敬意を払うため、どこまで情報を共有できるかは状況によって異なります。チームメンバーの退職から何かを学べる人もいるでしょう。ただし、誰もそれをうわさ話の種にしてはいけません。マネージャーは、学びの機会と本人が望むプライバシーの両方に配慮し、疑問があれば担当の People Business Partner に相談してください。
 
 ## 離職率データ {#turnover-data}
 
