@@ -1,7 +1,7 @@
 ---
 title: Navan 購買カード
 decription: >-
-  このページには GitLab の Navan 購買カードのガイドラインと手順が記載されています。
+  This page contains GitLab's Navan Purchasing Card guidelines and procedures.
 upstream_path: /handbook/finance/accounts-payable/corp-credit-cards/
 upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
 translated_at: "2026-12-05T10:00:55+00:00"

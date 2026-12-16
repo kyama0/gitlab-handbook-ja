@@ -856,7 +856,7 @@ GitLab アカウントに切り替えてください。
 - Zendesk
 - その他の電子コミュニケーション
 
-そのようなコミュニケーションを外部に送信する場合は、関連するアプリケーションの設定を確認し、コミュニケーションの最後に以下の会社詳細を追加してください。疑問がある場合は、詳細を追加してください。何らかの理由でこの情報を追加できない場合は、legal-employment@gitlab.com に知らせてください。
+そのようなコミュニケーションを外部に送信する場合は、関連するアプリケーションの設定を確認し、コミュニケーションの最後に以下の会社詳細を追加してください。疑問がある場合は、詳細を追加してください。何らかの理由でこの情報を追加できない場合は、 legal-employment@gitlab.com に知らせてください。
 
 ドイツ法人で雇用されている場合、オンボーディング中に必要な場所で署名を設定し、特定の会社詳細を含めるよう依頼された可能性があり、依頼されていない場合は、[こちら](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/legal-and-compliance/germany/germany-works-council/#add-company-details-to-certain-company-communications-if-employed-by-our-german-entity)に記載されているように今すぐ行ってください（*GitLab 社内のみアクセス可能*）。
 

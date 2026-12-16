@@ -46,7 +46,7 @@ GitLab の People チームから緊急サポートが必要な場合は、[Comp
 
 ### 違反の報告方法 {#how-to-report-violations}
 
-[ビジネス行動規範および倫理](https://s204.q4cdn.com/984476563/files/doc_downloads/govdoc/GitLab-Code-of-Business-Conduct-Ethics-2024-06-25.pdf)に記載されているとおり、違反の報告に関連するセクションがあります。GitLab は、すべてのチームメンバー向けの包括的で機密性のある報告ツールおよび匿名の倫理ホットラインである Ethico（https://www.mycompliancereport.com/report?cid=GTLB）を起用しています。サービスの目的は、[ビジネス行動規範および倫理](https://s204.q4cdn.com/984476563/files/doc_downloads/govdoc/GitLab-Code-of-Business-Conduct-Ethics-2024-06-25.pdf)で扱われている行為について匿名で報告したいチームメンバーが、報復を恐れることなくそうできるようにすることです。
+[ビジネス行動規範および倫理](https://s204.q4cdn.com/984476563/files/doc_downloads/govdoc/GitLab-Code-of-Business-Conduct-Ethics-2024-06-25.pdf)に記載されているとおり、違反の報告に関連するセクションがあります。GitLab は、すべてのチームメンバー向けの包括的で機密性のある報告ツールおよび匿名の倫理ホットラインである Ethico (https://www.mycompliancereport.com/report?cid=GTLB)を起用しています。サービスの目的は、[ビジネス行動規範および倫理](https://s204.q4cdn.com/984476563/files/doc_downloads/govdoc/GitLab-Code-of-Business-Conduct-Ethics-2024-06-25.pdf)で扱われている行為について匿名で報告したいチームメンバーが、報復を恐れることなくそうできるようにすることです。
 
 Ethico に加えて、GitLab は、チームメンバーの関係に関する報告をすべてのチームメンバーが提出できる匿名の報告ホットラインを提供するために Lighthouse Services を起用しています。報告は、不正な解雇または懲戒処分、[セクシュアルハラスメント](/handbook/people-group/anti-harassment/#sexual-harassment)、差別、行為違反、アルコールおよび薬物乱用、脅迫、不適切な行為、会社ポリシーの違反などのトピックをカバーしますが、これらに限定されません。
 
@@ -64,7 +64,7 @@ Lighthouse には、チームメンバーが使用できるフリーダイヤル
 - メール: reports@lighthouse-services.com（報告には会社名を含める必要があります）
 - ファックス: (215) 689-3885（報告には会社名を含める必要があります）
 
-Ethico および Lighthouse に加えて、[Team Member Relations](/handbook/people-group/team-member-relations/) ページをご確認ください。GitLab はまた、任意のチームメンバーが任意のタイプの職場ハラスメントのインスタンスを文書化するために使用できる [ハラスメント苦情フォーム](https://docs.google.com/document/d/1Xk5SXvh2kpO-w-TdykiczjhXNrEBjbMwDQHEt6lMhIk/edit?usp=sharing)も提供します。フォームをコピーして、あなたの情報で記入し、teammemberrelations@gitlab.com で Team Member Relations Specialist に送信するだけです。
+Ethico および Lighthouse に加えて、[Team Member Relations](/handbook/people-group/team-member-relations/) ページをご確認ください。GitLab はまた、任意のチームメンバーが任意のタイプの職場ハラスメントのインスタンスを文書化するために使用できる [ハラスメント苦情フォーム](https://docs.google.com/document/d/1Xk5SXvh2kpO-w-TdykiczjhXNrEBjbMwDQHEt6lMhIk/edit?usp=sharing)も提供します。フォームをコピーして、あなたの情報で記入し、 teammemberrelations@gitlab.com で Team Member Relations Specialist に送信するだけです。
 
 ## People Group の適切なメンバーへの連絡方法 {#how-to-reach-the-right-member-of-the-people-group}
 

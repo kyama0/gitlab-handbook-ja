@@ -276,7 +276,7 @@ GitLab はリファレンスを取得し、雇用確認とともに犯罪[記録
 1. 「Invite」をクリックし、2番目のステップから始まる以下の手順に従います。
 1. 候補者がニューヨーク市にいて、すでにステップ 1 を開始している場合は、従来の米国チェックではなく NYC ステップ 2 を注文してください。
 
-#### Sterling Talent Solutions を通じたバックグラウンドスクリーニングの開始
+#### Sterling Talent Solutions を通じたバックグラウンドスクリーニングの開始 {#initiating-a-background-screening-through-sterling-talent-solutions}
 
 1. [Sterling](https://secure.sterlingdirect.com/login/Default.aspx) にログインし、候補者のメールアドレスを入力して E-invite を送ります。
 1. 「Applicant Information」に候補者の姓と名、および確認のためのメールアドレスを入力します。
@@ -1012,7 +1012,7 @@ GitLab は [Global Upside](https://www.safeguardglobal.com/) と提携し、以�
     -ダウンロードしたファイルのタイトルが新入社員のフルネームであることを確認します
 1. Egnyte で *「/Shared/GPS/Active Clients/GitLab/IN/HR/Employee Master/Client Upload/New Employee Information」* に移動します
 1. *Upload* をクリックし、新入社員の Statement of Work をこのフォルダに配置します
-1. Greenhouse の「Email the Team」にあるメールテンプレート *Email to Global Upside* を使用し、新しい SOW を Egnyte にアップロードしたことと従業員の名前をメールで伝えて、Global Upside チーム（gitlabHR@globalpeoservices.com）に新入社員について知らせます。
+1. Greenhouse の「Email the Team」にあるメールテンプレート *Email to Global Upside* を使用し、新しい SOW を Egnyte にアップロードしたことと従業員の名前をメールで伝えて、Global Upside チーム(gitlabHR@globalpeoservices.com)に新入社員について知らせます。
 1. Candidate Experience Specialist は候補者を [PEO Tracking Sheet](https://docs.google.com/spreadsheets/d/1gSOVTJ1Yv-YsSaliJwKVf-1H0vBZXxb5NWFiqCwT-uo/edit#gid=0) に追加し、GitLab とのコミュニケーションを追跡します。
 1. Global Upside がコントラクトを作成したら、Egnyte に配置して CES にメールを送り、レビューと承認を依頼します。
     -CES は、コントラクトに送信した正しい情報がすべて反映されていることを再確認します。
@@ -1094,7 +1094,7 @@ GitLab は [Remote.com](https://remote.com/) と提携し、ブラジル、デ�
 | スウェーデン | None |
 
 1. Life Insurance Coverage - メキシコでの採用の場合、「Life/ADD Insurance of 350 MXN (~18 USD)」を選択してください。Remote を通じて契約するチームメンバーの福利厚生の詳細は、[こちら](/handbook/total-rewards/benefits/general-and-entity-benefits/remote-com/#brazil-)をクリックしてください。
-質問がある場合は、help@remote.com に連絡してください。
+質問がある場合は、 help@remote.com に連絡してください。
 1. 福利厚生に関する確認をクリックして続行します
 1. 「billing cycle」ページが表示されます。
 1. Monthly Billing Cycle をクリックして Continue をクリックします。
@@ -1129,7 +1129,7 @@ GitLab は [Remote.com](https://remote.com/) と提携し、ブラジル、デ�
 1. Submit をクリックします
 1. 候補者が正常に送信されました。Papaya のホームページにリダイレクトされます
 1. 候補者を送信すると、新しいプロジェクトについて Papaya に知らせるアラートが送信されます
-1. GitLab を担当する Papaya の Customer Success Manager である Amit Bengal（AmitBe@papayaglobal.com）が CES に連絡し、アラートを受け取ったことを確認します。Amit は候補者へ直接連絡する許可を求めるため、できるだけ早く確認してください。Papaya は Platform に送信された情報を検証し、共有されたコントラクト情報についてすぐに質問がある場合は CES または候補者へ連絡します
+1. GitLab を担当する Papaya の Customer Success Manager である Amit Bengal(AmitBe@papayaglobal.com)が CES に連絡し、アラートを受け取ったことを確認します。Amit は候補者へ直接連絡する許可を求めるため、できるだけ早く確認してください。Papaya は Platform に送信された情報を検証し、共有されたコントラクト情報についてすぐに質問がある場合は CES または候補者へ連絡します
 1. 基本的なオファーの詳細を記載した Offer Overview（Offer Template）が承認のため CES に送信されます（私たちの PEO Template に似ています）。承認されると、Offer Template を添えて候補者へ Welcome Email が送信されます。Welcome Email では候補者に PEO を紹介します。
 1. この段階で、候補者は情報を検証し、依頼の完了に必要なドキュメントを提供するよう求められます。
 1. 候補者が情報を検証して必要なドキュメントを提供したら、Papaya はオファーのドラフトを Local Team（候補者の国の連絡担当者）へ送り、その国の法律に照らしてコントラクトをレビューします。所要時間：48 時間

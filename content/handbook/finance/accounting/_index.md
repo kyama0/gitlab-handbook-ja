@@ -268,7 +268,7 @@ GitLab の定期ベンダーで Coupa からオンボーディングメールを
 1. 「Save」をクリックします。
 1. Google Drive で、請求書を「Unpaid」フォルダーに保存します。
 
-#### Coupa での請求処理
+#### Coupa での請求処理 {#invoicing-in-coupa}
 
 Coupa は調達および請求ツールです。商品/サービスの購入リクエストが Coupa で開始される必要があるのと同様に、請求書も Coupa で作成・承認されます。
 
@@ -320,7 +320,7 @@ PO 受領通知により、ユーザーはボタンをクリックして「Creat
 承認通知により、ユーザーは適切なボタンをクリックして請求書を却下または承認できます。
 
 
-{{% panel header="**請求書承認前に確認すべき主要事項**" header-bg="info" %}}
+{{% panel header="**請求書承認前に確認すべき主要事項**" header-bg="green" %}}
 - 請求書のコピーが添付されているか確認
 - 正しい PO が照合されているか確認
 - コーディング（請求）が正しいか確認
@@ -374,7 +374,7 @@ Coupa で承認者または承認グループが請求書を却下すると、�
 
 顧客に請求可能な経費報告書がある場合は、Navan で「billable」フラグを確認し、Navan の「customer」フィールドに顧客名をタグ付けしてください。
 
-#### Coupa での請求書の支払い処理
+#### Coupa での請求書の支払い処理 {#processing-payment-for-invoices-in-coupa}
 
 Coupa Pay からサプライヤーへの支払いには、Supplier Payment Accounts（SPA）が必要です。
 
@@ -453,9 +453,9 @@ Coupa は Okta 経由でアクセスできます。プラットフォームに�
 1. ラベル ~"FinSys - Coupa" と ~"FinSys::Service Desk" を追加します。
 
 
-{{% panel header="**ベストプラクティス**" header-bg="info" %}}
+{{< panel header="**ベストプラクティス**" header-bg="green" >}}
 Coupa のライセンス数が限られているため、各部門がチームの代わりに購入リクエストを作成するパワーユーザーを特定することが推奨されます。
-{{% /panel %}}
+{{< /panel >}}
 
 
 ## 経費
@@ -690,7 +690,7 @@ IT Ops は資産を特定し、NetSuite FAM から資産を適切に処分する
 1. エージェンシー（AA+、セクター集中 50%、発行体集中 10%）
 1. マネーマーケットファンド - 米国政府/国債（AAA、セクター集中なし、発行体集中 50%）
 
-### 前払費用ポリシー
+### 前払費用ポリシー {#prepaid-expense-policy}
 
 **目的**
 

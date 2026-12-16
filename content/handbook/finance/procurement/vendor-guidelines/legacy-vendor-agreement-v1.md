@@ -33,7 +33,7 @@ lastmod: "2025-09-02T03:31:38+00:00"
 
 1.11  「GitLab」とは GitLab Inc. および取引書類で特定される GitLab の関係会社を意味します。
 
-1.12  「GitLab 行動規範」とは、随時更新される、https://ir.gitlab.com/governance/governance-documents/default.aspx に掲載されている「事業行動倫理規範」と題する公開文書を意味します。
+1.12  「GitLab 行動規範」とは、随時更新される、 https://ir.gitlab.com/governance/governance-documents/default.aspx に掲載されている「事業行動倫理規範」と題する公開文書を意味します。
 
 1.13  「GitLab データ」とは、ベンダーが本契約に関連して使用する GitLab の全ての情報またはデータ（個人データを含む）を意味します。
 

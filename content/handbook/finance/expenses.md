@@ -507,7 +507,7 @@ Navan の航空運賃ポリシーは「Dynamic Policy」として設定されて
 - インターネットの月額サービス料金は払い戻し可能ですが、GitLab は初期セットアップ、機器、変更料金、または月額保険料金については払い戻ししません。
 - 異なる頻度で支払う場合でも、現在の料金のみを反映してインターネット費用を毎月経費計上してください。
 - オランダのチームメンバーの場合：
-  - オランダの給与プロバイダーとのオンボーディングの一環としてフォームをまだ完成させていない場合は、[Regeling Internet Thuis](https://docs.google.com/a/gitlab.com/document/d/1J70geARMCjRt_SfxIY6spdfpTbv_1v_KDeJtGRQ6JmM/edit#heading=h.5x5ssjstqpkq)フォームに記入して署名し、payroll@savvy-group.eu の HRSavvy チームに送信してください。Navan でインターネット費用を経費計上しないでください - これらは却下されます。
+  - オランダの給与プロバイダーとのオンボーディングの一環としてフォームをまだ完成させていない場合は、[Regeling Internet Thuis](https://docs.google.com/a/gitlab.com/document/d/1J70geARMCjRt_SfxIY6spdfpTbv_1v_KDeJtGRQ6JmM/edit#heading=h.5x5ssjstqpkq)フォームに記入して署名し、 payroll@savvy-group.eu の HRSavvy チームに送信してください。Navan でインターネット費用を経費計上しないでください - これらは却下されます。
   - 住所が変更されたり金額が変更されたりした場合は、処理のために請求書/レターとともに新しいフォームを HRSavvy チームに送信してください。
 - これは、インターネット接続が業務使用と同様に個人使用にも部分的に使用されていると仮定して、GitLab Ltd. 英国のチームメンバーにとっては課税対象経費です。
 - ポリシーは 100 ドルに設定されています。この金額を超える請求は払い戻しされません。この上限は、すべての市場の標準的なコストをカバーするようにレビューされ設定されており、請求段階で個別の例外は評価されません。
@@ -732,9 +732,7 @@ Navan の航空運賃ポリシーは「Dynamic Policy」として設定されて
 
 Navan Physical Card ポリシーは[こちら](/handbook/finance/accounts-payable/corp-credit-cards/)を参照してください。
 
-<a id="7-other"></a>
-
-## 6. その他 {#6-other}
+## 6. その他<a id="7-other"></a> {#6-other}
 
 ### Navan アカウントのセットアップ {#setting-up-your-navan-account}
 

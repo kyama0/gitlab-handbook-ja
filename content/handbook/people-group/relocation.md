@@ -237,13 +237,13 @@ PEO 雇用の場所からリロケーションする場合、通知期間内に 
 オランダへのリロケーションをサポートするために People Operations チームメンバーが使用する手順は、上記の[リロケーションプロセス](#how-to-apply-for-a-long-term-relocation)に加えて:
 
 1. People Operations チームメンバーは、チームメンバーと GitLab 署名者が署名するために DocuSign 経由でリロケーション契約をステージングし、署名後に hr@savvy-group.eu を 'Receive a copy' に追加します。
-1. その後、People Operations チームメンバーは、hr@savvy-group.eu にメールを送って、オランダのペイロールベンダーに連絡し、リロケーションをサポートしてもらうために、リロケーションするチームメンバーを cc で紹介します。
+1. その後、People Operations チームメンバーは、 hr@savvy-group.eu にメールを送って、オランダのペイロールベンダーに連絡し、リロケーションをサポートしてもらうために、リロケーションするチームメンバーを cc で紹介します。
 1. ベンダーは、[30% Ruling 質問票](https://docs.google.com/document/d/1Ok6LS9T4P6tnPu2N6BDRDeveOYzd1ILpkbQRhl911w4/edit?ts=5caf1bca)、[賃金税](https://drive.google.com/file/d/1q8N-idoYGFSCw2ajat9RscfQ004EL-PS/view)フォーム、そして場合によっては BSN 番号申請を含む、リロケーション申請に必要なすべての書類を提供します。
     - **COVID 中、その時点でオランダにリロケーションする必要があることを示すレターが必要であり、People Operations チームメンバーは、以下の[テンプレート](https://docs.google.com/document/d/1yE7DrHBLOj0blBJwaOIC8f2bLMFS10wYUZvg9BqjnF4/edit?ts=5e592e30)を使用してベンダーに提供します**
     - **記入済みの健康宣言フォーム、ベンダーがこれを提供します**。
 1. そのプロセスの詳細は、ハンドブックの[ビザページ](/handbook/people-group/visas/#bsn-number)の BSN 番号セクションにあります。
     - **チームメンバーが承認されたビザと 30% ruling を受け取ったら、チームメンバーは Workday での保管のためにこれを PeopleOps にメールで送信する必要があります。**
-1. BSN が最初のペイロールに間に合わない場合がありますが、これが発生した場合、チームメンバーはまだオランダのペイロールに乗ることができますが、この期間中は最高の税率が適用されることを意味します。過剰に支払われた税金は、[年末税務申告](https://www.government.nl/topics/income-tax/filing-a-tax-return)経由で取り戻せます。BSN を受け取ったら、必ず Workday プロフィールに追加し、nonuspayroll@gitlab.com にメールで通知してください。ペイロールに関する質問は、nonuspayroll@gitlab.com に送ってください。
+1. BSN が初回の給与支払いに間に合わなくても、オランダで給与を受け取れます。ただし、BSN を取得するまでは最高税率が適用されます。納め過ぎた税金は[年末の確定申告](https://www.government.nl/topics/income-tax/filing-a-tax-return)で還付を受けられます。BSN を受け取ったら、必ず Workday のプロフィールに追加し、 nonuspayroll@gitlab.com にメールでお知らせください。給与に関する質問も nonuspayroll@gitlab.com にお送りください。
 1. 一時契約による該当する場合: 'job change' アクションをクリックして 'add contract' を実行します。開始日と終了日、契約タイプ、理由を入力します。
 
 **オランダの契約の[ベストプラクティス](/handbook/people-group/contracts-probation-periods/#netherlands-renewal-process)をレビューしてください**

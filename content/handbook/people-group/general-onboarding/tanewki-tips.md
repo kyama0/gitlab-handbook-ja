@@ -40,7 +40,7 @@ People Operations チームは、オンボーディングおよび GitLab での
 
 - 他の新しいチームメンバーと出会うために TaNEWki コールに参加してください（開始の 1 〜 2 週間前に招待が送信されます）。
 - Okta（私たちの SSO/セキュリティアプリケーションポータル）から登録の招待を受け取ります。初日にオンボーディングウェルカムメールを受け取るまでは、このメールに対してアクションを起こさないでください。これにより、初日にアクセスレベルに関する問題が発生しないようにします。
-- あなたの GitLab メールアドレスは、名の頭文字と姓の全体を使用して @gitlab.com で作成されます。優先する名前や姓がある場合は、people_operations@gitlab.com に People Operations チームにメールを送って、優先する名前を知らせてください。**一部のセキュリティ制限が適用される場合があります。**
+- あなたの GitLab メールアドレスは、名の頭文字と姓の全体を使用して @gitlab.com で作成されます。優先する名前や姓がある場合は、 people_operations@gitlab.com に People Operations チームにメールを送って、優先する名前を知らせてください。**一部のセキュリティ制限が適用される場合があります。**
 
 ### 初日 {#first-day}
 
@@ -108,7 +108,7 @@ GitLab では、誰もが所属し、誰もが貢献できます。新しいチ�
 
 ##### 最初のステップ {#your-first-steps}
 
-- **Day 1 より前**： 標準機器以外の職場の配慮や調整が必要な場合は、支援のために Team Member Relations チーム（teammemberrelations@gitlab.com）に連絡してください。
+- **Day 1 より前**： 標準機器以外の職場の配慮や調整が必要な場合は、支援のために Team Member Relations チーム(teammemberrelations@gitlab.com)に連絡してください。
 - **1 〜 3 日目**： GitLab ツール（Slack、Zoom、Google Workspace）のアクセシビリティ機能を探索してください。
 - **最初の週**： 標準の人間工学的機器については、マネージャーと IT と相談してください。特殊な配慮については、Team Member Relations チームに Compass（内部システム）でリクエストを送信してください。
 - **継続的に**： 標準機器のニーズには標準的な IT プロセスを使用し、継続的な配慮および/または調整をリクエストするために Compass（内部システム）を通じて Team Member Relations (TMR) チームに連絡してください。

@@ -19,7 +19,7 @@ GiveLab の詳細については、[ESG ハンドブックページ](/handbook/l
 
 ### 過去の GiveLab および関連アクティビティ
 
-### GitLab Donation Drive
+### GitLab Donation Drive {#gitlab-donation-drives}
 
 2020 年の最初の `GitLab Donation Drive` は、GitLab チームメンバーが 1 週間で[米国フードバンク](https://www.feedingamerica.org/find-your-local-foodbank)に 5,000 食を寄付するという内部チャレンジとして始まりました。このイニシアチブは急速に勢いを増し、19 か国にわたって 10 万食以上が寄付されました。2021 年のキャンペーンは、Global Volunteer Month の一環として、時間の寄付を含むあらゆる種類の寄付を含めるよう拡大しました。
 

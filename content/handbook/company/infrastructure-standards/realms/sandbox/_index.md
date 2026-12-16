@@ -134,7 +134,7 @@ GitLab.com SaaS について [Production Architecture](/handbook/engineering/inf
 1. `GCP Console URL` とユーザー名が表示されます。GCP は Google 認証を使用するため、GitLab のメールアドレスで Google にサインインしているだけで十分です。プロジェクトが作成されたときに、HackyStack があなたのメールアドレスに `Owner` GCP IAM ロールを追加しています。プロジェクト ID は `{emailHandle}-{cloudAccountShortId}` の形式です。GCP コンソールで別のプロジェクトにアクセスする際、ドロップダウンリストからこのプロジェクトを選択できます。
 1. 初めてプロジェクトにアクセスした後、GCP プロジェクトで使用したい GCP サービスごとに、サービスを有効化するよう求められます。これは予期される動作で、数秒かかり、プロジェクトの初期構成中の一回限りのステップです。
 
-## ドメイン名
+## ドメイン名 {#domain-names}
 
 詳細については [Domain Names and DNS Records](https://internal.gitlab.com/handbook/security/product_security/infrastructure_security/guides/domains-dns/) InfraSec ガイドの内部ハンドブックページを参照してください。
 

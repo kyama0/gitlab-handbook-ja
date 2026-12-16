@@ -90,7 +90,7 @@ lastmod: "2026-08-27T23:30:57+02:00"
 - 修正されたライセンスキーがメールで送付されます
 >>>
 
-## ライセンス
+## ライセンス {#licenses}
 
 ### ライセンスとは何ですか？
 
@@ -123,7 +123,7 @@ lastmod: "2026-08-27T23:30:57+02:00"
 
 `License Issue` テンプレートを使用して [Issue を開いてください](https://gitlab.com/gitlab-com/support/internal-requests/issues/new?issuable_template=license%20issue)。
 
-### license.gitlab を使用したセルフマネージドインスタンスのライセンスオーナーを変更するにはどうすればよいですか？
+### license.gitlab を使用したセルフマネージドインスタンスのライセンスオーナーを変更するにはどうすればよいですか？ {#how-do-i-change-the-license-owner-for-self-managed-instances-with-licensegitlab}
 
 2 つの方法があります:
 

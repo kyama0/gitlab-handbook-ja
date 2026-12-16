@@ -44,7 +44,7 @@ GitLab は EEO ポリシーを公平かつ一貫した方法で運用します:
 
 詳細は [GitLab Anti-Harassment Policy](/handbook/people-group/anti-harassment/) を参照してください。
 
-## 障害を持つ個人に関するポリシー
+## 障害を持つ個人に関するポリシー {#individuals-with-disabilities-policy}
 
 GitLab Inc.（「The Company」）は、Americans with Disabilities Act (ADA) およびすべての適用される州法を遵守しています。これらは、適格な障害のある個人を雇用において差別することを違法としています。会社は、雇用のすべての側面において、障害のあるチームメンバーおよび応募者に対する差別を禁止しています。このポリシーへの当社のコミットメントには、職務の本質的な機能を遂行できるようにするため、適格な障害のある個人に合理的配慮を行うことが含まれます。ただし、それが事業に過度の困難をもたらす場合、当該チームメンバーや他者に実質的な危害の直接的脅威をもたらす場合、または適用される法律でその他の理由により求められない場合を除きます。
 
@@ -74,7 +74,7 @@ GitLab Inc.（「The Company」）は、Americans with Disabilities Act (ADA) �
 
 GitLab はすべてのチームメンバーの強みを高く評価します。私たちは、目に見えるかどうかにかかわらず、障害のあるチームメンバーに、成功し、学び、公平に報酬を得て、進歩する機会均等を提供します。真の包括性とは違いを受け入れることです。
 
-### 妊娠への配慮
+### 妊娠への配慮 {#pregnancy-accommodation}
 
 妊娠への配慮は、Pregnancy Discrimination Act、Americans with Disabilities Act、Family and Medical Leave Act、および多数の州法および地方法によって規定されます。妊娠または関連する状態のために、働き方、時間、または場所の一時的な変更が必要な場合は、このポリシーに基づき配慮を要求できます。合理的配慮を必要とするチームメンバーは、Compass 経由で Team Member Relations Team に通知することで、その要求を GitLab に知らせるべきです。
 

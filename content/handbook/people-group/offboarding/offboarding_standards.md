@@ -33,7 +33,7 @@ lastmod: "2026-10-05T16:03:00-04:00"
 
 ## オフボーディング手順
 
-### オフボーディングの通知
+### オフボーディングの通知 {#notice-of-offboarding}
 
 Workday で退職するチームメンバーの[直属マネージャー](https://docs.google.com/document/d/1Fr1G1i1kssfADgDf3D6LbZHR8RZmWKZYDNV8AfduZ1c/edit)（自発的）または [Team Member Relations](https://docs.google.com/document/d/1nMokz03AiUQtb0XV5zpD9CjaQKcX5Lu8p5ASZy3cJVA/edit)（非自発的）によって退職プロセスが承認・完了されると、チームメンバーの最終勤務日のあらかじめ決められた時刻に、指定された日の有効なオフボーディング時間帯内であれば、[Compass](/handbook/eta/corporate-it/compass/)でオフボーディングの親ケースと子ケースが自動的に作成されます。すべてのシステムオーナーに担当の子ケースを通知するメールが届き、アクセスの取り消しを開始できます。自発的退職の場合、このプロセスはチームメンバーが Workday で直接開始した[辞任プロセス](https://docs.google.com/document/d/1AVHHBKd6dtyn0DOl4_UydbdEhectLpH5aMh17r9Sg_4/edit)に従います。
 

@@ -150,7 +150,7 @@ graph TD;
   value: 'Form: SaaS'
 ```
 
-#### 同期リポジトリで MR を作成する場合
+#### 同期リポジトリで MR を作成する場合 {#when-creating-mrs-in-the-sync-repo}
 
 同期リポジトリで MR を作成すると、比較アクション（`bin/compare` スクリプト経由）が実行され、次の処理を行います。
 
@@ -232,7 +232,7 @@ Zendesk で個人用ビューを作成するには、次の手順に従います
 
 ## 非管理者として個人用ではないビューを編集する
 
-### ビューで使用するフィールド、グループ化、ソートの変更
+### ビューで使用するフィールド、グループ化、ソートの変更 {#changing-the-fields-grouping-or-sorting-used-in-a-view}
 
 ビューで使用するフィールド、グループ化、ソートを編集するには、管理対象コンテンツリポジトリ内の対応するファイルを変更します。`master` ブランチにマージされると、次のデプロイサイクルで取得され、Zendesk にデプロイされます。
 
@@ -244,7 +244,7 @@ Zendesk で個人用ビューを作成するには、次の手順に従います
 
 ビューの非アクティブ化をリクエストするには、[Feature Request Issue](https://gitlab.com/gitlab-com/eta/css/issue-tracker/-/issues/new?description_template=Feature)を作成してください（Customer Support Systems チームによる手動介入が必要になるためです）。
 
-## 管理者タスク
+## 管理者タスク {#administrator-tasks}
 
 {{% alert title="注記" color="primary" %}}
 
@@ -252,7 +252,7 @@ Zendesk で個人用ビューを作成するには、次の手順に従います
 
 {{% /alert %}}
 
-### ビュー制限オブジェクト
+### ビュー制限オブジェクト {#view-restriction-objects}
 
 ビューは、特定のエージェント集合にのみ表示されるよう制限できます。これは制限オブジェクトを使用して行います。
 
@@ -296,7 +296,7 @@ restriction:
   - 'Support EMEA'
 ```
 
-### ビュー一覧の表示
+### ビュー一覧の表示 {#viewing-a-list-of-views}
 
 Zendesk でビューの一覧を表示するには、次の手順に従います。
 

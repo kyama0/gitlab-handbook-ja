@@ -289,7 +289,7 @@ Zuora は[Zuora のビリングオブジェクトモデル](https://knowledgecen
 
 ![Zuora Salesforce ERD](/images/company/zuora_salesforce_erd.jpeg)
 
-### 請求アカウントマスターデータオブジェクト
+### 請求アカウントマスターデータオブジェクト {#billing-account-master-data-object}
 
 `BillingAccount`は、支払い顧客の最も重要なアカウント情報（連絡先情報、支払い条件、支払い方法など）を保持するコアビジネスエンティティです。この情報は、サブスクリプション、修正、請求書や支払いなどのトランザクションを追跡するために使用されます。このマスターデータオブジェクトのデータは、有料顧客の請求情報をよりよく理解するため、いくつかの GTM、製品使用状況、データサイエンスの傾向モデルで積極的に使用されています。
 
@@ -415,7 +415,7 @@ CustomersDot の唯一のサインインオプションとして GitLab.com SSO 
 
 Quote to Cash システムから Snowflake へデータを抽出し、dbt を使用してレポートと分析のためのデータモデルに変換します。
 
-#### データアーキテクチャ計画
+#### データアーキテクチャ計画 {#data-architecture-plan}
 
 Fulfillment チームは Quote 2 Cash システム、特に CustomersDot を、より高い信頼性、持続可能性、柔軟性を促進する方法で再アーキテクチャを進めています。新しいアーキテクチャの重要な成果の 1 つは、CustomerDot、Zuora、Salesforce 間で同じ顧客定義を持つことです。この定義は Zuora の BillingAccount に基づいており、顧客のキーは billing_account_id です。CustomersDot データテーブルに顧客定義を整合させるために、Snowflake と dbt のデータモデルを再アーキテクチャする必要があります。Zuora と Salesforce システムをモデル化して構築されたデータモデルは正しい顧客定義を持っており、現時点ではそれらのモデルの再アーキテクチャは不要です。
 

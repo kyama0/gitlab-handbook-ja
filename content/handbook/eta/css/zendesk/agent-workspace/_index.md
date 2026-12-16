@@ -139,7 +139,7 @@ Zendesk アプリはエージェントの機能を拡張し、コンテキスト
 
 [ビュー内のチケットを操作する](https://support.zendesk.com/hc/en-us/articles/4408829483930-Accessing-your-views-of-tickets)を参照してください。
 
-## チケットを翻訳する
+## チケットを翻訳する {#translating-tickets}
 
 ### 概要
  
