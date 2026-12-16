@@ -6,7 +6,7 @@ title: パッケージアーティファクトの取り込み
 status: proposed
 creation-date: "2024-09-25"
 authors: [ "@idawson" ]
-coaches: []
+coaches: [ "" ]
 dris: [ "@idawson", "@gonzoyumo", "@dabeles" ]
 owning-stage: "~devops::application security testing"
 participating-stages: []
@@ -113,7 +113,7 @@ For long pages, consider creating a table of contents.
 2. 2 つのサブグループを作成する:
     1. `gitlab.com/gitlab-oss-package-research/source/`
     2. `gitlab.com/gitlab-oss-package-research/tools/`
-3. GitLab.com でこのサービスをデプロイするための新しいプロジェクトを作成する（https://gitlab.com/gitlab-org/secure/vulnerability-research/oss-package-research）。
+3. GitLab.com でこのサービスをデプロイするための新しいプロジェクトを作成する(https://gitlab.com/gitlab-org/secure/vulnerability-research/oss-package-research)。
 4. サービスをデプロイするための Terraform モジュールを構築する。
 5. API サービスを作成し、パッケージプロセッサ用に既に作成されたコードを取り込む。
 6. GLAD に存在するすべてのパッケージから始めて、新しいネームスペースに追加する。

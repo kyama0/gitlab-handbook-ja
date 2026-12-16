@@ -632,7 +632,8 @@ OTEL での Go のサポートに貢献して改善することも有効なオ�
 一部のアプリケーション（例: systemd/journald）は簡単に変更してデータを送信できないため、[filelogreceiver](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/receiver/filelogreceiver) または [fluentd](https://docs.fluentbit.io/manual/pipeline/outputs/opentelemetry) を使用したログテーリング/解析が必要です。
 インフラをインストルメントし、ドキュメントからコードへのリンクを提供することで、上記の両方のケースに対処できる可能性があります。
 このようにして、ソリューションをドッグフーディングし、GCE ロギングソリューションはかなり高価なためコストを節約し、インフラをインストルメントする実際の例をユーザーに提供できます。
-これは実装が完了した後のフォローアップタスクの1つになる可能性があります。
+
+実装が完了した後に、追加の作業として取り組んでもよいでしょう。
 
 ### ユーザークエリのリソース使用量モニタリング
 

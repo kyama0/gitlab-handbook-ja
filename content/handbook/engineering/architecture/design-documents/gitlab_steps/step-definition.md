@@ -70,19 +70,19 @@ spec:
     message_with_default:
       default: "Hello World"
     message_that_is_required:
-      description: "この説明はデフォルト値が指定されていないため入力が必須であることを示します"
+      description: "This description explains that the input is required, because it does not specify a default:"
     type_with_limited_options:
       options: [bash, powershell, detect]
     type_with_default_and_limited_options:
       default: bash
       options: [bash, powershell, detect]
-      description: "オプションが指定されている場合、default: はオプションのいずれかである必要があります"
+      description: "Since the options are provided, the default: needs to be one of the options"
     version_with_matching_regexp:
       match: ^v\d+\.\d+$
-      description: "マッチパターンは `v1.2` のような値のみを許可します"
+      description: "The match pattern only allows values similar to `v1.2`"
   outputs:
     code_coverage:
-      description: "ステップの一部として計算されたコードカバレッジ"
+      description: "Measured code coverage that was calculated as part of the step"
 ---
 type: steps
 steps:
@@ -102,7 +102,7 @@ steps:
 - `type: container`（計画中）: 選択したコンテナイメージ内でネストされた Step Runner を実行し、
   すべての実行フローを転送します。
 
-### `exec` ステップタイプ
+### `exec` ステップタイプ {#the-exec-step-type}
 
 バイナリコマンドを実行する機能は、プリミティブ関数の 1 つです:
 
@@ -139,14 +139,14 @@ exec:
 spec:
   inputs:
     script:
-      description: 'ユーザースクリプトを実行します。'
+      description: 'Run user script.'
 ---
 type: exec
 exec:
   command: [/usr/bin/env, bash, -c, "set -veo pipefail; ${{inputs.script}}"]
 ```
 
-### `steps` ステップタイプ
+### `steps` ステップタイプ {#the-steps-step-type}
 
 複数のステップをシーケンスで実行する機能は、プリミティブ関数の 1 つです:
 
@@ -156,7 +156,7 @@ exec:
   - 最初に失敗したステップでの失敗。
   - シーケンス内のすべてのステップが成功した場合の成功。
 
-#### 他のステップを使用するステップ
+#### 他のステップを使用するステップ {#steps-that-use-other-steps}
 
 `steps` タイプは、他のステップを使用できることに大きく依存しています。
 シーケンス内の各アイテムは、他の外部ステップを参照できます。例えば:

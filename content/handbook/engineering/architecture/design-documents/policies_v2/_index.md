@@ -67,24 +67,24 @@ GitLab セキュリティポリシーを使用している組織は、ポリシ�
 
 ```mermaid
 flowchart TB
-    subgraph architecture["🏗️ ハイレベルアーキテクチャ"]
-        subgraph users["👥 ユーザー"]
-            org_admin["組織管理者<br/>📊 中央監視"]
-            policy_admin["ポリシー管理者<br/>📝 テンプレート作成"]
-            group_owner["グループオーナー<br/>🎯 ローカル管理"]
+    subgraph architecture["🏗️ High-Level Architecture"]
+        subgraph users["👥 Users"]
+            org_admin["Organization Admin<br/>📊 Central oversight"]
+            policy_admin["Policy Admin<br/>📝 Template creation"]
+            group_owner["Group Owner<br/>🎯 Local management"]
         end
 
-        subgraph system["💾 ポリシー v2 システム"]
-            ui["🖥️ ポリシー管理 UI<br/>直接編集インターフェース"]
-            api["🔌 REST API<br/>プログラムアクセス"]
-            db["🗄️ データベース<br/>ポリシーテンプレートと適用"]
-            workers["⚙️ バックグラウンドワーカー<br/>バッチ処理"]
+        subgraph system["💾 Policies v2 System"]
+            ui["🖥️ Policy Management UI<br/>Direct editing interface"]
+            api["🔌 REST API<br/>Programmatic access"]
+            db["🗄️ Database<br/>Policy templates & applications"]
+            workers["⚙️ Background Workers<br/>Batch processing"]
         end
 
-        subgraph integration["🔗 統合ポイント"]
-            enforcement["⚡ GitLab ポリシーエンジン<br/>（変更なし - 同じ施行）"]
-            projects["📁 グループとプロジェクト<br/>ポリシー適用ターゲット"]
-            optional_repo["📂 オプションリポジトリ<br/>ポリシー as コード同期"]
+        subgraph integration["🔗 Integration Points"]
+            enforcement["⚡ GitLab Policy Engine<br/>(Unchanged - same enforcement)"]
+            projects["📁 Groups & Projects<br/>Policy application targets"]
+            optional_repo["📂 Optional Repository<br/>Policy-as-code sync"]
         end
     end
 
@@ -132,103 +132,103 @@ flowchart TB
 
 ```mermaid
 flowchart TB
-    subgraph comparison["🔄 アーキテクチャの進化: ポリシー v1 → v2"]
+    subgraph comparison["🔄 Architecture Evolution: Policies v1 → v2"]
 
-        subgraph v1_side["❌ ポリシー v1 (現在 - リポジトリベース)"]
+        subgraph v1_side["❌ Policies v1 (Current - Repository-based)"]
 
-            subgraph v1_management["ポリシー管理"]
-                v1_user["👤 ポリシー管理者"]
-                v1_spp1["📂 セキュリティポリシープロジェクト A<br/>グループ A のポリシー（1 ファイルに全て）"]
-                v1_spp2["📂 セキュリティポリシープロジェクト B<br/>グループ B のポリシー（1 ファイルに全て）"]
-                v1_spp3["📂 セキュリティポリシープロジェクト C<br/>グループ C のポリシー（1 ファイルに全て）"]
+            subgraph v1_management["Policy Management"]
+                v1_user["👤 Policy Admin"]
+                v1_spp1["📂 Security Policy Project A<br/>Group A policies (all in 1 file)"]
+                v1_spp2["📂 Security Policy Project B<br/>Group B policies (all in 1 file)"]
+                v1_spp3["📂 Security Policy Project C<br/>Group C policies (all in 1 file)"]
             end
 
-            subgraph v1_challenges["課題"]
-                v1_c1["🔴 管理する複数のリポジトリ"]
-                v1_c2["🔴 単一の YAML ファイルにすべてのポリシー"]
-                v1_c3["🔴 複雑なプロジェクト権限"]
-                v1_c4["🔴 MR ワークフロー経由のすべての更新"]
-                v1_c5["🔴 中央の可視性なし"]
-                v1_c6["🔴 DB 更新のための複雑なトリガーロジック"]
+            subgraph v1_challenges["Challenges"]
+                v1_c1["🔴 Multiple repositories to manage"]
+                v1_c2["🔴 All policies in single YAML file"]
+                v1_c3["🔴 Complex project permissions"]
+                v1_c4["🔴 All updates via MR workflow"]
+                v1_c5["🔴 No central visibility"]
+                v1_c6["🔴 Complex trigger logic for DB updates"]
             end
 
-            subgraph v1_flow["データフロー"]
-                v1_user -->|"MR を作成"| v1_spp1
-                v1_user -->|"MR を作成"| v1_spp2
-                v1_user -->|"MR を作成"| v1_spp3
-                v1_spp1 -->|"複雑な同期ロジック"| v1_db["🗄️ 読み取りモデル<br/>（単一ファイル解析）"]
-                v1_spp2 -->|"複雑な同期ロジック"| v1_db
-                v1_spp3 -->|"複雑な同期ロジック"| v1_db
-                v1_db --> v1_engine["⚡ ポリシーエンジン"]
+            subgraph v1_flow["Data Flow"]
+                v1_user -->|"Creates MR"| v1_spp1
+                v1_user -->|"Creates MR"| v1_spp2
+                v1_user -->|"Creates MR"| v1_spp3
+                v1_spp1 -->|"Complex sync logic"| v1_db["🗄️ Read Models<br/>(Single file parsing)"]
+                v1_spp2 -->|"Complex sync logic"| v1_db
+                v1_spp3 -->|"Complex sync logic"| v1_db
+                v1_db --> v1_engine["⚡ Policy Engine"]
             end
         end
 
-        subgraph v2_side["✅ ポリシー v2 (新 - データベースファースト)"]
+        subgraph v2_side["✅ Policies v2 (New - Database-first)"]
 
-            subgraph v2_management["ポリシー管理"]
-                v2_org_admin["👤 組織管理者"]
-                v2_policy_admin["👤 ポリシー管理者"]
-                v2_group_owner["👤 グループオーナー"]
-                v2_ui["🖥️ 集中型ポリシー UI"]
+            subgraph v2_management["Policy Management"]
+                v2_org_admin["👤 Organization Admin"]
+                v2_policy_admin["👤 Policy Admin"]
+                v2_group_owner["👤 Group Owner"]
+                v2_ui["🖥️ Centralized Policy UI"]
                 v2_api["🔌 REST API"]
             end
 
-            subgraph v2_benefits["メリット"]
-                v2_b1["✅ 単一の管理ポイント"]
-                v2_b2["✅ ファイル/エンティティごとに 1 つのポリシー"]
-                v2_b3["✅ 適切な RBAC 権限"]
-                v2_b4["✅ 直接 UI 編集"]
-                v2_b5["✅ 完全な組織の可視性"]
-                v2_b6["✅ シンプルなアトミック更新"]
+            subgraph v2_benefits["Benefits"]
+                v2_b1["✅ Single point of management"]
+                v2_b2["✅ One policy per file/entity"]
+                v2_b3["✅ Proper RBAC permissions"]
+                v2_b4["✅ Direct UI editing"]
+                v2_b5["✅ Complete org visibility"]
+                v2_b6["✅ Simple atomic updates"]
             end
 
-            subgraph v2_flow["データフロー"]
-                v2_org_admin -->|"直接編集"| v2_ui
-                v2_policy_admin -->|"直接編集"| v2_ui
-                v2_group_owner -->|"ポリシーを適用"| v2_ui
+            subgraph v2_flow["Data Flow"]
+                v2_org_admin -->|"Direct editing"| v2_ui
+                v2_policy_admin -->|"Direct editing"| v2_ui
+                v2_group_owner -->|"Apply policies"| v2_ui
                 v2_ui --> v2_api
-                v2_api --> v2_db["🗄️ ポリシーデータベース<br/>（単一の情報源）"]
-                v2_workers["⚙️ バックグラウンドワーカー<br/>（バッチ処理）"]
+                v2_api --> v2_db["🗄️ Policies Database<br/>(Single source of truth)"]
+                v2_workers["⚙️ Background Workers<br/>(Batched processing)"]
                 v2_api --> v2_workers
                 v2_workers --> v2_db
-                v2_db --> v2_engine["⚡ ポリシーエンジン<br/>（v1 と同じ）"]
+                v2_db --> v2_engine["⚡ Policy Engine<br/>(Same as v1)"]
 
-                v2_repo["📂 オプションリポジトリ<br/>（ポリシー as コード）"]
-                v2_sync["🔄 同期サービス"]
-                v2_repo -.->|"シンプルな cron 同期"| v2_sync
+                v2_repo["📂 Optional Repository<br/>(Policy-as-code)"]
+                v2_sync["🔄 Sync Service"]
+                v2_repo -.->|"Simple cron sync"| v2_sync
                 v2_sync -.-> v2_api
             end
         end
     end
 
-    subgraph migration["🚀 移行パス"]
-        mig_tool["🔧 データ変換サービス"]
-        mig_audit["📊 監査証跡"]
+    subgraph migration["🚀 Migration Path"]
+        mig_tool["🔧 Data Transformation Service"]
+        mig_audit["📊 Audit Trail"]
 
-        v1_spp1 -->|"一回限りの変換"| mig_tool
-        v1_spp2 -->|"一回限りの変換"| mig_tool
-        v1_spp3 -->|"一回限りの変換"| mig_tool
+        v1_spp1 -->|"One-time conversion"| mig_tool
+        v1_spp2 -->|"One-time conversion"| mig_tool
+        v1_spp3 -->|"One-time conversion"| mig_tool
         mig_tool --> v2_db
         mig_tool --> mig_audit
     end
 
-    subgraph scale_comparison["📈 プロセスの比較"]
-        subgraph v1_process["v1 プロセスの複雑さ"]
-            v1_limit1["🔴 すべての変更に MR 作成が必要"]
-            v1_limit2["🔴 単一ファイルがマージ競合を生じる"]
-            v1_limit3["🔴 ポリシー変更を検出するための複雑なロジック"]
-            v1_limit4["🔴 リポジトリ権限 = ポリシー権限"]
+    subgraph scale_comparison["📈 Process Comparison"]
+        subgraph v1_process["v1 Process Complexity"]
+            v1_limit1["🔴 All changes require MR creation"]
+            v1_limit2["🔴 Single file creates merge conflicts"]
+            v1_limit3["🔴 Complex logic to detect policy changes"]
+            v1_limit4["🔴 Repository permissions = policy permissions"]
         end
 
-        subgraph v2_process["v2 プロセスのシンプルさ"]
-            v2_scale1["✅ 他の設定のような直接 UI 編集"]
-            v2_scale2["✅ アトミックなポリシー管理"]
-            v2_scale3["✅ ポリシーごとのシンプルな変更検出"]
-            v2_scale4["✅ ロールベースのポリシー権限"]
+        subgraph v2_process["v2 Process Simplicity"]
+            v2_scale1["✅ Direct UI editing like other settings"]
+            v2_scale2["✅ Atomic policy management"]
+            v2_scale3["✅ Simple change detection per policy"]
+            v2_scale4["✅ Role-based policy permissions"]
         end
     end
 
-    v1_side -.->|"進化"| v2_side
+    v1_side -.->|"EVOLUTION"| v2_side
 
     classDef v1_style fill:#ffebee,stroke:#c62828,stroke-width:2px
     classDef v2_style fill:#e8f5e8,stroke:#2e7d32,stroke-width:2px
@@ -256,71 +256,71 @@ flowchart TB
 
 ```mermaid
 flowchart TD
-    subgraph actors["👥 アクターと権限"]
-        OA["👤 組織管理者<br/>• 組織ポリシーを管理<br/>• ポリシー管理者を指名<br/>• 完全な可視性"]
-        PA["👤 ポリシー管理者<br/>• ポリシーテンプレートを作成<br/>• スコープ権限でポリシーを適用<br/>• 組織/グループレベルで管理"]
-        GO["👤 グループ/プロジェクトオーナー<br/>• 利用可能なポリシーを適用できる<br/>• 所有スコープのみ<br/>• テンプレートを変更できない"]
-        DEV["👤 開発者<br/>• 適用されたポリシーを表示<br/>• 監査ログを参照<br/>• ポリシー管理なし"]
+    subgraph actors["👥 Actors & Permissions"]
+        OA["👤 Organization Admin<br/>• Manages org policies<br/>• Nominates Policy Admins<br/>• Full visibility"]
+        PA["👤 Policy Admin<br/>• Creates policy templates<br/>• Applies policies (with scope permissions)<br/>• Manages at org/group level"]
+        GO["👤 Group/Project Owner<br/>• Can apply available policies<br/>• Only to owned scope<br/>• Cannot modify templates"]
+        DEV["👤 Developer<br/>• Views applied policies<br/>• Sees audit logs<br/>• No policy management"]
     end
 
-    subgraph lifecycle["🔄 ポリシーライフサイクル"]
+    subgraph lifecycle["🔄 Policy Lifecycle"]
 
-        subgraph creation["📝 1. ポリシーテンプレート作成"]
-            TC["テンプレート作成<br/>• ポリシー設定<br/>• スコープ未定義<br/>• 検証とバージョニング"]
-            TPM["テンプレート権限<br/>管理<br/>• テンプレートを編集できる人<br/>• 監査証跡"]
+        subgraph creation["📝 1. Policy Template Creation"]
+            TC["Template Creation<br/>• Policy configuration<br/>• No scope defined<br/>• Validation & versioning"]
+            TPM["Template Permission<br/>Management<br/>• Who can edit template<br/>• Audit trail"]
         end
 
-        subgraph application["🎯 2. ポリシー適用"]
-            SA["スコープ割り当て<br/>• ターゲットグループ/プロジェクトを選択<br/>• 自動適用ルールを定義<br/>• 権限の検証"]
-            BA["バッチ適用<br/>• 非同期処理<br/>• 進捗追跡<br/>• SLO ベースの配信"]
-            PR["ポリシー参照<br/>• データベースの関係<br/>• スコープ追跡"]
+        subgraph application["🎯 2. Policy Application"]
+            SA["Scope Assignment<br/>• Select target groups/projects<br/>• Define auto-apply rules<br/>• Permission validation"]
+            BA["Batch Application<br/>• Async processing<br/>• Progress tracking<br/>• SLO-based delivery"]
+            PR["Policy References<br/>• Database relationships<br/>• Scope tracking"]
         end
 
-        subgraph enforcement["⚡ 3. ポリシー施行"]
-            PE["ポリシーエンジン<br/>• v1 と同じ（変更なし）<br/>• データベースから読み取り<br/>• リアルタイム施行"]
-            PP["プロジェクト/パイプライン<br/>実行<br/>• ポリシー評価<br/>• 施行の決定"]
-        end
-    end
-
-    subgraph boundaries["🛡️ 権限の境界"]
-
-        subgraph org_level["🏢 組織レベル"]
-            OT["組織テンプレート<br/>• すべてのグループで利用可能<br/>• 組織管理者が管理<br/>• ポリシー管理者に委任可能"]
-        end
-
-        subgraph group_level["👥 グループレベル"]
-            GT["グループテンプレート<br/>• グループ内で利用可能<br/>• グループポリシー管理者が管理<br/>• グループ階層にスコープ"]
-        end
-
-        subgraph project_level["📁 プロジェクトレベル"]
-            PA_PROJ["適用されたポリシー<br/>• 継承または直接適用<br/>• すべてのメンバーが表示<br/>• プロジェクトレベルで変更不可"]
+        subgraph enforcement["⚡ 3. Policy Enforcement"]
+            PE["Policy Engine<br/>• Same as v1 (unchanged)<br/>• Reads from database<br/>• Real-time enforcement"]
+            PP["Project/Pipeline<br/>Execution<br/>• Policy evaluation<br/>• Enforcement decisions"]
         end
     end
 
-    subgraph storage["💾 データストレージと同期"]
-        DB["🗄️ GitLab データベース<br/>• ポリシーテンプレート<br/>• ポリシー適用<br/>• スコープ参照<br/>• 監査ログ"]
-        REPO["📂 オプションリポジトリ<br/>• ポリシー as コード<br/>• DB への一方向同期<br/>• cron ジョブ同期"]
-        AUDIT["📊 監査システム<br/>• すべてのポリシー変更<br/>• 権限の変更<br/>• GitLab 監査イベント"]
+    subgraph boundaries["🛡️ Permission Boundaries"]
+
+        subgraph org_level["🏢 Organization Level"]
+            OT["Organization Templates<br/>• Available to all groups<br/>• Managed by Org Admin<br/>• Can delegate to Policy Admins"]
+        end
+
+        subgraph group_level["👥 Group Level"]
+            GT["Group Templates<br/>• Available within group<br/>• Managed by Group Policy Admin<br/>• Scoped to group hierarchy"]
+        end
+
+        subgraph project_level["📁 Project Level"]
+            PA_PROJ["Applied Policies<br/>• Inherited or directly applied<br/>• Viewed by all members<br/>• Cannot be modified at project level"]
+        end
     end
 
-    OA -->|"組織レベルテンプレートを作成"| TC
-    PA -->|"組織/グループテンプレートを作成<br/>（権限付き）"| TC
+    subgraph storage["💾 Data Storage & Sync"]
+        DB["🗄️ GitLab Database<br/>• Policy templates<br/>• Policy applications<br/>• Scope references<br/>• Audit logs"]
+        REPO["📂 Optional Repository<br/>• Policy-as-code<br/>• One-way sync to DB<br/>• Cron job sync"]
+        AUDIT["📊 Audit System<br/>• All policy changes<br/>• Permission changes<br/>• GitLab Audit Events"]
+    end
+
+    OA -->|"Creates org-level templates"| TC
+    PA -->|"Creates org/group templates<br/>(with permission)"| TC
     TC --> TPM
     TPM --> DB
 
-    PA -->|"ポリシーを適用<br/>（スコープ権限が必要）"| SA
-    GO -->|"利用可能なポリシーを適用<br/>（所有スコープのみ）"| SA
+    PA -->|"Applies policies<br/>(scope permission required)"| SA
+    GO -->|"Applies available policies<br/>(to owned scope only)"| SA
     SA --> BA
     BA --> PR
     PR --> DB
 
-    DB -->|"ポリシーデータ"| PE
+    DB -->|"Policy data"| PE
     PE --> PP
-    PP -->|"施行結果"| AUDIT
+    PP -->|"Enforcement results"| AUDIT
 
-    SA -.->|"権限を検証"| boundaries
+    SA -.->|"Validates permissions"| boundaries
 
-    REPO -.->|"YAML を同期<br/>（cron ジョブ）"| TC
+    REPO -.->|"Syncs YAML<br/>(cron job)"| TC
 
     TC --> AUDIT
     SA --> AUDIT
@@ -342,6 +342,150 @@ flowchart TD
     class PE,PP enforcement
     class DB,REPO,AUDIT storage
     class OT,GT,PA_PROJ boundary
+```
+
+```mermaid
+flowchart TD
+    subgraph workflows["🔄 Policy Management Workflows"]
+
+        subgraph org_workflow["🏢 Organization Admin Workflow"]
+            org_start["👤 Organization Admin<br/>Logs into GitLab"]
+            org_dashboard["📊 Organization Dashboard<br/>Views all policies across org"]
+            org_nominate["👥 Nominate Policy Admins<br/>Grant policy management rights"]
+            org_template["📝 Create Organization Templates<br/>Available to all groups"]
+            org_visibility["👁️ Monitor Policy Applications<br/>Track compliance across org"]
+            org_audit["📋 Review Audit Logs<br/>Policy changes & applications"]
+
+            org_start --> org_dashboard
+            org_dashboard --> org_nominate
+            org_dashboard --> org_template
+            org_dashboard --> org_visibility
+            org_dashboard --> org_audit
+        end
+
+        subgraph policy_admin_workflow["👨‍💼 Policy Admin Workflow"]
+            pa_start["👤 Policy Admin<br/>Access granted scope"]
+            pa_browse["🔍 Browse Available Templates<br/>Org & group level policies"]
+            pa_create["📝 Create Policy Template<br/>Define configuration"]
+            pa_validate["✅ Template Validation<br/>Schema & rules check"]
+            pa_apply["🎯 Apply to Target Scope<br/>Select groups/projects"]
+            pa_batch["⚙️ Batch Processing<br/>Background application"]
+            pa_monitor["📈 Monitor Progress<br/>Track application status"]
+
+            pa_start --> pa_browse
+            pa_browse --> pa_create
+            pa_browse --> pa_apply
+            pa_create --> pa_validate
+            pa_validate --> pa_apply
+            pa_apply --> pa_batch
+            pa_batch --> pa_monitor
+        end
+
+        subgraph group_owner_workflow["👥 Group/Project Owner Workflow"]
+            go_start["👤 Group/Project Owner<br/>Views available policies"]
+            go_available["📋 See Available Policies<br/>Templates they can apply"]
+            go_select["☑️ Select Policies<br/>Choose relevant templates"]
+            go_permission["🔐 Permission Check<br/>Validate scope access"]
+            go_apply["✅ Apply to Scope<br/>Enable for group/project"]
+            go_track["📊 Track Applications<br/>Monitor policy status"]
+
+            go_start --> go_available
+            go_available --> go_select
+            go_select --> go_permission
+            go_permission --> go_apply
+            go_apply --> go_track
+        end
+
+        subgraph developer_workflow["👨‍💻 Developer Workflow"]
+            dev_start["👤 Developer<br/>Working in project"]
+            dev_view["👁️ View Applied Policies<br/>See active policies"]
+            dev_understand["📖 Understand Requirements<br/>Policy details & scope"]
+            dev_comply["✅ Work Within Policies<br/>Follow policy rules"]
+            dev_feedback["💬 Policy Impact Feedback<br/>Report issues if needed"]
+
+            dev_start --> dev_view
+            dev_view --> dev_understand
+            dev_understand --> dev_comply
+            dev_comply --> dev_feedback
+        end
+    end
+
+    subgraph data_interactions["💾 Data & System Interactions"]
+
+        subgraph ui_layer["🖥️ User Interface Layer"]
+            policy_ui["Policy Management UI<br/>• Template creation<br/>• Policy application<br/>• Status monitoring"]
+            org_ui["Organization Dashboard<br/>• Central visibility<br/>• Permission management<br/>• Audit logs"]
+        end
+
+        subgraph api_layer["🔌 API Layer"]
+            rest_api["REST API<br/>• CRUD operations<br/>• Permission validation<br/>• Batch processing"]
+        end
+
+        subgraph processing_layer["⚙️ Processing Layer"]
+            template_mgr["Template Manager<br/>• Validation<br/>• Versioning<br/>• Storage"]
+            application_mgr["Application Manager<br/>• Scope validation<br/>• Batch processing<br/>• Progress tracking"]
+            permission_svc["Permission Service<br/>• Role validation<br/>• Scope checking<br/>• Access control"]
+        end
+
+        subgraph storage_layer["💽 Storage Layer"]
+            main_db["GitLab Database<br/>• Policy templates<br/>• Applications<br/>• Audit logs<br/>• User permissions"]
+        end
+    end
+
+    subgraph optional_flows["🔄 Optional Flows"]
+
+        subgraph policy_as_code["📂 Policy-as-Code Flow"]
+            repo_user["👤 Advanced User<br/>Prefers YAML management"]
+            optional_repo["📁 Optional Repository<br/>YAML policy files"]
+            sync_service["🔄 Sync Service<br/>Cron job sync"]
+
+            repo_user -->|"Commits YAML"| optional_repo
+            optional_repo -->|"Every few minutes"| sync_service
+            sync_service -->|"Creates DB entities"| template_mgr
+        end
+
+        subgraph mcp_integration["🤖 MCP Integration Flow"]
+            llm_user["👤 User with LLM<br/>Natural language requests"]
+            mcp_server["🔌 GitLab MCP Server<br/>LLM interface"]
+
+            llm_user -->|"Natural language"| mcp_server
+            mcp_server -->|"API calls"| rest_api
+        end
+    end
+
+    org_dashboard --> org_ui
+    pa_create --> policy_ui
+    pa_apply --> policy_ui
+    go_available --> policy_ui
+    dev_view --> policy_ui
+
+    org_ui --> rest_api
+    policy_ui --> rest_api
+
+    rest_api --> template_mgr
+    rest_api --> application_mgr
+    rest_api --> permission_svc
+
+    template_mgr --> main_db
+    application_mgr --> main_db
+    permission_svc --> main_db
+
+    pa_permission["Permission Check"] -.-> permission_svc
+    go_permission -.-> permission_svc
+    pa_batch -.-> application_mgr
+    org_visibility -.-> main_db
+
+    classDef workflow fill:#e3f2fd,stroke:#1565c0,stroke-width:2px
+    classDef ui fill:#f3e5f5,stroke:#7b1fa2,stroke-width:2px
+    classDef processing fill:#e8f5e8,stroke:#2e7d32,stroke-width:2px
+    classDef storage fill:#fff3e0,stroke:#ef6c00,stroke-width:2px
+    classDef optional fill:#f1f8e9,stroke:#558b2f,stroke-width:2px
+
+    class org_workflow,policy_admin_workflow,group_owner_workflow,developer_workflow workflow
+    class policy_ui,org_ui,rest_api ui
+    class template_mgr,application_mgr,permission_svc processing
+    class main_db storage
+    class policy_as_code,mcp_integration optional
 ```
 
 #### 組織管理者のジャーニー
@@ -423,14 +567,14 @@ erDiagram
 #### ポリシーテンプレート
 
 ```text
-# 組織レベルのテンプレート
+# Organization-level templates
 GET    /api/v4/organizations/:id/policy_templates
 POST   /api/v4/organizations/:id/policy_templates
 GET    /api/v4/organizations/:id/policy_templates/:template_id
 PUT    /api/v4/organizations/:id/policy_templates/:template_id
 DELETE /api/v4/organizations/:id/policy_templates/:template_id
 
-# トップレベルグループテンプレート
+# Top-level group templates
 GET    /api/v4/groups/:id/policy_templates
 POST   /api/v4/groups/:id/policy_templates
 GET    /api/v4/groups/:id/policy_templates/:template_id
@@ -441,12 +585,12 @@ DELETE /api/v4/groups/:id/policy_templates/:template_id
 #### ポリシー適用
 
 ```text
-# 組織レベルの適用
+# Organization-level applications
 GET    /api/v4/organizations/:id/policies
 POST   /api/v4/organizations/:id/policies
 DELETE /api/v4/organizations/:id/policies/:policy_id
 
-# グループレベルの適用
+# Group-level applications
 GET    /api/v4/groups/:id/policies
 POST   /api/v4/groups/:id/policies
 DELETE /api/v4/groups/:id/policies/:policy_id
@@ -546,6 +690,30 @@ GET    /api/v4/organizations/:id/available_templates
 - 組織/グループコンテキスト
 - 詳細な変更の説明
 - 該当する場合の以前の値と新しい値
+
+#### 承認ワークフロー（UI とリポジトリ）
+
+**UI での直接編集（デフォルト）**
+
+- デフォルトでは、ポリシーの変更に承認は不要です。
+- テンプレートを変更できるのは Policy Admin と Organization Admin だけです。
+- 次の仕組みでガバナンスを確保します。
+  - **ロールベースのアクセス制御**: 権限のあるユーザーだけにアクセスを許可します。
+  - **包括的な監査証跡**: すべての変更が記録され、確認できます。
+  - **変更の追跡**: テンプレートのすべてのバージョンの履歴を確認できます。
+  - **読み取り専用モード**: 組織は Policy Admin の作成を制限して、管理を厳格にできます。
+
+**リポジトリを使う任意のワークフロー**
+
+- 承認ワークフローが必要な組織は、オプションの Policy as Code 同期機能を利用できます。
+- リポジトリ内のポリシーファイルへのコミットに、承認を必須とするルールを設定できます。
+- 承認後、変更が v2 データベースに反映されます。
+- 必要に応じて、使い慣れた MR ベースのレビュープロセスを引き続き利用できます。
+
+この 2 つの方法を用意することで、組織の要件に合わせて柔軟に選択できます。
+
+- RBAC と監査で要件を満たせる組織 → UI で直接編集します。
+- 承認ワークフローが必要な組織 → オプションのリポジトリ同期を利用します。
 
 ### パフォーマンスとスケール要件
 

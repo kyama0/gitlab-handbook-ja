@@ -118,10 +118,10 @@ git push -o cset=1234 origin HEAD
 これは `glab` で自動的に行うことができます:
 
 ```bash
-# プロダクト ID=10 を使用して複数のリポジトリに変更をプッシュし、存在しない場合は CSET ID を割り当て
+# push changes to multiple repos using product ID=10 and allocate a CSET ID if doesn't exist
 glab push --polyrepo --product=10 #=> CSET created: https://gitlab.com/-/csets/1234
 
-# または
+# or
 glab push --polyrepo-manifest=../manifest.xml
 ```
 

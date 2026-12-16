@@ -92,7 +92,6 @@ WHERE project_id = ?
 <figure class="video_container">
   <iframe src="https://www.youtube.com/watch?v=ztQtNmSYmEo" frameborder="0" allowfullscreen="true"> </iframe>
 </figure>
-
 この例では、両方のシャードに論理レプリケーションスロットを設定し、`user, projects` の2つのテーブルを公開します。シャードでは、パブリケーションをサブスクライブして参照テーブルのローカルレプリケーションを開始します。
 
 これにより、次のようなクエリを実行できます:
@@ -100,7 +99,7 @@ WHERE project_id = ?
 ```sql
 SELECT *
 FROM users
-JOIN issues_0 as issues -- これは単一のパーティションに注意！
+JOIN issues_0 as issues -- note this is a single partition!
 WHERE users.id = ? AND issues.title ~* ?
 ```
 

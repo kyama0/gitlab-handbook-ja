@@ -33,11 +33,11 @@ lastmod: "2025-04-30T04:51:25-07:00"
 
 お客様のコンプライアンスポスチャーには主に 3 つの部分があります：[施行](#enforcement)、[可視性](#visibility)、および[監査履歴](#audit-history)。
 
-#### 施行
+#### 施行 {#enforcement}
 
 GitLab 内での施行は現在、[セキュリティポリシー](https://docs.gitlab.com/ee/user/application_security/policies/)と[コンプライアンスパイプライン](https://docs.gitlab.com/ee/user/group/compliance_pipelines.html)を通じて行われています。これにより、ユーザーに同じ機能を実装するための 2 つの非常に異なる方法が提供されており、ユーザーにとって混乱を招くと説明されています。コンプライアンスパイプラインにはいくつかの固有の技術的制限もあります（[エピック](https://gitlab.com/groups/gitlab-org/-/epics/6241)を参照）。
 
-#### 可視性
+#### 可視性 {#visibility}
 
 現在、標準は準拠レポート（ステータスレポートに名称変更）にハードコードされており、コンプライアンスフレームワークとは別になっています。これにより、以下を目指す際にシステムが柔軟性に欠けます：
 
@@ -48,7 +48,7 @@ GitLab 内での施行は現在、[セキュリティポリシー](https://docs.
 1. ユーザーが独自の標準を作成できるようにする
 1. ユーザーがカスタマイズ可能なコントロールを作成できるようにする
 
-#### 監査履歴
+#### 監査履歴 {#audit-history}
 
 これは現在、コンプライアンスイベント（[監査イベント](https://docs.gitlab.com/ee/user/compliance/audit_events.html)と [MR 内の違反](https://docs.gitlab.com/ee/user/compliance/compliance_center/compliance_violations_report.html)）を通じて実現されています。
 
@@ -123,7 +123,7 @@ GitLab 17.3 以前は、プロジェクトに複数のコンプライアンス�
 1. [内部要件](#internal-requirements)：プロジェクトと名前空間の計算済みプロパティの列挙リストから論理式を作成できるようにします
 1. [外部要件](#external-requirements)：HTTP サーバーなどの外部サービスに依存する要件を作成できるようにします
 
-##### 内部要件
+##### 内部要件 {#internal-requirements}
 
 利用可能なすべてのプロジェクト設定を使用してユーザーが論理式を作成できるようにします。これらの式はプロジェクトが評価されるコントロールを形成します。これらは 'internal' を `requirement_type` として持つ `compliance_requirements` テーブルに構造化 JSON として保存されます。
 
@@ -133,7 +133,7 @@ UI は、フィールド、演算子、値を選択するためのドロップ�
 
 各式はブール true または false に評価されます。
 
-##### 外部要件
+##### 外部要件 {#external-requirements}
 
 **ユーザーは外部サービスの状態を確認するコントロールを作成できる必要があります。GitLab がデフォルトで提供するものに要件が合わない場合があるためです。**
 
@@ -236,7 +236,7 @@ _クエリ_
 
 注意：パーソナルアクセストークンを使用する場合。
 
-```graphql
+```grqphql
 query GetProjectsComplianceControlStatus($id: ID!) {
   complianceStatus(id: $id) {
     id

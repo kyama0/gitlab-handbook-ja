@@ -62,18 +62,18 @@ lastmod: "2025-09-23T10:20:06+02:00"
      module BackwardCompatibility
        extend ActiveSupport::Concern
 
-       # 既存の API メソッドを維持する
+       # Maintain existing API methods
        def marked_for_deletion_at
          return nil unless deletion_scheduled?
-         # フィーチャーフラグが無効の場合は既存のカラムを使用
+         # Use existing columns if the feature flag is disabled
          return deletion_schedule.marked_for_deletion_on unless Feature.enabled?('namespace_state_management')
 
-         # フィーチャーフラグが有効の場合は状態管理を使用
+         # Use state management if the feature flag is enabled
          state_metadata.dig('scheduled_at').to_time
        end
 
        def marked_for_deletion_at=
-         # 既存のカラムと状態管理データの両方を更新する
+         # Update the existing columns as well as the state management data
          self.deletion_schedule.marked_for_deletion_on = state_metadata['scheduled_at'] = self.deletion_schedule.marked_for_deletion_on
        end
      end

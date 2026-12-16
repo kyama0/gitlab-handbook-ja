@@ -160,8 +160,8 @@ GDK をモジュール化することで、現在のモノリシックな開発�
 <gdk_root>
 └── components/
     ├── gitaly/
-    │   ├── GDK.rb                    # コンポーネント定義
-    │   └── gitaly.config.toml.erb    # 設定テンプレート
+    │   ├── GDK.rb                    # Component definition
+    │   └── gitaly.config.toml.erb    # Configuration template
     ├── workhorse/
     │   ├── GDK.rb
     │   └── config.toml.erb

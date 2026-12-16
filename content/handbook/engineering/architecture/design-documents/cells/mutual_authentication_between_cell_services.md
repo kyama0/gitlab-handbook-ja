@@ -118,7 +118,7 @@ sequenceDiagram
 
 ![Cell 内の Pod が Cell 外サービスと通信する方法を示す図](/images/engineering/architecture/design-documents/cells/diagrams/mtls-request-flow.png)
 
-このアーキテクチャの詳細な実装例と PoC のドキュメントについては、https://gitlab.com/gitlab-org/gitlab/-/issues/468640 を参照してください。
+このアーキテクチャの詳細な実装例と PoC のドキュメントについては、 https://gitlab.com/gitlab-org/gitlab/-/issues/468640 を参照してください。
 
 ### mTLS による認証と認可
 

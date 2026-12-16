@@ -202,13 +202,13 @@ GLQL は標準化されたクエリシステムの堅固な基盤を提供しま
 3. **拡張された表示オプション** — グラフなど、新しいデータソースにより適した可視化タイプをサポートするために `display` 属性を拡張する:
 
    ```plaintext
-   # 折れ線グラフ表示
+   # Line chart display
    display: chart
    chart_type: line
    x_axis: created_at
    y_axis: count
 
-   # カスタム可視化コンポーネント
+   # Custom visualization component
    display: custom
    display_id: 'ai-impact-table'
    ```

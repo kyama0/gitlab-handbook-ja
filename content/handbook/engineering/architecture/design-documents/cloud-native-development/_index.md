@@ -31,7 +31,7 @@ Don't add a h1 headline. It'll be added automatically from the title front matte
 For long pages, consider creating a table of contents.
 -->
 
-## 用語集
+## 用語集 {#glossary}
 
 | 用語      | 意味 |
 |-----------| ------ |

@@ -143,7 +143,7 @@ _このコンポーネントの詳細な設計については、**[コードエ�
 
 このイニシアチブでは、[GitLab Language Server](https://gitlab.com/gitlab-org/editor-extensions/gitlab-lsp)、[GitLab Rails](https://gitlab.com/gitlab-org/gitlab)、および [GitLab AI Gateway](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/) の変更を導入します。詳細な実装については、以下の [Duo Chat へのコードベースのコンテキストとしての追加](#adding-the-codebase-as-context-on-duo-chat)セクションを参照してください。
 
-### Duo Chat へのコードベースのコンテキストとしての追加
+### Duo Chat へのコードベースのコンテキストとしての追加 {#adding-the-codebase-as-context-on-duo-chat}
 
 以下の図は、コードベース（リポジトリまたはディレクトリ）のセマンティック検索結果を追加コンテキストとして含めるワークフローを示しています。青色でハイライトされた領域が新しい変更を導入する場所です。
 
@@ -198,7 +198,7 @@ sequenceDiagram
     FE-->>USR: Shows the answer
 ```
 
-#### 追加コンテキストカテゴリ
+#### 追加コンテキストカテゴリ {#additional-context-category}
 
 1 つの追加コンテキストカテゴリを追加します：`repository`。ディレクトリが指定された場合は、`metadata` にディレクトリの相対パスを指定した `repository` 追加コンテキストとして扱われます。
 
@@ -218,11 +218,11 @@ sequenceDiagram
 
 - `generate_embeddings_codebase` - エンベディング生成エンドポイント（[`/v1/proxy/vertex-ai`](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/blob/main/ai_gateway/api/v1/proxy/vertex_ai.py#L31)）に使用されるユニットプリミティブ
 
-#### コードエンベディング検索サービス
+#### コードエンベディング検索サービス {#code-embeddings-search-service}
 
 これは**コードエンベディング**への呼び出しを処理するサービスクラスです。これは [AI Context Abstraction Layer](../ai_context_abstraction_layer/) を使用します。これがどのように行われるかの詳細については、[コードエンベディングブループリント](./code_embeddings.md)の**検索**セクションを参照してください。
 
-#### Duo セマンティック検索ツール
+#### Duo セマンティック検索ツール {#duo-semantic-search-tool}
 
 これはこのイニシアチブで導入される新しい [Duo Chat ツール](https://docs.gitlab.com/development/ai_features/duo_chat/#adding-a-new-tool)です。
 
@@ -284,7 +284,7 @@ mutation newChatMessage {
 | **ファイル全体のエンベディング** | ファイルコンテンツ全体（BLOB コンテンツ）のエンベディングを生成します |
 | **異なるエンベディングモデル** | コード向けに構築された専用モデルと汎用テキストモデルを使用します |
 
-## 次のステップと将来への備え
+## 次のステップと将来への備え {#next-steps-and-future-proofing}
 
 ### エージェンティック Chat アーキテクチャへの移植の提案された手順
 

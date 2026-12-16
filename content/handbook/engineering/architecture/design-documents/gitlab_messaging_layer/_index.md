@@ -380,7 +380,7 @@ func TestServerConfiguration(t *testing.T) {
 }
 ```
 
-### 暗号化
+### 暗号化 {#encryption}
 
 - NATS は[静止状態での暗号化](https://docs.nats.io/running-a-nats-service/nats_admin/jetstream_admin/encryption_at_rest)をサポートしていますが、利用可能な場合はファイルシステム暗号化の使用を推奨しています。
 

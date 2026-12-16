@@ -206,7 +206,7 @@ GitLab AI Gateway と Duo Workflow Service は、独自の専用データスト�
 
 Dedicated の顧客の場合、データは GitLab Dedicated の既存のテナント隔離境界を通じて隔離されます。LangGraph チェックポイントを含むワークフロー状態は、顧客の隔離されたデータベースと Git リポジトリのインフラストラクチャ内に保存されます。
 
-#### データ転送
+#### データ転送 {#data-transfer}
 
 クライアントと GitLab Dedicated インスタンスの間で転送中のすべてのデータは暗号化されます。
 
@@ -517,7 +517,7 @@ POC と調査については <https://gitlab.com/gitlab-org/gitlab/-/issues/4583
 
 ### 脅威モデリング
 
-詳細かつ最新の脅威モデリングについては、https://gitlab.com/gitlab-com/gl-security/product-security/appsec/threat-models/-/blob/master/gitlab-org/AI%20features/Duo%20Workflow.md を参照してください。
+詳細かつ最新の脅威モデリングについては、 https://gitlab.com/gitlab-com/gl-security/product-security/appsec/threat-models/-/blob/master/gitlab-org/AI%20features/Duo%20Workflow.md を参照してください。
 
 ### ローカル実行のセキュリティに関する考慮事項
 
@@ -623,7 +623,7 @@ Workflow の **エージェント** は、簡略化した見方では、**プロ
 
 ツール承認システムは、ツールのバケットに _agent privileges_ という名前が付けられた、バケットアプローチに基づいています。各バケットは、実装されたすべてのツールのサブセットを概説し、ユーザーは[次のセクション](#how-agent-tool-set-is-being-defined-for-each-workflow-run)で概説するプロセスに従って、それらを完全に利用可能にするか、条件付きで利用可能にできます。_Agent privileges_ は Duo Workflow Service 内の [`tools_registry`](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/blob/5e242511c27d6d981dc29f3e1871882b00dcea8f/duo_workflow_service/components/tools_registry.py#L76) で定義され、GitLab Rails の [`Workflow`](https://gitlab.com/gitlab-org/gitlab/blob/13461f57b9f087055e23651eead75cdc716c1cbb/ee/app/models/ai/duo_workflows/workflow.rb#L41) モデルに反映されます。
 
-#### 各ワークフロー実行に対してエージェントのツールセットがどのように定義されるか
+#### 各ワークフロー実行に対してエージェントのツールセットがどのように定義されるか {#how-agent-tool-set-is-being-defined-for-each-workflow-run}
 
 1. エンジニアは、ワークフローの実装中に、モデルに付与される可能性のあるすべてのツールを列挙することで、エージェントのツールセットを定義します。
 1. ワークフロー実行の作成時に、ワークフローの GitLab API [エンドポイント](https://gitlab.com/gitlab-org/gitlab/blob/467a527a7a78f45dddf547ebb86c63c6239f34f0/ee/lib/api/ai/duo_workflows/workflows.rb#L84)に `agent_privileges` を伴うリクエストが行われます。これは、ステップ 1 でエンジニアが定義したツールセットの完全な範囲を、ユーザーが付与した _agent privileges_ によって制約されるサブセットに制限します。さらに、その API リクエストには `pre_approved_agent_privileges` が含まれることがあり、これにより、エージェントは列挙されたバケットのツールを承認を求めることなく使用できます。

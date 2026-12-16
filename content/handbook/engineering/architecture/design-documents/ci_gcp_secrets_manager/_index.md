@@ -73,8 +73,8 @@ job_name:
   secrets:
     DATABASE_PASSWORD:
       gcp_sm:
-        name: my-project-secret  # GCP Secrets Manager で定義されたシークレットの名前
-        version: 1               # オプション: デフォルトは `latest`
+        name: my-project-secret  # This is the name of the secret defined in GCP Secrets Manager
+        version: 1               # optional: default to `latest`.
       token: GCP_SM_ID_TOKEN
 ```
 

@@ -91,20 +91,20 @@ Duo セルフホスト型の開発に伴い、モデルのカスタマイズに�
 ```mermaid
 flowchart LR
  subgraph s2["UI"]
- project1["プロジェクト 1"]
- project2["プロジェクト 2"]
- project3["プロジェクト 3"]
+ project1["Project 1"]
+ project2["Project 2"]
+ project3["Project 3"]
  end
- dataprep["データ準備"]
- data1["データ 1"]
- data2["データ 2"]
- data3["データ 3"]
- combined_data23["データ 2 + 3"]
- training["アダプタートレーニング"]
- adapter1["アダプター 1"]
- adapter2["アダプター 2 + 3"]
- model_eval["モデル評価"]
- inference["推論"]
+ dataprep["Data Preparation"]
+ data1["Data 1"]
+ data2["Data 2"]
+ data3["Data 3"]
+ combined_data23["Data 2 + 3"]
+ training["Adapter Training"]
+ adapter1["Adapter 1"]
+ adapter2["Adapter 2 + 3"]
+ model_eval["Model Evaluation"]
+ inference["Inference"]
  project1 --> dataprep
  project2 --> dataprep
  project3 --> dataprep
@@ -166,17 +166,17 @@ flowchart LR
 ```mermaid
 flowchart LR
  subgraph vllm["vLLM"]
- base_model["ベースモデル"]
- adapter1["アダプター 1"]
- adapter2["アダプター 2"]
- adapter3["アダプター 3"]
+ base_model["Base Model"]
+ adapter1["Adapter 1"]
+ adapter2["Adapter 2"]
+ adapter3["Adapter 3"]
  end
 
  subgraph ui["UI"]
- project1["プロジェクト 1"]
- project2["プロジェクト 2"]
- projects_345["プロジェクト 3-5"]
- project6["プロジェクト 6"]
+ project1["Project 1"]
+ project2["Project 2"]
+ projects_345["Project 3-5"]
+ project6["Project 6"]
  end
 
  base_model --> adapter1
@@ -202,8 +202,8 @@ vLLM はベースモデルと LoRA のホスティングと推論をすぐにサ
 ```mermaid
 flowchart LR
  subgraph ui["UI"]
- project1["Python プロジェクト"]
- project_conf["プロジェクト設定"]
+ project1["Python Project"]
+ project_conf["Project Configuration"]
  ui_api["API"]
  end
  aig["AI-Gateway"]

@@ -50,7 +50,7 @@ SELECT
     issues.*
 FROM issues
 WHERE
-                -- このサブクエリには数千のプロジェクトが含まれる場合があります
+                -- this subquery may contain several thousands of projects
   project_id IN (SELECT id from projects WHERE ...)
 ORDER BY created_at, id
 LIMIT 21
@@ -153,13 +153,13 @@ CREATE TABLE gitlab_clickhouse_development.siphon_project_authorizations (
   `_siphon_replicated_at` DateTime64(6, 'UTC') DEFAULT now(),
   `_siphon_deleted` Bool DEFAULT false
 )
--- バージョンと削除カラムを定義
+-- define the version and delete columns
 ENGINE = ReplacingMergeTree(_siphon_replicated_at, _siphon_deleted)
 PRIMARY KEY (user_id, project_id)
 ORDER BY (user_id, project_id)
 ```
 
-#### Siphon テーブルのデータベーステーブルエンジン
+#### Siphon テーブルのデータベーステーブルエンジン {#database-table-engine-for-siphon}
 
 ClickHouse の Siphon テーブル（慣例として、テーブル名は `siphon_` プレフィックスで始まる）は、データ変更の処理に最適化された [`ReplacingMergeTree`](https://clickhouse.com/docs/engines/table-engines/mergetree-family/replacingmergetree) と呼ばれる特殊なテーブルエンジンを使用します。
 
@@ -272,7 +272,7 @@ ClickHouse での `UPDATE` と `DELETE` 操作はどちらも `INSERT` として
 ```sql
 CREATE TABLE issues_by_project
 (
-  -- siphon_issues と同じカラムをリスト
+  -- list the same columns as in siphon_issues
 )
 ENGINE = ReplacingMergeTree(_siphon_replicated_at, _siphon_deleted)
 PRIMARY KEY (project_id, id)
@@ -345,7 +345,7 @@ CREATE TABLE namespace_traversal_paths(
 ENGINE = ReplacingMergeTree(version, deleted)
 PRIMARY KEY id
 ORDER BY id
-SETTINGS index_granularity = 512; -- 単一行値のルックアップを最適化
+SETTINGS index_granularity = 512; -- optimize single-row value lookups
 
 
 CREATE MATERIALIZED VIEW namespace_traversal_paths_mv TO namespace_traversal_paths
@@ -357,7 +357,7 @@ CREATE MATERIALIZED VIEW namespace_traversal_paths_mv TO namespace_traversal_pat
 )
 AS SELECT
     id,
-    -- organization_id と traversal_ids 配列を連結
+    -- concat organization_id and the traversal_ids array
     if(length(traversal_ids) = 0, concat(toString(ifNull(organization_id, 0)), '/'), concat(toString(ifNull(organization_id, 0)), '/', arrayStringConcat(traversal_ids, '/'), '/')) AS traversal_path,
     _siphon_replicated_at AS version,
     _siphon_deleted AS deleted
@@ -431,7 +431,7 @@ AS WITH
     ),
     namespace_paths AS
     (
-        -- `traversal_path` 値を検索
+        -- look up `traversal_path` values
         SELECT
             id,
             traversal_path
@@ -442,7 +442,7 @@ AS WITH
         )
     )
 SELECT
-    -- namespace_id が null の場合を処理
+    -- handle the case where namespace_id is null
     multiIf(cte.namespace_id != 0, namespace_paths.traversal_path, '0/') AS namespace_path,
     cte.id Int64,
     cte.title,
@@ -639,7 +639,7 @@ DIP 内のコンポーネントの概要：
 
 レプリケーションベースのシステムと同様に、ある程度のデータラグは避けられず、予想されるべきです。このシステムを「リアルタイム」と合理的に表現できますが、時間的に敏感な操作には使用しないでください。
 
-#### データの不整合
+#### データの不整合 {#data-inconsistency}
 
 [マテリアライズドビュー](#database-table-engine-for-siphon)セクションで述べたように、ほとんどのデータ変更は対応するマテリアライズドビューテーブルに正しく反映されます。
 

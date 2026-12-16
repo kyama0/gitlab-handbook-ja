@@ -123,7 +123,7 @@ GitLabWorkspacesProxy ..> WorkspaceN : "5.3. Forward traffic\nfor workspace N"
 
 #### GitLab Agent for Workspaces（agentw）を使用する場合
 
-NOTE: 以下の図は HTTP トラフィックのフローのみを示しています。SSH トラフィックのフローは調査が必要であり、https://gitlab.com/groups/gitlab-org/-/epics/13984 に依存します。
+NOTE: 以下の図は HTTP トラフィックのフローのみを示しています。SSH トラフィックのフローは調査が必要であり、 https://gitlab.com/groups/gitlab-org/-/epics/13984 に依存します。
 
 ```plantuml
 @startuml

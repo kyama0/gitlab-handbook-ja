@@ -198,7 +198,7 @@ GraphQL 移行によるパイプラインテーブルパフォーマンスへの
 
    _ユーザーがパイプライン行を展開した際に表示_
 
-   - 可能なパイプラインミニグラフの視覚化（[パイプラインミニグラフの配置](#パイプラインミニグラフの配置)の決定を参照）
+   - 可能なパイプラインミニグラフの視覚化（[パイプラインミニグラフの配置](#pipeline-mini-graph-placement)の決定を参照）
    - 失敗したジョブ情報
    - ジョブアクション
    - 所要時間のメトリクス
@@ -218,7 +218,7 @@ GraphQL 移行によるパイプラインテーブルパフォーマンスへの
 - リストビューと展開詳細の両方のデザイン作成【**デザイン**】
 - 情報階層とユーザーインタラクションの定義【**デザイン**】
 - フィーチャーフラグインフラストラクチャの導入【**BE/FE**】
-- `usePipelinesListView` を追加するためのユーザー設定スキーマの更新（[ユーザー設定の実装](#ユーザー設定の実装)を参照）【**BE**】
+- `usePipelinesListView` を追加するためのユーザー設定スキーマの更新（[ユーザー設定の実装](#user-preference-implementation)を参照）【**BE**】
 
 **フェーズ 2: 基盤とアーキテクチャ**（1 マイルストーン）
 
@@ -257,7 +257,9 @@ GraphQL 移行によるパイプラインテーブルパフォーマンスへの
 
 #### リストビューのフォーマット
 
-{{% details summary="詳細" %}}
+<details>
+<summary>詳細</summary>
+
 **決定 DRI**: プロダクトデザイン
 
 **決定**: [決定保留中] 再設計されたパイプラインテーブルの最適なリストビューフォーマットの選択。
@@ -269,11 +271,14 @@ GraphQL 移行によるパイプラインテーブルパフォーマンスへの
 - 行ベースのリストビュー
 - カードベースのビュー
 - その他
-{{% /details %}}
+
+</details>
 
 #### 詳細ビューのインタラクション
 
-{{% details summary="詳細" %}}
+<details>
+<summary>詳細</summary>
+
 **決定 DRI**: プロダクトデザイン
 
 **決定**: [決定保留中] 詳細なパイプライン情報にアクセスするための最適なインタラクション方法の選択。
@@ -285,11 +290,14 @@ GraphQL 移行によるパイプラインテーブルパフォーマンスへの
 - 行の下に詳細パネルを表示する展開可能な行
 - 関連するパイプライン詳細を表示するサイドドロワー
 - その他
-{{% /details %}}
 
-#### ユーザー設定の実装
+</details>
 
-{{% details summary="詳細" %}}
+#### ユーザー設定の実装 {#user-preference-implementation}
+
+<details>
+<summary>詳細</summary>
+
 **決定 DRI**: プロダクトデザイン、エンジニアリング
 
 **決定**: [決定保留中] 現在のパイプラインテーブルと新しい再設計バージョンを切り替えるためのユーザー設定トグルを実装するかどうか。
@@ -327,11 +335,14 @@ mutation updateUsePipelinesListView($usePipelinesListView: Boolean) {
 4. **完全なロールアウト**: 最終的にトグルは削除され、再設計された実装が標準になる
 
 このアプローチにより、ユーザーは新しいデザインを試しながら慣れ親しんだインターフェースへのアクセスを維持でき、フィードバック収集が容易になり、フォールバックメカニズムが提供され、よりスムーズな移行エクスペリエンスが実現します。
-{{% /details %}}
 
-#### パイプラインミニグラフの配置
+</details>
 
-{{% details summary="詳細" %}}
+#### パイプラインミニグラフの配置 {#pipeline-mini-graph-placement}
+
+<details>
+<summary>詳細</summary>
+
 **決定 DRI**: プロダクトデザイン、エンジニアリング
 
 **決定**: [決定保留中] 詳細ビューにパイプラインミニグラフを含めるか、失敗したジョブとアクション可能なアイテムに焦点を当てるか。
@@ -360,11 +371,14 @@ mutation updateUsePipelinesListView($usePipelinesListView: Boolean) {
 - アクション可能な情報に焦点を当てた代替プレゼンテーションをテスト
 
 **初期推奨事項**: 詳細ビューでは主に失敗したジョブとアクション可能なアイテムに焦点を当て、すべての完了したジョブのデータフェッチを必要としない簡略化されたステージの概要を提供する。
-{{% /details %}}
+
+</details>
 
 #### GraphQL クエリ構造
 
-{{% details summary="詳細" %}}
+<details>
+<summary>詳細</summary>
+
 **決定 DRI**: エンジニアリング
 
 **決定**: 2 つの別々の GraphQL クエリを実装し、将来のサブスクリプションモデルに向けて準備する
@@ -382,11 +396,14 @@ mutation updateUsePipelinesListView($usePipelinesListView: Boolean) {
 
 - すべてのデータを含む単一の包括的なクエリ - パフォーマンスの懸念から却下
 - 複数の断片的なクエリ - リクエストオーバーヘッドの増加から却下
-{{% /details %}}
 
-#### パイプライン詳細スキーマ
+</details>
 
-{{% details summary="詳細" %}}
+#### パイプライン詳細スキーマ {#pipeline-details-schema}
+
+<details>
+<summary>詳細</summary>
+
 **決定 DRI**: エンジニアリング
 
 **決定**: [UI デザイン保留中] 確定した UI デザインに基づいてパイプライン詳細の最適な GraphQL スキーマを決定する。
@@ -415,7 +432,8 @@ mutation updateUsePipelinesListView($usePipelinesListView: Boolean) {
 - ステークホルダーとのレビュー
 
 **実装目標**: 不必要なデータフェッチなしに UI が必要とするものを正確に取得するフォーカスされたスキーマ。
-{{% /details %}}
+
+</details>
 
 ### GraphQL クエリ
 
@@ -424,7 +442,9 @@ mutation updateUsePipelinesListView($usePipelinesListView: Boolean) {
 1. 各コンテキストのリストビューに重要なパイプライン情報のみを取得する軽量リストクエリ
 2. 特定のパイプラインの包括的な情報をフェッチする詳細クエリ
 
-{{% details summary="<h4>リストクエリ</h4>" %}}
+<details>
+<summary><h4>リストクエリ</h4></summary>
+
 リストクエリはパフォーマンスのために最適化され、初期リストビューに必要なデータのみを取得します。このアプローチは現在の REST 実装と比較してペイロードサイズを大幅に削減します。ユーザーが現在の機能を失わないように、最初からページネーションと基本的なフィルタリング機能を実装し、必要に応じて追加のフィルターを段階的に追加します。
 
 すべてのリストクエリの一貫性を確保するための共通フラグメントを定義します:
@@ -481,7 +501,7 @@ query getProjectPipelines(
             }
             nodes {
                 ...PipelineListFields
-                # プロジェクト固有のフィールドをここに追加
+                # Project-specific fields will be added here
             }
         }
     }
@@ -509,7 +529,7 @@ query getMergeRequestPipelines(
                 }
                 nodes {
                     ...PipelineListFields
-                    # MR 固有のフィールドをここに追加
+                    # MR-specific fields will be added here
                 }
             }
         }
@@ -538,18 +558,19 @@ query getCommitPipelines(
                 }
                 nodes {
                     ...PipelineListFields
-                    # コミット固有のフィールドをここに追加
+                    # Commit-specific fields will be added here
                 }
             }
         }
     }
 }
 ```
-{{% /details %}}
+
+</details>
 
 #### 詳細クエリ
 
-詳細クエリは、[パイプライン詳細スキーマ](#パイプライン詳細スキーマ)の決定で示されているように、展開ビューの UI デザインが完成した後に確立されます。
+詳細クエリは、[パイプライン詳細スキーマ](#pipeline-details-schema)の決定で示されているように、展開ビューの UI デザインが完成した後に確立されます。
 
 ### UI コンポーネントアーキテクチャ
 
@@ -558,13 +579,13 @@ query getCommitPipelines(
 ```shell
 ci/pipelines_list/
 ├── components/
-│ ├── PipelinesListView.vue # コンテナコンポーネント
-│ ├── PipelineListItem.vue # 個別のパイプライン行コンポーネント
-│ └── PipelineDetails.vue # 展開可能な詳細コンポーネント
+│ ├── PipelinesListView.vue # Container component
+│ ├── PipelineListItem.vue # Individual pipeline row component
+│ └── PipelineDetails.vue # Expandable details component
 │ ├── renderless/
-│ │ ├── ProjectPipelinesQuery.vue # プロジェクトパイプラインクエリのレンダーレスコンポーネント
-│ │ ├── MergeRequestPipelinesQuery.vue # マージリクエストパイプラインクエリのレンダーレスコンポーネント
-│ │ └── CommitPipelinesQuery.vue # コミットパイプラインクエリのレンダーレスコンポーネント
+│ │ ├── ProjectPipelinesQuery.vue # Renderless component for project pipelines query
+│ │ ├── MergeRequestPipelinesQuery.vue # Renderless component for merge request pipelines query
+│ │ └── CommitPipelinesQuery.vue # Renderless component for commit pipelines query
 ├── graphql/
 │ ├── fragments/
 │ │ └── pipeline_list_fields.fragment.graphql
@@ -573,7 +594,7 @@ ci/pipelines_list/
 │ │ ├── merge_request_pipelines.query.graphql
 │ │ ├── commit_pipelines.query.graphql
 │ │ └── pipeline_details.query.graphql
-│ ├── subscriptions/ # 将来のリアルタイム更新用
+│ ├── subscriptions/ # For future real-time updates
 │ ├──── pipeline_statuses.subscription.graphql
 │ └──── pipeline_details.subscription.graphql
 ├── constants.js

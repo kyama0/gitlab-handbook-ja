@@ -111,7 +111,7 @@ Organization をまたいでプロジェクトを作成する代わりに、フ�
 - 既存のすべてのフォークを処理および移行する方法に対応していません。
 - 現在のグループ/プロジェクト設定を共有する可能性があり、一部のセキュリティ境界を破ることになる場合があります。
 
-### 3.4. フォークは現在の Organization の個人名前空間に作成される
+### 3.4. フォークは現在の Organization の個人名前空間に作成される {#34-forks-are-created-in-personal-namespaces-of-the-current-organization}
 
 すべてのユーザーは、各パブリック Organization に個人名前空間を持つ可能性があります。最初に Organization を訪問すると、ユーザーはその Organization にスコープされた個人名前空間を受け取ります。ユーザーは、アップストリームリポジトリが個人名前空間と同じ Organization にある場合に、個人名前空間にフォークできます。Organization を削除すると、その Organization 内の個人名前空間も削除されます。
 
@@ -135,7 +135,7 @@ URL パスの変更は [議論中](https://gitlab.com/gitlab-org/gitlab/-/issues
 
 ## 4. 評価
 
-多くの難しい問題がすでに解決されているため、[3.4. フォークは現在の Organization の個人名前空間に作成される](#34-フォークは現在の-organization-の個人名前空間に作成される) に従います。URL パスの再構築や複数の個人名前空間の処理などのこのソリューションの短所は管理可能であり、他の代替提案によって生じる問題よりも重要ではありません。
+多くの難しい問題がすでに解決されているため、[3.4. フォークは現在の Organization の個人名前空間に作成される](#34-forks-are-created-in-personal-namespaces-of-the-current-organization) に従います。URL パスの再構築や複数の個人名前空間の処理などのこのソリューションの短所は管理可能であり、他の代替提案によって生じる問題よりも重要ではありません。
 
 ## 5. 例
 

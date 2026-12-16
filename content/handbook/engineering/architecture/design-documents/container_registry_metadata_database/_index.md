@@ -28,7 +28,7 @@ GitLab.com では毎日、[150k〜200k のイメージがレジストリにプ�
 
 GitLab.com と GitLab の顧客にとって、コンテナレジストリはソフトウェアのビルドとデプロイに不可欠なコンポーネントです。
 
-## 現在のアーキテクチャ
+## 現在のアーキテクチャ {#current-architecture}
 
 コンテナレジストリは単一の [Go](https://go.dev/) アプリケーションです。依存しているのは、イメージとメタデータが格納されているストレージバックエンドのみです。
 
@@ -83,7 +83,7 @@ sequenceDiagram
 
 GitLab Rails は HTTP API を通じてレジストリと連携し、その Webhook 通知を受信します。
 
-##### GitLab Rails からレジストリへ
+##### GitLab Rails からレジストリへ {#from-gitlab-rails-to-registry}
 
 レジストリへの単一エントリーポイントは [HTTP API](https://gitlab.com/gitlab-org/container-registry/-/blob/master/docs/spec/api.md) です。GitLab Rails は以下のすべての操作を実行するために API を呼び出します：
 
@@ -104,7 +104,7 @@ GitLab Rails は HTTP API を通じてレジストリと連携し、その Webho
 
 GitLab では、レジストリは現在、GitLab Rails API にイメージプッシュイベントの通知を配信するように[設定](https://gitlab.com/gitlab-org/container-registry/-/blob/master/docs/configuration.md#notifications)されています。これらの通知は現在、Snowplow メトリクスと Geo レプリケーションに使用されています。
 
-### 課題
+### 課題 {#challenges}
 
 #### ガベージコレクション
 
@@ -156,7 +156,7 @@ graph LR
 
 GitLab Rails や Docker クライアントを含むクライアントとレジストリの連携は、[現在のアーキテクチャ](#current-architecture)セクションに記載されているとおり変更されません。アーキテクチャの変更とデータベースは内部のみです。レジストリの HTTP API と Webhook 通知も変更されません。
 
-### データベース
+### データベース {#database}
 
 GitLab の [Go 標準とスタイルガイドライン](https://docs.gitlab.com/ee/development/go_guide/)に従い、ORM は使用せず、Go 標準ライブラリの [`database/sql`](https://pkg.go.dev/database/sql) パッケージ、PostgreSQL ドライバー（[`lib/pq`](https://pkg.go.dev/github.com/lib/pq)）、TCP 接続プール経由の生の SQL クエリのみを使用します。
 

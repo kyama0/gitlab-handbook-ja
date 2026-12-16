@@ -88,7 +88,7 @@ lastmod: "2025-04-28T10:53:04-07:00"
 ```plaintext
 ├── pipeline_mini_graph/
 │   ├── downstream_pipelines.vue
-│   ├── pipeline_mini_graph.vue << エントリポイント
+│   ├── pipeline_mini_graph.vue << entry point
 │   ├── pipeline_stage_dropdown.vue
 │   └── pipeline_stages.vue
 ├────── graphql/
