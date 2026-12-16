@@ -37,7 +37,7 @@ lastmod: "2026-10-16T18:56:09+08:00"
 1. [`Support::SaaS::Gitlab.com::Name Squatting Policy::Contact Namespace Owner`](https://gitlab.com/gitlab-com/support/zendesk-global/macros/-/blob/master/active/Support/SaaS/GitLab.com/Namesquatting%20Policy/Contact%20Namespace%20Owner.md) マクロを適用し、チケットを **On-hold** とマークします。
 1. **ネームスペース要求者のチケット**へのリンクを内部コメントとして残します。
 
-グループに複数のオーナーが含まれている場合、1 つのチケットにつき 1 人のオーナーに連絡してください。複数いる場合は 3 人までに制限してください（`https://gitlab.com/groups/<group_name>/-/group_members` ページで *Last activity* が最も新しいオーナーや、名前占有リクエスト時にまだオーナーである場合に *Source* として記載されているオーナーを選ぶことができます）。
+グループに複数のオーナーが含まれている場合、1 つのチケットにつき 1 人のオーナーに連絡してください。複数いる場合は 3 人までに制限してください（`https://gitlab.com/groups/<group_name>/-/group_members` ページで *Last activity* が最も新しいオーナーや、名前占有リクエスト時にまだオーナーである場合に *Source* として記載されているオーナーを選べます）。
 
 要求者のチケット:
 

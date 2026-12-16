@@ -17,7 +17,7 @@ lastmod: "2026-11-02T18:25:58+13:00"
 1. 管理ユーザー UI の `/admin/user/USERNAME` には、上部の名前の隣に `(Locked)`、`(Blocked)`、または `(Banned)` と表示されます。
 1. [Users API](https://docs.gitlab.com/api/users/#get-a-single-user)を使って、管理ユーザーとしてログインしている状態でブラウザから URL `https://gitlab.com/api/v4/users/<user_id>` を開くと、ユーザーの `locked` および `state` ステータスも確認できます。
 
-私たちが実装している [Arkose Protect](https://docs.gitlab.com/integration/arkose/#arkose-protect)は、アカウントロックには影響を与え *ません* が、代わりにユーザーがチャレンジを解決せずにサインインするのを防ぐことができます。
+私たちが実装している [Arkose Protect](https://docs.gitlab.com/integration/arkose/#arkose-protect)は、アカウントロックには影響を与え *ません* が、代わりにユーザーがチャレンジを解決せずにサインインするのを防げます。
 
 ## ロックされたアカウント {#locked-accounts}
 
@@ -73,7 +73,7 @@ lastmod: "2026-11-02T18:25:58+13:00"
 
 アカウントがブロックされている場合、管理者メモ を確認してブロックされた理由を調べてください。
     - Zendesk の [GitLab user lookup app](/handbook/eta/css/zendesk/apps/global#gitlab-super-app)は、ユーザーがアカウントに紐づくメールアドレスでサポートに問い合わせた場合に、そのユーザーの 管理者メモ を表示します。あるいは、
-    - ChatOps へのアクセス権がある場合は、chatops が有効な任意の Slack チャンネルで以下のコマンドを使ってユーザーの 管理者メモ を読むことができます。
+    - ChatOps へのアクセス権がある場合は、chatops が有効な任意の Slack チャンネルで以下のコマンドを使ってユーザーの 管理者メモ を読めます。
         > `/chatops gitlab run user find <username or email>`
 
 ### Trust and Safety Team によるブロック {#blocked-by-trust-and-safety-team}
@@ -203,7 +203,7 @@ Support には、Trust and Safety による自動化なしで BAN されたア�
 
 ## 遅延アカウント削除のキャンセル {#cancelling-delayed-account-deletion}
 
-ユーザー自身による開始のアカウント削除は、7 日間の遅延期間内であればキャンセルすることが可能です。[Unblocking the account will cancel the account deletion](https://gitlab.com/gitlab-org/modelops/anti-abuse/team-tasks/-/issues/423)を参照してください。
+ユーザー自身による開始のアカウント削除は、7 日間の遅延期間内であればキャンセルできます。[Unblocking the account will cancel the account deletion](https://gitlab.com/gitlab-org/modelops/anti-abuse/team-tasks/-/issues/423)を参照してください。
 
 アカウント削除のキャンセルリクエストは、*有償* グループのメンバー、またはユーザーが [Enterprise user](/handbook/support/workflows/gitlab-com_overview#enterprise-users)の場合はトップレベルオーナーが行うことができます。Free ユーザーに対してはアカウント削除のキャンセルは行いません。
 

@@ -32,7 +32,7 @@ Community of Practice（CoP）は、GitLab または広範な DevSecOps の分�
 
 ### Community of Practice への参加
 
-誰でも既存の Community of Practice を設立または参加することができます。以下にアクティブなものを示します。新しい CoP を始めることに興味がある場合は、下記のプロセスに従ってください。
+誰でも既存の Community of Practice を設立または参加できます。以下にアクティブなものを示します。新しい CoP を始めることに興味がある場合は、下記のプロセスに従ってください。
 
 #### 現在の Communities of Practice
 

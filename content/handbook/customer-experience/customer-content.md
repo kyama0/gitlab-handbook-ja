@@ -18,7 +18,7 @@ lastmod: "2026-11-04T20:19:30+01:00"
 ## Day 1 {#day-1}
 
 - [GitLab 入門](https://www.youtube.com/watch?v=E1tKfOPKMA8)ウェビナーを視聴する — 1 時間。
-- [GitLab with Git Essentials 認定](https://university.gitlab.com/courses/gitlab-with-git-essentials-s2)を受講する。このコースはレッスンごとに進めることができます。
+- [GitLab with Git Essentials 認定](https://university.gitlab.com/courses/gitlab-with-git-essentials-s2)を受講する。このコースはレッスンごとに進められます。
 
 ## 2 日目 {#day-2}
 

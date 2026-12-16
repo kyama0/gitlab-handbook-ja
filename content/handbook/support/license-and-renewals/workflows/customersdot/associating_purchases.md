@@ -171,7 +171,7 @@ lastmod: "2026-11-20T13:42:49+05:30"
       1. 名前空間の URL に対して API 呼び出しを開く: 「https://gitlab.com/api/v4/namespaces/<customer_namespace>/gitlab_subscription」。
       1. 返されたデータをコピー＆ペーストしてサポートチケットに添付する。
    1. gitlab.com 管理者アカウントを使って提供されたサブスクリプションデータの正確性を確認し、リクエストを承認または却下します。
-1. リセラー経由で購入された未アクティベーションライセンス専用のオプション: リセラーは、チケットリクエスト経由でアカウント所有権変更を保証できます。リセラーがチケットを開くか、または顧客がリセラーを CC に入れてリクエストを認可することができます。
+1. リセラー経由で購入された未アクティベーションライセンス専用のオプション: リセラーは、チケットリクエスト経由でアカウント所有権変更を保証できます。リセラーがチケットを開くか、または顧客がリセラーを CC に入れてリクエストを認可できます。
    1. [サブスクリプションがリセラー経由で購入されたかを確認します](/handbook/support/license-and-renewals/workflows/working_with_reseller_related_requests#identifying-whether-a-customer-purchased-through-reseller)
    1. チケットリクエスト者のメールアドレスのドメインが、関連する [legal compliance Issue](https://gitlab.com/gitlab-com/legal-and-compliance/-/issues/1564#note_1451657920) に詳述されているとおり、Zuora 上の `Invoice Owner` アカウントの `Sold To` メールドメインと一致することを確認します。顧客が複数のリセラーを介して購入した場合、Zuora 上でサブスクリプションの `Invoice owner` として識別されたメールドメインに一致するリセラーを使って確認すべきです。
 

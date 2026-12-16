@@ -521,13 +521,13 @@ Namespace の詳細がある場合、**Namespace ID** を取得し、`https://lo
 
 ### リポジトリでのユーザーアクションの確認 {#check-user-actions-on-a-repository}
 
-`pubsub-rails-inf-gprd-*` インデックスを見ると、ユーザーが最近リポジトリをクローン／プッシュ (HTTPS で)、またはダウンロードしたかを判断できます。`json.username`、`json.path` (リポジトリ)、および `json.action` でフィルタリングして特定のイベントを見つけることができます:
+`pubsub-rails-inf-gprd-*` インデックスを見ると、ユーザーが最近リポジトリをクローン／プッシュ (HTTPS で)、またはダウンロードしたかを判断できます。`json.username`、`json.path` (リポジトリ)、および `json.action` でフィルタリングして特定のイベントを見つけられます:
 
 - [`action: git_upload_pack`](https://log.gprd.gitlab.net/app/r/s/dLqA1) は誰かがリポジトリのクローンを実行した時です。
 - [`action: git_receive_pack`](https://log.gprd.gitlab.net/app/r/s/lRA1L) は誰かがリポジトリにプッシュした時です。
 - [`action: archive`](https://log.gprd.gitlab.net/app/r/s/Lxx9w) は誰かが UI の `Download source code` ボタン経由でリポジトリをダウンロードした時です。
 
-SSH 経由の `git` アクティビティを検索するには、代わりに `pubsub-shell-inf-gprd-*` インデックスで特定のイベントを探すことができます (アンダースコアの代わりにマイナス記号に注意):
+SSH 経由の `git` アクティビティを検索するには、代わりに `pubsub-shell-inf-gprd-*` インデックスで特定のイベントを探せます (アンダースコアの代わりにマイナス記号に注意):
 
 - [`command: git-upload-pack`](https://log.gprd.gitlab.net/app/r/s/B0qHS) は誰かが SSH 経由でクローンを実行した時です。
 - [`command: git-receive-pack`](https://log.gprd.gitlab.net/app/r/s/p3J0W) は誰かが SSH 経由でプッシュを実行した時です。
@@ -536,7 +536,7 @@ SSH 経由の `git` アクティビティを検索するには、代わりに `p
 
 ### Webhook 関連のイベント {#webhook-related-events}
 
-GitLab.com の [Webhook イベント](https://docs.gitlab.com/user/project/integrations/webhooks/) は Kibana で見つけることができます。グループまたはプロジェクトが [強制レート制限](https://docs.gitlab.com/user/gitlab_com/#webhooks) を超えた場合の特定も含みます。レート制限はサブスクリプションプラン*および*サブスクリプション内のシート数に応じて変わります。
+GitLab.com の [Webhook イベント](https://docs.gitlab.com/user/project/integrations/webhooks/) は Kibana で確認できます。グループまたはプロジェクトが [強制レート制限](https://docs.gitlab.com/user/gitlab_com/#webhooks) を超えた場合の特定も含みます。レート制限はサブスクリプションプラン*および*サブスクリプション内のシート数に応じて変わります。
 
 いくつかの提案を示します:
 

@@ -111,4 +111,4 @@ lastmod: "2025-10-14T17:59:32+00:00"
    - Q3: Can you share your gitlab.rb file for review?
    ```
 
-   こうすることで、必要な情報を整理しやすくなり、質問の繰り返しも避けられます。回答されていない質問があれば、`Can you help by providing the response to Q2?` のように直接参照して尋ねることができます。
+   こうすることで、必要な情報を整理しやすくなり、質問の繰り返しも避けられます。回答されていない質問があれば、`Can you help by providing the response to Q2?` のように直接参照して尋ねられます。

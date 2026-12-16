@@ -72,4 +72,4 @@ GitLab.com のトップレベルグループを検索することは、Google �
 
 [GitLab での Highspot の使い方](/handbook/sales/field-communications/gitlab-highspot/)について詳しくはこちらをご覧ください。
 
-さらに、[Google Drive](https://drive.google.com/) を検索することで、検索内容に関連する Google プレゼンテーションや Google ドキュメントを見つけることができます。
+さらに、[Google Drive](https://drive.google.com/) を検索することで、検索内容に関連する Google プレゼンテーションや Google ドキュメントを見つけられます。

@@ -178,7 +178,7 @@ OpenSearch で **OpenSearch Dashboards** > **Discover** を開いた後、次の
 
 ###### HTTP レスポンスステータスコードでフィルタする {#filter-by-http-response-status-code}
 
-これらの OpenSearch フィルタを使うと、[HTTP レスポンスステータスコード](https://http.dev/status)でログを見つけることができます。
+これらの OpenSearch フィルタを使うと、[HTTP レスポンスステータスコード](https://http.dev/status)でログを見つけられます。
 
 HTTP レスポンスステータスコードが `422` のログを見つけるには：
 
@@ -224,7 +224,7 @@ OpenSearch のフィールドが時々インデックスされていないこと
 
 #### 相関 ID でフィルタする {#filter-by-correlation-id}
 
-GitLab インスタンスは、ほとんどのリクエストについて一意のリクエスト追跡 ID（"相関 ID" と呼ばれる）をログに記録します。GitLab の問題のトラブルシューティングで重要なのは、[相関 ID で関連するログエントリを見つけること](https://docs.gitlab.com/administration/logs/tracing_correlation_id/)です。Opensearch では相関 ID でフィルタできます。相関 ID は、顧客から提供された情報や Opensearch ログを通して見つけることができます。
+GitLab インスタンスは、ほとんどのリクエストについて一意のリクエスト追跡 ID（"相関 ID" と呼ばれる）をログに記録します。GitLab の問題のトラブルシューティングで重要なのは、[相関 ID で関連するログエントリを見つけること](https://docs.gitlab.com/administration/logs/tracing_correlation_id/)です。Opensearch では相関 ID でフィルタできます。相関 ID は、顧客から提供された情報や Opensearch ログを通して見つけられます。
 
 特定の相関 ID のすべてのログエントリを表示するには：
 
@@ -236,7 +236,7 @@ GitLab インスタンスは、ほとんどのリクエストについて一意�
 
 #### 削除されたグループまたはプロジェクトを特定する {#identify-a-deleted-group-or-project}
 
-削除されたグループおよびプロジェクトに関する情報は **Audit Events** で利用できます。顧客は **Admin Area** でこの情報を確認できるはずです。削除がログ保持期間内に発生していれば、OpenSearch でさらに情報を探すことができます。OpenSearch で削除されたプロジェクトまたはグループに関する詳細情報を特定するには、この情報を [フィルタ](#filters)のガイドとして使用できます。
+削除されたグループおよびプロジェクトに関する情報は **Audit Events** で利用できます。顧客は **Admin Area** でこの情報を確認できるはずです。削除がログ保持期間内に発生していれば、OpenSearch でさらに情報を探せます。OpenSearch で削除されたプロジェクトまたはグループに関する詳細情報を特定するには、この情報を [フィルタ](#filters)のガイドとして使用できます。
 
 1. **Add filter** を選択
 1. **Select a field first** をクリック
@@ -248,7 +248,7 @@ GitLab インスタンスは、ほとんどのリクエストについて一意�
 
 #### 作成または削除されたユーザーを特定する {#identify-a-created-or-deleted-user}
 
-ユーザーの作成または削除に関する情報は **Audit Events** で利用できます。顧客は **Admin Area** でこの情報を確認できるはずです。ユーザーがログ保持期間内に作成または削除された場合、これらのイベントに関する情報は OpenSearch で探すことができます。作成または削除されたユーザーに関する詳細情報を特定するには、この情報を使いたい [フィルタ](#filters)のガイドとして使用できます。これらのイベントについては、`RegistrationsController` に関心があります。
+ユーザーの作成または削除に関する情報は **Audit Events** で利用できます。顧客は **Admin Area** でこの情報を確認できるはずです。ユーザーがログ保持期間内に作成または削除された場合、これらのイベントに関する情報は OpenSearch で探せます。作成または削除されたユーザーに関する詳細情報を特定するには、この情報を使いたい [フィルタ](#filters)のガイドとして使用できます。これらのイベントについては、`RegistrationsController` に関心があります。
 
 1. **Add filter** を選択
 1. **Select a field first** をクリック
@@ -283,7 +283,7 @@ GitLab インスタンスは、ほとんどのリクエストについて一意�
 1. **Value** ボックスに、関心のあるパイプラインの ID を追加
 1. **Save** をクリック
 
-これで、その特定のパイプラインに関連する Sidekiq ログを読むことができます。
+これで、その特定のパイプラインに関連する Sidekiq ログを読めます。
 
 #### CI/CD 変数を閲覧したのが誰かを特定する {#identify-who-viewed-cicd-variables}
 
@@ -324,7 +324,7 @@ GitLab Dedicated の顧客向けに [インスタンス全体の SAML シング�
 
 #### グローバル検索リクエストの失敗をデバッグする {#debug-a-failed-global-search-request}
 
-検索リクエストが失敗した場合、UI にステータスコード付きのエラーがスローされる可能性があります。このような失敗については、エラー `500` の例を使って次の手順でさらにログを見つけることができます：
+検索リクエストが失敗した場合、UI にステータスコード付きのエラーがスローされる可能性があります。このような失敗については、エラー `500` の例を使って次の手順でさらにログを見つけられます：
 
 1. **Add filter** を選択
 1. **Select a field first** をクリック

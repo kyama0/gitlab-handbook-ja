@@ -26,7 +26,7 @@ lastmod: "2026-11-13T12:23:42-05:00"
 
 **注:** Ultimate ライセンスでは、ゲストユーザーはライセンス対象ユーザー数にカウントされないため、`User.billable.count` はゲストを除外します。顧客が Ultimate からダウングレードする場合や Ultimate トライアルを利用している場合、新しいライセンスではゲストがカウントされるため、Admin UI に表示される `Active Users` の数ではなく、`User.active.count` の数に対するライセンスが必要です。
 
-Zendesk マクロ [`Subscriptions::Active Users`](https://gitlab.com/search?utf8=%E2%9C%93&group_id=2573624&project_id=17008590&scope=&search_code=true&snippets=false&repository_ref=master&nav_source=navbar&search=id%3A+360062275600) を使用して、顧客にこの情報を尋ねることができます。
+Zendesk マクロ [`Subscriptions::Active Users`](https://gitlab.com/search?utf8=%E2%9C%93&group_id=2573624&project_id=17008590&scope=&search_code=true&snippets=false&repository_ref=master&nav_source=navbar&search=id%3A+360062275600) を使用して、顧客にこの情報を尋ねられます。
 
 ## 例
 

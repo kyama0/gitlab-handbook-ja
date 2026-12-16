@@ -49,7 +49,7 @@ GitLab は有料・無料を問わずすべての顧客とユーザーに[さま
 
 ## Zendesk チケットでの顧客アーキテクチャ・コラボレーションプロジェクト情報の自動リンク
 
-CSM が管理する Zendesk 内の各顧客・組織に対して、コラボレーションプロジェクトへのリンクを既存チケットに含めることができます。このリンクにより、サポートチームが毎回 URL を手動で調べることなく [顧客コラボレーションプロジェクト](/handbook/customer-experience/csm/customer-collaboration-project/) から顧客情報にアクセスできます。
+CSM が管理する Zendesk 内の各顧客・組織に対して、コラボレーションプロジェクトへのリンクを既存チケットに含められます。このリンクにより、サポートチームが毎回 URL を手動で調べることなく [顧客コラボレーションプロジェクト](/handbook/customer-experience/csm/customer-collaboration-project/) から顧客情報にアクセスできます。
 
 この [ZD から対応するコラボレーションプロジェクトへのリンク](/handbook/support/workflows/looking_up_customer_technical_details/#architecture-diagram-and-customer-collaboration-project)を有効にして GitLab サポートチームの生活を楽にするためには、Zendesk で設定されている[顧客コラボレーションプロジェクト](/handbook/customer-experience/csm/customer-collaboration-project/) ID を確認する必要があります（左側に表示されています）。
 
@@ -106,7 +106,7 @@ CSM が Salesforce でアカウントに割り当てられている場合、そ�
 
 ## サポートチケットへの顧客フィードバックの提供
 
-CSM が顧客からメールでサポートチケットに関するフィードバックを受け取ることがあります。このフィードバックはポジティブな場合もネガティブな場合もあります。その情報を Support Satisfaction（SSAT）ワークフロードキュメントの[フィードバックのソース](/handbook/support/workflows/how-to-respond-to-feedback/#sources-of-feedback)セクションの 3 番と 4 番の指示に従うことで、サポートマネジメントチームに伝えることができます。SSAT レビューマネージャーがフィードバックを受け取り対処します。
+CSM が顧客からメールでサポートチケットに関するフィードバックを受け取ることがあります。このフィードバックはポジティブな場合もネガティブな場合もあります。その情報を Support Satisfaction（SSAT）ワークフロードキュメントの[フィードバックのソース](/handbook/support/workflows/how-to-respond-to-feedback/#sources-of-feedback)セクションの 3 番と 4 番の指示に従うことで、サポートマネジメントチームに伝えられます。SSAT レビューマネージャーがフィードバックを受け取り対処します。
 
 そのリンクに記載されているように、サポートはすでに自動メールアンケートとチケット中のフィードバックリンクを通じてフィードバックを収集しています。時々これらのオプションについて顧客にリマインドすることが有用です。ケーデンスコールの前に顧客のサポートチケットを確認する際にも、フィードバックを確認できます。
 
