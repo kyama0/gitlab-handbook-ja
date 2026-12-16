@@ -337,7 +337,7 @@ Snowplow イベントが計装されたら、検証プロセスの一部とし�
 
 計装したデータは、チャートで可視化できると最も有用です。チャートの作成については、ハンドブックの [Tableau セクション](/handbook/enterprise-data/platform/tableau/)を参照してください。
 
-- まず、[Snowplow イベント探索ダッシュボード](https://10az.online.tableau.com/#/site/gitlab/workbooks/2294309)で Snowflake に正しく保存されているか確認します（注：データ量がかなり大きいため、ダッシュボードの読み込みにはお時間がかかります）。フィルターを使用してイベントを見つけることができます。異なる属性の値が不明な場合は、[イベント定義](https://docs.gitlab.com/ee/development/internal_analytics/internal_event_instrumentation/event_definition_guide.html)にキャプチャされているはずです。確認できない場合は、エンジニアリングマネージャーに確認してください。
+- まず、[Snowplow イベント探索ダッシュボード](https://10az.online.tableau.com/#/site/gitlab/workbooks/2294309)で Snowflake に正しく保存されているか確認します（注：データ量がかなり大きいため、ダッシュボードの読み込みにはお時間がかかります）。フィルターを使用してイベントを見つけられます。異なる属性の値が不明な場合は、[イベント定義](https://docs.gitlab.com/ee/development/internal_analytics/internal_event_instrumentation/event_definition_guide.html)にキャプチャされているはずです。確認できない場合は、エンジニアリングマネージャーに確認してください。
 - イベントが適切に保存されていることを確認したら、データをクエリして可視化する準備ができています！毎日数百万件のイベント（ページビュー、構造化イベント）を収集しているため、データセット全体のクエリはかなり遅くなります。このデータソースを簡単に探索できるように、いくつかの小さなテーブルを作成しました：
   - [`common_mart.mart_behavior_structured_event`](https://dbt.gitlabdata.com/#!/model/model.gitlab_snowflake.mart_behavior_structured_event)：すべての構造化イベントを含む（内部イベントトラッキングで計装されたもの）
   - [`common.fct_behavior_website_page_view`](https://dbt.gitlabdata.com/#!/model/model.gitlab_snowflake.fct_behavior_website_page_view)：すべてのページビューを含む

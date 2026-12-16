@@ -133,7 +133,7 @@ GitLab のバグバウンティプログラムは HackerOne によって管理�
   - HackerOne 報告者の PoC は使用しないでください。悪意のあるペイロードのリスクを排除しつつ脆弱性をテストする攻撃ペイロードを開発してください。
 - 潜在的な、バウンティ以外の結果:
   - 報告がスコープ外。アクション可能であれば、Issue は引き続き作成される場合があります。
-  - 報告が上述のように `~"type::feature"` であり、confidential 化や修復スケジューリングは不要。Issue を作成するか、希望すれば報告者に作成を依頼することができますが、報告は「Informative」としてクローズできます。
+  - 報告が上述のように `~"type::feature"` であり、confidential 化や修復スケジューリングは不要。Issue を作成するか、希望すれば報告者に作成を依頼できますが、報告は「Informative」としてクローズできます。
   - 報告がそうでなければ [Informative、Not Applicable、または Spam](#closing-reports-as-informative-not-applicable-or-spam) となります。
     例えば、markdown 自体の機能を超えない[markdown 内のインライン HTML](https://docs.gitlab.com/ee/user/markdown.html#inline-html) に関する報告を多数受けています。
   - 報告が重複。Issue が以前に HackerOne で報告されていなかったか、または GitLab に既に Issue が存在しないかを確認します。重複の場合:

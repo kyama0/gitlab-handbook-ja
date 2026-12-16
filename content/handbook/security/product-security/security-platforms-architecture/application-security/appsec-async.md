@@ -21,7 +21,7 @@ Application Securityチームは多くのタイムゾーンに広がっており
 - 注意が必要な技術的Issueは、[gitlab-com/gl-security/product-security/appsec/appsec-reviews](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-reviews)配下のメタIssueとして作成する必要があります
 - 非技術的なものは、[gitlab-com/gl-security/product-security/appsec/appsec-team](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-team/)配下に作成する必要があります
 
-ラベルが付いたIssue内では、任意の非同期議論を行うことができます。チームメンバーがIssueを読んだがそれ以上の入力がない場合は、✔️ 絵文字リアクションで確認済みとマークしてください。
+このラベルが付いた Issue では、どのような内容でも非同期で話し合えます。Issue を読んで特に付け加えることがなければ、✔️ の絵文字でリアクションして、確認したことを示してください。
 
 Issueにラベルを付けたチームメンバーが議論の結果に満足したら、`needs-eyes` ラベルを削除できます。
 

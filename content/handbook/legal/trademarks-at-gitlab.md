@@ -62,7 +62,7 @@ GitLab の商標の適切な使用に関する情報については、以下を�
 **無断使用の例は以下の場所で見つかる場合があります。**
 
 - **サードパーティのマーケティング資料または製品名:** GitLab がマーケティング資料の発行者を推薦または後援していると推測させるような方法での無断使用。
-- **ブラウザ広告（タイトルまたはコピー）:** これらの使用については、Legal and Corporate Affairs チームが関連するブラウザ運営者（例: [Google](https://reportcontent.google.com/forms/legal_trademarks/trademark_ads)、[Bing](https://about.ads.microsoft.com/en/forms/policies/intellectual-property-complaint-form)）に報告することができます。
+- **ブラウザ広告（タイトルまたはコピー）:** これらの使用については、Legal and Corporate Affairs チームが関連するブラウザ運営者（例: [Google](https://reportcontent.google.com/forms/legal_trademarks/trademark_ads)、[Bing](https://about.ads.microsoft.com/en/forms/policies/intellectual-property-complaint-form)）に報告できます。
 
 **GitLab チームメンバーでない場合は、suspected infringement（侵害の疑い）の報告を intellectualproperty@gitlab.com までお寄せください。**
 

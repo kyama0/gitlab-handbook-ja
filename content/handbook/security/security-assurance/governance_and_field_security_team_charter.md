@@ -16,7 +16,7 @@ lastmod: "2026-03-12T10:48:57-04:00"
 
 ### 役割と責任
 
-セキュリティイネーブルメントチームメンバーの役割と責任については、以下を参照してください。3 つの専門分野（ガバナンス、フィールドセキュリティ、セキュリティアシュアランス自動化）はすべて、各職位レベルの下に見つけることができます:
+Security Enablement のチームメンバーの役割と責任は以下のとおりです。職位のレベルごとに、3 つの専門分野（Governance、Field Security、Sec. Assurance Automation）をすべて掲載しています。
 
 [セキュリティアシュアランスチームメンバーの役割と責任](/job-description-library/security/security-assurance-job-family/)
 {.h4}

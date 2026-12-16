@@ -37,7 +37,7 @@ lastmod: "2026-08-27T23:30:57+02:00"
 **オープンソースソフトウェアの使用を希望するチームメンバーは、包括的な [Blue Oak Council](https://blueoakcouncil.org/list) ライセンスリストを参照し、以下のように進めてください:**
 
 - `事前承認済み（許容）`: [Blue Oak Council モデルライセンス](https://blueoakcouncil.org/license/1.0.0)、[ゴールド](https://blueoakcouncil.org/list#gold)、[シルバー](https://blueoakcouncil.org/list#silver)、[ブロンズ](https://blueoakcouncil.org/list#bronze)のいずれかの評価を持つライセンス、および例外リストに含まれるすべてのライセンスの下でライセンス供与されたソフトウェアは、使用について事前承認されています。
-  - チームメンバーは法的な承認を求めることなく進めることができます。
+  - チームメンバーは法的な承認を求めることなく進められます。
 - `承認が必要（許容される可能性がある、または許容されない）`: 例外リストを除き、[Lead](https://blueoakcouncil.org/list#lead) 評価のライセンス、またはBlue Oak Councilリストに含まれていないライセンスの下でライセンス供与されたソフトウェアは、法務・コーポレートアフェアーズチームによる審査が必要です。
   - チームメンバーは[法律 Issue](https://gitlab.com/gitlab-com/legal-and-compliance/-/issues/new?issuable_template=general-legal-template) を開くことで審査をリクエストできます。
   - Issue の説明には、ソフトウェアの使用方法、変更の有無、配布方法（該当する場合）の詳細を含めてください。
@@ -93,7 +93,7 @@ GitLab では、GitLab で開発された学術論文の著者を特定する際
 >
 > GitLab は、このコミットメントを取消不能であり、GitLab およびその著作権の譲受人または後継者に対して拘束力があり、執行可能であることを意図しています。
 >
-> GitLab は、このページまたは後継の場所に新版を公開することにより、このコミットメントを変更することができます。
+> GitLab は、このページまたは後継の場所に新版を公開することにより、このコミットメントを変更できます。
 >
 > 定義
 >

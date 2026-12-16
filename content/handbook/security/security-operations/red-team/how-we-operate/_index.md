@@ -154,7 +154,7 @@ Issue がクローズされると、最終的な結果を表す 2 つ目のラ�
 
 GitLab のマネージャーは、いつでも[「レッドチーム開示リクエスト」を送信](https://gitlab.com/gitlab-com/gl-security/security-operations/redteam/redteam-internal/red-team-operations/-/issues/new?issuable_template=request-for-disclosure)できます。リクエストに進行中のレッドチームオペレーションに関連する証拠が含まれている場合、上記の Slack チャンネルで次のステップを議論します。
 
-このプロセスについては、エンゲージメントルールの[「開示リクエスト」セクション](rules-of-engagement#requests-for-disclosure)で詳しく読むことができます。
+このプロセスについては、エンゲージメントルールの[「開示リクエスト」セクション](rules-of-engagement#requests-for-disclosure)で詳しく読めます。
 
 ### レッドチームはこの質問にどのように応答するか
 

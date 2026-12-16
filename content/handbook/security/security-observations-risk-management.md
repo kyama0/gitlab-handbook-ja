@@ -86,7 +86,7 @@ Security の各チームには、独自に定義されたワークフローが�
 
 **主要なガイドライン:**
 
-- 既存の Issue テンプレートを持つチームは、必要なすべての USRM フィールドとラベルが含まれている場合は、そのまま使用を続けることができます
+- 既存の Issue テンプレートを持つチームは、必要なすべての USRM フィールドとラベルが含まれている場合は、そのまま使用を続けられます
 - 既存のテンプレートがないソースには USRM テンプレートを使用すべきです
 - 使用されるテンプレートにかかわらず、すべての発見事項には追跡とレポート作成のために必要な USRM ラベルが含まれている必要があります
 
@@ -99,7 +99,7 @@ Security の各チームには、独自に定義されたワークフローが�
 - Cause - 観察事項の根本原因
 - Consequence - 目標／資産への実際または潜在的な影響
 
-Prod Sec 部門の追加の役立つリスクドラフト作成ガイダンスは [こちら](/handbook/security/product-security/security-platforms-architecture/risk-register/well-articulated-prodsec-risks/#what-makes-a-well-articulated-risk) で見つけることができます。
+Prod Sec 部門の追加の役立つリスクドラフト作成ガイダンスは [こちら](/handbook/security/product-security/security-platforms-architecture/risk-register/well-articulated-prodsec-risks/#what-makes-a-well-articulated-risk)で確認できます。
 
 #### 必須ラベル {#required-labels}
 
@@ -199,7 +199,7 @@ Prod Sec 部門の追加の役立つリスクドラフト作成ガイダンス�
 - 達成可能 – 利用可能なリソース、スキル、制約を考慮した現実的なもの。
 - 実行可能 – 何を、誰によって、いつ行う必要があるかを明確に述べる。
 
-Red Team の追加の役立つガイダンスは [こちら](/handbook/security/security-operations/red-team/how-we-operate/#security-recommendations-across-gitlab) で見つけることができます。
+Red Team の追加の役立つガイダンスは [こちら](/handbook/security/security-operations/red-team/how-we-operate/#security-recommendations-across-gitlab)で確認できます。
 
 ### 修復計画
 

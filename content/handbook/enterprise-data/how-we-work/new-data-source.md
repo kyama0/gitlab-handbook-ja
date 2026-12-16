@@ -22,9 +22,9 @@ lastmod: "2026-10-16T19:52:00+02:00"
   - 投資コストに対して価値の可能性が明確に見えるため、ビジネスケースが明確な場合もあります。
   - 価値が不確かな場合やコストが不確かな場合があるため、定量化が難しい場合がほとんどです。Data Team とオープンで率直な議論をすることを遠慮しないでください。私たちは経験があり、正当化を助けることができます。これは必ずしも科学的な計算である必要はありません。
 - データウェアハウスにデータが届いたところで作業は終わりではありません。データは `raw` データレイヤーに「単に」届くだけで、これはデフォルトでは Sisense からアクセスできません。データは dbt を通じて[エンタープライズディメンショナルモデル](/handbook/enterprise-data/platform/edw/)（EDM）に下流に読み込まれる必要があります。フォローアップが必要で、このページで説明されているプロセスの上に追加されます。
-  - 下流のモデリングは、私たちのデータプラットフォームへのコントリビューションを歓迎しているため、ビジネスチームが担当することができます。ただし、広範な（[dbt-](/handbook/enterprise-data/platform/dbt-guide/)、SQL、データモデリングの知識が必要です）
+  - 下流のモデリングは、私たちのデータプラットフォームへのコントリビューションを歓迎しているため、ビジネスチームが担当できます。ただし、広範な（[dbt-](/handbook/enterprise-data/platform/dbt-guide/)、SQL、データモデリングの知識が必要です）
   - 下流のモデリングは Data Team が担当することもできます。理想的には [Data Fusion Team](/handbook/enterprise-data/organization/#data-fusion-team-organization)によって担当されます。計画を立てて、優先度は会社の優先度に沿って設定されます。**これはデータウェアハウスへの新しいデータソースの追加スコープには含まれません**。したがって、その後に手配する必要があります。
-  - データが複雑な JSON 形式で抽出された場合、Data Engineer がサポートしたり、データを表形式にフラット化して `PREP` データベースに読み込むことができます。
+  - データが複雑な JSON 形式で抽出された場合、Data Engineer がサポートしたり、データを表形式にフラット化して `PREP` データベースに読み込めます。
   - 下流の[データ開発](/handbook/enterprise-data/how-we-work/data-development/)のフォローアップには 3 つの方法があります。
 - データウェアハウスへの新しいデータソースの追加は 1 回限りの作業ではありません。データがデータウェアハウスに抽出されるとすぐに、定期的なケイデンス（週 1 回、1 日 1 回、1 日に複数回など）でデータが更新されます。つまり、実装後に何かが起きたり、問題が発生したりする可能性があります。必要な場合にこのプロセスをサポートするために、ソース側（ビジネスおよびテクニカル）の DRI が必要です。
 - データは EDM 外でも、例えば Function Analyst によって `raw` データレイヤーで使用される可能性があります。raw データへのアクセスを取得するには AR を提出してください。
@@ -160,7 +160,7 @@ Data Team にソースシステムへのアクセスを提供することは有�
 
 ## Red データ
 
-（GitLab の[データ分類ポリシー](/handbook/security/policies_and_standards/data-classification-standard/#data-classification-levels)による Red データは、私たちのデータプラットフォーム（Snowflake）に保存することは許可されていません。したがって、ミッションクリティカルなビジネス上の理由がない限り、`data_classification: Red` の [Tech Stack](/handbook/business-technology/tech-stack-applications/)にリストされている新しいデータソースを取り込む/接続することはしません。例外プロセスがあり、これによりケースバイケースでニーズを評価することができ、このプロセスには BT/Data VP レベル、Security、Privacy からの承認が必要です。ビジネス上の理由の評価と承認の取得は、トリアージプロセスの一部であり、新しいデータソースの[テンプレート](https://gitlab.com/gitlab-data/analytics/-/issues/new?issuable_template=[New%20Request]%20New%20Data%20Source)を通じて管理されます。
+（GitLab の[データ分類ポリシー](/handbook/security/policies_and_standards/data-classification-standard/#data-classification-levels)による Red データは、私たちのデータプラットフォーム（Snowflake）に保存することは許可されていません。したがって、ミッションクリティカルなビジネス上の理由がない限り、`data_classification: Red` の [Tech Stack](/handbook/business-technology/tech-stack-applications/)にリストされている新しいデータソースを取り込む/接続することはしません。例外プロセスがあり、これによりケースバイケースでニーズを評価でき、このプロセスには BT/Data VP レベル、Security、Privacy からの承認が必要です。ビジネス上の理由の評価と承認の取得は、トリアージプロセスの一部であり、新しいデータソースの[テンプレート](https://gitlab.com/gitlab-data/analytics/-/issues/new?issuable_template=[New%20Request]%20New%20Data%20Source)を通じて管理されます。
 
 **注:** 例外プロセスは、Red データを持つシステムを**接続する**こと、および/またはそのシステムから Red データ（フィールド）を**抽出する**ことの両方に対して満たす必要があります。ただし、Red データ（フィールド）の抽出に関する例外プロセスのビジネスケースは、Red データの抽出なしに Red データシステムを接続するのみを必要とするビジネスケースよりも高い審査基準を必要とします。例外プロセスの下で Red データ（フィールド）の抽出が承認された場合、次のセクションで説明するようにデータプラットフォーム（Snowflake）でマスキングが適用されます。
 

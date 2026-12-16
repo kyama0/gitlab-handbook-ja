@@ -376,7 +376,7 @@ ALTER SESSION SET USE_CACHED_RESULT = FALSE;
 
 前置きセクションで述べたように、`non-product` dbt タスク内のすべてのモデルを適切にサイジングするベンチマークが[このベンチマーク Issue](https://gitlab.com/gitlab-data/analytics/-/issues/21802#note_2174248992) に従って実施されました。最小のモデルを適切にサイジングしても、これらのタイプのモデルが実行内のモデルの 90% 以上を占めているにもかかわらず、大幅なコスト削減にはつながらない（まったくつながらない場合もある）ことが示されています。
 
-したがって、`dbt.py` DAG のコンテキストでは、最も高コストのモデルに対してベンチマークが最も価値があります。Snowflake の [query_attribution](https://docs.snowflake.com/sql-reference/account-usage/query_attribution_history) テーブルを使用してこれらのモデルを見つけることができます。
+したがって、`dbt.py` DAG のコンテキストでは、最も高コストのモデルに対してベンチマークが最も価値があります。Snowflake の [query_attribution](https://docs.snowflake.com/sql-reference/account-usage/query_attribution_history) テーブルを使用してこれらのモデルを見つけられます。
 
 上記の注意点は、本番の `dbt.py` DAG 以外の環境でも dbt モデルを実行することです:
 

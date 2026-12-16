@@ -212,7 +212,7 @@ Risk Owner がリスクの受け入れを追求することを選択した場合
 
 STORM プログラムは、GitLab の日常業務に統合されています。そのため、私たちは STORM リスクを[Security Compliance のコントロールと観察事項](/handbook/security/security-assurance/observation-management-procedure/)や[Product Security の Risk Register](/handbook/security/product-security/security-platforms-architecture/risk-register/)を含むリスクソースにマッピングしました。私たちのマッピング演習は、私たちのセキュリティリスクランドスケープのより包括的なビューを提供し、STORM エンジニアがリスクをより迅速に特定およびエスカレーションできるようにすることを目的としています。
 
-GitLab チームメンバーは、すべての Security Risk Quarterly ドキュメントを[SRQ レポートの Google Drive フォルダ](https://drive.google.com/drive/folders/18KeZiRGtWuZLke2TxYlhD6Mjgoyv4tBJ)で見つけることができます。
+GitLab チームメンバーは、すべての Security Risk Quarterly ドキュメントを[SRQ レポートの Google Drive フォルダ](https://drive.google.com/drive/folders/18KeZiRGtWuZLke2TxYlhD6Mjgoyv4tBJ)で確認できます。
 
 ## トップ 5 リスク {#top-5-risks}
 

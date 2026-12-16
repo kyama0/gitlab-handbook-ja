@@ -254,7 +254,7 @@ Google スプレッドシートと R は、R の `googlesheets4` と `googledriv
 
 1. [ハンドブック](/handbook/security/corporate/systems/google/apps/)の手順に従って、Google Cloud プロジェクトに自分自身を追加してください。
 2. 自分専用のアクセスを設定するために、[これ](https://gitlab.com/gitlab-com/gl-security/corp/infra/issue-tracker/-/issues/877)のような Issue を提出してください
-3. アクセスが設定されたら、以下のコードを使用して RStudio でのアクセスの設定と構成を進めることができます。
+3. アクセスが設定されたら、以下のコードを使用して RStudio でのアクセスの設定と構成を進められます。
 
 ```r
 library(googlesheets4)

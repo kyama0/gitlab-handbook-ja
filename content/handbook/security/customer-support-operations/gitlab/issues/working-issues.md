@@ -295,7 +295,7 @@ Due to this, we will be closing this out. Should the above mentioned reasons be 
 - このステージを使用するリクエストタイプ:
   - 機能
 - 目的
-  - 帯域幅の妥当性/実現可能性を判断する
+  - 作業に必要な時間を確保できるか、実際に対応できるかを確認する
   - イテレーションとマイルストーンを割り当てる
   - 開発 DRI を割り当てる
 - 主要な活動

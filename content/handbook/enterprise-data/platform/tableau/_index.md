@@ -895,7 +895,7 @@ Tableau ユーザーが定期的に集まって作業を披露し、ツールに
 1. Tableau に見てもらいたい場合は `#ext-gitlab-tableau` 外部 Slack チャンネルに質問を投稿してください。
 1. より広い Tableau ユーザーコミュニティに答えがある人がいるか確認するために [Tableau コミュニティ](https://community.tableau.com/s/)に質問を投稿してください。
 1. Tableau Cloud プラットフォームまたは Tableau Desktop で技術的な問題が発生している場合は [Tableau サポート](https://www.tableau.com/support)でサポートケースを開いてください。
-    - 誰でもサポートケースを開くことができますが、[Tableau プレミアムサポート](https://www.tableau.com/resources/teams-organizations/premium-support)の SLA に基づいた迅速な対応と解決時間を希望する場合は、#data-tableau の BI チームに Tableau 管理者からのサポートを受けるよう連絡してください。
+    - 誰でもサポートケースを開けますが、[Tableau プレミアムサポート](https://www.tableau.com/resources/teams-organizations/premium-support)の SLA に基づいた迅速な対応と解決時間を希望する場合は、#data-tableau の BI チームに Tableau 管理者からのサポートを受けるよう連絡してください。
 
 </details>
 

@@ -313,7 +313,7 @@ Tableau でワークブックまたはデータソースに説明を追加する
 
 このファイルを見つけるには、「パブリック向け GitLab マーケティングウェブサイトのリポジトリ（ドキュメントとハンドブックの改善を含む）」である GitLab-com リポジトリに移動します。[リポジトリ](https://gitlab.com/gitlab-com/www-gitlab-com)から「ファイルを探す」を見つけて、探しているファイル名を貼り付けます。この例では、`developer_relations_department` を貼り付けます。
 
-これにより、探している yml ファイルが表示されます。ここから、以下の手順に従ってファイルを変更し、探している Tableau ビュー（ダッシュボードまたはシート）を含めることができます。ビューを埋め込む際は[埋め込み手順](/handbook/enterprise-data/platform/tableau/tableau-developer-guide/#embedding-in-the-handbook)に従ってください。
+これにより、探している yml ファイルが表示されます。ここから、以下の手順に従ってファイルを変更し、探している Tableau ビュー（ダッシュボードまたはシート）を含められます。ビューを埋め込む際は[埋め込み手順](/handbook/enterprise-data/platform/tableau/tableau-developer-guide/#embedding-in-the-handbook)に従ってください。
 
 リマインダー: *ビューを埋め込む場合（ログインが必要）、ページの上部の URL ではなく、ビューの右上にある「共有」ボタンから URL をコピーしてください。Tableau チャートの埋め込みは GitLab 内部ハンドブックのみが対象です。*
 

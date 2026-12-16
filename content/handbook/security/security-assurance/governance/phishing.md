@@ -224,7 +224,7 @@ GitLabのCEOから潜在的なフィッシングメールやテキスト[\(smish
 LinkedIn上でGitLabで働いていると主張する人物がいる場合:
 
 1. LinkedInプロフィールに認証バッジを探してください。`GitLab: Verified using work email`と表示されているはずです。
-1. 現在のチームメンバーの単一の真実の源であるWorkdayで名前を調べてください。卒業生やまだGitLabに参加していない人はWorkdayに表示されないことに注意してください。
+1. 在籍中のチームメンバーの正式な情報源である Workday で、対象者の名前を検索してください。退職者や入社前の人は Workday に表示されません。
 
 プロフィールに不正確な情報があると思われる場合は、[他のメンバーのLinkedInプロフィールにある不正確な情報を報告](https://www.linkedin.com/help/linkedin/answer/a1337291)してください。ユーザーが疑わしい仕事関連のメッセージで連絡してきた場合は、[`/security` Slackコマンドを使用](/handbook/security/security-operations/sirt/engaging-security-on-call/#engage-the-security-engineer-on-call)してください。
 
@@ -232,7 +232,7 @@ LinkedIn上でGitLabで働いていると主張する人物がいる場合:
 
 フィッシングや他のソーシャルエンジニアリング攻撃はメール経由で送信されるだけではありません。
 疑わしいテキスト/SMSメッセージ、LinkedInのようなソーシャルメディアプラットフォーム上の奇妙なダイレクトメッセージ、または電話を受けるかもしれません。仕事関連の場合は、[`/security` Slackコマンドを使用](/handbook/security/security-operations/sirt/engaging-security-on-call/#engage-the-security-engineer-on-call)してください。
-不確かであるか、些細だと感じても、いつでも#security Slackチャンネルで尋ねることができます。
+不確かであるか、些細だと感じても、いつでも#security Slackチャンネルで尋ねられます。
 
 ### 追加の質問、コメント、懸念事項？
 
