@@ -46,7 +46,7 @@ GitLab は SLI フレームワークを通じて堅牢なサービスレベル�
 - サービス境界を越えた真のユーザーエクスペリエンスの理解
 - 複雑なユーザーインタラクションに対するユーザー中心の SLO の設定と監視
 - マルチサービスフローのボトルネックの特定
-- 顧客とユーザーへのインシデントの信頼性と影響の測定
+- サービスの信頼性と、インシデントが顧客やユーザーに及ぼす影響の測定
 
 ## 目標
 
@@ -80,7 +80,7 @@ erDiagram
 - **測定可能性**: ユーザーエクスペリエンスは、明確な成功基準としきい値を持つ SLI フレームワークを通じて測定できるように設計されています。ユーザージャーニー全体でユーザーが行う決定による曖昧さを含めるべきではありません。
 - **実装**: ユーザージャーニーはしばしば概念的であり、プロダクト計画に使用されます。ユーザーエクスペリエンスは、インストルメンテーション、メトリクス、アラートを伴う具体的な技術実装を持ちます。
 
-プロダクトはユーザージャーニーを定義し、エンジニアリングと協力してどのユーザーエクスペリエンスがそれらのジャーニーの一部であるかを指定します。こちらがグラフィカルな表現です:
+Product はユーザージャーニーを定義し、Engineering と協力して、各ジャーニーに含まれるユーザーエクスペリエンスを特定します。その関係を次の図に示します。
 
 ![ユーザージャーニーチャート](/images/handbook/engineering/architecture/design-documents/user_experience_slis/User%20Journeys%20for%20Quality.svg)
 
@@ -190,7 +190,7 @@ sequenceDiagram
 | merge_request_creation | User creates a merge request | source_code_management | "sync_fast" |
 | git_push               | User pushes commits to a repository | source_code_management | "async_fast" |
 
-アプリケーション SLI は現在 [Rails モノリス](https://gitlab.com/gitlab-org/gitlab)に実装されているため、ユーザーエクスペリエンス SLI の定義を保存するための[レジストリ](https://gitlab.com/gitlab-com/gl-infra/observability/team/-/issues/4099)として最初は機能します。
+現在、アプリケーション SLI は [Rails モノリス](https://gitlab.com/gitlab-org/gitlab)に実装されています。そのため、当初はこのモノリスをユーザーエクスペリエンス SLI の定義を保存する[レジストリ](https://gitlab.com/gitlab-com/gl-infra/observability/team/-/issues/4099)としても使います。
 
 ### SDK 要件 {#sdk-requirements}
 

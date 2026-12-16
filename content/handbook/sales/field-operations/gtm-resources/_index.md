@@ -415,7 +415,7 @@ Contact `Phone` を持っていない場合、Account `Phone` で代用しない
 
 テリトリーは [Sales セグメンテーション](#segmentation) に基づいて割り当てられ、各タイプのインバウンドリクエストのルーティングは [Traction Complete を通じて](/handbook/marketing/marketing-operations/traction-lead-complete) 行われます。
 
-`Initial Source` が `GitLab.com` の LEAD/CONTACT レコードは、`Trial - Enterprise`、`Trial - GitLab.com`、`Contact Us`、`Demo`、'Webcast'、'Content' などのハンドレイジング「アクティブ」アクティビティを取らない限り、また `Web Chat` に関与しない限り、エンゲージ、プロスペクト、ターゲットしては**いけません**。
+`Initial Source` が `GitLab.com` の LEAD/CONTACT レコードについては、本人が `Trial - Enterprise`、`Trial - GitLab.com`、`Contact Us`、`Demo`、'Webcast'、'Content' などを通じて自ら関心を示した場合、または `Web Chat` に参加した場合を除き、その人に営業目的で連絡したり、見込み客として開拓したり、営業活動の対象にしたりしては**いけません**。
 
 GitLab のメールポリシーと送信するメールの種類および数については、[Email Communication Policy](/handbook/marketing/marketing-operations/) を参照してください。
 
@@ -818,8 +818,8 @@ Opportunity Team リスト:
       | Renewal 2022 | Closed Lost (Debook) | 100 | -100 | -100 |
       ```
 
-- **サブスクリプション期間終了日から 180 日以上経過した後に戻ってきた顧客**:
-  - 顧客が以前のサブスクリプション期間終了日から **180 日以上**経過した後に別の GitLab サブスクリプションを購入するために戻ってきた場合、取引は **New Business Opportunity** で計上されなければなりません。
+- **以前のサブスクリプションの終了日から 180 日を超えて戻ってきた顧客**:
+  - 顧客が別の GitLab サブスクリプションを購入するために戻ってきた時点で、以前のサブスクリプションの終了日から **180 日を超えて**いる場合、その取引は **New Business Opportunity** として計上する必要があります。
     - このシナリオでは、元の Closed Lost オポチュニティは反転されず、Order Type は Account Family に基づいて [1. New - First Order](/handbook/sales/sales-term-glossary/#first-order-customers) または [2. New - Connected](/handbook/sales/sales-term-glossary/#connected-new-customers) になります。
 
 ## Opportunity Types
@@ -958,7 +958,7 @@ Renewal ビジネスは、サブスクリプションに以前支払われたド
 
 - このステージで完了すべきこと:
 - オポチュニティをこのステージに移動
-- このオポチュニティの重複元のオポチュニティで `Duplicate Opportunity` ルックアップフィールドを記入します。このフィールドが入力されていない場合、検証ルールエラーが発生します。
+- 重複として処理するオポチュニティの `Duplicate Opportunity` ルックアップフィールドに、重複元のオポチュニティを指定します。このフィールドを空欄にすると、検証ルールエラーが発生します。
 
 ### オポチュニティステージ移動に関する考慮事項
 
