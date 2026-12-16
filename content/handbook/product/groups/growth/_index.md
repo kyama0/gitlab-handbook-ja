@@ -92,7 +92,7 @@ Weekly Growth Meeting に加え、Growth チームメンバーは以下の定例
     1. 目標: Growth / Application Security の安定したカウンターパートの月次ディスカッション
     1. アジェンダ: [リンク](https://drive.google.com/drive/search?q=type:document%20title:%22Growth%20section%20and%20appsec%22)
 
-## Growth が実験を開始する方法
+## Growth が実験を開始する方法 {#how-growth-launches-experiments}
 
 Growth セクションは製品実験と A/B テストを開始する最初のグループの一つであるため、実験に興味のある他のチームがより早く始められるように、現在のツーリングとプロセスを以下のガイドとドキュメントのリストにまとめました。
 
@@ -191,7 +191,7 @@ UX 改善をいくつかのテーマで追跡するためにラベルを使用�
 - [新規ユーザーのオンボーディング](https://gitlab.com/groups/gitlab-org/-/issues?label_name%5B%5D=UX+Team%3A+Easy+Onboarding+Theme)
 - [簡単なアップグレードフロー](https://gitlab.com/groups/gitlab-org/-/issues?label_name%5B%5D=UX+Team%3A+Easy+Upgrades+Theme)
 
-### 他の Product チームとのコラボレーションプロセス
+### 他の Product チームとのコラボレーションプロセス {#collaboration-process-with-other-product-teams}
 
 [このプロセス](https://gitlab.com/gitlab-org/growth/team-tasks/-/issues/233)を使用して、growth と product チームがビジネスインパクトを最大化しながら、緊密なコラボレーションを確保するようにします。
 
@@ -219,11 +219,11 @@ UX 改善をいくつかのテーマで追跡するためにラベルを使用�
         - 非同期キャッチアップ用のドキュメントの作成 ([テンプレート](https://docs.google.com/document/d/1r83O5AAo_o46ics-BF6NV_eIr1yR7KkKCarfc8kbFgM/edit?usp=sharing)) と、関係者全員に取り組んでいる内容を共有するように促すカレンダーイベント。
     - UX リサーチャーは、その研究がクロスステージで関連する場合、ステージグループと研究結果を共有する必要があります。
 
-#### Learn GitLab プロジェクトへの貢献
+#### Learn GitLab プロジェクトへの貢献 {#contributing-to-the-learn-gitlab-project}
 
 Learn GitLab プロジェクトは、新規ユーザーを GitLab にオンボードするために利用され、GitLab プラットフォーム内でユーザーとそのチームを成功に導くのに役立つセルフペースの Issue を含んでいます。現在、Learn GitLab プロジェクトには、新しい無料 SaaS サインアップ用と新しい SaaS トライアルサインアップ用の 2 つの別個のプロジェクトがあります。growth チームはこの体験への改善を引き続き積極的に実験しています。Learn GitLab プロジェクトのいずれかへの改善を貢献したい場合は、この [Issue](https://gitlab.com/gitlab-com/Product/-/issues/2239) で概説されている手順に従って行うことができます。
 
-### Growth RADCIE と DRI
+### Growth RADCIE と DRI {#growth-radcie-and-dris}
 
 GitLab の [DACI](/handbook/people-group/directly-responsible-individuals/#dri-accountable-consulted-informed-daci) アプローチに合わせて、以下のタスクの DRI は次のようになります:
 

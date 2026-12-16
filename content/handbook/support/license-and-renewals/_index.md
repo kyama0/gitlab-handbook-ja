@@ -18,15 +18,15 @@ L&R 業務は、一般的に顧客や他の GitLab チーム（主にセール�
 GitLab 内部のシステムを確認したりデータの妥当性検証を行ったりすることを含みます。例:
 
 - サブスクリプションの購入や管理に関するユーザーからの一般的な問い合わせへの回答
-- ライセンスアップロードエラーやサブスクリプションの紐付けに関する Issue のトラブルシューティング
+- ライセンスのアップロード時に発生するエラーや、サブスクリプションの紐付けに関する問題の調査と解決
 - セールスチームメンバーからの L&R に関する依頼の支援
 
 ### 沿革
 
-2020 年 7 月、[L&R 業務は当面の間サポートが扱うべきという決定がなされました](https://gitlab.com/gitlab-org/fulfillment-meta/-/issues/96#note_384760742)。
-当時、[ビジネスクリティカルな優先事項](https://gitlab.com/gitlab-org/fulfillment-meta/-/issues/96#note_384808050)
-により、[Fulfillment 製品セクション](/handbook/product/categories/#fulfillment-section)
-は L&R 関連の主要な Issue に対処・解決するための十分なキャパシティを確保できませんでした。
+2020 年 7 月、L&R の業務を当面は Support が担当することに[決まりました](https://gitlab.com/gitlab-org/fulfillment-meta/-/issues/96#note_384760742)。
+当時は[事業上、優先すべき重要な業務](https://gitlab.com/gitlab-org/fulfillment-meta/-/issues/96#note_384808050)があり、
+[Fulfillment プロダクトセクション](/handbook/product/categories/#fulfillment-section)では、
+L&R に関する主な問題の解決に十分な人手を割けなかったためです。
 この業務のために完全に新しいチームを作るのは難しかったのに対し、
 サポートはすでに関与しており、顧客ニーズに応えるべく短期間で規模を拡大できる状況にありました。
 
@@ -137,7 +137,7 @@ GitLab.com（SaaS）では、[プロジェクトのストレージ上限](https:
   [内部リクエスト対応ワークフローページ](/handbook/support/license-and-renewals/workflows/working_internal_requests) で確認できます。
 - サブスクリプション、ライセンス、更新関連トピックに関する [マーケティングページ](#marketing-pages)、
   [製品ドキュメント](#product-documentation)、[GitLab ハンドブック](#handbook-pages)、[ワークフロー](#workflows) の作成および／または更新。
-- 顧客、サポート、またはその両方にとって重要な製品 Issue の特定、および L&R サポートチーム全体および Fulfillment プロダクトマネジメントチームと連携してエンジニアリングに対する優先順位付けの調整。
+- お客様や Support にとって重要なプロダクトの課題を特定し、L&R Support チーム全体と Fulfillment Product Management チームとで、Engineering が取り組む優先順位を調整します。
 - 一部のチームメンバーは、Customers Portal の変更について Fulfillment エンジニアと密接に協力してレビューと共同作業を行います。参加し関連する MR で通知を受け取りたい場合は、レビュアーグループの直接メンバーとして自身を追加してください: https://gitlab.com/groups/gitlab-com/support/licensing-subscription/reviewers。
 
 ### アクセスが必要なシステム
@@ -172,13 +172,13 @@ Salesforce.com (SFDC) アカウントがあると、Chatter メッセージで�
 
 #### Slack
 
-ライセンスと更新のチケットや顧客 Issue に関する議論は、Slack の
+ライセンスと更新に関するチケットや、お客様が抱えている問題については、Slack の
 [#support_licensing-subscription](https://gitlab.slack.com/archives/C018C623KBJ)
-チャンネルで行われます。これにより以下が確保されます:
+チャンネルで話し合います。これには次の利点があります。
 
-> - L&R team members will have one channel in which to collaborate
-> - Increased visibility in queries and shared knowledge
-> - Increased cohesion in the L&R team regardless of region
+> - L&R のチームメンバーが 1 つのチャンネルで協力して作業できる
+> - どんな問い合わせがあり、どんな知識が共有されているか把握しやすくなる
+> - 地域を問わず、L&R チームの一体感が高まる
 
 APAC リージョンのサポート時間の開始時（23:00 UTC）に、
 [Support Daily Slackbot](https://gitlab.com/gitlab-com/support/toolbox/support-daily-slackbot)

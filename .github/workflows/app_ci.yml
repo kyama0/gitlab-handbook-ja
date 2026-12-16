@@ -66,6 +66,9 @@ jobs:
       - name: Install Node deps (postcss / autoprefixer for Docsy CSS pipeline)
         run: npm ci
 
+      - name: Test translation checks
+        run: npm run test:translations
+
       - name: Sync upstream public data (team.yml, tech_stack.yml, ...)
         # ワークアラウンド: release_post_managers.yml は www-gitlab-com から
         # 削除されて 404 を返すようになったが、upstream/scripts/sync-data.sh の

@@ -15,7 +15,9 @@
     "build": "hugo --minify && npx pagefind --site public",
     "build:dev": "hugo && npx pagefind --site public",
     "dev": "tsx scripts/dev.ts",
-    "pagefind": "npx pagefind --site public"
+    "pagefind": "npx pagefind --site public",
+    "check:translations": "tsx scripts/check-translations.ts",
+    "test:translations": "tsx --test scripts/translation-checks.test.ts"
   },
   "devDependencies": {
     "@aws-sdk/client-s3": "^3.1181.0",

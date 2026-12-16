@@ -81,7 +81,7 @@ Signature Success ティアの顧客は、GitLab University Enterprise / Panoram
    リクエストに適切な緊急度を選択します:
    - **Standard:** SLA 2 週間 — 通常の優先度、他のリクエストとともにキューに入る
    - **Expedited:** SLA 1 週間 — より高い優先度、キューの先頭に移動
-   - **Critical:** SLA 48 時間 — 即時対応が必要なビジネスクリティカルな Issue
+   - **Critical:** SLA 48 時間 — 業務に重大な影響があり、すぐに対応が必要な問題
 
    *SLA 時間はチームからの初回応答の見積もりです。複雑なリクエストは完全な解決までに追加時間が必要な場合があります。*
 
@@ -164,9 +164,9 @@ Signature Success ティアの顧客は、GitLab University Enterprise / Panoram
 
 ## エスカレーションパス（社内）
 
-ブロッカーや重要な Issue に遭遇した場合:
+作業を進められなくなった場合や、重大な問題が起きた場合は、次の手順でエスカレーションしてください。
 
-1. **GitLab Issue をオープン** GitLab University プロジェクトに、以下のタグを付けます:
+1. GitLab University プロジェクトで **GitLab Issue を作成** し、次のメンバーをメンションします。
    - `@khokanson`
    - `@p_luong`
 2. **Slack でエスカレーション**:

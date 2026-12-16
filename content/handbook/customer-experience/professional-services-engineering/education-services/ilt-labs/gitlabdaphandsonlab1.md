@@ -35,7 +35,7 @@ lastmod: "2026-12-15T09:29:24-05:00"
 
 このラボでは、エージェントが対象とするための現実的なコードベースを与えるために、事前にビルドされたサンプルプロジェクトを使用します。自分の名前空間にフォークすることで、ソースに影響を与えずに自由に変更できる個人用のコピーを取得できます。
 
-1. GitLab Swag Shop プロジェクト（https://ilt.gitlabtraining.cloud/professional-services-classes/templates/gitlab-swag-shop）に移動します。
+1. 次の URL から GitLab Swag Shop プロジェクトに移動します。 https://ilt.gitlabtraining.cloud/professional-services-classes/templates/gitlab-swag-shop
 
 1. 右上のコーナーで **Fork** をクリックします。
 

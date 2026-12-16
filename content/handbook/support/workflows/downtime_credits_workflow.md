@@ -82,7 +82,7 @@ flowchart TD
 - ジョブ処理を妨げる Sidekiq の障害
 - 失敗するリクエストなしにユーザー体験に影響するその他のインフラ問題
 
-顧客がそのような Issue を説明する場合、さらに調査するために (GitLab.com の場合) [Observability チームへの RFH](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/.gitlab/issue_templates/SupportRequestTemplate-DowntimeCredits-GitLabCom.md?ref_type=heads) を、(GitLab Dedicated の場合) [Environment Automation チームへの RFH](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/.gitlab/issue_templates/SupportRequestTemplate-DowntimeCredits-Dedicated.md?ref_type=heads) を開いてください。
+お客様からこのような問題の報告があった場合は、詳しく調査するため、GitLab.com なら [Observability チームに RFH](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/.gitlab/issue_templates/SupportRequestTemplate-DowntimeCredits-GitLabCom.md?ref_type=heads) を、GitLab Dedicated なら [Environment Automation チームに RFH](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/.gitlab/issue_templates/SupportRequestTemplate-DowntimeCredits-Dedicated.md?ref_type=heads) を提出してください。
 
 **重要:** このワークフローは **Ultimate GitLab.com または GitLab Dedicated 顧客**、または組織のメモに文書化された例外を持つ顧客に **のみ** 適用されます。Self-Managed 顧客は対象外です。
 
@@ -177,8 +177,8 @@ flowchart TD
     - 月間稼働時間が 99.9% 未満であることを確認します
     - 稼働時間が 99.9% 以上の場合: 顧客の影響の説明をレビューします
 
-        - モニタリングで捕捉されない可能性のある特定の Issue を顧客が説明している場合（例: Sidekiq ジョブ処理失敗、5xx エラーなしで機能を使用不能にするアプリケーションのバグ）、却下する前に RFH 経由で Engineering にエスカレーションします。GitLab.com の場合は [SupportRequestTemplate-DowntimeCredits-GitLabCom](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/.gitlab/issue_templates/SupportRequestTemplate-DowntimeCredits-GitLabCom.md?ref_type=heads) を、GitLab Dedicated の場合は [SupportRequestTemplate-DowntimeCredits-Dedicated](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/.gitlab/issue_templates/SupportRequestTemplate-DowntimeCredits-Dedicated.md?ref_type=heads) を使用します
-        - そのような Issue が説明されていない場合: `Support::Downtime Credits::Claim Rejected` マクロを使用し、却下の理由を提供します
+        - モニタリングで検出できない可能性のある具体的な問題をお客様が報告している場合（例: Sidekiq のジョブ処理の失敗、5xx エラーを伴わずに機能が使えなくなるアプリケーションのバグ）は、申請を却下する前に RFH で Engineering にエスカレーションします。GitLab.com には [SupportRequestTemplate-DowntimeCredits-GitLabCom](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/.gitlab/issue_templates/SupportRequestTemplate-DowntimeCredits-GitLabCom.md?ref_type=heads) を、GitLab Dedicated には [SupportRequestTemplate-DowntimeCredits-Dedicated](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/.gitlab/issue_templates/SupportRequestTemplate-DowntimeCredits-Dedicated.md?ref_type=heads) を使用します
+        - こうした問題の報告がない場合は、`Support::Downtime Credits::Claim Rejected` マクロを使って、申請を却下する理由を伝えます
 
 #### 検証結果
 
@@ -236,8 +236,8 @@ A: 提出からクレジット適用まで、プロセスには最大 60 日か�
 **Q: モニタリングデータが顧客が経験したものとは異なる稼働時間を示している場合はどうなりますか?**
 A: Engineering のモニタリングデータが信頼できるものです。差異がある場合は、RFH 経由で Engineering にエスカレーションします。
 
-**Q: 顧客がダウンタイムを経験したが、モニタリングデータが 99.9% を超える稼働時間を示している場合はどうなりますか?**
-A: 私たちの SLA は失敗するリクエスト（5xx エラー）を明示的にカバーします。ただし、機能を使用不能にするアプリケーションのバグや Sidekiq ジョブ処理失敗など、標準モニタリングで捕捉されない障害もあります。顧客がそのような Issue を経験した場合、具体的な詳細を提供するよう要求してください。モニタリングシステムで捕捉されなかった障害があったかどうかを調査するために、RFH 経由で Engineering にエスカレーションします。
+**Q: お客様からサービスが使えない時間帯があったと報告を受けましたが、モニタリング上の稼働率は 99.9% を超えています。どうすればよいですか？**
+A: GitLab の SLA では、リクエストの失敗（5xx エラー）を対象と明記しています。ただし、アプリケーションのバグで機能が使えなくなったり、Sidekiq のジョブ処理に失敗したりしても、標準のモニタリングでは障害を検出できない場合があります。こうした問題が起きた場合は、お客様に具体的な状況を伺ってください。モニタリングで検出できなかった障害がないか調査するため、RFH で Engineering にエスカレーションします。
 
 **Q: 顧客は特定のクレジット適用方法をリクエストできますか?**
 A: クレジットはデフォルトで次回の請求書に適用されます。代替リクエストはケースバイケースで Billing が処理します。
