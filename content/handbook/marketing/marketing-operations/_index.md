@@ -409,7 +409,7 @@ Tech Stack の補完として、ティア 1 およびティア 2 のツールを
 
 ### Tech Stack ステータスページ {#tech-stack-status-pages}
 
-以下は、いくつかのリストされた MktgOps DRI ツールのステータスページへのリンクのコレクションです。クリックできないリンクは、利用可能な Web ページの 2023 年のレビュー時点で **公式** ステータスページを提供していませんでしたが、Web ページの稼働時間チェックをサービスとして提供する **非公式** および **無関係** な Web サイトがいくつかあります。たとえば、www.isitdownrightnow.com、www.downdetector.com、www.downforeveryoneorjustme.com です。停止中と思われる場合はこれらのサイトで自由に検索してください。ただし、公式ソースほど正確ではない場合があることに留意してください。
+以下は、いくつかのリストされた MktgOps DRI ツールのステータスページへのリンクのコレクションです。クリックできないリンクは、利用可能な Web ページの 2023 年のレビュー時点で **公式** ステータスページを提供していませんでしたが、Web ページの稼働時間チェックをサービスとして提供する **非公式** および **無関係** な Web サイトがいくつかあります。たとえば、 www.isitdownrightnow.com 、 www.downdetector.com 、 www.downforeveryoneorjustme.com です。停止中と思われる場合はこれらのサイトで自由に検索してください。ただし、公式ソースほど正確ではない場合があることに留意してください。
 
 <details>
 <summary markdown='span'>

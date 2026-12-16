@@ -63,7 +63,7 @@ flowchart TD
 - Workflow タブのスイムレーン/ボードは、各 MR に付けられているラベルに対応しています。
 - 著者・カテゴリー・タグを追加したい場合は、まず Decap でそれらを作成し、MR を `main` ブランチへマージする必要があります。それが完了すると、その著者・カテゴリー・タグは Decap で記事を作成・編集する際に選択できるようになります。
 
-### ブログ記事にメディアを追加する
+### ブログ記事にメディアを追加する {#adding-media-to-blog-posts}
 
 #### Mermaid チャート
 
@@ -118,7 +118,7 @@ flowchart TD
 ```
 ````
 
-### Web IDE を使ってブログ記事を作成する
+### Web IDE を使ってブログ記事を作成する {#creating-a-blog-post-using-the-web-ide}
 
 1. プロジェクトリポジトリ https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com にアクセスします。
 1. `Edit` ボタンのドロップダウンをクリックし、`Open with Web IDE` を選択します。
@@ -136,9 +136,9 @@ flowchart TD
 
 動画ウォークスルーは[こちら](https://youtu.be/dN1XZjZmJP0)です。
 
-## イベント
+## イベント {#events}
 
-### イベントランディングページにイベントを追加する
+### イベントランディングページにイベントを追加する {#adding-an-event-to-the-events-landing-page}
 
 [about.gitlab.com/events/](https://about.gitlab.com/events/) にイベントを追加するには、Decap または Web IDE を使用できます:
 

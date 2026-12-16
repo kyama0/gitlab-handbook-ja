@@ -43,7 +43,7 @@ GitLab フィールド組織のすべてのピープルマネージャー
 
 - [Field Manager Development Program Overview](https://youtu.be/oNwqsJV_OmU)（11.5 分）（[スライド](https://docs.google.com/presentation/d/1O2QSZefPxLf_0T6AQO3NWte73z2X357V1PxVV9wQZX4/edit?usp=sharing)）（GitLab 内部限定）
 
-### トップ人材を勝ち取る
+### トップ人材を勝ち取る {#winning-top-talent}
 
 - [The Importance of Winning Top Talent](https://youtu.be/VftKycprJms)（13 分、GitLab 内部限定）
 - [Defining Team Needs](https://youtu.be/3BPjETac8ps)（6 分、GitLab 内部限定）
@@ -90,7 +90,7 @@ GitLab フィールド組織のすべてのピープルマネージャー
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/GCxct4CR-To" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-### パフォーマンス管理とフィードバックの提供
+### パフォーマンス管理とフィードバックの提供 {#performance-management-and-giving-feedback}
 
 - 事前作業: [Field Manager Development Program journey](https://gitlab.edcast.com/journey/field-manager-development-program-journey) のモジュール 3
 - Performance Management（[スライド](https://docs.google.com/presentation/d/1Owxaz0VtFHR3FOVFHvYq2GCnStmbWfhhc4CWEMdhcw8/edit?usp=sharing)）（GitLab 内部限定）

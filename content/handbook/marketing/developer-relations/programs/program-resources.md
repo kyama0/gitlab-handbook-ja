@@ -119,7 +119,7 @@ Developer Relations Engineering チームは [Developer Relations Engineering At
 
 ## ライセンス付与
 
-### 自動申請ワークフロー
+### 自動申請ワークフロー {#automated-application-workflow}
 
 1. [申請](/handbook/marketing/developer-relations/programs/program-resources/#application): 申請者が Customer ポータルで適格性検証プロセスを開始します。
 1. [検証](/handbook/marketing/developer-relations/programs/program-resources/#verification): Proxi.id、Customers ポータル、および/または Developer Relations Programs チームが申請者の適格性を検証します。
@@ -140,7 +140,7 @@ Developer Relations Engineering チームは [Developer Relations Engineering At
 
 ### 検証 {#verification}
 
-GitLab for Education プログラムでは、申請者がアカデミック機関に所属することを検証するために [Proxi.id](https://www.proxi.id/)を使用します。Proxi.id からの即時サポートが必要なエスカレーションは、gitlab-support@proxi.id に行うことができます。
+GitLab for Education プログラムでは、申請者がアカデミック機関に所属することを検証するために [Proxi.id](https://www.proxi.id/)を使用します。Proxi.id からの即時サポートが必要なエスカレーションは、 gitlab-support@proxi.id に行うことができます。
 
 検証プロセスはプログラムによって異なります。詳細はこれらのハンドブックページを参照してください:
 

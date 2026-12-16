@@ -44,7 +44,7 @@ GitLab は、ソフトウェア配信ライフサイクル全体のための 1 �
 
 GitLab の顧客は、サイクル時間が 7 倍速くなる、稼働時間、スケーラビリティ、セキュリティ態勢の向上など、明確で測定可能なメリットを得ます。[Forrester® Consulting GitLab Ultimate's total economic impact](https://about.gitlab.com/blog/2024/11/13/gitlab-ultimates-total-economic-impact-483-roi-over-3-years/) レポートに記載されているように、エンタープライズ顧客は 400% を超える ROI を実現しています。GitLab は、2 年連続で [2024 Gartner® Magic Quadrant™ for DevOps Platforms](https://about.gitlab.com/gartner-magic-quadrant/) のリーダーに指名され、[2024 Gartner® Magic Quadrant™ for AI Code Assistants](https://about.gitlab.com/gartner-mq-ai-code-assistants/) でもリーダーに指名されました。
 
-GitLab プラットフォームの詳細については、https://about.gitlab.com/ の [カスタマーサクセスストーリー](https://about.gitlab.com/customers/) ページと、業界での評価については [resources page](https://about.gitlab.com/resources/?topic=All+topics) をご覧ください。
+GitLab プラットフォームの詳細については、 https://about.gitlab.com/ の [カスタマーサクセスストーリー](https://about.gitlab.com/customers/) ページと、業界での評価については [resources page](https://about.gitlab.com/resources/?topic=All+topics) をご覧ください。
 
 #### GitLab で成功するビジネスを構築
 
@@ -130,7 +130,7 @@ Select パートナーは、セールス（収益）、サービス能力と提�
 - DevSecOps セールスのためのセールスフォーカスとリソース
 - GitLab Ecosystem チームからの招待
 
-### GitLab Professional Services Partner (PSP) プログラム
+### GitLab Professional Services Partner (PSP) プログラム {#the-gitlab-professional-services-partner-psp-program}
 
 以下のスペースのいずれかで既存のサービスプラクティスを持つ Open および Select パートナーには、このプログラムを検討するよう促されます:
 

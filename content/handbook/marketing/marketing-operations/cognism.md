@@ -130,7 +130,7 @@ BDR と AE は、オンボーディング中に Lumos 経由で Cognism への�
 
 チームメンバーがアクセスを失った場合や、アクセスの復元が必要な場合は、Lumos 経由で新しいアクセスリクエストを提出してください。
 
-Cognism の問題に関するヘルプは、#mktgops または #sales-tools-support Slack チャンネルで質問するか、help@cognism.com で Cognism Support に直接問い合わせてください。
+Cognism の問題に関するヘルプは、#mktgops または #sales-tools-support Slack チャンネルで質問するか、 help@cognism.com で Cognism Support に直接問い合わせてください。
 
 ### 月次ライセンスレビュー
 

@@ -308,7 +308,7 @@ export OC_CLUSTER_ROUTING_SUFFIX=apps.127.0.0.1.xip.io
 oc-cluster up
 ```
 
-## GitLab プラグインインストールソース
+## GitLab プラグインインストールソース {#gitlab-plugin-install-source}
 
 ストレージと権限をプロビジョニングするためにインストールする GitLab プラグインは次のようになります:
 

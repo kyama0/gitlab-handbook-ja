@@ -13,7 +13,7 @@ lastmod: "2026-07-28T15:04:15+01:00"
 
 Vimeo は動画ホスティング、共有、サービスのプラットフォームです。
 
-## アクセス
+## アクセス {#access}
 
 ### 個別アクセス
 
@@ -83,11 +83,11 @@ Vimeo で動画を削除する権限を持つのは `Owner` ロールのみで�
 
 [Vimeo Create](https://help.vimeo.com/hc/en-us/articles/12426490688913-Creating-and-editing-videos-with-Vimeo) は Vimeo の新しい動画作成ツールです。ストック動画、写真、個人の動画から、簡単かつ素早く独自の動画を作成できます。完全なチュートリアルは[ナレッジベースの記事を参照](https://help.vimeo.com/hc/en-us/articles/12426490688913-Creating-and-editing-videos-with-Vimeo)してください。
 
-## アップロード
+## アップロード {#upload}
 
 Vimeo はほとんどの動画ファイル形式 (MP4、MOV、WMV、AVI、FLV) を受け入れます。Vimeo は音声ファイル、画像ファイル、その他の非動画形式 (MP3、WAV、WMA、JPG、PNG) を受け入れません。アップロード前にソースファイルを圧縮する場合は、[これらのガイドライン](https://help.vimeo.com/hc/en-us/articles/12426043233169-Video-and-audio-compression-guidelines)に従ってください。Vimeo への動画のアップロードに関する詳細情報は、[このヘルプ記事を参照](https://help.vimeo.com/hc/en-us/articles/12426058107409-Prepare-to-upload)してください。
 
-## ライブイベント
+## ライブイベント {#live-events}
 
 バーチャルイベントの実施に関する詳細情報は、[バーチャルイベントハンドブックページ](/handbook/marketing/virtual-events/)を参照してください。
 
@@ -110,7 +110,7 @@ Vimeo はほとんどの動画ファイル形式 (MP4、MOV、WMV、AVI、FLV) �
 1. このイベントのプライバシーを選択します。利用可能なオプションは: `Public`、`Only me`、`Password`、`People I follow`、`Private link`、`Hide from Vimeo` です。これらのオプションの詳しい説明は [プライバシー設定の概要](#privacy-settings-overview) を参照してください。
 1. `Next` をクリックします。
 
-#### ステップ 2
+#### ステップ 2 {#step-2}
 
 1. 次のページで、ライブイベントの設定を選択します。左サイドバーの `Event` タブの下で、`Chat` 機能をオンまたはオフにトグルします (Vimeo で埋め込みを選択した場所にのみ表示)。[チャットの有効化、無効化、モデレーションに関する詳細情報](https://help.vimeo.com/hc/en-us/articles/12426972862737-Enable-disable-and-moderate-chat)。
 1. `Viewing privacy` で、ライブイベントに対してさまざまなプライバシーオプションを選択できます。
@@ -123,7 +123,7 @@ Vimeo はほとんどの動画ファイル形式 (MP4、MOV、WMV、AVI、FLV) �
 1. Vimeo がデバイスのマイクとカメラの使用許可を求めます。許可後、低解像度のプレビューがオーディオ/ビデオの入出力をテストするために利用可能になります。次の機能を含むストリームを管理するための新しいサイドバーメニューが利用可能であることに注意してください: [Destinations](#destinations)、[Chat](#chat)、[Polls](#polls)、[Q&A](#q--a)、[Graphics](#graphics)、[Stream Health](#stream-health)。ライブイベントのセットアップに基づいて、これらの機能の 1 つ以上が有効になっていない場合があります。
 1. すべてのライブストリーム設定が完了し、ドライランが正常に完了したら、右上の `Go Live` ボタンをクリックします。
 
-## ストリームヘルス
+## ストリームヘルス {#stream-health}
 
 [ストリームのパフォーマンスをリアルタイムで確認できます](https://help.vimeo.com/hc/en-us/articles/12426962093841-Stream-health-monitoring)。このツールに表示される情報は、Ingest サーバーログから直接取得され、ストリームが Vimeo Live バックエンドと最初に接触する場所です。
 
@@ -244,7 +244,7 @@ Vimeo は[サイマルキャスト](https://help.vimeo.com/hc/en-us/articles/124
 
 [まもなく登場](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/3872)。
 
-## インタラクションツール
+## インタラクションツール {#interaction-tools}
 
 [インタラクションツール](https://help.vimeo.com/hc/en-us/articles/12426192274961-How-to-add-cards-to-videos) を使用すると、動画内の意味のあるポイントで視聴者と関わり、追加の外部サイトやリソースに接続する機会を提供できます。
 
@@ -287,7 +287,7 @@ Vimeo は[サイマルキャスト](https://help.vimeo.com/hc/en-us/articles/124
 
 [End screens](https://help.vimeo.com/hc/en-us/articles/12426231346449-About-end-screens) を使用すると、動画の再生終了時に何を表示するかを正確に決定できます。
 
-## プライバシー設定の概要
+## プライバシー設定の概要 {#privacy-settings-overview}
 
 1. `Anyone` - 誰でもこの動画を見ることを許可する。
 1. `Only me` - 自分以外には誰もこの動画を表示しない
@@ -299,7 +299,7 @@ Vimeo は[サイマルキャスト](https://help.vimeo.com/hc/en-us/articles/124
 
 [プライバシー設定に関する詳細情報](https://help.vimeo.com/hc/en-us/articles/12426199699985-Overview-of-video-privacy-settings)。
 
-### ライブイベントのプライバシー設定
+### ライブイベントのプライバシー設定 {#live-event-privacy-settings}
 
 1. `Anywhere` は完全にオープンなプライバシーです。
 1. `Nowhere` は埋め込みを完全に無効にします。

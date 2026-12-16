@@ -157,7 +157,7 @@ _以下のリストには、GTM モーションに含めるべき潜在的かつ
 - Web ROI モデル
 - [セールス イネーブルメント](/handbook/marketing/plan-fy22/#sales-enablement)
 
-## ソリューション GTM 戦略
+## ソリューション GTM 戦略 {#solution-gtm-strategy}
 
 GTM Strategy ドキュメントには、コンテキストと予算を引き付ける問題を経験するペルソナを示し、私たちのソリューションがそのニーズを満たす方法を記述する背景市場情報が含まれます。GTM Strategy ドキュメントは、[Use Case GTM ページ](/handbook/marketing/use-cases/) とも呼ばれ、ハンドブックに保管されます。
 

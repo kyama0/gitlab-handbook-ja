@@ -290,7 +290,7 @@ Zuora Quotes に対して 2 つの承認プロセスがあり、1 つは割引�
 - Apex Classes:
   - [LegalCaseCreateController.cls](https://gitlab.com/gitlab-com/sales-team/field-operations/salesforce-src/-/blob/master/force-app/main/default/classes/LegalCaseCreateController.cls)
 
-## プライマリクォートシステム
+## プライマリクォートシステム {#primary-quote-system}
 
 **サポートするビジネスプロセス** セールスサイクルと取引に関する財務プロセス。
 

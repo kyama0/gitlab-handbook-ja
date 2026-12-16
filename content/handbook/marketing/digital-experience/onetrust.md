@@ -43,7 +43,7 @@ OneTrust にアクセスするには、[アクセスリクエスト](/handbook/e
 1. [キックオフコール録画 20210106](https://drive.google.com/file/d/1P7NeQaX8J5ybJYopbtMhPzNMgGyZP3Dx/view?usp=sharing)
 1. [ワークショップ録画 20210111](https://drive.google.com/file/d/12ZfyJq2m8TszkRndFgZE0WOL4aG3XOHI/view)
 
-## システムデフォルトロール
+## システムデフォルトロール {#system-default-roles}
 
 1. **Assessments Manager:** Assessment Manager は、Assessment Automation モジュール内のほとんどの日常業務と一部の管理機能にアクセスできるビジネスユーザーです。デフォルトでは、Assessment Manager は破壊的機能と設定機能へのアクセスが制限されています。
 1. **Audit Manager:** Audit Manager は、Audit Management モジュール内のほとんどの日常業務と一部の管理機能にアクセスできるビジネスユーザーです。デフォルトでは、Audit Manager は破壊的機能と設定機能へのアクセスが制限されています。
@@ -286,7 +286,7 @@ Cookie バナーをローカライズしたい言語を選択します。デフ�
 1. ジオロケーションルールをアサインしたいドメインを選択します。
 1. `Assign` をクリックします。
 
-### 同意モデル
+### 同意モデル {#consent-models}
 
 1. **Opt-in 同意モデル:** Opt-in を選択すると、すべての Cookie カテゴリ（Strictly Necessary を除く）が Inactive に設定されます。これらの Cookie は、プリファレンスセンターで有効化されない限り、訪問者のデバイスには設定されません。
 1. **Opt-out 同意モデル:** Opt-out を選択すると、すべての Cookie カテゴリ（Strictly Necessary を除く）が Active に設定されます。訪問者が Web サイトに来るとこれらの Cookie は自動的に有効化されます。Web サイトの訪問者は、プリファレンスセンターで Strictly Necessary 以外の Cookie を無効にできます。

@@ -2,7 +2,7 @@
 title: チームメンバーソーシャルメディアポリシー
 description: チームメンバーソーシャルメディアポリシー
 twitter_image: "/images/opengraph/handbook/social-marketing/team-member-social-media-policy.png"
-twitter_image_alt: GitLab ソーシャルメディアポリシー
+twitter_image_alt: GitLab Social Media Policy
 upstream_path: /handbook/marketing/team-member-social-media-policy/
 upstream_sha: 1e195b58b9f249ff10bd0e705106c320fee86141
 translated_at: "2026-05-14T00:00:00Z"

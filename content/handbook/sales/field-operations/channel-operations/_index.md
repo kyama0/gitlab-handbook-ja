@@ -76,7 +76,7 @@ Ecosystem Operations で Issue をオープンするには、[New Issue](https:/
 
 #### 外部パートナーのサポートとコミュニケーション {#external-partner-support-and-communication}
 
-パートナー関連のリクエストに関するヘルプでパートナーやその他の外部ステークホルダーを含める場合は、partnersupport@gitlab.com にメールしてください。Ecosystem Operations のチームメンバーが、すべてのタイムゾーンで一日を通してキューとメールの受信トレイを監視しています。
+パートナー関連のリクエストに関するヘルプでパートナーやその他の外部ステークホルダーを含める場合は、 partnersupport@gitlab.com にメールしてください。Ecosystem Operations のチームメンバーが、すべてのタイムゾーンで一日を通してキューとメールの受信トレイを監視しています。
 
 #### Salesforce で Ecosystem Operations に連絡する {#reaching-out-to-ecosystem-operations-in-salesforce}
 

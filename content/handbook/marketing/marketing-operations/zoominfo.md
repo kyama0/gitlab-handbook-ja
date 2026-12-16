@@ -172,7 +172,7 @@ Salesforce ネイティブアプリは一度に 25 件のレコードをエク�
 
 参考: [marketing-operations#11833](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/work_items/11833)
 
-## SFDC アカウントエンリッチメント
+## SFDC アカウントエンリッチメント {#sfdc-account-enrichment}
 
 SFDC のアカウントオブジェクトは **Sales Operations** が所有しています。
 

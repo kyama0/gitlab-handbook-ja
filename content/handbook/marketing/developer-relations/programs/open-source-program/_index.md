@@ -28,7 +28,7 @@ GitLab のオープンソースプログラムは、[Developer Relations チー�
 これらの業務は Developer Relations の[チームロードマップ](https://gitlab.com/groups/gitlab-com/marketing/developer-relations/-/roadmap?state=all&sort=START_DATE_ASC&layout=MONTHS&timeframe_range_type=CURRENT_YEAR&progress=COUNT&show_progress=true&show_milestones=false&milestones_type=GROUP&show_labels=true)の一部としてトラッキングしています。
 詳細は [Developer Relations Programs オペレーショナルガイドライン](/handbook/marketing/developer-relations/programs/operational-guidelines/) を参照してください。
 
-## GitLab for Open Source プログラム
+## GitLab for Open Source プログラム {#gitlab-for-open-source-program}
 
 オープンソースプロジェクトに当社の最先端の機能を提供することで、[GitLab for Open Source プログラム](https://about.gitlab.com/solutions/open-source/)は、誰もが貢献できる世界を作るという GitLab のミッションを支えます。
 私たちは GitLab を、オープンソースプロジェクトが成長し繁栄するのに最適な場所にすべく支援します。

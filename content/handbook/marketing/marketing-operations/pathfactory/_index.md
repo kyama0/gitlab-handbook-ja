@@ -73,11 +73,11 @@ PathFactory for Sales は、Salesforce 内の PathFactory の拡張機能で、S
 
 エンゲージメントデータは、[PathFactory Analytics](/handbook/marketing/marketing-operations/pathfactory/#pathfactory-analytics) からのみダウンロード可能で、Salesforce 経由ではありません。
 
-## アクセス
+## アクセス {#access}
 
 マーケティングオペレーションチームは、各役割/機能に対して適切なレベルのアクセスをアクセスリクエストの管理とプロビジョニングを担当します。PathFactory はベースラインのエンタイトルメントとしてプロビジョニングされません。アクセスが必要な場合は、[Lumos App Store](https://app.lumosidentity.com/app_store) を介してリクエストし、アクセスが必要なビジネス上の理由を提供してください。特定の権限や役割の場合、アクセスがプロビジョニングされる前にトレーニングを受ける必要がある場合があります。
 
-### ユーザーロール
+### ユーザーロール {#user-roles}
 
 アクセスには 4 つのレベル - `Admin`、`Author`、`Reporter`、`Viewer`、`Uploader` - があり、GitLab 内の人物の役割とチーム機能に基づいて付与されます。すべてのアクセスレベルでは、ツール内の分析を表示できます。
 
@@ -90,7 +90,7 @@ PathFactory for Sales は、Salesforce 内の PathFactory の拡張機能で、S
 
 各ロールの機能の詳細については、[ナレッジベースの記事を参照してください](https://support.pathfactory.com/kb/overview-of-user-roles-in-pathfactory/)。
 
-### チームごとのエンゲージメントルール
+### チームごとのエンゲージメントルール {#rules-of-engagement-by-team}
 
 | チーム | ユーザーロール | エンゲージメントルール |
 | ---- | ---------- | ------------------- |
@@ -113,7 +113,7 @@ PathFactory for Sales は、Salesforce 内の PathFactory の拡張機能で、S
 1. [Success Series Webinars](https://customer.pathfactory.com/l/success-series-recordings)
 1. [Release Notes](https://support.pathfactory.com/?s=release+notes&ht-kb-search=1&lang=)
 
-## トレーニング
+## トレーニング {#training}
 
 1. [The Path to Understanding: Onboarding Training](https://customer.pathfactory.com/customer-onboarding)
 1. [Getting started ビデオシリーズ](https://support.pathfactory.com/kb/video-tutorials-for-getting-started-with-pathfactory-templated-experiences/)
@@ -158,7 +158,7 @@ PathFactory には、コンテンツライブラリ内の変更（更新され�
 
 これらの変更が行われた場合、それに応じて修正できるよう、[PathFactory 変更ログ](#changelog) に入力することも極めて重要です。
 
-## 変更ログ（Changelog）
+## 変更ログ（Changelog） {#changelog}
 
 定期的に、PathFactory および全体的なデータとレポートに影響を与えるプロセスに、重要な変更が加えられたり追加されたりします。そのため、[changelog](https://docs.google.com/document/d/1qd9X-V0WNBTklCKNYVRmjJtiOcPu6dZYkfJ2uuQt_Co/edit?usp=sharing) があります。PathFactory に重要な変更を加える `Author` アクセスを持つすべての人が、リンクされた Issue や関連する PathFactory リンクとともに、変更を変更ログに追加する必要があります。
 
@@ -182,7 +182,7 @@ PathFactory には、コンテンツライブラリ内の変更（更新され�
 
 [コンテンツライブラリ](/handbook/marketing/marketing-operations/pathfactory/content-library/) は、PathFactory にアップロードされたすべてのコンテンツが追加され、コンテンツトラックとエクスペリエンスで使用するためにタグ付けされる場所です。アセットは、PathFactory エクスペリエンスで利用される前に、まずコンテンツライブラリに存在する必要があります。
 
-## PathFactory キャンペーンツール
+## PathFactory キャンペーンツール {#pathfactory-campaign-tools}
 
 `Campaign Tools` の下で作成できる複数のタイプの PathFactory エクスペリエンスがあります:
 
@@ -192,7 +192,7 @@ PathFactory には、コンテンツライブラリ内の変更（更新され�
 1. Explore Pages - Explore Pages では、訪問者がコンテンツトラック内のすべてのコンテンツアセットを素早く表示できます。作成する各 `Explore Page` は、既存の `Target` または `Recommend` Content Track の上に構築されます。
 1. Website Promoters - ウェブサイトプロモーターを使用すると、ウェブサイトで PathFactory のコンテンツプロモーターのパワーを直接活用できます。目を引く CTA をコンテンツトラックに接続することで、興味のある関係者がコンテンツトラックを見つけて入る機会が増えます。
 
-## 命名規則
+## 命名規則 {#naming-conventions}
 
 ### アセット
 
@@ -247,7 +247,7 @@ PathFactory には、コンテンツライブラリ内の変更（更新され�
 1. ライブフォーム: `[LIVE] Language - Purpose - Marketo Form ID`（例: `[LIVE] Korean - Contact Us - 2963`）
 1. テストフォーム（MktgOps のみ）: `[TEST] Language - Purpose - Marketo Form ID`（例: `[TEST] English - PF<>Bizible - 2715`）
 
-## コンテンツトラック
+## コンテンツトラック {#content-tracks}
 
 新しいコンテンツトラックを作成する前に、どのタイプのコンテンツトラック（target vs. recommend）を作成するかを決定してください。以下の基準を使用して、最適なオプションを決定します:
 
@@ -283,7 +283,7 @@ PathFactory には、コンテンツライブラリ内の変更（更新され�
 1. 左パネルで、カスタム URL スラグをトラックの説明的なものに変更します（停止語なし、例: `ci-aware`）
 1. 右上の `Add content` ボタンをクリックして、トラックにアセットを追加します。コンテンツライブラリのウィンドウがポップアップします。トピック、タイプ、ファネルステージなどでコンテンツを素早く追加するには、上部の並べ替えオプションを使用します。PathFactory のコンテンツトラックは、コンテンツのビンジ（訪問者が 1 つのアセット以上を読んで、1 回の訪問でより速く自己教育することによって彼らをパイプラインで加速させる）を奨励することを目的としています。したがって、ベストプラクティスとして、トラックには 1 つ以上のアセットを含めるべきです。
 
-#### コンテンツトラック設定の構成
+#### コンテンツトラック設定の構成 {#configure-content-track-settings}
 
 1. **このステップをスキップしないでください！** コンテンツトラックの `custom URL slug` を設定します。アセットのカスタム URL スラグの作成については [指示に従ってください](/handbook/marketing/marketing-operations/pathfactory/content-library/)。
    - **重要:** すべてのコンテンツトラックは、トラックへの将来の変更がリンクを破壊し、ユーザーエクスペリエンスを破壊しないように、カスタム URL スラグで設定する必要があります。
@@ -295,7 +295,7 @@ PathFactory には、コンテンツライブラリ内の変更（更新され�
 1. `External Code` および `External ID 1` をデフォルト（`None`）のままにします。
 1. ライブ使用のために承認されたコンテンツトラックリンクを提供する前に、`Cookie Consent` をオンにしてください。
 
-#### プロモーター
+#### プロモーター {#promoters}
 
 [Promoters](https://support.pathfactory.com/kb/introduction-to-promoters/) は、訪問者がコンテンツトラックをナビゲートし、追加の推奨コンテンツを表示することを奨励するツールです。プロモーターはコンテンツトラックを通るガイドのようなものと考えてください。使用するプロモーターによって、コンテンツが訪問者にどのように、いつ提示されるかが決まります。以下の各機能の違いに注意してください。ライブする前に、各プロモーターをテストして、PathFactory エクスペリエンスの目標に最適なものを見つけられます。
 
@@ -443,7 +443,7 @@ PathFactory では、外部フォーム（外部 URL または Marketo から生
 
 1. recommend トラックリンクを使用するには、トラック内のアセットのいずれかをクリックし、右側のアセットウィンドウからリンクをコピーします。リンクを共有するために選択したアセットがユーザーに最初に表示されます。
 
-### PathFactory リンクへの UTM の追加
+### PathFactory リンクへの UTM の追加 {#appending-utms-to-pathfactory-links}
 
 1. まず、PF リンクに既存の疑問符 `?` があるかどうかを確認します。通常は 1 つあります。`?` がない唯一の場合は、カスタム URL を設定したときです。
 1. 疑問符 `?` がある場合は、まず PF リンクの末尾にアンパサンド `&` を追加し、その後に UTM を追加します。
@@ -613,7 +613,7 @@ Explore ページのコンテンツへのすべての変更は、Explore ペー�
 
 現在、`Visitor Session Webhook` を使用して Marketo に接続しています。`Visitor session` ウェブフックは、セッションデータでトリガーされます。`visitor session` は、訪問者がコンテンツトラックに到着したときに開始され、その訪問者がコンテンツとのエンゲージメントを停止してから 30 分後に終了します。このウェブフックは、訪問者セッションが終了するとトリガーされます。これは、訪問者がコンテンツとのエンゲージメントを終了してから 30 分後に、ウェブフックがトリガーされ、Marketo にデータが送信されることを意味します。このウェブフックを通じて送信されるデータは、セッション中の訪問者がコンテンツトラックとその中のコンテンツアセットに対して持っていたエンゲージメントレベルの概要を提供します。
 
-### PathFactory スコアリング
+### PathFactory スコアリング {#pathfactory-scoring}
 
 PathFactory は、コンテンツタイプ別にアセットを表示するために費やした時間に基づいて、人物にスコアを適用します。PathFactory スコアは [Marketo の Behavior スコア](/handbook/marketing/marketing-operations/marketo/#behavior-scoring) に組み込まれます。
 
@@ -680,7 +680,7 @@ Salesforce および Marketo で利用可能なカスタム PathFactory フィ�
 
 PathFactory には、コンテンツの全体的な有効性を示すさまざまな分析とレポートが用意されています。詳細は [こちら](/handbook/marketing/marketing-operations/pathfactory/pathfactory-analytics) をご覧ください。
 
-## iFrames について
+## iFrames について {#about-iframes}
 
 iframe（インラインフレーム）は、ウェブサイト上の別の HTML ドキュメント内に HTML ドキュメントを埋め込むために使用されるタグ `<iframe> </iframe>` です。iframe HTML 要素は、広告などの別のソースからのコンテンツをウェブページに挿入するために使用できます。
 

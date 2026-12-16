@@ -1158,7 +1158,7 @@ Deal Desk は Sales、Legal、Revenue と密に協力し、すべてのブッキ
 
 #### 廃止（返金）商談の作成 {#creating-decommission-opportunties}
 
-Deal Desk は、Sales Assisted と Web Direct の両方の注文に対して Decommission（返金）商談 を作成します。すべての返金リクエストは AR チーム（AR@gitlab.com）に送るべきです。承認されると、AR チームは Sales Support（Deal Desk）にタグして返金商談の作成を依頼します。次に Deal Desk が Billing Ops チームに連絡し、Billing Ops チームが Zuora で返金を処理します。
+Deal Desk は、Sales Assisted と Web Direct の両方の注文に対して Decommission（返金）商談 を作成します。すべての返金リクエストは AR チーム(AR@gitlab.com)に送るべきです。承認されると、AR チームは Sales Support（Deal Desk）にタグして返金商談の作成を依頼します。次に Deal Desk が Billing Ops チームに連絡し、Billing Ops チームが Zuora で返金を処理します。
 
 #### Salesforce Contact レコードに「GitLab Admin」を追加する {#adding-gitlab-admin-to-a-salesforce-contact-record}
 

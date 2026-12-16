@@ -72,7 +72,7 @@ lastmod: "2026-12-01T02:16:55Z"
 | UPA | Ultimate Parent Account |
 | Won Opportunity | GitLab を購入するための契約に署名済み |
 
-## カスタマーライフサイクル
+## カスタマーライフサイクル {#customer-lifecycle}
 
 カスタマーライフサイクルは、見込み顧客が GitLab について学び、セールスおよびマーケティングチームと交流する過程で進む、さまざまなマイルストーンを追跡するために使われる用語です。
 各後続のマイルストーンは前のマイルストーンのサブセットであり、GitLab を知らない状態から GitLab の顧客（およびファン）になるまでの進捗を表します。
@@ -162,7 +162,7 @@ Sales セグメンテーションは、`Account Demographics: Max Family Employe
 
 Mid-Market のアカウントは、[MM Key Account として、または MM Territory AE に属する](/handbook/sales/commercial/#mid-market-roles) として管理されます。
 
-### Sales Segment と階層レビュープロセス
+### Sales Segment と階層レビュープロセス {#sales-segment-and-hierarchy-review-process}
 
 従業員数、アカウントアドレス、アカウントオーナーシップが誤っていると考えられる場合の問題に対処するには、[Sales Operations プロセス](/handbook/sales/field-operations/sales-operations/#what-if-tsp-is-wrong-how-can-i-request-a-change) に従って `Account Demographics` フィールドの更新を依頼し、アカウントはエンゲージメントルールに従ってレビューされます。
 
@@ -243,7 +243,7 @@ Commercial Sales チームでは、Account オブジェクトのフィールド�
 
 Lead と Contact ステータスの詳細は、[marketing operations handbook](/handbook/marketing/marketing-operations/#lead-and-contact-statuses) で確認できます。
 
-#### ルーティング
+#### ルーティング {#routing}
 
 ルーティングは `Sales Segmentation`、`Region`、`Global Account Ownership` によって決定されます。Lean Data によるルーティングは、レコードが 30 ポイント以上ある場合に行われます。これは、レコードが少なくとも 1 つのコンテンツに関与したか、価値の高いページを訪問したことを意味します。
 
@@ -344,7 +344,7 @@ Salesforce でオポチュニティオーナーを変更できるのは、Sales 
 
 - **注意**: 承認されたプロファイル（上記）のみが、SFDC のレイアウトでオーナーを変更するための適切なボタンを持っています。ボタンはクリックされると正しいデフォルトの動作を自動選択します。
 
-### Salesforce での Contact オーナーシップの変更
+### Salesforce での Contact オーナーシップの変更 {#changing-contact-ownership-in-salesforce}
 
 Contact オーナーシップは以下のルールに従います。この Contact オーナーシップは [Salesforce の自動プロセス](/handbook/sales/field-operations/sales-systems/gtm-technical-documentation/#contact-ownership) によって維持されているため、更新できません。
 
@@ -395,7 +395,7 @@ Contact `Phone` を持っていない場合、Account `Phone` で代用しない
 1. 新しいレコードを作成する前に、データベースで重複を検索してください。
 1. レコードをマージする場合、最初に作成されたレコードの `Initial Source` を保持してください。
 
-#### Contact Roles でオポチュニティにコンタクトを一括作成する
+#### Contact Roles でオポチュニティにコンタクトを一括作成する {#mass-create-contacts-on-opportunities-with-contact-roles}
 
 このプロセスは、アカウント用に全く新しいコンタクトを作成し、それらをオポチュニティとも関連付ける必要があるという特殊なケースに固有のものです。
 このプロセスを使用する例としては、特定のオポチュニティのデモ中にアカウントで複数の新しいコンタクトに会った場合です。
@@ -564,7 +564,7 @@ Sales アカウントリーダー/エグゼクティブは、60 日以内に次�
 マネージャーは、「NEXT STEP DATE」フィールドを使用して、IQM が行われたがオポチュニティが新しいステージに移動していないかどうかを判断できる必要があります。
 オポチュニティは IQM から 48 時間以内に新しいステージに移動する必要があります。
 
-### オポチュニティの作成方法
+### オポチュニティの作成方法 {#how-to-create-an-opportunity}
 
 オポチュニティは Salesforce で以下の方法で作成できます: a) LEAD を CONTACT に変換するとき、b) CONTACT から。
 **すべてのオポチュニティ**は、オポチュニティの作成方法にかかわらず、ステージ = `0-Pending Acceptance` で作成する必要があります。
@@ -695,14 +695,14 @@ Sales アカウントリーダー/エグゼクティブは、60 日以内に次�
 1. `Next` をクリックすれば完了です！子の Professional Services オポチュニティが送信されると作成されます。また、scoping issue、estimation spreadsheet、proposal template はすべて自動的に作成されクロスリンクされます！
 1. 見積もりを作成するには、[Creating Quotes](/handbook/sales/field-operations/sales-operations/deal-desk/#quoting-professional-services) Deal Desk ページを参照してください。
 
-#### オポチュニティを共有する方法
+#### オポチュニティを共有する方法 {#how-to-share-an-opportunity}
 
 1. 共有したい SFDC のオポチュニティレコードで、`Opportunity Teams` セクションに移動し、`Add` ボタンをクリックします。
 1. 共有したいユーザー、Team Role、Opportunity Access を追加します。
 1. Save
 1. Opportunity Owner（またはそのマネージャー）のみが、Opportunity Team メンバーを追加できます。
 
-#### オポチュニティの Sales Qualified Source を追跡する
+#### オポチュニティの Sales Qualified Source を追跡する {#tracking-sales-qualified-source-in-the-opportunity}
 
 Sales Qualified Source は、パイプライン作成、リード変換、セールスサイクル、変換率を分析する際に使用される次元です。
 Sales Qualified Source は、オリジナルソース（イベント、キャンペーンなど）をキャプチャするオポチュニティのリードソースとは異なる場合があります。

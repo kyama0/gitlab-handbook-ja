@@ -225,7 +225,7 @@ GitLab の CD ケイパビリティを示す短いデモのコレクションで
 - **ソリューション:** GitLab Premium（CI/CD）
 - **結果:** 以前は 40 分から 1 時間かかっていた作業が、わずか 6 分で完了するようになりました。
 - **セールスセグメント:** SMB
-- **Safe Deployments**（https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/51235）
+- **Safe Deployments**(https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/51235)
 
 #### Athlinksx
 

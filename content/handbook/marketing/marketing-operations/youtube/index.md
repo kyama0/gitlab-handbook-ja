@@ -48,7 +48,7 @@ GitLab チーム内のすべての人が、ミーティングやイベントを 
 1. アクセシビリティを向上させるために、[ライブトランスクリプションを有効](/handbook/eta/corporate-it/end-user-services/supported-apps/zoom/zoom-additional-config/#enable-captions-and-live-transcription)にしてください。
 1. **YouTube 動画の説明には機密情報を含めないでください。[非公開動画の説明が公開動画にも反映されてしまう](https://gitlab.com/gitlab-com/business-ops/team-member-enablement/issue-tracker/-/issues/809)バグがあるためです**
 
-### Zoom でのライブストリーム
+### Zoom でのライブストリーム {#livestream-with-zoom}
 
 1. GitLab Unfiltered YouTube チャンネルへのアクセス権を持っていることを確認します。これは、[GitLab Unfiltered アカウント](/handbook/marketing/marketing-operations/youtube/#unable-to-view-a-video-on-youtube)でサインインできることを確認することで確認できます。GitLab Unfiltered で非公開動画にアクセスできない場合は、[アクセス手順](/handbook/marketing/marketing-operations/youtube/#access)に従い、左上隅でサインインしているユーザーが GitLab Unfiltered であり、業務用または個人用のメールアドレスでないことを再確認してください。
 
@@ -102,7 +102,7 @@ GitLab チーム内のすべての人が、ミーティングやイベントを 
 1. Sources ツールから「Video Capture Device」として Web カメラを追加します:
     ![OBS に Web カメラを追加](/images/marketing/marketing-operations/youtube/obs_video_source.png)
 
-## すべて投稿する
+## すべて投稿する {#post-everything}
 
 機密情報を含まないものはすべて YouTube に投稿します。
 これは以下の点で役立つことがわかりました:
