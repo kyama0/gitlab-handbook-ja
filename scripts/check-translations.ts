@@ -23,7 +23,7 @@ function loadPage(file: string, manifest: Manifest, base: string) {
   const source = [file, legacy].find(p => names.includes(p));
   if (!source) throw new Error(`${sha} に原文がありません`);
   const text = upstream('show', `${sha}:${source}`);
-  const original = splitPage(text);
+  const original = splitPage(text, { upstream: true });
   const entry = manifest.entries[file] ?? manifest.entries[source];
   if (!entry) throw new Error('manifest エントリがありません');
   const errors: string[] = [];
@@ -45,7 +45,7 @@ function loadPage(file: string, manifest: Manifest, base: string) {
   require(typeof fm.stale === 'boolean', 'stale');
   require(typeof fm.translator === 'string' && fm.translator.trim(), 'translator');
   for (const [key, value] of Object.entries(original.fm)) {
-    if (key === 'title' || key === 'description') require(key in fm && (!value || fm[key]), key);
+    if (['title', 'description'].includes(key.toLowerCase())) require(key in fm && (!value || fm[key]), key);
     else if (key === 'aliases' && Array.isArray(value)) {
       const aliases = fm.aliases;
       require(Array.isArray(aliases) && value.every(a => aliases.includes(a)), key);

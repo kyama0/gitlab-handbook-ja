@@ -6,7 +6,31 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { comparePages, inspectHTML, prepare, renderMarkdown, resolveFragment } from './lib/translation-checks.ts';
+import { comparePages, inspectHTML, prepare, renderMarkdown, resolveFragment, splitPage } from './lib/translation-checks.ts';
+
+test('allow a wrapped upstream description without relaxing translation or metadata parsing', () => {
+  const source = '---\ntitle: Test\ndescription: "Some text\non two lines."\nweight: 2\n---\nBody';
+  const { fm, body } = splitPage(source, { upstream: true });
+  assert.deepEqual(fm, { title: 'Test', description: 'Some text on two lines.', weight: 2 });
+  assert.equal(body, 'Body');
+  assert.throws(() => splitPage(source));
+  assert.throws(() => splitPage(source.replace('lines."', 'lines.'), { upstream: true }));
+  assert.throws(() => splitPage(source.replace('description:', 'aliases:'), { upstream: true }));
+});
+
+test('line endings alone do not change the contents of a code block', () => {
+  assert.equal(check('~~~json\r\n{}\r\n~~~', '~~~json\n{}\n~~~'), '');
+  assert.match(check('~~~json\r\n{}\r\n~~~', '~~~json\n[]\n~~~'), /コードブロック/);
+});
+
+test('card footers and figure alt text allow translations, but not missing labels or changed paths', () => {
+  const en = '{{% card footer="Caption" %}}\n{{< figure src="pic.png" alt="Example" >}}';
+  const ja = '{{% card footer="説明" %}}\n{{< figure src="pic.png" alt="例" >}}';
+  assert.deepEqual(prepare(ja).shortcodes, prepare(en).shortcodes);
+  for (const attr of ['footer="説明"', 'alt="例"', 'pic.png']) {
+    assert.notDeepEqual(prepare(ja.replace(attr, '')).shortcodes, prepare(en).shortcodes);
+  }
+});
 
 function check(en: string, ja: string, incoming: string[] = []) {
   const [a, b] = [en, ja].map(prepare);
@@ -81,7 +105,7 @@ test('CLI checks the pinned blob, alias, timestamps, translator, manifest, and i
     mkdirSync(path.join(cwd, 'content/handbook'), { recursive: true });
     git(cwd, 'init', '-q');
   }
-  const source = '---\ntitle: Guide\n---\n## Roles\n';
+  const source = '---\nTitle: Guide\ndescription: "A guide\nto roles."\n---\n## Roles\n';
   writeFileSync(path.join(upstream, legacy), source);
   git(upstream, 'add', legacy);
   git(upstream, 'commit', '-qm', 'source');
@@ -94,7 +118,8 @@ test('CLI checks the pinned blob, alias, timestamps, translator, manifest, and i
   const saveEntry = () => writeFileSync(manifest, JSON.stringify({ entries: { [legacy]: entry } }));
   saveEntry();
   const ja = `---
-title: ガイド
+Title: ガイド
+description: 役割の説明
 translator: claude
 upstream_path: /handbook/guide.html/
 upstream_sha: ${sha}
@@ -116,12 +141,12 @@ stale: false
     { cwd: root, encoding: 'utf8' });
   const ok = run();
   assert.equal(ok.status, 0, ok.stderr);
-  writeFileSync(target, ja.replace('claude', 'codex').replace(' {#roles}', ''));
+  writeFileSync(target, ja.replace('claude', 'codex').replace(' {#roles}', '').replace('Title:', 'title:'));
   entry.input_hash = 'incorrect';
   saveEntry();
   const bad = run();
   assert.equal(bad.status, 1);
-  for (const issue of ['#roles', '初訳者', 'input_hash']) assert.ok(bad.stderr.includes(issue), bad.stderr);
+  for (const issue of ['#roles', '初訳者', 'input_hash', 'Title']) assert.ok(bad.stderr.includes(issue), bad.stderr);
   writeFileSync(target, ja.replace(sha, 'a'.repeat(40)));
   const missing = run();
   assert.equal(missing.status, 1);

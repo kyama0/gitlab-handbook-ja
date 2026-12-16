@@ -6,11 +6,22 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { parse } from 'yaml';
 
-export function splitPage(text: string) {
+export function splitPage(text: string, options: { upstream?: boolean } = {}) {
   const match = /^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/.exec(text);
   if (!match) throw new Error('YAML frontmatter がありません');
-  return { fm: parse(match[1]) as Record<string, unknown>, body: text.slice(match[0].length) };
+  // Some upstream descriptions wrap a quoted string at column one. Hugo accepts
+  // them, but the YAML parser requires indentation on the continuation line.
+  // Only adjust the input to the parser, never the blob used for hashing.
+  const yaml = options.upstream
+    ? match[1].replace(/^(description:[ \t]*"[^"\r\n]*\r?\n)(?=[^\s":][^"\r\n]*"[ \t]*\r?$)/gm, '$1  ')
+    : match[1];
+  return { fm: parse(yaml) as Record<string, unknown>, body: text.slice(match[0].length) };
 }
+
+const localizedAttribute = new Map([
+  ['panel', 'header'], ['details', 'summary'], ['alert', 'title'],
+  ['figure', 'alt'], ['card', 'footer'],
+]);
 
 export function prepare(body: string) {
   const shortcodes: string[] = [];
@@ -18,7 +29,7 @@ export function prepare(body: string) {
   const md = body.replace(/<!-- include omitted: (\S+) .*?-->/g, '{{% include "$1" %}}')
     .replace(/\{\{(?:<[\s\S]*?>|%[\s\S]*?%)\}\}/g, tag => {
       const name = /^\{\{[<%]\s*(\S+)/.exec(tag)?.[1];
-      const label = name === 'panel' ? 'header' : name === 'details' ? 'summary' : name === 'alert' ? 'title' : null;
+      const label = name && localizedAttribute.get(name);
       // Only mask the visible label, never the quotes, color, path or other parameters.
       shortcodes.push(label
         ? tag.replace(new RegExp(`(\\s${label}=)"(?:[^"\\\\]|\\\\.)+"`), '$1"…"')
@@ -73,7 +84,7 @@ export function inspectHTML(html: string) {
     if (link) links.push(link);
     if (image) images.push(image);
   }
-  const code = [...html.matchAll(/<pre\b[^>]*>([\s\S]*?)<\/pre>/g)].map(m => m[1]);
+  const code = [...html.matchAll(/<pre\b[^>]*>([\s\S]*?)<\/pre>/g)].map(m => m[1].replaceAll('\r\n', '\n'));
   return { structure, ids, headings, links: links.sort(), images: images.sort(), code };
 }
 
