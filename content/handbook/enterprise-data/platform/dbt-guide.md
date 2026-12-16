@@ -205,7 +205,7 @@ eval "$(pyenv init -)"
 
 #### SQLFluff リンター {#sqlfluff-linter}
 
-私たちは、コードに [SQL スタイルガイド](/handbook/enterprise-data/platform/sql-style-guide/)を強制するために SQLFluff を使用しています。ドキュメントにあるリンターの実行方法に加えて、dbt 仮想環境内では `make lint-models` を使えます。デフォルトでは `lint-models` プロセスはすべての変更された sql ファイルをリントしますが、`MODEL` 変数を使って特定の sql ファイルをリントでき、`FIX` 変数を使ってリンターの fix コマンドを実行して sql ファイルに変更を加えることができます。
+私たちは、コードに [SQL スタイルガイド](/handbook/enterprise-data/platform/sql-style-guide/)を強制するために SQLFluff を使用しています。ドキュメントにあるリンターの実行方法に加えて、dbt 仮想環境内では `make lint-models` を使えます。デフォルトでは `lint-models` プロセスはすべての変更された sql ファイルをリントしますが、`MODEL` 変数を使って特定の sql ファイルをリントでき、`FIX` 変数を使ってリンターの fix コマンドを実行して sql ファイルに変更を加えられます。
 
 ```console
 ~/repos/analytics/transform/snowflake-dbt

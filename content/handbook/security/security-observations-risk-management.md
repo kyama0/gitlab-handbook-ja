@@ -57,7 +57,7 @@ lastmod: "2026-12-14T10:54:21-08:00"
 | **高（Priority 2）** | VP レベル | VP レベル（発信元のセキュリティチームから） |
 | **重大（Priority 1）** | VP レベル | VP レベル（発信元のセキュリティチームから） |
 
-## 手順
+## 手順 {#procedure}
 
 USRM のワークフローは以下の通りです:
 
@@ -86,11 +86,11 @@ Security の各チームには、独自に定義されたワークフローが�
 
 **主要なガイドライン:**
 
-- 既存の Issue テンプレートを持つチームは、必要なすべての USRM フィールドとラベルが含まれている場合は、そのまま使用を続けることができます
+- 既存の Issue テンプレートを持つチームは、必要なすべての USRM フィールドとラベルが含まれている場合は、そのまま使用を続けられます
 - 既存のテンプレートがないソースには USRM テンプレートを使用すべきです
 - 使用されるテンプレートにかかわらず、すべての発見事項には追跡とレポート作成のために必要な USRM ラベルが含まれている必要があります
 
-#### 発見事項記述のドラフト作成ガイダンス
+#### 発見事項記述のドラフト作成ガイダンス {#drafting-finding-description-guidance}
 
 記述には、発見事項に関する誰が、何を、いつ、どこで、なぜ、どのように、を含めるべきです。レビューステップとして、この発見事項について何も知らなかった場合、その発見事項、特定された方法、および目標への影響を理解できるでしょうか？以下の 4Cs モデルの活用を検討してください:
 
@@ -99,7 +99,7 @@ Security の各チームには、独自に定義されたワークフローが�
 - Cause - 観察事項の根本原因
 - Consequence - 目標／資産への実際または潜在的な影響
 
-Prod Sec 部門の追加の役立つリスクドラフト作成ガイダンスは [こちら](/handbook/security/product-security/security-platforms-architecture/risk-register/well-articulated-prodsec-risks/#what-makes-a-well-articulated-risk) で見つけることができます。
+Prod Sec 部門の追加の役立つリスクドラフト作成ガイダンスは [こちら](/handbook/security/product-security/security-platforms-architecture/risk-register/well-articulated-prodsec-risks/#what-makes-a-well-articulated-risk)で確認できます。
 
 #### 必須ラベル {#required-labels}
 
@@ -199,7 +199,7 @@ Prod Sec 部門の追加の役立つリスクドラフト作成ガイダンス�
 - 達成可能 – 利用可能なリソース、スキル、制約を考慮した現実的なもの。
 - 実行可能 – 何を、誰によって、いつ行う必要があるかを明確に述べる。
 
-Red Team の追加の役立つガイダンスは [こちら](/handbook/security/security-operations/red-team/how-we-operate/#security-recommendations-across-gitlab) で見つけることができます。
+Red Team の追加の役立つガイダンスは [こちら](/handbook/security/security-operations/red-team/how-we-operate/#security-recommendations-across-gitlab)で確認できます。
 
 ### 修復計画
 
@@ -429,7 +429,7 @@ Finding Coordinator は、発見事項がアクティブで最新の状態を保
 
 ---
 
-#### USRM ラベルリファレンス
+#### USRM ラベルリファレンス {#usrm-label-reference}
 
 | ラベル | 適用する時 | 削除する時 |
 |-------|---------------|----------------|
@@ -440,7 +440,7 @@ Finding Coordinator は、発見事項がアクティブで最新の状態を保
 
 ---
 
-#### 必須 USRM 発見事項ポリシー
+#### 必須 USRM 発見事項ポリシー {#required-usrm-finding-policies}
 
 USRM 発見事項の品質を改善し、エスカレーションを可能にするため、以下のチェックが自動化（トリアージボット）またはエージェントによって定期的に実施されます:
 

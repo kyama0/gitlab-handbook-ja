@@ -17,7 +17,7 @@ GitLab は数多くのマイルストーンを達成しており、透明性は�
 
 また、私たちの CREDIT 価値観と一致して、これは生きたフレームワークであり、GitLab の進化の過程で得た教訓に基づいてこのフレームワークを継続的にイテレーションしていきます。
 
-貢献することで、チームメンバーは GitLab が [CREDIT](/handbook/company/operating-principles/#acknowledging-credit) 価値観を前面と中心に保ちながら、透明性を引き続き優先できるよう支援することになります。ご質問がある場合は、[#safe](https://gitlab.slack.com/archives/C01UZQ63WFQ) Slack チャンネルで聞いてください。[#safe](https://gitlab.slack.com/archives/C01UZQ63WFQ) Slack チャンネルに連絡する際は、それが公開チャンネルであるため機密情報を含めないようにしてください。代わりに、法務チームからの返答を待ち、機密情報は DM で法務チームと共有することができます。
+貢献することで、チームメンバーは GitLab が [CREDIT](/handbook/company/operating-principles/#acknowledging-credit) 価値観を前面と中心に保ちながら、透明性を引き続き優先できるよう支援することになります。ご質問がある場合は、[#safe](https://gitlab.slack.com/archives/C01UZQ63WFQ) Slack チャンネルで聞いてください。[#safe](https://gitlab.slack.com/archives/C01UZQ63WFQ) Slack チャンネルに連絡する際は、それが公開チャンネルであるため機密情報を含めないようにしてください。代わりに、法務チームからの返答を待ち、機密情報は DM で法務チームと共有できます。
 
 法的なレビューが必要なすべての資料については、[資料法的レビュープロセス](/handbook/legal/materials-legal-review-process)を参照してください。
 

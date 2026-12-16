@@ -83,7 +83,7 @@ Security Research プロジェクトライフサイクルは、研究課題の�
 
 ### Lightbulb アイデア {#lightbulb-ideas}
 
-Lightbulb アイデアは Security Research プロジェクトの最初のステップです。これらは、調査する価値があり、ビジネス目標と広く整合していると私たちが信じる、ひらめきを得た [研究課題](https://en.wikipedia.org/wiki/Research_question)です。Lightbulb アイデアには `~security-research::lightbulb` ラベルが付けられ、オープンな Lightbulb アイデアはチームロードマップを形作るのに役立てるため、Security Research の同期会議中に議論されます。Lightbulb アイデアは、Security Research チームと提携することに興味のある誰でも開くことができます。
+Lightbulb アイデアは Security Research プロジェクトの最初のステップです。これらは、調査する価値があり、ビジネス目標と広く整合していると私たちが信じる、ひらめきを得た [研究課題](https://en.wikipedia.org/wiki/Research_question)です。Lightbulb アイデアには `~security-research::lightbulb` ラベルが付けられ、オープンな Lightbulb アイデアはチームロードマップを形作るのに役立てるため、Security Research の同期会議中に議論されます。Lightbulb アイデアは、Security Research チームと提携することに興味のある誰でも開けます。
 
 Lightbulb アイデアには `~security-research::lightbulb` ラベルが付けられます。プロジェクトの目標を整合させ伝えるために、`~Security Focus::` および `~Project Goal::` スコープラベルが使用されます。Lightbulb の Issue 作成時には、各グループから 1 つのラベルを適用する必要があります。詳細については [チームラベル](#team-labels)を参照してください。
 

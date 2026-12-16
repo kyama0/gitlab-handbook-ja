@@ -130,7 +130,7 @@ ProdSecEng は、機能を長期的に所有する Engineering チームへ引�
 
 1. 機能が長期的な所有の基準を満たしていることを、所有する Engineering チームと確認する
 1. 機能をフィーチャーフラグの背後で出荷した場合、フラグの削除と一般提供の計画について所有チームと連携する
-1. 残りのコンテキスト（ドキュメント、ADR、既知の Issue、パフォーマンスデータ）を移管する
+1. まだ共有していない背景情報（ドキュメント、ADR、既知の問題、パフォーマンスデータ）を引き継ぐ
 1. 該当する場合は、機能が製品に統合されたことを反映するように[ツールインベントリ](https://internal.gitlab.com/handbook/security/product_security/product_security_engineering/)を更新する
 
 **アウトプット**
@@ -152,7 +152,7 @@ ProdSecEng は、機能を長期的に所有する Engineering チームへ引�
 
 以下のワークフローは、ProdSecEng の既存のカスタムツールに関するコミットメントに適用されます。2026 年 7 月 1 日以降、新しいカスタムツールのリクエストは受け付けていません。これらのワークフローは、移行期間中の参照用としてここに保持されています。チームの現在のミッションについては、[ProdSecEng チーム憲章](/handbook/security/product-security/security-platforms-architecture/product-security-engineering/)を参照してください。
 
-### インテークワークフロー
+### インテークワークフロー {#intake-workflow}
 
 インテークワークフローは、チームが ProdSecEng の支援を求めるツールおよび自動化作業の入口でした。新規ツールのリクエストと、既存ツールの引き継ぎを対象としていました。ProdSecEng は各リクエストを評価し、構築、延期、リダイレクト、廃止のいずれを行うかを判断して、その判断を記録していました。
 

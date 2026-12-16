@@ -240,7 +240,7 @@ python3 gitnventory.py [--dry-run] [--logging [print/logging]] [--report_folder 
 
 ✅ **やること**:
 
-- プラットフォームに影響を与える可能性のある[既知の Issue](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)がある場合は、臨時のアップグレードを行う
+- プラットフォームに影響するおそれのある[既知の問題がある場合](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)は、臨時のアップグレードを行う
 - 🐍 `Python` パッケージをメジャーバージョン変更へアップグレードする場合、イメージ内で有効な Python バージョンとの互換性を確認する。衝突が発生する可能性があります。
 - インストール / アップグレードしたい 🐍 `Python` パッケージが安全であり、悪意のあるコードを含んでいないか確認する
 - 他のパッケージとの後方互換性を常に確認する _（プロジェクト内の pipeline が、イメージビルド中にここを支援します）_。

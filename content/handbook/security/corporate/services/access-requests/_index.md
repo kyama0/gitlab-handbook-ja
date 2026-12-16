@@ -38,7 +38,7 @@ lastmod: "2026-07-08T11:09:01-04:00"
 
 - 私たちは、ロールベースのエンタイトルメントテンプレートからすべての SOX アプリケーションを削除することにしました。したがって、SOX 対象システムに対して要求されるアクセスは、私たちの[ハンドブック](/handbook/security/corporate/end-user-services/access-requests/access-requests/#how-do-i-choose-which-template-to-use)で概説されている標準の A/R プロセスに従う必要があります。これによって、これまでロールベースのエンタイトルメントを通じて自動的に付与されていたアクセスは、今後は標準の A/R を通じてリクエストする必要があり、承認が適切に取得されることを確実にします。
 
-- 既存のテンプレートを編集する場合や新しいテンプレートを作成する場合、ロールベースのアクセステンプレートにいかなる種類のアクセスも含めないでください。SOX アプリケーションの完全なリストは[こちら](https://gitlab.com/groups/gitlab-com/internal-audit/-/wikis/IT-General-Controls)で見つけることができます。
+- 既存のテンプレートを編集する場合や新しいテンプレートを作成する場合、ロールベースのアクセステンプレートにいかなる種類のアクセスも含めないでください。SOX アプリケーションの完全なリストは[こちら](https://gitlab.com/groups/gitlab-com/internal-audit/-/wikis/IT-General-Controls)で確認できます。
 
 ## ヘルプが必要ですか？
 

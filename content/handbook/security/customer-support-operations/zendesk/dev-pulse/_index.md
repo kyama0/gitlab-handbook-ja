@@ -45,7 +45,7 @@ Dev Pulse のコンポーネントは次のとおりです:
 - 1 つのトリガー
 - 1 つの Webhook
 
-Dev Pulse から直接派生したものではありませんが、全体として[problem チケットおよび incident チケット](https://support.zendesk.com/hc/en-us/articles/4408835103898-Working-with-problem-and-incident-tickets)を活用しています。バグや機能リクエストの場合、「親」となる problem チケットが作成されます。この problem チケットを使うことで、添付されたすべての incident チケットを更新して 1 つの一括更新と解決を行うことができます。
+Dev Pulse から直接派生したものではありませんが、全体として[problem チケットおよび incident チケット](https://support.zendesk.com/hc/en-us/articles/4408835103898-Working-with-problem-and-incident-tickets)を活用しています。バグや機能リクエストの場合、「親」となる problem チケットが作成されます。この problem チケットを使うことで、添付されたすべての incident チケットを更新して 1 つの一括更新と解決を行えます。
 
 ### Dev Pulse の使用方法 {#how-do-i-use-dev-pulse}
 

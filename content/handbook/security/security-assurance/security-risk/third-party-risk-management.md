@@ -31,7 +31,7 @@ GitLab の Security Third Party Risk Management (TPRM) プログラムは、GitL
 GitLab の Security TPRM プログラムは、[調達](/handbook/finance/procurement/)プロセスに統合された 3 つのコンポーネントを含んでいます。
 
 1. サードパーティがデータプライバシーとセキュリティを実施する保護策を実装することを保証するためのデューデリジェンスの実施
-    - この活動は、私たちのセキュリティアセスメントプロセスを通じて実行されます。私たちの TPRM アセスメントレポートテンプレートのオープンソース版は、[Open Source Security Hub](https://gitlab.com/gitlab-security-oss/risk-mgmt/tprm-templates)で見つけることができます。
+    - この活動は、私たちのセキュリティアセスメントプロセスを通じて実行されます。私たちの TPRM アセスメントレポートテンプレートのオープンソース版は、[Open Source Security Hub](https://gitlab.com/gitlab-security-oss/risk-mgmt/tprm-templates)で確認できます。
 1. これらの保護策を実装することをサードパーティに [契約上](/handbook/finance/procurement/#3-contracting)義務付ける
 1. サードパーティの保護策と契約された規定の遵守をモニタリングする
     - 高リスクの特定のサードパーティは年次でレビューされ、低リスクのものはこの文書内でさらに定義された間隔でレビューされます。
@@ -46,7 +46,7 @@ GitLab の Security TPRM プログラムは、[調達](/handbook/finance/procure
 
 ### オンコールローテーション {#on-call-rotation}
 
-TPRM エンジニアは、ベンダーの取り込みと TPRM の問い合わせを管理するために週単位でオンコール業務に割り当てられます。チームメンバーは、緊急の問い合わせのために Slack または GitLab Issue 内でオンコールエンジニアをタグ付けすることをお勧めします。オンコールカレンダーは [こちら](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-risk-team/third-party-vendor-security-management/-/blob/master/oncall.yaml)で見つけることができます。
+TPRM エンジニアは、ベンダーの取り込みと TPRM の問い合わせを管理するために週単位でオンコール業務に割り当てられます。チームメンバーは、緊急の問い合わせのために Slack または GitLab Issue 内でオンコールエンジニアをタグ付けすることをお勧めします。オンコールカレンダーは [こちら](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-risk-team/third-party-vendor-security-management/-/blob/master/oncall.yaml)で確認できます。
 
 ### サポート {#support}
 
@@ -101,7 +101,7 @@ Security Risk は、コンプライアンスを維持し、適切な監視を確
 <details>
 <summary markdown="span">プロフェッショナルサービス</summary>
 
-GitLab には、Orange または Red データにアクセスするすべての個人が、GitLab 管理デバイスの発行、または、適切なエンドポイントセキュリティコントロールが整備されていることを保証するための TPRM レビューの実施のいずれかにより、十分なエンドポイントコントロールの対象となることを保証する義務があります。プロフェッショナルサービスファームは、彼らのセキュリティ環境について十分なドキュメンテーションを提供できることが多いため、十分な保証が得られたら、彼らのエンドポイントに依存することができます。十分に文書化されたエンドポイントコントロールを持たない独立した請負業者やファームには、IT によって GitLab 管理エンドポイントが提供されます。
+GitLab には、Orange または Red データにアクセスするすべての個人が、GitLab 管理デバイスの発行、または、適切なエンドポイントセキュリティコントロールが整備されていることを保証するための TPRM レビューの実施のいずれかにより、十分なエンドポイントコントロールの対象となることを保証する義務があります。プロフェッショナルサービスファームは、彼らのセキュリティ環境について十分なドキュメンテーションを提供できることが多いため、十分な保証が得られたら、彼らのエンドポイントに依存できます。十分に文書化されたエンドポイントコントロールを持たない独立した請負業者やファームには、IT によって GitLab 管理エンドポイントが提供されます。
 
 プロフェッショナルサービスベンダーを評価する際に活用すべき高レベルの推奨事項については、以下を参照してください。
 
@@ -268,7 +268,7 @@ GitLab は、サービスプロバイダーの内部統制環境の設計およ�
 
 一部のベンダーのコントロール目的は、GitLab によるサポートコントロールの適切な設計と実装なしには達成できず、これらはベンダーの SOC 2 レポート内で補完的利用組織のコントロール（CUEC）の形で指定されます。CUEC は、データセキュリティとサービスコミットメントをサポートするためにベンダーによって一般的に活用されており、データセキュリティをサポートし、不正なデータ開示を防止するためにこれらのコントロールに対処するのは GitLab の責任です。
 
-Security Risk チームは、私たちのレビュー中にベンダーの SOC 2 レポートを取得し、CUEC が定義され、ベンダーによって依存されているかどうかを判定します。CUEC が定義されている場合、Business Owner は Zip 要求の承認時に通知され、CUEC をレビューし、それらに対処するためのコントロールが整備されていることを確認するように指示されます。コントロールがまだ整備されていない場合、Business Owner はこれらのコントロールの実装を調整する責任があります。これは Security Assurance チームと協力して完了することができます。私たちはあなたの主要な GitLab プロジェクトで `Application/Service Name CUEC Mapping` というタイトルのエピックを作成することを推奨します。アクションが必要な各 CUEC に対して Issue を作成すべきです。Issue は、必要に応じてコントロールを定期的に実施する仕組みを含めた計画またはプロセスを文書化し、できればハンドブックに記載して整備したら、クローズしてください。一般的な CUEC と各々のガイダンスは以下の表で確認できます。ベンダーの SOC レポートで定義された具体的な言語は以下の言語と異なる場合があり、修正された行動方針が必要になる場合があることに注意してください。
+Security Risk チームは、私たちのレビュー中にベンダーの SOC 2 レポートを取得し、CUEC が定義され、ベンダーによって依存されているかどうかを判定します。CUEC が定義されている場合、Business Owner は Zip 要求の承認時に通知され、CUEC をレビューし、それらに対処するためのコントロールが整備されていることを確認するように指示されます。コントロールがまだ整備されていない場合、Business Owner はこれらのコントロールの実装を調整する責任があります。これは Security Assurance チームと協力して完了できます。私たちはあなたの主要な GitLab プロジェクトで `Application/Service Name CUEC Mapping` というタイトルのエピックを作成することを推奨します。アクションが必要な各 CUEC に対して Issue を作成すべきです。Issue は、必要に応じてコントロールを定期的に実施する仕組みを含めた計画またはプロセスを文書化し、できればハンドブックに記載して整備したら、クローズしてください。一般的な CUEC と各々のガイダンスは以下の表で確認できます。ベンダーの SOC レポートで定義された具体的な言語は以下の言語と異なる場合があり、修正された行動方針が必要になる場合があることに注意してください。
 
 {{% details summary="（展開してチャートを表示）" %}}
 
@@ -277,13 +277,13 @@ Security Risk チームは、私たちのレビュー中にベンダーの SOC 2
 |1|ベンダーと共有するデータの正確性を確保する|あるシステムから別のシステムへデータを移動する際に発生する可能性のある [データ品質の問題](/handbook/enterprise-data/data-governance/data-quality/#types-of-data-quality-problems)のリスクを軽減すべきです。これは、ソースデータと宛先データを比較することで行うことができます。データを生成するために使用されるクエリは、不適切に除外されていないことを確認するためにレビューされるべきです。| SC-8 |
 |2|アプリケーションへのアクセスの追加と削除|新しいアプリケーションについては、Tech Stack Add プロセスがアプリケーションを私たちの [アクセスリクエスト](/handbook/eta/corporate-it/end-user-services/access-requests/access-requests/)と [オフボーディング](/handbook/business-technology/tech-stack-applications/#updating-the-offboarding-templates)のプロセスにオンボーディングすることを促進すべきです。既存のアプリケーションについては、上記のプロセスがあなたのアプリケーションに対して従われていることを確認してください。| AC-2|
 |3|私たちのネットワークへのアクセスの管理|私たちは [従来のエンタープライズネットワーク](/handbook/security/product-security/security-platforms-architecture/security-architecture/zero-trust/#zero-trust)を持っていません。[Okta](/handbook/eta/corporate-it/end-user-services/okta/#adding-new-applications-to-okta)と統合することは、アプリケーションへのアクセスが多要素認証の背後にゲートされ、Okta を通じてのみアクセス可能であることを保証するのに役立ちます。|AC-17|
-|4|アプリケーションへのアクセスのレビュー|アクセスレビューは、私たちの [コンプライアンスおよび規制プログラム](/handbook/business-technology/tech-stack-applications/#compliance)の対象範囲である Tier 1 と Tier 2 のシステムに対して実行されます。私たちのコンプライアンスおよび規制プログラムの対象範囲ではない Tier 1/2/3 システムのシステムオーナーは、[このプロセス](/handbook/security/security-assurance/security-compliance/access-reviews/)をガイドとして使用して、所有しているシステムに対して年次の終了アクセスレビューを最低でも実行することが強く推奨されます。Tier 4 システムのアクセスレビューは必要ありません。アドホックなアクセスレビューを要求するには、[こちら](https://gitlab.com/gitlab-com/gl-security/security-assurance/team-commercial-compliance/user-access-review/-/issues/new?issuable_template=Ad-Hoc%20User%20Access%20Review%20Request)でリクエスト Issue を作成してください。定期的なレビューのリマインダーは、共有カレンダーで Google Calendar イベントとして設定するか、GitLab のスケジュールパイプラインで Issue を作成することができます。| AC-6 |
+|4|アプリケーションへのアクセスのレビュー|アクセスレビューは、私たちの [コンプライアンスおよび規制プログラム](/handbook/business-technology/tech-stack-applications/#compliance)の対象範囲である Tier 1 と Tier 2 のシステムに対して実行されます。私たちのコンプライアンスおよび規制プログラムの対象範囲ではない Tier 1/2/3 システムのシステムオーナーは、[このプロセス](/handbook/security/security-assurance/security-compliance/access-reviews/)をガイドとして使用して、所有しているシステムに対して年次の終了アクセスレビューを最低でも実行することが強く推奨されます。Tier 4 システムのアクセスレビューは必要ありません。アドホックなアクセスレビューを要求するには、[こちら](https://gitlab.com/gitlab-com/gl-security/security-assurance/team-commercial-compliance/user-access-review/-/issues/new?issuable_template=Ad-Hoc%20User%20Access%20Review%20Request)でリクエスト Issue を作成してください。定期的なレビューのリマインダーは、共有カレンダーで Google Calendar イベントとして設定するか、GitLab のスケジュールパイプラインで Issue を作成できます。| AC-6 |
 |5|タイムリーにベンダーに変更を通知する|ベンダーと協力して、どの変更が伝達される必要があるかを理解してください。一般的な例は、ベンダーの主要または副次連絡先と見なされた誰かが会社を辞めた場合や、セキュリティ侵害の場合です。これらのシナリオを文書化するプロセス、それらがどのように伝達されるか、そのための SLA を確立してください。| SR-8 |
 |6|災害復旧手順の確立|私たちは、アプリケーションの停止に備えるべきです。停止のために利用できないデータを再現できるでしょうか? アプリケーションの停止にどのように対応するかについての手順を文書化してください。| CP-2 |
 
 {{% /details %}}
 
-CUEC に関する質問は、Slack の #security_help チャンネルに直接送ることができます。
+CUEC に関する質問は、Slack の #security_help チャンネルに直接送れます。
 
 ### ベンダーの自己証明用 Standard Information Gathering（SIG）アンケート {#standard-information-gathering-sig-questionnaire-for-vendor-self-attestation}
 

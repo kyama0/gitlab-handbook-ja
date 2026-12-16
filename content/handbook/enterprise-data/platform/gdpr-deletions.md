@@ -30,7 +30,7 @@ graph LR
 
 1. 実行操作マクロ: gdpr_bulk_delete
    - このマクロはDriveloadプロセスで提供されたすべてのデータを読み込み、1レコードずつループして、Driveloadファイルで提供された内容に応じてgdpr_deleteまたはgdpr_delete_gitlab_dotcom[マクロ](/handbook/enterprise-data/platform/dbt-guide/#snapshots-and-gdpr)を実行します。
-   - さらに、各行を処理した後、このプロセスはRAW.Driveloadテーブルのソースレコードを**削除**します。このプロセスはメールアドレスのすべてのデータを削除するように設計されているため、ソースレコードを長期間保存することができません。
+   - さらに、各行を処理した後、このプロセスはRAW.Driveloadテーブルのソースレコードを**削除**します。このプロセスはメールアドレスのすべてのデータを削除するように設計されているため、ソースレコードを長期間保存できません。
 2. DAGパラメーター: --log-path gdpr_run_logs --log-format json
    - これにより、このデータを抽出するために文字列を操作する必要がないように、ログ出力のより良いフォーマットが提供されます。
    - また、このjsonデータを他のタイプのDBTログとは別に解析してアップロードするための別の解析パスを`orchestration/upload_dbt_file_to_snowflake.py`で作成しました。

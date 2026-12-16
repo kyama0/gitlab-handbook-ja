@@ -81,7 +81,7 @@ Push グループは以下の用途で使用します。
 **例:**
 
 - `push.google.gemini_users` — Google Workspace にグループを作成し、Gemini アプリへのアクセスを提供する
-- `push.google.systems_operations_friends@gitlab.com` - Google Workspace にグループを作成し、systems_operations_friends@gitlab.com メールグループのメンバーシップを付与する
+- `push.google.systems_operations_friends@gitlab.com` - メールグループ systems_operations_friends@gitlab.com への参加権限を付与するために、Google Workspace にグループを作成する
 - `push.slack.security_team` — セキュリティチーム用の Slack ユーザーグループ
 - `push.tableau.viewer_license` — ビューワーライセンスのエンタイトルメントを持つ Tableau ユーザー
 - `push.figma.product_team` — プロダクトチームのファイルアクセス用の Figma グループ
@@ -157,7 +157,7 @@ Policy グループは、グローバルセッションポリシー、MFA ポリ
 
 **省略されたグループ名**
 
-組織内で広く理解されている短縮形がある場合は、頭字語を用いてグループ名を省略しても構いません。例えば、Amazon Web Services の全ユーザー向けに「app.aws.users」を使うことができます。「AWS」は正式名称よりも認知度が高いことが多いためです。
+組織内で広く理解されている短縮形がある場合は、頭字語を用いてグループ名を省略しても構いません。例えば、Amazon Web Services の全ユーザー向けに「app.aws.users」を使えます。「AWS」は正式名称よりも認知度が高いことが多いためです。
 組織全体で一貫性を保ち、新しいチームメンバーが命名規則を理解しやすくするため、グループの説明欄に追加情報を記載してください。
 
 **ベンダー指定の要件**

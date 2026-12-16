@@ -27,7 +27,7 @@ GitLab は、ユーザーが Issue を作成する際にスパムをチェック
 
 ### 2FA {#2fa}
 
-GitLab のホスト型インスタンスは、ボットによるアカウント作成や乗っ取りの自動化を困難にすることでスパムを減らすことができます。すべてのユーザーに対して [2FA](https://docs.gitlab.com/ee/user/profile/account/two_factor_authentication.html)を要求することは、正規のユーザーがアカウントを乗っ取られてスパム作成に使われるのを防ぐ 1 つの方法です。
+GitLab のホスト型インスタンスは、ボットによるアカウント作成や乗っ取りの自動化を困難にすることでスパムを減らせます。すべてのユーザーに対して [2FA](https://docs.gitlab.com/ee/user/profile/account/two_factor_authentication.html)を要求することは、正規のユーザーがアカウントを乗っ取られてスパム作成に使われるのを防ぐ 1 つの方法です。
 
 ### 認証制限 {#authentication-restrictions}
 

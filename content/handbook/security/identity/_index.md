@@ -89,7 +89,7 @@ GitLab Identity v3 は、私たちのポリシーすべてと、可能な限り�
 
 #### ロールベースアクセスコントロール（RBAC） {#role-based-access-control-rbac}
 
-[Identity Roles と Identity Groups](/handbook/security/identity/platform#terminology)の導入により、ネームドユーザーアクセスコントロールではなく、ロールベースアクセスコントロールに基づく事前定義されたポリシーと自動プロビジョニングを使用することで、アドホックなアクセスリクエストの数を減らすことができます。
+[Identity Roles と Identity Groups](/handbook/security/identity/platform#terminology)の導入により、ネームドユーザーアクセスコントロールではなく、ロールベースアクセスコントロールに基づく事前定義されたポリシーと自動プロビジョニングを使用することで、アドホックなアクセスリクエストの数を減らせます。
 
 Identity v2 のジョブファミリーに馴染みがあれば、これは IAM および RBAC のための改良されたアーキテクチャとスキーマを持つ次世代です。
 

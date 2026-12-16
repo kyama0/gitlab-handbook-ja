@@ -73,7 +73,7 @@ GitLab社（カンパニー）はDependency Listを主要プロジェクトの�
 - GitLabにサードパーティSBOMをインポートする機能（理想的にはGitLab内でUIおよびAPIを使用）と、これに脆弱性データ（GitLab Security Advisoryデータベースなど）を加える機能を提供する。
 - SBOM／VEX BOM内に[セキュリティアドバイザリを外部参照として](https://cyclonedx.org/use-cases/#security-advisories)含める。
 - 特定のコンポーネント／アセンブリまたは製品の全体像を取得するために、GitLab内のSBOMを結合する機能を開発する。たとえば、これはトップレベルグループ内からさまざまなSBOMジョブアーティファクトおよび／または依存関係リストを手動で選択することによって実現可能です。
-- SPDXのような他のSBOMフォーマットへのネイティブサポート。顧客はカスタムCIジョブまたは公開されているOSSツールを介して、CycloneDX出力をSPDXに変換することができます。
+- SPDXのような他のSBOMフォーマットへのネイティブサポート。顧客はカスタムCIジョブまたは公開されているOSSツールを介して、CycloneDX出力をSPDXに変換できます。
 
 #### GitLab社
 
