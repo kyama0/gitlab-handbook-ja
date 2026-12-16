@@ -41,7 +41,7 @@ ReadMe ファイルで、プロジェクト名を `Problem or Solution Validatio
 
 テンプレートの一部として、GitLab UX リサーチプロジェクトのリサーチ Issue へのリンクを提供する必要があります。リサーチ Issue の適切な追跡を確保するため、`UX Problem Validation`、`UX Solution Validation`、または `CM Scorecard` タグを必ず使用してください。
 
-希望しない限り、プロジェクトに関するそれ以上の情報を ReadMe ファイルに追加する必要はありません。より多くのコンテキストを提供したい場合は、研究で使用されたリサーチ方法論や、リサーチ参加者に関する背景情報を記述できます。
+ReadMe ファイルにプロジェクトの情報をこれ以上書き足すかどうかは任意です。背景をもう少し詳しく説明したい場合は、調査に使った手法や、調査参加者についてわかっていることを記載できます。
 
 #### Dovetail への生データのインポート {#importing-raw-data-into-dovetail}
 

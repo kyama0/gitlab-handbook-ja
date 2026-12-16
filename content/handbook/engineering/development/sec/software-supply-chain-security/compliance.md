@@ -293,7 +293,7 @@ Issue の作業を開始できる前に、予備調査の後にまずそれを�
 ```
 
 [DRI](/handbook/people-group/directly-responsible-individuals/) は、Issue を `workflow::scheduling` に移動させる前に、関連する counterpart（Quality、UX など）とドメインエキスパート（database、backend、frontend）をピングします。これにより、作業が始まる前に、ドメインエキスパートが実装プランを承認したり、潜在的な落とし穴や懸念を提起したりする機会が得られます。
-開発実装プランのドメインエキスパートレビューについて、些細な変更の場合は、関連する compliance 開発チームメンバーの誰からでも承認を求められます。トピックに関するコンテキストを持つ人を見つけるよう努めてください。些細でない変更の場合は、Issue のコメントで該当グループ（`@gitlab-org/software-supply-chain-security/compliance/engineering`）をタグ付けして、関連する compliance バックエンドまたはフロントエンド、あるいはその両方のチームメンバー全員から意見を求めるべきです。実装が些細か些細でないかの判断は、DRI と最初にレビューを依頼されたドメインエキスパートの裁量によります。
+開発の実装計画をドメインエキスパートにレビューしてもらう際、軽微な変更であれば、関係する compliance 開発チームの誰に承認を依頼しても構いません。できるだけ、その件の背景に詳しい人を探してください。軽微とはいえない変更については、Issue のコメントで該当グループ（`@gitlab-org/software-supply-chain-security/compliance/engineering`）をタグ付けし、compliance のバックエンド、フロントエンド、またはその両方のうち、変更に関わるチームのメンバー全員に意見を求めましょう。実装が軽微かどうかは、DRI と、最初にレビューを依頼されたドメインエキスパートが判断します。
 
 Issue が見積もられたら、`workflow::scheduling` に移動してマイルストーンを割り当て、最終的に `workflow::ready for development` にできます。
 

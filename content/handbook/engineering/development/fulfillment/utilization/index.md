@@ -369,7 +369,7 @@ Issue やマージリクエストに適用できるラベルが多数ありま�
 
 見積もりプロセス全体を通じて、以下の GitLab サブバリューを考慮してください:
 
-- [行動バイアス](/handbook/values/#operate-with-a-bias-for-action): より多くのコンテキストを持つ人が見積もりを主導する必要があります
+- [行動を優先する](/handbook/values/#operate-with-a-bias-for-action)：事情をよく知る人が中心になって見積もりを進めましょう
 - [すべてはドラフト](/handbook/values/#everything-is-in-draft): 他のチームメンバーは [説明](/handbook/values/#say-why-not-just-what) を添えて見積もりへの [提案](/handbook/values/#make-a-proposal) を行えます
 - [恥の低いレベル](/handbook/values/#low-level-of-shame-when-dogfooding): 見積もりは決して完璧ではありませんが、始めるのに十分な見積もりを素早くイテレーションできます
 - [考えが変わったことを明示する](/handbook/values/#articulate-when-you-change-your-mind): 合意見積もりに近づくにつれて、以前の立場がもはや現在の立場でないことを明確に明示してください

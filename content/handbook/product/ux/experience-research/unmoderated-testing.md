@@ -9,7 +9,7 @@ stale: false
 lastmod: "2026-02-12T13:14:13+00:00"
 ---
 
-GitLab では、[Solution Validation](/handbook/product/ux/experience-research/solution-validation-and-methods/) における一部のモデレーターなしテストに [UserTesting.com](https://www.usertesting.com/) を使っています。モデレーターなしユーザビリティテストは、ユーザーから評価フィードバックを非常に素早く得ることを可能にし、より独立した方法で（より少ないリソースで）素早くイテレーションを回せるようにしてくれます。
+GitLab では、[Solution Validation](/handbook/product/ux/experience-research/solution-validation-and-methods/) で実施するモデレーターなしのテストの一部に [UserTesting.com](https://www.usertesting.com/) を使っています。モデレーターなしのユーザビリティテストでは、ユーザーからすぐに評価を得られます。そのため、ほかの人に頼らずに進めやすく、少ないリソースでイテレーションを速められます。
 
 ### モデレーターなしユーザビリティテストとは何ですか？
 

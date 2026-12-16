@@ -43,7 +43,7 @@ lastmod: "2026-05-04T15:31:56+03:00"
 <!-- Please apply a :triangular_flag_on_post: emoji to this comment. Fore more information see https://gitlab.com/jayswain/automated-reporting -->
 ```
 
-これは、私たちのチームがコラボレーションにおいてより非同期になることを促進し、コミュニティや他のチームメンバーが現在私たちが積極的に取り組んでいる Issue の進捗を知ることができるようにするためです。
+こうすることで、チーム内で非同期のやり取りを促し、現在取り組んでいる Issue の進捗をコミュニティやほかのチームメンバーにも把握してもらえます。
 
 ## グループメンバー
 

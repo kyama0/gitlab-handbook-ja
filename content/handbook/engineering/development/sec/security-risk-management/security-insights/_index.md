@@ -135,7 +135,7 @@ Security Insights グループは、おおむね GitLab の[プロダクト開�
 <!-- Please apply a :triangular_flag_on_post: emoji to this comment. Fore more information see https://gitlab.com/jayswain/automated-reporting -->
 ```
 
-これを行うのは、チームがコラボレーションにおいてより非同期的になることを促し、コミュニティや他のチームメンバーが私たちが積極的に取り組んでいる issue の進捗を知ることができるようにするためです。これにより、スイムレーンをまたいで更新を自動的に集約し、手動プロセスの一部を取り除くこともできます。
+こうすることで、チーム内で非同期のやり取りを促し、現在取り組んでいる Issue の進捗をコミュニティやほかのチームメンバーにも把握してもらえます。また、複数のスイムレーンにまたがる更新を自動で集約できるので、手作業も減らせます。
 
 #### ステータスの表示とリスクの提起
 
