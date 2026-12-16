@@ -37,7 +37,7 @@ Issue を引き受けないと決定した場合、私たちは:
 3. 適切な EM、PM、またはチームに最善の努力で `@-mention` します
 4. Issue が公開されている場合、`~Seeking community contributions` の適用を検討します。
 
-## リファインメントと計画
+## リファインメントと計画 {#refinement-and-planning}
 
 [Single Engineer Groups](/handbook/company/structure/#single-engineer-groups) と同様に、各プロダクトセキュリティエンジニアは*「最小規模で製品開発のすべて（プロダクトマネジメント、エンジニアリング、デザイン、品質）を包含します。彼らは GitLab の大規模な部門から自由に学び、それらと協力できますが、不必要に遅くなる代償を払うべきではありません」*。これは、すべての ProdSecEng チームメンバーが優先順位付け、検証、リファインメント、ソリューション設計に貢献できることを意味します。セキュリティエンジニアリングマネージャーが最終的な責任を持ち、DRI です。
 
@@ -88,7 +88,7 @@ Issue を引き受けないと決定した場合、私たちは:
 3. 受け入れ基準が適切な環境へのデプロイとステークホルダーへの通知を含むことを確認。
 4. ステータスを `Ready for Development` に設定する前に、Issue を（マネージャーまたはチームメンバーによって）ピアレビューしてもらう。
 
-## マイルストーン計画
+## マイルストーン計画 {#milestone-planning}
 
 ProdSecEng は、チームチャーターの[計画とマイルストーンのプロセス](/handbook/security/product-security/security-platforms-architecture/product-security-engineering/#planning-and-milestones)に従い、[GitLab 製品マイルストーン](/handbook/product/product-processes/milestones/)を中心に作業を計画します。
 
@@ -150,7 +150,7 @@ ProdSecEng が所有するプロジェクトについては:
 - AppSec 作業: [AppSec ツール名前空間](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/tooling)
 - チームリポジトリ: [ProdSecEng ツール名前空間](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/tooling)
 
-## ツール統合
+## ツール統合 {#tooling-integration}
 
 ProdSecEng の主要な重点領域の 1 つは、カスタム ProdSec ツールを GitLab 製品に統合することです。これに関する完全なライフサイクル — インテークから共同作成、保守、廃止まで — は [ProdSec to Product ワークフロー](/handbook/security/product-security/security-platforms-architecture/security-interlock/prodsec-to-product-workflow/) で定義されています。
 
@@ -170,7 +170,7 @@ ProdSecEng は、すべてのツール、それらのパスフォワードカテ
 
 私たちはツールを機能の個別の単位に分割します — アプリケーションが行う異なるもの（ユーザー向けまたは基盤的なもの）。たとえば、To-do リストは次のように分割できます: 項目の作成、表示、編集、削除、並べ替え、カテゴライズ。これは、価値を理解し、実行可能な作業項目を作成し、並列化を可能にするのに役立ちます。
 
-### ツール引き渡しエピック
+### ツール引き渡しエピック {#tooling-handover-epics}
 
 製品に組み込まれる機能については、それを所有するチームと調整するために早期に引き渡しエピックを作成します。これらのエピックは引き渡しの決定に対する唯一の信頼できる情報源を確立し、所有チームを特定するのに役立ち、Definition of Done、機能フラグ、ロールアウト、移行に関するコラボレーションを可能にします。
 

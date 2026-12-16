@@ -123,7 +123,7 @@ Security Department とそのサブチームは、GitLab.com のサポートに�
 
 ベストプラクティスとして、不整合な構成によるデプロイメント時のエラーを減らすため、環境はできるだけ近い形で構成すべきです。
 
-#### GCP セキュリティグループ（gcp-*-sg@gitlab.com）の慣例
+#### GCP セキュリティグループ(gcp-*-sg@gitlab.com)の慣例
 
 `gitlab.com` の組織リソースのセキュリティグループは、`gcp-:grouppurpose-sg@gitlab.com` という命名にすべきです。
 

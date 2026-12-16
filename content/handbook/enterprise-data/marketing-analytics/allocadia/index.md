@@ -95,7 +95,7 @@ Slack ルームがあります！allocadia_mktg-budget-holders を検索して�
 
 四半期/年間のボトムアップ `Plan` を入力するか、経費が確定していくにつれて `Forecast` を入力するかに関わらず、同じカテゴリー（と品目）がこのグリッドに表示されます。
 
-##### 品目
+##### 品目 {#line-item}
 
 支払われるすべての契約に対して 1 つの品目が必要です。ただし、同じベンダーに関連する/まとめて請求される複数の費用がある場合は、それらすべてを同じ品目にまとめることができます。
 
@@ -109,7 +109,7 @@ Slack ルームがあります！allocadia_mktg-budget-holders を検索して�
 
 このボタンにより、品目またはカテゴリーを削除できます。削除ボタンは Marketing Finance および Marketing Ops の管理者のみが使用できます。品目、カテゴリー、またはサブカテゴリーの削除が必要な場合は、#allocadia-mktg-budget-holders Slack チャンネルで Marketing Finance または Marketing Ops に連絡してください。品目に以前の月の経費または請求書データがある場合は削除できません。
 
-##### Transfer のリクエスト
+##### Transfer のリクエスト {#request-transfer}
 
 このボタンを使用して別の部門から資金をリクエストできます。Allocadia では特定の承認者が設定されており、電子メールで通知を受け取り、転送を承認または拒否できます。詳細は上の Budget Reallocation リンクをご覧ください。ホームページでは、`transfer` は解決されるまで赤字で表示されます。
 
@@ -293,13 +293,13 @@ Allocadia には多くの標準フィールドとそれに関連する定義が�
 1. Campaign Type - Spend Type と Spend Type (FM) の両方でレポートする場合に使用してください。この 2 つのフィールドはレポートで 1 つに統合されています。
    - Campaign Tupe (DNU) または Campaign Type (SF) は使用しないでください。これらのフィールドにはデータをキャプチャしていないため、レポートには何も表示されません。
 
-## インテグレーション（舞台裏）
+## インテグレーション（舞台裏） {#integrations-behind-the-scenes}
 
 ### Allocadia - GitLab Issue インテグレーション
 
 Allocadia を使用することで得られる効率の一つは、GitLab Issue を作成し、詳細パネルで収集した情報をその Issue に直接プッシュできることです。これにより、すでに入力した情報を再入力する必要がなくなり、チームの時間を節約できます。
 
-#### Allocadia 内から FMM Issue を作成する方法
+#### Allocadia 内から FMM Issue を作成する方法 {#how-to-create-a-fmm-issue-from-within-allocadia}
 
 1. **サブカテゴリー**を作成し、詳細パネルにすべての情報を記入します。
 1. 少なくとも 1 つの品目を追加します。

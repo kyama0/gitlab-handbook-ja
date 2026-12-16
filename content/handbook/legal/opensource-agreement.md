@@ -20,13 +20,13 @@ lastmod: "2024-09-04T00:36:58+00:00"
 
 「関連会社」とは、ある当事者に関して、直接的または間接的に当該当事者を支配し、当該当事者に支配され、または当該当事者と共通の支配下に置かれる事業体を意味します。ここで「支配」とは、その事業体の発行済み株式の少なくとも50%の所有権、または契約またはその他の方法による事業体の経営を指示する能力を意味します。
 
-「商業条件」とは、https://about.gitlab.com/terms/ に掲載されている GitLab サブスクリプション契約を意味します。
+「商業条件」とは、 https://about.gitlab.com/terms に掲載されている GitLab サブスクリプション契約を意味します。
 
 「コミュニティエディションソフトウェア」とは、GitLab ソフトウェアと共に提供される可能性のある公開された、コミュニティ開発のオープンソースソフトウェアおよびコンポーネントを意味します。
 
 「機密情報」は、第6条（機密保持）で定められた意味を有します。
 
-「GitLab for Open Source Program」とは、https://about.gitlab.com/handbook/marketing/developer-relations/community-programs/opensource-program に掲載され随時更新されるプログラムガイドラインと概要を意味し、GitLab for Open Source Program への参加のための方向性、ルール、および要件が含まれます。
+「GitLab for Open Source Program」とは、 https://about.gitlab.com/handbook/marketing/developer-relations/community-programs/opensource-program に掲載され随時更新されるプログラムガイドラインと概要を意味し、GitLab for Open Source Program への参加のための方向性、ルール、および要件が含まれます。
 
 「GitLab ソフトウェア」とは、GitLab およびその関連会社が利用可能にしたソフトウェアおよびその他のブランドオファリングを意味し、GitLab の「DevOps Lifecycle Application Platform」を含みますが、これに限定されません。
 
@@ -42,7 +42,7 @@ lastmod: "2024-09-04T00:36:58+00:00"
 
 「商標」とは、当事者の法人名、主要なロゴ、および他者のソフトウェア内で利用可能な統合を示すために使用される主要な「ボタン」または「アイコン」、ならびに一方の当事者が書面で本契約に基づき他方の当事者に使用を明示的に許可するその他のロゴ、サービスマーク、商標、証明マークを意味します。
 
-### **2. 目的と資格要件**
+### **2. 目的と資格要件** {#2-purpose--eligibility}
 
 2.1 本契約および GitLab for Open Source Program の条件に従い、GitLab はオープンソースプロジェクトに対して、以下の条件が常に満たされている限り、オープンソースソフトウェアを開発・管理する目的でのみ GitLab ソフトウェアを使用するための非独占的、限定的、取消可能、世界規模、サブライセンス不可、譲渡不可の権利を付与します:
 
@@ -50,7 +50,7 @@ lastmod: "2024-09-04T00:36:58+00:00"
 
 &nbsp;&nbsp;&nbsp;&nbsp; 2.1.2 GitLab ソフトウェア上でオープンソースプロジェクトがホストするすべてのプロジェクトとグループ、およびそのコンテンツが、<https://docs.gitlab.com/ee/user/public_access.html> のドキュメントに記載されているように公開されていること; および
 
-&nbsp;&nbsp;&nbsp;&nbsp; 2.1.3 GitLab ソフトウェア上でオープンソースプロジェクトがホストするすべてのソフトウェアが、https://opensource.org/licenses/alphabetical に掲載されている Open Source Initiative が承認したオープンソースソフトウェアライセンスの下でライセンスされていること。2.1.1、2.1.2、および 2.1.3 を合わせて「資格要件」とします。
+&nbsp;&nbsp;&nbsp;&nbsp; 2.1.3 GitLab ソフトウェア上でオープンソースプロジェクトがホストするすべてのソフトウェアが、 https://opensource.org/licenses/alphabetical に掲載されている Open Source Initiative が承認したオープンソースソフトウェアライセンスの下でライセンスされていること。2.1.1、2.1.2、および 2.1.3 を合わせて「資格要件」とします。
 
 2.2 GitLab の単独の裁量により、オープンソースプロジェクトが資格要件を満たさないと判断した場合、GitLab は当該不履行についてオープンソースプロジェクトに書面による通知（メールで足りる）を行います。GitLab が書面による通知を提供してから30日以内（「治癒期間」）にオープンソースプロジェクトが当該不履行を治癒しない場合、本契約および GitLab for Open Source Program への参加するオープンソースプロジェクトの能力は、治癒期間の満了から商業条件に従って GitLab ソフトウェアの費用を支払うことを選択しない限り、終了します。
 

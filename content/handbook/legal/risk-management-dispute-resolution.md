@@ -32,7 +32,7 @@ GitLab が法的リスクを効果的に管理していることを確保する�
 
 疑問がある場合は、事後対応より事前対応を好むため、遅くなるよりも早めに RMDR に関与させてください。`rmdr@gitlab.com` 経由で RMDR に連絡できます。
 
-## 特権
+## 特権 {#privilege}
 
 <!-- markdownlint-disable MD044 -->
 

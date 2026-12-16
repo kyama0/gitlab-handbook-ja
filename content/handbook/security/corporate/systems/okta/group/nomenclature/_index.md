@@ -81,7 +81,7 @@ Push グループは以下の用途で使用します。
 **例:**
 
 - `push.google.gemini_users` — Google Workspace にグループを作成し、Gemini アプリへのアクセスを提供する
-- `push.google.systems_operations_friends@gitlab.com` - Google Workspace にグループを作成し、systems_operations_friends@gitlab.com メールグループのメンバーシップを付与する
+- `push.google.systems_operations_friends@gitlab.com` - メールグループ systems_operations_friends@gitlab.com への参加権限を付与するために、Google Workspace にグループを作成する
 - `push.slack.security_team` — セキュリティチーム用の Slack ユーザーグループ
 - `push.tableau.viewer_license` — ビューワーライセンスのエンタイトルメントを持つ Tableau ユーザー
 - `push.figma.product_team` — プロダクトチームのファイルアクセス用の Figma グループ

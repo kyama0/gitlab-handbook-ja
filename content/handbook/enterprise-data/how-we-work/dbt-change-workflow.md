@@ -21,19 +21,19 @@ flowchart LR
     direction LR
     subgraph Plan
         direction TB
-        a("スコープの定義") --> b("テストの定義") --> c("環境の
-        定義")
+        a("Define Scope") --> b("Define Tests") --> c("Define
+        Environment")
 
     end
     subgraph Create
         direction TB
-        d("ローカル環境の
-        構築") --> e("コードの変更") <--> f("ローカルでのテスト")
+        d("Build
+        Local Environment") --> e("Change Code") <--> f("Test Locally")
     end
     subgraph Verify
         direction TB
-        g("リモート環境の
-        構築") --> h("リモートでのテスト") --> i("レビュー")
+        g("Build
+        Remote Environment") --> h("Test Remotely") --> i("Review")
     end
   end
   Plan --> Create
@@ -327,7 +327,10 @@ dbt build -s pump_disaster_relief_fund
 
 組み込みのテストに加えて、以下のクエリを使用して変更をテストしました。
 
-{{% details summary="SQL" %}}
+<details>
+
+<summary>SQL</summary>
+
 ```sql
 SET query_id = (
   SELECT QUERY_ID
@@ -367,7 +370,8 @@ WITH compare AS (
 SELECT count(*) from compare
 
 ```
-{{% /details %}}
+
+</details>
 
 #### 検証
 

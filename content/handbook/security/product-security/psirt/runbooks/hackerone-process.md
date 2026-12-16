@@ -8,7 +8,7 @@ stale: false
 lastmod: "2026-06-29T11:36:24-06:00"
 ---
 
-## GitLab のバグバウンティプログラムの目的と概要
+## GitLab のバグバウンティプログラムの目的と概要 {#purpose-and-overview-of-gitlabs-bug-bounty-program}
 
 ### プロセスの全体像
 
@@ -306,7 +306,7 @@ GitLab のバグバウンティプログラムは HackerOne によって管理�
   - Issue / MR の説明の履歴を確認します
   - Advanced Search を使用して、GitLab チームメンバーが使用する他のプロジェクトで類似のパターンを探します
 
-### フィーチャーフラグの背後にある機能のトリアージ
+### フィーチャーフラグの背後にある機能のトリアージ {#triaging-features-behind-a-feature-flag}
 
 研究者が[フィーチャーフラグ](https://docs.gitlab.com/ee/operations/feature_flags.html) の背後にある機能の脆弱性を報告することがあります。これらの報告は、デフォルト設定を使用する広範なオーディエンスに影響を与える前に脆弱性を修正できるため、優れたものです。これらの報告は算出されたバウンティの全額の対象となります。
 
@@ -526,7 +526,7 @@ GitLab ソフトウェア製品のソースコードを変更しても解決で�
 
 そのため、報告者が報告を使用して別の報告のステータスについて尋ねた場合、「Common Responses」の `51 - Reminder for asking about other reports` テンプレートを使用して応答します。
 
-### Ultimate ライセンスの授与
+### Ultimate ライセンスの授与 {#awarding-ultimate-licenses}
 
 3 件以上の有効な報告を行った GitLab 報告者は、最大 5 ユーザーの 1 年間 Ultimate ライセンスの対象となります。[H1 ポリシー](https://gitlab.com/gitlab-com/gl-security/hackerone/configuration/-/blob/master/program-policy.md#gitlab-ultimate-license)のとおり、報告者は自分の Issue の 1 つにコメントしてライセンスをリクエストします。報告者がライセンスをリクエストした場合、以下のステップを取るべきです。
 
@@ -549,7 +549,7 @@ GitLab ソフトウェア製品のソースコードを変更しても解決で�
 
 一般のメンバーは、こちらで私たちのバグバウンティプログラムについて質問できます: [https://gitlab.com/gitlab-com/gl-security/product-security/appsec/hackerone-questions/](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/hackerone-questions/)。このリポジトリは報告と脆弱性を議論または開示する場所では**ありません**ので注意してください。
 
-### HackerOne トリアージチーム GitLab ライセンス
+### HackerOne トリアージチーム GitLab ライセンス {#hackerone-triage-team-gitlab-licenses}
 
 HackerOne トリアージチームのすべてのメンバーは GitLab Ultimate ライセンスにアクセスできます。HackerOne は、ライセンスの更新が必要な時期について毎年通知します。
 

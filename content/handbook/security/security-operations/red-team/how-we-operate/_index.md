@@ -54,7 +54,7 @@ lastmod: "2026-11-16T14:31:44+01:00"
 
 私たちはしばしば [Detection Engineering](../../detection-engineering/) および [Security Incident Response Team (SIRT)](../../sirt/) と協力して、発見事項、攻撃手順、検知とアラートをレビューします。
 
-#### GitLab 全体のセキュリティ推奨事項
+#### GitLab 全体のセキュリティ推奨事項 {#security-recommendations-across-gitlab}
 
 推奨事項は GitLab 内のどのグループに対しても提起でき、組織全体でセキュリティ改善のための柔軟なシステムを作成します。推奨事項を提起するときは:
 

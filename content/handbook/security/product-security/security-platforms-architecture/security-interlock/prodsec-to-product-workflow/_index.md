@@ -152,7 +152,7 @@ ProdSecEng は、機能を長期的に所有する Engineering チームへ引�
 
 以下のワークフローは、ProdSecEng の既存のカスタムツールに関するコミットメントに適用されます。2026 年 7 月 1 日以降、新しいカスタムツールのリクエストは受け付けていません。これらのワークフローは、移行期間中の参照用としてここに保持されています。チームの現在のミッションについては、[ProdSecEng チーム憲章](/handbook/security/product-security/security-platforms-architecture/product-security-engineering/)を参照してください。
 
-### インテークワークフロー
+### インテークワークフロー {#intake-workflow}
 
 インテークワークフローは、チームが ProdSecEng の支援を求めるツールおよび自動化作業の入口でした。新規ツールのリクエストと、既存ツールの引き継ぎを対象としていました。ProdSecEng は各リクエストを評価し、構築、延期、リダイレクト、廃止のいずれを行うかを判断して、その判断を記録していました。
 

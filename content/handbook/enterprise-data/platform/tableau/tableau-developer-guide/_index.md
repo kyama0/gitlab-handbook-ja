@@ -117,7 +117,7 @@ Cloud/Tableau Online/ウェブブラウザ（すべて同じ）でデータソ�
 
 </details>
 
-### パブリッシュ済みダッシュボードのエラーを回避するためのロール名埋め込みワークフロー
+### パブリッシュ済みダッシュボードのエラーを回避するためのロール名埋め込みワークフロー {#workflow-for-embedding-your-rolename-to-avoid-errors-in-published-dashboards}
 
 これは、ロール名がパブリッシュ済みダッシュボードに適切に埋め込まれていることを確認するプロセスです。これには 2 つの重要なステップがあり、この順序でそれらに従うことで次の 2 つのエラーを回避できます：
 
@@ -134,7 +134,7 @@ Cloud/Tableau Online/ウェブブラウザ（すべて同じ）でデータソ�
 
 このステップでロール名を埋め込み忘れた場合、ユーザーはダッシュボードへのアクセスを許可する代わりに、Snowflake へのサインインを求められるか、エラーが送信されます。
 
-### Snowflake アクセスのない他のユーザーがワークブックを編集できる接続タイプの作成
+### Snowflake アクセスのない他のユーザーがワークブックを編集できる接続タイプの作成 {#creating-connection-types-that-allow-others-without-snowflake-access-to-edit-the-workbook}
 
 パブリッシュ済み接続、またはワークブック内のローカルエクストラクト接続を使用すると、Snowflake アクセスを持たない他のユーザーがワークブックを編集できるようになります。ワークブックがローカルライブ接続を使用してパブリッシュされた場合、ワークブックを編集したいエクスプローラーは自分の資格情報を使用して Snowflake にサインインする必要があります。これは、ローカルライブ接続を持つワークブックを編集しようとした場合にエディターが表示される画面です。
 
@@ -184,7 +184,7 @@ Tableau へのアクセス時にエラー画面が表示されていますか？
 
 **解決策:** ワークブックの所有者に連絡して支援を求めてください。このようなエラーを解決する最も簡単な方法は、データソースまたはワークブックのローカルコピーを Tableau Desktop にダウンロードし、そこでフィールドを削除または置換することです。
 
-## ハンドブックへの埋め込み
+## ハンドブックへの埋め込み {#embedding-in-the-handbook}
 
 [GitLab Tableau](https://10az.online.tableau.com/#/site/gitlab)（内部サイトのみ）のチャートとダッシュボードは、ドキュメントページでチームとビジュアルコンテンツを共有するために GitLab ハンドブックに埋め込むことができます。
 
@@ -258,22 +258,22 @@ Development プロジェクトにパブリッシュされたすべてのワー�
 
 ```mermaid
   flowchart LR
-    A["1.開発者が Tableau ワークブックまたはデータソースを Development フォルダにパブリッシュする"]
-    B["2.開発者が Production への昇格をリクエストする <a href='https://gitlab.com/gitlab-data/tableau/-/issues/new'><u>GitLab Issue</u></a> を作成する。*Issue テンプレートを使用: Tableau Publish to Production"]
-    C["3.開発者がコンテンツが昇格基準を満たすことを確認する"]
-    D["4.部門プロジェクトリードが Issue をレビューして検証する"]
-    E["5.プロジェクトリードが Production にパブリッシュする"]
+    A["1.Developer publishes Tableau workbook or data source to a Development Folder"]
+    B["2.Developer creates a <a href='https://gitlab.com/gitlab-data/tableau/-/issues/new'><u>GitLab issue</u></a> requesting to promote to Production. *Use the issue template: Tableau Publish to Production"]
+    C["3.Developer confirms the content meets promotion criteria"]
+    D["4.Department Project Lead reviews issue and validates"]
+    E["5.Project Lead Publishes to Production"]
 
     A
-    subgraph コンテンツ作成
+    subgraph Create Content
     A
     end
     A ---> B
-    subgraph 検証と承認
+    subgraph Verifications and Approvals
     B ---> C ---> D
     end
     D ---> E
-    subgraph デプロイ
+    subgraph Deploy
     E
     end
 ```

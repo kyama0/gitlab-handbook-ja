@@ -30,7 +30,7 @@ lastmod: "2026-08-27T23:30:57+02:00"
 
 - [クリーンルーム開発プロセス](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/legal-product-ip/cleanroom-development-process)の詳細については、このガイダンスをご参照ください（チームメンバーのみアクセス可能）。
 
-## オープンソースソフトウェアの使用
+## オープンソースソフトウェアの使用 {#using-open-source-software}
 
 オープンソースソフトウェアの使用に関するガイダンスが更新され、チームメンバーが使用に事前承認済み（許容）のオープンソースライセンスの種類と、法務・コーポレートアフェアーズチームによる事前審査が必要なもの（使用が許容されない可能性があるため）を包括的に判断できるようになりました。
 
@@ -55,7 +55,7 @@ lastmod: "2026-08-27T23:30:57+02:00"
 - 一般的な情報については: [Google オープンソースプログラム](https://opensource.google/documentation/reference)および[ライセンス](https://opensource.google/documentation/reference/thirdparty/licenses)
 - サードパーティソフトウェアの使用に関するリクエスト、またはオープンソースライセンスの使用に関するその他の質問については、[法律 Issue](https://gitlab.com/gitlab-com/legal-and-compliance/-/issues/new?issuable_template=general-legal-template) を開き、リクエストに関連する情報を含めてください。
 
-## コントリビューターライセンス契約
+## コントリビューターライセンス契約 {#contributor-license-agreements}
 
 GitLab を代表してオープンソースプロジェクトにコントリビュートする場合、CLA への署名が必要になることがあります。[認可マトリクスポリシー](https://internal.gitlab.com/handbook/company/authorization-matrix/)に従い、GitLab を代表して CLA を締結するには法的承認が必要です。
 
@@ -79,7 +79,7 @@ GitLab を代表してサードパーティプロジェクトへのコントリ�
 
 GitLab では、GitLab で開発された学術論文の著者を特定する際に役立つガイダンスを設けています。このガイダンスはチームメンバーのみ[こちら](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/legal-product-ip/authorship-criteria)からアクセスできます。
 
-## GPL 協力コミットメント
+## GPL 協力コミットメント {#gpl-cooperation-commitment}
 
 このイニシアチブの目的は、オープンソースコミュニティの継続的な成長を支援するため、特定のライセンス条件の違反に対して一貫した公正なライセンス執行を確保することです。このイニシアチブの詳細は[こちら](https://opensource.com/article/18/11/gpl-cooperation-commitment)から確認できます。
 

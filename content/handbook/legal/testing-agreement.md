@@ -1,5 +1,5 @@
 ---
-title: "GitLab テスト使用契約"
+Title: "GitLab テスト使用契約"
 upstream_path: "/handbook/legal/testing-agreement/"
 upstream_sha: "eff3a749f8927544a08073e8f660283a5d80478b"
 translated_at: "2026-05-22T21:55:06Z"
@@ -41,7 +41,7 @@ lastmod: "2026-05-20T15:15:43-04:00"
 ## 2. テスト機能のライセンス、範囲、および利用
 
 
-2.1. 本契約の条件に従い、GitLab は、顧客に対し、該当のテスト機能を社内利用するための非独占的かつ譲渡不可能なライセンスを付与します。テスト機能は、GitLab Subscription Agreement（以下「GLSA」。https://about.gitlab.com/handbook/legal/subscription-agreement/ で入手可能であり、本契約に参照により組み込まれます）で定義される Free Software として取り扱われ、GLSA の該当条項（GLSA § 5、7、10.2、14.2 を含むがこれに限られません）の適用を受けます。前述にかかわらず、特定のテスト機能は、当該テスト機能のドキュメントおよび https://docs.gitlab.com/subscriptions/gitlab_credits/ に記載のとおり、利用に基づく料金が発生する場合があります。本契約で定義されていない大文字で始まる用語は、GLSA における意味を有します。
+2.1. 本契約の条件に従い、GitLab は、顧客に対し、該当のテスト機能を社内利用するための非独占的かつ譲渡不可能なライセンスを付与します。テスト機能は、GitLab Subscription Agreement（以下「GLSA」。 https://about.gitlab.com/handbook/legal/subscription-agreement/ で入手可能であり、本契約に参照により組み込まれます）で定義される Free Software として取り扱われ、GLSA の該当条項（GLSA § 5、7、10.2、14.2 を含むがこれに限られません）の適用を受けます。前述にかかわらず、特定のテスト機能は、当該テスト機能のドキュメントおよび https://docs.gitlab.com/subscriptions/gitlab_credits/ に記載のとおり、利用に基づく料金が発生する場合があります。本契約で定義されていない大文字で始まる用語は、GLSA における意味を有します。
 
 2.2. 顧客は、該当のテスト機能について次の各点を承認します。(i) 商用提供されていないこと、(ii) 不安定である可能性があり、パフォーマンスや安定性の問題を引き起こす可能性があること、(iii) 適切に動作しない可能性があること、(iv) エラー、設計上の欠陥、その他の問題を含む可能性があること。GitLab は、テスト機能を Generally Available Feature としてリリースするいかなる義務も負いません。
 
@@ -52,7 +52,7 @@ lastmod: "2026-05-20T15:15:43-04:00"
 2.4. 顧客による該当のテスト機能の利用およびアクセスは、すべて顧客自身のリスクで行われます。顧客は、以下の各点を承認します。(i) 該当のテスト機能を利用して生成された AI Assisted な作業成果物（ソースコードを含む）について、顧客自身が責任を負うこと。これには次が含まれます。(a) 望ましい目的のために、AI Assisted な作業成果物の適合性と正確性を検証すること、(b) AI Assisted なテスト機能から取り込む可能性のある提案、または顧客の作業成果物に対する提案。(ii) テスト機能は、予期せぬ結果、データの破損もしくは喪失、その他の形態の損失や損害を引き起こす可能性があること。顧客は、テスト機能のソースコードを複製、改変、修正、リバースエンジニアリング、または導き出そうとしません。
 
 
-2.5. テスト期間は発効日に開始し、(i) テスト期間の終了、または (ii) GitLab が該当のテスト機能を Generally Available Feature として提供することのいずれか早い時点で自動的に満了します。GitLab がテスト機能を Generally Available Feature に移行した場合、顧客の継続利用は、https://about.gitlab.com/terms/ で入手可能な GLSA、または Generally Available Feature を含む GitLab Software の利用について両当事者間で締結された別途の書面契約に従って、該当する料金および商業条件の適用を受けます。
+2.5. テスト期間は発効日に開始し、(i) テスト期間の終了、または (ii) GitLab が該当のテスト機能を Generally Available Feature として提供することのいずれか早い時点で自動的に満了します。GitLab がテスト機能を Generally Available Feature に移行した場合、顧客の継続利用は、 https://about.gitlab.com/terms/ で入手可能な GLSA、または Generally Available Feature を含む GitLab Software の利用について両当事者間で締結された別途の書面契約に従って、該当する料金および商業条件の適用を受けます。
 
 
 2.6. GitLab は、GitLab Software、テスト機能、およびそれらに関連する Feedback に関するすべての所有権および知的財産権を保持します。顧客はテスト機能によって処理される入力（以下「Input」）を提供でき、Input に基づきテスト機能によって生成・返却される出力（以下「Output」）を受け取ることができます。適用法令で認められる範囲において、Input と Output の双方は、GLSA で定義される Customer Content を構成するものとします。

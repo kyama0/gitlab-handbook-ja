@@ -129,7 +129,7 @@ Kimball 次元モデリングの原則を使い、データをフィルタリン
 
 ## エンタープライズ次元モデル（COMMON スキーマ）
 
-### 有用なリンクとリソース
+### 有用なリンクとリソース {#useful-links-and-resources}
 
 - [現代のデータウェアハウスにおける Kimball 次元モデリング](https://discourse.getdbt.com/t/is-kimball-dimensional-modeling-still-relevant-in-a-modern-data-warehouse/225/6)
 - [次元モデリングマニフェスト](https://www.kimballgroup.com/1997/08/a-dimensional-modeling-manifesto/)
@@ -257,7 +257,7 @@ Common スキーマは、エンタープライズ次元モデルを構成する�
 1. **自然キー**： ソースシステムから取得します。単一フィールドまたは複合にできます。ディメンションテーブルの 2 番目の列（複数可）として、`--Natural Key` コメントセクションに置く必要があります。一貫性のため、単一フィールドの自然キーには `dim_` プレフィックスを使用します。
 1. **欠損メンバー値**： すべてのディメンションには、欠損メンバーのレコードが必要です。`dbt_utils.surrogate_key`（`MD5('-1')` と同等）を使用して生成します。自動生成には [missing member column macro](https://gitlab.com/gitlab-data/analytics/-/blob/master/transform/snowflake-dbt/macros/utils/missing_member_column.sql) を使用できます。
 
-#### ゆっくりと変化するディメンションとスナップショット
+#### ゆっくりと変化するディメンションとスナップショット {#slowly-changing-dimensions--snapshots}
 
 ##### 時間的視点の理解
 

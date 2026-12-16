@@ -8,7 +8,7 @@ translator: claude
 stale: false
 lastmod: "2026-11-20T07:17:39-07:00"
 ---
-## 贈答品・接待ポリシー
+## 贈答品・接待ポリシー {#gifts-and-entertainment-policy}
 
 ### 概要と目的
 
@@ -103,7 +103,7 @@ GitLab チームメンバーは、製品デモンストレーション、教育�
 
 このレジスターは定期的な監査の対象となります。
 
-### 広域マーケティング活動
+### 広域マーケティング活動 {#broad-reach-marketing-activities}
 
 **懸賞、コンテスト、類似の活動**
 

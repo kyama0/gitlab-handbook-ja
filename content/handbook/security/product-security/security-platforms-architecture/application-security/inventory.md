@@ -50,7 +50,7 @@ AppSecインベントリは、私たちにとって重要なすべてのプロ�
 | `secrets_monitoring` | グループ内のシークレットを監視(この[コンフィデンシャルIssue](https://gitlab.com/gitlab-com/gl-security/product-security/gib/-/issues/64)を参照) |
 | `security_policy_project` | [GitLabセキュリティポリシープロジェクト](https://docs.gitlab.com/user/application_security/policies/#security-policy-project) |
 
-### ポリシー
+### ポリシー {#policies}
 
 上記で定義されたカテゴリに応じて、いくつかのポリシーを適用します。これらのポリシー(セキュリティ要件を含む)は、[こちら](https://gitlab.com/gitlab-com/gl-security/product-security/gib/-/tree/main/policies)および(社内のみの)[インベントリ](https://gitlab.com/gitlab-com/gl-security/product-security/inventory)で利用可能です。
 

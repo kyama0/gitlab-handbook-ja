@@ -375,7 +375,7 @@ GitLab は、チームメンバーが合法かつ倫理的にビジネスを行�
 
 ### お問い合わせ {#contact}
 
-GitLab の ESG レポートとデータに関する質問については、ESG@GitLab.com にお問い合わせください。
+GitLab の ESG レポートとデータに関する質問については、 ESG@GitLab.com にお問い合わせください。
 
 ### 将来予想に関する記述 {#forward-looking-statement}
 

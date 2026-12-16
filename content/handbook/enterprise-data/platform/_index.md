@@ -647,7 +647,7 @@ Permifrost を実行する前に、まず Snowflake でユーザーとロール�
 
 `📚 roles_yaml_snowflake_provisioning` CI ジョブは、1Password に保存され CI 環境変数として設定された Project Access Token を使用して、`roles.yml` への変更を MR にコミットして戻します。
 
-PAT は `snowflake_provisioning_automation` という名前で、analyticsapi@gitlab.com アカウントを使用して、['GitLab Data Team' プロジェクト](https://gitlab.com/gitlab-data/analytics)で作成されました。
+PAT は `snowflake_provisioning_automation` という名前で、 analyticsapi@gitlab.com アカウントを使用して、['GitLab Data Team' プロジェクト](https://gitlab.com/gitlab-data/analytics)で作成されました。
 
 #### snowflake_users.yml - ファイル末尾の問題 {#snowflake_usersyml---end-of-file-issue}
 
@@ -1426,7 +1426,7 @@ Google Studio でアーティファクトを作成する GitLab チームメン�
 現時点では（さらなるイテレーションと変更の対象）、ステップは以下です:
 
 1. Sales Analyst が Python ノートブック（サンプルノートブック）で作業し、プロダクション用に準備します（セル実行結果がクリアされ、ローカル変数／シークレットが残っていないことなどを確認します）
-2. Sales Analyst は、ノートブックを実行すべきスケジュールに応じて、対応するフォルダにノートブックとそのそれぞれのクエリをアップロードします。https://gitlab.com/gitlab-data/analytics/-/tree/master/sales_analytics_notebooks の下にある利用可能なスケジュール（およびしたがってフォルダ）は:
+2. Sales Analyst は、ノートブックを実行すべきスケジュールに応じて、対応するフォルダにノートブックとそのそれぞれのクエリをアップロードします。 https://gitlab.com/gitlab-data/analytics/-/tree/master/sales_analytics_notebooks の下にある利用可能なスケジュール（およびしたがってフォルダ）は:
 
     * daily - 日次 6AM
     * weekly - 毎週月曜日 6AM

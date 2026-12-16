@@ -427,7 +427,7 @@ Application Security チームは、ソースコードのライフサイクル�
 
 ## 結果の測定 {#measuring-results}
 
-TODO（https://gitlab.com/gitlab-com/gl-security/product-security/security-architecture/general/-/issues/49 で議論中）
+TODO（<https://gitlab.com/gitlab-com/gl-security/product-security/security-architecture/general/-/issues/49> で議論中）
 
 ## 参考文献 {#references}
 

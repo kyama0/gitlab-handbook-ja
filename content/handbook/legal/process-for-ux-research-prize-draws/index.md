@@ -20,7 +20,7 @@ lastmod: "2025-04-04T15:52:44+00:00"
 1. [このプロセスを使用するための適格性要件](#eligibility-requirements-for-proceeding-under-this-process)を確認してください。適格性要件を*完全に*満たさない賞品抽選はこのプロセスでは実施できません。適格性要件を満たさないプロモーションゲームについては、[主流の審査・承認プロセス](/handbook/legal/marketing-collaboration/#promotional-games)を参照してください。
 1. [プロモーションゲームのルールリクエスト](https://docs.google.com/forms/d/e/1FAIpQLSdVxpGQDt-lPKPIEuGaUnrR2F8F_wS43dVkmVs4ugoaGSNVqA/viewform?usp=sf_link) Google フォームに記入してください。
 1. 略式ルールが添付ファイルとして含まれるメールを受け取ります。略式ルールがこのプロセスのために作成された標準的なルールセットと連動してどのように機能するかについての詳細は[標準プロモーションルールと略式ルール](#standard-promotional-rules-and-abbreviated-rules)セクションをご確認ください。
-1. 参加者が賞品抽選に応募するよう選択し、略式ルールを閲覧できる別のスクリーン/ページをアンケート内に作成してください。このスクリーン/ページを作成する際は[賞品抽選の適切な運営のためのガイドライン](#proper-administration-of-the-prize-draws)に従ってください。
+1. 参加者が賞品抽選に応募するよう選択し、略式ルールを閲覧できる別のスクリーン/ページをアンケート内に作成してください。このスクリーン/ページを作成する際は[賞品抽選の適切な運営のためのガイドライン](#proper-administration-of-the-prize-draw)に従ってください。
 1. 当選者の選定前に[管理上の責任](#administrative-responsibilities)に記載のとおりすべての応募の適格性を判断してください。
 1. 賞品を配布する前に提案された当選者を確認・検証してください。手順は[管理上の責任](#administrative-responsibilities)にあります。
 
@@ -39,29 +39,29 @@ lastmod: "2025-04-04T15:52:44+00:00"
     1. GitLabの従業員でないこと；および
     1. GitLabチームメンバーの家族または同居人でないこと。
 
-## 賞品抽選の適切な運営 {#proper-administration-of-the-prize-draws}
+## 賞品抽選の適切な運営 {#proper-administration-of-the-prize-draw}
 
 1. アンケート内に参加者が賞品抽選に応募するよう選択できる別のスクリーン/ページを追加する必要があります。推奨される方法は、参加者が賞品抽選に応募するかどうかのはい/いいえのチェックボックスを持ち、「はい」にチェックした場合に必要な情報を収集することです（チェックボックスは事前にチェックされるべきではありません）。応募には名前、メール、国、郵便番号を収集します。応募対象の国でない国から誰かが応募しようとした場合、応募を収集するシステムはその応募を自動的に不適格としてフラグを立てる必要があります。参加者に不適格であることを通知する必要はありません。
 1. 賞品抽選が説明されているスクリーン/ページでは、応募のためのチェックボックスやテキストフィールドの前に特定の情報が表示される必要があります。参加者は、応募への招待の一文の後に略式ルール（略式ルールへのリンクではない）が提示される必要があります。例として、以下のように記述できます。
 
    ```plain
-           アンケートのご回答ありがとうございます。以下の賞品抽選への応募を希望するかどうかをお知らせください。
+           Thank you for completing the survey. Please indicate if you wish to enter the Prize Draw described below.
 
-            [リクエストから生成された略式ルールを挿入]
+            [insert the Abbreviated Rules as generated from the request]
 
-            [ ] 上記に説明・リンクされた条件を読み了承した上で、賞品抽選に応募します。
+            [ ] Yes, I want to enter the Prize Draw after reading and accepting the terms described and linked above.
 
-            [ ] 賞品抽選に応募しません。
+            [ ] No, I do not want to enter the Prize Draw.
 
-            賞品抽選への応募に以下の情報を提供してください：
+            Please provide the following information to be entered into the Prize Draw:
 
-                名前：
+                Name:
 
-                メール：
+                Email:
 
-                居住国：
+                Country of Residence:
 
-                郵便番号：
+                Zip/Postal Code:
    ```
 
 1. メール配信以外で賞品抽選を宣伝することはできません。対面イベントで賞品抽選を宣伝する場合、略式ルールは広告メッセージの残りの部分と同じビジュアルスペースに含まれている必要があり、対面イベントに参加していない人には提供すべきではありません。バーチャルイベントで賞品抽選を宣伝する場合、上記のアンケートスクリーンの文言に類似したアプローチを推奨します。賞品抽選は対面またはバーチャルイベントの参加者に事前または終了後に宣伝すべきではありません。

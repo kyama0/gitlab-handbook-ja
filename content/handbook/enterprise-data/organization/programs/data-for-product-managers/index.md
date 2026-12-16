@@ -212,8 +212,8 @@ AI Gateway を経由してルーティングされる機能を計装する際は
 
 GitLab.com を除外して月の最後の ping に限定する ping レベルの詳細を提供するクエリの例：
 
+{{% details summary="セルフマネージドおよび Dedicated の Ping レベル詳細"%}}
 
-{{% details summary="セルフマネージドおよび Dedicated の Ping レベル詳細" %}}
 ```sql
 SELECT *
 FROM common_mart.mart_ping_instance
@@ -223,13 +223,13 @@ WHERE ping_created_date_month = DATEADD('month', -1, DATE_TRUNC('month', CURRENT
 LIMIT 1000
 ;
 ```
-{{% /details %}}
 
+{{% /details %}}
 
 月とデプロイタイプ別のメトリクスレベルレポーティングを提供するクエリの例：
 
+{{% details summary="月とデプロイタイプ別 Service Ping メトリクス"%}}
 
-{{% details summary="月とデプロイタイプ別 Service Ping メトリクス" %}}
 ``` sql
 SELECT
   ping_created_date_month,
@@ -244,10 +244,10 @@ GROUP BY 1,2,3
 ORDER BY 1,2
 ;
 ```
+
 {{% /details %}}
 
-
-### GitLab.com Postgres データベース
+### GitLab.com Postgres データベース {#gitlabcom-postgres-database}
 
 GitLab.com は GitLab がホストする GitLab インスタンスであるため、インスタンスの Postgres データベースへのアクセスがあり、その一部を Snowflake データウェアハウスにロードできます。つまり、GitLab.com 上でのプロダクトの使い方を非常に詳細に把握できます。
 
@@ -273,8 +273,8 @@ ELT プロセスは、インポートしたいカラムとテーブルを明示�
 
 GitLab.com の日別 UMAU を生成するクエリの例：
 
+{{% details summary="GitLab.com 日別 UMAU"%}}
 
-{{% details summary="GitLab.com 日別 UMAU" %}}
 ``` sql
 SELECT
   event_date,
@@ -286,13 +286,13 @@ GROUP BY 1
 ORDER BY 1
 ;
 ```
-{{% /details %}}
 
+{{% /details %}}
 
 有料 GitLab.com の月別 GMAU を生成するクエリの例：
 
+{{% details summary="有料 GitLab.com 月別 GMAU"%}}
 
-{{% details summary="有料 GitLab.com 月別 GMAU" %}}
 ``` sql
 SELECT
   event_calendar_month,
@@ -305,8 +305,8 @@ WHERE event_calendar_month BETWEEN DATEADD('month', -6, DATE_TRUNC('month', CURR
 ORDER BY 2,1
 ;
 ```
-{{% /details %}}
 
+{{% /details %}}
 
 ### Snowplow
 
@@ -345,16 +345,16 @@ Snowplow イベントが計装されたら、検証プロセスの一部とし�
 
 #### 例
 
-
 {{% panel header="**プロのヒント：クエリの最適化**" header-bg="info" %}}
-Snowplow モデルはかなり大きく、クエリが遅くなる場合があります。クエリを高速化するには、`WHERE` ステートメントで日付（`behavior_at`）フィルターを使用してください。
-{{% /panel %}}
 
+Snowplow モデルはかなり大きく、クエリが遅くなる場合があります。クエリを高速化するには、`WHERE` ステートメントで日付（`behavior_at`）フィルターを使用してください。
+
+{{% /panel %}}
 
 過去数日間の上位 100 件の Snowplow イベントを表示するクエリの例：
 
+{{% details summary="上位 100 件の Snowplow イベント"%}}
 
-{{% details summary="上位 100 件の Snowplow イベント" %}}
 ``` sql
 SELECT
   event_action,
@@ -366,13 +366,13 @@ ORDER BY 2 DESC
 LIMIT 100
 ;
 ```
-{{% /details %}}
 
+{{% /details %}}
 
 過去数日間の上位 100 件の閲覧ページを表示するクエリの例（URL が仮名化されていることに注意）：
 
+{{% details summary="上位 100 件の閲覧ページ"%}}
 
-{{% details summary="上位 100 件の閲覧ページ" %}}
 ``` sql
 SELECT
   page_url,
@@ -384,8 +384,8 @@ ORDER BY 2 DESC
 LIMIT 100
 ;
 ```
-{{% /details %}}
 
+{{% /details %}}
 
 ### その他のデータソース\*\*
 
