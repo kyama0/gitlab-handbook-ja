@@ -17,7 +17,8 @@ Updating an existing translation:
 - Reread the entire page for consistency. Report unrelated problems separately.
 
 Japanese prose:
-- Understand the paragraph and audience first. Write clear, idiomatic Japanese in です・ます style. Reorder, split, or combine sentences within one paragraph. Avoid literal idioms, English passive or inanimate-subject constructions, redundant possessives, and unnecessary katakana.
+- Read the paragraph for its audience and purpose. Apply the worked examples in glossary section 4 (文体・助詞). For a procedure, name the action with a concrete verb and put prerequisites next to the action they govern. Reorder, split, or combine sentences within the same paragraph, list item, or table cell, keeping each Markdown block intact.
+- Write idiomatic Japanese in です・ます style. Trace what each pronoun refers to and what each modifier qualifies. Use a noun again when これ could refer to two things. When recasting a passive or inanimate subject, keep the original actor and the distinction between a system action, a condition, and a result. Avoid literal idioms, redundant possessives, and unnecessary katakana.
 - Distinguish personal I/my (私) from team we/our (私たち), even within a README or quotation. Omit obvious subjects and preserve the speaker's voice. Use 〜します / 〜してください for steps where appropriate.
 - Determine meaning from context before applying the glossary, including GitLab objects vs ordinary nouns. Preserve actors, approvers, causality, obligation, recommendation, permission, prohibition, expectation, conditions, exceptions, and scope of negation.
 - Verify amounts, units, percentages, currencies, deadlines, starting points, working vs calendar days, and time zones.
@@ -56,6 +57,7 @@ Filename rules:
 - For upstream files ending in `.html.md`, write the translated file as `.md` and preserve URL compatibility through aliases where needed.
 
 Before finishing:
+- Read each translated paragraph on its own. Can the reader tell who does what, under which conditions, and in what order? If two readings are plausible, check the English before revising. Confirm the revision preserves the source meaning and tone.
 - After the manifest update run `npm run check:translations -- <Japanese paths>`. Inspect headings, lists, code fences, tables, links, images, and shortcodes. Confirm fragments that worked upstream still resolve. Report any check that could not run.
 - Verify frontmatter is valid YAML.
 - Verify no English prose remains unless it is a proper noun, product term, code, URL, or glossary-preserved term.
