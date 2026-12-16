@@ -81,7 +81,7 @@ For long pages, consider creating a table of contents.
 
 ## 設計と実装の詳細 {#design-and-implementation-details}
 
-フレームワークはダッシュボードレイアウトに新しい編集状態を追加し、ユーザーはダッシュボードをカスタマイズするためにその状態に入ることができます。ユーザーがダッシュボードレイアウトの編集を終了すると、ダッシュボードは静的ダッシュボードの状態に戻る必要があります。ユーザーが行った変更は静的状態で保持される必要があります。ユーザーにはボタンまたはセカンダリオプションを通じて編集状態に戻るオプションが提供される必要があります。保存された変更は、次にダッシュボードを読み込む際にすべての認証済みユーザーに表示される必要があります。
+このフレームワークでは、ユーザーがダッシュボードをカスタマイズできるよう、レイアウトに編集モードを追加します。編集を終えたら、変更内容を保持したまま静的な表示に戻るようにします。ボタンや別の操作で再び編集モードに切り替えられるようにしてください。保存した変更は、閲覧権限のあるすべてのユーザーが次にダッシュボードを読み込んだときに表示されるようにします。
 
 ![dashboard_customization_framework_outline](/images/engineering/architecture/design-documents/dashboard_customization_framework/dashboard_customization_framework_outline.png)
 
