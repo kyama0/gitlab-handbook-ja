@@ -133,7 +133,7 @@ GitLab Canva バーチャルイベントプロモーションテンプレート�
 
 ##### 1. ソーシャルメディアチャンネルでイベントを共有する
 
-Twitter と LinkedIn でイベントをプロモーションします。Facebook や他のチャンネルでも行えますが、Twitter と LinkedIn が鍵となることを認識してください。作成したコピー + クリエイティブを取り、ソーシャルフォロワーに送信します。Twitter の @handles を、LinkedIn での人や会社のタグ付けに「変換」することを確実にしてください。すべてのソーシャルチャンネルと同様に「@」で始まりますが、LinkedIn では適切な人または会社を選択することを確認する必要があります。これを試してみる方法はこちらです (https://www.linkedin.com/help/linkedin/answer/a525082/mention-people-in-your-posts)。
+Twitter と LinkedIn でイベントをプロモーションします。Facebook や他のチャンネルでも行えますが、Twitter と LinkedIn が鍵となることを認識してください。作成したコピー + クリエイティブを取り、ソーシャルフォロワーに送信します。Twitter の @handles を、LinkedIn での人や会社のタグ付けに「変換」することを確実にしてください。すべてのソーシャルチャンネルと同様に「@」で始まりますが、LinkedIn では適切な人または会社を選択することを確認する必要があります。これを試してみる方法はこちらです (<https://www.linkedin.com/help/linkedin/answer/a525082/mention-people-in-your-posts>)。
 
 ##### 2. あなたのトピックに関連する GitLab Slack チャンネルでソーシャルメディア投稿を共有する
 
@@ -142,7 +142,7 @@ Twitter と LinkedIn でイベントをプロモーションします。Facebook
 個人の信頼性を構築し、イベントプロモーションのリーチを拡大することは、成功の重要な部分です。あなたのトピックと同じスペースで働くチームメンバーは、他の人よりも自分のチャンネルで共有してくれる可能性が高いです。インフォーマルコミュニケーションに関する私たちの価値観に忠実な方法でそれを行う方法はこちらです:
 例: あなたのウェブキャストは上記の例と同じ、リモート DevOps についてです。重要なトピックの 1 つは `remote work` です。ソーシャル投稿でのハッシュタグであるだけでなく、`remote work` は GitLab Slack チャンネル `remote` のトピックでもあります。このチャンネルのチームメンバーはあなたのウェブキャストトピックに関するストーリーや意見を共有します。
 
-Twitter と LinkedIn での最初のソーシャルメディア投稿を送信した後、両方の投稿へのリンクをコピーします。LinkedIn での投稿へのリンクをコピーする方法はこちらです (https://www.linkedin.com/help/linkedin/answer/a1340792/finding-the-url-for-shared-content)。Twitter でのツイートへのリンクをコピーする方法はこちらです (https://help.twitter.com/en/using-twitter/tweet-and-moment-url)。
+Twitter と LinkedIn での最初のソーシャルメディア投稿を送信した後、両方の投稿へのリンクをコピーします。LinkedIn での投稿へのリンクをコピーする方法はこちらです (<https://www.linkedin.com/help/linkedin/answer/a1340792/finding-the-url-for-shared-content>)。Twitter でのツイートへのリンクをコピーする方法はこちらです (<https://help.twitter.com/en/using-twitter/tweet-and-moment-url>)。
 
 ソーシャルメディア投稿へのリンクを取り、Slack チャンネルメッセージに追加します。このメッセージのバリエーションをチャンネルに送信します:
 

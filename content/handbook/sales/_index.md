@@ -165,7 +165,7 @@ Business Development Represenative (BDR) - アウトバウンドリードに焦�
    1. Solutions Architect 専属の Strategic/Large アカウントの場合、リクエストをトリアージして開発できるよう [SA に関与](/handbook/solutions-architects/#when-and-how-to-engage-a-solutions-architect) してください。
    1. 技術スタッフが 10 分未満で答えられると思う質問については、#questions Slack チャンネルを使用してください。詳細については、Support ハンドブックの [内部サポート](/handbook/support/internal-support/#should-i-contact-gitlab-support) セクションをご覧ください。
    1. デフォルトでは、トライアルライセンスにはサポートは含まれていません。GitLab の評価にサポート専門知識または SLA パフォーマンスの評価が含まれるプロスペクトから連絡があった場合、Sales チームのメンバーとして、トライアルライセンスに一時的なサポートを付与できます。詳細については、[内部サポートハンドブック](/handbook/support/internal-support/#trials-and-prospect-support)をご覧ください。
-   1. 顧客が技術サポートを必要として連絡してきた場合は、すぐに Support Portal (https://support.gitlab.com/) を通じてチケットを開くよう案内してください。顧客の代わりにサポートチケットを開かないでください。詳細は [こちら](/handbook/support/internal-support/#requesting-support-for-customers)です。
+   1. 顧客が技術サポートを必要として連絡してきた場合は、すぐに Support Portal (<https://support.gitlab.com/>) を通じてチケットを開くよう案内してください。顧客の代わりにサポートチケットを開かないでください。詳細は [こちら](/handbook/support/internal-support/#requesting-support-for-customers)です。
    1. Support チケットのエスカレーションについては、[チケットをエスカレーションしたい](/handbook/support/internal-support/#i-want-to-escalate-a-ticket) セクションをご覧ください。
 
 #### Product {#product}

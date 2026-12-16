@@ -949,10 +949,10 @@ SuperSonics の請求とサブスクリプション管理のエクスペリエ�
 
 ### PS Travel & Expense プロセス（2026 年 2 月 6 日から有効） {#ps-travel--expense-process-effective-february-6th-2026}
 
-- すべての標準 PS SKU には、オンラインサービスの説明内に当社のオンライン [T&E ポリシー](https://about.gitlab.com/professional-services/skus/travel-and-expense/)への参照が直接含まれるようになりました（例: https://about.gitlab.com/professional-services/skus/cicd-workshop/）。
+- すべての標準 PS SKU には、オンラインサービスの説明内に当社のオンライン [T&E ポリシー](https://about.gitlab.com/professional-services/skus/travel-and-expense/)への参照が直接含まれるようになりました（例: <https://about.gitlab.com/professional-services/skus/cicd-workshop/>）。
 - T&E を請求するために PS クォートで T&E が必要なくなりました - この SKU は本日付で非表示となっています。GitLab は引き続き、PS チームの月次/四半期レポートからの実際の経費に基づいて、後払いで顧客に請求します（これは常に当社の慣行でした）
 - すべてのカスタム SOW には T&E 請求文言が含まれているべきです - SOW を作成する際にこれを管理するのは PS Engagement Manager の責任です。
-- 例外: 標準パッケージの SKU（T&E 金額を含むカスタム SOW ではない）を販売する際、顧客が PO 目的で T&E SKU を注文書に必要とする場合は、Opportunity オブジェクト上の「Request Support」ワークフローを使って Deal Desk のケースを作成してください。Deal Desk が注文書を編集して以下の文言を含めます: 「For purposes of this Order Form, a Travel and Expense (T&E) budget of [$X,XXX.00] is included and should be reflected in the Customer's corresponding Purchase Order. Additional terms governing travel and expenses are available at: https://about.gitlab.com/professional-services/skus/travel-and-expense/」
+- 例外: 標準パッケージの SKU（T&E 金額を含むカスタム SOW ではない）を販売する際、顧客が PO 目的で T&E SKU を注文書に必要とする場合は、Opportunity オブジェクト上の「Request Support」ワークフローを使って Deal Desk のケースを作成してください。Deal Desk が注文書を編集して以下の文言を含めます: 「For purposes of this Order Form, a Travel and Expense (T&E) budget of [$X,XXX.00] is included and should be reflected in the Customer's corresponding Purchase Order. Additional terms governing travel and expenses are available at: <https://about.gitlab.com/professional-services/skus/travel-and-expense/>」
 - 今後この手作業を回避するため、Professional Services は QTC チームと連携して、正しいクォーティングと請求設定を持つ新しい Travel & Expense Budget SKU を作成しています。
 
 ### 顧客が間違った製品を買った {#my-customer-bought-the-wrong-product}
