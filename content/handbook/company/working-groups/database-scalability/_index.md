@@ -68,7 +68,7 @@ lastmod: "2026-12-16T12:40:31+05:30"
 | Table Partitioning | パーティションテーブルのデータの一部を含むテーブル（水平スライス）（[出典](https://www.postgresql.org/docs/12/ddl-partitioning.html)）| Partition | |
 | Track | 1 つのスケーリングパターンに取り組む WG 内のサブグループ | | |
 
-![Database Terms](/images/company/working-groups/database-scalability/DB-terminology.png)
+![データベース用語](/images/company/working-groups/database-scalability/DB-terminology.png)
 
 ### 概要
 
@@ -139,7 +139,7 @@ lastmod: "2026-12-16T12:40:31+05:30"
 
 #### シャーディング
 
-データベーススケーラビリティで最も広く使用されている手法の 1 つが[**シャーディング**](https://en.wikipedia.org/wiki/Shard_(database_architecture))です。シャーディングは論理的なデータ一貫性とクエリ解決の要求をアプリケーションにシフトさせるため、設計の選択において[CAP 定理](https://en.wikipedia.org/wiki/CAP_theorem)の重要性を大幅に高め、実装が最も困難な手法の 1 つでもあります。今日の CAP 効果は無視できるほどです: レプリケーションの遅延はありますが、非常に小さいため無視できます。これらは解決が困難な問題ではありませんが、**解決可能**です。
+データベーススケーラビリティで最も広く使用されている手法の 1 つが[**シャーディング**](https://en.wikipedia.org/wiki/Shard_(database_architecture))です。シャーディングは論理的なデータ一貫性とクエリ解決の要求をアプリケーションにシフトさせるため、設計の選択において[CAP 定理](https://en.wikipedia.org/wiki/CAP_theorem)の重要性を大幅に高め、実装が最も困難な手法の 1 つでもあります。今日の CAP 効果は無視できるほどです: レプリケーションの遅延はありますが、非常に小さいため無視できます。これらの問題を解決するのは簡単ではありませんが、**解決可能**です。
 
 ### 非同期性と CAP
 
