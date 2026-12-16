@@ -10,7 +10,7 @@ lastmod: "2026-12-03T19:36:58Z"
 
 ## マンスリーリリースポリシー
 
-マンスリーリリースは、Self-Managed と Dedicated のお客様に新機能、バグ修正、パフォーマンス改善を提供するための手段です。[パッチリリース](/handbook/engineering/releases/patch-releases/)や[内部リリース](/handbook/engineering/releases/internal-releases/)とは異なり、マンスリーリリースには新しい機能を含めることができます。
+マンスリーリリースは、Self-Managed と Dedicated のお客様に新機能、バグ修正、パフォーマンス改善を提供するための手段です。[パッチリリース](/handbook/engineering/releases/patch-releases/)や[内部リリース](/handbook/engineering/releases/internal-releases/)とは異なり、マンスリーリリースには新しい機能を含められます。
 
 所有権、例外プロセス、エスカレーションパスを含む一般的なリリースポリシーのフレームワークについては、[リリースポリシー](/handbook/engineering/releases/#release-policy)セクションを参照してください。
 
@@ -212,7 +212,7 @@ GitLab チームメンバーは [内部 Grafana ダッシュボード「Release 
 
 リリース関連の質問やリクエストについて、Release Manager に個人的にメッセージを送らないでください。代わりに、[#releases](https://gitlab.slack.com/archives/C0XM5UU6B)チャンネルにリクエスト／質問を投稿してください。
 
-### マンスリーリリースに含まれるためには、いつまでに MR をマージする必要がありますか？
+### マンスリーリリースに含まれるためには、いつまでに MR をマージする必要がありますか？ {#when-do-i-need-to-have-my-mr-merged-in-order-for-it-to-be-included-in-the-monthly-release}
 
 > [!WARNING] :warning:
 > MR がマンスリーサイクルの早い段階でマージされるほど、そのマンスリーリリースに含まれる可能性が高くなります。

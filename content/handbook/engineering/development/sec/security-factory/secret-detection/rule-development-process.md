@@ -143,7 +143,7 @@ assignmentContext.keywordGroup = "datadog|dd,api,key"
 (?:DATADOG_API_KEY|datadog_api_key|datadogApiKey|datadog-api-key|datadog\.api\.key|DatadogApiKey|Datadog-Api-Key|DD_API_KEY|dd_api_key|ddApiKey|dd-api-key|dd\.api\.key|DdApiKey|Dd-Api-Key).{0,8}[:=].{0,8}([0-9a-f]{32}\b)
 ```
 
-ルールの `regex` 値は、ルールセットパッケージが配布される際に上記の生成された正規表現に置き換えられます。代入コンテキストを表現するためのオプションは他にもあります。[ルールスキーマドキュメント](https://gitlab.com/gitlab-org/security-products/secret-detection/secret-detection-rules/-/blob/main/rules.schema.json?ref_type=heads#L70)で詳しく読むことができます。
+ルールの `regex` 値は、ルールセットパッケージが配布される際に上記の生成された正規表現に置き換えられます。代入コンテキストを表現するためのオプションは他にもあります。[ルールスキーマドキュメント](https://gitlab.com/gitlab-org/security-products/secret-detection/secret-detection-rules/-/blob/main/rules.schema.json?ref_type=heads#L70)で詳しく読めます。
 
 > [!NOTE]
 > 代入のような正規表現パターンは誤検知マッチを確実に減らしますが、コメント内や関数引数としてなど、代入のような式以外の形式でシークレットが直接現れる場合の偽陰性も引き起こします。これは代入のような正規表現パターンを使用する際のトレードオフです。

@@ -46,7 +46,7 @@ PTOは所与のものとして考慮され、時間支出の割合は勤務時�
 
 GitLabの標準的な[プロダクト開発](/handbook/product-development/how-we-work/product-development-flow/)プロセスは、ほとんどの場合に基準を満たしています。その結果、通常は取り組んだR&Dプロジェクトのリストをまとめることは*必要ありません*。代わりに、リリースノートの概要をR&Dプロジェクトのリストとして使用し、チームメンバーのGitLabの標準的な[プロダクト開発](/handbook/product-development/how-we-work/product-development-flow/)プロセスへの参加に基づいて配分を設定できます。
 
-[R&D税額控除自動化](https://gitlab.com/gitlab-org/ci-cd/r-and-d-tax-credit-automation/)プロジェクトのスクリプトを使用してIssueを開くことができます。このIssueにはその税務年度中にリリースされた機能が入力されます。これをレポートの草案作成の基礎として使用できます。
+[R&D税額控除自動化](https://gitlab.com/gitlab-org/ci-cd/r-and-d-tax-credit-automation/)プロジェクトのスクリプトを使用してIssueを開けます。このIssueにはその税務年度中にリリースされた機能が入力されます。これをレポートの草案作成の基礎として使用できます。
 
 英国などの一部の法域では、当該法域のチームメンバーの貢献とともに3〜5つのプロジェクトを詳述し、残りをリストアップするだけで十分です。他の法域では異なるアプローチが必要になります。税務エージェントが最終的な提出書類の草案を作成するためにアドバイスできます。
 

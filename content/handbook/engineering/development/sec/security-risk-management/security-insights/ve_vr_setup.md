@@ -19,7 +19,7 @@ lastmod: "2024-12-19T03:20:11+00:00"
 
 [https://gitlab.com/gitlab-org/gitlab-development-kit/blob/main/doc/howto/runner.md](https://gitlab.com/gitlab-org/gitlab-development-kit/blob/main/doc/howto/runner.md)
 
-オプションとして、Colima を使用して Docker をインストールすることができます。ドキュメントは[こちら](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/runner.md)にあります。または[このスニペット](https://gitlab.com/-/snippets/2259133)の手順に従うこともできます。
+オプションとして、Colima を使用して Docker をインストールできます。ドキュメントは[こちら](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/runner.md)にあります。または[このスニペット](https://gitlab.com/-/snippets/2259133)の手順に従うこともできます。
 
 ### 脆弱性レポートのセットアップ
 

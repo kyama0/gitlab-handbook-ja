@@ -397,7 +397,7 @@ CustomersDot はプロビジョニング時に適格性を検証します。サ�
 Support Operations が処理するチームメンバーライセンスプロセスでは、Self-managed インスタンスで GitLab Premium または Ultimate をテストまたは使用するチームメンバー向けに従来型ライセンスファイルを生成できます。このライセンスタイプは GitLab Duo と互換性がありません。
 
 - GitLab Duo のテストには、ステージングクラウドライセンスをチームメンバーに提供できます。Slack チャンネル [#g_provision](https://gitlab.enterprise.slack.com/archives/C01BPM66KNE)でリクエストを提出してください。
-- 特定の状況に限り、GitLab Duo のテストに本番クラウドライセンスが必要な場合、$0 サブスクリプションを作成することができます。Slack チャンネル [#sales-support](https://gitlab.enterprise.slack.com/archives/CNLBL40H4)で Order Management チームに相談してください。
+- 特定の状況に限り、GitLab Duo のテストに本番クラウドライセンスが必要な場合、$0 サブスクリプションを作成できます。Slack チャンネル [#sales-support](https://gitlab.enterprise.slack.com/archives/CNLBL40H4)で Order Management チームに相談してください。
 - 従来型ライセンスは有効期限まで有効ですが、クラウドライセンスは Zuora と CustomersDot 内でアクティブなステージングまたは本番データが必要です。ステージングリフレッシュ中にアクセスを失った場合は、#g_provision に連絡してください。
 
 ## 一時的な更新延長 {#temporary-renewal-extensions}
@@ -412,7 +412,7 @@ Self Managed 延長に関する注意:
 - 生成される一時ライセンスは、顧客のベースプラン (Premium または Ultimate) 用のみとなります。顧客が GitLab Duo Pro または GitLab Duo Enterprise アドオンを持っている場合、一時更新ライセンスがインスタンスに適用されると Duo アクセスを失います。
 - SM 顧客は、一時延長がまだアクティブな場合、更新されたライセンスキーの同期がブロックされる可能性があるため、更新が成功した時にアクティベーションコードまたはライセンスキーを手動でインスタンスに適用する必要がある場合があります。
 
-この機能に関する追加のコンテキストは[こちら](https://gitlab.com/groups/gitlab-org/-/epics/10173)で見つけることができます。一時的な更新延長に関連するサブスクリプションイベントの[視覚的タイムライン](https://gitlab.com/groups/gitlab-org/-/epics/10173#timeline-of-events)も含まれます。
+この機能に関する追加のコンテキストは[こちら](https://gitlab.com/groups/gitlab-org/-/epics/10173)で確認できます。一時的な更新延長に関連するサブスクリプションイベントの[視覚的タイムライン](https://gitlab.com/groups/gitlab-org/-/epics/10173#timeline-of-events)も含まれます。
 
 この機能に関するフィードバックは [この Issue](https://gitlab.com/gitlab-org/fulfillment/meta/-/issues/1728)で共有してください。
 

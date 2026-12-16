@@ -105,16 +105,16 @@ lastmod: "2026-03-19T19:48:12+00:00"
 * GitLab チームのレトロスペクティブの主催に立候補する
 * オンコールコーディネーターやインシデントマネージャーに立候補して、運用リーダーシップの経験を積む
 
-## マネージャー志望者向けメンタリングパイロットプログラム
+## マネージャー志望者向けメンタリングパイロットプログラム {#aspiring-manager-mentorship-pilot-program}
 
 ### 背景
 
-GitLab には、マネジメントの役割を学び、成長することに関心のある多くの IC がいます。マネージャーの役割を理解し、それに取り組むために必要な経験を積む[プロセスを支援するためのリソース](/handbook/engineering/careers/training/ic-to-manager/)が[まとめられています](https://gitlab.com/gitlab-org/ci-cd/package-stage/package/-/issues/15)。リソースはそれ自体で価値がありますが、経験豊富なマネージャーをメンターとして持つことで、IC を導き、実践的なアドバイスや背景情報を提供することができます。これらのマネージャーメンターは IC を支援し、どのマネジメント領域に集中すべきか、現時点で実際にスキルアップするために何ができるかを明らかにすることができます。
+GitLab には、マネジメントについて学び、将来マネージャーになりたいと考えている IC が多くいます。マネージャーの役割を理解し、必要な経験を積むのに役立つ[さまざまな資料](/handbook/engineering/careers/training/ic-to-manager/)が[まとめられています](https://gitlab.com/gitlab-org/ci-cd/package-stage/package/-/issues/15)。資料だけでも役立ちますが、経験豊富なマネージャーにメンターになってもらえば、背景事情を踏まえた実践的なアドバイスも得られます。マネジメントのどの分野に力を入れればよいか、スキルを磨くために今すぐ何ができるかも、メンターと一緒に具体的に考えられます。
 
 ### 構造
 
 1. マネージャーとマネージャー志望者の両方にとって、参加は任意です。
-1. マネージャーは一度に最大 4 名のマネージャー志望者を直接指導することができます。
+1. マネージャーは一度に最大 4 名のマネージャー志望者を直接指導できます。
 1. マネージャー / マネージャー志望者のメンタリングは [manager_mentorship.yml](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/manager_mentorship.yml) ファイル内で調整されます。
 1. マネージャー志望者は [manager_mentorship.yml](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/manager_mentorship.yml) で空きのあるマネージャーを見つけ、直接連絡します。
 1. マネージャーとマネージャー志望者は少なくとも 6 週間ごとにチェックインします。これは非同期、または[コーヒーチャット](/handbook/company/culture/all-remote/informal-communication/#coffee-chats)で行うことができます。

@@ -103,7 +103,7 @@ tags = ["gitlab_blocking"]
 しかし、多くの資格情報タイプにはそのような独自のパターンがないため、その正規表現は汎用的になるか、UUID や base32/64 エンコードされた文字列のような標準フォーマットと重なり、ランダムな文字列にマッチします。そのような場合、シークレットの存在を確認するためにシークレットの周囲のコンテキストを活用します。現在、代入のようなパターンをチェックしています。
 
 ```plaintext
-<左辺（LHS）><演算子><右辺（RHS）><終端正規表現>
+<Left Hand Side (LHS)><Operator><Right Hand Side (RHS)><Terminal regex>
 ```
 
 - RHS にはシークレット値のみを含める必要があります（例: GitLab PAT パターン）。
@@ -139,7 +139,7 @@ assignmentContext.keywordGroup = "datadog|dd,api,key"
 (?:DATADOG_API_KEY|datadog_api_key|datadogApiKey|datadog-api-key|datadog\.api\.key|DatadogApiKey|Datadog-Api-Key|DD_API_KEY|dd_api_key|ddApiKey|dd-api-key|dd\.api\.key|DdApiKey|Dd-Api-Key).{0,8}[:=].{0,8}([0-9a-f]{32}\b)
 ```
 
-ルールの `regex` 値は、ルールセットパッケージが配布される際に上記の生成された正規表現に置き換えられます。代入コンテキストを表現するためのオプションは他にもあります。[ルールスキーマドキュメント](https://gitlab.com/gitlab-org/security-products/secret-detection/secret-detection-rules/-/blob/main/rules.schema.json?ref_type=heads#L70)で詳しく読むことができます。
+ルールの `regex` 値は、ルールセットパッケージが配布される際に上記の生成された正規表現に置き換えられます。代入コンテキストを表現するためのオプションは他にもあります。[ルールスキーマドキュメント](https://gitlab.com/gitlab-org/security-products/secret-detection/secret-detection-rules/-/blob/main/rules.schema.json?ref_type=heads#L70)で詳しく読めます。
 
 > [!NOTE]
 > 代入のような正規表現パターンは誤検知マッチを確実に減らしますが、コメント内や関数引数としてなど、代入のような式以外の形式でシークレットが直接現れる場合の偽陰性も引き起こします。これは代入のような正規表現パターンを使用する際のトレードオフです。
@@ -178,19 +178,19 @@ assignmentContext.keywordGroup = "datadog|dd,api,key"
 #### 修復ガイドのフォーマット
 
 ```markdown
-# <資格情報タイプのわかりやすい名前、例: AWS Session Token>
+# <Human-friendly name of the credential type, e.g., AWS Session Token>
 
-## 説明
+## Description
 
-<資格情報タイプの簡単な説明>
+<A brief description of the credential type>
 
-## 修復
+## Remediation
 
-漏洩したキーに関するセキュリティインシデントの対処に関する一般的なガイダンスについては、GitLab の
-[インターネットへの資格情報の漏洩](https://docs.gitlab.com/ee/security/responding_to_security_incidents.html#credential-exposure-to-public-internet)
-に関するドキュメントを参照してください。
+For general guidance on handling security incidents regarding leaked keys, please see the GitLab
+documentation on
+[Credential exposure to the internet](https://docs.gitlab.com/ee/security/responding_to_security_incidents.html#credential-exposure-to-public-internet).
 
-<資格情報タイプを修復するためのステップ、例: トークンのローテーション>
+<Steps to remediate the credential type, e.g., token rotation>
 ```
 
 #### 修復ガイドファイルのルール

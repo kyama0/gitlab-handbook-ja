@@ -37,7 +37,7 @@ Security Insights グループは、それぞれが[バーティカルスライ�
 
 {{% team-by-manager-slug manager="ajbiton" team="Engineer(.*)Security Risk Management:Security Insights" %}}
 
-## 共通リンク
+## 共通リンク {#common-links}
 
 * Slack チャンネル:
   * メインチャンネル: [`#g_srm_security_insights`](hhttps://gitlab.enterprise.slack.com/archives/C07UD442PQ9)
@@ -135,7 +135,7 @@ Security Insights グループは、おおむね GitLab の[プロダクト開�
 <!-- Please apply a :triangular_flag_on_post: emoji to this comment. Fore more information see https://gitlab.com/jayswain/automated-reporting -->
 ```
 
-これを行うのは、チームがコラボレーションにおいてより非同期的になることを促し、コミュニティや他のチームメンバーが私たちが積極的に取り組んでいる issue の進捗を知ることができるようにするためです。これにより、スイムレーンをまたいで更新を自動的に集約し、手動プロセスの一部を取り除くこともできます。
+こうすることで、チーム内で非同期のやり取りを促し、現在取り組んでいる Issue の進捗をコミュニティやほかのチームメンバーにも把握してもらえます。また、複数のスイムレーンにまたがる更新を自動で集約できるので、手作業も減らせます。
 
 #### ステータスの表示とリスクの提起
 
@@ -199,7 +199,7 @@ Slack のやり取りを扱う際は、次のリアクションを使用する�
    * ドメイン内で起こっている変更への追加の認識。
    * ドメインで起こっていることと整合しない変更の特定。
    * 変更が期待どおりに動作することについて、ドメインエキスパートから外部のメンテナーレビュアーへの追加の確信の提供。
-1. GraphQL のマージリクエストは、できるだけ早くフロントエンドエンジニアによってレビューされるべきです。これはインターフェースの検証に役立ち、テストが書かれる前に変更を加えることができます。
+1. GraphQL のマージリクエストは、できるだけ早くフロントエンドエンジニアによってレビューされるべきです。これはインターフェースの検証に役立ち、テストが書かれる前に変更を加えられます。
 
 ### Issue ボード
 

@@ -17,7 +17,7 @@ UX リサーチチームは、消化しやすくアクセスしやすいリサ�
 
 Dovetail の目標は、リサーチの発見を検索可能で、簡潔で、参照しやすくすることです。
 
-### Dovetail を使い始める
+### Dovetail を使い始める {#getting-started-with-dovetail}
 
 1. この [ビデオ](https://dovetailapp.com/help/videos/getting-started-with-dovetail/) を視聴して、10 分以内で Dovetail の基本を学んでください。GitLab が Dovetail プラットフォームをどのように使用し、ナビゲートするかについてのより詳細な概要については、この [プライベート GitLab Unfiltered ビデオ](https://www.youtube.com/watch?v=SnyJDR5yjYU) を視聴してください。
 1. Dovetail の [ビデオハイライトとトランスクリプション機能](https://dovetailapp.com/features/video-audio-transcription-for-research/) について読んでください。
@@ -25,7 +25,7 @@ Dovetail の目標は、リサーチの発見を検索可能で、簡潔で、�
 1. よくある質問については、[Dovetail の Help Center](https://dovetailapp.com/help/) をチェックしてください。
 1. データの整理、タグの使用、ハイライトをインサイトに変える方法の優れた例については、この [プロジェクト](https://dovetailapp.com/projects/7fa7fb97-1c9e-41ab-ad3a-55a32987b048/readme)（社内アクセスのみ）をチェックしてください。
 
-### UX リサーチチームの Dovetail でのインサイト文書化ガイド
+### UX リサーチチームの Dovetail でのインサイト文書化ガイド {#the-ux-research-teams-guide-to-documenting-insights-in-dovetail}
 
 #### プロジェクトの作成
 
@@ -41,7 +41,7 @@ ReadMe ファイルで、プロジェクト名を `Problem or Solution Validatio
 
 テンプレートの一部として、GitLab UX リサーチプロジェクトのリサーチ Issue へのリンクを提供する必要があります。リサーチ Issue の適切な追跡を確保するため、`UX Problem Validation`、`UX Solution Validation`、または `CM Scorecard` タグを必ず使用してください。
 
-希望しない限り、プロジェクトに関するそれ以上の情報を ReadMe ファイルに追加する必要はありません。より多くのコンテキストを提供したい場合は、研究で使用されたリサーチ方法論や、リサーチ参加者に関する背景情報を記述できます。
+ReadMe ファイルにプロジェクトの情報をこれ以上書き足すかどうかは任意です。背景をもう少し詳しく説明したい場合は、調査に使った手法や、調査参加者についてわかっていることを記載できます。
 
 #### Dovetail への生データのインポート {#importing-raw-data-into-dovetail}
 
@@ -51,11 +51,11 @@ ReadMe ファイルで、プロジェクト名を `Problem or Solution Validatio
 
 {{< youtube "dod5EUYYgDk" >}}
 
-### Dovetail でデータをタグ付けする
+### Dovetail でデータをタグ付けする {#tagging-data-in-dovetail}
 
 Dovetail は、リサーチデータ全体に現れるパターンとテーマを特定し、それをインサイトステートメントに変えるのに役立ちます。すべての生データをインポートしたら、コンテンツをハイライトしてタグ付けする準備が整いました。ハイライトとは、リサーチセッション中に聞いたり観察したりした興味深いもの（例えば、ユーザーのペインポイントやモチベーション）と考えてください。ハイライトには、可能であれば、ハイライトが関連する GitLab の機能/エリア（例: 'Merge Requests'）と、コメントしたペルソナ（例: 'Sasha: Software Developer'）でタグを付けます。
 
-[アフィニティマッピング](https://en.wikipedia.org/wiki/Affinity_diagram) のように、Dovetail のタグはリサーチデータ全体に現れるパターンを特定し追跡するのに役立ちます。単一のハイライトに、1 つまたは複数のタグを関連付けることができます。詳細なヘルプは、私たちの [ユーザーデータの分析と統合](/handbook/upstream-studios/experience-research/analyzing-research-data/) ハンドブックページにあります。
+[アフィニティマッピング](https://en.wikipedia.org/wiki/Affinity_diagram) のように、Dovetail のタグはリサーチデータ全体に現れるパターンを特定し追跡するのに役立ちます。単一のハイライトに、1 つまたは複数のタグを関連付けられます。詳細なヘルプは、私たちの [ユーザーデータの分析と統合](/handbook/upstream-studios/experience-research/analyzing-research-data/) ハンドブックページにあります。
 
 #### プロジェクトでグローバルタグを有効にする
 
@@ -298,7 +298,7 @@ Dovetail 内でリサーチインサイトを適切に管理するために、�
 
 一般的な経験則: 何かをインサイトに変えるべきかどうか確信が持てない、および/またはテーマを支持するハイライトが 1 〜 2 個しかない場合、観察は `insight` に変換するのではなく `highlight` のままにしておくべきです。
 
-ハイライトは、より多くのリサーチデータを集めた将来に、まだ検索、追跡、再訪することができます。
+ハイライトは、より多くのリサーチデータを集めた将来に、まだ検索、追跡、再訪できます。
 
 #### 発見を共有する
 

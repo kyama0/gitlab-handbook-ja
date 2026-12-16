@@ -123,7 +123,7 @@ Program Manager と DRI は、定義されたタイムラインに対して作�
 
 ## フェーズ 3: フィードバック {#phase-3-feedback}
 
-新機能またはサービスがローンチされたら、Business Owner と Program Manager は [レトロスペクティブ](/handbook/engineering/careers/management/group-retrospectives/)を開催する必要があります。これにより将来の NPI プロジェクトへの情報提供を行い、イテレーションと改善を続けることができます。
+新機能またはサービスがローンチされたら、Business Owner と Program Manager は [レトロスペクティブ](/handbook/engineering/careers/management/group-retrospectives/)を開催する必要があります。これにより将来の NPI プロジェクトへの情報提供を行い、イテレーションと改善を続けられます。
 
 チームはまた、必要に応じてローンチ後に顧客の視点／フィードバックに関するインプットでフォローアップする必要があります。
 

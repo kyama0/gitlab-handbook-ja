@@ -17,7 +17,7 @@ lastmod: "2026-12-03T19:17:15Z"
 
 **ステータス:** 計画中
 
-Release Manager は複雑な日々のハンドオーバーを行う必要があります。Incident.io はインシデント Issue に集約される優れたサマリーを提供します。Duo Agent を使って、本番 Issue キューのうち `~incident` ラベルが付いた Issue を確認し、Release Manager の引き継ぎで要約すべき事項や関連情報を含むインシデントを探すことが考えられます。各地域のハンドオフ（APAC → EMEA、EMEA → AMER、AMER → APAC）ごとに Issue にサマリーコメントを追加することができます。
+Release Manager は複雑な日々のハンドオーバーを行う必要があります。Incident.io はインシデント Issue に集約される優れたサマリーを提供します。Duo Agent を使って、本番 Issue キューのうち `~incident` ラベルが付いた Issue を確認し、Release Manager の引き継ぎで要約すべき事項や関連情報を含むインシデントを探すことが考えられます。各地域のハンドオフ（APAC → EMEA、EMEA → AMER、AMER → APAC）ごとに Issue にサマリーコメントを追加できます。
 
 ### 2. デプロイブロッカーなど週次リリースメトリクスの要約と読み上げ支援
 

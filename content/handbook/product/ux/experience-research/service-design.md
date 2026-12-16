@@ -130,7 +130,7 @@ Service Design は、ユーザーに提供する価値が他のチームに依�
 
 ## Service Design を日常業務に取り入れる方法
 
-### あなたの役割で Service Design の帽子をかぶる
+### 自分の仕事にサービスデザインの視点を取り入れる
 
 たとえ Service Designer でなくても、Service Design マインドセットを適用できます。以下は実践できる事柄です:
 

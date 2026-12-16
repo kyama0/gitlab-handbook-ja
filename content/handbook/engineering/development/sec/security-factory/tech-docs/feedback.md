@@ -91,7 +91,7 @@ Rails アプリケーションでレポートを解析する際、この `cve` �
 ### `project_fingerprint` の使用方法
 
 ファインディングを取得する際、データソースに関わらずファインディングを取得する際に、
-対応する `project_fingerprint` を検索してフィードバックを関連付けることができます。
+対応する `project_fingerprint` を検索してフィードバックを関連付けられます。
 
 ```mermaid
 graph LR

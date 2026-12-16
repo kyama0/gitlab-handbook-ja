@@ -35,9 +35,9 @@ Utilization グループは [Utilization カテゴリ](/handbook/product/categor
 
 ### 同期時間は貴重
 
-私たちはできる限り [非同期で作業](/handbook/communication/#asynchronous-communication) しようとしています。しかし、同期コミュニケーションがタスクに適している場合もあります。週次チームシンクミーティングは、勝利を祝い、多くの Issue について素早くコラボレーションし、オールリモート環境で対面する機会となります。
+私たちはできる限り[非同期で仕事を進める](/handbook/communication/#asynchronous-communication)ようにしていますが、作業によってはその場で話し合うほうが適していることもあります。週に 1 度のチームミーティングもその一例です。成果を祝い、複数の Issue について手早く相談できるほか、オールリモートで働く私たちが顔を合わせる機会にもなっています。
 
-重要なのは、この高帯域幅のコミュニケーションを使用して、チームからの追加的な議論と入力が必要な Issue を確認し、Issue を見積もり、最小限のやり取りで作業を開発できるようにすることです。
+特に大切なのは、その場で多くの情報をやり取りできる利点を生かして、チームでもう少し議論したり意見を集めたりする必要がある Issue を確認することです。依頼内容を確かめるために何度もやり取りせずに、作業を見積もり、開発に取りかかれるようにします。
 
 #### 時刻とタイムゾーン
 
@@ -71,14 +71,14 @@ Utilization チームは毎週火曜日に Zoom で米国東部時間の午前 9
 これらの更新で使用するテンプレートの例:
 
 ```markdown
-# BE 週次更新 YYYY-MM-DD
+# BE Weekly Update YYYY-MM-DD
 
-* **タイムラインへの確信度**: :thumbsup:
-* **完了率**: X%（Y ウェイトクローズ / Z 総ウェイト）
-* **ブロッカー**: なし
-* **達成事項**:
-  * 3 MR 作成
-  * 1 Issue クローズ
+* **Timeline Confidence**: :thumbsup:
+* **% Complete**: X% (Y weight closed / Z total weight)
+* **Blockers**: None
+* **Accomplishments**:
+  * 3 MRs created
+  * 1 issue closed
 
 cc/ @alex_martin @csouthard
 ```
@@ -86,7 +86,7 @@ cc/ @alex_martin @csouthard
 最初は `% Complete` に以下の式を使用します（5 の倍数に切り捨て）:
 
 ```markdown
-(クローズした Issue ウェイト / 総 Issue ウェイト) * 100
+(issue weight closed / total issue weight) * 100
 ```
 
 #### エンジニアリングマネージャー
@@ -97,15 +97,15 @@ cc/ @alex_martin @csouthard
 
 ```markdown
 
-**クローズした総ウェイト** XX
+**Total Weight Closed** XX
 
-**オープンな総ウェイト** XX（XX 開発中）
+**Total Weight Open** XX (XX in dev)
 
-**クローズした Deliverable ウェイト** XX
+**Deliverable Weight Closed** XX
 
-**オープンな Deliverable ウェイト** X（XX 開発中; X ブロック中）
+**Deliverable Weight Open** X (XX in dev;  X blocked)
 
-**ブロック Issue** X 件（X ウェイト）リンク、説明
+**Blocked Issues** X issue(s) (X weight) link, description
 ```
 
 ##### OKR
@@ -173,9 +173,7 @@ Issue に追加の `~frontend`、`~backend`、`~UX`、または `~documentation`
 
 開発者ツールやテスト戦略のさまざまな種類に関する入力が Issue で必要な場合は、[RFH](/handbook/engineering/infrastructure-platforms/developer-experience/#request-for-help-process) を作成して [Developer Experience](/handbook/engineering/infrastructure-platforms/developer-experience/) チームを関与させてください。
 
-<span id="checklist-for-refining-issues"></span>
-
-#### Issue 精査のチェックリスト
+#### Issue 精査のチェックリスト {#checklist-for-refining-issues}
 
 1. Issue の説明に問題文がありますか？
 1. Issue には、誰でも理解できるほど十分に説明された期待される動作がありますか？
@@ -190,55 +188,53 @@ Issue に追加の `~frontend`、`~backend`、`~UX`、または `~documentation`
 
 このチェックリストの質問に答えることは誰でも参加できますが、最終的な決定は PM と EM に委ねられます。
 
-<span id="updated-refinementestimation-template"></span>
-
-##### 更新された精査/見積もりテンプレート
+##### 更新された精査/見積もりテンプレート {#updated-refinementestimation-template}
 
 ```markdown
-### 精査 / 重み付け
+### Refinement / Weighting
 
 <!--
-開発の準備ができているとは、以下の質問に「はい」と答えることを意味します：
+Ready for development means replying yes to the following questions:
 
-- Issue の説明に問題文がありますか？
-- Issue には、誰でも理解できるほど十分に説明された期待される動作がありますか？
-- Issue はステークホルダー（例: BE、FE、PM、UX、テクニカルライター）を明確に定義していますか？
-- Issue の説明に提案がありますか？
-- Issue には実行すべき仕事に合った適切なラベル付けがありますか？（例: バグ、機能、パフォーマンス）
-- この Issue は十分に小さいですか？そうでない場合は、より小さな Issue に分割してください
-- 正しいドメイン（例：フロントエンド、バックエンド）に割り当てられていますか？そうでない場合は、それぞれのドメインの 2 つの Issue に分割してください
-- Issue は明確で理解しやすいですか？そうでない場合は、さらなる明確化を求め、回答を受け取ったら説明を更新してください
-- 他の Issue との重複がないかレビューされ、必要に応じて対応されていますか？
-- Issue のウェイトはチームの入力と知識に基づいて更新されていますか？
+- Does the issue have a problem statement in the description?
+- Does the issue have the expected behavior described well enough for anyone to understand?
+- Does the issue explicitly define who the stakeholders are (e.g. BE, FE, PM, UX and/or Tech Writer)?
+- Does the issue have a proposal in the description?
+- Does the issue have proper labeling matching the job to be done? (e.g. bug, feature, performance)
+- Is this issue sufficiently small enough? If not, break it into smaller issues
+- Is it assigned to the correct domain (e.g. frontend, backend)? If not, break it into two issues for the respective domains
+- Is the issue clear and easy to understand? If not, try asking further clarification questions and update the description once they are received
+- Has the issue been reviewed for overlap with other issues and addressed as necessary?
+- Are the weights of the issues updated based on team input and knowledge?
 
-2 つ以上の MR が必要な場合は、説明に次のようなテーブルを追加することを検討してください（例：`実装計画` の下）。
+If more than 2 MRs are needed, consider adding a table like the following to the description (e.g. under `Implementation plan`).
 
-| 説明 | MR |
+| Description | MR |
 |-|-|
 |||
 
-ステータスの追跡に役立ちます。
+It will help track the status.
 -->
 
-- [ ] 開発の準備ができている
-- [ ] ウェイトが割り当てられている
-- [ ] MR の数が記載されている
-- [ ] テストの考慮事項が必要
-- [ ] ドキュメントの更新が必要
-- [ ] 現在のマイルストーンの Issue との重複を確認し、「linked」、「blocks」、「is blocked by」としてマークした
+- [ ] Ready for development
+- [ ] Weight is assigned
+- [ ] Number of MRs listed
+- [ ] Needs testing considerations
+- [ ] Needs documentation updates
+- [ ] Reviewed other milestone issues for possible overlap with current one and mark them as "linked", "blocks", or "is blocked by"
 
-**理由：**
+**Reasoning:**
 
 <!--
-この Issue をどのように分解するかについての初期的な考えを追加してください。箇条書きで構いません。
+Add some initial thoughts on how you might break down this issue. A bulleted list is fine.
 
-これはおそらく以下のようなコード変更が必要になります：
+This will likely require the code changes similar to the following:
 
-- ヘックスドライバーをソニックスクリュードライバーに置き換える
-- バックアップを磁気テープに書き直す
-- セマフォフラグを上げて他の人に警告する
+- replace the hex driver with a sonic screwdriver
+- rewrite backups to magnetic tape
+- send up semaphore flags to warn others
 
-以前の例へのリンク。先行技術についての議論。提案されたデザインのシンプルさ/複雑さの例に注目する。
+Links to previous examples. Discussions on prior art. Notice examples of the simplicity/complexity in the proposed designs.
 -->
 ```
 
@@ -256,9 +252,7 @@ Issue に追加の `~frontend`、`~backend`、`~UX`、または `~documentation`
     - `~"workflow::planning breakdown"` - 広範な調査やリサーチが必要な場合。ステータスは変わらず、PM と EM に通知する必要があります。Issue は他のユーザーと協力して Issue の細かい点を明確にしている間はこのワークフローステータスに留まります。
 1. 精査と重み付けが完了したら、Issue から自分を割り当て解除します。
 
-<span id="splitting-issues"></span>
-
-#### Issue の分割
+#### Issue の分割 {#splitting-issues}
 
 Issue にいくつかのコンポーネント（例: `~frontend`、`~backend`、または `~documentation`）がある場合は、別々の実装 Issue に分割することが有用な場合があります。元の Issue は機能に関するすべての議論を保持し、別々の実装 Issue が各分野で行われた作業を追跡するために使用されます。これにより、いくつかの利点があります:
 
@@ -340,9 +334,7 @@ Issue やマージリクエストに適用できるラベルが多数ありま�
 
 スパイクには `spike`、`feature::enhancement`、`type::feature` のラベルが付けられます。依存関係を更新したり、基盤となるライブラリのバージョンをアップグレードするスパイクには `spike`、`maintenance::dependency`、`type::maintenance` のラベルが付けられます。
 
-<span id="estimation"></span>
-
-### 見積もり
+### 見積もり {#estimation}
 
 私たちは、Fulfillment ハンドブックページで提供されている [見積もりルーブリック](/handbook/engineering/development/fulfillment/#estimation) に従い、Issue のウェイトを主に必要な変更の複雑さと幅に関連付けます。
 
@@ -370,14 +362,14 @@ Issue やマージリクエストに適用できるラベルが多数ありま�
 
 ```html
 <details>
-  <summary>見積もり</summary>
+  <summary>Estimate</summary>
   estimate: 2
 </details>
 ```
 
 見積もりプロセス全体を通じて、以下の GitLab サブバリューを考慮してください:
 
-- [行動バイアス](/handbook/values/#operate-with-a-bias-for-action): より多くのコンテキストを持つ人が見積もりを主導する必要があります
+- [行動を優先する](/handbook/values/#operate-with-a-bias-for-action)：事情をよく知る人が中心になって見積もりを進めましょう
 - [すべてはドラフト](/handbook/values/#everything-is-in-draft): 他のチームメンバーは [説明](/handbook/values/#say-why-not-just-what) を添えて見積もりへの [提案](/handbook/values/#make-a-proposal) を行えます
 - [恥の低いレベル](/handbook/values/#low-level-of-shame-when-dogfooding): 見積もりは決して完璧ではありませんが、始めるのに十分な見積もりを素早くイテレーションできます
 - [考えが変わったことを明示する](/handbook/values/#articulate-when-you-change-your-mind): 合意見積もりに近づくにつれて、以前の立場がもはや現在の立場でないことを明確に明示してください
@@ -416,7 +408,7 @@ Issue やマージリクエストに適用できるラベルが多数ありま�
 - Issue バックログを精査します。
 - `Stuff that should just work`[^stsjw-1]、予定外の作業、または他の関心領域。
 
-DRI は選択した Issue に自分を割り当てます。これは、Issue を最初に重み付けと精査を行った個人が DRI とは異なる場合に備えて、ウェイトと提案を再評価するよい機会でもあります。私たちはイテレーションを目指しており、マイルストーン内でユーザーにできる限りの価値を届けるために Issue を分解することを望んでいます。つまり、新しい Issue を取り組み始めるときにより効率的な進め方が見えた場合は、コメントを残してよりイテレーティブな価値を届けるために提案を更新することができます。
+DRI は選択した Issue に自分を割り当てます。これは、Issue を最初に重み付けと精査を行った個人が DRI とは異なる場合に備えて、ウェイトと提案を再評価するよい機会でもあります。私たちはイテレーションを目指しており、マイルストーン内でユーザーにできる限りの価値を届けるために Issue を分解することを望んでいます。つまり、新しい Issue を取り組み始めるときにより効率的な進め方が見えた場合は、コメントを残してよりイテレーティブな価値を届けるために提案を更新できます。
 
 [^stsjw-1]: プロジェクトへの小さな改善はマイルストーンに予定外の作業として追加できます。小さなバグを解決したり、フレーキーなテストをすぐに修正したりすることが `stuff that should just work` ラベルの使用例です。
 
@@ -538,7 +530,7 @@ Fulfillment は、ヘルプリクエストを追跡・管理するために [Sup
       1. アクションアイテム（ある場合）
    1. レビュワーはアクションアイテムの概要を説明し、最終的にレビューの結果を決定する責任があります
    1. 終了基準を完了するために追加のレビューステップを非同期で完了できます
-   1. ディスカッションに応じて質問や方向性を変更することができます。これには後続のレビューや現在のレビューを無効にすることも含まれます。
+   1. ディスカッションに応じて質問や方向性を変更できます。これには後続のレビューや現在のレビューを無効にすることも含まれます。
 1. レビューの成果物（録画、Issue など）は公開され、[CustomersDot プロジェクト](https://gitlab.com/gitlab-org/customers-gitlab-com) の `/doc` ディレクトリで他の人が利用できるようになります
 1. 新しい学びでこのタイムラインを更新するか、該当する場合は [Issue テンプレート](https://gitlab.com/fulfillment-group/utilization-group/team-project/-/blob/main/.gitlab/issue_templates/architecture_review.md) への調整を提案することを検討してください。
 1. レビュー Issue がクローズされます
