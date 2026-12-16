@@ -360,11 +360,11 @@ Zuora のデータ構造をより反映させるために、CustomersDot のデ�
 - `vat_code`
 - `salesforce_account_id`
 
-さらに、`CustomersDotBillingAccount`と`CustomersDotUser`モデル間に結合テーブル（例：`billing_account_memberships`テーブル）を追加することで、`CustomersDotBillingAccount`が複数の`CustomersDotUser`を持てるようになります。同様に、`CustomersDotUser`は多くの`CustomersDotBillingAccount`に関連付けることができます。
+さらに、`CustomersDotBillingAccount`と`CustomersDotUser`モデル間に結合テーブル（例：`billing_account_memberships`テーブル）を追加することで、`CustomersDotBillingAccount`が複数の`CustomersDotUser`を持てるようになります。同様に、`CustomersDotUser`は多くの`CustomersDotBillingAccount`に関連付けられます。
 
-このデータ構造で、CDot は`CustomersDotBillingAccount`と`CustomersDotUser`のデータ構造を、CDot のユーザーが`ZuoraAccount`のサブスクリプションを表示/管理するためのアクセス権を持つべきかどうかを判断する方法として考慮する必要があります。CDot は Zuora に依存して、`ZuoraAccount`のコンタクトが誰であるか、およびそのメタデータ（名前、住所など）のソースオブトゥルースを提供することができます。
+このデータ構造で、CDot は`CustomersDotBillingAccount`と`CustomersDotUser`のデータ構造を、CDot のユーザーが`ZuoraAccount`のサブスクリプションを表示/管理するためのアクセス権を持つべきかどうかを判断する方法として考慮する必要があります。CDot は Zuora に依存して、`ZuoraAccount`のコンタクトが誰であるか、およびそのメタデータ（名前、住所など）のソースオブトゥルースを提供できます。
 
-現在、CDot はサブスクリプションアカウントに関連する SoldTo コンタクト用の`CustomersDotUser`レコードを作成します。このエピックでは、同じサブスクリプションアカウントの BillTo コンタクト用にも`CustomersDotUser`レコードを作成することができますが、これは要件ではありません。これにより、両方のタイプのコンタクトが CDot にログインしてアカウントのサブスクリプションを管理できるようになります。
+現在、CDot はサブスクリプションアカウントに関連する SoldTo コンタクト用の`CustomersDotUser`レコードを作成します。このエピックでは、同じサブスクリプションアカウントの BillTo コンタクト用にも`CustomersDotUser`レコードを作成できますが、これは要件ではありません。これにより、両方のタイプのコンタクトが CDot にログインしてアカウントのサブスクリプションを管理できるようになります。
 
 #### CustomersDot User をなぜ CustomersDot BillingAccount と多数関連付けられるようにするのか？
 

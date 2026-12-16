@@ -35,7 +35,7 @@ GiveLab の詳細については、[ESG ハンドブックページ](/handbook/l
 
 ### Rails Girls
 
-GitLab は、テクノロジー領域における女性のためのツールの提供とコミュニティ感覚の創出を目指す組織である [Rails Girls](https://railsgirls.com/kumasi_2020.html) を複数回にわたって支援してきました。これにより、彼女たちは知識ベースを成長させ、アイデアを構築することができます。最も最近支援されたイベントは `Rails Girls Kumasi` [Ruby on Rails Workshop](https://railsgirls.com/kumasi_2020.html) です。GitLab alumni の Abubakar Siddiq Ango の活動を見るには、必ずこの [GitLab Unfiltered](https://www.youtube.com/watch?v=E5pe2jrOZpc) 動画をご確認ください！
+GitLab は、テクノロジー領域における女性のためのツールの提供とコミュニティ感覚の創出を目指す組織である [Rails Girls](https://railsgirls.com/kumasi_2020.html) を複数回にわたって支援してきました。これにより、彼女たちは知識ベースを成長させ、アイデアを構築できます。最も最近支援されたイベントは `Rails Girls Kumasi` [Ruby on Rails Workshop](https://railsgirls.com/kumasi_2020.html) です。GitLab alumni の Abubakar Siddiq Ango の活動を見るには、必ずこの [GitLab Unfiltered](https://www.youtube.com/watch?v=E5pe2jrOZpc) 動画をご確認ください！
 
 ### 最近のチームメンバーの参加
 

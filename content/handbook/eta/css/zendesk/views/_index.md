@@ -371,7 +371,7 @@ restriction: # Leave blank to make it visible to all, add a restriction object i
 
 #### ビューのタイトルの変更
 
-ビューのタイトルを変更する必要がある場合は、現在の値を `previous_title` 属性にコピーしてから、`title` 属性を変更します。これにより、同期は更新する対象のビューを引き続き見つけることができます。
+ビューのタイトルを変更する必要がある場合は、現在の値を `previous_title` 属性にコピーしてから、`title` 属性を変更します。これにより、同期は更新する対象のビューを引き続き見つけられます。
 
 ### ビューの非アクティブ化
 

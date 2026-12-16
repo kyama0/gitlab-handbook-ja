@@ -105,7 +105,7 @@ CFO の [Staff EBA](/handbook/eba/#e-group-member-ebas)とのコールをスケ�
 
 **補助ツール**
 
-[シェルスクリプト](https://gitlab.com/gitlab-com/content-sites/handbook/-/blob/main/scripts/setalarm.sh)（macOS のみ）を使用して、希望する分数のタイマーを実行できます。このスクリプトはミーティング終了 5 分前に通知し、「残り 5 分です（We have five minutes left）」をクリップボードにコピーするので、Zoom チャットに直接貼り付けながら口頭でも伝えることができます。ミーティング終了時も同様に「時間になりました（We are at time）」が通知されます。
+[シェルスクリプト](https://gitlab.com/gitlab-com/content-sites/handbook/-/blob/main/scripts/setalarm.sh)（macOS のみ）を使用して、希望する分数のタイマーを実行できます。このスクリプトはミーティング終了 5 分前に通知し、「残り 5 分です（We have five minutes left）」をクリップボードにコピーするので、Zoom チャットに直接貼り付けながら口頭でも伝えられます。ミーティング終了時も同様に「時間になりました（We are at time）」が通知されます。
 
 スクリプトを使用するには：
 

@@ -33,7 +33,7 @@ GitLab のフロントエンド Sentry プロジェクト（`gitlabcom-clientsid
 
 量の問題に加えて、トリアージプロセスがありません。すべてのイベントには既に `feature_category` タグが付与されており、正規の `feature_category` → 所有グループのマッピング（[`/handbook/product/categories/features/`](/handbook/product/categories/features/)参照）は [`stages.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/stages.yml)に存在しています。所有権は宣言されています。欠けているのは、データを見る人や仕組みです。何十万人ものユーザーに影響する本物のバグが誰にも割り当てられていないのは、それが誰のものか分からないからではなく、誰も見ていないからです。
 
-[Frontend Observability Working Group](/handbook/company/working-groups/frontend-observability/)（2021–2023）は技術的なインストルメンテーションを構築し、きれいに終了しました。フレームワークは機能しています。構築されなかったのは、その上に乗る運用ループです。このタスクグループはこのシグナルループを閉じることを目指します。
+[Frontend Observability Working Group](/handbook/company/working-groups/frontend-observability/)（2021 〜 2023 年）は計測の仕組みを整備し、役割を終えて解散しました。その仕組みは今も機能しています。ただし、収集したシグナルを日々の業務でどう活用し、対応につなげるかは決まっていませんでした。このタスクグループの目的は、その運用を確立することです。
 
 ### ゴール
 

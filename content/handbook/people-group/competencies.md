@@ -94,7 +94,7 @@ GitLab には学習のための共通フレームワークとしてのコンピ�
 1. イテレーション
 1. 透明性
 
-すべての CREDIT バリュー コンピテンシーは、[Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618)リソースに役割別に概説されています。各バリューのナレッジアセスメントに加えて、このナレッジアセスメントを受けてバリューの認定を取得することができます。
+すべての CREDIT バリュー コンピテンシーは、[Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618)リソースに役割別に概説されています。各バリューのナレッジアセスメントに加えて、このナレッジアセスメントを受けてバリューの認定を取得できます。
 
 ### リモートワーク コンピテンシー {#remote-work-competencies}
 

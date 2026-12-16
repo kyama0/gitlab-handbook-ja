@@ -57,7 +57,7 @@ RSU のベスティングに伴う税金を支払うために株式が売却さ�
 
 (保有期間、キャピタルゲインと損失、個人的状況がどのように税金に影響を与えるか、また税務上の影響を持つ可能性のある行動を取る前に、必ずあなた自身の税務アドバイザーに相談する必要があります。 実際に支払う税金は、個人的状況によって異なります。)
 
-すべての税金源泉徴収は、Baker McKenzie が提供する税率に基づいていることをご注意ください - 当社の現在の Tax Matrix は [こちら](https://drive.google.com/file/d/13deasDMvCiXcInQOFvORM6cKNazim7pz/view?usp=drive_link) で見つけることができます
+すべての税金源泉徴収は、Baker McKenzie が提供する税率に基づいていることをご注意ください - 当社の現在の Tax Matrix は [こちら](https://drive.google.com/file/d/13deasDMvCiXcInQOFvORM6cKNazim7pz/view?usp=drive_link)で確認できます
 
 ## Employee Stock Purchase Plan ("ESPP")
 
@@ -98,11 +98,11 @@ ESPP は、GitLab が提供する福利厚生で、チームメンバーが指�
 
 - 拠出額の増減は、Offering および Purchase Period 中は制限されています
 - 増額: チームメンバーは、Offering Period が始まった後で拠出を増やすことはできません。
-- 減額: チームメンバーは、任意の Offering Period 中に1回、拠出率を減らすことができます。
+- 減額: チームメンバーは、任意の Offering Period 中に1回、拠出率を減らせます。
 
 ### 拠出を停止する
 
-- チームメンバーは、Offering Period 中に拠出を0%に減らすことができます。
+- チームメンバーは、Offering Period 中に拠出を0%に減らせます。
 - 過去の拠出は、予定された購入日に株式を購入するために使用されます。
 - Offering Period の終了時に、チームメンバーは、リクエスト日より後の購入日の翌日をもって、Offering Period から自動的に脱退します。
 - 将来参加したい場合、チームメンバーは次の登録ウィンドウで新規参加者として再登録し、新しい Offering Period を始める必要があります。

@@ -67,7 +67,7 @@ Jonathan の推奨は、結果の運営原則である「オーナーシップ�
 
 ## 育児休職ポリシーへのフィードバック {#parental-leave-policy-feedback}
 
-育児休職の経験について People グループにレビューしてもらいたいフィードバックがある場合は、いつでも `leaves@domain` にメールするか、[Parental Feedback Issue Template](https://gitlab.com/gitlab-com/people-group/total-rewards/-/issues/new?issue%5Bassignee_id%5D=&issue%5Bmilestone_id%5D=)を使って Issue を開くことができます。
+育児休職の経験について People グループにレビューしてもらいたいフィードバックがある場合は、いつでも `leaves@domain` にメールするか、[Parental Feedback Issue Template](https://gitlab.com/gitlab-com/people-group/total-rewards/-/issues/new?issue%5Bassignee_id%5D=&issue%5Bmilestone_id%5D=)を使って Issue を開けます。
 
 ## マネージャー向けツールキット {#manager-toolkit}
 

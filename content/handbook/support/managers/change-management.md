@@ -37,7 +37,7 @@ RFC は、すべてのコントリビューターが自分のコンテキスト�
 
 RFC では、肩書きに**関係なく**、*全員が*平等にコントリビュートします。
 
-アイデア (または問題に気付いたこと) はあるが、まだ具体的な変更を提案する準備ができていない場合は、[Request for Comments](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/new?issuable_template=Request%20for%20Comments) Issue テンプレートから始めることができます。テンプレートには RFC の作成方法に関するガイダンスが含まれています。
+アイデア (または問題に気付いたこと) はあるが、まだ具体的な変更を提案する準備ができていない場合は、[Request for Comments](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/new?issuable_template=Request%20for%20Comments) Issue テンプレートから始められます。テンプレートには RFC の作成方法に関するガイダンスが含まれています。
 
 ### スコープの決定
 

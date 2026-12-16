@@ -188,7 +188,7 @@ GitLab は、適用される貿易管理法への GitLab ユーザーのコン�
         - テンプレートに追加すべき分類の文言 (英語とフランス語の両方の側で文言をどこに配置するかについての情報を含む)
     - リロケーションではストックオプションは付与されないので、その行は削除できます
     - [試用期間](contracts-probation-periods/#probation-period): チームメンバーが GitLab での継続的なサービスを持ち (GitLab での在職期間が中断されていない)、元のロケーションまたは契約の試用期間をすでに通過している場合、新しいロケーションまたは契約の試用期間を経る必要はありません。
-    - すべての署名者のリストは[こちら](/handbook/hiring)で見つけることができます。
+    - すべての署名者のリストは[こちら](/handbook/hiring)で確認できます。
 1. 該当する場合:
     - チームメンバーが IT BV からリロケーションする場合は、[相互終了契約](https://docs.google.com/document/d/1MJCWQupiqfU7rUk99qowHuxd64OPIHKfD05gLlfs7K8/edit)が必要です。
     - チームメンバーが 1 つの法人から別の法人にリロケーションする場合は、[サイドレター リロケーション - 1 つの法人から別の法人への移転](https://docs.google.com/document/d/1UesnGAH1y0MMgWU37RRX2DuSP14mDLff/edit)が必要です。
@@ -243,7 +243,7 @@ PEO 雇用の場所からリロケーションする場合、通知期間内に 
     - **記入済みの健康宣言フォーム、ベンダーがこれを提供します**。
 1. そのプロセスの詳細は、ハンドブックの[ビザページ](/handbook/people-group/visas/#bsn-number)の BSN 番号セクションにあります。
     - **チームメンバーが承認されたビザと 30% ruling を受け取ったら、チームメンバーは Workday での保管のためにこれを PeopleOps にメールで送信する必要があります。**
-1. BSN が最初のペイロールに間に合わない場合がありますが、これが発生した場合、チームメンバーはまだオランダのペイロールに乗ることができますが、この期間中は最高の税率が適用されることを意味します。過剰に支払われた税金は、[年末税務申告](https://www.government.nl/topics/income-tax/filing-a-tax-return)経由で取り戻すことができます。BSN を受け取ったら、必ず Workday プロフィールに追加し、nonuspayroll@gitlab.com にメールで通知してください。ペイロールに関する質問は、nonuspayroll@gitlab.com に送ってください。
+1. BSN が最初のペイロールに間に合わない場合がありますが、これが発生した場合、チームメンバーはまだオランダのペイロールに乗ることができますが、この期間中は最高の税率が適用されることを意味します。過剰に支払われた税金は、[年末税務申告](https://www.government.nl/topics/income-tax/filing-a-tax-return)経由で取り戻せます。BSN を受け取ったら、必ず Workday プロフィールに追加し、nonuspayroll@gitlab.com にメールで通知してください。ペイロールに関する質問は、nonuspayroll@gitlab.com に送ってください。
 1. 一時契約による該当する場合: 'job change' アクションをクリックして 'add contract' を実行します。開始日と終了日、契約タイプ、理由を入力します。
 
 **オランダの契約の[ベストプラクティス](/handbook/people-group/contracts-probation-periods/#netherlands-renewal-process)をレビューしてください**

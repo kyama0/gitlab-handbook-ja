@@ -298,7 +298,7 @@ GitLab for Nonprofits については、以下の[社会的インパクト](#soc
 
 プログラムの仕組みと GitLab と CHAOSS がより広いコミュニティに届けるためにどのように協力したかについては、[ブログ記事](https://about.gitlab.com/blog/2024/01/29/building-a-more-inclusive-and-welcoming-open-source-community-on-gitlab/)をご覧ください。
 
-FY24 では、コントリビューターサクセスチームが、従来のスワッグなどの特典の代わりにツリープランティングのスポンサーによってコントリビューターを表彰することで、コミュニティ関係の強化とサステナビリティへの貢献を目指しました。[Tree-Nation](https://tree-nation.com/profile/gitlab) とのパートナーシップを通じて、他者のために木を植える能力を持ち、他者も私たちの森に木を植えるために料金を支払うことができます。同様に、マーケティングチームは GitLab イベントの参加者に [Rewards.Earth](https://rewards.earth/) を通じて木を植える機会を提供しています。
+FY24 では、コントリビューターサクセスチームが、従来のスワッグなどの特典の代わりにツリープランティングのスポンサーによってコントリビューターを表彰することで、コミュニティ関係の強化とサステナビリティへの貢献を目指しました。[Tree-Nation](https://tree-nation.com/profile/gitlab) とのパートナーシップを通じて、他者のために木を植える能力を持ち、他者も私たちの森に木を植えるために料金を支払えます。同様に、マーケティングチームは GitLab イベントの参加者に [Rewards.Earth](https://rewards.earth/) を通じて木を植える機会を提供しています。
 
 #### 社会的インパクト
 

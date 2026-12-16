@@ -29,7 +29,7 @@ People Group の戦略は、FY27 Plan の実現を支援することに焦点を
   - 機密性のため、People Group のすべてのプロジェクトが Issue で共有できるわけではないことに注意してください。完全に透明にできない場合は、Issue の説明で共有できるものを共有し、その理由を説明します。
   - [**雇用 Issue トラッカー**](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates): このサブプロジェクトにはオンボーディング、オフボーディング、移行の Issue テンプレートのみが保持されており、People Operations チームのみが作成します。面接トレーニング Issue は [トレーニング プロジェクト](https://gitlab.com/gitlab-com/people-group/Training)に保持され、Talent Acquisition チームによって作成されます。詳細は [面接ページ](/handbook/hiring/interviewing)を参照してください。
 - **People Operations**; Issue トラッカーに適切でないと思われる質問がある場合、[Compass](/handbook/eta/corporate-it/compass/compass-guide/#how-to-get-help-3-ways-to-reach-compass) 内で People Operations チームのケースを作成し、該当するテンプレート／カテゴリを選択してください。Google または Slack グループに関するアクセス要求については、こちらで Issue を作成してください: https://gitlab.com/gitlab-com/team-member-epics/access-requests。Payroll、Expenses、または Equity に関する質問については、Compass 内のそれぞれのチームに質問を向けてください。リクルーティングチームへの質問（アクセスに関連する質問、または Greenhouse、紹介、面接、面接トレーニングに関するものを含む）については、`#talent-acquisition` チャンネルを使用してください。
-- 機密／プライベートな事項（チームをめぐる機微な事項を含む）について議論する必要がある場合は、Team Member Relations チームの [Compass](https://app.serval.com/new-request) ケースを開くことができます。すべてのチームメンバーは、所在地にかかわらず、プライベートな機微な事項について議論するためにこのフォームを使用できます。
+- 機密／プライベートな事項（チームをめぐる機微な事項を含む）について議論する必要がある場合は、Team Member Relations チームの [Compass](https://app.serval.com/new-request) ケースを開けます。すべてのチームメンバーは、所在地にかかわらず、プライベートな機微な事項について議論するためにこのフォームを使用できます。
 - 技術的事項（たとえば 2FA）について助けが必要な場合は、Slack の Compass アプリ（上部の検索バーに「Compass」と入力して見つけます）または it-help@gitlab.com で IT に連絡してください。
 
 People Group は、GitLab の[ミッション](/handbook/company/mission/)を支援するために存在しています。その方法は、トップタレントを GitLab に迎え入れ、その後、チームメンバーが私たちの[運営原則](/handbook/company/operating-principles/)に沿って意義ある貢献をできるようにすることです。質問があるとき、またはサポートを求めるときは、[ご連絡](#how-to-reach-the-right-member-of-the-people-group)をためらわないでください！
@@ -91,7 +91,7 @@ Ethico および Lighthouse に加えて、[Team Member Relations](/handbook/peo
 
 ## マネージャーおよびチームメンバー向けの People Group プログラムカレンダー {#people-group-program-calendar-for-managers-and-team-members}
 
-この [ページ]https://theloop.gitlab.com/home で、People Manager Calendar と All Team Member Calendar を見つけることができます。これらのページの目標は、チームメンバーと People Manager が事前に計画を立て、今後のプログラムとタイムラインの概要を把握できるようにすることです。
+この [ページ]https://theloop.gitlab.com/home で、People Manager Calendar と All Team Member Calendar を見つけられます。これらのページの目標は、チームメンバーと People Manager が事前に計画を立て、今後のプログラムとタイムラインの概要を把握できるようにすることです。
 
 ## Legal, Employment チームが People Group に提供するサポート {#support-provided-by-the-legal-employment-team-to-the-people-group}
 
@@ -143,7 +143,7 @@ People Business Partners からの People Operations チームのほとんどの
 | [米国失業保険請求管理](/handbook/people-group/offboarding/#unemployment-claims-in-the-us) | 必要に応じて、四半期ごとに監査 |
 | [転居](/handbook/people-group/relocation/) | 要求通り、通常チームメンバーの転居日の 30 日以上前に完了 |
 
-People Operations Team のその他のリストされたプロセスは[こちら](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/people_operations_team/)で見つけることができます。
+People Operations Team のその他のリストされたプロセスは[こちら](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/people_operations_team/)で確認できます。
 
 ## Employment Solutions Team {#employment-solutions-team}
 

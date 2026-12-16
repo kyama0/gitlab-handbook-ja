@@ -273,7 +273,7 @@ GitLab PTY Ltd NZ に雇用されているチームメンバーは、ニュー�
 - [Customer Emergencies - AMER Group 2](https://gitlab.pagerduty.com/schedules/P9FKYZC)
 - [Customer Emergencies - AMER Group 3](https://gitlab.pagerduty.com/schedules/PP28N7L)
 
-判断に迷った場合は、いつでも `#support_leadership` で尋ねることができます。
+判断に迷った場合は、いつでも `#support_leadership` で尋ねられます。
 
 ### オンコール マネージャーの確認 {#determining-the-on-call-manager}
 
@@ -289,7 +289,7 @@ GitLab PTY Ltd NZ に雇用されているチームメンバーは、ニュー�
 - [Support Manager - EMEA](https://gitlab.pagerduty.com/schedules/PXQ2ZAZ)
 - [Support Manager - AMER](https://gitlab.pagerduty.com/schedules/PTI56V1)
 
-判断に迷った場合は、いつでも `#support_leadership` で尋ねることができます。
+判断に迷った場合は、いつでも `#support_leadership` で尋ねられます。
 
 ### 次のオンコール サポートエンジニアを巻き込む {#engaging-the-next-on-call-support-engineer}
 
