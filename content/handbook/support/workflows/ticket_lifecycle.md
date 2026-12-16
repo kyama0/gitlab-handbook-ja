@@ -7,7 +7,7 @@ upstream_sha: d92acb119be844b83eb2f76de26d722afea570c3
 translated_at: "2026-07-21T06:21:42+09:00"
 translator: codex
 stale: false
-lastmod: "2026-07-20T13:03:25-03:00"
+lastmod: "2026-07-20T17:02:51+12:00"
 ---
 
 **Support Ticket Lifecycle** は、お客様から最初の連絡を受けてから対応を完了するまで、サポートチケットで行う一連の作業を説明するための共通の用語です。
