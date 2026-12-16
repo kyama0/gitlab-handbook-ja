@@ -100,7 +100,7 @@ lastmod: "2026-09-24T21:34:11+02:00"
       {"backend_id":"rails","content_type":"text/html; charset=utf-8","correlation_id":"01JB22H7ENN72DH5XNMTB2170Z","duration_ms":0,"host":"34.56.107.198","level":"info","method":"GET","msg":"access","proto":"HTTP/1.1","referrer":"http://34.56.107.198/","remote_addr":"173.34.175.144:0","remote_ip":"173.34.175.144","route":"","route_id":"default","status":502,"system":"http","time":"2024-10-25T14:50:49Z","ttfb_ms":0,"uri":"/favicon.ico","user_agent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36","written_bytes":2026}
       ```
 
-      > このリクエストから、いくつかの重要な詳細を収集できます。リクエストが rails に送信されたことがわかります。リクエストが rails に到達した場合は、`correlation_id` を使用してログで見つけることができます。correlation ID をメモして Rails ログで検索しましょう。
+      > このリクエストから、いくつかの重要な詳細を収集できます。リクエストが rails に送信されたことがわかります。リクエストが rails に到達した場合は、`correlation_id` を使用してログで確認できます。correlation ID をメモして Rails ログで検索しましょう。
 
 1. Rails アプリケーションのログを表示するには、次のコマンドを実行します。
 

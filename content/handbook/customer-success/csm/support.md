@@ -22,7 +22,7 @@ CSM 関連のハンドブックページについては、[CSM ハンドブッ�
 
 自動化は存在しますが、CSM は顧客が Zendesk への担当者の完全な登録のための追加手順を確実に踏むようにしなければなりません。具体的には、CSM は顧客と協力して Zendesk アカウント下に特定の Zendesk ユーザーを登録し、顧客の担当者が提出するチケットが GitLab サポートチームの[サービスレベル契約（SLA）](https://about.gitlab.com/support/#gitlab-support-service-levels)に従って処理されるようにする必要があります。
 
-新しいチケットに表示される重要な静的メモを追加してサポートチームにコンテキストを提供するには、[サポートハンドブック](/handbook/support/internal-support/#i-want-to-add-important-information-about-the-organizationuser)を確認して、これを顧客の Zendesk 組織に添付するよう依頼してください。
+サポートチームが事情を把握できるよう、新しいチケットに毎回同じ重要事項を表示できます。[サポートハンドブック](/handbook/support/internal-support/#i-want-to-add-important-information-about-the-organizationuser)で手順を確認し、顧客の Zendesk 組織にメモを追加するよう依頼してください。
 
 ### CSM がサポートユーザーを追加するための手順
 
@@ -49,7 +49,7 @@ GitLab は有料・無料を問わずすべての顧客とユーザーに[さま
 
 ## Zendesk チケットでの顧客アーキテクチャ・コラボレーションプロジェクト情報の自動リンク
 
-CSM が管理する Zendesk 内の各顧客・組織に対して、コラボレーションプロジェクトへのリンクを既存チケットに含めることができます。このリンクにより、サポートチームが毎回 URL を手動で調べることなく [顧客コラボレーションプロジェクト](/handbook/customer-success/csm/customer-collaboration-project/) から顧客情報にアクセスできます。
+CSM が管理する Zendesk 内の各顧客・組織に対して、コラボレーションプロジェクトへのリンクを既存チケットに含められます。このリンクにより、サポートチームが毎回 URL を手動で調べることなく [顧客コラボレーションプロジェクト](/handbook/customer-success/csm/customer-collaboration-project/) から顧客情報にアクセスできます。
 
 この [ZD から対応するコラボレーションプロジェクトへのリンク](/handbook/support/workflows/looking_up_customer_technical_details/#architecture-diagram-and-customer-success-project)を有効にして GitLab サポートチームの生活を楽にするためには、Zendesk で設定されている[顧客コラボレーションプロジェクト](/handbook/customer-success/csm/customer-collaboration-project/) ID を確認する必要があります（左側に表示されています）。
 
@@ -75,7 +75,7 @@ CSM が Salesforce でアカウントに割り当てられている場合、そ�
 新しいチケットを CSM に通知するメールに含まれる Zendesk チケットリンクは、現在直接チケットにつながっています。過去には、読みにくく時々読み込まれない .json ファイルになっていたことがあります。その場合、いくつかの回避策があります:
 
 1. 代わりに Salesforce ケースリンクを開いてください。チケットに対してアクションを取ることはできませんが、読むことはできます。
-1. Zendesk チケットリンクを開き、.json ではなくチケット自体に移動するよう URL を編集してください。たとえば、https://gitlab.zendesk.com/api/v2/tickets/123456.json がメール内のチケットリンクの形式ですが、`/api/v2` と `.json` を削除して新しいリンク https://gitlab.zendesk.com/tickets/123456 にアクセスすると、直接チケットに移動します。
+1. Zendesk チケットリンクを開き、.json ではなくチケット自体に移動するよう URL を編集してください。たとえば、 https://gitlab.zendesk.com/api/v2/tickets/123456.json がメール内のチケットリンクの形式ですが、`/api/v2` と `.json` を削除して新しいリンク https://gitlab.zendesk.com/tickets/123456 にアクセスすると、直接チケットに移動します。
 1. [Zendesk](https://gitlab.zendesk.com/agent/) に移動してチケットを検索してください（チケット番号をコピーするか、顧客で検索）。
 1. [Redirector Chrome 拡張機能](https://chrome.google.com/webstore/detail/redirector/ocgpenflpmgnfapjedencafcfakcekcd?hl=en) または [Redirector Firefox アドオン](https://addons.mozilla.org/en-US/firefox/addon/redirector/) を取得して、以下の設定をインポートしてください:
 
@@ -106,7 +106,7 @@ CSM が Salesforce でアカウントに割り当てられている場合、そ�
 
 ## サポートチケットへの顧客フィードバックの提供
 
-CSM が顧客からメールでサポートチケットに関するフィードバックを受け取ることがあります。このフィードバックはポジティブな場合もネガティブな場合もあります。その情報を Support Satisfaction（SSAT）ワークフロードキュメントの[フィードバックのソース](/handbook/support/workflows/how-to-respond-to-feedback/#sources-of-feedback)セクションの 3 番と 4 番の指示に従うことで、サポートマネジメントチームに伝えることができます。SSAT レビューマネージャーがフィードバックを受け取り対処します。
+CSM が顧客からメールでサポートチケットに関するフィードバックを受け取ることがあります。このフィードバックはポジティブな場合もネガティブな場合もあります。その情報を Support Satisfaction（SSAT）ワークフロードキュメントの[フィードバックのソース](/handbook/support/workflows/how-to-respond-to-feedback/#sources-of-feedback)セクションの 3 番と 4 番の指示に従うことで、サポートマネジメントチームに伝えられます。SSAT レビューマネージャーがフィードバックを受け取り対処します。
 
 そのリンクに記載されているように、サポートはすでに自動メールアンケートとチケット中のフィードバックリンクを通じてフィードバックを収集しています。時々これらのオプションについて顧客にリマインドすることが有用です。ケーデンスコールの前に顧客のサポートチケットを確認する際にも、フィードバックを確認できます。
 

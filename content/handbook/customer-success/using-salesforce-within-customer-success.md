@@ -37,7 +37,7 @@ Salesforce 内の PSE オブジェクトは、お客様と合意した PSE の�
 
 以前 GitLab からプロフェッショナルサービスを購入した既存のクライアントが追加のプロフェッショナルサービスを購入したい場合、Salesforce で新しい商談と PSE が作成されます。新しい商談の作成に関する質問がある場合は、[ハンドブック](/handbook/sales/#when-to-create-an-opportunity)の新規商談作成セクションを確認してください。
 
-PSE に関連付けられたコンタクトを追跡するために、PSE-Contact Association リストを活用しています。これには、PSE ページレイアウトに移動し、PSE-Contact Association 関連リストを見つけることでアクセスできます。そこから、この PSE に関連付けられたコンタクトを検索することで、新しい関連付けを作成できます。複数のコンタクトを単一の PSE に関連付けることができます。
+PSE に関連付けられたコンタクトを追跡するために、PSE-Contact Association リストを活用しています。これには、PSE ページレイアウトに移動し、PSE-Contact Association 関連リストを見つけることでアクセスできます。そこから、この PSE に関連付けられたコンタクトを検索することで、新しい関連付けを作成できます。複数のコンタクトを単一の PSE に関連付けられます。
 
 #### フィールド
 
@@ -148,7 +148,7 @@ POV のドキュメントについては[このページ](/handbook/solutions-ar
 
 新規 Zendesk チケットが作成されるたびに、チケットが関連付けられているアカウントのカスタマーサクセスマネージャーと Account Owner に新規チケットを知らせるメール通知が送信されます。これは現在、Zendesk チケットが Salesforce で最初に作成された時に発生する 1 回限りの通知です。
 
-### Salesforce 内でのメール追跡
+### Salesforce 内でのメール追跡 {#tracking-emails-within-salesforce}
 
 メールで顧客とコミュニケーションを取る人は、自分のメールがアカウントのアクティビティ履歴内で Salesforce 内で追跡されることを確実にする必要があります。[Gainsight](/handbook/customer-success/csm/gainsight/) の展開後も、Gainsight のタイムライン内のメールは価値よりノイズを生み出す可能性があるため、引き続き Salesforce にメールをログします。
 

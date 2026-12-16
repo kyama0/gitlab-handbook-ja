@@ -48,7 +48,7 @@ QSR とその仕組みを説明し、[四半期リコンサイルのドキュメ
 
 1. お客様からの異議申し立てやその他のバグ以外の問題のために QSR を無効化する必要がある場合は、sales-ops ハンドブックページの [四半期サブスクリプションリコンサイルを一時的に停止する方法](/handbook/sales/field-operations/order-processing/#how-to-temporarily-pause-auto-renewal-quarterly-subscription-reconciliation-and-operational-data)を参照してください。sales account manager は、QSR の一時停止を要求するためにこのワークフローに従う必要があります。
 
-1. 誤った QSR 金額が見積もられる原因となっているバグが確認された場合、リコンサイルの時間的制約の関係で、Support チームは customersDot Admin インターフェイスを介してサブスクリプションで QSR を手動で無効化することができ、これらのケースでは実施すべきです。
+1. 誤った QSR 金額が見積もられる原因となっているバグが確認された場合、リコンサイルの時間的制約の関係で、Support チームは customersDot Admin インターフェイスを介してサブスクリプションで QSR を手動で無効化でき、これらのケースでは実施すべきです。
 
    - お客様のアカウントに移動し、Zuora Subscriptions タブ（`/admin/customer/:id/zuora_subscriptions`）を表示します。
    - **Quarterly Coterms** の下にあるドロップダウンメニューを使用して Yes/No を選択します。

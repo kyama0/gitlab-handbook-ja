@@ -20,7 +20,7 @@ U.S. Government Support は、Zendesk U.S. Government インスタンスにお�
 
 [Zendesk U.S. Government インスタンス](/handbook/eta/css/zendesk/#zendesk-us-government)にアクセスできるのは、米国市民の Support Engineer のみです。
 
-あなたが米国市民で、アクセスを取得して貢献したい場合は、[light agent](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?issuable_template=Individual_Bulk_Access_Request) または [full agent](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?issuable_template=Individual_Bulk_Access_Request) アカウントのいずれかについて [アクセスリクエスト](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?issuable_template=Individual_Bulk_Access_Request)を開くことができます（Support および Security のチームメンバーに限定）。
+あなたが米国市民で、アクセスを取得して貢献したい場合は、[light agent](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?issuable_template=Individual_Bulk_Access_Request) または [full agent](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?issuable_template=Individual_Bulk_Access_Request) アカウントのいずれかについて [アクセスリクエスト](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?issuable_template=Individual_Bulk_Access_Request)を開けます（Support および Security のチームメンバーに限定）。
 
 ## コミュニケーションガイドライン {#communication-guidelines}
 

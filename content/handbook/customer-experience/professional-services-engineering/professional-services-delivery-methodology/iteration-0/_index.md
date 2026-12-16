@@ -160,7 +160,7 @@ lastmod: "2026-10-16T19:52:00+02:00"
 
 **目的:** Support チームに主要なプロジェクト情報を提供し、エンゲージメント中の問題解決を効率化する。
 
-> このプロセスは実装などのインフラ関連プロジェクトでは特に重要ですが、サポート上の問題が発生する可能性のあるあらゆるエンゲージメントでも価値があります。
+> この手順は、導入支援などインフラに関わるプロジェクトで特に重要です。サポートが必要な問題が起こり得る案件なら、どのような案件でも役立ちます。
 
 ### ZenDesk アクセス {#zendesk-access}
 
@@ -179,11 +179,12 @@ ZenDesk light（読み取り専用）アクセスを持っていない場合:
 
 
 {{% alert title="注記" color="danger" %}}
+
 以下の情報は Zendesk Global 専用です。組織が Zendesk US Government を使っている場合は、[#support_operations](https://gitlab.enterprise.slack.com/archives/C018ZGZAMPD) に投稿し、Zendesk US Government で組織ノートを変更する必要があることを明記してください。Salesforce Account または Zendesk Organization のリンクを必ず提供してください（顧客名やその他の機密情報は記載しないでください）。
 
 Customer Support Operations（Zendesk US Government にアクセスできる人々）が完了に向けて協力します。
-{{% /alert %}}
 
+{{% /alert %}}
 
 #### ステップ 1: 顧客組織を見つける {#step-1-find-the-customer-organization}
 

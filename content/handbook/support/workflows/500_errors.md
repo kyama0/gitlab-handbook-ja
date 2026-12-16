@@ -109,8 +109,8 @@ Issue 番号をクリックすると Issue に直接移動でき、そこにコ�
 
 ###### Sentry で見つかった Issue {#issues-found-in-sentry}
 
-1. Issue ページの「Create GitLab Issue」ボタンを使って、Issue を GitLab Issue に変換します。**注:** Sentry の GitLab 連携には既知の Issue があり、`gitlab-org` グループ配下のプロジェクト数が多いためこれが機能しないことがあります。
-   その結果、ほとんどの場合、GitLab Issue を手動で作成する必要があります。
+1. Sentry の Issue ページで「Create GitLab Issue」ボタンを使い、GitLab の Issue に変換します。**注:** Sentry の GitLab 連携には既知の問題があります。`gitlab-org` グループ配下のプロジェクト数が多いため、この操作がうまくいきません。
+   そのため、ほとんどの場合は GitLab の Issue を手動で作成する必要があります。
 1. Issue にコメントして Zendesk チケットへのリンクを提供します。
 1. 必要に応じて `customer`、[優先度と重大度](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/development/contributing/issue_workflow.md#severity-labels)、適切な DevOps ステージなどの追加ラベルを追加します。
 1. ユーザーに Issue の原因に関する情報を返答し、リンクを提供して、更新を購読するよう案内します。

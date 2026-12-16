@@ -75,7 +75,7 @@ lastmod: "2026-08-13T07:16:24-04:00"
 
 1. マージリクエストの詳細ページから、**Code > Open in Web IDE** を選択して、**update-db-docs-perf-tools** ブランチのファイルを編集します。
 
-    > Web IDE は、リポジトリブランチへのコミット機能が内蔵された高度なエディタです。Web IDE を使用して、GitLab UI から直接複数のファイルに変更を加えることができます。詳細については[ドキュメント](https://docs.gitlab.com/ee/user/project/web_ide/)を参照してください。
+    > Web IDE は、リポジトリブランチへのコミット機能が内蔵された高度なエディタです。Web IDE を使用して、GitLab UI から直接複数のファイルに変更を加えられます。詳細については[ドキュメント](https://docs.gitlab.com/ee/user/project/web_ide/)を参照してください。
 
 1. 左ファイルペインから **README.md** をクリックします。
 

@@ -15,7 +15,7 @@ lastmod: "2024-05-30T07:49:53+00:00"
 
 ## 提供範囲
 
-この認定は、現時点ではすべての GitLab チームメンバーが受講可能です。今後パートナーのサービスセールス担当者にも提供することを検討しています。GitLab チームメンバーの場合、標準学習プラットフォーム上で [GitLab Engagement Manager Accreditation Courses](https://gitlab.edcast.com/pathways/engagement-manager-accreditation) を見つけることができます。
+この認定は、現時点ではすべての GitLab チームメンバーが受講可能です。今後パートナーのサービスセールス担当者にも提供することを検討しています。GitLab チームメンバーの場合、標準学習プラットフォーム上で [GitLab Engagement Manager Accreditation Courses](https://gitlab.edcast.com/pathways/engagement-manager-accreditation) を見つけられます。
 
 ## 試験の目標
 

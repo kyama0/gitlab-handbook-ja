@@ -30,7 +30,7 @@ lastmod: "2025-01-30T16:32:21+00:00"
 
 脆弱性の開示は、もはや ZenDesk 経由でトリアージされません。判断に迷う場合は、Application Security チームを関与させてください。
 
-- レポートが Informative であるか、または ~"type::feature" の場合、申請者に自分で Issue を起票するよう依頼できます。「General -> Ask to create an issue」マクロから始めることができます。
+- レポートが Informative であるか、または ~"type::feature" の場合、申請者に自分で Issue を起票するよう依頼できます。「General -> Ask to create an issue」マクロから始められます。
 - レポートが有効なセキュリティ Issue のように見える場合、または判断に迷う場合:
   - Severity が ~severity::1 である可能性がある、またはその他の理由で即時調査が必要な場合:
     - [Security Engineer のオンコールを巻き込みます](/handbook/security/security-operations/sirt/engaging-security-on-call/)

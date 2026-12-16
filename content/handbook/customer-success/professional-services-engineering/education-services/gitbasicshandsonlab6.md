@@ -52,7 +52,7 @@ stale: false
       - template: Jobs/SAST.gitlab-ci.yml
     ```
 
-    > **include** を使うと、CI/CD 設定に外部の YAML ファイルを含めることができます。読みやすさを高めるため、または複数の場所で同じ設定が重複するのを減らすために、1 つの長い `.gitlab-ci.yml` ファイルを複数のファイルに分割できます。include キーワードについて詳しくは[ドキュメント](https://docs.gitlab.com/ee/ci/yaml/#include)で読めます。
+    > **include** を使うと、CI/CD 設定に外部の YAML ファイルを含められます。読みやすさを高めるため、または複数の場所で同じ設定が重複するのを減らすために、1 つの長い `.gitlab-ci.yml` ファイルを複数のファイルに分割できます。include キーワードについて詳しくは[ドキュメント](https://docs.gitlab.com/ee/ci/yaml/#include)で読めます。
 
 1. 適切な **Commit message** を入力します。
 

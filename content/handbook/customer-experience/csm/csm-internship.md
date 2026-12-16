@@ -30,7 +30,7 @@ CSM チームでのインターンシップは通常 3 ヶ月間で、インタ�
 1. インターンはメンターとなる CSM との合意を得る必要があります
 1. メンターはインターンシップへの参加についてマネージャーの承認を得る必要があります
 1. すべての関係者（インターン、メンター、2 名のマネージャー）は開始日と週次の時間コミットメントに合意する必要があります
-1. インターンはオプションで **Internship for learning** テンプレートを使用して[People Ops Training プロジェクト](https://gitlab.com/gitlab-com/people-ops/Training/issues/new)に Issue を開くことができます
+1. インターンはオプションで **Internship for learning** テンプレートを使用して[People Ops Training プロジェクト](https://gitlab.com/gitlab-com/people-ops/Training/issues/new)に Issue を開けます
 1. インターンはメンターとの週次定例 1:1 のスケジュールを組む責任があります。これにはインターンのロールと職責に関する定期的なコミュニケーションの促進が含まれます。また、インターンシッププランを文書化し、進捗を追跡し、週次 1:1 でメモを取るためのメモドキュメントを作成・維持します。
 1. メンターはインターンを [#timtams](https://gitlab.enterprise.slack.com/archives/G8F1W2AGM) Slack チャンネル、グローバル CSM 隔週チームコール、メンターのチームコールに追加します
 1. インターンはインターンシップを通じて自分の経験に関するフィードバックを提供し、フィードバックとガイダンスを受け取ることが期待されています
@@ -91,7 +91,7 @@ CSM チームでのインターンシップは通常 3 ヶ月間で、インタ�
 
 1. 顧客コール、チームコール、アカウントチームコールでメンターにシャドウ参加する
 1. 毎週 DevSecOps ライフサイクルの 1 つのステージを深く確認する: Verify
-   1. [製品カテゴリー](https://about.gitlab.com/stages-devops-lifecycle/verify/)を読む
+   1. 1. [製品カテゴリー](https://about.gitlab.com/stages-devops-lifecycle/verify/)を読む
    1. [GitLab CI Fundamentals 学習パス](https://university.gitlab.com/learn/learning-path/gitlab-ci-fundamentals)のモジュール 1〜3 に取り組み始める
    1. 読んだカテゴリーの内容に基づいて、メンターと話し合う準備をする:
       1. このカテゴリーは顧客にどのような価値を提供しますか？

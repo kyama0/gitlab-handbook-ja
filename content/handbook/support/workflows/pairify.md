@@ -78,4 +78,4 @@ Pairify が監視しているチャンネルのリストについては、[`.set
 ## トラブルシューティング
 
 - Pairify プロジェクトの [troubleshooting](https://gitlab.com/gitlab-com/support/toolbox/pairify#troubleshooting) セクションを参照してください。
-- 既知の Issue に該当する可能性があるため、[Issue トラッカー](https://gitlab.com/gitlab-com/support/toolbox/pairify/-/issues) も確認してください。
+- 既知の問題かもしれないので、[Issue トラッカー](https://gitlab.com/gitlab-com/support/toolbox/pairify/-/issues)も確認してください。
