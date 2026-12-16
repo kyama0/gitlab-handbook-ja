@@ -50,7 +50,7 @@ CESチームは、[GitLab Service Desk](https://docs.gitlab.com/ee/user/project/
   - 候補者に2回目のメールを送っても返答がない場合、CES は採用担当者に無返答を通知し、それ以上可用性の取得を試みません。
 - 可用性が確認できたら、CES は Greenhouse/ModernLoop のインタビュープランに基づいてインタビューをスケジュールします。
   - CES はインタビューに ModernLoop の Zoom 統合を使用します
-  - 候補者が可用性を提供した後、オプションのステップとして、スケジューリングに課題がある場合は CES チームメンバーが Greenhouse から「Candidate First Touch Email」を送ることができます。
+  - 候補者が可用性を提供した後、オプションのステップとして、スケジューリングに課題がある場合は CES チームメンバーが Greenhouse から「Candidate First Touch Email」を送れます。
 - このメールは、候補者のインタビュースケジューリングが進行中であることを伝え、候補者とのエンゲージメントを高めるために送信されます。
 - CES が応募者プロフィールのマージアラートを確認した際に、プロフィールが一致している場合（候補者のメールアドレス、電話番号、または履歴書が一致している場合）、応募者プロフィールをマージします。手順については[ホームページの候補者衛生セクション](/handbook/hiring/)をご覧ください。
 - CES は ModernLoop 経由でインタビュー確認を送信します
@@ -98,7 +98,7 @@ CESチームは、[GitLab Service Desk](https://docs.gitlab.com/ee/user/project/
 
 1. CES は、返答を待つ間、EBA スケジューリングタスクへの Slack リンクとともに ModernLoop のインタビュータスクに「Pending EBA」ラベルを追加します。
 
- **注: フォローアップの SLA は、スケジューリングを遅らせる時間の競合を確認するために 24 時間です。時間が合わない場合は、CES が候補者にさらに多くの可用性をリクエストするか、インタビュアーに合う時間を提案することができます。**
+ **注: フォローアップの SLA は、スケジューリングを遅らせる時間の競合を確認するために 24 時間です。時間が合わない場合は、CES が候補者にさらに多くの可用性をリクエストするか、インタビュアーに合う時間を提案できます。**
 
 1. EBA がインタビューに最適な日時を確認したら、CES は ModernLoop を通じて候補者にインタビュー確認メールを送ります。
 
@@ -110,7 +110,7 @@ CESチームは、[GitLab Service Desk](https://docs.gitlab.com/ee/user/project/
 **注意：**
 
 - 候補者がリスケジュールを必要とする場合は、Slack チャンネルで適切な EBA に通知し、候補者の更新された可用性と Greenhouse プロフィールを共有してください。
-- EBA と CES チームは、Slack チャンネルでインタビューの変更や懸念事項を伝えます。オファーのフラグ立て、インタビュースコアカードの記入、またはエグゼクティブのスケジュールに関するリクエストなど、その他のリクエストもこのチャンネルで伝えることができます。
+- EBA と CES チームは、Slack チャンネルでインタビューの変更や懸念事項を伝えます。オファーのフラグ立て、インタビュースコアカードの記入、またはエグゼクティブのスケジュールに関するリクエストなど、その他のリクエストもこのチャンネルで伝えられます。
 
 #### 候補者のアクセシビリティと配慮リクエストプロセス {#candidate-accessibility-and-accommodation-request-process}
 
@@ -184,7 +184,7 @@ Chrome ブラウザに [ModernLoop Chrome 拡張機能](https://modernloop.zende
 - 場所は自動的に Zoom として選択され、Zoom ルームが選択されます。どの Zoom ルームを使用するかについては CES チームに確認してください。オーバーブッキングを避けるため、各 CES メンバーはスケジューリング時に使用する特定の Zoom ルームが割り当てられています。
 - ModernLoop でスケジューリングする際のカレンダーセクションは、インタビューがスケジュールされると表示される内部カレンダーを指します。候補者イベント用の「Candidate Interview Calendar」と内部イベント用の「Interview calendar」があります。これらのカレンダーはこのセクションに自動入力されます。
 - ドロップダウンリストから候補者へのメールテンプレートを選択します。
-- インタビューにブリーフが必要な場合は、「Add attachment」を選択して含めることができます。
+- インタビューにブリーフが必要な場合は、「Add attachment」を選択して含められます。
 - インタビュアーへの招待については、ドロップダウンリストから正しいテンプレートを選択します
 - すべての詳細を確認し、「Confirm and send」を押します
 - 候補者への招待を送る前にインタビュアーへの招待だけを送りたい場合は、「Send internal only」を選択します。これにより、インタビュアーへの招待が送られ、候補者は「My tasks」の「Pending」セクションに移動します。候補者への招待を送りたい場合は、候補者プロフィールに移動して「finish and Send」をクリックします。
@@ -276,7 +276,7 @@ GitLab はリファレンスを取得し、雇用確認とともに犯罪[記録
 1. 「Invite」をクリックし、2番目のステップから始まる以下の手順に従います。
 1. 候補者がニューヨーク市にいて、すでにステップ 1 を開始している場合は、従来の米国チェックではなく NYC ステップ 2 を注文してください。
 
-#### Sterling Talent Solutions を通じたバックグラウンドスクリーニングの開始
+#### Sterling Talent Solutions を通じたバックグラウンドスクリーニングの開始 {#initiating-a-background-screening-through-sterling-talent-solutions}
 
 1. [Sterling](https://secure.sterlingdirect.com/login/Default.aspx) にログインし、候補者のメールアドレスを入力して E-invite を送ります。
 1. 「Applicant Information」に候補者の姓と名、および確認のためのメールアドレスを入力します。
@@ -306,7 +306,7 @@ GitLab はリファレンスを取得し、雇用確認とともに犯罪[記録
 1. CES はチケットに「Pending」ラベルと期限を追加します。ETA があるかどうかを確認するため、Greenhouse で 1 営業日後のフォローアップリマインダーを作成します。
    - Sterling で ETA が設定されたら、その ETA 日付で Greenhouse に別のフォローアップリマインダーを作成します。結果は ETA より早く届く場合があります。
    - BGC エスカレーション（例：「Status: Unperformable」または「Status: Consider」）については、Senior Background Check Specialist に連絡してください。
-1. このプロセスは、雇用確認と犯罪チェックを分離する NYC 法のために追加されました。Sterling での Step 1 スクリーニング結果のステータスに注目してください。ステップ 1 がクリアされるのを待っている間、採用担当者は候補者に口頭オファーを提示し、Greenhouse でのオファー作成と承認段階を進めることができます。採用担当者は準備ができたら CES にコントラクトリクエストチケットを送ることができますが、**CES はステップ 1 がクリアされるまで書面によるコントラクトを候補者に送ることができません。**
+1. このプロセスは、雇用確認と犯罪チェックを分離する NYC 法のために追加されました。Sterling での Step 1 スクリーニング結果のステータスに注目してください。ステップ 1 がクリアされるのを待っている間、採用担当者は候補者に口頭オファーを提示し、Greenhouse でのオファー作成と承認段階を進められます。採用担当者は準備ができたら CES にコントラクトリクエストチケットを送れますが、**CES はステップ 1 がクリアされるまで書面によるコントラクトを候補者に送ることができません。**
     **ヒント:** CES サービスデスクがコントラクトチケットを受け取ったら、この候補者が NYC 2 段階バックグラウンドスクリーニングプロセスを受けていることをチームメンバーに思い出させるために、NYC BGC ラベルをすぐに追加してください。
     - 他のチームメンバーが開始した Sterling の BGC を確認する際は、[Sterling ダッシュボード](https://sterlingcheck.app/dashboard/#/dashboard/)の左上の「Entire Organization」を必ず選択してください。
 1. 採用担当者が CES にコントラクトチケットを送ったら、CES は Greenhouse 統合を通じてバックグラウンドスクリーニングの **NYC Step 2** を完了します。Sterling で NYC Step 2 スクリーニングパッケージを選択して送信します。
@@ -381,7 +381,7 @@ GitLab はリファレンスを取得し、雇用確認とともに犯罪[記録
 
 - 新しいチームメンバーの法的名前がプロフィールに記載されていますか？
   - 候補者のリファレンスチェックフォームを確認して、法的名前が GH に正しく反映されているかを確認します
-  - チームメンバーのフルネーム（法的 ID を目視確認する前の時点でわかる限り）を入力することが非常に重要です。フルネームは[バックグラウンドスクリーニング](/handbook/people-group/contracts-probation-periods/#background-screenings)プロセスのために提供される必要があります。人の法的名前全体と名前に使用されるアクセントを含め、できるだけ正確にすることが重要です。
+  - [バックグラウンドスクリーニング](/handbook/people-group/contracts-probation-periods/#background-screenings)には、チームメンバーの法的な氏名を省略せずに記載する必要があります。公的な身分証明書を目視で確認する前の段階でも、わかる範囲でアクセント記号まで含め、できる限り正確にフルネームを入力することが非常に重要です。
 - 新しいチームメンバーの住所は詳細ページに記載されていますか？
 - 場所とオファーの詳細に基づいて必要な[コントラクトの種類とエンティティ](/handbook/hiring/)は何ですか？
 - すべての必要な情報（開始日、給与、場所など）は最新の状態ですか？
@@ -395,7 +395,7 @@ GitLab はリファレンスを取得し、雇用確認とともに犯罪[記録
 1. [Greenhouse 内から DocuSign でコントラクトをステージし](/handbook/hiring/)、正しい署名者にメールを送ります。「To」フィールドに名前を入力し、事前に決定された署名者を選択します。「CC」フィールドに採用担当者とハイリングマネージャーを CC で追加します。
 1. **候補者を採用済みにする前に** Candidate Experience Specialist は、候補者が見込みになっている役割を含む他のすべてのアクティブな役割から候補者を不合格にします（不合格メールを送らずに）。*注意: このステップをスキップすると、候補者が採用済みになったときにプロフィールが Workday にエクスポートされません。*
 1. **すべての候補者について候補者を採用済みにする前に** CES はプロフィルがマージされていることを確認します（内部候補者の場合、候補者が元の `Hired` の非アクティブな役割を表示していれば示されます）。[ハンドブックの候補者衛生セクションで候補者マージの手順を確認してください](/handbook/hiring/)。*注意: このステップをスキップすると、プライバシーの問題が発生し、新入社員が自分の Greenhouse プロフィールを見る可能性が高まります。*
-1. **候補者を採用済みにする前に** CES は採用担当者に通知し、他のすべてのアクティブな候補者に連絡または不合格にするための 24 時間を与えます。これが完了したら、CES は GH での採用手続きを進めることができます（候補者がまだ採用要件にいる場合は、候補者を採用済みにする際に「keep open」オプションを選択してください。これにより、採用要件に候補者が残るように新しいオープニングが作成されます）
+1. **候補者を採用済みにする前に** CES は採用担当者に通知し、他のすべてのアクティブな候補者に連絡または不合格にするための 24 時間を与えます。これが完了したら、CES は GH での採用手続きを進められます（候補者がまだ採用要件にいる場合は、候補者を採用済みにする際に「keep open」オプションを選択してください。これにより、採用要件に候補者が残るように新しいオープニングが作成されます）
 1. **候補者を採用済みにする前に** CES は候補者プロフィールの `Details` > `Source & Responsibility` セクションに記載されている採用担当者とコーディネーターが正確であることを確認してレポートの精度を確保します。
 1. CES は Greenhouse で候補者を「Hired」にします：*プロンプトが表示されたら、採用要件をクローズするオプションを選択してください。* 新入社員の Workday プロフィールが自動的に生成されます。
 1. Candidate Experience Specialist は Greenhouse から IT Ops、ハイリングマネージャー、採用担当者を CC にして新しいチームメンバーにウェルカムメールを送ります。候補者の場所とラップトップを自分で調達する必要があるかどうかに基づいて適切なウェルカムメールを送ります。
@@ -1012,7 +1012,7 @@ GitLab は [Global Upside](https://www.safeguardglobal.com/) と提携し、以�
     -ダウンロードしたファイルのタイトルが新入社員のフルネームであることを確認します
 1. Egnyte で *「/Shared/GPS/Active Clients/GitLab/IN/HR/Employee Master/Client Upload/New Employee Information」* に移動します
 1. *Upload* をクリックし、新入社員の Statement of Work をこのフォルダに配置します
-1. Greenhouse の「Email the Team」にあるメールテンプレート *Email to Global Upside* を使用し、新しい SOW を Egnyte にアップロードしたことと従業員の名前をメールで伝えて、Global Upside チーム（gitlabHR@globalpeoservices.com）に新入社員について知らせます。
+1. Greenhouse の「Email the Team」にあるメールテンプレート *Email to Global Upside* を使用し、新しい SOW を Egnyte にアップロードしたことと従業員の名前をメールで伝えて、Global Upside チーム(gitlabHR@globalpeoservices.com)に新入社員について知らせます。
 1. Candidate Experience Specialist は候補者を [PEO Tracking Sheet](https://docs.google.com/spreadsheets/d/1gSOVTJ1Yv-YsSaliJwKVf-1H0vBZXxb5NWFiqCwT-uo/edit#gid=0) に追加し、GitLab とのコミュニケーションを追跡します。
 1. Global Upside がコントラクトを作成したら、Egnyte に配置して CES にメールを送り、レビューと承認を依頼します。
     -CES は、コントラクトに送信した正しい情報がすべて反映されていることを再確認します。
@@ -1094,7 +1094,7 @@ GitLab は [Remote.com](https://remote.com/) と提携し、ブラジル、デ�
 | スウェーデン | None |
 
 1. Life Insurance Coverage - メキシコでの採用の場合、「Life/ADD Insurance of 350 MXN (~18 USD)」を選択してください。Remote を通じて契約するチームメンバーの福利厚生の詳細は、[こちら](/handbook/total-rewards/benefits/general-and-entity-benefits/remote-com/#brazil-)をクリックしてください。
-質問がある場合は、help@remote.com に連絡してください。
+質問がある場合は、 help@remote.com に連絡してください。
 1. 福利厚生に関する確認をクリックして続行します
 1. 「billing cycle」ページが表示されます。
 1. Monthly Billing Cycle をクリックして Continue をクリックします。
@@ -1129,7 +1129,7 @@ GitLab は [Remote.com](https://remote.com/) と提携し、ブラジル、デ�
 1. Submit をクリックします
 1. 候補者が正常に送信されました。Papaya のホームページにリダイレクトされます
 1. 候補者を送信すると、新しいプロジェクトについて Papaya に知らせるアラートが送信されます
-1. GitLab を担当する Papaya の Customer Success Manager である Amit Bengal（AmitBe@papayaglobal.com）が CES に連絡し、アラートを受け取ったことを確認します。Amit は候補者へ直接連絡する許可を求めるため、できるだけ早く確認してください。Papaya は Platform に送信された情報を検証し、共有されたコントラクト情報についてすぐに質問がある場合は CES または候補者へ連絡します
+1. GitLab を担当する Papaya の Customer Success Manager である Amit Bengal(AmitBe@papayaglobal.com)が CES に連絡し、アラートを受け取ったことを確認します。Amit は候補者へ直接連絡する許可を求めるため、できるだけ早く確認してください。Papaya は Platform に送信された情報を検証し、共有されたコントラクト情報についてすぐに質問がある場合は CES または候補者へ連絡します
 1. 基本的なオファーの詳細を記載した Offer Overview（Offer Template）が承認のため CES に送信されます（私たちの PEO Template に似ています）。承認されると、Offer Template を添えて候補者へ Welcome Email が送信されます。Welcome Email では候補者に PEO を紹介します。
 1. この段階で、候補者は情報を検証し、依頼の完了に必要なドキュメントを提供するよう求められます。
 1. 候補者が情報を検証して必要なドキュメントを提供したら、Papaya はオファーのドラフトを Local Team（候補者の国の連絡担当者）へ送り、その国の法律に照らしてコントラクトをレビューします。所要時間：48 時間

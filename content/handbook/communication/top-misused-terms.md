@@ -21,4 +21,4 @@ lastmod: "2024-06-27T22:14:31+00:00"
 
 ## Slack
 
-Slackbot（[設定経由](https://gitlab.slack.com/customize/slackbot)）は、チームメンバーが誤用された用語を使った際に通知することができます。
+Slackbot（[設定経由](https://gitlab.slack.com/customize/slackbot)）は、チームメンバーが誤用された用語を使った際に通知できます。

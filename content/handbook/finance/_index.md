@@ -101,7 +101,7 @@ GitLab Finance Department には複数のチームが含まれます：Accountin
 
 ## 請求書テンプレートと送付先 {#invoice-template-and-where-to-send}
 
-ベンダーの請求書は ap@gitlab.com に、請負業者の場合は payroll@gitlab.com に送付してください。[請求書](https://docs.google.com/spreadsheets/d/1sRA2uCpFblOleyVIslqM4YwbW27GkU5DTgwMLhgR_Iw/edit?usp=sharing)テンプレートは Google Docs で「Invoice Template」という名前で見つけることができます。
+ベンダーの請求書は ap@gitlab.com に、請負業者の場合は payroll@gitlab.com に送付してください。[請求書](https://docs.google.com/spreadsheets/d/1sRA2uCpFblOleyVIslqM4YwbW27GkU5DTgwMLhgR_Iw/edit?usp=sharing)テンプレートは Google Docs で「Invoice Template」という名前で見つけられます。
 
 ハンガリー、イタリア、日本、ニュージーランド、ナイジェリア、南アフリカ、スイス、ウクライナ以外の国の非米国請負業者は、iiPay を通じて月次賃金と経費の支払いを受けます。手順は以下の通りです。
 
@@ -118,7 +118,7 @@ GitLab Finance Department には複数のチームが含まれます：Accountin
 
 - ベンダー/請負業者は請求書に「VAT shifted to recipient according to article 44 and 196 of the European VAT Directive」というフレーズと GitLab IT BV の VAT 番号（NL860316828B01）を記載します。
 - ベンダーの VAT 申告書では、GitLab BV からの収益は「Revenue within the EU」の欄に記入します。ベンダーは自らの正確かつ適時の申告に責任を持つことは言うまでもありません。
-- GitLab BV は VAT 申告書で VAT を申告し、通常は同じ申告書でこの VAT を控除することができます。
+- GitLab BV は VAT 申告書で VAT を申告し、通常は同じ申告書でこの VAT を控除できます。
 
 ### 時間制従業員のタイムシート {#timesheets-for-hourly-employees}
 

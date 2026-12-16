@@ -71,7 +71,7 @@ Sandbox Cloud は [CorpSec Identity](/handbook/security/corporate/) チームに
 
 コスト削減と露出削減の措置として、個人アカウント（例: `dmurphy-a1b2c3d4`）内のすべての GCP Compute Engine インスタンスは、2023-02-03 以降、毎週金曜日 23:59 UTC に電源オフされます。影響を受けるインスタンスがある場合、24 時間前に Slack ボット通知を受け取り、電源オフを防ぐためにインスタンスにラベルを追加する手順が示されます。
 
-インスタンスが電源オフになった場合は、再び作業を始める準備ができたら単に電源をオンに戻すことができます。
+インスタンスが電源オフになった場合は、再び作業を始める準備ができたら単に電源をオンに戻せます。
 
 電源がオンになっていない Compute インスタンスの時間については請求されません（e2-standard-4/4vCPU/16GB は $0.13/時 または $96.48/月）。電源オフのインスタンスのストレージは安価で、20GB 永続ディスクは月額 $0.80 です。
 
@@ -134,7 +134,7 @@ GitLab.com SaaS について [Production Architecture](/handbook/engineering/inf
 1. `GCP Console URL` とユーザー名が表示されます。GCP は Google 認証を使用するため、GitLab のメールアドレスで Google にサインインしているだけで十分です。プロジェクトが作成されたときに、HackyStack があなたのメールアドレスに `Owner` GCP IAM ロールを追加しています。プロジェクト ID は `{emailHandle}-{cloudAccountShortId}` の形式です。GCP コンソールで別のプロジェクトにアクセスする際、ドロップダウンリストからこのプロジェクトを選択できます。
 1. 初めてプロジェクトにアクセスした後、GCP プロジェクトで使用したい GCP サービスごとに、サービスを有効化するよう求められます。これは予期される動作で、数秒かかり、プロジェクトの初期構成中の一回限りのステップです。
 
-## ドメイン名
+## ドメイン名 {#domain-names}
 
 詳細については [Domain Names and DNS Records](https://internal.gitlab.com/handbook/security/product_security/infrastructure_security/guides/domains-dns/) InfraSec ガイドの内部ハンドブックページを参照してください。
 
@@ -144,7 +144,7 @@ GitLab.com SaaS について [Production Architecture](/handbook/engineering/inf
 
 - すべてのチームメンバーが GitLab Sandbox Cloud で Cloud Account を作成したときに、GitLab Terraform（GitOps）プロジェクトを安全にホストする新しい GitLab Omnibus インスタンス。
 - Terraform スキャフォールディングを備えた新しい [GitLab プロジェクトテンプレート](https://gitlab.com/gitlab-com/infra-standards/project-templates) と [使いやすい Terraform モジュール](https://gitlab.com/gitlab-com/infra-standards/terraform-modules)。Google Cloud プロバイダーに対する組み込みサポートを備えた [Terraform.io Registry プロバイダーまたはモジュール](https://registry.terraform.io/) のいずれかを使用するための基盤を提供します。
-- すべての GitLab Sandbox Cloud GCP プロジェクトには、自動的に作成された GitLab グループと、GitLab CI を活用したプロビジョニング自動化を備えた [GitOps Terraform 設定スキャフォールディングを持つスタータ GitLab プロジェクト](https://gitlab.com/gitlab-com/infra-standards/project-templates/gcp-sandbox-environment-template) があります。これにより、Terraform セットアップを扱わずに、セキュリティのベストスタンダードに準拠しながら、わずか数分でチームメンバーが Terraform でリソースをデプロイし始めることができます。
+- すべての GitLab Sandbox Cloud GCP プロジェクトには、自動的に作成された GitLab グループと、GitLab CI を活用したプロビジョニング自動化を備えた [GitOps Terraform 設定スキャフォールディングを持つスタータ GitLab プロジェクト](https://gitlab.com/gitlab-com/infra-standards/project-templates/gcp-sandbox-environment-template) があります。これにより、Terraform セットアップを扱わずに、セキュリティのベストスタンダードに準拠しながら、わずか数分でチームメンバーが Terraform でリソースをデプロイし始められます。
 - 今後数か月で、わずか数回のクリックでプロビジョニングできる事前構成済み環境を提供する追加のプロジェクトテンプレートをリリースする予定です。これには [Omnibus/Runner/Cluster オールインワン環境](https://gitlab.com/gitlab-com/infra-standards/terraform-modules/gcp/gitlab-omnibus-sandbox-tf-module)、Kubernetes クラスター環境などが含まれます。[GitLab Environment Toolkit](https://gitlab.com/gitlab-org/gitlab-environment-toolkit) のサポート方法を探求できる基盤もあります。
 - 同じ Cloud Account 内の異なる環境や設定のために Sandbox Cloud UI で簡単に追加の Terraform プロジェクトを作成することもでき、実験中のユースケースに基づいてモジュール/リソース設定を分離できます。
 

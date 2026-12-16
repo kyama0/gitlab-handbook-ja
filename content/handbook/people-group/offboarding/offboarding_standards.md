@@ -33,7 +33,7 @@ lastmod: "2026-10-05T16:03:00-04:00"
 
 ## オフボーディング手順
 
-### オフボーディングの通知
+### オフボーディングの通知 {#notice-of-offboarding}
 
 Workday で退職するチームメンバーの[直属マネージャー](https://docs.google.com/document/d/1Fr1G1i1kssfADgDf3D6LbZHR8RZmWKZYDNV8AfduZ1c/edit)（自発的）または [Team Member Relations](https://docs.google.com/document/d/1nMokz03AiUQtb0XV5zpD9CjaQKcX5Lu8p5ASZy3cJVA/edit)（非自発的）によって退職プロセスが承認・完了されると、チームメンバーの最終勤務日のあらかじめ決められた時刻に、指定された日の有効なオフボーディング時間帯内であれば、[Compass](/handbook/eta/corporate-it/compass/)でオフボーディングの親ケースと子ケースが自動的に作成されます。すべてのシステムオーナーに担当の子ケースを通知するメールが届き、アクセスの取り消しを開始できます。自発的退職の場合、このプロセスはチームメンバーが Workday で直接開始した[辞任プロセス](https://docs.google.com/document/d/1AVHHBKd6dtyn0DOl4_UydbdEhectLpH5aMh17r9Sg_4/edit)に従います。
 
@@ -59,7 +59,7 @@ IT Operations を含む多くのチームがアクセスの deprovisioning に�
 
 **注：** 以下の手順で参照している Slack コマンド `/pops run offboarding` は、GitLab の Issue を作成します。このプロセスは、オフボーディングの追跡を Compass に移行する前のものであり、IT Operations/People Engineering による確認または更新が必要です。この点は別途指摘済みですが、ここではまだ修正していません。
 
-オフボーディングケースが自動的に開かれない場合や緊急のケースを開く必要がある場合、People Operations メンバーは以下の手順に従って手動でオフボーディング Issue を開くことができます：
+オフボーディングケースが自動的に開かれない場合や緊急のケースを開く必要がある場合、People Operations メンバーは以下の手順に従って手動でオフボーディング Issue を開けます：
 
 1. Slack で、自分にメッセージを送るかのように自分のプロファイルに移動します。コマンド `/pops run offboarding <EMPLOYEE_NUMBER>` を入力します。
 1. オフボーディング Issue が作成されると Slack で ping を受け取ります。これは通常 30 秒ほどかかります。ping にはオフボーディング Issue とチームページから削除するマージリクエストへのリンクが含まれます。

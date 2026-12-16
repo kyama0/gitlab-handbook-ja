@@ -40,13 +40,13 @@ GitLab の面接を受けており、採用プロセス中に合理的配慮が�
 
 - GitLab の従業員支援プログラム [Modern Health](/handbook/total-rewards/benefits/modern-health/)では、神経多様性を持つチームメンバーをサポートするリソースを提供しています：
   - **デジタルコンテンツ**: Modern Health は、感覚的マインドフルネスのためのメディテーションや集中力のための戦略を提供するプログラムなど、役立つ[デジタルリソース](https://my.joinmodernhealth.com/resources)を提供しています。
-  - **コーチング＆セラピー**: GitLab のチームメンバーは[コーチングおよびセラピーセッション](/handbook/total-rewards/benefits/modern-health/#understanding-your-options)を利用できます。Modern Health には、神経多様性のスペクトラム全体にわたる人々と専門的に取り組むカウンセラーやセラピストがいます。メンバーは help@joinmodernhealth.com に連絡して、この種の専門性を持つ提供者を依頼することができます（具体的であるほど良い）。
+  - **コーチング＆セラピー**: GitLab のチームメンバーは[コーチングおよびセラピーセッション](/handbook/total-rewards/benefits/modern-health/#understanding-your-options)を利用できます。Modern Health には、神経多様性のスペクトラム全体にわたる人々と専門的に取り組むカウンセラーやセラピストがいます。メンバーは help@joinmodernhealth.com に連絡して、この種の専門性を持つ提供者を依頼できます（具体的であるほど良い）。
 - [競争上の優位性としての神経多様性](https://hbr.org/2017/05/neurodiversity-as-a-competitive-advantage)
 - [職場での ADHD](https://www.webmd.com/add-adhd/adhd-in-the-workplace)
 - [ADHD に関する豊富な情報、インタビュー、個人的な経験を扱う YouTube チャンネル](https://www.youtube.com/c/HowtoADHD)
 - [The Autistic Life リソースストア](https://www.theautistic.life/shop?Collection=Worksheets)
 - Slack の[#neurodiversity](https://gitlab.slack.com/archives/CQRDJ0TLN)チャンネルに参加して、他の GitLab チームメンバーとのサポート＆コミュニティや、他者の経験について学びましょう
-- Slack の[#bodydouble_friends](https://gitlab.slack.com/archives/C03EX45QPGB)チャンネルに参加して、["ボディダブリング"](https://www.healthyadhd.com/body-doubling-for-adhd/)バーチャル作業セッションを行う仲間を見つけましょう。これにより、他の人を「バーチャルアンカー」および説明責任のバディとして、プロジェクトやタスクを開始するサポートを受けることができます。このチャンネルを使って、コラボレーションと多様性・インクルージョン＆ビロンギングという私たちのバリューに沿った、別の GitLab チームメンバーとのボディダブルセッションをリクエストしましょう。
+- Slack の[#bodydouble_friends](https://gitlab.slack.com/archives/C03EX45QPGB)チャンネルに参加して、["ボディダブリング"](https://www.healthyadhd.com/body-doubling-for-adhd/)バーチャル作業セッションを行う仲間を見つけましょう。これにより、他の人を「バーチャルアンカー」および説明責任のバディとして、プロジェクトやタスクを開始するサポートを受けられます。このチャンネルを使って、コラボレーションと多様性・インクルージョン＆ビロンギングという私たちのバリューに沿った、別の GitLab チームメンバーとのボディダブルセッションをリクエストしましょう。
 - Slack の[#neurodiverse-coffee-chat](https://gitlab.slack.com/archives/C01LPT0LGVC)チャンネルに参加して、神経多様性 GitLab コミュニティの他のメンバーとコーヒーチャットのペアになりましょう
 
 ## マネージャー向けリソース {#resources-for-managers}

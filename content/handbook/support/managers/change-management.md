@@ -31,13 +31,13 @@ SE がこのプロセスを使った例:
 - [Slack groups per region](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/4618#gitlab-support-process-change-rollout-plan)
 - [Limit PagerDuty Notifications in `#support_self-managed` to Triggered Events](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/5090)
 
-### Request for Comments (RFC) から始める
+### Request for Comments (RFC) から始める {#start-with-a-request-for-comments-rfc}
 
 RFC は、すべてのコントリビューターが自分のコンテキストと知識を持ち寄り、潜在的な解決策の長所と短所を見極めるための、活発な議論のための安全な場です。
 
 RFC では、肩書きに**関係なく**、*全員が*平等にコントリビュートします。
 
-アイデア (または問題に気付いたこと) はあるが、まだ具体的な変更を提案する準備ができていない場合は、[Request for Comments](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/new?issuable_template=Request%20for%20Comments) Issue テンプレートから始めることができます。テンプレートには RFC の作成方法に関するガイダンスが含まれています。
+アイデア (または問題に気付いたこと) はあるが、まだ具体的な変更を提案する準備ができていない場合は、[Request for Comments](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/new?issuable_template=Request%20for%20Comments) Issue テンプレートから始められます。テンプレートには RFC の作成方法に関するガイダンスが含まれています。
 
 ### スコープの決定
 
@@ -137,7 +137,7 @@ Issue を通じて、また[リーダーシップシンクミーティング](/h
 
 1. 一度に複雑なものを変更しすぎないように、変更の影響を考慮したいか？
 
-### 変更のロールアウト
+### 変更のロールアウト {#rolling-out-a-change}
 
 #### 変更管理における役割
 

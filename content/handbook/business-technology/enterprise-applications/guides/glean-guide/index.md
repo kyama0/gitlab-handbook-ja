@@ -92,7 +92,7 @@ _追加システムは順次接続される予定です。_
 
 - Glean ウェブアプリから Chrome 拡張機能をインストールして、クイックアクセスとページ内サイドバー検索が利用できます。
 - 「新しいタブ」エクスペリエンスを置き換えるオプションも受け入れることをお勧めします。
-- ただし、これはオプションであり、後から元に戻すことができます。
+- ただし、これはオプションであり、後から元に戻せます。
 
 **モバイルまたはデスクトップアプリ:**
 
@@ -394,7 +394,7 @@ Claude を使用する場合:
 
 ### Glean と Claude を一緒に使えますか？
 
-はい、両者を接続することが可能です。[https://claude.ai/customize/connectors](https://claude.ai/customize/connectors) にアクセスして Glean に接続してください。設定後、Claude は会話中に Glean のインデックス化された GitLab ソースから検索・取得でき、Claude の高度な推論・記述能力と実際の GitLab コンテキストの両方の利点が得られます。
+はい、両者を接続できます。[https://claude.ai/customize/connectors](https://claude.ai/customize/connectors) にアクセスして Glean に接続してください。設定後、Claude は会話中に Glean のインデックス化された GitLab ソースから検索・取得でき、Claude の高度な推論・記述能力と実際の GitLab コンテキストの両方の利点が得られます。
 
 これは特に以下のような場合に役立ちます:
 

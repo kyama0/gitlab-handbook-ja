@@ -24,7 +24,7 @@ lastmod: "2026-11-09T09:39:43-05:00"
 
 国・地域の文化的側面を理解し、コミュニケーションとコラボレーションに対するさまざまな側面の影響を理解するための多くの研究が行われてきました。以下の表では、異文化グループと組織のさまざまな文化的側面を定義することに長年専念してきた 2 人の研究者の概要を示しています。異文化グループと組織に関して行われた最も有名な先駆的研究の 1 つは、Geert Hofstede が `Cultures and Organizations: Software of the Mind` という本の中で行ったものです。2014 年に出版された、職場での異文化コラボレーションを探求する、より現代的な研究は Erin Meyer が `The Culture Map` という本の中で行いました。GitLab はこれら 2 人の専門家の研究に基づいて文化的側面を定め、その側面を私たちの[運営原則](/handbook/company/operating-principles/)に沿うものにし、理解とコミュニケーションを促進するのに役立てています。
 
-GitLab を刺激した研究についてさらに学びたい場合は、Hofstede の[文化的側面](https://www.theculturefactor.com/intercultural-management)の詳細や、特定の国がどのように比較されるかを確認するための[文化的側面比較](https://www.theculturefactor.com/country-comparison-tool)ツールを確認したり、 `Cultures and Organizations: Software of the Mind` の本を読んだりすることができます。Erin Meyer の文化的側面についてさらに学びたい場合は、この[記事](https://hbr.org/2014/05/navigating-the-cultural-minefield)の概要を確認するか、 `The Culture Map` の本を読むことができます。
+GitLab を刺激した研究についてさらに学びたい場合は、Hofstede の[文化的側面](https://www.theculturefactor.com/intercultural-management)の詳細や、特定の国がどのように比較されるかを確認するための[文化的側面比較](https://www.theculturefactor.com/country-comparison-tool)ツールを確認したり、 `Cultures and Organizations: Software of the Mind` の本を読んだりすることができます。Erin Meyer の文化的側面についてさらに学びたい場合は、この[記事](https://hbr.org/2014/05/navigating-the-cultural-minefield)の概要を確認するか、 `The Culture Map` の本を読めます。
 
 *以下に挙げる側面は、研究に基づいていくつかの国での一般的な傾向を理解するのに役立ちますが、これらの側面は絶対的なものではないことに注意することが重要です。各個人はユニークであり、したがって側面は相対的です。*
 
@@ -88,5 +88,5 @@ GitLab のすべてのチームメンバーの責任は[運営原則](/handbook/
 **セッションの主要ポイント**
 
 1. リモート空間では、チームでの信頼構築に意図性が重要です。これを行う方法のアイデアとして、チームミーティングへの社交的な質問の追加や、それぞれの地域について共有するための社交イベントの開催などがあります。
-1. 非同期でコミュニケーションする際に前向きな意図を仮定することで、他者の経験を認識し共感することができます。
+1. 非同期でコミュニケーションする際に前向きな意図を仮定することで、他者の経験を認識し共感できます。
 1. 誰もがアライになれ、他者とコラボレーションする際に自分自身のバイアスを確認し修正する責任があります。

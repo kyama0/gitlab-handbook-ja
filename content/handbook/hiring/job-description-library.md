@@ -45,7 +45,7 @@ lastmod: "2026-03-23T16:07:31-04:00"
 
 1. マージリクエストのより多くの可視性を作るために、`#job-family` Slack チャンネルにメモを送ってください。
 
-## 新しい職務記述書のテンプレート
+## 新しい職務記述書のテンプレート {#templates-for-new-job-description}
 
 このページには 2 つのテンプレートがあります。最初のテンプレートは、職務記述書に 1 〜 2 つの役職とより多くのレベル（ジュニア、中級、シニア、マネージャー、ディレクターなど）または専門性がある場合に適しています；[例として](/job-description-library/engineering/backend-engineer)。各役職に多くのレベルがあります。2 番目のテンプレートは、同じファミリー内に多くの異なる役職がある場合に適しています；[例として](/job-description-library/people-group/total-rewards)。
 
@@ -53,7 +53,7 @@ lastmod: "2026-03-23T16:07:31-04:00"
 {{< youtube "8cUTvSwUqVc" >}}
 
 
-### 職務記述書テンプレート 1
+### 職務記述書テンプレート 1 {#job-description-template-1}
 
 このテンプレートを貼り付けた後、`{add` を検索して入力が必要な領域に素早くナビゲートしてください。
 
@@ -171,7 +171,7 @@ Additional details about our process can be found on our [hiring page]({{</* ref
 - 専門性は一部のレベルにのみ関連する場合があります。各専門性がどのレベルに適用されるかを明確にしてください。専門性がない場合はセクションを削除してください。
 - [セグメント](/handbook/sales/field-operations/gtm-resources/)：セグメントは営業ベースの職務記述書（例：エンタープライズ、ミッドマーケット、SMB、パブリックセクター）に見られます。職務記述書にセグメントがない場合はセクションを削除してください。
 - パフォーマンス指標が職務記述書のすべてのレベルで同じ場合は、レベルセクションの下にリストしないで、職務記述書全体の最後にリストしてください。レベルセクション内またはテンプレートの最後のいずれかのパフォーマンス指標セクションを削除してください。
-- キャリアラダー：次の職務記述書。すべてのレベルは 1 つの職務記述書に含まれるべきですが、次の職務記述書が複数の職務記述書を管理する場合は例外です。[例として](/job-description-library/people-group/people-operations#career-ladder)。一部のチームは**Moving to and moving from** というキャリアパスを追加しており、職務記述書に移動する可能性のある現在および将来の役割について説明しています。[例]((/job-description-library/product/product-manager#moving-from-product-management)をご覧ください。
+- キャリアラダー：次の職務記述書。すべてのレベルは 1 つの職務記述書に含まれるべきですが、次の職務記述書が複数の職務記述書を管理する場合は例外です。[例として](/job-description-library/people-group/people-operations#career-ladder)。一部のチームは**Moving to and moving from** というキャリアパスを追加しており、職務記述書に移動する可能性のある現在および将来の役割について説明しています。[例](/job-description-library/product/product-manager#moving-from-product-management)をご覧ください。
 - **報酬**と**GitLab について**のセクションは、職務記述書のフォーマットにより自動的に入力されます。
 
 ### 職務記述書テンプレート 2
@@ -298,7 +298,7 @@ Additional details about our process can be found on our [hiring page]({{</* ref
 - 職務記述書についての冒頭の説明は、職務記述書ページから概要ページにコピーしてください。すべての職務記述書が概要ページを持っているわけではないため、いずれか一方から削除すべきではありません。
 - 概要ページは、サブフォルダ `overview` を追加することで典型的な命名規則に従う必要があります。
 
-### フォーマット
+### フォーマット {#format}
 
 作成したすべての概要ページで、ページの URL は `/job-description-library/department/title/overview/` であり、テンプレートから始めて作成する必要があります。テンプレートに対して追加すべきことはわずかです。
 
@@ -374,9 +374,9 @@ title: {job-family title}
 
    この場合、2 つの職務記述書が失敗し、それぞれ異なる理由があります。次の 2 つのことができます：
       - よりインクルーシブなテキストに修正し、変更をコミットするとパイプラインが再度実行される
-      - パイプラインが偽陽性を見つけたと判断した場合や異議がある場合は、[このリスト](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/inclusiveness_check.yml)にファイルを追加することができます。このリストにあるファイルはインクルーシブネスチェックから無視されます。職務記述書をスキップレベルに追加するリクエストをする場合は、マージ前に要求されるため、インクルーシブネスチェックのスクリーンショットを MR に貼り付ける必要があります。
+      - パイプラインが偽陽性を見つけたと判断した場合や異議がある場合は、[このリスト](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/inclusiveness_check.yml)にファイルを追加できます。このリストにあるファイルはインクルーシブネスチェックから無視されます。職務記述書をスキップレベルに追加するリクエストをする場合は、マージ前に要求されるため、インクルーシブネスチェックのスクリーンショットを MR に貼り付ける必要があります。
 
-## 職務記述書にパフォーマンス指標が必要な理由
+## 職務記述書にパフォーマンス指標が必要な理由 {#why-job-descriptions-have-performance-indicators}
 
 
 {{< youtube "9EJkgBRUSDA" >}}

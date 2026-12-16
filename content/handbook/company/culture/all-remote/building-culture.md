@@ -125,7 +125,7 @@ GitLab で働いていない人も含め、誰もがあらゆるトピックに�
 
 可能な限り[非同期](/handbook/communication/#asynchronous-communication)で運営するよう率先して取り組んでください。これは、同じタイムゾーンにいないかもしれない、通常のタイムゾーン外を旅行している、または緊急の個人的・地域的コミットメントに合わせて[一日を構成している](/handbook/company/culture/all-remote/)人への配慮を示します。
 
-例えば、テキスト、電話、または Slack メッセージを送る代わりに、GitLab の Issue とマージリクエストを使ってチーム[ミーティング](meetings/)を録画・共有することができます。地域の祝日、個人の休暇状況を把握し、勤務時間外にオンラインになるようチームメンバーに圧力をかけるのではなく、[ドキュメント](/handbook/marketing/product-and-technical-marketing/technical-writing/#documentation)をデフォルトにするよう他者に奨励してください。
+例えば、テキスト、電話、または Slack メッセージを送る代わりに、GitLab の Issue とマージリクエストを使ってチーム[ミーティング](meetings/)を録画・共有できます。地域の祝日、個人の休暇状況を把握し、勤務時間外にオンラインになるようチームメンバーに圧力をかけるのではなく、[ドキュメント](/handbook/marketing/product-and-technical-marketing/technical-writing/#documentation)をデフォルトにするよう他者に奨励してください。
 
 ## リモートで文化的適合性をどのように評価するか？ {#how-do-i-assess-culture-fit-remotely}
 
@@ -188,7 +188,7 @@ GitLab は、同じ場所にいる人々も複数のタイムゾーンに分散�
 
 ## 全員がリモートのときに組織の文化を維持する方法 {#how-to-sustain-your-organizations-culture-when-everyone-is-remote}
 
-健全なリモートワーク環境は、その文化と期待を明確に定義します。これらの書面による定義により、チームメンバーは物理的な場所に関わらず、組織の価値観を体現することができます。
+健全なリモートワーク環境は、その文化と期待を明確に定義します。これらの書面による定義により、チームメンバーは物理的な場所に関わらず、組織の価値観を体現できます。
 
 ### すべてのやり取りで透明性を受け入れる {#embrace-transparency-in-all-interactions}
 

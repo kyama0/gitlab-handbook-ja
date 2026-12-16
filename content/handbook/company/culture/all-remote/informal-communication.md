@@ -173,9 +173,9 @@ GitLab は[非同期で働く](/handbook/communication/#asynchronous-communicati
 
 > 絵文字、エモティコン、ステッカーを使うことで、コンピューター媒介環境での人間の非言語的キューの欠如を補うことができます。[結果](https://link.springer.com/chapter/10.1007/978-981-10-8896-4_16?mod=article_inline)は、エモティコン、絵文字、ステッカーの適切な使用、特にポジティブなエモティコンが、関係形成と認知的理解の両方に寄与することを示しています。それらは参加者が感情を表現し、相互関係を管理するのに役立つだけでなく、メッセージ理解を助ける言葉としても機能します。 - *University of Hong Kong の研究者 Ying Tang と Khe Foon Hew*
 
-絵文字は、より[インクルーシブな](/handbook/company/culture/inclusion/)コミュニケーション環境を作ることができます。事実上のビジネス言語が誰かの第一言語ではない同僚と仕事をしているとき、より普遍的なインジケーター（例: 「見た」ことを示す「eyes」、ポジティブを示す「smile」）は、メッセージを解読する精神的負担を減らすことができます。
+絵文字は、より[インクルーシブな](/handbook/company/culture/inclusion/)コミュニケーション環境を作れます。事実上のビジネス言語が誰かの第一言語ではない同僚と仕事をしているとき、より普遍的なインジケーター（例: 「見た」ことを示す「eyes」、ポジティブを示す「smile」）は、メッセージを解読する精神的負担を減らせます。
 
-コミュニケーションには [Giphy](https://slack.com/help/articles/204714258-Giphy-in-Slack) Slack アプリの使用も検討してください。このアプリでは、アニメ GIF のライブラリを検索し、Slack で送ることができます。
+コミュニケーションには [Giphy](https://slack.com/help/articles/204714258-Giphy-in-Slack) Slack アプリの使用も検討してください。このアプリでは、アニメ GIF のライブラリを検索し、Slack で送れます。
 
 ## タレントショー {#talent-shows}
 
@@ -238,7 +238,7 @@ GitLab チームメンバーは Google Calendar で簡単にコーヒーチャ�
 1. 世界の異なる地域の誰かとペアになる（労働時間に敬意を払って）。
 1. あなたに補完的な誰かとペアになる — 例えば、新しい場合は、しばらくここにいる人を見つける。マーケティングにいる場合は、開発者とペアになるなど。
 
-[GitLab 組織図](https://comp-calculator.gitlab.net/org_chart)、[製品ステージページ](/handbook/product/categories)、または [チームページ](/handbook/company/team)を使って、ペアになるチームメンバーを見つけることができます。
+[GitLab 組織図](https://comp-calculator.gitlab.net/org_chart)、[製品ステージページ](/handbook/product/categories)、または [チームページ](/handbook/company/team)を使って、ペアになるチームメンバーを見つけられます。
 
 ### URG チームメンバーとのリーダーシップコーヒーチャット {#leadership-coffee-chat-with-urg-team-members}
 
@@ -366,7 +366,7 @@ Zoom でこの機能を使用するには、以下を参照してください。
 
 ### グローバルピザパーティ/食事 {#global-pizza-partiesmeals}
 
-チームはまた、世界中で共有食事を手配することができます。[グローバルピザパーティ](https://about.gitlab.com/blog/2019/10/02/support-virtual-pizza-party/)は、共有設定（Zoom または Slack）で文書化し楽しむことができますが、タイムゾーンに応じて朝食ピザを検討することもできます。
+チームはまた、世界中で共有食事を手配できます。[グローバルピザパーティ](https://about.gitlab.com/blog/2019/10/02/support-virtual-pizza-party/)は、共有設定（Zoom または Slack）で文書化し楽しむことができますが、タイムゾーンに応じて朝食ピザを検討することもできます。
 
 ## ソーシャルゲーム {#social-games}
 

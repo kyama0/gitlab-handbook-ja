@@ -15,11 +15,11 @@ lastmod: "2026-09-13T04:09:59-04:00"
 {{< /panel >}}
 
 
-### 対象範囲
+### 対象範囲 {#scope}
 
 これらの基準は、ドイツのミュンヘン 80687 Elsenheimerstraße 7 に登録住所を持つ GitLab GmbH を通じて採用されたすべての GitLab チームメンバーに適用されます。
 
-### 役割と責任
+### 役割と責任 {#roles--responsibilities}
 
 | 役割  | 責任 |
 |-----------|-----------|
@@ -194,7 +194,7 @@ Allianz による包括的な傷害補償。
 2. 労働事故の基準を満たす場合、[このフォーム](https://drive.google.com/file/d/1oIum7DOjuRBdJPGOzv07cIEEdGHVVEcp/view?usp=sharing)に記入し、フォームを leaves@gitlab.com にメールして Absence Management チームに事故を報告してください。フィールド 2 と 28 は Absence Management チームが記入します。  
 3. Absence Management チームが VBG に[事故報告を通知](https://service.vbg.de/unfaelle-und-berufskrankheiten/unfall-anzeigen)し、労働安全の専門家に知らせます。
 
-その他の注意事項: 負傷したチームメンバーは事故報告書のコピーを受け取る権利があり、leaves@gitlab.com にメールして最終文書を請求できます。
+その他の注意事項: 負傷したチームメンバーは事故報告書のコピーを受け取る権利があり、 leaves@gitlab.com にメールして最終文書を請求できます。
 
 </details>
 
@@ -610,7 +610,7 @@ Workday ですべての休暇を「Paid Time Off」として指定します
 
 <summary>対象資格</summary>
 
-チームメンバーは暦年ごとに 5 労働日の有給教育休暇を取得する権利があります。この権利は会社での継続的な雇用の 6 か月後から適用されます。今年と来年の権利を統合して 10 連続日を取得することができます。
+チームメンバーは暦年ごとに 5 労働日の有給教育休暇を取得する権利があります。この権利は会社での継続的な雇用の 6 か月後から適用されます。今年と来年の権利を統合して 10 連続日を取得できます。
 パートタイムのチームメンバーは勤務時間に比例した権利を受け取ります。
 
 <details markdown="1">

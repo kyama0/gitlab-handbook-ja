@@ -46,7 +46,7 @@ Go-to-Market 役職の OTE (On Target Earnings) 報酬プランのチームメ�
 * より高位のリーダーシップポジションを暫定的にカバーする場合:
   * 暫定ボーナスは、より高位のリーダーシップポジションの代表的な BCR (基本コミッション率) x 暫定期間中にクローズされた Net ARR に基づいて計算されます
 * 標準的なコミッション支払いは、暫定役職期間中続きます
-* In-plan (OTI 内) のすべての構成要素は、GTM 役職の暫定ボーナス計算に含めることができます。例: Net ARR、New Logo、Professional Services Bookings など。
+* In-plan (OTI 内) のすべての構成要素は、GTM 役職の暫定ボーナス計算に含められます。例: Net ARR、New Logo、Professional Services Bookings など。
 * プールド報酬プランで測定されるチーム (例: SA および CSM) の場合、暫定ボーナスはパフォーマンスではなく、その暫定役職に就いている期間の OTE に基づきます: (現地通貨建て年間 OTE/365) / x .10 (10%) x 暫定役職の暦日数
 * GTM 役職のすべてのピープルマネージャーは、CRO または CMO リーダーシップチームのメンバー、すなわち CRO または CMO の直属を除き、暫定マネジメント割り当ての候補です
 * 暫定マネジメント役職にある GTM チームメンバーの合計ボーナス支払いは、単一の暫定リーダーシップ割り当てに対して 50,000 USD を超えてはなりません
@@ -215,7 +215,7 @@ Workday の例:
 1. 'Nominate!' ボタンをクリックして、推薦の詳細を追加します。テキストフィールドを使用して、GitLab チームメンバーが自分のワークで特定の GitLab 価値観をどのように実証したかを説明する数文を書きます。 上記の有効・無効基準を確認したことを必ず確認してください。推薦リクエストは私たちの価値観と関連付けられ、推薦が基準を満たしていることを保証するために十分に詳細でなければならないことを忘れないでください。適用される価値観を選択できます。
 1. 該当する場合は、推薦をサポートする関連 Issue またはマージリクエストを必ず含めてください。
 1. 提出されると、ボットはマネージャーに送信して承認フローを開始します。
-1. 承認フローのいずれかの時点で、マネージャーまたはその上位のマネージャーがボーナスの承認について質問がある場合、マネージャーまたは推薦者に追加のコンテキストを求めることができます。プロセスとロジスティクスに関する残りの質問 (例えば、ボーナスは承認チェーンのどこにあるか?) がある場合、この [FAQ ガイド](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854)が明確化に役立つ可能性があります。あるいは、 [Compass](https://app.serval.com/new-request)を通じて People Operations チームに連絡することができます。推薦を承認するかどうかのガイダンスに関する残りの質問については、整合した [People Business Partner](/handbook/people-group/people-business-partners/#people-business-partner-alignments)に連絡できます。
+1. 承認手続きのどの段階でも、マネージャーやその上司は、ボーナスの承認について疑問があれば、担当のマネージャーや推薦者に詳しい事情を尋ねられます。承認が今どこまで進んでいるかなど、手続きや事務処理について不明な点があれば、[FAQ ガイド](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854)を参照するか、[Compass](https://app.serval.com/new-request) から People Operations チームにお問い合わせください。推薦を承認するかどうか判断に迷う場合は、担当の [People Business Partner](/handbook/people-group/people-business-partners/#people-business-partner-alignments) に相談できます。
 1. マネージャーまたは 2 レベル目の承認者が長期休暇中で、合理的な時間枠 (2 週間を超える) で推薦に応答できない場合、推薦が誰のためであるかを記載した [Compass](https://app.serval.com/new-request)で People Operations チームのケースを作成し、処理のために次のレベルのマネージャーに手動で移動できるようにしてください。
 1. 全員が承認すると、ボットは良いニュースとともに報告を返します。拒否された場合は、拒否した人にあなたに連絡してもらうように依頼します。それはボットによって行われません。
 
@@ -365,7 +365,7 @@ Values Award の詳細:
 
 ### アワードの推薦プロセス {#nomination-process-for-awards}
 
-すべてのチームメンバーが、DZ Award と Values Award の両方の推薦を行うことができます。推薦を提出すると、People Communications & Engagement DRI が、あなたのマネージャーと部門長を含むドキュメントを作成します。最終的に、各部門長は DZ Award について 1 つの推薦と、価値観ごとに 1 つの推薦を提出できます。部門長は、最終推薦をレビューするために People Business Partner を含めるべきです。People Communications and Engagement DRI は、両方のアワードの推薦を調整し、最終的に推薦は E-Group レベルでカリブレーションされます。
+すべてのチームメンバーが、DZ Award と Values Award の両方の推薦を行えます。推薦を提出すると、People Communications & Engagement DRI が、あなたのマネージャーと部門長を含むドキュメントを作成します。最終的に、各部門長は DZ Award について 1 つの推薦と、価値観ごとに 1 つの推薦を提出できます。部門長は、最終推薦をレビューするために People Business Partner を含めるべきです。People Communications and Engagement DRI は、両方のアワードの推薦を調整し、最終的に推薦は E-Group レベルでカリブレーションされます。
 
 #### 推薦プロセスの概要 {#overview-of-the-nomination-process}
 
@@ -419,7 +419,7 @@ GitLab で働いているなら、私たちの [Team](/handbook/company/team/)�
 * 紹介ボーナス支払い日より前にチームメンバーの雇用が終了した場合、紹介チームメンバーに対するボーナスは適用されません。アクティブなチームメンバーである必要があります。
 * 複数の GitLab 従業員が同じ役割で同じチームメンバーを紹介した場合、People Ops チームは新しいチームメンバーに、誰が紹介したかを確認するように依頼します (誰がクレジットを取得すべきか)。 2 人以上に言及した場合、ボーナスはそれらの間で分割されます。
 * GitLab に別の候補者を紹介したい人が、開始する前である場合、紹介者は新しい候補者の応募時に署名された契約を持っていなければなりません。
-* GitLab のソーサーが GreenHouse に候補者を追加し、リクルーターが候補者をスクリーニングする場合、紹介者は後でプロファイルに追加することができません。候補者ソースは、GitLab ソーサーによる Prospecting となります。
+* GitLab のソーサーが GreenHouse に候補者を追加し、リクルーターが候補者をスクリーニングする場合、紹介者は後でプロファイルに追加できません。候補者ソースは、GitLab ソーサーによる Prospecting となります。
 
 ### 紹介ボーナス処理 {#referral-bonus-processing}
 

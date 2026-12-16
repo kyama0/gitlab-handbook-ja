@@ -3,13 +3,13 @@ title: 学習のためのインターンシップ
 description: "すべての GitLab チームメンバー向けの、学習のためのインターンシップに関するリソースと指針"
 upstream_path: /handbook/people-group/learning-and-development/internship-for-learning/
 upstream_sha: 1e195b58b9f249ff10bd0e705106c320fee86141
-translated_at: "2026-05-13T22:00:00Z"
+translated_at: "2026-05-14T00:00:00Z"
 translator: claude
 stale: false
 lastmod: "2025-09-02T17:27:26+00:00"
 ---
 
-マネージャーにカバレッジがあれば、業務時間の一定割合を別のチームで（「インターンシップ」を通じて）働くことに使うことができます。
+マネージャーにカバレッジがあれば、業務時間の一定割合を別のチームで（「インターンシップ」を通じて）働くことに使えます。
 
 これは何らかの理由のためであり得ます: スキルを広げたい場合もあれば、以前にその仕事を経験したことがあって興味深いと思う場合もあるでしょう。
 

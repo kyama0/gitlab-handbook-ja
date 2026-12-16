@@ -105,7 +105,7 @@ Senior People Operations Specialist は毎月、開いているすべてのオ�
 
 #### <i class="fas fa-suitcase fa-fw"></i>役割固有のテンプレート {#role-specific-templates}
 
-オンボーディング関連のすべての雇用テンプレート（国別および役割別）は、[公開リポジトリ](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates/-/tree/main/.gitlab/issue_templates/onboarding_tasks)で見つけることができます
+オンボーディング関連のすべての雇用テンプレート（国別および役割別）は、[公開リポジトリ](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates/-/tree/main/.gitlab/issue_templates/onboarding_tasks)で確認できます
 
 ### 補足のオンボーディング Issue テンプレート {#supplemental-onboarding-issue-templates}
 

@@ -140,7 +140,7 @@ Workday プロファイルを通じて PlanSource にアクセス:
 
 ### 適格ライフイベント {#qualifying-life-events}
 
-以下のような適格ライフイベントが発生したとき、オープン登録外で福利厚生の変更を行うことができます:
+以下のような適格ライフイベントが発生したとき、オープン登録外で福利厚生の変更を行えます:
 
 - 結婚または離婚
 - 子の出生または養子縁組
@@ -158,7 +158,7 @@ GitLab は Cigna を通じて全国的に医療保険を提供し、Kaiser オ�
 
 ### 医療保険加入辞退手当 {#medical-waiver-allowance}
 
-すでにグループ医療カバレッジを持っていますか？オプトアウトして、月 **$150** の福利厚生手当を受け取りながら、歯科、ビジョン、その他の福利厚生に登録することができます。この手当を受け取るには、PlanSource で医療カバレッジを積極的に放棄する必要があります。*福利厚生選択期間内にプランに登録しない場合、自動的に Medical Waiver Allowance に登録されます。*
+すでにグループ医療カバレッジを持っていますか？オプトアウトして、月 **$150** の福利厚生手当を受け取りながら、歯科、ビジョン、その他の福利厚生に登録できます。この手当を受け取るには、PlanSource で医療カバレッジを積極的に放棄する必要があります。*福利厚生選択期間内にプランに登録しない場合、自動的に Medical Waiver Allowance に登録されます。*
 
 ### Cigna 医療プラン {#cigna-medical-plans}
 
@@ -426,7 +426,7 @@ Cigna を通じて追加の任意生命保険が利用可能です。プラン�
 <details markdown="1">
 <summary>自動 In-Plan Roth 変換付き 401(k) After-Tax 拠出</summary>
 
-自動 Roth in-plan 変換付きで税引後拠出を行うことができます。設定するには、[これらの手順](https://drive.google.com/file/d/16Xpn4FiuX0EcCOkegSG5KwYi8IQhr3--/view?usp=sharing)に従ってください。自動変換のためには、Fidelity に 800-835-5097 で電話する必要があります。
+自動 Roth in-plan 変換付きで税引後拠出を行えます。設定するには、[これらの手順](https://drive.google.com/file/d/16Xpn4FiuX0EcCOkegSG5KwYi8IQhr3--/view?usp=sharing)に従ってください。自動変換のためには、Fidelity に 800-835-5097 で電話する必要があります。
 
 利点と考慮事項の詳細については、[Fidelity FAQ](https://drive.google.com/file/d/1WtisN4O4O7X_vtS6YP4X8nVP1xukc2uL/view?usp=sharing)と私たちの [Creative Planning（旧 SageView）のウェビナー](https://drive.google.com/file/d/1u0LrgJFh3-_lQ-vgXlI2CBbnKJ0t7eX6/view?usp=sharing)を参照してください。
 
@@ -540,7 +540,7 @@ Fidelity は直接アカウント管理に対して管理料を請求する場�
 
 **Flexible Spending Accounts**
 
-FSA を使用すると、税引前ドルで医療費と扶養者ケア費用を支払うことができます。年間予想費用に基づいて、各給与から取り置くお金を設定します。変更はオープン登録または適格ライフイベント中のみ許可されます。現在の年の拠出限度については[**US Benefits Guide**](https://drive.google.com/file/d/15L8LMWI1CoUUoU3DcimxU3edITKs8QrV/view)を参照してください。
+FSA を使用すると、税引前ドルで医療費と扶養者ケア費用を支払えます。年間予想費用に基づいて、各給与から取り置くお金を設定します。変更はオープン登録または適格ライフイベント中のみ許可されます。現在の年の拠出限度については[**US Benefits Guide**](https://drive.google.com/file/d/15L8LMWI1CoUUoU3DcimxU3edITKs8QrV/view)を参照してください。
 
 1. **Dependent Care FSA** 育児および高齢者ケア費用をカバーします。適格扶養家族: 13 歳未満の子供、障害のある配偶者、ケアが必要な親。3 月 15 日までに発生し、3 月 31 日までに提出された請求。
 
@@ -591,7 +591,7 @@ FSA を使用すると、税引前ドルで医療費と扶養者ケア費用を�
 <details markdown="1">
 <summary>年中の FSA 拠出変更</summary>
 
-Qualifying Life Event 中のみ FSA 拠出を増やすことができます。減額は許可されていません。追加資金は、適格イベント日以降に発生した費用にのみ使用できます。
+Qualifying Life Event 中のみ FSA 拠出を増やせます。減額は許可されていません。追加資金は、適格イベント日以降に発生した費用にのみ使用できます。
 
 **例:** 最初に $500 を選択し、結婚後 $2,000 に増やした場合、結婚日前の費用に対しては $500 までしか払い戻されません。追加の $1,500 は結婚後の費用に利用できます。
 
