@@ -148,7 +148,9 @@ Materialized View 戦略:
 
 例えば、[Siphon](https://gitlab.com/gitlab-org/analytics-section/siphon/) プロジェクトの `traversal_path='1/9970/55154808/95754906/'` です。
 
-{{% details summary="SQL 定義を示し、特定のユーザーまでフィルターするための具体的な例" %}}
+<details>
+<summary>SQL 定義を示し、特定のユーザーまでフィルターするための具体的な例</summary>
+
 ```sql
 CREATE TABLE namespace_traversal_paths(
   `id` Int64 DEFAULT 0,
@@ -231,7 +233,7 @@ LIMIT 20;
 20 rows in set. Elapsed: 0.034 sec. Processed 780.83 thousand rows
 ```
 
-特定のルックアップ（例: `author_id` を使うもの）を改善するために、[データスキッピングインデックス](https://clickhouse.com/docs/optimize/skipping-indexes) を追加することで、追加の最適化を行うことができます。
+特定のルックアップ（例: `author_id` を使うもの）を改善するために、[データスキッピングインデックス](https://clickhouse.com/docs/optimize/skipping-indexes) を追加することで、追加の最適化を行えます。
 
 ```sql
 ALTER TABLE hierarchy_issues ADD INDEX idx_author_id author_id TYPE set(1000) GRANULARITY 1;
@@ -242,7 +244,8 @@ ALTER TABLE hierarchy_issues ADD INDEX idx_author_id author_id TYPE set(1000) GR
 ```plaintext
 20 rows in set. Elapsed: 0.022 sec. Processed 421.14 thousand rows
 ```
-{{% /details %}}
+
+</details>
 
 #### 3. Siphon のリフレッシュメカニズムによるデータ整合性 {#3-data-consistency-with-refresh-mechanisms-in-siphon}
 
@@ -305,7 +308,7 @@ clickhouse:
 **パターン**: 異なる順序キーを持つ重複テーブルに対して、自動システムによりデータを一貫した状態に保つ
 
 Siphon でレプリケーションされるすべてのテーブルは、当初、元のテーブルの設計に基づく順序キーを持つ `ReplacingMergeTree` エンジンを使用します。
-別のアクセスパターン用に最適化されたビューを別の順序キーで作成することが可能です。例えば:
+別のアクセスパターン用に最適化されたビューを別の順序キーで作成できます。例えば:
 
 ```sql
       CREATE TABLE IF NOT EXISTS siphon_label_links

@@ -76,7 +76,7 @@ GitLab は GitLab パイプラインの `environment` 構文などのいくつ�
 サービスモデルを導入します。これは以下のパラメーターを含む浅いモデルです:
 
 - **名前**: サービスの名前（例: `Awesome API`）
-- **説明**: Markdown フィールド。外部（または内部）ページへのリンクを含めることができます。
+- **説明**: Markdown フィールド。外部（または内部）ページへのリンクを含められます。
 - （TBD）**メタデータ**: サービスにラベルを付けるユーザー定義のキーと値のペア。後でグループまたはプロジェクトレベルでのフィルタリングに使用できます。
   - フィールドの例:
   - `Tenant: northwest`
@@ -92,7 +92,7 @@ GitLab は GitLab パイプラインの `environment` 構文などのいくつ�
 - 現在、デプロイメント頻度は `environment_tier=production` のデプロイメント、またはジョブ名が `prod` または `production` のデプロイメントをカウントしています。
 - エンドユーザーに明確である必要があります。これは規約にできます。例えば、パイプラインを単一の `environment_tier=production` ジョブに制限するか、環境ごとの最初の `environment_tier=production` に制限するなど。後で定義される予定です。
 
-### グループレベルでの環境とサービスの集計
+### グループレベルでの環境とサービスの集計 {#aggregate-environments-and-services-at-group-level}
 
 グループレベルでは、GitLab は特定のグループ配下のすべてのプロジェクトレベルの環境を取得し、
 環境の**名前**でグループ化します。例えば:
@@ -131,4 +131,4 @@ classDiagram
 
 - [組織レベルの動的な環境ページを追加する](https://gitlab.com/gitlab-org/gitlab/-/issues/241506)。
   このアプローチは、サービスコンセプトを優先して不採用と結論付けられました。
-- [グループレベルの環境ビュー](#グループレベルでの環境とサービスの集計)のために、[Group Environment エンティティを導入する](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/129696#note_1557477581)代替提案があります。
+- [グループレベルの環境ビュー](#aggregate-environments-and-services-at-group-level)のために、[Group Environment エンティティを導入する](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/129696#note_1557477581)代替提案があります。

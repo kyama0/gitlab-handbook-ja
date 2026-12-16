@@ -11,7 +11,7 @@ lastmod: "2025-09-11T14:55:05+01:00"
 ---
 
 このページは Cloud Connector の最新の状態における一般的なアーキテクチャをカバーしています。
-過去および将来の段階的な変更は [ADR](index.md#decisions) として文書化されています。
+過去および将来の段階的な変更は [ADR](_index.md#decisions) として文書化されています。
 
 ## 用語
 
@@ -144,22 +144,22 @@ GitLab.com デプロイメントは特別な信頼を享受しているため、
 ```mermaid
 sequenceDiagram
     autonumber
-    participant U as ユーザー
+    participant U as User
     participant GL as GitLab.com
-    participant SB as バックエンドサービス
+    participant SB as Backend service
 
-    Note over U,SB: エンドユーザーフロー
-    U->>GL: GitLab インスタンスで認可
-    GL-->>U: PAT または Cookie
-    U->>GL: Cloud Connector 機能を使用
-    GL->>GL: Cookie または PAT で認証/認可を実行
-    GL->>GL: ユーザーが機能の使用を許可されているか確認
-    GL->>GL: 署名済み IJWT を作成
-    GL->>SB: IJWT でリクエスト
-    SB->>GL: 必要に応じて公開署名鍵を取得
+    Note over U,SB: End-user flow
+    U->>GL: Authorize with GitLab instance
+    GL-->>U: PAT or Cookie
+    U->>GL: Use Cloud Connector feature
+    GL->>GL: Perform authN/authZ with Cookie or PAT
+    GL->>GL: Verify user allowed to use feature
+    GL->>GL: Create signed IJWT
+    GL->>SB: Request feature with IJWT
+    SB->>GL: Fetch public signing keys, if needed
     GL-->>SB: JWKS
-    SB->>SB: 鍵で IJWT を検証
-    SB-->>GL: 機能ペイロード
+    SB->>SB: Validate IJWT with keys
+    SB-->>GL: Feature payload
 ```
 
 ### GitLab Dedicated/Self-Managed
@@ -171,61 +171,61 @@ GitLab.com との主な違いは CustomersDot アクターの追加であり、�
 ```mermaid
 sequenceDiagram
     autonumber
-    participant U as ユーザー
+    participant U as User
     participant GL as SM/Dedicated GitLab
     participant CD as CustomersDot
-    participant SB as バックエンドサービス
+    participant SB as Backend service
 
-    Note over GL,CD: バックグラウンド: アクセスデータの同期
-    loop cron ジョブ
-        GL->>CD: ライセンスキーを送信
-        CD->>CD: ライセンスキーで顧客サブスクリプションを確認
-        CD->>CD: IJWT を作成して署名
-        CD-->>GL: Cloud Connector アクセスデータ + IJWT
-        GL->>GL: アクセスデータ + IJWT を DB に保存
+    Note over GL,CD: Background: synchronize access data
+    loop cron job
+        GL->>CD: Send license key
+        CD->>CD: Verify customer subscription with license key
+        CD->>CD: Create and sign IJWT
+        CD-->>GL: Cloud Connector access data + IJWT
+        GL->>GL: Store access data + IJWT in DB
     end
-    Note over U,SB: エンドユーザーフロー
-    U->>GL: GitLab インスタンスで認可
-    GL-->>U: PAT または Cookie
-    U->>GL: Cloud Connector 機能を使用
-    GL->>GL: Cookie または PAT で認証/認可を実行
-    GL->>GL: ユーザーが機能の使用を許可されているか確認
-    GL->>GL: DB から IJWT を読み込む
-    GL->>SB: IJWT でリクエスト
-    SB->>CD: 必要に応じて公開署名鍵を取得
+    Note over U,SB: End-user flow
+    U->>GL: Authorize with GitLab instance
+    GL-->>U: PAT or Cookie
+    U->>GL: Use Cloud Connector feature
+    GL->>GL: Perform authN/authZ with Cookie or PAT
+    GL->>GL: Verify user allowed to use feature
+    GL->>GL: Load IJWT from DB
+    GL->>SB: Request feature with IJWT
+    SB->>CD: Fetch public signing keys, if needed
     CD-->>SB: JWKS
-    SB->>SB: 鍵で IJWT を検証
-    SB-->>GL: 機能ペイロード
+    SB->>SB: Validate IJWT with keys
+    SB-->>GL: Feature payload
 ```
 
 Cloud Connector のアクセスデータは、インスタンスのローカルデータベースに格納される構造化 JSON データです。IJWT に加えて、機能が完全にリリース済みかベータ段階かなど、利用可能なサービスに関する追加情報が含まれています。この情報は特に、アップグレードサイクルを制御できない GitLab Self-Managed インスタンスに有用です。変更の対象となるデータを同期してリモートで一部の GitLab 機能へのアクセスを制御できるからです。
 
 ### AI gateway
 
-AI gateway は UJWT を発行することができ、これはユーザーが GitLab インスタンスへの呼び出しを最初に経由することなく AI gateway と直接通信するためのものです。これは IJWT の使用に加えて行われます。GitLab インスタンスのみが UJWT をリクエストできますが、これは IJWT でリクエストを行うことで実行されます。AI gateway はその後、インスタンスがユーザーに渡すことができる短命の UJWT を返します。クライアントはこの UJWT を使用して AI gateway と直接通信できます。
+AI gateway は UJWT を発行でき、これはユーザーが GitLab インスタンスへの呼び出しを最初に経由することなく AI gateway と直接通信するためのものです。これは IJWT の使用に加えて行われます。GitLab インスタンスのみが UJWT をリクエストできますが、これは IJWT でリクエストを行うことで実行されます。AI gateway はその後、インスタンスがユーザーに渡すことができる短命の UJWT を返します。クライアントはこの UJWT を使用して AI gateway と直接通信できます。
 
 ```mermaid
 sequenceDiagram
     autonumber
-    participant U as ユーザー
-    participant GL as SM/Dedicated GitLab または GitLab.com
+    participant U as User
+    participant GL as SM/Dedicated GitLab or GitLab.com
     participant AIGW as AI gateway
 
-    U->>GL: GitLab インスタンスで認可
-    GL-->>U: PAT または Cookie
+    U->>GL: Authorize with GitLab instance
+    GL-->>U: PAT or Cookie
 
-    loop 初回リクエスト（UJWT が期限切れの場合に 1 時間ごとに実行）
-        U->>GL: UJWT をリクエスト
-        GL->>GL: Cookie または PAT で認証/認可を実行
-        GL->>GL: ユーザーが機能の使用を許可されているか確認
-        Note over GL: ステップ 6 は SM/Dedicated GitLab と GitLab.com で異なります
-        GL->>GL: SM/Dedicated GitLab: DB から IJWT を読み込む<br/>GitLab.com: 署名済み IJWT を作成
-        GL->>AIGW: IJWT で UJWT をリクエスト
-        AIGW->>AIGW: 鍵で IJWT を検証
-        AIGW->>AIGW: UJWT を作成
+    loop Initial request, this will be done hourly, only when the UJWT is expired.
+        U->>GL: Request UJWT
+        GL->>GL: Perform authN/authZ with Cookie or PAT
+        GL->>GL: Verify user allowed to use feature
+        Note over GL: Step 6 differs between SM/Dedicated GitLab and GitLab.com
+        GL->>GL: SM/Dedicated GitLab: Load IJWT from DB<br/>GitLab.com: Create signed IJWT
+        GL->>AIGW: Request UJWT with IJWT
+        AIGW->>AIGW: Validate IJWT with keys
+        AIGW->>AIGW: Create UJWT
         AIGW-->>GL: UJWT
         GL-->>U: UJWT
     end
-    U->>AIGW: UJWT で機能をリクエスト
-    AIGW->>U: 機能ペイロード
+    U->>AIGW: Request feature with UJWT
+    AIGW->>U: Feature payload
 ```

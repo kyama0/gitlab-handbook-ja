@@ -116,7 +116,7 @@ graph TB
 
 ### コアコンポーネント
 
-#### 1. 実験追跡（既存フィーチャー）
+#### 1. 実験追跡（既存機能）
 
 実験管理システムは ML トレーニングの実行とそのパラメーターを追跡します:
 
@@ -127,7 +127,7 @@ graph TB
 - 既存のロール、カスタムロール、モデルレジストリの読み取りおよび書き込み権限に基づくモデル実験のアクセスコントロールとセキュリティポリシー。[モデルレジストリと実験のロールと権限](https://docs.gitlab.com/user/permissions/#machine-learning-model-registry-and-experiment)を参照してください。
 - 小さなデータセットには git を使用し、大きなセットには git LFS を使用して、コードリポジトリ内にデータを保存します。
 
-#### 2. モデルレジストリ（既存フィーチャー）
+#### 2. モデルレジストリ（既存機能）
 
 ML モデル管理のための中央リポジトリ: [モデルレジストリドキュメント](https://docs.gitlab.com/ee/user/project/ml/model_registry/)。
 
@@ -142,7 +142,7 @@ ML モデル管理のための中央リポジトリ: [モデルレジストリ�
 - ユーザーはモデルバージョンのアーティファクトの隣に大きなデータファイルもモデルレジストリに保存できます。
 - GCP Vertex AI [モデルレジストリ](https://gitlab.com/gitlab-org/modelops/mlops/gitlab-mlops/-/tree/main/gitlab_mlops/provider/gcp?ref_type=heads)との統合
 
-#### 3. GPU リソースへの接続（既存フィーチャー）
+#### 3. GPU リソースへの接続（既存機能）
 
 [GPU ランナードキュメント](https://docs.gitlab.com/ee/ci/runners/hosted_runners/gpu_enabled.html)へのリンク。
 

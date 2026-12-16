@@ -22,8 +22,8 @@ Duo Flows は次のロギングおよびモニタリングツールを使用し�
 1. [LangSmith](https://smith.langchain.com/o/477de7ad-583e-47b6-a1c4-c4a0300e7aca/projects/p/5409132b-2cf3-4df8-9f14-70204f90ed9b?timeModel=%7B%22duration%22%3A%227d%22%7D) - LLM の生成結果やツールコールなど、基盤となるグラフ実行にスコープされたログを収集します
 1. [Google Cloud (GCP) ログエクスプローラー](https://cloudlogging.app.goo.gl/wqUxHXbqYzQ7ebb6A)は Duo Workflow Service からのログです
    1. ユーザーから「セッション ID」を提供してもらい、これらの GCP ログでこれを検索できます。たとえば、ユーザーのセッション ID が `123` の場合、[`resource.labels.service_name="duo-workflow-svc" and jsonPayload.workflow_id="1234"` で検索](https://console.cloud.google.com/logs/query;query=resource.labels.service_name%3D%22duo-workflow-svc%22%20and%20jsonPayload.workflow_id%3D%221234%22;duration=PT30M?project=gitlab-runway-production) して、そのユーザーセッションに関連するすべてのログエントリを取得できます。
-1. GCP ログでは、`correlation_id` も表示されます。この `correlation_id` を使用して Rails と workhorse のログと相関させることができます。これらのログは <https://log.gprd.gitlab.net/> で見つけることができます。左上隅のドロップダウンで、Rails ログ用に `pubsub-rails-inf-gprd-*` を選択するか、workhorse ログ用に `pubsub-workhorse-inf-gprd-*` を選択できます。
-1. Kibana で、検索バーの横のプラスボタンを使用して `json.correlation_id.keyword` でフィルタリングします。Kibana のヒントは <https://handbook.gitlab.com/handbook/engineering/monitoring/#logs> および <https://handbook.gitlab.com/handbook/support/workflows/kibana/> で見つけることができます。
+1. GCP ログでは、`correlation_id` も表示されます。この `correlation_id` を使用して Rails と workhorse のログと相関させることができます。これらのログは <https://log.gprd.gitlab.net/> で確認できます。左上隅のドロップダウンで、Rails ログ用に `pubsub-rails-inf-gprd-*` を選択するか、workhorse ログ用に `pubsub-workhorse-inf-gprd-*` を選択できます。
+1. Kibana で、検索バーの横のプラスボタンを使用して `json.correlation_id.keyword` でフィルタリングします。Kibana のヒントは <https://handbook.gitlab.com/handbook/engineering/monitoring/#logs> および <https://handbook.gitlab.com/handbook/support/workflows/kibana/> で確認できます。
 1. Sentry エラートラッキングは、次のエラートレースを収集します。
    1. [Duo Workflow Service](https://new-sentry.gitlab.net/organizations/gitlab/issues/?limit=5&project=36&query=&sort=freq&statsPeriod=14d)
    1. [Duo Workflow Executor](https://new-sentry.gitlab.net/organizations/gitlab/issues/?limit=5&project=40&query=&sort=freq&statsPeriod=14d)
@@ -131,7 +131,7 @@ x-gitlab-realm: saas
 
 ### Workflow ID の取得方法
 
-`workflow_id` は `session_id` と同じです。Agentic Duo Chat の場合、UI で見つけることができます。
+`workflow_id` は `session_id` と同じです。Agentic Duo Chat の場合、UI で確認できます。
 
 ## ヒントとコツ
 

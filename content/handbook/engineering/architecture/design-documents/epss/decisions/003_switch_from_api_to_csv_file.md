@@ -16,7 +16,7 @@ PMDB の EPSS フィーダーは [EPSS ソース](https://www.first.org/epss/dat
 1. API を使用してデータを直接フェッチする
 2. EPSS データを含む圧縮 CSV ファイルをダウンロードする
 
-当初、API を選択しました。しかし、経験から API アプローチに重大な安定性の問題があることが明らかになりました。これらの問題の具体的な例は [この GitLab Issue](https://gitlab.com/gitlab-org/gitlab/-/issues/512806) に見つけることができます。
+当初は API を選びましたが、実際に使ってみると、安定性に大きな問題があることがわかりました。具体例は[この GitLab Issue](https://gitlab.com/gitlab-org/gitlab/-/issues/512806)に記載されています。
 
 ## 決定
 

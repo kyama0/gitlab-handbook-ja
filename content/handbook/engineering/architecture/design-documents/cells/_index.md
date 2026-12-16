@@ -281,7 +281,7 @@ Cells アーキテクチャは多くの機能に影響を与え、その中に�
 Cells と Dedicated の個別の考えと違いについては、[こちら](infrastructure/diff-between-dedicated.md)にまとめています。
 
 新しい Cells アーキテクチャは、GitLab.com をスケールするためのものです。
-そのために、Organization を Cells に移すという方法を取りますが、異なる Organization は引き続きサーバーリソースを共有することができます（アプリケーション側で他の Organization からの分離を提供する形です）。
+そのために、Organization を Cells に移すという方法を取りますが、異なる Organization は引き続きサーバーリソースを共有できます（アプリケーション側で他の Organization からの分離を提供する形です）。
 それでも、すべては既存の GitLab SaaS ドメイン名 `gitlab.com` の下で動作します。
 また、Cells は引き続き、`users` などの一部の共通データや、Group・Project のルーティング情報を共有します。
 たとえば、別々の Organization に属していて、それらが別の Cell に存在していたとしても、2 人のユーザーが同じユーザー名を持つことはできません。

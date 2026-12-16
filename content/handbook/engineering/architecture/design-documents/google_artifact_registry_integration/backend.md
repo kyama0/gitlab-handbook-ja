@@ -15,7 +15,7 @@ lastmod: "2024-08-23T13:02:20+00:00"
 
 GAR との連携には、公式の GAR [Ruby クライアント SDK](https://cloud.google.com/ruby/docs/reference/google-cloud-artifact_registry/latest) を使用します。デフォルトでは、このクライアントは Artifact Registry API の [RPC](https://cloud.google.com/artifact-registry/docs/reference/rpc) バージョンを使用します。
 
-クライアントを構築するには、[サービスアカウントキー](index.md#認証)が必要です。
+クライアントを構築するには、[サービスアカウントキー](index.md#authentication)が必要です。
 
 ### 利用する関数
 
@@ -35,7 +35,7 @@ GAR との連携には、公式の GAR [Ruby クライアント SDK](https://clo
 
 公式 Ruby クライアントへのアクセスを一元化することが望ましいです。これにより、権限チェックを簡単に行えます。
 
-`GoogleCloudPlatform::ArtifactRegistry::Client` に配置するカスタムクライアントクラスを持つことを提案します。そのクラスは `User` と `Integrations::GoogleCloudPlatform::ArtifactRegistry`（[プロジェクトインテグレーション](#プロジェクトインテグレーション)を参照）を必要とします。
+`GoogleCloudPlatform::ArtifactRegistry::Client` に配置するカスタムクライアントクラスを持つことを提案します。そのクラスは `User` と `Integrations::GoogleCloudPlatform::ArtifactRegistry`（[プロジェクトインテグレーション](#project-integration)を参照）を必要とします。
 
 クライアントは次に、公式クライアントの同名関数にマッピングされる `#repository`、`#docker_images`、`#docker_image` の 3 つの関数を公開する必要があります。
 
@@ -46,15 +46,15 @@ GAR との連携には、公式の GAR [Ruby クライアント SDK](https://clo
 - [timeout](https://github.com/googleapis/google-cloud-ruby/blob/a64ed1de61a6f1b5752e7c8e01d6a79365e6de67/google-cloud-artifact_registry-v1/lib/google/cloud/artifact_registry/v1/artifact_registry/operations.rb#L646)。
 - [retry_policy](https://github.com/googleapis/google-cloud-ruby/blob/a64ed1de61a6f1b5752e7c8e01d6a79365e6de67/google-cloud-artifact_registry-v1/lib/google/cloud/artifact_registry/v1/artifact_registry/operations.rb#L652)。
 
-これらについては、デフォルト値が問題なければそのまま使用するか、固定値を使用することができます。
+これらについては、デフォルト値が問題なければそのまま使用するか、固定値を使用できます。
 
-## 新しい権限
+## 新しい権限 {#new-permission}
 
 [プロジェクトポリシー](https://gitlab.com/gitlab-org/gitlab/-/blob/1411076f1c8ec80dd32f5da7518f795014ea5a2b/app/policies/project_policy.rb)に新しい権限が必要です：
 
 - `read_gcp_artifact_registry_repository`（少なくとも Reporter ユーザーに付与）。
 
-## プロジェクトインテグレーション
+## プロジェクトインテグレーション {#project-integration}
 
 以下のプロパティを持つ新しい[プロジェクトインテグレーション](https://docs.gitlab.com/ee/development/integrations/index.html)を構築する必要があります：
 
@@ -70,7 +70,7 @@ GAR との連携には、公式の GAR [Ruby クライアント SDK](https://clo
 
 `repositories` はリポジトリ名を配列に格納する方法として使用されます。これは将来的に複数のリポジトリをサポートする必要があるフォローアップを支援するためです。そのため、リポジトリ名を配列に格納し、配列の最初のエントリである `repository` プロパティを作成します。単一の `repository` プロパティを持つことで、プロジェクトインテグレーションでは配列値がサポートされていないため、[フロントエンドヘルパー](https://docs.gitlab.com/ee/development/integrations/index.html#customize-the-frontend-form)を使用できます。
 
-`json_key` の base64 バージョンも必要です。これは [`CI/CD 変数`](#cicd-変数)に必要です。
+`json_key` の base64 バージョンも必要です。これは [`CI/CD 変数`](#cicd-variables)に必要です。
 
 クラス名については、`Integrations::GoogleCloudPlatform::ArtifactRegistry` の使用を提案します。`Integrations::GoogleCloudPlatform` ネームスペースにより、Google Cloud Platform の他のサービス向けに将来の他のインテグレーションを持てるようになります。
 
@@ -101,9 +101,9 @@ GAR との連携には、公式の GAR [Ruby クライアント SDK](https://clo
 - `build_time`。タイムスタンプ。
 - `updated_time`。タイムスタンプ。
 
-すべての GraphQL 変更には [`read_gcp_artifact_registry_repository` 権限](#新しい権限)が必要です。
+すべての GraphQL 変更には [`read_gcp_artifact_registry_repository` 権限](#new-permission)が必要です。
 
-## CI/CD 変数
+## CI/CD 変数 {#cicd-variables}
 
 [Harbor](https://docs.gitlab.com/ee/user/project/integrations/harbor.html#configure-gitlab) インテグレーションと同様に、ユーザーが GAR インテグレーションを有効化すると、インテグレーションが有効な場合に追加の CI/CD 変数が自動的に利用可能になります。これらは[ドキュメント](https://cloud.google.com/artifact-registry/docs/docker/authentication#json-key)に記載の要件に従って設定されます：
 

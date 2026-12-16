@@ -53,7 +53,7 @@ build-gitlab-registry:
     - docker build -t $DOCKER_IMAGE_NAME .
     - docker push $DOCKER_IMAGE_NAME
 
-    - IMAGE_DIGEST="$(docker inspect --format='{{index .Id}}' "$DOCKER_IMAGE_NAME")" # SHA256 ハッシュを返す
+    - IMAGE_DIGEST="$(docker inspect --format='{{index .Id}}' "$DOCKER_IMAGE_NAME")" # returns a SHA256 hash instead
     - echo "IMAGE_DIGEST=$IMAGE_DIGEST" >> build.env
   artifacts:
     reports:
@@ -93,7 +93,7 @@ sroqueworcel/test-slsa-sbom@sha256:9bf00f5090086aba643d21f8ed663576855add63b7b78
 
 コントロールプレーン内でアテステーションを実行することで、[プロベナンスは偽造不可能](https://slsa.dev/spec/v1.2/build-requirements#provenance-unforgeable)という要件を満たすことを目指しています：
 
-> プロベナンス内のすべてのフィールドは、信頼できるコントロールプレーン内のビルドプラットフォームによって生成または検証されなければならない。ユーザーが制御するビルドステップは、プロベナンスは本物である（Provenance is Authentic）に記載されている場合を除き、内容を注入または変更することができない。
+> プロベナンス内のすべてのフィールドは、信頼できるコントロールプレーン内のビルドプラットフォームによって生成または検証されなければならない。ユーザーが制御するビルドステップは、プロベナンスは本物である（Provenance is Authentic）に記載されている場合を除き、内容を注入または変更できない。
 
 このトピックの詳細については、[アーキテクチャ決定：SLSA プロベナンスをどこで生成するか？(#537049)](https://gitlab.com/gitlab-org/gitlab/-/work_items/537049) ADR と [Build L3 でのプロベナンスは偽造不可能要件の明確化 (#986)](https://github.com/slsa-framework/slsa/issues/986) を参照してください。
 
@@ -129,7 +129,7 @@ GitLab コンテナレジストリと DockerHub の統合例は [POC: Cosign art
 - [個人アクセストークン](https://docs.docker.com/security/access-tokens/#use-personal-access-tokens)
 - [Amazon ECR でのプライベートレジストリ認証 - Amazon ECR](https://docs.aws.amazon.com/AmazonECR/latest/userguide/registry_auth.html)
 
-### レジストリに接続せずにアテステーションする
+### レジストリに接続せずにアテステーションする {#attestation-without-connection-to-the-registry}
 
 `cosign attest` は 2 つの理由から OCI レジストリ認証を必要とします：
 
@@ -173,7 +173,7 @@ Verified OK
 OCI コンテナに接続するが（ファイルをアップロードしない）プロベナンスアテステーションの例は以下のとおりです：
 
 ```shell
-# cosign v3.0.3 以降が必要。
+# Requires cosign v3.0.3 or later.
 % ./cosign attest --predicate ~/predicate.txt --type slsaprovenance1 docker.io/sroqueworcel/test-slsa-sbom@sha256:127dfd758f2cf2ebab7ba7766bbf605694d7cc8ba68bc4f73386ac94e56d7eef --new-bundle-format --bundle container.bundle
 
 % cat container.bundle | jq -r '.dsseEnvelope.payload' | base64 -d | jq | head -n 15
@@ -230,7 +230,7 @@ Verified OK
 
 ### 決定
 
-パイプラインセキュリティチームは、[レジストリに接続せずにアテステーションする](#レジストリに接続せずにアテステーションする)で議論されているように、レジストリに接続せずにアテステーションを行うことを決定しました。
+パイプラインセキュリティチームは、[レジストリに接続せずにアテステーションする](#attestation-without-connection-to-the-registry)で議論されているように、レジストリに接続せずにアテステーションを行うことを決定しました。
 
 #### ポジティブな結果
 
