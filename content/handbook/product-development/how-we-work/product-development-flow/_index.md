@@ -313,7 +313,7 @@ DRI は、[Legal Risk Checklist](https://internal.gitlab.com/handbook/legal-and-
 
 作業が `Planning breakdown` ステップを通過すると、`Ready for development` ステータス、`type::` ラベル、そして今後のマイルストーンが Issue に適用されます。Issue が分割されているが、まだマイルストーンに引き込む準備ができていない場合は、オプションでステータスを `Scheduling` に設定できます。ただし、この状態では、マイルストーンなしで `Ready for development` ステータスを持つ Issue は、暗黙のうちに「スケジュール待ち」のステータスを持ちます。DRI は、マイルストーンを持ち `Ready for development` に設定された Issue に `Deliverable` ラベルを適用し、そのマイルストーンへの Issue の受け入れを示します。このプロセスは[マイルストーン計画の初め](/handbook/engineering/workflow/#product-development-timeline)に発生します。
 
-このフェーズ中、Application Security Engineer に計画スケジュールへの可視性を持たせるため、彼らに情報を提供し続けることが重要です。これにより、動的テストの計画のための十分な時間が彼らに与えられ、時間/リソースの要件について Product Manager と開発チームに情報を提供し続けることができます。
+このフェーズ中、Application Security Engineer に計画スケジュールへの可視性を持たせるため、彼らに情報を提供し続けることが重要です。これにより、動的テストの計画のための十分な時間が彼らに与えられ、時間/リソースの要件について Product Manager と開発チームに情報を提供し続けられます。
 
 #### 成果と活動 {#outcomes-and-activities-5}
 

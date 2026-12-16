@@ -186,7 +186,7 @@ lastmod: "2026-07-13T19:21:22+01:00"
 
 特定の基準に基づいてユーザーの特定の集団をターゲットにしたい調査もあります（例えば、過去 30 日間に少なくとも 5 つのマージリクエストを作成したユーザー）。特定の基準に対するユーザー ID のリストを生成できる場合（通常は[データウェアハウス](/handbook/enterprise-data/platform/edw/)から）、そのリストを使用してそれらのユーザーの連絡先情報を Qualtrics にプッシュし、アンケートを配布できます。**これは GitLab.com のユーザーに限定され、Self-Managed ユーザーは含まれないことに注意してください。**
 
-1. GitLab.com ユーザー ID のリストを生成し、Google Sheet の最初の列に配置します。最初の列の最初のエントリ（A1）は `id` でなければなりません。これは、これが使用したい ID のリストであることを確認するためです。**注意:** Google Sheet で指定した GitLab.com ユーザー ID は、埋め込みデータとして Qualtrics のメーリングリストに含まれます。これを使用して、得られた回答を元のユーザーリストに関連付けることができます。
+1. GitLab.com ユーザー ID のリストを生成し、Google Sheet の最初の列に配置します。最初の列の最初のエントリ（A1）は `id` でなければなりません。これは、これが使用したい ID のリストであることを確認するためです。**注意:** Google Sheet で指定した GitLab.com ユーザー ID は、埋め込みデータとして Qualtrics のメーリングリストに含まれます。これを使用して、得られた回答を元のユーザーリストに関連付けられます。
 1. 特定のシート（またはタブ）の名前は、Qualtrics のメーリングリストに付けたい名前にする必要があります。例: `05/20 - CI Pipeline Prototype Testing`。**この名前には次の文字を含めることはできません: `. < >`。これらを含めると Qualtrics への転送でエラーが発生します。**
 1. スプレッドシート全体のファイル名は `qualtrics_mailing_list.` の後に、上記のステップで使用したワークシート／メーリングリストの名前を続けます。前の例を続けると、`qualtrics_mailing_list.05/20 - CI Pipeline Prototype Testing` となります。
 1. すべての準備が整ったら、ファイルを `QualtricsRequest` Google Drive フォルダに移動します。
@@ -221,7 +221,7 @@ lastmod: "2026-07-13T19:21:22+01:00"
 
 ## トラッキングリンクを作成する方法
 
-複数の方法を使用してアンケートを宣伝し、どの方法が最も効果的かを追跡することができます（例: GitLab ソーシャル、UX チームソーシャル、ブログ投稿、または gitlab.com 内のバナー）。[クエリ文字列を使用する](https://www.qualtrics.com/support/survey-platform/survey-module/survey-flow/standard-elements/passing-information-through-query-strings/)ことでこれを行えます。
+GitLab や UX チームの SNS、ブログ記事、gitlab.com のバナーなど、複数の方法でアンケートへの協力を呼びかけることがあります。どの方法が最も効果的かを調べるには、[クエリ文字列を使います](https://www.qualtrics.com/support/survey-platform/survey-module/survey-flow/standard-elements/passing-information-through-query-strings/)。
 
 ## ディレクトリから連絡先を削除する方法
 

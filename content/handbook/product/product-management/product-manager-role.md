@@ -53,8 +53,8 @@ PM としてのあなたの仕事は、[プロダクトマネージャーの責�
 
 GitLab のプロダクトマネージャーとして、あなたのプロダクトスコープは膨大です! 最初は気が遠くなるかもしれませんが、GitLab はあなたが成功できるように、プロセスと組織を絶えずイテレーションしています。すべてはドラフトなので、物事を改善するためにプロポーザルを作成してください。
 
-PM として、人々から頼まれるすべてのことをやろうとすると、極端に忙しくなる可能性があります。これはこの役割に対する私たちの期待ではありません。
-私たちは、あなたが巧みに優先順位をつけ、Manager of One であることを期待しています。そして、あなたの[コアの責任](/job-description-library/product/product-manager/#what-pms-own)が何であるかを覚えておいてください! もし To-Do に溺れていることに気づいたら、一歩下がって優先順位をつけ、押し返し、最も重要なことにエネルギーを集中させてください。PM が何を所有するかの詳細については、[Product Manager の職種ファミリー](/job-description-library/product/product-manager/#what-pms-own)を参照してください。
+PM として周りから頼まれたことをすべて引き受けようとすると、手が回らなくなりかねません。私たちが PM に期待しているのは、すべての依頼を引き受けることではありません。
+Manager of One として、何を優先するかを的確に判断してください。自分の[主な責任](/job-description-library/product/product-manager/#what-pms-own)も忘れずに！ To-Do に追われていると感じたら、いったん立ち止まって優先順位を見直し、必要なら依頼を断って、最も重要なことに力を注ぎましょう。PM の担当範囲の詳細は、[Product Manager の職種説明](/job-description-library/product/product-manager/#what-pms-own)を参照してください。
 
 役立つリマインダーをいくつか:
 
@@ -66,12 +66,12 @@ PM として、人々から頼まれるすべてのことをやろうとする�
 
 * 最初にすべきことは、このページとこのページからリンクされているページを注意深く読むことです。
 * ほとんどの答えは[ハンドブック](/handbook/)にも記載されています。答えが見つからない場合は、ぜひプロポーザルを追加してください!
-* プロダクトに関連する質問は `#product` Slack チャンネルで尋ねることができます。
+* プロダクトに関連する質問は `#product` Slack チャンネルで尋ねられます。
 * 一般的な質問は `#questions` で尋ねるべきです。
 * Git 固有の質問は `#git-help` で尋ねるべきです。
 * MR に問題がある場合は、`#mr-buddies` で尋ねてください。
 * HR の質問は Compass で尋ねるべきです。
-* リリース投稿関連のことはすべて、[リリース投稿ハンドブック](https://docs.gitlab.com/development/documentation/release_notes/)および `#release-post` で見つけることができます。
+* リリース投稿に関する情報はすべて、[リリース投稿のハンドブック](https://docs.gitlab.com/development/documentation/release_notes/)と `#release-post` で確認できます。
 
 ### 職務要件 {#job-requirements}
 
@@ -127,13 +127,13 @@ Engineering Manager は、リリースの範囲やマイルストーン計画を
 
 ### プロダクトマネージャーのオンボーディングバディ {#product-manager-onboarding-buddy}
 
-オンボーディングの一環として、新入社員には[オンボーディングバディ](/handbook/people-group/general-onboarding/onboarding-buddies/)が割り当てられます。プロダクトマネージャーのオンボーディングバディとして、新入社員と共有すべき多くのプロセスとリソースがあります。プロダクトマネージャー固有のタスクとリソースのリストは[こちら](https://gitlab.com/gitlab-com/content-sites/handbook/-/blob/main/content/handbook/product/product-management/product-manager-role/product-manager-buddy-tasks.md)で見つけることができます。
+オンボーディングの一環として、新入社員には[オンボーディングバディ](/handbook/people-group/general-onboarding/onboarding-buddies/)が割り当てられます。プロダクトマネージャーのオンボーディングバディとして、新入社員と共有すべき多くのプロセスとリソースがあります。プロダクトマネージャー固有のタスクとリソースのリストは[こちら](https://gitlab.com/gitlab-com/content-sites/handbook/-/blob/main/content/handbook/product/product-management/product-manager-role/product-manager-buddy-tasks.md)で確認できます。
 
 ## プロダクトマネジメント候補者の面接 {#interviewing-product-management-candidates}
 
 プロダクトマネジメント候補者の面接プロセスにおける独特で重要なステップが、私たちの Deep Dive 面接です。この面接の目標は、候補者が長期的なビジョンと短期的な MVC の両方を、面接そのものの中で口頭で、また 2 つのフォローアップ Issue を通じて文章で伝える能力を理解することです。Issue を読む準備ができたら、フィードバックを提供し、候補者がそのフィードバックにどう反応するかを見る機会となります。
 
-Deep Dive 面接に関する詳細と手順は[こちら](https://gitlab.com/gitlab-com/people-group/hiring-processes/blob/master/Product/DeepDive.md)（社内のみ）で見つけることができます。私たちの採用プロセスに関する情報は、[採用ハンドブックページ](/handbook/hiring/)をご覧ください。
+Deep Dive 面接に関する詳細と手順は[こちら](https://gitlab.com/gitlab-com/people-group/hiring-processes/blob/master/Product/DeepDive.md)（社内のみ）で確認できます。私たちの採用プロセスに関する情報は、[採用ハンドブックページ](/handbook/hiring/)をご覧ください。
 
 Product Management の採用では、高い基準を設けています。候補者には、同じ立場の人たちの中でも際立つ実績を示すことと、時間のかかるタスクを丸ごとエージェントに委任できることを実証することが求められます。
 
@@ -158,7 +158,7 @@ Product Management の採用では、高い基準を設けています。候補�
 
 Issue を作成することに加えて、あなたが離れる前に全員が同じ認識を持っていることを確実にするために、専用の引き継ぎミーティングを持つことが役立つ場合があります。
 
-カバレッジタスクの割り当てのために部門横断的なチームメイトのキャパシティを検討する際は、マネージャーや Quad のメンバーと協力することが推奨されます。たとえば、PM、EM、PD は、顧客やユーザーを含む自分たちのプロダクト領域に関する共有知識を持っているため、互いをカバーし合うのが最適ですが、UX のチームメイトは PM 固有の責任をカバーする余力や専門知識を持っているとは限りません。あるいは、PM のマネージャーや同じステージの別の PM がカバレッジを支援する方が良い場合もあります。チームやマネージャーをまたいで必要な会話を持つよう計画してください。
+ほかの職種のメンバーに業務を代わってもらう余裕があるかどうかは、マネージャーや Quad のメンバーと一緒に検討することをお勧めします。たとえば、PM、EM、PD は担当領域やその顧客、ユーザーについて共通の知識があるので、お互いに業務を代行できるのが理想です。ただし、UX のメンバーに PM 特有の業務を引き受ける余裕や専門知識があるとは限りません。PM のマネージャーや同じステージの別の PM に頼むほうがよい場合もあります。関係するチームやマネージャーと事前に話し合う時間を設けましょう。
 
 ### 休暇からの復帰 {#returning-from-time-off}
 

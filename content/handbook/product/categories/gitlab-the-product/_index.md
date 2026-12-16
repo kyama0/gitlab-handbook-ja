@@ -20,7 +20,7 @@ stale: false
 
 私たちは、ライフサイクル全体を 1 つのアプリケーションにもたらし、全員が貢献できるようにする、同時並行 DevOps のためのプロダクトに注力しています。顧客が愛していると伝えてくれたもの、つまりシングルアプリケーション戦略、イテレーションのペース、ユーザーへの深い注力に傾倒しています。
 
-初期のイテレーションでこのユニークな属性を活用する機会を検討してください。アプリケーションのさまざまな部分に機能を統合することで、初期のイテレーションの採用を増やすことができます。その他の利点:
+初期のイテレーションでこのユニークな属性を活用する機会を検討してください。アプリケーションのさまざまな部分に機能を統合することで、初期のイテレーションの採用を増やせます。その他の利点:
 
 - 統合された最小限の実用的な機能は、統合されていない高度な機能よりも有用である可能性があります。
 
@@ -162,7 +162,7 @@ What's New の目標は、GitLab の最も重要な変更にユーザーが容�
 1. Developer は直接の貢献者であり、明示的に制限されていない限り (例: ブランチ保護を通じて)、アイデアから本番までのすべてにアクセスできます。
 1. Maintainer はスーパー Developer です。master にプッシュしたり、本番にデプロイしたりできます。
 このロールは、メンテナーやエンジニアリングマネージャーが持つことが多いです。
-1. Admin 専用機能は `/admin` でのみ見つけることができます。それ以外では、Admin は最も高い権限 (Owner) と同じです。
+1. Admin 専用機能は `/admin` でのみ見つけられます。それ以外では、Admin は最も高い権限 (Owner) と同じです。
 1. Owner は本質的にグループ管理者です。グループへのアクセス権を付与でき、破壊的な機能を持っています。
 1. Auditor は `/admin`、グループ設定、プロジェクト設定にアクセスできません。Auditor は他のすべての領域に対する読み取り専用アクセス権を持っています。
 
@@ -181,7 +181,7 @@ What's New の目標は、GitLab の最も重要な変更にユーザーが容�
 
 ### セキュリティパラダイム
 
-私たちの[セキュリティパラダイム](https://about.gitlab.com/direction/application_security_testing/#security-paradigm)は、[Secure Strategy](https://about.gitlab.com/direction/application_security_testing/) ページで見つけることができます。
+私たちの[セキュリティパラダイム](https://about.gitlab.com/direction/application_security_testing/#security-paradigm)は、[Secure Strategy](https://about.gitlab.com/direction/application_security_testing/) ページで見つけられます。
 
 [Secure Team エンジニアリングハンドブック](/handbook/engineering/development/sec/secure/)も参照してください。
 

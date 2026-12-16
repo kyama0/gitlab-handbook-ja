@@ -47,7 +47,7 @@ Security Policies グループは主に GitLab の[プロダクト開発フロ�
 
 現在のワークフローは[ワークフローページ](/handbook/engineering/development/sec/security-risk-management/security-policies/workflow/)にフローチャートとして可視化されています。
 
-機能の取り組み方に関する現在のプロセスは[フィーチャープロセスページ](/handbook/engineering/development/sec/security-risk-management/security-policies/feature_process/)にあります。
+機能の取り組み方に関する現在のプロセスは[機能開発の手順をまとめたページ](/handbook/engineering/development/sec/security-risk-management/security-policies/feature_process/)にあります。
 
 #### MR レビュー
 

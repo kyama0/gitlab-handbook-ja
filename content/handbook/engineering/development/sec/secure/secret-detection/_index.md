@@ -11,7 +11,7 @@ lastmod: "2026-02-11T09:36:05+05:30"
 
 ## Secret Detection
 
-Secret Detection グループは、顧客のソフトウェアリポジトリ向けに [Secret Detection](https://about.gitlab.com/direction/application_security_testing/secret-detection/secret-detection/) フィーチャーカテゴリをメンテナンスしています。
+Secret Detection グループは、顧客のソフトウェアリポジトリ向けに [Secret Detection](https://about.gitlab.com/direction/application_security_testing/secret-detection/secret-detection/) 機能カテゴリをメンテナンスしています。
 
 ### 共通リンク
 
@@ -56,7 +56,7 @@ GitLab には Issue と MR のラベリング規則があります。私たち�
 | ~section::sec | Issue または MR が Sec セクションのロードマップに属することを識別します。 |
 | ~devops::application security testing | Issue または MR が Secure ステージのロードマップに属することを識別します。 |
 | ~group::secret detection | Secret Detection グループが Issue または MR に取り組む個人の集まりであることを識別します。 |
-| ~Category:Secret Detection | Issue または MR が Secret Detection フィーチャーカテゴリの一部であることを識別します。 |
+| ~Category:Secret Detection | Issue または MR が Secret Detection 機能カテゴリの一部であることを識別します。 |
 | ~backend | Issue または MR が GitLab のバックエンドの一部であることを識別します。 |
 | ~frontend | Issue または MR が GitLab のフロントエンドの一部であることを識別します。 |
 

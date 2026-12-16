@@ -19,7 +19,7 @@ Tableau 環境の Engineering プロジェクトにいくつかのダッシュ�
 
 ### Tableau ダッシュボード
 
-公開ダッシュボードは [Production/Engineering/General](https://10az.online.tableau.com/#/site/gitlab/projects/367732) で見つけることができます。これらのダッシュボードは GitLab の Tableau ユーザー集団による一般的な使用に対して安全です。
+公開ダッシュボードは [Production/Engineering/General](https://10az.online.tableau.com/#/site/gitlab/projects/367732)で確認できます。これらのダッシュボードは GitLab の Tableau ユーザー集団による一般的な使用に対して安全です。
 
 ## 生産性エンジニアリングメトリクス {#productivity-engineering-metrics}
 
@@ -196,7 +196,7 @@ Issue、Epic、マージリクエストを分類するために以下のタイ�
    * `~"maintenance::release"`: リリース管理関連の変更。
 
 これらのラベルが欠けている場合、代わりに `undefined` バケットで追跡されます。
-各チームのエンジニアリングマネージャーは、これらのラベルが正しく設定されていることを確認する最終責任を負います。Issue または Epic の目的がこれらのタイプのいずれにも一致しないと感じる場合、`~type::ignore` ラベルを適用してタイプ追跡メトリクスや将来のプロンプトから除外することができます。これは `~Planning Issue` とマークされた Issue に有効です。
+各チームのエンジニアリングマネージャーは、これらのラベルが正しく設定されていることを確認する最終責任を負います。Issue または Epic の目的がこれらのタイプのいずれにも一致しないと感じる場合、`~type::ignore` ラベルを適用してタイプ追跡メトリクスや将来のプロンプトから除外できます。これは `~Planning Issue` とマークされた Issue に有効です。
 
 作業タイプの分類はコンテキストを必要とする可能性があります。セキュリティ、パフォーマンス、品質を伴う機能を提供する [definition of done](https://docs.gitlab.com/development/contributing/merge_request_workflow/#mr-merge) を満たすすべての作業は、feature 作業として分類されるべきです。たとえば、機能のパフォーマンスニーズを予測し、その機能の導入の一環としてアプリケーション制限を実装する場合、`feature:addition` として分類されるべきです。既存の機能をスケーリングする問題を発見し、アプリケーション制限を実装した場合、その Issue は bug として始まる可能性が高く、関連する MR は `bug:performance` として分類されます。
 

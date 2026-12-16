@@ -424,7 +424,7 @@ _注: このセクションは、より広い本番環境レディネスチェ�
 **ステージ 2: 開発ステージ**
 
 1. https://gitlab.com/gitlab-com/gl-infra/infra-mgmt でプロジェクトを宣言して、https://gitlab.com/gitlab-com/gl-infra/components に作成します。
-   1. Infra-Mgmt は現在セルフサービスの更新に最適化されていませんが、会社内の任意のエンジニアがシステムを通じてプロジェクトを管理することが可能です。
+   1. Infra-Mgmt は現在セルフサービスの更新に最適化されていませんが、会社内の任意のエンジニアがシステムを通じてプロジェクトを管理できます。
    1. Infra-Mgmt の UX を改善してセルフサービスをより良くする作業は <https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1632> でトラッキングされています。
 1. 新しい空のプロジェクトをクローンし、https://gitlab.com/gitlab-com/gl-infra/common-template-copier の指示に従ってプロジェクトのベーステンプレートを適用します。初期コミットを GitLab にプッシュします。
 1. モジュールの開発をイテレーション的に進めます。MR レビューはチーム内で実施できます。

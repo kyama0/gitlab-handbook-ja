@@ -67,7 +67,7 @@ lastmod: "2026-02-12T13:14:13+00:00"
 
 ### 戦略的調査の成果
 
-戦略的調査からの成果は、Issue、ドキュメントへの変更、およびカテゴリ方向ページ（1 年と 3 年のビジョンを含む）への公開された変更で見つけることができます。例えば:
+戦略的調査からの成果は、Issue、ドキュメントへの変更、およびカテゴリ方向ページ（1 年と 3 年のビジョンを含む）への公開された変更で見つけられます。例えば:
 
 - [GitLab Stage Group 1-year Plans](https://about.gitlab.com/direction/ops/#one-year-plans)
 - [GitLab 3-year strategy](https://about.gitlab.com/direction/#3-year-strategy)

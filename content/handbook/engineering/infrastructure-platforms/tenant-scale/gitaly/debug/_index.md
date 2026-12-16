@@ -107,7 +107,7 @@ packObjectsServedBytes = promauto.NewCounter(prometheus.CounterOpts{
 - [gprcurl](https://github.com/fullstorydev/grpcurl): gRPC 向けの `curl` のようなツール
 - [grpcui](https://github.com/fullstorydev/grpcui): gRPC 向けの軽量な `postman` のようなツール
 - [hyperfine](https://github.com/sharkdp/hyperfine): 時間経過とともにベンチマークを計測できるパフォーマンスツール
-  - hyperfine は grpcurl と組み合わせて、gRPC 呼び出しのレスポンスタイムを確認することができます
+  - hyperfine は grpcurl と組み合わせて、gRPC 呼び出しのレスポンスタイムを確認できます
 
 ### Git トレースを有効にする
 
@@ -239,7 +239,7 @@ Kibana（Elastic）ダッシュボード
 - [gstg](https://console.cloud.google.com/profiler/gitaly/cpu?project=gitlab-gitaly-gstg-164c)
 - [gprd](https://console.cloud.google.com/profiler/gitaly/cpu?project=gitlab-gitaly-gprd-87a9)
 
-Gitaly ノードは複数の GCP プロジェクトに分散しています。トップナビゲーションバーのプロジェクトドロップダウンを使用して、各種 `gitlab-gitaly-gstg-*` および `gitlab-gitaly-gprd-*` プロジェクト間を切り替えることができます。
+Gitaly ノードは複数の GCP プロジェクトに分散しています。トップナビゲーションバーのプロジェクトドロップダウンを使用して、各種 `gitlab-gitaly-gstg-*` および `gitlab-gitaly-gprd-*` プロジェクト間を切り替えられます。
 
 ## キャパシティ管理
 

@@ -316,7 +316,7 @@ GitLab でセキュリティ Issue を見つけた場合は、関連する Secur
 
 ## GitLab.com との作業 {#working-with-gitlabcom}
 
-GitLab.com は GitLab Enterprise Edition の非常に大きなインスタンスです。新しいリリースのリリース候補が動いており、トラフィック量のために多くの Issue を抱えています。GitLab の開発者向けに、本番システムで何が起きているかについてのデータを取得するための社内ツールがいくつかあります:
+GitLab.com は、GitLab Enterprise Edition の非常に大規模なインスタンスです。次のリリース候補版が稼働しており、トラフィックが多いため、さまざまな問題が発生します。GitLab の開発者が本番システムの状況をデータで確認できるよう、次の社内ツールを用意しています。
 
 ### パフォーマンスデータ {#performance-data}
 

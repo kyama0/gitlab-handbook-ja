@@ -243,7 +243,7 @@ Product コールの前に、期待値と背景について顧客と会話して
 
 ### 適切な PM への連絡 {#contact-the-appropriate-pm}
 
-[グループまたはカテゴリー](/handbook/product/categories/#devops-stages)の Slack チャンネルを通じて PM にコールへの参加を依頼するのがベストプラクティスです。ダイレクトメッセージは、コールに適切な人が含まれていない場合に他の PM をループインするのが難しく、議論される可能性のあるトピックの可視性を制限するため、問題があります。連絡すべき適切なグループがわからない場合は、一般的な [#product](https://gitlab.slack.com/archives/C0NFPSFA8)チャンネルで尋ねることができます。
+[グループまたはカテゴリー](/handbook/product/categories/#devops-stages)の Slack チャンネルを通じて PM にコールへの参加を依頼するのがベストプラクティスです。ダイレクトメッセージは、コールに適切な人が含まれていない場合に他の PM をループインするのが難しく、議論される可能性のあるトピックの可視性を制限するため、問題があります。連絡すべき適切なグループがわからない場合は、一般的な [#product](https://gitlab.slack.com/archives/C0NFPSFA8)チャンネルで尋ねられます。
 
 PM に連絡する前に、[PM Customer Meeting Briefing Document](https://docs.google.com/document/d/1TPJwjJTOrlrtuJ_srs631ndL6dkiwl9yIi3PPtgStos/edit#heading=h.sujaka5bd7jl)に記入し、リクエストとともに PM に送信してください。PM はドキュメントをレビューし、ミーティングに参加できるかどうかを知らせてくれます。PM はコンテキストドキュメントが受信されない場合や、部分的にしか完了していない場合、ミーティングリクエストを断ることがあります。ミーティングの少なくとも 3 営業日前にリクエストとともにこのコンテキストを送信することを推奨します。PM はドキュメントをレビューし、必要に応じてフィードバックを提供してさらなる明確さを求めます。
 

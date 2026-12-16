@@ -38,13 +38,13 @@ SLO はいくつかの SLI に対して設定された目標値です。SLI が 
 
 このセクションでは、Web および API エンドポイントの Apdex について説明します。
 
-すべてのエンドポイントは[フィーチャーカテゴリに紐づけられています](https://docs.gitlab.com/ee/development/feature_categorization/index.html#feature-categorization)。
+すべてのエンドポイントは[機能カテゴリに紐づけられています](https://docs.gitlab.com/ee/development/feature_categorization/index.html#feature-categorization)。
 これはインシデント対応の支援と、エラーバジェットの消費を適切なステージグループに帰属させるために活用されます。
 
 すべてのリクエストについて、以下を含むログ情報を保存します:
 
 - リクエストされたエンドポイント
-- その時点でエンドポイントを所有していたフィーチャーカテゴリ
+- その時点でエンドポイントを所有していた機能カテゴリ
 - レスポンスの生成と配信にかかった時間
 - その他のリソースへのクエリに費やした時間
 - レスポンスのステータスコード
@@ -77,7 +77,7 @@ SLO はいくつかの SLI に対して設定された目標値です。SLI が 
 
 - component: この SLI が参照するコンポーネント（例: 'puma' は puma が処理したリクエストを示す）
 - environment: 'gstg'、'gprd' など。エラーバジェットには本番環境のみが含まれますが、他の環境用も存在します。
-- feature_category: このリクエストが対象とするフィーチャー。後で `stages.yml` の情報に基づいてグループにマッピングするために使用されます（インポート時）。
+- feature_category: このリクエストが対象とする機能。後で `stages.yml` の情報に基づいてグループにマッピングするために使用されます（インポート時）。
 - type: このリクエストが対象とするサービス（例: puma コンポーネントの場合は 'api'、'web'、または 'git'）。
 
 ## 計算の実行

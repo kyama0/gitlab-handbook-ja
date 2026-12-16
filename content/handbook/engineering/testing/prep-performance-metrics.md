@@ -166,7 +166,7 @@ graph TD
 - `overrides` パラメータはサービス固有の閾値を設定する（例：`monitoringThresholds: { apdexScore: 0.99 }`）
 - `capacityPlanning` セクションは監視する基礎メトリクスを特定する
 
-SLI を特定したら、[メトリクスカタログ](https://gitlab.com/gitlab-com/runbooks/-/tree/master/metrics-catalog/services)内の対応するサービス jsonnet ファイルの `capacityPlanning` セクションを見ることで、監視する基礎メトリクスを見つけることができます。
+SLI を特定したら、[メトリクスカタログ](https://gitlab.com/gitlab-com/runbooks/-/tree/master/metrics-catalog/services)内の対応するサービス jsonnet ファイルの `capacityPlanning` セクションを見ることで、監視する基礎メトリクスを見つけられます。
 たとえば、[`api.jsonnet` の `capacityPlanning` セクション](https://gitlab.com/gitlab-com/runbooks/-/blob/master/metrics-catalog/services/api.jsonnet#L298)では以下を特定しています：
 
 - `ruby_thread_contention` - Ruby スレッドがブロックされているかを監視する
@@ -384,7 +384,7 @@ SLI を特定したら、[メトリクスカタログ](https://gitlab.com/gitlab
 
 **適用対象：** 言語モデルや AI サービスを呼び出す機能
 
-**重要：** AI 機能の設計によって、異なる側面を測定することができます：
+**重要：** AI 機能の設計によって、異なる側面を測定できます：
 
 - **チャット / ストリーミング機能** - Time to First Token (TTFT) を優先する。ユーザーはレスポンスをどれだけ早く見られるかに基づいてレスポンシブネスを認識するため
 - **完了ベースの機能** - 全体の完了レイテンシを優先する。ユーザーが結果を見る前に操作全体が完了しなければならないため

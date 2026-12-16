@@ -146,7 +146,7 @@ Verify チームでは、GitLab のミッション「[誰でも貢献できる](
 このラベルが付いた Issue はすべて、Verify ステージのどのグループでも取り組む候補として適しています。
 これはフロントエンドとバックエンドの Issue の両方に適用されます。
 優先順位は Product Manager が決定します（例えば、エンジニア自身のグループの成果物が引き続き優先されることを確認）が、エンジニアは[このボード](https://gitlab.com/gitlab-org/gitlab/-/boards/1339417?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=Verify%20candidate)から作業を取り上げることが奨励されています。
-これによりサイロを取り除き、ワークロードのバランスを取り、破壊的な再配置を防ぐことができます。
+これによりサイロを取り除き、ワークロードのバランスを取り、破壊的な再配置を防げます。
 
 利用可能な `Verify candidate` Issue の中での優先順位付けには、[プロダクト優先度](/handbook/product/product-processes/#prioritization)リストの Issue タイプを参照し、Issue に適用されている severity を確認することをお勧めします。
 

@@ -377,7 +377,7 @@ GitLab Pages は CloudFlare の背後になく CDN サポートもないため�
 
 ## クライアントサイドのベストプラクティス {#client-side-best-practices}
 
-レート制限に達するリスクを最小化するために、以下を試すことができます:
+レート制限に達するリスクを最小化するために、以下を試せます:
 
 1. リトライロジックの実装
     - 失敗した試みに対して[指数バックオフとリトライ](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/retry-backoff.html)を設定します。

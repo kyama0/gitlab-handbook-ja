@@ -26,7 +26,7 @@ lastmod: "2026-07-20T13:03:25-03:00"
 
 ### スケジュールされた UX Issue をステージグループに伝える
 
-チームのプランニング Issue に`User Experience`セクションを追加することを検討してください（[例 1](https://gitlab.com/gitlab-org/ci-cd/release-group/release/-/issues/53#user-experience-roller_coaster)、[例 2](https://gitlab.com/gitlab-org/ci-cd/release-group/release/-/issues/59#research-sleuth_or_spy)）。このセクションには、マイルストーンのアクティブなデザイン項目（リサーチプロジェクト、Deferred UX、UI polish、Pajamas コンポーネントなど）を含めることができます。プロダクトデザイナーの[プランニングとキャパシティ](/handbook/upstream-studios/product-design/workflow/capacity-management)について詳しく学んでください。
+チームのプランニング Issue に`User Experience`セクションを追加することを検討してください（[例 1](https://gitlab.com/gitlab-org/ci-cd/release-group/release/-/issues/53#user-experience-roller_coaster)、[例 2](https://gitlab.com/gitlab-org/ci-cd/release-group/release/-/issues/59#research-sleuth_or_spy)）。このセクションには、マイルストーンのアクティブなデザイン項目（リサーチプロジェクト、Deferred UX、UI polish、Pajamas コンポーネントなど）を含められます。プロダクトデザイナーの[プランニングとキャパシティ](/handbook/upstream-studios/product-design/workflow/capacity-management)について詳しく学んでください。
 
 プランニング Issue にデザインの問題を含めることで、デザインの取り組みが可視化され、`workflow::problem validation`、`workflow::design`、`workflow::solution validation`の段階でクロスファンクショナルなコラボレーションが促進されます。
 

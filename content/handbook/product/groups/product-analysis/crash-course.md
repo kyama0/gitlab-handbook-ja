@@ -495,7 +495,7 @@ Growth は、無料およびトライアル登録と新規ユーザーオンボ�
 - [common_mart_product.rpt_namespace_onboarding](https://dbt.gitlabdata.com/#!/model/model.gitlab_snowflake.rpt_namespace_onboarding) このモデルには、namespace と namespace 作成者属性、SaaS 製品の挙動を含む、最も一般的に分析される Growth ユースケースが含まれています。このモデルには PDI、DEX、Marketing Analytics チームが貢献できます。
 - [common_mart_product.rpt_plg_funnel](https://dbt.gitlabdata.com/#!/model/model.gitlab_snowflake.rpt_plg_funnel) このモデルは主要な PLG/Growth レポーティングで使用され、GitLab.com とセルフマネージドプロダクトエンティティの両方を含みます。
 
-- Growth のトピックは広範でクロスファンクショナルなため、Growth プロダクト分析の質問に答えるためによく使用される多くのデータモデルがあります。より包括的なドキュメンテーションは [Product Data Insights Data Models Cheat Sheet](/handbook/product/groups/product-analysis/data-model-cheat-sheet/) で見つけることができます。
+- Growth のトピックは広範でクロスファンクショナルなため、Growth プロダクト分析の質問に答えるためによく使用される多くのデータモデルがあります。より包括的なドキュメンテーションは [Product Data Insights Data Models Cheat Sheet](/handbook/product/groups/product-analysis/data-model-cheat-sheet/)で確認できます。
 
 **有用なビデオリソース**
 

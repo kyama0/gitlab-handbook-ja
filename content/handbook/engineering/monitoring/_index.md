@@ -129,7 +129,7 @@ GitLab.com サービス可用性定義の計算方法論は、[モニタリン�
 
 #### モニタリングインフラストラクチャ {#monitoring-infrastructure}
 
-メトリクスの取り込みとクエリには Grafana [Mimir](https://grafana.com/oss/mimir/) を使用しています。Mimir は Prometheus を拡張したオープンソースの分散時系列データベースです。実装の詳細は [Runbook ドキュメント](https://gitlab.com/gitlab-com/runbooks/-/tree/master/docs/mimir?ref_type=heads#architecture) で読むことができます。
+メトリクスの取り込みとクエリには Grafana [Mimir](https://grafana.com/oss/mimir/) を使用しています。Mimir は Prometheus を拡張したオープンソースの分散時系列データベースです。実装の詳細は [Runbook ドキュメント](https://gitlab.com/gitlab-com/runbooks/-/tree/master/docs/mimir?ref_type=heads#architecture) で読めます。
 
 ### モニタリングダッシュボード
 
