@@ -297,7 +297,7 @@ PathFactory には、コンテンツライブラリ内の変更（更新され�
 
 #### プロモーター
 
-[Promoters](https://support.pathfactory.com/kb/introduction-to-promoters/) は、訪問者がコンテンツトラックをナビゲートし、追加の推奨コンテンツを表示することを奨励するツールです。プロモーターはコンテンツトラックを通るガイドのようなものと考えてください。使用するプロモーターによって、コンテンツが訪問者にどのように、いつ提示されるかが決まります。以下の各機能の違いに注意してください。ライブする前に、各プロモーターをテストして、PathFactory エクスペリエンスの目標に最適なものを見つけることができます。
+[Promoters](https://support.pathfactory.com/kb/introduction-to-promoters/) は、訪問者がコンテンツトラックをナビゲートし、追加の推奨コンテンツを表示することを奨励するツールです。プロモーターはコンテンツトラックを通るガイドのようなものと考えてください。使用するプロモーターによって、コンテンツが訪問者にどのように、いつ提示されるかが決まります。以下の各機能の違いに注意してください。ライブする前に、各プロモーターをテストして、PathFactory エクスペリエンスの目標に最適なものを見つけられます。
 
 - `Header` 機能は `Sign Posts` および `Bottom Bar` プロモーターでのみ使用できます。
 - `Header` は、コンテンツトラックに追加のブランディングを追加するために使用されます。
@@ -423,7 +423,7 @@ PathFactory で使用する新しいフォームをリクエストするには�
 
 ### キャプチャタグ
 
-`Capture Tag` は、Marketo フォームコード自体に追加されたコードのスニペットです。`Capture Tag` は、提出されたフォームで訪問者のメールアドレスを認識し、PathFactory に送信します。これにより、PathFactory は訪問者のメールアドレスをエンゲージメントデータに関連付けることができます。訪問者は匿名ではなく、既知の訪問者になります。
+`Capture Tag` は、Marketo フォームコード自体に追加されたコードのスニペットです。`Capture Tag` は、提出されたフォームで訪問者のメールアドレスを認識し、PathFactory に送信します。これにより、PathFactory は訪問者のメールアドレスをエンゲージメントデータに関連付けられます。訪問者は匿名ではなく、既知の訪問者になります。
 
 PathFactory では、外部フォーム（外部 URL または Marketo から生成されたカスタム HTML によって追加されます）を使用します。フォームで提出された情報は、Marketo に直接送信されます。PathFactory が提出されたメールアドレスを訪問者のエンゲージメントデータに関連付けるには、`Capture Tag` を使用する必要があります。これにより、PathFactory は個人を既知の訪問者として識別できます。
 
@@ -537,7 +537,7 @@ PathFactory の [Microsite Builder](https://support.pathfactory.com/kb/how-to-cr
 
 1. 左ナビゲーションから `Explore` を選択します。
 1. `Create Explore Page` ボタンをクリックします。
-1. Explore ページに名前を付け、ベースとして使用するコンテンツトラックを選択します。既存の target または recommend コンテンツトラックの上に完全に新しい Explore ページを作成するか、既存の Explore ページをクローンすることができます。
+1. Explore ページに名前を付け、ベースとして使用するコンテンツトラックを選択します。既存の target または recommend コンテンツトラックの上に完全に新しい Explore ページを作成するか、既存の Explore ページをクローンできます。
 1. Explore ページが存在するフォルダを選択し、`Create Explore Page` をクリックします。コンテンツトラックの dept. によるフォルダの階層に従ってください。
 1. Explore ページの色、フォント、画像、レイアウトは、`Appearances` でカスタマイズできます。`Page Settings` の下の Explore ページの左ナビゲーションから希望の外観を選択します。
 1. `Page Settings` の下で、`Search Engine Directive` が `No Index, No Follow` に設定されていることを確認します。

@@ -283,7 +283,7 @@ A: QBR で積極的な参加者として機能するために、セッション�
 1. Field Operations は、最後の QBR から 3 週間以内に、統合された QBR 要請とそれぞれの次のステップのリストを共有します。
 1. 各要請の DRI は、QBRR 要請に関連する新しい Issue を作成するか、既存の Issue を特定して更新する責任を負います。
    1. リーダー／マネージャーは、最終リストに含まれなかった要請について、リクエスター との 1:1 でアクションをどう／取るべきか／取るべきでないかを判断するため議論することが奨励されます。
-   1. 注: Rep は QBR 以外の任意のタイミングで [このテンプレート](https://gitlab.com/gitlab-com/sales-team/field-operations/sales-operations/-/issues/new?issuable_template=FieldOpsQBR) を使用して Field Ops に要請を行うことができます／すべきです。
+   1. 注: 営業担当者は QBR の時期にかかわらず、いつでも [このテンプレート](https://gitlab.com/gitlab-com/sales-team/field-operations/sales-operations/-/issues/new?issuable_template=FieldOpsQBR)を使って Field Ops に依頼できます。必要なときは QBR を待たずに依頼してください。
 
 ### 実行と追跡
 

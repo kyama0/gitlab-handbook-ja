@@ -60,7 +60,7 @@ _このガイドは主に既存の GitLab Services および Reseller Partner �
 
 ### トレーニングと認定
 
-GitLab トレーニングプログラムは、[GitLab Partner Portal](https://partners.gitlab.com/)から GitLab University にアクセスすることで利用できます。パートナーは、セールス、プリセールス、テクニカル、プロフェッショナルサービストレーニングについて、GitLab プログラム要件を満たすために必要な認定コースとテストを見つけることができます。
+GitLab トレーニングプログラムは、[GitLab Partner Portal](https://partners.gitlab.com/)から GitLab University にアクセスすることで利用できます。パートナーは、セールス、プリセールス、テクニカル、プロフェッショナルサービストレーニングについて、GitLab プログラム要件を満たすために必要な認定コースとテストを見つけられます。
 
 Open Partner と Select Partner のトラックごとに異なる認定要件など、追加情報については [チャネルパートナーのトレーニングと認定](/handbook/resellers/training/) ハンドブックページをご覧ください。
 

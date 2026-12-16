@@ -189,7 +189,7 @@ Vimeo はほとんどの動画ファイル形式 (MP4、MOV、WMV、AVI、FLV) �
 
 ## Q & A
 
-[Live Q&A](https://help.vimeo.com/hc/en-us/articles/12426977669777-How-to-set-up-and-manage-Live-Q-A) を使用すると、質問を受け付け、視聴者が人気順に質問を投票し、質問をストリームに公開し、最終的にそれらに回答することができます。
+[Live Q&A](https://help.vimeo.com/hc/en-us/articles/12426977669777-How-to-set-up-and-manage-Live-Q-A) を使用すると、質問を受け付け、視聴者が人気順に質問を投票し、質問をストリームに公開し、最終的にそれらに回答できます。
 
 ### Q&A のセットアップ
 

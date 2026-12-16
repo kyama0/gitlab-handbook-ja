@@ -13,7 +13,7 @@ lastmod: "2026-10-30T14:17:26-04:00"
 
 *GitLab Field チームには、Enterprise Sales、Commercial Sales、Customer Success、Channel Partners、Alliances、Field Operations といった複数の機能が含まれます。*
 
-- このページは、私たちのホームベースとして機能します。ここから、私たちの部門のすべてのチームからの豊富なリソースを見つけることができます。
+- 部門の情報を探すときは、まずこのページをご覧ください。部門内の各チームが用意したさまざまな資料を見つけられます。
 - Sales チームと協力したいですか？[私たちの働き方](/handbook/sales/#how-we-work)と [チームとのコミュニケーション](/handbook/sales/#communicating-with-the-team)のセクションをご覧ください。
 - 私たちの目標についてもっと知りたいですか？[最新の Objectives and Key Results (OKRs)](https://gitlab.com/gitlab-com/gitlab-OKRs/-/issues/?sort=due_date&state=opened&label_name%5B%5D=Division%253A%253ASales)をチェックしてください。
 

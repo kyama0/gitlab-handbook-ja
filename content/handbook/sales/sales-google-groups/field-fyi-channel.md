@@ -24,7 +24,7 @@ lastmod: "2024-06-27T22:14:31+00:00"
 
 ## #field-fyi 投稿ヘッダー
 
-チームメンバーのフィードバックに基づいて、各 #field-fyi 投稿には、チームメンバーがオーディエンス、トピック、緊急度/アクションのタイプを素早く識別するのに役立つ太字のヘッダーがあります。ヘッダーは次のフォーマットに従います: `[AUDIENCE] | [TOPIC] | [TYPE] | [URGENCY]`。アナウンスをリクエストする際にこのヘッダーに含める内容とそのフォーマット方法に関する手順は、[Field announcement request issue template](/handbook/sales/field-communications/#requesting-field-announcements) で見つけることができます。
+チームメンバーのフィードバックに基づいて、各 #field-fyi 投稿には、チームメンバーがオーディエンス、トピック、緊急度/アクションのタイプを素早く識別するのに役立つ太字のヘッダーがあります。ヘッダーは次のフォーマットに従います: `[AUDIENCE] | [TOPIC] | [TYPE] | [URGENCY]`。アナウンスをリクエストする際にこのヘッダーに含める内容とそのフォーマット方法に関する手順は、[Field announcement request issue template](/handbook/sales/field-communications/#requesting-field-announcements)で確認できます。
 
 1. オーディエンス
    - All Field (Sales, CS, Channel & Alliances, Ops)

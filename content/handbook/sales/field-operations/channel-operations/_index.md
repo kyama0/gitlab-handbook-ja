@@ -845,7 +845,7 @@ Clari の活用方法と Service Attached Registration に関する Salesforce �
 - GitLab Ecosystem Program は、パートナーのプログラムステータスと、アクティブな deal registration があるかどうかに基づいて、パートナーに設定された値引きを提供します。
 - パートナーが deal registration とプログラムの値引きの対象となるには、少なくとも 1 名のパートナー従業員が GitLab Foundations for Partners トレーニングを修了する必要があります。
 - GitLab 従業員は、[パートナー値引きのガイダンスにここからアクセス](https://gitlab.highspot.com/items/672950b937a5d0282b99cb96?lfrm=shp.0#1)できます
-- パートナーは、[GitLab Partner Portal](https://partners.gitlab.com/)の Asset Library で値引き表を見つけることができます。
+- パートナーは、[GitLab Partner Portal](https://partners.gitlab.com/)の Asset Library で値引き表を見つけられます。
 
 ## チャンネルパートナー価格ファイル {#channel-partner-price-files}
 
@@ -864,7 +864,7 @@ Clari の活用方法と Service Attached Registration に関する Salesforce �
 
 Channel 価格ファイルをパートナー（ディストリビューターまたはリセラー）と共有する際は、Channel 価格ファイルのフォルダーまたはファイルの場所を共有しないでください。価格ファイルを共有するには、ディストリビューターまたはパートナーに Partner Portal にログインし、メニューで Asset Library を選択して「Price File」を検索するよう案内してください。パートナーは、この経路で最新の Channel 価格ファイルにアクセスしダウンロードできます。
 
-社内利用向けの価格ファイルと Ecosystem Discount Calculator は、[このフォルダー](https://drive.google.com/drive/folders/1L-wxZmmIOA4DiOX7vZnOpBsiyBaxVr6S)で見つけることができます。
+社内利用向けの価格ファイルと Ecosystem Discount Calculator は、[このフォルダー](https://drive.google.com/drive/folders/1L-wxZmmIOA4DiOX7vZnOpBsiyBaxVr6S)で確認できます。
 
 ## 価格ファイル更新プロセス {#price-file-update-process}
 

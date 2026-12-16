@@ -151,6 +151,6 @@ GitLab.com で公開される動画の一部は、スペイン語やポルトガ
 
 #### 動画
 
-公式および Unfiltered チャンネルの YouTube 動画については、動画がプレイリストに整理されていることを確認し、プレイリストを YouTube to Sheets の `data_config.json file` に追加してください。DevRel コンテンツインベントリのスプレッドシート ID が使用されていることを確認してください。これはファイル内の他のプレイリストから見つけることができます。これが完了すると、YouTube2Sheets プロジェクトの[スケジュールパイプライン](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy/code/youtube2sheets/-/pipeline_schedules)が実行されたときに、プレイリストの動画が `youtube_views_gitlab` シートに追加されます。
+公式および Unfiltered チャンネルの YouTube 動画については、動画がプレイリストに整理されていることを確認し、プレイリストを YouTube to Sheets の `data_config.json file` に追加してください。DevRel コンテンツインベントリのスプレッドシート ID が使用されていることを確認してください。これはファイル内の他のプレイリストから見つけられます。これが完了すると、YouTube2Sheets プロジェクトの[スケジュールパイプライン](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy/code/youtube2sheets/-/pipeline_schedules)が実行されたときに、プレイリストの動画が `youtube_views_gitlab` シートに追加されます。
 
 非 GitLab チャンネルや他のプラットフォームの動画については、動画の詳細を `External Videos` シートに追加してください。

@@ -151,7 +151,7 @@ BDR が Okta で 6sense を有効化すると、ABM "View Only" で 6sense に�
 
 `admin users` および `operations users` のみが 6sense でセグメントを公開できます。6sense でセグメントを公開する必要がある場合は、[新規 Marketing Operations Issue を開いてください](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new?issuable_template=6sense_publish_segment_req)。
 
-セグメントを Marketo にプッシュするには、Add to Audience オーケストレーションが必要です。この [Marketing Operations Issue](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new?issuable_template=6sense_add_audience_to_marketo)を使用してリクエストを開くことができます。仕組みの詳細については、この[社内ハンドブックページ](https://internal.gitlab.com/handbook/marketing/marketing-ops-and-analytics/marketing-operations/6sense/#add-audience-to-marketo-list)を参照してください。
+セグメントを Marketo にプッシュするには、Add to Audience オーケストレーションが必要です。この [Marketing Operations Issue](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new?issuable_template=6sense_add_audience_to_marketo)を使用してリクエストを開けます。仕組みの詳細については、この[社内ハンドブックページ](https://internal.gitlab.com/handbook/marketing/marketing-ops-and-analytics/marketing-operations/6sense/#add-audience-to-marketo-list)を参照してください。
 
 ## ベストプラクティス {#best-practices}
 
@@ -168,7 +168,7 @@ BDR が Okta で 6sense を有効化すると、ABM "View Only" で 6sense に�
 
 ### タグ {#tags}
 
-タグはトピック別にリストを整理するために使用すべきです。たとえば、大規模キャンペーン、セグメント（SMB、MM など）、ティアなどにタグを使うことができます。
+タグはトピック別にリストを整理するために使用すべきです。たとえば、大規模キャンペーン、セグメント（SMB、MM など）、ティアなどにタグを使えます。
 
 ### Sales Dev 命名規則 {#sales-dev-naming-convention}
 

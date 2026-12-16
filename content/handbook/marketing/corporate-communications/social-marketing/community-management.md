@@ -47,7 +47,7 @@ GitLab のブランドチャンネルは、チームメンバーのソーシャ�
 
 ## LinkedIn 上であらゆる投稿に企業として応答する
 
-API アクセスが制限されているため、企業ページに直接 @mention されていない LinkedIn の投稿にエンゲージしたり応答したりするのは難しいです。ただし、次の方法を使うことができます。
+API アクセスが制限されているため、企業ページに直接 @mention されていない LinkedIn の投稿にエンゲージしたり応答したりするのは難しいです。ただし、次の方法を使えます。
 
 ページや個人による LinkedIn の投稿には、それぞれ独自の URL があります。[このような形](https://www.linkedin.com/posts/wilspillane_open-source-social-media-strategies-from-activity-6674298269985767424-4SEx/) です。URL の末尾には、上記の例の `6674298269985767424-4SEx/` のような文字列があります。あなたが GitLab の LinkedIn ページの管理者である場合、投稿 URL の末尾に以下を追加することで、GitLab としてエンゲージ・コメントできるようになります。
 

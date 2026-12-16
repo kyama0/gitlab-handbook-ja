@@ -51,7 +51,7 @@ CSSA チームは、さまざまな方法とモダリティでビジネスをサ
 
 ## アナリティクスリソース
 
-GitLab はカスタマーサクセスとより広範な現場組織向けに多くの価値あるアナリティクスリソースを維持しています。レポートとダッシュボードは Tableau、Gainsight、Salesforce で見つけることができます。以下は利用可能な重要なリソースの一部です。
+GitLab はカスタマーサクセスとより広範な現場組織向けに多くの価値あるアナリティクスリソースを維持しています。レポートとダッシュボードは Tableau、Gainsight、Salesforce で確認できます。以下は利用可能な重要なリソースの一部です。
 
 - [Gainsight](/handbook/customer-experience/csm/gainsight/)
 - [Use Case Adoption Scoring](/handbook/customer-experience/product-usage-data/maturity-scoring/)

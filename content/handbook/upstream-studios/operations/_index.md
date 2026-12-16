@@ -111,7 +111,7 @@ GitLab では、ラベルを使用して作業を分類、優先順位付け、�
 
 ## Upstream Studios カレンダー {#upstream-studios-calendar}
 
-[Upstream Studios カレンダー](https://calendar.google.com/calendar/embed?src=gitlab.com_9psh26fha3e4mvhlrefusb619k%40group.calendar.google.com)（*社内限定*）は、私たちのチームミーティングの SSOT です。Upstream Studios の通話、Upstream Forum、その他のチームミーティングの詳細をここで見つけることができます。これらのミーティングは GitLab の誰にでも開かれています。Upstream Studios 部門の誰でも Google カレンダーにイベントを追加できます。マネージャー以上は変更や共有の管理が可能で、IC はイベントへの変更が可能です。
+チームミーティングの正式な情報は [Upstream Studios カレンダー](https://calendar.google.com/calendar/embed?src=gitlab.com_9psh26fha3e4mvhlrefusb619k%40group.calendar.google.com)（*社内限定*）に集約しています。Upstream Studios の通話や Upstream Forum など、チームミーティングの詳細はここで確認できます。これらのミーティングには GitLab の誰でも参加できます。Upstream Studios 部門のメンバーなら誰でも Google カレンダーに予定を追加できます。マネージャー以上の役職の人はカレンダーの変更と共有設定の管理ができ、IC は予定を変更できます。
 
 ## レトロスペクティブ {#retrospectives}
 

@@ -85,7 +85,7 @@ Nico Ochoa (Strategic Account Executive, US West) が、ソフトウェアファ
   - [GitLab Standardized ROI Model](https://docs.google.com/spreadsheets/d/1zYeKV51thbqUjKKQqOtE0a0iVuXBWytc_5ThNV6U_1c/edit?usp=sharing) (GitLab 内部のみ)
   - [Standardized GitLab ROI Model プレゼンテーション](https://docs.google.com/presentation/d/1-Qq6TLpgOuooAlmHj1tumwHxUTK86uWBD_7Lv6K47w8/edit?usp=sharing) (GitLab 内部のみ)
 - [Forrester Total Economic Impact Study](/handbook/marketing/corporate-communications/analyst-relations/forrester-tei/) ハンドブックページをチェック
-  - Forrester アナリストをフィーチャーした [Forrester TEI Report ウェブキャスト](https://youtu.be/J_6QgemCz2E) を見る (1 時間、2020 年 7 月、内部のみ)
+  - Forrester のアナリストが出演する [Forrester TEI Report のウェブキャスト](https://youtu.be/J_6QgemCz2E)を視聴する（1 時間、2020 年 7 月、社内限定）
   - [オンライン Forrester TEI Estimator/Calculator](https://tools.totaleconomicimpact.com/go/gitlab/devopsplatform/index.html) をチェック
   - 上記で参照されたハンドブックページにさらなるリソースあり!
 

@@ -183,7 +183,7 @@ Gearset から作成されたすべての マージリクエスト は、すべ�
 破壊的なフィールド変更（フィールドの削除など）は、Systems Issue を通じて提起する必要があります。
 
 - CRM Systems チームは、問題のフィールドの影響と使用率を特定する作業を行います。
-- Data チームは、フィールドが Snowflake テーブルに関与していないことを確認するためのセカンダリチェックとしてループに入ります。
+- 念のため Data チームにも確認を依頼し、そのフィールドが Snowflake のどのテーブルでも使われていないことを確かめます。
 - フィールドが削除に適しているか、以前に `[Deprecated]` とマークされており削除に適している場合、Gearset パイプライン経由で削除できます。
 
 ### Salesforce コードへの破壊的変更 {#destructive-changes-to-salesforce-code}
@@ -234,14 +234,14 @@ Gearset から作成されたすべての マージリクエスト は、すべ�
 | 見積もりワークフローの変更（例：ボタンの動作（Edit Quote と Maintain Quote）の更新、フィールドや権限の削除）             | Sr. Manager, Deal Desk                          | Manager, Deal Desk                                    |
 
 1. 承認に Deal Desk のレビューを待っている場合、`Deal Desk::Pending Approval` ラベルが DRI によって Issue に追加されます。
-1. 承認が確保されたら、Deal Desk は Issue に `Deal Desk::Approved` ラベルを追加します。他の承認が不要な場合、Systems は作業を進めることができます。
+1. 承認が確保されたら、Deal Desk は Issue に `Deal Desk::Approved` ラベルを追加します。他の承認が不要な場合、Systems は作業を進められます。
 1. 提案された変更が見積もりサイクルにマイナスの影響を与える場合、Deal Desk は Issue に `Deal Desk::Need More Information` ラベルを追加します。Deal Desk は Issue DRI と協力して代替ソリューションを特定します。
 1. 提案された変更が承認されない場合、Deal Desk は Issue に `Deal Desk::Rejected` ラベルを追加します。代替ソリューションを提示する必要があります。
 
 Channel Operations と Deal Desk は、見積もりプロセスに関連するすべての更新で密接に連携します。目的は、提案された変更が、チームメンバーが認識していない可能性のある既存のプロセスと矛盾しないことを保証することです。
 
 1. 承認に Channel Ops のレビューを待っている場合、`Channel Ops::Pending Approval` ラベルが DRI によって Issue に追加されます。
-1. 承認が確保されたら、Channel Ops は Issue に `Channel Ops::Approved` ラベルを追加します。他の承認が不要な場合、Systems は作業を進めることができます。
+1. 承認が確保されたら、Channel Ops は Issue に `Channel Ops::Approved` ラベルを追加します。他の承認が不要な場合、Systems は作業を進められます。
 1. 提案された変更が Channel の優先事項にマイナスの影響を与える場合、Channel Operations は Issue に `Channel Ops::Need More Information` ラベルを追加します。Channel Ops は Issue DRI と協力して代替ソリューションを特定します。
 1. 提案された変更が承認されない場合、Channel Ops は Issue に `Channel Ops::Rejected` ラベルを追加します。代替ソリューションを提示する必要があります。
 
@@ -528,7 +528,7 @@ Issue がラベル `entapps-RM deployed-via-metadata-api` で終わった場合�
 
 1. パッケージを特定し、なぜ削除できると考えるかの理由を特定します。
 2. パッケージの本来の意図が何だったかについて初期調査を行い、機能の使用を所有/所有していた人物を特定します。
-   - GitLab の Tech Stack Google Sheet はこの情報を確認するのに最適な場所であり、[こちらで見つけることができます](https://docs.google.com/spreadsheets/d/1mTNZHsK3TWzQdeFqkITKA0pHADjuurv37XMuHv12hDU/edit?usp=sharing)
+   - GitLab の Tech Stack Google Sheet はこの情報を確認するのに最適な場所であり、[こちらで確認できます](https://docs.google.com/spreadsheets/d/1mTNZHsK3TWzQdeFqkITKA0pHADjuurv37XMuHv12hDU/edit?usp=sharing)
 3. オーナーと Issue を開いてさらに調査します。この議論で、削除可能かどうかの確認を得ます。
    - Issue に `technical debt` ラベルを追加します。
 4. 進めることが確認されたら、サンドボックスからパッケージを削除してテストします。
@@ -592,7 +592,7 @@ Issue がラベル `entapps-RM deployed-via-metadata-api` で終わった場合�
 
 ### 私たちの CI/CD テンプレート {#our-cicd-template}
 
-この CI/CD テンプレートの私たち独自のバージョンは[ここ](https://gitlab.com/gitlab-com/sales-team/field-operations/salesforce-src/-/blob/master/.gitlab-ci.yml)で見つけることができます。私たちがイテレーションできるように、簡略化されたバージョンです。
+この CI/CD テンプレートの私たち独自のバージョンは[ここ](https://gitlab.com/gitlab-com/sales-team/field-operations/salesforce-src/-/blob/master/.gitlab-ci.yml)で確認できます。私たちがイテレーションできるように、簡略化されたバージョンです。
 
 このテンプレートは [Scratch Orgs](https://developer.salesforce.com/docs/atlas.en-us.234.0.sfdx_dev.meta/sfdx_dev/sfdx_dev_scratch_orgs.htm)を使用する機能を削除し、代わりに [組織ベースのデプロイモデル](https://trailhead.salesforce.com/content/learn/modules/org-development-model)を使用します。この CI/CD ファイルで使用されるモデルには、'STAGING' と表示される単一の環境が構成されています。デプロイメントスクリプトはまた、デプロイ対象をルートソースディレクトリに保存された ApexClasses、ApexTriggers、ApexPage、ApexComponents のみに限定します。
 

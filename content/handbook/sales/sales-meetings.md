@@ -84,7 +84,7 @@ QBR の計画と実行プロセス、QBR リクエスト追跡、オーガナイ
 ### Field Enablement Spotlight シリーズ
 
 - **いつ:** 毎週木曜日 9 am Pacific time、四半期の最後の 2 週間を除く
-- **誰:** GitLab フィールドチーム全体がこのミーティングシリーズに招待されます。シリーズは [Field Enablement Google Calendar](https://calendar.google.com/calendar/u/0?cid=Z2l0bGFiLmNvbV81bjNnNjBsNTh0aHVtOWFvdnA4aWlzYXYzNEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t) で見つけることができます。
+- **誰:** GitLab フィールドチーム全体がこのミーティングシリーズに招待されます。シリーズは [Field Enablement Google Calendar](https://calendar.google.com/calendar/u/0?cid=Z2l0bGFiLmNvbV81bjNnNjBsNTh0aHVtOWFvdnA4aWlzYXYzNEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t)で確認できます。
 - **何:** このシリーズの目的は、フィールドチームメンバーに最新のリソースとセールス戦術を提供することです。イネーブルメントトピックは毎週変わります。詳細は [ハンドブックページ](/handbook/sales/training/sales-enablement-sessions/) を参照してください。
 
 ### Sales Group Conversation

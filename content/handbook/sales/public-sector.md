@@ -24,7 +24,7 @@ GitLab は、適格な教育機関に対し、キャンパスで GitLab を使�
 
 ## Academic Discount
 
-適格な教育機関は、現在の GitLab 定価から各ティア（self-managed または SaaS）について 20% の Academic Discount を受けることができます。割引は、該当する場合、アカウントオーナーおよび地域セールスリーダーシップの裁量で適用されます。
+適格な教育機関は、現在の GitLab 定価から各ティア（self-managed または SaaS）について 20% の Academic Discount を受けられます。割引は、該当する場合、アカウントオーナーおよび地域セールスリーダーシップの裁量で適用されます。
 
 - Academic Discount は 2021-02-01 から利用可能です。Academic Discount は、close-won ディールまたは true-up に遡及的に適用されません。
 - Academic Discount は、2021-02-01 以降であれば、更新時に適用できます。

@@ -17,7 +17,7 @@ Enterprise Sales 部門は [GitLab Sales](/handbook/sales/#welcome-to-the-sales-
 
 このページに加えて、日々の業務における主要な情報源となるブックマークをいくつか設定したいでしょう。それらは:
 
-- **[GitLab Sales ハンドブックページ](/handbook/sales/#welcome-to-the-sales-team-homepage):** このページはホームベースとして機能します。ここから、セールスフィールド全体に関連する豊富なリソースを見つけることができます。セールス注文処理情報を探していても、エグゼクティブサポートの取得方法を知りたい場合でも、ここで必要なものが見つかります。
+- **[GitLab Sales のハンドブックページ](/handbook/sales/#welcome-to-the-sales-team-homepage):** 営業活動に関する情報を探すときは、まずこのページをご覧ください。受注処理の方法から経営陣に支援を依頼する方法まで、営業担当者に共通して役立つ資料が豊富にそろっています。
 - **[フィールドの Slack チャンネル](/handbook/sales/sales-google-groups/#field-slack-channels):** 役割やチームに基づいてこれらの Slack チャネルを表示・参加し、仲間とつながりを保ちましょう。
 - **[Enterprise Sales Google ドライブ](https://drive.google.com/drive/folders/14obWsdpYmaASD186cXyUIA19mk2Id_db?usp=sharing):** このフォルダと [GitLab Sales ドライブ](https://drive.google.com/drive/folders/0BzQII5CcGHkKSFFJWkx3R1lUdGM?resourcekey=0-A23lzowP5l3KyPLQtvxIgA&usp=sharing)を使って、業務に関連する内部限定リソースを参照・保管します。アカウントの作業ノート文書から、提案書やプレゼンテーションのプランニングツールキットやテンプレートまで、あらゆるものが見つかります。
 - **[Sales Highspot ホームページ](https://gitlab.highspot.com/):** オンボーディングの最初の週に Okta で Highspot へのアクセス権を受け取ります。ここはすべてのセールスコンテンツが保存されている場所です。競合インテリジェンス、ソリューションセリングのガイダンス、提案書のテンプレート、または最新のお客様向けマーケティングアセットを探している場合に活用できます。
@@ -99,7 +99,7 @@ Enterprise Sales のすべての Strategic Account Executive は、自分の担�
 
 テンプレート、ガイド、顧客デッキ、その他の編集可能なセールスコンテンツを探している場合は、[Highspot の Pipeline Acceleration Spot の Sales Deck Library](https://gitlab.highspot.com/items/650461a504701b188c124951?lfrm=srp.0)に移動してください。
 
-**外部トレーニング機会:** GitLab には、学習を補完するのに役立つ堅牢な [成長と開発の福利厚生](/handbook/total-rewards/benefits/general-and-entity-benefits/#growth-and-development-fund)もあります。技術的な筋肉を伸ばし、顧客フィードバックを聞きたい場合は、[CS ウェビナー](https://university.gitlab.com/pages/gitlab-user-webinars)のオーディエンスに参加することができます。
+**社外研修の機会:** GitLab では、学びをさらに深めたい人のために、[成長と能力開発を支援する福利厚生制度](/handbook/total-rewards/benefits/general-and-entity-benefits/#growth-and-development-fund)も充実しています。技術力を磨き、顧客の声を直接聞きたい場合は、[CS ウェビナー](https://university.gitlab.com/pages/gitlab-user-webinars)に聴講者として申し込めます。
 
 成功するために何が利用可能かについてもっと知りたい場合は、#field-enablement Slack チャネルでイネーブルメントリードに連絡してください。
 

@@ -130,7 +130,7 @@ GitLab でサービスデザインを UX の専門領域として確立するに
 
 ## サービスデザインを日常業務に取り入れる方法 {#how-to-bring-service-design-into-your-day-to-day-work}
 
-### 自身のロールでサービスデザインの帽子をかぶる {#wearing-the-service-design-hat-in-your-role}
+### 自分の仕事にサービスデザインの視点を取り入れる {#wearing-the-service-design-hat-in-your-role}
 
 Service Designer でなくても、サービスデザインの考え方を適用できます。実践できることをいくつか示します:
 

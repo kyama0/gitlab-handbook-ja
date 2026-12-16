@@ -223,7 +223,7 @@ GitLab が今デプロイされ、Kubernetes ダッシュボードの Workloads 
 
 #### ログ
 
-- 各 pod のログは Kubernetes Dashboard で見つけることができます
+- 各 pod のログは Kubernetes Dashboard で見つけられます
 
   - ログを見たい `Namespace` を選択します
   - `Pods` に移動します

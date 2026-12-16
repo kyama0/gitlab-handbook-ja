@@ -695,7 +695,7 @@ Hyperscaler が出資する Hyperscaler キャンペーンは、Marketo の Hype
 
 ### ステップ 5: ランディングページ／スマートキャンペーンの有効期限の設定（アセットの有効期限） {#step-5-setting-landing-page--smart-campaign-expiration-asset-expiration}
 
-2022 年初頭、Adobe は Marketo に `asset expiration` という新機能を導入しました。これについては Marketo のドキュメント[こちら](https://experienceleague.adobe.com/docs/marketo/using/product-docs/core-marketo-concepts/programs/working-with-programs/local-asset-expiration.html?lang=en#:~:text=Right%2Dclick%20on%20your%20desired,Choose%20an%20expiration%20date)で読むことができます。これはスマートキャンペーンとランディングページに適用されます。GitLab のユースケースでは、以下のロール権限に対してこの機能を有効にしています: `Field Marketing User`、`Marketing Program Managers`、`Marketing User`。これらの権限を持っておらず、この機能を有効にしたい場合は、`access request` を送信してください。
+2022 年初頭、Adobe は Marketo に `asset expiration` という新機能を導入しました。これについては Marketo のドキュメント[こちら](https://experienceleague.adobe.com/docs/marketo/using/product-docs/core-marketo-concepts/programs/working-with-programs/local-asset-expiration.html?lang=en#:~:text=Right%2Dclick%20on%20your%20desired,Choose%20an%20expiration%20date)で読めます。これはスマートキャンペーンとランディングページに適用されます。GitLab のユースケースでは、以下のロール権限に対してこの機能を有効にしています: `Field Marketing User`、`Marketing Program Managers`、`Marketing User`。これらの権限を持っておらず、この機能を有効にしたい場合は、`access request` を送信してください。
 
 #### アセットの有効期限のユースケース {#asset-expiration-use-cases}
 
@@ -1279,7 +1279,7 @@ LinkedIn Lead Gen フォームは、新しい Marketo プログラムを追加�
 1. プログラムの Summary ページで、`Salesforce Campaign Sync` を選択し、「Create New」を選択します。これにより salesforce.com キャンペーンが作成されます。後でこれに戻って更新します。
 1. 以下の Marketo トークンを完了します。各トークンに何を入力するかの手順はプログラムに含まれています。
      - 「event」という単語を含むすべてのトークン（例: {{my.event name}}）。「Interesting Moments」スマートキャンペーンがトークンに基づいて情報を Salesforce にプッシュするため、すべてのイベント詳細関連トークンを完了することが重要です。Campaign によっては、一部の自動応答メールやメールもトークンに依存します。Event Location のトークンは、In-Person イベントでは City を、virtual events では Virtually を入力する必要があります。
-     - {{my.epic link}} - これは GitLab エピックまたは Asana プロジェクトへのリンクであることができます
+     - {{my.epic link}} - GitLab のエピックまたは Asana のプロジェクトへのリンクを指定できます
      - {{my.landingpageURL}}
      - {{my.utm}} - utm_campaign 値を入力します（残りの utm はそのままにします）。[UTM Generator](/handbook/marketing/utm-strategy/#how-to-create-utms)を使用して Campaign UTM を作成できます。
      - {{my.reply email}}

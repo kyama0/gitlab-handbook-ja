@@ -151,7 +151,7 @@ GitLab for Education プログラムでは、申請者がアカデミック機�
 
 #### 例外
 
-自動検証が失敗した場合、PM が例外を承認し、手動でライセンスを付与することができます。コードを取得して手動で割り当てるには [このファイル](https://docs.google.com/spreadsheets/d/1kORpssdu28RS1GIeE5C-LVzrrKC1iLwEoC3x0_2OnwU/edit?gid=0#gid=0)を使用してください。送付済みとしてマークし、列 E と F を適切に埋めることを確認してください。
+自動検証が失敗した場合、PM が例外を承認し、手動でライセンスを付与できます。コードを取得して手動で割り当てるには [このファイル](https://docs.google.com/spreadsheets/d/1kORpssdu28RS1GIeE5C-LVzrrKC1iLwEoC3x0_2OnwU/edit?gid=0#gid=0)を使用してください。送付済みとしてマークし、列 E と F を適切に埋めることを確認してください。
 
 新しいクーポンコードを生成するには、`customers-gitlab-com` プロジェクトで Issue を開きます（[例](https://gitlab.com/gitlab-org/customers-gitlab-com/-/work_items/15649)）。クーポンコードは、所属するプログラムに応じて異なるバッチコードを割り当てる必要があります。
 

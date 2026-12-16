@@ -107,5 +107,5 @@ Gainsight に関するサポートチケットを提出するには、2 つの�
 
 ### 役割固有の Gainsight 利用
 
-- Sales がどのように Gainsight を使用するかについての詳細は、[Sales での Gainsight の利用](/handbook/sales/gainsight/account-planning/)ページで見つけることができます。
-- Customer Success Managers がどのように Gainsight を使用するかについての詳細は、[CSM 向けの Gainsight の利用](/handbook/customer-experience/csm/gainsight/)ページで見つけることができます。
+- Sales がどのように Gainsight を使用するかについての詳細は、[Sales での Gainsight の利用](/handbook/sales/gainsight/account-planning/)ページで確認できます。
+- Customer Success Managers がどのように Gainsight を使用するかについての詳細は、[CSM 向けの Gainsight の利用](/handbook/customer-experience/csm/gainsight/)ページで確認できます。

@@ -67,7 +67,7 @@ GitLab の「認定」ステータスを達成するには、候補者はオン�
 
 #### GitLab ユースケース概要
 
-GitLab のユースケースは、**ビジネス価値** のナラティブで関連機能のカテゴリを定義するのに役立ちます。言い換えれば、なぜお客様が GitLab を購入するのか、私たちが何を提供していると考えているのか、ということです。各ユースケースについての詳細は、このページの上部または [about.gitlab.com](https://about.gitlab.com/) のどこからでも、Product ナビゲーションメニューに移動して読むことができます。
+GitLab のユースケースは、**ビジネス価値** のナラティブで関連機能のカテゴリを定義するのに役立ちます。言い換えれば、なぜお客様が GitLab を購入するのか、私たちが何を提供していると考えているのか、ということです。各ユースケースについての詳細は、このページの上部または [about.gitlab.com](https://about.gitlab.com/) のどこからでも、Product ナビゲーションメニューに移動して読めます。
 
 - [Source Code Management](https://about.gitlab.com/solutions/source-code-management/)
 - [Continuous Integration and Deployment/Delivery (CI/CD)](https://about.gitlab.com/solutions/continuous-integration/)

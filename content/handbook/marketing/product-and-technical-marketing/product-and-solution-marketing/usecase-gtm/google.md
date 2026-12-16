@@ -71,7 +71,7 @@ GitLab と Google Cloud は、最新のソフトウェアアプリケーショ�
 
 GitLab は、単一アプリケーションとして提供される完全な DevOps プラットフォームです。Google Cloud は、Anthos、Cloud Run、Google Kubernetes Engine などのクラウドコンピューティングサービスを提供しています。GitLab と Google Cloud を組み合わせることで、最新のソフトウェアアプリケーションを速度、効率、信頼性をもって開発、提供、運用するための統合ソリューションを実現します。
 
-レガシーアプリケーションをコンテナ、サービスメッシュ、マイクロサービスを使用したクラウドネイティブアーキテクチャへ近代化することから、GitOps を使用した複雑な分散アプリケーションの運用まで、GitLab と Google Cloud に任せれば、ビジネスの課題に正面から取り組むことができます。
+レガシーアプリケーションをコンテナ、サービスメッシュ、マイクロサービスを使用したクラウドネイティブアーキテクチャへ近代化することから、GitOps を使用した複雑な分散アプリケーションの運用まで、GitLab と Google Cloud に任せれば、ビジネスの課題に正面から取り組めます。
 
 GitLab と Google Cloud の合同ソリューション機能の全容については、[`https://about.gitlab.com/gcp`](https://about.gitlab.com/partners/technology-partners/google-cloud-platform/) を参照してください。
 

@@ -318,7 +318,7 @@ Canva は、ブランドデザインテンプレートを活用することで�
 **追加のヒント:**
 
 - Canva にいるときは GitLab Enterprise アカウントにログインしていることを確認してください。既存のログインがある場合、誤ったアカウントにログインしやすいためです。
-- 左側のナビゲーションメニューで、自分のデザイン (`Projects`) とチームのデザイン (`GitLab Enterprise`) を切り替えることができます。
+- 左側のナビゲーションメニューで、自分のデザイン (`Projects`) とチームのデザイン (`GitLab Enterprise`) を切り替えられます。
 - Canva の[権限](https://www.canva.com/help/roles-and-permissions/)を変更する必要がある場合は、[Brand Design チームに連絡](/handbook/marketing/brand-experience/brand-creative/#contacting-the-team)してください。アカウントに参加するチームメンバーは自動的に `member` ステータスに設定され、ファイルの編集と共有が許可されます。
 
 ### Canva ブランドレビュープロセス {#canva-brand-review-process}
@@ -329,7 +329,7 @@ Canva は、ブランドデザインテンプレートを活用することで�
 
 ### ファイルとフォルダ {#files-and-folders}
 
-フォルダには、Canva デザインファイル、サブフォルダ、デバイスからアップロードしたアセットを含めることができます。フォルダを作成すると、`Projects` の下のフォルダにデフォルトで保存されます。組織の他の人がフォルダを表示および/または編集するには、フォルダを GitLab Enterprise と手動で共有する必要があります。
+フォルダには、Canva デザインファイル、サブフォルダ、デバイスからアップロードしたアセットを含められます。フォルダを作成すると、`Projects` の下のフォルダにデフォルトで保存されます。組織の他の人がフォルダを表示および/または編集するには、フォルダを GitLab Enterprise と手動で共有する必要があります。
 
 - 左側のナビゲーションメニューから `Projects` を選択 > `Folder` にホバー > `three dots` をクリック > `Share` > GitLab Enterprise ドロップダウンから `eye icon` (閲覧アクセス) または `pencil icon` (編集アクセス) を選択
 
@@ -382,13 +382,13 @@ Canva は、ブランドデザインテンプレートを活用することで�
 
 - デザインに写真を追加する必要がある場合、Elements タブに表示される Canva の写真ではなく、私たちの[フォトライブラリ](https://drive.google.com/drive/folders/1VHErs-KSNX1FIIVgXJR3OmIzwU7M4E1M?usp=sharing)からの承認された画像を使用するのが最適です。
 - 画像を選択して配置するときは、私たちの[写真ガイドライン](https://design.gitlab.com/brand-design/photography/)を参照してください。
-  - 追加のオプションが必要な場合、Brand Design チームに[Adobe Stock](https://stock.adobe.com/)から画像をソースしてもらうリクエストを行うことができます。
+  - 追加のオプションが必要な場合、Brand Design チームに[Adobe Stock](https://stock.adobe.com/)から画像をソースしてもらうリクエストを行えます。
 
 **レイアウトと整列**
 
 - ファイルに Canva の推奨される余白間隔を使用してください。これらは、デザイン内で要素を移動するときにマゼンタの線として表示されます。
 - 破線のマゼンタの線が、要素同士が整列している場合にハイライトされます。
-- 項目は、ツールバーのツールを使用して、固定、グループ化、整列、反転、回転、スケール、レイヤー化することができます。
+- 項目は、ツールバーのツールを使用して、固定、グループ化、整列、反転、回転、スケール、レイヤー化できます。
 
 **エクスポート**
 

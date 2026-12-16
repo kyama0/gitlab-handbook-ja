@@ -50,11 +50,11 @@ lastmod: "2024-06-06T07:14:15+00:00"
 
 ### GitLab
 
-このイニシアチブで行われている作業は、[gitlab-com](https://gitlab.com/gitlab-com) グループで見つけることができます。この作業に関連する Issue、エピック、マージリクエストは、[ユーザーエンゲージメント](https://gitlab.com/groups/gitlab-com/-/labels?subscribed=&search=User+engagement) ラベルでラベル付けされています。
+このイニシアチブで行われている作業は、[gitlab-com](https://gitlab.com/gitlab-com) グループで見つけられます。この作業に関連する Issue、エピック、マージリクエストは、[ユーザーエンゲージメント](https://gitlab.com/groups/gitlab-com/-/labels?subscribed=&search=User+engagement) ラベルでラベル付けされています。
 
 ### 戦略ドキュメント
 
-貢献者目標達成のための全体的な戦略ドキュメントは、**Strategy to increase 10x Community Contributors** で検索することで Google Drive で見つけることができます。この作業は、Quality プロジェクトの [エピック](https://gitlab.com/groups/gitlab-com/quality/-/epics?state=opened&page=1&sort=start_date_desc&label_name[]=User+engagement) にも分解されています。
+貢献者目標達成のための全体的な戦略ドキュメントは、**Strategy to increase 10x Community Contributors** で検索することで Google Drive で見つけられます。この作業は、Quality プロジェクトの [エピック](https://gitlab.com/groups/gitlab-com/quality/-/epics?state=opened&page=1&sort=start_date_desc&label_name[]=User+engagement) にも分解されています。
 
 ### Slack
 

@@ -172,7 +172,7 @@ GitLab の全体的な[コミュニケーションガイドライン](/handbook/
 
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
-ほとんどのチームミーティングは録画されており、[こちら](https://drive.google.com/drive/u/1/folders/1GDkvqVhimLDnX744eh9YS6_qHhKRafmJ) で見つけることができます。
+ほとんどのチームミーティングは録画されており、[こちら](https://drive.google.com/drive/u/1/folders/1GDkvqVhimLDnX744eh9YS6_qHhKRafmJ)で確認できます。
 
 - 隔週 - キャンペーンチームコネクトコール（隔回ごとに AMER/EMEA と EMEA/APAC）
 - 月次 - マーケティング全体ミーティング（マーケティング全員）
@@ -270,7 +270,7 @@ GitLab の全体的な[コミュニケーションガイドライン](/handbook/
 
 キャンペーンプロジェクトでは、以下の Issue テンプレートを使用して作業をリクエストしていただくようお願いします。これらのテンプレートは、リクエストをトリアージするために必要な情報と詳細をより明確に示します。
 
-タイムラインに関する注意: キャンペーンチームは、キャンペーン戦略、実行、最適化に焦点を当てています。チームメンバーのマイルストーンは、MQL と SAO を促進するための作業に焦点を当てており、リクエストは帯域幅が許す限り、キャンペーンチームマネージャーの裁量でコミットされます。
+対応時期についての注意点です。Campaigns チームは、キャンペーンの戦略立案、実施、最適化に力を入れています。チームメンバーのマイルストーンでは MQL と SAO の獲得につながる作業を優先し、依頼についてはチームの余力を踏まえて Campaign Team Manager が引き受けるかどうかを判断します。
 
 - [request-email-followup](https://gitlab.com/gitlab-com/marketing/demand-generation/campaigns/-/issues/new?issuable_template=request-email-followup) - これらは Verticurl にトリアージされます
 - [request-email-invitation](https://gitlab.com/gitlab-com/marketing/demand-generation/campaigns/-/issues/new?issuable_template=request-email-invitation) - これらは Verticurl にトリアージされます
