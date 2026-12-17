@@ -1,11 +1,11 @@
 ---
 title: 私たちの働き方（CorpSec）
 upstream_path: /handbook/security/corporate/how-we-work/
-upstream_sha: 000b58dcbc2a482a76ad9c605d66f7a602ebfd63
-translated_at: "2026-11-16T21:05:36+00:00"
+upstream_sha: a5274f2fd457e285bb03a47184a31de9b0ce1497
+translated_at: "2026-12-18T06:09:45+09:00"
 translator: claude
 stale: false
-lastmod: "2026-11-16T14:31:44+01:00"
+lastmod: "2026-12-17T02:40:16Z"
 ---
 
 私たちには 4 つの働き方のアプローチがあります：
@@ -201,12 +201,6 @@ classDef fuchsia fill:#f0abfc,stroke:#c026d3,stroke-width:1px;
 <td><a target="_blank" href="https://gitlab.com/gitlab-com/gl-security/corp/issue-tracker/-/issues/?assignee_username%5B%5D=eriklentz-gl">Issue</a> - <a target="_blank" href="https://gitlab.com/groups/gitlab-com/gl-security/corp/-/boards/7606111?assignee_username=eriklentz-gl">カンバン</a> - <a target="_blank" href="https://gitlab.com/groups/gitlab-com/gl-security/corp/-/boards/7606111?assignee_username=eriklentz-gl&iteration_id=Current&iteration_cadence_id=1053644">現在のイテレーション</a></td>
 <td><a target="_blank" href="https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/?assignee_username%5B%5D=eriklentz-gl">ARs</a></td>
 <td><a target="_blank" href="https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests?scope=all&state=all&author_username=eriklentz-gl">公開</a> - <a target="_blank" href="https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests?scope=all&state=all&author_username=eriklentz-gl">社内</a></td>
-</tr>
-<tr>
-<td><a href="https://gitlab.com/jacobdwaters">Jacob Waters</a></td>
-<td><a target="_blank" href="https://gitlab.com/gitlab-com/gl-security/corp/issue-tracker/-/issues/?assignee_username%5B%5D=jacobdwaters">Issue</a> - <a target="_blank" href="https://gitlab.com/groups/gitlab-com/gl-security/corp/-/boards/7606111?assignee_username=jacobdwaters">カンバン</a> - <a target="_blank" href="https://gitlab.com/groups/gitlab-com/gl-security/corp/-/boards/7606111?assignee_username=jacobdwaters&iteration_id=Current&iteration_cadence_id=1053644">現在のイテレーション</a></td>
-<td><a target="_blank" href="https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/?assignee_username%5B%5D=jacobdwaters">ARs</a></td>
-<td><a target="_blank" href="https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests?scope=all&state=all&author_username=jacobdwaters">公開</a> - <a target="_blank" href="https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests?scope=all&state=all&author_username=jacobdwaters">社内</a></td>
 </tr>
 <tr>
 <td><a href="https://gitlab.com/jwong6">Jenny Wong</a></td>

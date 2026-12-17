@@ -2,9 +2,9 @@
 title: "報告と測定"
 description: Co-Create & Community Engineering チームが成長の成果を測定し、進捗を報告し、成果の解釈に役立つ指標やダッシュボードを使用する方法
 upstream_path: /handbook/marketing/developer-relations/engineering/reporting/
-upstream_sha: "c376e869c4e8737e946fb52ff739963c44730e6d"
-lastmod: "2026-11-25T21:03:52Z"
-translated_at: "2026-11-26T08:06:15+09:00"
+upstream_sha: "a5274f2fd457e285bb03a47184a31de9b0ce1497"
+lastmod: "2026-12-17T16:58:00Z"
+translated_at: "2026-12-18T06:08:32+09:00"
 translator: codex
 stale: false
 ---
@@ -39,7 +39,7 @@ OKR は公開していません。
 | 段階 | 例 | 何がわかるか |
 |---|---|---|
 | **認知** | リーチ、コントリビュータープラットフォームへの訪問、応募。 | 関心を早い段階で示す兆候です。価値のあるコントリビューションや顧客アカウントの成長の根拠にはなりません。 |
-| **オンボーディングとコントリビューション支援** | 完了したオンボーディング用 Issue、Co-Create ワークショップ、コントリビューターによる初回のコントリビューション。 | 完了したオンボーディング用 Issue とワークショップは活動の指標です。その後にコントリビューションが行われたことまではわかりません。初回のコントリビューションは、取り組みを始めてから実際にコントリビュートするまでの進展を示します。その価値を示すには、別途根拠が必要です。 |
+| **初回のコントリビューションに向けた支援** | 完了したオンボーディング用 Issue、Co-Create ワークショップ、コントリビューターによる初回のコントリビューション。 | 完了したオンボーディング用 Issue とワークショップは活動の指標です。その後にコントリビューションが行われたことまではわかりません。初回のコントリビューションは、取り組みを始めてから実際にコントリビュートするまでの進展を示します。その価値を示すには、別途根拠が必要です。 |
 | **コントリビューション** | 価値のあるコントリビューションや協力の継続。 | コントリビューションが継続している根拠になります。価値は件数と切り離して評価します。 |
 
 アドボカシーはジャーニーのどの段階でも認知を広げられます。
@@ -76,7 +76,7 @@ KPI と PI の記録は測定対象を示します。デリバリー作業の親
 デリバリーに関するすべての Issue とエピックは、直接、または子エピックを介して、次のエピックのいずれかの下に置きます。
 
 - [認知（54）](https://gitlab.com/groups/gitlab-org/developer-relations/contributor-success/-/work_items/54)
-- [オンボーディングとコントリビューション支援（56）](https://gitlab.com/groups/gitlab-org/developer-relations/contributor-success/-/work_items/56)
+- [初回のコントリビューションに向けた支援（56）](https://gitlab.com/groups/gitlab-org/developer-relations/contributor-success/-/work_items/56)
 - [コントリビューション（57）](https://gitlab.com/groups/gitlab-org/developer-relations/contributor-success/-/work_items/57)
 - [アドボカシー（58）](https://gitlab.com/groups/gitlab-org/developer-relations/contributor-success/-/work_items/58)
 - [目標外の取り組み（59）](https://gitlab.com/groups/gitlab-org/developer-relations/contributor-success/-/work_items/59)

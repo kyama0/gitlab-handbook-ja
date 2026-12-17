@@ -3,9 +3,9 @@ title: Support Leader on the Hook (SLOTH 🦥) の役割
 category: On-call
 description: "Support Engineering における Support Leader on the Hook (SLOTH 🦥) ローテーションの役割と責任を説明します"
 upstream_path: /handbook/support/workflows/support-leader-on-the-hook/
-upstream_sha: "01f835f06db20910292a19bbc4a918173612b28d"
-lastmod: "2026-12-14T14:25:13+11:00"
-translated_at: "2026-12-14T21:05:23+00:00"
+upstream_sha: "a5274f2fd457e285bb03a47184a31de9b0ce1497"
+lastmod: "2026-12-17T20:59:22+08:00"
+translated_at: "2026-12-17T21:11:31.826644+00:00"
 translator: claude
 stale: false
 ---
@@ -193,7 +193,7 @@ Zendesk で [`Support::Managers::Trigger manual emergency`](https://gitlab.com/s
 
 ### 侵害されたインスタンス {#compromised-instances}
 
-[侵害されたインスタンス](/handbook/support/workflows/customer_emergencies_workflows#sirt-emergencies)の場合、通話を提案する前に SLOTH に連絡するよう Support Engineer にアドバイスしています。
+[侵害されたインスタンス](/handbook/support/workflows/customer_emergencies_workflows#security-emergencies)の場合、通話を提案する前に SLOTH に連絡するよう Support Engineer にアドバイスしています。
 
 このようなケースにおける Support の役割は、お客様ができるだけ早く正常に動作する既知の状態に戻れるよう支援することです。最も早い経路は、以前の既知の良好な状態に復元することです（多くの場合バックアップから復元）。インスタンスがこの状態にあるお客様には他の懸念事項もあり、感情的に高ぶっている可能性が高いです：
 

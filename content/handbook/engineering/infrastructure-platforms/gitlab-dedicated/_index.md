@@ -1,11 +1,11 @@
 ---
 title: "GitLab Dedicated グループ"
 upstream_path: /handbook/engineering/infrastructure-platforms/gitlab-dedicated/
-upstream_sha: 28ae6b00c1474f6f7a903a7cf3c8a36a1963edb6
-translated_at: "2026-12-07T06:04:44+09:00"
+upstream_sha: a5274f2fd457e285bb03a47184a31de9b0ce1497
+translated_at: "2026-12-18T06:06:58+09:00"
 translator: codex
 stale: false
-lastmod: "2026-12-06T03:27:28Z"
+lastmod: "2026-12-17T13:16:42Z"
 ---
 
 ![GitLab Dedicated グループロゴ](/images/engineering/infrastructure-platforms/gitlab-dedicated/dedicated_team_logo.png)
@@ -47,7 +47,7 @@ GitLab のモジュール開発チームが私たちに頼らず Dedicated 向�
 
 マネージャー： {{< member-by-gitlab "cstankaitis" >}} · Tech Lead： {{< member-by-gitlab "mhuseinbasic" >}}
 
-{{< member-and-role-by-gitlab "cstankaitis" "mhuseinbasic" "vihangk" "pshetty6" "jbowe" >}}
+{{< member-and-role-by-gitlab "cstankaitis" "mhuseinbasic" "maali2" "vihangk" "pshetty6" "jbowe" >}}
 
 #### Platform Resilience
 
@@ -188,7 +188,7 @@ GitLab Dedicated チームと連携するには：
 
 ### テナント環境の設定変更の処理
 
-顧客はプロダクション環境で Dedicated インスタンスを使用できるようになる前に、その設定をカスタマイズする必要があります。
+お客様が Dedicated インスタンスを本番環境で使い始める前に、設定をカスタマイズできるようにする必要があります。
 これらのカスタマイズには、IP 許可リストやクラウド固有のプライベートネットワーク設定などのインフラレベルの設定、および現在管理 UI でセルフサービスできない SAML 設定変更などの GitLab アプリケーション設定など、[Dedicated でサポートされている機能](https://docs.gitlab.com/ee/subscriptions/gitlab_dedicated/#available-features) の設定変更が含まれます。
 
 Dedicated 内で現在サポートされていない機能をリクエストするには、[機能リクエスト Issue テンプレート](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/.gitlab/issue_templates/feature_request.md) を使用して機能リクエストを作成する必要があります。より広範な GitLab アプリケーションの機能をリクエストするには、[機能提案](https://gitlab.com/gitlab-org/gitlab/-/blob/master/.gitlab/issue_templates/Feature%20Proposal%20-%20lean.md) テンプレートを使用できます。

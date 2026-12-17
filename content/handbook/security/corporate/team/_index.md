@@ -1,11 +1,11 @@
 ---
 title: CorpSec チームディレクトリ
 upstream_path: /handbook/security/corporate/team/
-upstream_sha: 37ce9f1fc6cb7cd8a0a8cf470c0de27d2cb53329
-translated_at: "2026-10-24T21:08:36.079799+00:00"
+upstream_sha: a5274f2fd457e285bb03a47184a31de9b0ce1497
+translated_at: "2026-12-18T06:09:45+09:00"
 translator: claude
 stale: false
-lastmod: "2026-10-23T12:38:14-05:00"
+lastmod: "2026-12-17T02:40:16Z"
 ---
 
 Corporate Security 部門は、チームメンバーと一時的なサービスプロバイダー（契約社員、ベンダーなど）向けのテックサポート[ヘルプデスクサービス](/handbook/eta/corporate-it/end-user-services)と、私たちが管理する社内システムの構成管理[エンジニアリング](/handbook/security/corporate/engineering/)を提供します。
@@ -66,23 +66,6 @@ Corporate Security 部門は、チームメンバーと一時的なサービス�
 <i class="fas fa-earth-americas" style="padding-right: 5px;"></i>AMER<br>
 <i class="fas fa-address-card" style="padding-right: 5px;"></i><code>elentz</code><br>
 <i class="fa-brands fa-gitlab" style="padding-right: 5px;"></i><a target="_blank" href="https://gitlab.com/eriklentz-gl">@eriklentz-gl</a>
-</small>
-</td>
-<td><small>
-<i class="fas fa-address-card" style="padding-right: 5px;"></i><code>corpsec_eng_identity</code>
-</small></td>
-<td><small>
-<i class="fa-brands fa-gitlab" style="padding-right: 5px;"></i><a target="_blank" href="https://gitlab.com/groups/gitlab-com/gl-security/corp/identity">@gitlab-com/gl-security/corp/identity</a><br>
-</small></td>
-</tr>
-<!-- Team Member -->
-<tr>
-<td>
-<a href="https://gitlab.com/jacobdwaters"><div style="display: inline-block; vertical-align: top;"><img class="avatar" src="/images/team/jacobdwaters.png" style="max-width: 50px !important; width: 50px !important; max-height: 50px !important; height: 50px !important;" alt="Jacob Waters"></div><div style="display: inline-block; vertical-align: top">Jacob Waters</a><br>
-<small>
-<i class="fas fa-earth-americas" style="padding-right: 5px;"></i>AMER<br>
-<i class="fas fa-address-card" style="padding-right: 5px;"></i><code>jwaters</code><br>
-<i class="fa-brands fa-gitlab" style="padding-right: 5px;"></i><a target="_blank" href="https://gitlab.com/jacobdwaters">@jacobdwaters</a>
 </small>
 </td>
 <td><small>
@@ -226,7 +209,7 @@ CORPSEC_SVC["<b>Corporate Security (CorpSec)</b><br><i><b>Engineering Managers:<
 
 
 CORPSEC_ENG_DEVICE["<b>CorpSec Devices</b><br><i><b>Eng Manager:</b> Lenny Vaknine</i><br><i><b>Engineers:</b> Nathaniel, Peter, Steve</i><br><br>Fleet MDM<br>Google Chrome<br>Mobile Devices<br>NordLayer VPN<br>Okta Verify<br>SentinelOne EDR<br>Software Version Updates<br>YubiKey"]:::fuchsia
-CORPSEC_ENG_IDENTITY["<b>Identity Engineering</b><br><i><b>Eng Manager:</b> David Zhu</i><br><i><b>Engineers:</b> Andrew, Erik, Jacob,<br>Jenny, Madison, Vlad</i><br><br>1Password<br>ABAC and RBAC<br>ARs and IAM (AWS/Azure/GCP)<br>AuthN and AuthZ Policies<br>GitLab.com IAM Policies<br>Google Workspace<br>Identity Governance (IGA)<br>No Code Automation<br>Okta Configuration<br>Onboarding<br>Offboarding<br>Role Entitlements<br>Sandbox Cloud<br>Service Accounts<br>Slack"]:::fuchsia
+CORPSEC_ENG_IDENTITY["<b>Identity Engineering</b><br><i><b>Eng Manager:</b> David Zhu</i><br><i><b>Engineers:</b> Andrew, Erik, Jenny,<br>Madison, Vlad</i><br><br>1Password<br>ABAC and RBAC<br>ARs and IAM (AWS/Azure/GCP)<br>AuthN and AuthZ Policies<br>GitLab.com IAM Policies<br>Google Workspace<br>Identity Governance (IGA)<br>No Code Automation<br>Okta Configuration<br>Onboarding<br>Offboarding<br>Role Entitlements<br>Sandbox Cloud<br>Service Accounts<br>Slack"]:::fuchsia
 
 
 classDef slate fill:#cbd5e1,stroke:#475569,stroke-width:1px;
@@ -262,7 +245,6 @@ subgraph "Identity Engineering"
 DZHU["David Zhu<br>Manager<br>(Identity)"]:::orange
 ARISHWAIN["Andrew Rishwain"]:::fuchsia
 ELENTZ["Erik Lentz"]:::fuchsia
-JWATERS["Jacob Waters"]:::fuchsia
 JWONG["Jenny Wong"]:::fuchsia
 MSPRY["Madison Spry"]:::fuchsia
 VSTOIANOVICI["Vlad Stoianovici"]:::fuchsia
@@ -278,7 +260,6 @@ LVAKNINE --- SSAGAN
 
 DZHU --- ARISHWAIN
 DZHU --- ELENTZ
-DZHU --- JWATERS
 DZHU --- JWONG
 DZHU --- MSPRY
 DZHU --- VSTOIANOVICI

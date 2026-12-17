@@ -2,9 +2,9 @@
 title: "Database Excellence ステージ"
 description: "Database Excellence セクションは、GitLab のデータベースがスケールにおいて確実に稼働することを保証しながら、すべてのデータストアにわたるデータアーキテクチャ、配置、ライフサイクル管理についてチームが情報に基づいた意思決定を行えるようにします。"
 upstream_path: /handbook/engineering/data-engineering/database-excellence/
-upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
-lastmod: "2026-12-10T16:46:06-05:00"
-translated_at: "2026-12-11T22:15:33+09:00"
+upstream_sha: "a5274f2fd457e285bb03a47184a31de9b0ce1497"
+lastmod: "2026-12-17T14:36:31Z"
+translated_at: "2026-12-18T06:06:07+09:00"
 translator: codex
 stale: false
 ---
@@ -41,17 +41,15 @@ GitLab.com と GitLab を自ら運用するお客様の両方で、GitLab のデ
 * データベースのパフォーマンス問題が本番環境に到達する前に防止する
 * データライフサイクルのベストプラクティスを確立し維持する
 
-{{< group-by-slugs alexander-sosna amritasinha l.rosa mattkasa maximeorefice panoskanell praba.m7n vporalla >}}
-
-<span id="self-managed-database-experience"></span>
+{{< group-by-slugs alexander-sosna amritasinha ddippolito1 l.rosa mattkasa maximeorefice panoskanell praba.m7n vporalla >}}
 
 ### Self-Managed Database {#self-managed-database}
 
-[Self-Managed Database](/handbook/engineering/data-engineering/database-excellence/self-managed-database/)グループは、Self-Managed のお客様に、データベースの状態の可視性、より高速なデータベースマイグレーション、アップグレードにかかる時間の予測を提供します。
+<span id="self-managed-database-experience"></span>[Self-Managed Database](/handbook/engineering/data-engineering/database-excellence/self-managed-database/)グループは、Self-Managed のお客様に、データベースの状態の可視性、より高速なデータベースマイグレーション、アップグレードにかかる時間の予測を提供します。
 
 優先事項:
 
-* アップグレード前にデータベースの整合性を、アップグレードの間にデータベースの健全性をチェックする
+* アップグレード前にデータベースの整合性を、次のアップグレードまでの期間にデータベースの健全性をチェックする
 * すべてのマイグレーションを、お客様に届く前にデータを使ってテストする
 * インスタンス自体のデータに基づき、アップグレードにかかる時間を予測する
 * マイグレーションを依存関係の順序で実行し、中間バージョンで停止することなくアップグレードを短縮する

@@ -3,11 +3,11 @@ title: "Snowflake ウェアハウス最適化"
 description: ""
 math: true
 upstream_path: "/handbook/enterprise-data/platform/snowflake-benchmarking-guide/"
-upstream_sha: "d638a3d5418a620365f135648ea547e0992abbf1"
-translated_at: "2026-04-29T00:00:00Z"
+upstream_sha: "a5274f2fd457e285bb03a47184a31de9b0ce1497"
+translated_at: "2026-12-18T06:08:32+09:00"
 translator: claude
 stale: false
-lastmod: "2026-01-15T08:13:36-08:00"
+lastmod: "2026-12-17T13:27:51-07:00"
 ---
 
 ## クイックサマリー
@@ -129,7 +129,7 @@ $$
 
 私たちの場合、両方のバランスを見つけたいため、以前に確立したガイドラインを使用します:
 
-> **ウェアハウスは、次のサイズが小さいウェアハウスと比較したとき、クエリの実行時間が 40% 未満の場合は効率的と見なします。**
+> **1 段階小さいウェアハウスと比べてクエリの実行時間が 40% 短縮されれば、そのウェアハウスは効率的と見なします。**
 
 この場合、クエリの実行時間が 40% 短縮されており、「効率的」と見なされる閾値にちょうど達しているため、「S」ウェアハウスを選ぶべきです。
 
@@ -376,9 +376,9 @@ ALTER SESSION SET USE_CACHED_RESULT = FALSE;
 
 前置きセクションで述べたように、`non-product` dbt タスク内のすべてのモデルを適切にサイジングするベンチマークが[このベンチマーク Issue](https://gitlab.com/gitlab-data/analytics/-/issues/21802#note_2174248992) に従って実施されました。最小のモデルを適切にサイジングしても、これらのタイプのモデルが実行内のモデルの 90% 以上を占めているにもかかわらず、大幅なコスト削減にはつながらない（まったくつながらない場合もある）ことが示されています。
 
-したがって、`dbt.py` DAG のコンテキストでは、最も高コストのモデルに対してベンチマークが最も価値があります。Snowflake の [query_attribution](https://docs.snowflake.com/sql-reference/account-usage/query_attribution_history) テーブルを使用してこれらのモデルを見つけられます。
+そのため、`dbt_daily` DAG では、コストが最も高いモデルを対象にベンチマークを実施すると、最も大きな効果が得られます。こうしたモデルは、Snowflake の [query_attribution](https://docs.snowflake.com/sql-reference/account-usage/query_attribution_history) テーブルで特定できます。
 
-上記の注意点は、本番の `dbt.py` DAG 以外の環境でも dbt モデルを実行することです:
+ただし、私たちは本番の `dbt_daily` DAG 以外でも、次のような環境で dbt モデルを実行しています。
 
 - ローカル
 - CI ジョブ

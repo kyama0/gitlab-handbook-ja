@@ -3,11 +3,11 @@ title: 緊急事態例外ワークフロー
 category: On-call
 description: "いくつかの例とともに緊急事態の例外プロセスを説明します"
 upstream_path: /handbook/support/workflows/emergency_exception_workflow/
-upstream_sha: 47fdb6582389288bed0f04a23aa5d972c3ce1ff5
-translated_at: "2026-05-08T21:00:00Z"
+upstream_sha: "a5274f2fd457e285bb03a47184a31de9b0ce1497"
+translated_at: "2026-12-17T21:11:31.823601+00:00"
 translator: claude
 stale: false
-lastmod: "2026-02-05T23:38:57+11:00"
+lastmod: "2026-12-17T20:59:17+08:00"
 ---
 
 ## はじめに
@@ -28,7 +28,7 @@ lastmod: "2026-02-05T23:38:57+11:00"
 1. 問題が顧客のビジネスに即時の監査問題を引き起こす
 1. 問題が顧客のビジネスに即時のセキュリティリスクを引き起こす
 
-### 例外として認められる（または認められない）状況の例
+### 例外として認められる（または認められない）状況の例 {#examples-of-situations-that-might-or-might-not-qualify-for-an-exception}
 
 以下は、顧客が GitLab サポートに緊急事態として送信する可能性のある問題のサンプルリストです。各問題について、緊急事態として認められる、または認められないバリエーションを説明し、私たちの判断の簡単な要約を提供します。
 
@@ -93,7 +93,7 @@ lastmod: "2026-02-05T23:38:57+11:00"
 
 #### GitLab.com に影響するセキュリティインシデント
 
-- **緊急**: パスワードまたはトークンが漏洩または公開されており、顧客の GitLab.com リソースへの不正アクセスを許可する可能性があります。このタイプの緊急事態を処理するには [GitLab.com SIRT 緊急事態ワークフロー](customer_emergencies_workflows.md#gitlabcom-sirt-emergency) に従ってください。
+- **緊急**: パスワードやトークンの漏洩または露出により、顧客の GitLab.com リソースに不正にアクセスされるおそれがあります。このタイプの緊急事態を処理するには [GitLab.com のセキュリティ緊急対応ワークフロー](customer_emergencies_workflows.md#gitlabcom-security-emergency)に従ってください。
 - **判断理由**: セキュリティインシデントは、不正アクセスとデータ侵害の可能性を防止または制限するために、サポートからの即時対応を必要とします。
 
 #### GitLab Duo Pro/Enterprise 機能が利用できない
@@ -102,7 +102,7 @@ lastmod: "2026-02-05T23:38:57+11:00"
 - **緊急事態ではない**: GitLab Duo Core の Issue、または GitLab Duo Pro/Enterprise の Issue でビジネス影響が最小限、もしくは顧客がブロック解除のために即座に実装できる実行可能な回避策がある
 - **判断理由**: 顧客は GitLab Duo Pro/Enterprise を追加サービスとして特に支払っているため、利用できないことは支払った投資とサービスの期待に直接影響します
 
-### 緊急事態ではない状況
+### 緊急事態ではない状況 {#situations-that-are-not-emergencies}
 
 #### サードパーティ統合が機能していない
 

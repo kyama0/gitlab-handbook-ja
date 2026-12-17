@@ -2,11 +2,11 @@
 title: "契約、バックグラウンドスクリーニング、試用期間、PIAA (Proprietary Information and Assignment Agreement)"
 description: "GitLab の契約情報および関連する手順。"
 upstream_path: /handbook/people-group/contracts-probation-periods/
-upstream_sha: 000b58dcbc2a482a76ad9c605d66f7a602ebfd63
-translated_at: "2026-11-16T21:06:51+00:00"
+upstream_sha: a5274f2fd457e285bb03a47184a31de9b0ce1497
+translated_at: "2026-12-18T06:09:45+09:00"
 translator: claude
 stale: false
-lastmod: "2026-11-16T10:21:04+01:00"
+lastmod: "2026-12-04T16:30:22+01:00"
 ---
 
 ## 契約テンプレート
@@ -119,7 +119,7 @@ GitLab は、他のオープンソースプロジェクトを含む、GitLab の
 
 雇用契約が 2017 年 11 月より前に作成された場合、PIAA 契約の修正を作成しており、[こちら](https://docs.google.com/document/d/1oEfDCIht7Vy6KdcGXWPHZBUXLUUZS9hsvYnOYhQjllg/edit)で確認できます。PIAA の 2A セクションを修正します。[Compass](https://app.serval.com/new-request) を通じて People Operations チームに連絡してください。署名のために文書を完成させ、ステージングします。修正は、最初にチームメンバーによって署名され、次に必要な Company signatory によって署名されます。
 
-### 外部雇用（有給または無給）、プロジェクト、潜在的に矛盾する活動
+### 外部雇用（有給または無給）、プロジェクト、潜在的に矛盾する活動 {#outside-employment-paid-or-unpaid-projects-and-potentially-conflicting-activities}
 
 GitLab は、休息と休暇が生産的であることを認識し、チームメンバーがリラックスし、燃え尽き症候群を回避するために時間を取ることを推奨しています。ただし、GitLab は、個別の雇用契約に別段の定めがない限り、一部のチームメンバーが勤務時間外に外部雇用（有給または無給）、プロジェクト、および/または潜在的に矛盾する活動（ここではまとめて「外部活動」と呼びます）に従事したい場合があることも理解しています。
 
@@ -141,7 +141,7 @@ GitLab の [Internal Acceptable Use Policy](/handbook/legal/acceptable-use-polic
 1. 推薦段階で、Recruiter は候補者に以下を尋ねるフォームの記入を依頼します:
 外部雇用、プロジェクト、活動の開示、および
 PIAA にリストすべき発明やサイドプロジェクト。
-1. 候補者が完了したフォームで外部雇用、プロジェクト、活動を開示した場合、CES は採用マネージャーに承認の通知を行い、`teammemberrelations@gitlab.com` の Team Member Relations を可視性とアプリケーションの一貫性確保のためのレビューのために CC に含めます。
+1. 候補者が記入済みのフォームで外部雇用、プロジェクト、活動を開示した場合、CES は採用マネージャーに承認を依頼します。Team Member Relations にも情報を共有し、基準が一貫して適用されているか確認してもらうため、`teammemberrelations@gitlab.com` を CC に入れます。
 **採用マネージャーに提供する必要のある情報:**
     - 外部雇用、プロジェクト、活動の名前
     - プロジェクトに関与する GitLab クライアントと関与の範囲（該当する場合、使用される技術スタックを含めてください）
@@ -221,11 +221,10 @@ GitLab チームメンバーが GitLab アカウントを使用する承認済�
 
 ## オランダ更新プロセス {#netherlands-renewal-process}
 
-1. 契約終了の 2 ヶ月前、HR Savvy が People Operations チームメンバーのメールアドレスにメールを送信します。
-1. 契約更新の割り当てを担当する People Operations チームメンバーが、契約更新プロセスの完了のために People Operations チームのメンバーを割り当てます。
+1. 契約終了の 2 ヶ月前に、HR Savvy が People Operations にメールを送り、Compass でチケットを作成します。
 1. People Operations チームメンバーは、チームメンバーの契約詳細を People Operations Task [Tracker](https://docs.google.com/spreadsheets/d/1Z45eOZ2rCRIKgGae3eOKQ8lhIbAPikSs5gLz3V8Kh9U/edit?ts=5e7a2c42#gid=84302455) の Netherlands Contracts タブの下に追加します。
-1. People Operations チームメンバーは、チームメンバーの契約終了の 2 ヶ月前に、チームメンバーのマネージャーから承認をリクエストするため、[この Compass Job Aid](https://docs.google.com/document/d/1hm707ieQVskaRhBl_89AHq-V3wXbsaiSbYmCiFF3_40/edit) に従います。
-1. GitLab は、開始時に 1 つの 12 ヶ月の有期契約を提供します。1 年間の有期契約後、チームメンバーが良好な状態である場合、会社での 2 年目から無期契約が付与されます。最初の有期契約終了後、異動により 1 年以上 GitLab に在籍しているチームメンバーには、無期契約が付与されます。
+1. [Compass の自動化機能](https://gitlab.serval.com/PEOPLE/development/reviews?review=d98fa7f3-cb8e-4537-bb02-ab3511f0993b&nav=catalyst)が、チケット上でマネージャーに承認を求めます。
+1. GitLab は、開始時に 1 つの 12 ヶ月の有期契約を提供します。1 年間の有期契約後、チームメンバーが良好な状態である場合、会社での 2 年目から無期契約が付与されます。異動により最初の有期契約が終了した後、GitLab での勤続期間が 1 年を超えているチームメンバーには、無期契約が付与されます。
 1. マネージャーには、チームメンバーのパフォーマンスを評価するための 2 週間があります。
 
 - パフォーマンスに満足している場合、マネージャーは People Operations チームに無期契約を延長するよう通知します。
@@ -244,7 +243,7 @@ GitLab チームメンバーが GitLab アカウントを使用する承認済�
 - 注: 2 回目の[試用期間](#probation-period)は、チームメンバーの新しい契約が[まったく新しい役割](https://wsadvocaten.nl/probationary-period-netherlands-dismissal/)の開始を反映する場合にのみ実装する必要があります。契約が現在の役割における雇用の単なる継続である場合、2 回目の試用期間は適用すべきではありません。
 - 善行証明書（certificate of good conduct）に関する文言を削除します。これは最初のオランダ契約の一部としてすでに要求されているためです。
 
-1. People Operations チームメンバーは、[GitLab signatory](/handbook/hiring) およびチームメンバーが署名するために、Docusign を通じて契約をステージングします。署名されたら、hr@savvy-group.eu を 'Receive a copy' に追加します。
+1. People Operations の担当者は、[GitLab の署名者](https://docs.google.com/document/d/1K3j3BE17ip8Bt7i6wTtU_oZGFE2gsCagntbiSJpKWA0/edit?tab=t.0#heading=h.n2154lhe0333)とチームメンバーが署名できるよう、DocuSign で契約書を準備します。署名が完了したら、「Receive a copy」に <hr@savvy-group.eu> を追加してください。
 
 - 別の一時的な契約が発行される場合、[これらのステップ](https://gl-people-operations.gitlab.io/internal-handbook/people_connect/lead/#netherlands-renewal-process---temporary-contracts)に従い、DocuSign を通じて契約を送信する際に、言及されているメッセージを含めます
 
@@ -259,7 +258,7 @@ GitLab チームメンバーが GitLab アカウントを使用する承認済�
 
 1. オランダのチームメンバーのベストプラクティスは、無期契約に移行する前に 1 年の有期契約を 1 つ発行することです。1 年の有期契約の完了後、無期契約に移行します。
 
-1. GitLab は、契約のタイプを決定する際、異動時のチームメンバーの全在職期間を考慮します。チームメンバーが[オランダへの異動および移民を要求](/handbook/people-group/visas/#right-to-immigrate-to-the-netherlands)する前の通常の 1 年の GitLab 在職期間により、チームメンバーが GitLab に 1 年以上在籍している場合、ベストプラクティスの手順は、マネージャーの承認を得て、チームメンバーに無期契約を付与することです。
+1. GitLab は、契約のタイプを決定する際、異動時のチームメンバーの全在職期間を考慮します。チームメンバーが[オランダへの異動と移住を申請](/handbook/people-group/visas/#right-to-immigrate-to-the-netherlands)するまでの GitLab での勤続期間は通常 1 年です。そのため、勤続期間が 1 年を超えている場合は、マネージャーの承認を得て無期契約を結ぶことをお勧めします。
 
 ## CXC 契約の更新
 

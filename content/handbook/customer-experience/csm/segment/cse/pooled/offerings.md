@@ -3,9 +3,9 @@ title: "CSE Pooled: 提供サービス"
 description: "アカウントチームが Pooled モデルでリクエストできる CSE の提供サービスと、それぞれの対象範囲および対象外の範囲を説明します。"
 weight: 20
 upstream_path: /handbook/customer-experience/csm/segment/cse/pooled/offerings/
-upstream_sha: 2dbfc49e47c784740ced3e2c617530f365412492
-lastmod: "2026-10-09T17:05:37Z"
-translated_at: "2026-10-12T00:04:07+00:00"
+upstream_sha: a5274f2fd457e285bb03a47184a31de9b0ce1497
+lastmod: "2026-12-17T13:33:26Z"
+translated_at: "2026-12-17T21:04:05+00:00"
 translator: codex
 stale: false
 ---
@@ -101,7 +101,7 @@ GitLab Duo と Duo Agent Platform を活用する方法を学びます。
 
 - **ドキュメント:** [GitLab Duo](https://docs.gitlab.com/user/gitlab_duo/)、[Code Suggestions](https://docs.gitlab.com/user/project/repository/code_suggestions/)
 - **ブログ記事:** [GitLab ブログ: AI/ML](https://about.gitlab.com/blog/categories/ai-ml/)、[GitLab Duo を使った現代的な言語へのコードのリファクタリング](https://about.gitlab.com/blog/2024/08/26/refactor-code-into-modern-languages-with-ai-powered-gitlab-duo/)、[効率的に Code Suggestions を使用するためのヒント](https://about.gitlab.com/blog/2024/06/11/top-tips-for-efficient-ai-powered-code-suggestions-with-gitlab-duo/)、[GitLab Duo Chat の 10 のベストプラクティス](https://about.gitlab.com/blog/2024/04/02/10-best-practices-for-using-ai-powered-gitlab-duo-chat/)
-- **その他のリソース:** [GitLab University: GitLab Duo](https://university.gitlab.com/pages/ai)。操作できるデモ: [Duo Chat](https://tech-marketing.gitlab.io/static-demos/duo-chat.html)、[GitLab Duo](https://tech-marketing.gitlab.io/static-demos/ai-demos.html)、[GitLab Duo による脆弱性の解決](https://tech-marketing.gitlab.io/static-demos/pt-explain-vulnerability.html)。製品ツアー: [Duo Self-Hosted](https://gitlab.navattic.com/gitlab-duo-self-hosted)、[Duo with Amazon Q](https://gitlab.navattic.com/duo-q)、[AI の効果分析](https://gitlab.navattic.com/ai-impact)、[Duo Enterprise](https://gitlab.navattic.com/duo-enterprise)、[Code Suggestions](https://gitlab.navattic.com/code-suggestions)。YouTube: [GitLab Duo Snapshots](https://www.youtube.com/playlist?list=PLFGfElNsQthZGazU1ZdfDpegu0HflunXW)、[GitLab Duo を使った DevOps](https://www.youtube.com/playlist?list=PL05JrBw4t0Krzu4U6gO3tS738hlsQGFz5)、[GitLab Duo Coffee Chat](/handbook/marketing/product-and-technical-marketing/developer-advocacy/projects/#gitlab-duo-coffee-chat)
+- **その他のリソース:** [GitLab University: GitLab Duo](https://university.gitlab.com/pages/ai)。操作できるデモ: [Duo Chat](https://tech-marketing.gitlab.io/static-demos/duo-chat.html)、[GitLab Duo](https://tech-marketing.gitlab.io/static-demos/ai-demos.html)、[GitLab Duo による脆弱性の解決](https://tech-marketing.gitlab.io/static-demos/pt-explain-vulnerability.html)。製品ツアー: [Duo Self-Hosted](https://click-through-demo-generator-v-2-d63870.gitlab.io/demos/gitlab-duo-self-hosted/)、[AI の効果分析](https://click-through-demo-generator-v-2-d63870.gitlab.io/demos/ai-impact-analytics/)。YouTube: [GitLab Duo Snapshots](https://www.youtube.com/playlist?list=PLFGfElNsQthZGazU1ZdfDpegu0HflunXW)、[GitLab Duo を使った DevOps](https://www.youtube.com/playlist?list=PL05JrBw4t0Krzu4U6gO3tS738hlsQGFz5)、[GitLab Duo Coffee Chat](/handbook/marketing/product-and-technical-marketing/developer-advocacy/projects/#gitlab-duo-coffee-chat)
 
 ## 移行とアーキテクチャ {#migration-and-architecture}
 

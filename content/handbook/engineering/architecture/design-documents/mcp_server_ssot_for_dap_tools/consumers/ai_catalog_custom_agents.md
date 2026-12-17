@@ -3,9 +3,9 @@ title: "DAP ツールの SSoT としての MCP サーバー: AI Catalog のカ�
 description: "AI Catalog のカスタムエージェントを、組み込みツールからその置き換えとなる MCP ツールに移行する方法です。"
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/mcp_server_ssot_for_dap_tools/consumers/ai_catalog_custom_agents/
-upstream_sha: e645aac6dc6fbb0b759b92ed32f016aaed5ef4b8
-lastmod: "2026-11-19T20:26:03-05:00"
-translated_at: "2026-11-20T21:19:00Z"
+upstream_sha: a5274f2fd457e285bb03a47184a31de9b0ce1497
+lastmod: "2026-12-17T09:37:57+01:00"
+translated_at: "2026-12-17T21:04:05+00:00"
 translator: codex
 stale: false
 ---
@@ -24,7 +24,7 @@ AI Catalog のカスタムエージェントは、使用可能なツールを保
 
 Rails は保存済みの各組み込みツールを、その置き換えとなる MCP ツールに対応付け、DWS は Chat と同じコードで置き換えます（[決定 005](../decisions/005_remove_built_ins.md)）。どちらも置き換えフラグで制御します（[決定 007](../decisions/007_rollout_flags.md)）。
 
-1. ペアが `true` に設定され、置き換えフラグと `duo_mcp_tool_governance` がオンになると、ピッカーは該当の組み込みツールを一覧に表示しなくなります（[決定 011](../decisions/011_turn_on_each_pair.md)）。ピッカーは `native_tool_swaps` から `true` のペアを読み取ります。キーは、MCP ツールの名前やエイリアスのうち、組み込みツール名に当たるものです（[決定 002](../decisions/002_pairs_in_meta.md)）。これにより、タイトルの比較と `duo_agentic_chat_prefer_mcp_tools` フラグを廃止できます。
+1. ペアが `true` に設定され、置き換えフラグがオンになると、ピッカーは該当の組み込みツールを一覧に表示しなくなります（[決定 011](../decisions/011_turn_on_each_pair.md)）。ピッカーは `native_tool_swaps` から `true` のペアを読み取ります。キーは、MCP ツールの名前やエイリアスのうち、組み込みツール名に当たるものです（[決定 002](../decisions/002_pairs_in_meta.md)）。これにより、タイトルの比較と `duo_agentic_chat_prefer_mcp_tools` フラグを廃止できます。
 1. 置き換え対象の組み込みツール ID を指定する作成または更新リクエストでも、引き続きその ID を保存するため、API スクリプトは動作し続けます。レスポンスには、置き換えとなる MCP ツールの名前を示す警告を含めます。それ以降、このエージェントは他の保存済みエージェントと同じように扱います（項目 3）。
 1. 保存済みバージョンは、保存時の ID を維持します。セッションが開始すると、ペアが `true` に設定されている保存済みの組み込みツールごとに、Rails はその組み込みツールと置き換え先の MCP ツールを並べて送信します。その後、DWS は[ルール 1](../_index.md#rules-that-apply-everywhere)を適用します。MCP ツールが到着した場合はそれを使用し、それ以外の場合はネイティブツールを使用します。エージェントの次のセッション以降、エージェントを編集できるすべての人に、AI Catalog のエージェントページ上で置き換えに関する通知を表示します。誰もこれを承諾する必要はありません。現在、Rails がエイリアスを解決するのはエージェントの MCP ツールのみで、組み込みツールではないため、この対応付けは新しいものです。
 1. モデルには MCP ツール自身の名前である `gitlab_get_job` が表示され、説明には「`get_job_logs` を置き換えます。」が追加されます（[決定 004](../decisions/004_tool_name.md)）。「`get_job_logs` を使用してください」というエージェントのプロンプトでも、モデルを適切なツールに導きます。

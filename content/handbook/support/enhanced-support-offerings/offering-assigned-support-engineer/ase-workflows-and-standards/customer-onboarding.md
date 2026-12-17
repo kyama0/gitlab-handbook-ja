@@ -2,11 +2,11 @@
 title: ASE アカウントのオンボーディング
 description: ASE サービスを新規に利用するアカウントをオンボーディングするためのワークフロー
 upstream_path: "/handbook/support/enhanced-support-offerings/offering-assigned-support-engineer/ase-workflows-and-standards/customer-onboarding/"
-upstream_sha: "60db84426cd8c717ff0748c78a8b0da9058ab5f0"
-translated_at: "2026-12-16T21:04:19.273465+00:00"
+upstream_sha: "a5274f2fd457e285bb03a47184a31de9b0ce1497"
+translated_at: "2026-12-17T21:11:31.810418+00:00"
 translator: claude
 stale: false
-lastmod: "2026-12-15T15:49:34-08:00"
+lastmod: "2026-12-17T18:06:08+08:00"
 ---
 
 ## 概要
@@ -123,3 +123,39 @@ Slack 通知の場合、Slack ユーザー「incident」からのダイレクト
 
 1. [Individual_Bulk_Access_Request](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?description_template=Individual_Bulk_Access_Request)（[アクセスリクエストの例](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/work_items/45187)）を使用してアクセスリクエストを提出します。
 1. アクセスリクエストに対するマネージャーの承認をリクエストします。
+
+### Switchboard の Assigned Support Engineer ロールを申請する
+
+注：この手順は GitLab Dedicated のお客様を担当する ASE のみに適用されます。
+
+Assigned Support Engineer ロール（`gitlab_ase`、Switchboard での表示名は **Assigned support engineer**）では、すべてのテナントの情報を閲覧でき、担当テナントでは Tenant Admin のセルフサービス設定を変更できます。
+Support ロールの権限の一部は含まれていません。[制限事項](#limitations)を参照してください。
+このロールは 2026 年 11 月 23 日から Switchboard の本番環境で利用できます（v1.1534.0、[switchboard!5013](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/switchboard/-/merge_requests/5013)）。
+
+#### このロールでできること
+
+| 操作 | 対象範囲 |
+|--------|-------|
+| テナント構成、監査ログ、Switchboard ユーザー、ホスト型 Runner、予定されている変更、稼働状況と SLA の達成状況、インシデント、通知、ジョブ一覧、AMP ジョブログを閲覧する | すべてのテナント（読み取り専用） |
+| Tenant Admin のセルフサービス設定（IP 許可リスト、SSO/SAML、証明書、SMTP、PrivateLink、DNS エイリアスなど）を編集する | デプロイ済みの担当テナント |
+| お客様の Switchboard ユーザー（`admin` または `read_only`）を管理する | 担当テナント |
+| CSM、お客様に関する社内 Slack チャンネル、運用連絡用メールアドレスの設定を編集する | 担当テナント |
+| PTO 中の代理対応などのために他の ASE を追加または削除する | 担当テナント |
+
+#### 制限事項 {#limitations}
+
+Support ロールで可能な操作のうち、次の操作はできません。
+
+- Switchboard API を利用する（Support ロールで作成したアクセストークンを使う場合も含みます）。
+- お客様向けの通知を作成する。
+- 担当外のテナントで連絡先や ASE の一覧を編集したり、お客様のユーザーを管理したりする。
+
+**Deploy now** は使用できません。変更はテナントの次回のメンテナンス時間帯に反映されます。ただし、それより前に Operator、担当の Migration Operator、または Tenant Admin がデプロイした場合は、その時点で反映されます。
+
+本番環境の変更ロック（PCL）が有効な間は、セルフサービス設定、運用連絡用メールアドレス、お客様のユーザーの編集もできません。
+この場合、Switchboard には「You don't have permission」と表示され、PCL についての説明はありません。
+
+#### ロールを取得する手順
+
+1. 担当する各テナントの Overview ページで **Assigned support engineers** の一覧を確認します。書き込み権限があるのは、自分のメールアドレスが一覧に載っているテナントに限られます。載っていなければ、Support ロールを持つチームメンバーに追加を依頼してください。
+1. [Request for Help（RFH）の Issue](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-Switchboard)を作成し、自分の Switchboard ユーザーレコードに Assigned Support Engineer ロールを設定するよう Switchboard チームに依頼します。

@@ -3,9 +3,9 @@ title: "dbt ガイド"
 description: "data build tool (dbt) ガイド"
 math: true
 upstream_path: /handbook/enterprise-data/platform/dbt-guide/
-upstream_sha: "01f835f06db20910292a19bbc4a918173612b28d"
-lastmod: "2026-12-14T07:12:14-07:00"
-translated_at: "2026-12-14T21:07:15+00:00"
+upstream_sha: "a5274f2fd457e285bb03a47184a31de9b0ce1497"
+lastmod: "2026-12-17T13:27:51-07:00"
+translated_at: "2026-12-18T06:08:32+09:00"
 translator: codex
 stale: false
 ---
@@ -275,13 +275,11 @@ make DBT_MODELS="dim_subscription" clone-dbt-select-local-user-noscript
 | [`dbt_edm_snapshots`](https://gitlab.com/gitlab-data/extract/-/blob/main/dags/transformation/dbt_edm_snapshot.py) | 毎日 17:00 UTC | EDM タグ付きスナップショットを実行し、EDM スナップショットモデルをビルド・テストします | `dbt_edm_snapshot.py` |
 | [`t_gitlab_customers_db_dbt`](https://gitlab.com/gitlab-data/extract/-/blob/main/dags/transformation/gitlab_dot_com_dbt.py) | 毎日 06:30 UTC | GitLab customers データベースのスナップショット、インクリメンタルモデルのリフレッシュ、テストを実行します | `gitlab_dot_com_dbt.py` |
 | [`t_gitlab_com_db_dbt`](https://gitlab.com/gitlab-data/extract/-/blob/main/dags/transformation/gitlab_dot_com_dbt.py) | 1 日 2 回、07:00 と 19:00 UTC | GitLab.com データベースのスナップショット、インクリメンタルモデルのリフレッシュ、テストを実行します | `gitlab_dot_com_dbt.py` |
-| [`dbt`](https://gitlab.com/gitlab-data/extract/-/blob/main/dags/transformation/dbt.py) | 毎日 08:45 UTC | すべての product および non-product モデル、workspace モデルのインクリメンタルリフレッシュとテスト | `dbt.py` |
 | [`dbt_full_refresh_monthly`](https://gitlab.com/gitlab-data/extract/-/blob/main/dags/transformation/dbt_full_refresh_monthly.py) | 毎月第 1 日曜日の 08:45 UTC | すべての dbt モデルのフルリフレッシュ | `dbt_full_refresh_monthly.py` |
 | [`dbt_sfdc_validation_and_run`](https://gitlab.com/gitlab-data/extract/-/blob/main/dags/transformation/dbt_sfdc_validation_and_run.py) | 6 時間ごと | SFDC ソースモデルと Salesforce オポチュニティモデルをビルド・テストします | `dbt_sfdc_validation_and_run.py` |
 | [`dbt_netsuite_actuals_income_cogs_opex`](https://gitlab.com/gitlab-data/extract/-/blob/main/dags/transformation/dbt_netsuite_actuals_income_cogs_opex.py) | 月〜金、1 日 4 回 | 営業日のみ NetSuite actuals モデルを実行します | `dbt_netsuite_actuals_income_cogs_opex.py` |
 | [`t_omamori_external`](https://gitlab.com/gitlab-data/extract/-/blob/main/dags/transformation/dbt_omamori_external_table_transform.py) | 1 時間ごと | Omamori 外部テーブルをリフレッシュし、ソースモデルを実行します | `dbt_omamori_external_table_transform.py` |
 | [`dbt_gdpr_delete_requests`](https://gitlab.com/gitlab-data/extract/-/blob/main/dags/transformation/dbt_gdpr_delete.py) | 毎日 03:00 UTC | インクリメンタルな GDPR 削除リクエストを処理します | `dbt_gdpr_delete.py` |
-| [`dbt_company_scorecard`](https://gitlab.com/gitlab-data/extract/-/blob/main/dags/transformation/dbt_company_scorecard.py) | 1 日 2 回、08:00 と 20:00 UTC | GitLab.com データが利用可能になった後、Company Scorecard の dbt モデルをリフレッシュします | `dbt_company_scorecard.py` |
 
 #### 将来の状態（進行中） {#future-state-in-progress}
 
@@ -298,9 +296,11 @@ make DBT_MODELS="dim_subscription" clone-dbt-select-local-user-noscript
 - **`schedule`** – DAG が実行されるタイミングを定義する cron 式
 - **`exclusion_schedule`** – スキップする日付や曜日を指定する任意の cron 式（例: 毎月の保守のために毎月第 1 日曜日をスキップ）
 - **`warehouse`** – ジョブに使用するデフォルトの Snowflake ウェアハウス
-- **`tasks`** – dbt ステップを実行順に並べたリスト。各ステップには `selector` を指定します。必要に応じて、`warehouse` の上書き、`resource_types` フィルター（例：`model`、`snapshot`、`seed`、`test`）、dbt コマンドに `--full-refresh` を追加する `full_refresh` フラグ（デフォルトは `false`）も指定できます
+- **`description`** – DAG の説明（任意）
+- **`slack_channel`** – 失敗時の通知先となる Slack チャンネル（任意、例：`"#analytics-pipelines"`）。この設定は `airflow_utils.py` の許可リスト `analytics_pipelines_dag` よりも優先されます。専用の Webhook があるのは `#analytics-pipelines` と `#data-science-pipelines` だけです。入力ミスも含め、それ以外の値を指定すると、通知は `#data-pipelines` の Webhook 経由で送信されます
+- **`tasks`** – dbt ステップを実行順に並べたリスト。各ステップには `selector` を指定します。必要に応じて、`warehouse` の上書き、`resource_types` フィルター（例：`model`、`snapshot`、`seed`、`test`）、dbt コマンドに `--full-refresh` を追加する `full_refresh` フラグ（デフォルトは `false`）、タスク実行後に `run_results.json` を GCP にアップロードする `upload_run_results` フラグ（デフォルトは `false`）も指定できます
 
-現在、マニフェストには `company_scorecard`、`snapshots`、`functions` の各パイプラインを定義しています。従来の `dbt_snapshots` DAG に代わる `snapshots` ジョブは、毎日 07:10 UTC に `daily_snapshots` セレクターを実行し、その後、スナップショットモデルのシード、ビルド、テストを行います。上記の残りのパイプラインも順次マニフェストに移行し、最終的に個別の DAG ファイルを置き換える予定です。
+現在、マニフェストには `company_scorecard`、`snapshots`、`functions`、`daily` の各パイプラインを定義しています。従来の `dbt` DAG に代わる `daily` ジョブは、`dbt_daily` DAG を生成します。毎月第 1 日曜日を除く毎日 08:45 UTC に実行し、`daily_dbt` セレクターの対象となるすべてのモデル（product、non-product、workspace）をリフレッシュします。続いて `daily_dbt_tests` セレクターを実行し、実行結果を GCP にアップロードします。失敗時の通知先は `#analytics-pipelines` です。従来の `dbt_snapshots` DAG に代わる `snapshots` ジョブは、毎日 07:10 UTC に `daily_snapshots` セレクターを実行し、その後、スナップショットモデルのシード、ビルド、テストを行います。上記の残りのパイプラインも順次マニフェストに移行し、最終的に個別の DAG ファイルを置き換える予定です。
 
 **dbt のコミットハッシュの固定**
 
@@ -310,23 +310,24 @@ make DBT_MODELS="dim_subscription" clone-dbt-select-local-user-noscript
 
 ```yaml
 jobs:
-  company_scorecard:
-    description: Runs twice daily at 08:00 and 20:00 UTC. Refreshes Company Scorecard dbt models after gitlab_dotcom data is available.
-    schedule: "0 8,20 * * *"
+  daily:
+    description: Incremental model refresh daily (except the first Sunday of each month) for all daily_dbt selector models.
+    schedule: "45 8 * * *"
     exclusion_schedule: "* * * * SUN#1"
-    warehouse: TRANSFORMING_S
+    slack_channel: "#analytics-pipelines"
+    warehouse: TRANSFORMING_M
     tasks:
-      - name: build_nodes
-        selector: company_scorecard_report
-        warehouse: TRANSFORMING_L
+      - name: build_models
+        selector: daily_dbt
+        warehouse: TRANSFORMING_M
         resource_types:
           - model
-          - snapshot
-          - seed
-      - name: test_nodes
-        selector: company_scorecard_report
+      - name: test_models
+        selector: daily_dbt_tests
         resource_types:
           - test
+        upload_run_results: true
+        warehouse: TRANSFORMING_S
 ```
 
 **モデルレベルの頻度設定**

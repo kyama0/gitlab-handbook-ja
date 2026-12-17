@@ -3,11 +3,11 @@ title: 顧客緊急対応業務の遂行方法
 category: On-call
 description: "Support Engineering における顧客緊急対応ローテーションの役割と責任の説明"
 upstream_path: /handbook/support/workflows/customer_emergencies_workflows/
-upstream_sha: "01f835f06db20910292a19bbc4a918173612b28d"
-translated_at: "2026-12-14T21:05:23+00:00"
+upstream_sha: "a5274f2fd457e285bb03a47184a31de9b0ce1497"
+translated_at: "2026-12-17T21:11:31.818364+00:00"
 translator: claude
 stale: false
-lastmod: "2026-12-14T20:05:57Z"
+lastmod: "2026-12-17T20:59:22+08:00"
 ---
 
 ## はじめに {#introduction}
@@ -822,7 +822,7 @@ Support Engineer がスケジュールされたオンコールシフトのカバ
    - [GitLab Dedicated Communications Manager on Call (GDCMOC)](/handbook/support/workflows/dedicated_cmoc#engaging-the-gdcmoc)に通知します（顧客との[コミュニケーション](/handbook/support/workflows/dedicated_cmoc#modes-of-communication)が必要な場合）
    - すでに顧客との通話中の場合、通話を終了することと、必要に応じて GDCMOC が非同期でさらなる更新を提供することを伝えます
    - 内部ノートでチケット内のハンドオフを文書化します
-1. SRE がアクティブな DRI であることを確認したら、緊急チケットを閉じます
+1. SRE 本人から、現在の DRI を務めているとの確認が取れたら、緊急チケットを閉じます
 1. GDCMOC が以下に責任を持ちます:
    - 進捗について顧客に情報を提供し続ける
    - Switchboard または Zendesk 経由でステータス更新を送信する
@@ -879,21 +879,21 @@ Support Manager オンコールは常にあなたを支援するために対応�
 
 これは Zendesk ダッシュボード [24-7 Success Tier Coverage](https://gitlab.zendesk.com/explore/studio#/dashboards/06E115D8E3D0A86B89012F8C2FF9C3713331EF2CA24A3B7677CB8B355D061ACE)でマネージャー DRI (@erikamiklos (EMEA)、@ralfaro (AMER)、@kslaats (APAC)) によって綿密にモニターされています。
 
-### SIRT 緊急対応 {#sirt-emergencies}
+### セキュリティ緊急対応 {#security-emergencies}
 
-侵害された GitLab.com グループに関する緊急対応が発生した場合は、以下の GitLab.com のワークフローに従って SIRT チームに対応を依頼できます。Self-managed インスタンスが侵害された場合は、以下の self-managed のワークフローに従ってください。
+<span id="sirt-emergencies"></span>GitLab.com グループの侵害について緊急の問い合わせを受けた場合は、以下の GitLab.com のワークフローに従って SIRT チームに対応を依頼できます。Self-managed インスタンスが侵害された場合は、以下の Self-managed のワークフローに従ってください。Self-managed インスタンスは顧客が所有し運用しているため、通常、そのセキュリティインシデントに SIRT が対応することはありません。
 
-#### GitLab.com SIRT 緊急対応 {#gitlabcom-sirt-emergency}
+#### GitLab.com のセキュリティ緊急対応 {#gitlabcom-security-emergency}
 
-GitLab.com 関連の SIRT 緊急対応については、この [ワークフロー](../../security/customer-requests.md)に従って直接 SIRT インシデントを発生させることができます。[このプロセス](../../security/customer-requests.md#process-outline)の一環として、これは SIRT で Issue を作成します。
+GitLab.com のセキュリティ緊急対応では、この[ワークフロー](../../security/customer-requests.md)に従って SIRT に直接インシデントを報告できます。[この手続き](../../security/customer-requests.md#process-outline)の一環として、SIRT に Issue が作成されます。
 
 SIRT Issue が作成されたら、[優先順位付け SLA](https://internal.gitlab.com/handbook/security/security_operations/sirt/operations/incident_response/customer_incident_response/#prioritisation)を確認し、ログを期待できる時期を顧客に通知します。
 
 顧客が SIRT からのログを緊急に必要とする場合、[Support Manager オンコールを関与させ](/handbook/support/on-call/#engaging-the-on-call-manager)て、Issue を SIRT でエスカレートすべきかを判断します。
 
-#### Self-managed SIRT 緊急対応 {#self-managed-sirt-emergency}
+#### Self-managed のセキュリティ緊急対応 {#self-managed-security-emergency}
 
-Self-managed の SIRT 緊急対応では、問題の影響を抑えてフォレンジックデータを保全するため、以下の手順に従うよう顧客に依頼してください。顧客は、保全したデータを自社のセキュリティチームやセキュリティパートナーに共有し、分析を依頼できます。GitLab のセキュリティインシデントに関するドキュメントの[インスタンスの侵害が疑われる場合](https://docs.gitlab.com/security/responding_to_security_incidents/#suspected-compromised-instance)も案内できます。以下は、そのセクションに含まれる手順の一部です。
+Self-managed のセキュリティ緊急対応では、問題の影響を抑えてフォレンジックデータを保全するため、以下の手順に従うよう顧客に依頼してください。顧客は、保全したデータを自社のセキュリティチームやセキュリティパートナーに共有し、分析を依頼できます。GitLab のセキュリティインシデントに関するドキュメントの[インスタンスの侵害が疑われる場合](https://docs.gitlab.com/security/responding_to_security_incidents/#suspected-compromised-instance)も案内できます。以下は、そのセクションに含まれる手順の一部です。
 
 1. インスタンスをすぐにシャットダウンします。
 1. 同じバージョンで新しいインスタンスを作成し、最新のバックアップをそれに復元します。

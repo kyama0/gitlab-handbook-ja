@@ -3,9 +3,9 @@ linkTitle: "Content"
 title: "Developer Advocates のコンテンツライブラリとワークフロー"
 description: "Developer Advocacy チームのコンテンツライブラリ、コンテンツ作成と配信のワークフローについて学びます。"
 upstream_path: "/handbook/marketing/product-and-technical-marketing/developer-advocacy/content/"
-upstream_sha: 3f489816f1fcde506cae1427b280d744ab382621
-lastmod: "2026-11-27T10:42:08+01:00"
-translated_at: "2026-11-28T06:05:49+09:00"
+upstream_sha: a5274f2fd457e285bb03a47184a31de9b0ce1497
+lastmod: "2026-12-17T13:09:37-05:00"
+translated_at: "2026-12-18T06:08:32+09:00"
 translator: codex
 stale: false
 ---
@@ -91,56 +91,18 @@ Developer Advocacy チームは、キャンペーン、フィールドイネー�
 
 参照用に残しています。この資料を再利用する前に、製品のバージョン、リンク、手順を確認してください。
 
-#### すべての製品ツアー {#all-product-tours}
+#### 翻訳済みの製品ツアー {#translated-product-tours}
 
 | タイトル | 領域 | 最終更新 | DRI |
 |-------|------|--------------|-----|
-| [外部エージェント - GitLab 管理 - 日本語](https://gitlab.navattic.com/external-agents-managed-jp) | GitLab Duo Agent Platform | 2026-05-28 | @nakiyama-ext |
-| [Cursor で使う GitLab MCP Server - 日本語](https://gitlab.navattic.com/gitlab-mcp-server-jp) | GitLab Duo Agent Platform | 2025-12-10 | @nakiyama-ext |
-| [GitLab Duo Agent Platform - MCP - 日本語](https://gitlab.navattic.com/mcp-ja) | GitLab Duo Agent Platform | 2025-10-15 | @nakiyama-ext |
-| [GitLab Duo Self-hosted - 日本語](https://gitlab.navattic.com/gitlab-duo-self-hosted-ja) | GitLab Duo Agent Platform | 2025-09-30 | @nakiyama-ext |
-| [GitLab GitLab Duo with Amazon Q - 日本語](https://gitlab.navattic.com/duo-with-q-ja) | GitLab Duo Agent Platform | 2025-08-31 | @nakiyama-ext |
-| [カスタムコンプライアンスフレームワーク](https://gitlab.navattic.com/custom-compliance) | DevSecOps Platform | 2025-10-09 | @iganbaruch |
-| [コンプライアンスフレームワーク](https://gitlab.navattic.com/compliance) | DevSecOps Platform | 2025-01-27 | @iganbaruch |
-| [コンプライアンスフレームワーク - 日本語](https://gitlab.navattic.com/compliance-ja) | DevSecOps Platform | 2025-05-27 | @nakiyama-ext |
-| [アイデアから MR へ](https://gitlab.navattic.com/duo-q) | GitLab Duo with Amazon Q | 2024-12-03 | @iganbaruch |
-| [Java のモダナイゼーション](https://gitlab.navattic.com/duo-q-transform) | GitLab Duo with Amazon Q | 2024-12-03 | @iganbaruch |
-| [Advanced SAST](https://gitlab.navattic.com/advanced-sast) | DevSecOps Platform | 2024-09-22 | @iganbaruch |
-| [Advanced SAST - 日本語](https://gitlab.navattic.com/advanced-sast-ja) | DevSecOps Platform | 2025-08-31 | @nakiyama-ext |
-| [AI インパクト分析 - 日本語](https://gitlab.navattic.com/ai-impact-ja) | GitLab Duo Agent Platform | 2025-09-01 | @nakiyama-ext |
-| [バリューストリーム管理](https://gitlab.navattic.com/vsm) | DevSecOps Platform | 2024-06-25 | @iganbaruch |
-| [バリューストリーム管理 - 日本語](https://gitlab.navattic.com/vsm-ja) | DevSecOps Platform | 2025-09-30 | @nakiyama-ext |
-| [インタラクティブなインフォグラフィック](https://tech-marketing.gitlab.io/static-demos/gitlab-infographic.html) | DevSecOps Platform | 2024-03-24 | @iganbaruch |
-| [GitLab Duo（AI）による脆弱性の修正](https://tech-marketing.gitlab.io/static-demos/pt-explain-vulnerability.html) |GitLab Duo Agent Platform | 2024-02-24 | @iganbaruch |
-| [CI/CD Catalog](https://gitlab.navattic.com/cicd-catalog) | CI/CD | 2024-01-24 | @iganbaruch |
-| [CI/CD Catalog - 日本語](https://gitlab.navattic.com/cicd-catalog-ja) | CI/CD | 2025-08-31 | @nakiyama-ext |
-| [パイプラインへのセキュリティの統合](https://gitlab.navattic.com/gitlab-scans) | DevSecOps | 2024-01-24 | @iganbaruch |
-| [Code Suggestions](https://gitlab.navattic.com/code-suggestions) |GitLab Duo Agent Platform | 2024-01-24 | @iganbaruch |
-
-#### 短縮版製品ツアー {#short-product-tours}
-
-このセクションでは、ステップ数が少ない短縮版の製品ツアー（通常 15 ステップ未満）を紹介します。イベントのデモブースや、すばやくデモを見せる必要がある場合に便利です。
-
-| タイトル | 領域 | 最終更新 | DRI | ステップ数 |
-|-------|------|--------------|-----|------------|
-| [Advanced SAST](https://gitlab.navattic.com/advanced-sast-short) |  DevSecOps Platform | 2024-09-22 | @iganbaruch | 13 |
-| [コンプライアンスフレームワーク](https://gitlab.navattic.com/compliance-short) |  DevSecOps Platform | 2025-01-27 | @iganbaruch | 9 |
-| [脆弱性の説明と修正](https://gitlab.navattic.com/ve-vr-short) | GitLab Duo | 2024-02-24 | @iganbaruch | 5 |
-
-#### 内部向け製品ツアー {#internal-product-tours}
-
-内部向け製品ツアーは、GitLab チームメンバーが顧客や見込み顧客に機能をデモするために設計されています。公開製品ツアーとは異なり、説明ダイアログを省略して、シームレスなライブデモ体験を提供します。フローを操作する方法については、ナビゲーションガイドを参照してください。
-
-| タイトル | 領域 | 最終更新 | DRI |
-|-------|------|--------------|-----|
-| [コンプライアンスフレームワーク](https://gitlab.navattic.com/compliance-internal) | DevSecOps Platform | 2025-02-20 | @iganbaruch |
-| [アイデアから MR へ](https://gitlab.navattic.com/duo-q-internal) | GitLab Duo with Amazon Q | 2025-01-05 | @iganbaruch |
-| [Java のモダナイゼーション](https://gitlab.navattic.com/duo-q-transform-internal) | GitLab Duo with Amazon Q | 2025-01-05 | @iganbaruch |
-| [Advanced SAST](https://gitlab.navattic.com/advanced-sast-internal) | DevSecOps Platform | 2024-09-24 | @iganbaruch |
-| [AI インパクト分析](https://gitlab.navattic.com/ai-impact-internal) | GitLab Duo | 2024-10-30 | @iganbaruch |
-| [Duo Enterprise](https://gitlab.navattic.com/duo-enterprise-internal) | GitLab Duo | 2024-10-28 | @iganbaruch |
-
-これらのツアーを操作する詳しい手順を見つけるには、Google Drive で「[製品名] tour - navigation guide」（例： Advanced SAST tour - navigation guide）を検索してください。
+| [外部エージェント - GitLab 管理 - 日本語](https://click-through-demo-generator-v-2-d63870.gitlab.io/demos/external-agents-gitlab-managed-ja/) | GitLab Duo Agent Platform | 2026-05-28 | @nakiyama-ext |
+| [Cursor で使う GitLab MCP Server - 日本語](https://click-through-demo-generator-v-2-d63870.gitlab.io/demos/gitlab-mcp-server-with-cursor-ja/) | GitLab Duo Agent Platform | 2025-12-10 | @nakiyama-ext |
+| [GitLab Duo Agent Platform - MCP - 日本語](https://click-through-demo-generator-v-2-d63870.gitlab.io/demos/duo-agent-platform-mcp-ja/) | GitLab Duo Agent Platform | 2025-10-15 | @nakiyama-ext |
+| [GitLab Duo Self-hosted - 日本語](https://click-through-demo-generator-v-2-d63870.gitlab.io/demos/gitlab-duo-self-hosted-ja/) | GitLab Duo Agent Platform | 2025-09-30 | @nakiyama-ext |
+| [コンプライアンスフレームワーク - 日本語](https://click-through-demo-generator-v-2-d63870.gitlab.io/demos/compliance-frameworks-ja/) | DevSecOps Platform | 2025-05-27 | @nakiyama-ext |
+| [Advanced SAST - 日本語](https://click-through-demo-generator-v-2-d63870.gitlab.io/demos/gitlab-advanced-sast-ja/) | DevSecOps Platform | 2025-08-31 | @nakiyama-ext |
+| [AI インパクト分析 - 日本語](https://click-through-demo-generator-v-2-d63870.gitlab.io/demos/ai-impact-analytics-ja/) | GitLab Duo Agent Platform | 2025-09-01 | @nakiyama-ext |
+| [CI/CD Catalog - 日本語](https://click-through-demo-generator-v-2-d63870.gitlab.io/demos/cicd-catalog-ja/) | CI/CD | 2025-08-31 | @nakiyama-ext |
 
 {{% /details %}}
 
@@ -533,6 +495,25 @@ OBS > Preferences > Output > Dropdown： Advanced
 #### GitLab Unfiltered チャンネルへの動画アップロード {#uploading-videos-to-gitlab-unfiltered-channel}
 
 2025 年 7 月から、チームメンバーは [GitLab Video Scanner](https://internal.gitlab.com/handbook/security/product_security/token-leaks/video_scanner/)を使用して `GitLab Unfiltered` に動画をアップロードすることが推奨されています。これは、GitLab Unfiltered チャンネルに公開する動画でのトークン漏えいリスクの軽減を支援する社内サービスです。
+
+### クリックスルーデモ生成ツール {#click-through-demo-generator}
+
+Click-Through Demo Generator は、GitLab の Developer Advocacy チームが開発した AI エージェントを使うツールです。スクリーンショットをフォルダーにまとめて渡すと、読者が画面を操作しながら製品の使い方を学べるデモを作成して公開します。エディターでの編集、録画、ビルド作業は不要です。[デモの例](https://click-through-demo-generator-v-2-d63870.gitlab.io/demos/demo-20260506-094904/)をご覧ください。
+
+#### 使い方 {#how-it-works}
+
+スクリーンショットをフォルダーに入れ、AI エージェントに指示を出します。エージェントは画面を順番に並べ、ナレーションを書き、マージリクエストを作成します。マージすると、デモが GitLab Pages に公開されます。後から画面を並べ替えたりナレーションを書き直したりしたいときも、エージェントに指示すればデモを再生成できます。
+
+#### 利点 {#benefits}
+
+1. 作成時間を短縮できる — 何時間もかけて手作業でデモを組み立てて編集する手間が省け、プロンプトひとつでスクリーンショットからデモの公開まで進められます。
+1. 動画よりもすばやく作成できる — 録画せずに製品の操作手順を手軽に紹介したいときは、クリックスルーデモが使えます。ナレーションや画面の順序も、動画より簡単に修正できます。
+1. 外部ベンダーとの契約や追加費用が不要 — 外部のデモプラットフォームで行っていた作業が GitLab 内で完結します。すべてのデータは自分の GitLab プロジェクトに保存され、追加のライセンスは不要です。
+1. レビューと保守がしやすい — ナレーションは Git で管理するため、ツール間でコピーして貼り付ける手間がなく、通常のマージリクエストで更新できます。変更をレビューしやすく、製品の変更に合わせてデモを最新に保てます。
+
+誰でも利用できます。[リポジトリをフォーク](https://gitlab.com/gitlab-da/projects/click-through-demo-generator-v-2/-/forks/new)して試してみてください。
+
+[プロジェクトの README](https://gitlab.com/gitlab-da/projects/click-through-demo-generator-v-2/-/blob/main/README.md)
 
 ### 製品ツアーガイドライン {#product-tours-guidelines}
 

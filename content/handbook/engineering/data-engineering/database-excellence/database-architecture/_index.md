@@ -2,9 +2,9 @@
 title: "Database Architecture チーム"
 description: "Database Architecture チームは、データの増加を抑える保持・配置フレームワークと、コードベースに合わせて拡張できるデータベースレビュープロセスを通じて、GitLab のエンジニアリングチームがデータを使って持続可能な開発を行えるよう支援します。"
 upstream_path: /handbook/engineering/data-engineering/database-excellence/database-architecture/
-upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
-lastmod: "2026-12-10T15:56:33-05:00"
-translated_at: "2026-12-11T22:15:33+09:00"
+upstream_sha: "a5274f2fd457e285bb03a47184a31de9b0ce1497"
+lastmod: "2026-12-17T14:36:31Z"
+translated_at: "2026-12-18T06:06:07+09:00"
 translator: claude
 stale: false
 ---
@@ -27,4 +27,4 @@ Database Architecture チームは以下に責任を持ちます:
 
 チームは主にバックエンドエンジニアで構成され、インフラ・運用目標の達成を支援するリライアビリティエンジニアも在籍しています。役割にかかわらず、すべてのチームメンバーは、他の Database Excellence チームと並行して、データベースレビュー、オンコールローテーション、運用ニーズなど、ステージレベルの責務を共有します。
 
-{{< group-by-slugs alexander-sosna amritasinha l.rosa mattkasa maximeorefice panoskanell praba.m7n vporalla >}}
+{{< group-by-slugs alexander-sosna amritasinha ddippolito1 l.rosa mattkasa maximeorefice panoskanell praba.m7n vporalla >}}

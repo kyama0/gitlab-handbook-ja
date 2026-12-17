@@ -1,11 +1,11 @@
 ---
 title: "Gitaly チーム"
 upstream_path: /handbook/engineering/infrastructure-platforms/tenant-scale/gitaly/
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-translated_at: "2026-11-01T08:24:58.417573+00:00"
+upstream_sha: a5274f2fd457e285bb03a47184a31de9b0ce1497
+translated_at: "2026-12-18T06:06:58+09:00"
 translator: claude
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-17T14:02:12Z"
 ---
 
 ## Gitaly とは? {#what-is-gitaly}
@@ -30,6 +30,8 @@ GitLab は Gitaly プロジェクトの主要な利用者ですが、Gitaly は 
 
 現在のロードマップは [このエピックボード](https://gitlab.com/groups/gitlab-org/-/epic_boards/1058926?label_name[]=Roadmap&label_name[]=group%3A%3Agitaly)です。これがどのように管理されているかについては、以下の [ロードマップ計画](#roadmap-planning)を参照してください。
 
+[ライセンスの枠組み](licensing-framework/)では、Gitaly のどの機能を Community Edition と Enterprise Edition のそれぞれで提供するかを説明しています。
+
 #### 今後の主要なアーキテクチャ変更の注目点 {#featured-upcoming-large-architectural-changes}
 
 - [オブジェクトプールの設計をイテレーションする](https://docs.gitlab.com/ee/architecture/blueprints/object_pools/)
@@ -50,7 +52,7 @@ GitLab は Gitaly プロジェクトの主要な利用者ですが、Gitaly は 
 
 Support 組織の一員でない場合は、まず彼らに助けを求めることを検討してください。Support の方が対応可能性が高く、ほとんどの一般的なケースで助けられます。
 
-それでも助けが必要な場合は、[こちら](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-Gitaly)に Issue を登録してください。より即座な可視性を得るために [#g_gitaly](https://gitlab.slack.com/archives/g_gitaly)に投稿し、EM と PM、一緒に作業している Support の担当者、そしてオンコール中の Gitaly チームメンバーに通知するために `@tier2-oncall-gitaly` をタグ付けしてください。
+それでも助けが必要な場合は、[こちら](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-Gitaly)に Issue を登録してください。早く気づいてもらえるよう、[#g_gitaly](https://gitlab.slack.com/archives/g_gitaly)にその Issue を投稿し、EM、PM、一緒に対応している Support の担当者をタグ付けしてください。Gitaly のオンコール担当者にも通知するため、`@tier2-oncall-gitaly` をタグ付けしてください。
 
 #### オンコールローテーション {#on-call-rotation}
 
@@ -130,7 +132,7 @@ Gitaly チームに何かに取り組んでもらうには、[Gitaly Issue ト�
 
 #### ロスター管理 {#roster-management}
 
-メカニズム（オンコールの交代、ローテーションへの新しいチームメンバーの追加）については、https://handbook.gitlab.com/handbook/engineering/on-call/#pagerduty を参照してください。
+メカニズム（オンコールの交代、ローテーションへの新しいチームメンバーの追加）については、<https://handbook.gitlab.com/handbook/engineering/on-call/#pagerduty>を参照してください。
 
 ## チームメンバー {#team-members}
 

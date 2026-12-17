@@ -2,11 +2,11 @@
 title: Duo を使ったテスト失敗とライブ環境の問題のデバッグ
 description: MR とライブ環境 E2E テストパイプラインにおけるテスト失敗の診断と修正に Duo を使用するための簡潔なガイド。
 upstream_path: "/handbook/engineering/testing/using-duo-to-debug-test-failures/"
-upstream_sha: "322e725aa43e37884fdc7aeb27f1e822a696a656"
-translated_at: "2026-10-22T21:09:46Z"
+upstream_sha: "a5274f2fd457e285bb03a47184a31de9b0ce1497"
+translated_at: "2026-12-18T06:06:58+09:00"
 translator: codex
 stale: false
-lastmod: "2026-10-21T13:26:38+01:00"
+lastmod: "2026-12-17T10:29:18+01:00"
 ---
 
 GitLab Duo は、2 つの主要なシナリオでテスト失敗を素早く診断・解決するのに役立ちます:
@@ -40,7 +40,7 @@ GitLab Duo は、2 つの主要なシナリオでテスト失敗を素早く診�
 
    ```text
       I have a test failure in this job. Can you:
-      1. Check recent issues at https://gitlab.com/gitlab-org/quality/engineering-productivity/master-broken-incidents/-/issues and https://gitlab.com/gitlab-org/quality/engineering-productivity/approved-mr-pipeline-incidents/-/issues/ to see if this failure is occurring in other merge requests or in master
+      1. Check recent issues at https://gitlab.com/gitlab-org/quality/analytics/ci-health-incidents/-/work_items and https://gitlab.com/gitlab-org/quality/analytics/ci-health-systemic/-/work_items to see if this failure is occurring in other merge requests or in master
       2. Let me know if this appears to be related to my MR changes or a widespread issue
    ```
 
@@ -66,7 +66,7 @@ Duo の分析で問題が解決しない場合は、以下の手順を順番に�
 
    1. **🔍 既知の失敗か確認します**（2 分未満）:
       - MR の Danger bot コメントの **「Pipelines failing on master」** セクションで既知の master-broken Issue へのリンクを確認します
-      - [**#ci-health-incidents**](https://gitlab.enterprise.slack.com/archives/C0AL251AXAM)（master ブランチの失敗）および [**#mr-blocked-by-master-broken**](https://gitlab.enterprise.slack.com/archives/C06KFK5EE73)（承認済み MR の失敗）の Slack チャンネルを確認します
+      - Slack の [**#ci-health-incidents**](https://gitlab.enterprise.slack.com/archives/C0AL251AXAM)（master ブランチの失敗）を確認します
    2. **💻 ローカルで再現を試みます**（約 10 分）:
       - GDK でテストを実行して、環境固有の問題か実際の問題かを確認します
    3. **🚧 必要に応じてクォランティンをリクエストします**:
