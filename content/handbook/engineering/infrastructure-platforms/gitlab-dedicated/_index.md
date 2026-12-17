@@ -188,7 +188,7 @@ GitLab Dedicated チームと連携するには：
 
 ### テナント環境の設定変更の処理
 
-顧客はプロダクション環境で Dedicated インスタンスを使用できるようになる前に、その設定をカスタマイズする必要があります。
+お客様が Dedicated インスタンスを本番環境で使い始める前に、設定をカスタマイズできるようにする必要があります。
 これらのカスタマイズには、IP 許可リストやクラウド固有のプライベートネットワーク設定などのインフラレベルの設定、および現在管理 UI でセルフサービスできない SAML 設定変更などの GitLab アプリケーション設定など、[Dedicated でサポートされている機能](https://docs.gitlab.com/ee/subscriptions/gitlab_dedicated/#available-features) の設定変更が含まれます。
 
 Dedicated 内で現在サポートされていない機能をリクエストするには、[機能リクエスト Issue テンプレート](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/.gitlab/issue_templates/feature_request.md) を使用して機能リクエストを作成する必要があります。より広範な GitLab アプリケーションの機能をリクエストするには、[機能提案](https://gitlab.com/gitlab-org/gitlab/-/blob/master/.gitlab/issue_templates/Feature%20Proposal%20-%20lean.md) テンプレートを使用できます。

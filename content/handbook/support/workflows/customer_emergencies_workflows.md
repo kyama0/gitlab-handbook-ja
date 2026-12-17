@@ -822,7 +822,7 @@ Support Engineer がスケジュールされたオンコールシフトのカバ
    - [GitLab Dedicated Communications Manager on Call (GDCMOC)](/handbook/support/workflows/dedicated_cmoc#engaging-the-gdcmoc)に通知します（顧客との[コミュニケーション](/handbook/support/workflows/dedicated_cmoc#modes-of-communication)が必要な場合）
    - すでに顧客との通話中の場合、通話を終了することと、必要に応じて GDCMOC が非同期でさらなる更新を提供することを伝えます
    - 内部ノートでチケット内のハンドオフを文書化します
-1. SRE がアクティブな DRI であることを確認したら、緊急チケットを閉じます
+1. SRE 本人から、現在の DRI を務めているとの確認が取れたら、緊急チケットを閉じます
 1. GDCMOC が以下に責任を持ちます:
    - 進捗について顧客に情報を提供し続ける
    - Switchboard または Zendesk 経由でステータス更新を送信する

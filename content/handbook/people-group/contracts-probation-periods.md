@@ -141,7 +141,7 @@ GitLab の [Internal Acceptable Use Policy](/handbook/legal/acceptable-use-polic
 1. 推薦段階で、Recruiter は候補者に以下を尋ねるフォームの記入を依頼します:
 外部雇用、プロジェクト、活動の開示、および
 PIAA にリストすべき発明やサイドプロジェクト。
-1. 候補者が完了したフォームで外部雇用、プロジェクト、活動を開示した場合、CES は採用マネージャーに承認の通知を行い、`teammemberrelations@gitlab.com` の Team Member Relations を可視性とアプリケーションの一貫性確保のためのレビューのために CC に含めます。
+1. 候補者が記入済みのフォームで外部雇用、プロジェクト、活動を開示した場合、CES は採用マネージャーに承認を依頼します。Team Member Relations にも情報を共有し、基準が一貫して適用されているか確認してもらうため、`teammemberrelations@gitlab.com` を CC に入れます。
 **採用マネージャーに提供する必要のある情報:**
     - 外部雇用、プロジェクト、活動の名前
     - プロジェクトに関与する GitLab クライアントと関与の範囲（該当する場合、使用される技術スタックを含めてください）
@@ -224,7 +224,7 @@ GitLab チームメンバーが GitLab アカウントを使用する承認済�
 1. 契約終了の 2 ヶ月前に、HR Savvy が People Operations にメールを送り、Compass でチケットを作成します。
 1. People Operations チームメンバーは、チームメンバーの契約詳細を People Operations Task [Tracker](https://docs.google.com/spreadsheets/d/1Z45eOZ2rCRIKgGae3eOKQ8lhIbAPikSs5gLz3V8Kh9U/edit?ts=5e7a2c42#gid=84302455) の Netherlands Contracts タブの下に追加します。
 1. [Compass の自動化機能](https://gitlab.serval.com/PEOPLE/development/reviews?review=d98fa7f3-cb8e-4537-bb02-ab3511f0993b&nav=catalyst)が、チケット上でマネージャーに承認を求めます。
-1. GitLab は、開始時に 1 つの 12 ヶ月の有期契約を提供します。1 年間の有期契約後、チームメンバーが良好な状態である場合、会社での 2 年目から無期契約が付与されます。最初の有期契約終了後、異動により 1 年以上 GitLab に在籍しているチームメンバーには、無期契約が付与されます。
+1. GitLab は、開始時に 1 つの 12 ヶ月の有期契約を提供します。1 年間の有期契約後、チームメンバーが良好な状態である場合、会社での 2 年目から無期契約が付与されます。異動により最初の有期契約が終了した後、GitLab での勤続期間が 1 年を超えているチームメンバーには、無期契約が付与されます。
 1. マネージャーには、チームメンバーのパフォーマンスを評価するための 2 週間があります。
 
 - パフォーマンスに満足している場合、マネージャーは People Operations チームに無期契約を延長するよう通知します。
@@ -258,7 +258,7 @@ GitLab チームメンバーが GitLab アカウントを使用する承認済�
 
 1. オランダのチームメンバーのベストプラクティスは、無期契約に移行する前に 1 年の有期契約を 1 つ発行することです。1 年の有期契約の完了後、無期契約に移行します。
 
-1. GitLab は、契約のタイプを決定する際、異動時のチームメンバーの全在職期間を考慮します。チームメンバーが[オランダへの異動および移民を要求](/handbook/people-group/visas/#right-to-immigrate-to-the-netherlands)する前の通常の 1 年の GitLab 在職期間により、チームメンバーが GitLab に 1 年以上在籍している場合、ベストプラクティスの手順は、マネージャーの承認を得て、チームメンバーに無期契約を付与することです。
+1. GitLab は、契約のタイプを決定する際、異動時のチームメンバーの全在職期間を考慮します。チームメンバーが[オランダへの異動と移住を申請](/handbook/people-group/visas/#right-to-immigrate-to-the-netherlands)するまでの GitLab での勤続期間は通常 1 年です。そのため、勤続期間が 1 年を超えている場合は、マネージャーの承認を得て無期契約を結ぶことをお勧めします。
 
 ## CXC 契約の更新
 

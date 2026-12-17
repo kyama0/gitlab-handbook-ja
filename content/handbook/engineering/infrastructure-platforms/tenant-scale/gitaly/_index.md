@@ -52,7 +52,7 @@ GitLab は Gitaly プロジェクトの主要な利用者ですが、Gitaly は 
 
 Support 組織の一員でない場合は、まず彼らに助けを求めることを検討してください。Support の方が対応可能性が高く、ほとんどの一般的なケースで助けられます。
 
-それでも助けが必要な場合は、[こちら](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-Gitaly)に Issue を登録してください。より即座な可視性を得るために [#g_gitaly](https://gitlab.slack.com/archives/g_gitaly)に投稿し、EM と PM、一緒に作業している Support の担当者、そしてオンコール中の Gitaly チームメンバーに通知するために `@tier2-oncall-gitaly` をタグ付けしてください。
+それでも助けが必要な場合は、[こちら](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-Gitaly)に Issue を登録してください。早く気づいてもらえるよう、[#g_gitaly](https://gitlab.slack.com/archives/g_gitaly)にその Issue を投稿し、EM、PM、一緒に対応している Support の担当者をタグ付けしてください。Gitaly のオンコール担当者にも通知するため、`@tier2-oncall-gitaly` をタグ付けしてください。
 
 #### オンコールローテーション {#on-call-rotation}
 
