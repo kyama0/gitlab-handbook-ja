@@ -10,9 +10,9 @@ owning-stage: "~devops::agent foundations"
 participating-stages: []
 toc_hide: true
 upstream_path: "/handbook/engineering/architecture/design-documents/mcp_server_ssot_for_dap_tools/"
-upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
-lastmod: "2026-12-01T17:14:11-08:00"
-translated_at: "2026-12-11T13:06:11+00:00"
+upstream_sha: "a5274f2fd457e285bb03a47184a31de9b0ce1497"
+lastmod: "2026-12-17T09:37:57+01:00"
+translated_at: "2026-12-17T21:04:05+00:00"
 translator: codex
 stale: false
 ---
@@ -298,7 +298,7 @@ MCP サーバーの非推奨化ポリシー（[#634007](https://gitlab.com/gitla
 |---|---|
 | クライアントや別の MCP サーバーが私たちのツールと同じ名前のツールを提供し、DAP がネイティブツールをそれに切り替える | その名前のツールがちょうど 1 つであり、そのサーバーが私たちの MCP サーバーで、オリジンがクライアントでない場合にのみ切り替えます（[決定 003](decisions/003_origin_rule.md)）。 |
 | クライアントや別の MCP サーバーが、自分のツールに `com.gitlab/replaces` を設定して、ネイティブツールを隠す | Workhorse は、私たちの MCP サーバーからの `com.gitlab/replaces` のみを転送し、クライアントのツールでは、すでに `trusted` を解除している箇所でこれも解除します。DWS も、[決定 003](decisions/003_origin_rule.md)の条件を満たすツールでのみ読み取ります。 |
-| 管理者がネイティブツールを拒否しているのに、MCP ツールがそのルールを迂回する | ペアが存在するのは、ネイティブ名が一覧に表示される MCP ツールの名前かエイリアスである場合だけなので、ツールガバナンスは同じルールを MCP ツールにも適用します。MCP サーバーは、`duo_mcp_tool_governance` がオンの間だけ `com.gitlab/replaces` を追加します。Rails は拒否された MCP ツールを提供せず、ネイティブツールも拒否されたままです。切り替えはツールガバナンスが有効な場所でのみ実行します（ルール 1）。 |
+| 管理者がネイティブツールを拒否しているのに、MCP ツールがそのルールを迂回する | ペアが存在するのは、ネイティブ名が一覧に表示される MCP ツールの名前かエイリアスである場合だけなので、ツールガバナンスは同じルールを MCP ツールにも適用します。Rails は拒否された MCP ツールを提供せず、ネイティブツールも拒否されたままです。切り替えはツールガバナンスが有効な場所でのみ実行します（ルール 1）。 |
 | 切り替えにより、読み取りツールが承認を必要とするツールに変わる、またはその逆になる | 読み取りか書き込みかは、同等性チェックの一部です。 |
 | ペアが同等性チェックに合格する前に有効になる | ペアは、マージリクエストで `native_tool_swaps` 内の該当項目を `true` に設定した場合にのみ有効になります。MCP ツールが受け付ける組み込みツール名に対応するエントリがない場合は、テストが失敗します（[決定 011](decisions/011_turn_on_each_pair.md)）。 |
 | 切り替えや統合によって、保存済みエージェントがアクセスできる範囲が広がる | ガバナンスがカバーする場所でのみ受け入れます。古い名前のルールは新しいツール全体に適用し、管理者のルールが許可しない限り、書き込み呼び出しには引き続き承認が必要です（[決定 009](decisions/009_accept_widening_under_governance.md)）。 |

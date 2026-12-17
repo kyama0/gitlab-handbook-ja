@@ -9,11 +9,11 @@ owning-stage: "~devops::application security testing"
 participating-stages: []
 toc_hide: true
 upstream_path: "/handbook/engineering/architecture/design-documents/dependency_scanning_engine/"
-upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
-translated_at: "2026-12-11T13:03:53+00:00"
+upstream_sha: "a5274f2fd457e285bb03a47184a31de9b0ce1497"
+translated_at: "2026-12-17T21:04:05+00:00"
 translator: claude
 stale: false
-lastmod: "2026-12-04T17:21:53Z"
+lastmod: "2026-12-17T06:26:41-07:00"
 ---
 
 
@@ -220,6 +220,7 @@ flowchart TD
 - [001: SBOM Vulnerability Scanner とパッケージメタデータデータベース](./decisions/001_gitlab_sbom_vulnerability_scanner.md)
 - [002: 継続的脆弱性スキャンの実装](./decisions/002_continuous_vulnerablity_scanning.md)
 - [003: SBOM ベース CI パイプラインスキャン](./decisions/003_sbom_based_scans_for_ci_pipelines.md)
+- [004: アドバイザリの変更に基づく既存の検出結果の重大度の修正](./decisions/004_advisory_severity_correction.md)
 
 ## メリット
 

@@ -7,9 +7,9 @@ authors: [ "@terrichu" ]
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/mcp_server_ssot_for_dap_tools/decisions/011_turn_on_each_pair/
 translator: codex
-upstream_sha: e645aac6dc6fbb0b759b92ed32f016aaed5ef4b8
-lastmod: "2026-11-19T20:26:03-05:00"
-translated_at: "2026-11-20T21:19:00Z"
+upstream_sha: a5274f2fd457e285bb03a47184a31de9b0ce1497
+lastmod: "2026-12-17T09:37:57+01:00"
+translated_at: "2026-12-17T21:04:05+00:00"
 stale: false
 ---
 
@@ -35,8 +35,8 @@ stale: false
   ペアを `true` に設定します。ペアが有効になるタイミングは[決定 007](007_rollout_flags.md)で定めます。
 - すべての利用側は `true` に設定されたペアだけを使います。DWS は `com.gitlab/replaces` を通じて使い、AI Catalog のピッカーと
   保存済みエージェントの Rails 側の対応付け処理はペアを検索するときに使います（[決定 005](005_remove_built_ins.md)）。
-- ピッカーと Rails の対応付け処理が `true` のペアを使うのは、ユーザーのガバナンスを管轄する名前空間で切り替えフラグと
-  `duo_mcp_tool_governance` が両方オンの間だけです。これは `com.gitlab/replaces` と同じ条件です。それ以外の場合はピッカーに
+- ピッカーと Rails の対応付け処理が `true` のペアを使うのは、ユーザーのガバナンスを管轄する名前空間で切り替えフラグがオンの間だけです。
+  これは `com.gitlab/replaces` と同じ条件です。それ以外の場合はピッカーに
   組み込みツールが引き続き表示され、Rails はその置き換え先の MCP ツールを送信しません。
 - テストでは一覧に表示されるすべての MCP ツールを確認します。`native_tool_swaps` のキーは、そのツールの名前とエイリアスのうち
   組み込みツール名に該当するものと過不足なく一致し、各値は `true` または `false` でなければなりません。
@@ -97,7 +97,7 @@ end
 ```
 
 EE の `ListTools` ハンドラーは `true` に設定された名前をツールの `_meta` に追加します。これを行うのは、ユーザーのガバナンスを管轄する
-名前空間で切り替えフラグと `duo_mcp_tool_governance` が両方オンの間だけです（[決定 002](002_pairs_in_meta.md)）。
+名前空間で切り替えフラグがオンの間だけです（[決定 002](002_pairs_in_meta.md)）。
 `governed_tool_data` は、ガバナンスのチェックが早期リターンする前にこの処理を呼び出すため、他のフラグには左右されません。
 Orbit のコマンドツールは `manager.tools` に含まれないため、エントリが付きません。
 
@@ -163,7 +163,7 @@ end
 すべてオンとして扱うため、文字列の `'false'` を設定するとペアが有効になってしまいます。
 
 `ee/spec/lib/ee/api/mcp/handlers/list_tools_spec.rb` でも、`com.gitlab/replaces` には `true` に設定された名前だけが列挙され、
-いずれかのフラグがオフの場合はこのフィールドが存在しないことを確認します。
+切り替えフラグがオフの場合はこのフィールドが存在しないことを確認します。
 
 ## 影響 {#consequences}
 

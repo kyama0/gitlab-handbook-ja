@@ -1,11 +1,11 @@
 ---
 title: "Gitaly チーム"
 upstream_path: /handbook/engineering/infrastructure-platforms/tenant-scale/gitaly/
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-translated_at: "2026-11-01T08:24:58.417573+00:00"
+upstream_sha: a5274f2fd457e285bb03a47184a31de9b0ce1497
+translated_at: "2026-12-18T06:06:58+09:00"
 translator: claude
 stale: false
-lastmod: "2026-10-30T14:17:26-04:00"
+lastmod: "2026-12-17T14:02:12Z"
 ---
 
 ## Gitaly とは? {#what-is-gitaly}
@@ -29,6 +29,8 @@ GitLab は Gitaly プロジェクトの主要な利用者ですが、Gitaly は 
 ロードマップを駆動する [ビジョンと原則](https://internal.gitlab.com/handbook/engineering/infrastructure/core-platform/systems/gitaly/roadmap/)は内部ハンドブックにあります。
 
 現在のロードマップは [このエピックボード](https://gitlab.com/groups/gitlab-org/-/epic_boards/1058926?label_name[]=Roadmap&label_name[]=group%3A%3Agitaly)です。これがどのように管理されているかについては、以下の [ロードマップ計画](#roadmap-planning)を参照してください。
+
+[ライセンスの枠組み](licensing-framework/)では、Gitaly のどの機能を Community Edition と Enterprise Edition のそれぞれで提供するかを説明しています。
 
 #### 今後の主要なアーキテクチャ変更の注目点 {#featured-upcoming-large-architectural-changes}
 
@@ -130,7 +132,7 @@ Gitaly チームに何かに取り組んでもらうには、[Gitaly Issue ト�
 
 #### ロスター管理 {#roster-management}
 
-メカニズム（オンコールの交代、ローテーションへの新しいチームメンバーの追加）については、https://handbook.gitlab.com/handbook/engineering/on-call/#pagerduty を参照してください。
+メカニズム（オンコールの交代、ローテーションへの新しいチームメンバーの追加）については、<https://handbook.gitlab.com/handbook/engineering/on-call/#pagerduty>を参照してください。
 
 ## チームメンバー {#team-members}
 

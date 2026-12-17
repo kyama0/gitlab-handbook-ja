@@ -2,9 +2,9 @@
 title: "FinOps の機会"
 description: "GitLab 全体で FinOps の機会を追跡する方法：ライフサイクルのステージ、担当者、ラベル、ステータスノート"
 upstream_path: "/handbook/engineering/infrastructure-platforms/production-engineering/cloud-cost-utilization/opportunities/"
-upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
-lastmod: "2026-12-01T20:18:41+01:00"
-translated_at: "2026-12-05T09:36:40+00:00"
+upstream_sha: a5274f2fd457e285bb03a47184a31de9b0ce1497
+lastmod: "2026-12-17T10:19:52Z"
+translated_at: "2026-12-18T06:06:58+09:00"
 translator: codex
 stale: false
 ---
@@ -232,7 +232,7 @@ Issue の説明では、金額を記載せずに機会を説明します。
 - **対象と場所**：サービス（`gl_service`。該当する場合は `Service::` ラベルも使用）、クラウドプロバイダーとプロジェクトまたはアカウント、影響を受けるリソース。
 - **ベースライン**：クエリやダッシュボードへのリンクなど、現在のコストまたは使用量の測定方法。ベースラインの金額自体は記録しません。
 - **見積もり**：ランレート削減の見積もり方法と前提。金額はステータスノートに記載します。
-- **担当者**：担当チーム内の DRI。
+- **担当者**：担当チーム内の DRI。担当チームは、その DRI に Issue を割り当てます。[Engineering Portal](https://portal.gitlab.net/finops/opportunities/list)（GitLab チームメンバーのみ閲覧可）には、Issue の担当者が DRI として表示されます。未完了の機会で担当者が未設定の場合は、「Needs attention」欄に表示されます。
 - **機密性**：Issue は公開し、金額は社内ステータスノートにのみ記載してください。公開プロジェクトの説明にすでに金額が含まれている場合は、Issue を機密に設定してください。
 
 ## 機会を確認できる場所 {#where-to-see-opportunities}

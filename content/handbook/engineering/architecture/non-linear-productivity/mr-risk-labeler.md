@@ -2,9 +2,9 @@
 title: "MR Risk Labeler"
 description: "MR Risk Labeler がマージリクエストを低・中・高リスクに評価する方法と、その評価によるレビュー・承認担当者の変化。"
 upstream_path: /handbook/engineering/architecture/non-linear-productivity/mr-risk-labeler/
-upstream_sha: "60db84426cd8c717ff0748c78a8b0da9058ab5f0"
-lastmod: "2026-12-15T21:45:31-06:00"
-translated_at: "2026-12-17T06:11:52+09:00"
+upstream_sha: "a5274f2fd457e285bb03a47184a31de9b0ce1497"
+lastmod: "2026-12-16T18:08:29-06:00"
+translated_at: "2026-12-18T06:06:07+09:00"
 translator: codex
 stale: false
 ---
@@ -17,13 +17,17 @@ Compliance が支持するエージェントによる承認経路はこれです
 
 ## 評価があなたにとって意味すること {#what-the-rating-means-for-you}
 
-![作成者とリスク別のマージ条件。低リスクの場合、@gitlab-bot が承認し、作成者がメンテナーまたはマージグループのメンバーであれば自分でマージできます。それ以外の作成者の場合はマージ権限を持つ人がレビューなしでマージします。中リスクの場合、メンテナー向けの経路では、GitLab Duo、続いて @gitlab-bot が承認した後、メンテナーまたはマージグループのメンバーである作成者が自分でマージできます。それ以外の作成者には人間のメンテナーによる承認が必要です。高リスクの場合、作成者単独でのマージはできず、人間のメンテナーが承認します。](/images/handbook/engineering/architecture/non-linear-productivity/mr-self-merge-risk-matrix.svg)
+![作成者とリスク別のマージ条件。低リスクの場合、プロジェクトの auto_merge 設定がその評価を対象としていれば、@gitlab-bot が承認して自動マージを設定し、人によるレビューは不要です。設定の対象外の場合、メンテナーまたはマージグループのメンバーである作成者は自分でマージできます。それ以外の作成者の場合はマージ権限を持つ人がレビューなしでマージします。中リスクの場合、メンテナー向けの経路では、GitLab Duo、続いて @gitlab-bot が承認した後、メンテナーまたはマージグループのメンバーである作成者が自分でマージできます。それ以外の作成者には人間のメンテナーによる承認が必要です。高リスクの場合、作成者単独でのマージはできず、人間のメンテナーが承認します。](/images/handbook/engineering/architecture/non-linear-productivity/mr-self-merge-risk-matrix.svg)
 
 | 作成者 | 低リスク | 中リスク | 高リスク |
 | --- | --- | --- | --- |
-| メンテナーでもマージグループのメンバーでもない | `@gitlab-bot` が承認し、マージ権限を持つ人が人によるレビューなしでマージ | 人間のメンテナーが承認 | 人間のメンテナーが承認 |
-| マージグループのメンバー | `@gitlab-bot` が承認し、作成者がマージ | GitLab Duo の後に `@gitlab-bot` が承認し、作成者がマージ（[メンテナー向けの経路](#how-approval-works)のみ） | 人間のメンテナーが承認 |
-| メンテナー | `@gitlab-bot` が承認し、作成者がマージ | GitLab Duo の後に `@gitlab-bot` が承認し、作成者がマージ（[メンテナー向けの経路](#how-approval-works)のみ） | 人間のメンテナーが承認 |
+| メンテナーでもマージグループのメンバーでもない | `@gitlab-bot` が承認して自動マージを設定し、人によるレビューは不要 | 人間のメンテナーが承認 | 人間のメンテナーが承認 |
+| マージグループのメンバー | `@gitlab-bot` が承認して自動マージを設定し、人によるレビューは不要 | GitLab Duo の後に `@gitlab-bot` が承認し、作成者がマージ（[メンテナー向けの経路](#how-approval-works)のみ） | 人間のメンテナーが承認 |
+| メンテナー | `@gitlab-bot` が承認して自動マージを設定し、人によるレビューは不要 | GitLab Duo の後に `@gitlab-bot` が承認し、作成者がマージ（[メンテナー向けの経路](#how-approval-works)のみ） | 人間のメンテナーが承認 |
+
+`@gitlab-bot` が低リスクのマージリクエストに自動マージを設定するのは、`gitlab-org/gitlab` のように、プロジェクトの [`auto_merge` 設定](#how-approval-works)がその評価を対象としている場合だけです。それ以外では承認のみを行います。作成者にマージ権限があれば本人がマージし、なければ権限を持つ別の人がレビューなしでマージします。
+
+この表は、人が作成したマージリクエストに適用されます。依存関係更新ボットのマージリクエストには、プロジェクトの `auto_merge` が適用されます。ボットがプロジェクトに登録されている場合は、[ボット固有の設定](#how-approval-works)も適用されます。
 
 ここでの Maintainer は、プロジェクトへの Maintainer または Owner アクセス権を持つすべての人を指します。
 プロジェクトの直接メンバー、親グループから権限を継承したメンバー、招待されたグループを通じて権限を得たメンバーが含まれます。
@@ -33,7 +37,7 @@ Compliance が支持するエージェントによる承認経路はこれです
 すべてのリスクレベルで、次が適用されます。
 
 - いつでも人にレビューを依頼できます。
-- GitLab Duo の指摘はマージ前に解消してください。
+- GitLab Duo の指摘はマージ前に解消してください。プロジェクトの `duo_approval` に低リスクが含まれていない限り、`@gitlab-bot` は GitLab Duo の承認を待たずに低リスクのマージリクエストに自動マージを設定します。そのため、パイプラインが早く完了すると、GitLab Duo のレビューが届く前にマージされることがあります。先にレビューを確認するには、マージリクエストの作成時に `~"automation:prevent-auto-merge"` を付けるか、パイプラインの実行中に[自動マージをキャンセル](#how-do-i-stop-gitlab-bot-from-merging-my-merge-request)してください。
 - `@gitlab-bot` の承認が有効なのは、[CODEOWNERS](https://gitlab.com/gitlab-org/gitlab/-/blob/master/.gitlab/CODEOWNERS) のエントリに `@gitlab-bot` が記載されている場合だけです。記載のないエントリが適用されるパスには、引き続きコードオーナーの承認が必要です。
 - マージを実行できるのはマージ権限を持つ人だけです。`gitlab-org/gitlab` では Maintainer とマージグループの直接のメンバーが該当します。
 - プッシュすると `@gitlab-bot` の承認は取り消され、新しいコミットが再評価されます。
@@ -72,10 +76,13 @@ Compliance が支持するエージェントによる承認経路はこれです
 
 ## 承認の仕組み {#how-approval-works}
 
-[`triage-ops`](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/triage/processor/mr_approval_flow/reconcile_approval.rb) が `@gitlab-bot` として承認します。承認の根拠にするのは、`triage-ops` 自身が開始した実行による、現在のコミットの最新評価だけです。プロジェクト別の設定は [`config/mr_approval_flow.yml`](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/config/mr_approval_flow.yml) にあります。評価するマージリクエストの範囲（`scopes`）、`@gitlab-bot` が承認するかどうか（`approve`）、さらに自動マージを設定する範囲（`auto_merge`）を定めます。
+[`triage-ops`](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/triage/processor/mr_approval_flow/reconcile_approval.rb) が `@gitlab-bot` として承認します。承認の根拠にするのは、`triage-ops` 自身が開始した実行による、現在のコミットの最新評価だけです。プロジェクト別の設定は [`config/mr_approval_flow.yml`](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/config/mr_approval_flow.yml) にあります。評価するマージリクエストの範囲（`scopes`）、`@gitlab-bot` が承認するかどうか（`approve`）、どのリスク評価で自動マージも設定するか（`auto_merge`）、どのリスク評価で GitLab Duo の承認を待つか（`duo_approval`）を定めます。
 
-- **低リスク：** `@gitlab-bot` が承認します。作成者にマージ権限があれば自分でマージでき、なければ権限を持つ別の人がレビューなしでマージします。プロジェクトの `auto_merge` 設定の対象であれば、`@gitlab-bot` は自動マージも設定します。`gitlab-org/gitlab` ではボットによる依存関係更新のみが対象です。
-- **メンテナー向けの経路：** 低リスクまたは中リスクのマージリクエストで、作成者がプロジェクトの Maintainer または Owner 権限を持つ場合、GitLab Duo が評価対象のコミットを承認した後に `@gitlab-bot` が承認します。ただし、レビュアーが変更を要求しておらず、`@gitlab-bot` または GitLab Duo によるコミットがなく、フォークからのマージリクエストでもないことが条件です。権限は直接付与、親グループからの継承、招待されたグループ経由のいずれでも構いません。`gitlab-org/gitlab` の `master` が対象であれば、マージグループの直接のメンバーもこの経路を利用できます。マージは作成者が実行します。`@gitlab-bot` が低リスクのマージリクエストを承認するすべてのプロジェクトでは、`config/mr_approval_flow.yml` で `maintainer_path` も設定しています。ラベラーが本運用に入っていないプロジェクトでは何も自動承認されません。この経路が稼働するのは、`triage-ops` の CI/CD 変数 `MR_RISK_MAINTAINER_PATH` が `1` の場合だけです。[条件の一覧](#can-i-merge-my-own-medium-risk-merge-request)は FAQ を参照してください。
+- **低リスク：** `@gitlab-bot` が承認します。プロジェクトの `auto_merge` 設定がその評価を対象としていれば、自動マージも設定します。対象外の場合、作成者にマージ権限があれば自分でマージでき、なければ権限を持つ別の人がレビューなしでマージします。
+- **メンテナー向けの経路：** 低リスクまたは中リスクのマージリクエストで、作成者がプロジェクトの Maintainer または Owner 権限を持つ場合、GitLab Duo が評価対象のコミットを承認した後に `@gitlab-bot` が承認します。ただし、レビュアーが変更を要求しておらず、`@gitlab-bot` または GitLab Duo によるコミットがなく、フォークからのマージリクエストでもないことが条件です。権限は直接付与、親グループからの継承、招待されたグループ経由のいずれでも構いません。`gitlab-org/gitlab` の `master` が対象であれば、マージグループの直接のメンバーもこの経路を利用できます。プロジェクトの `auto_merge` がその評価を対象としている場合を除き、作成者がマージします。`@gitlab-bot` が低リスクのマージリクエストを承認するすべてのプロジェクトでは、`config/mr_approval_flow.yml` で `maintainer_path` も設定しています。ラベラーが本運用に入っていないプロジェクトでは何も自動承認されません。この経路が稼働するのは、`triage-ops` の CI/CD 変数 `MR_RISK_MAINTAINER_PATH` が `1` の場合だけです。[条件の一覧](#can-i-merge-my-own-medium-risk-merge-request)は FAQ を参照してください。
+- **自動マージ：** 評価結果に含まれるすべての領域で、リスクがプロジェクトの `auto_merge` で許容する上限以下であれば、`@gitlab-bot` はどの経路で承認した場合も、承認後に評価対象のコミットを指定して自動マージを設定します。その後、パイプラインが成功して他のマージチェックにも合格すると、GitLab がマージします。設定には領域ごとに、自動マージの対象とするリスクの上限（`none`、`low`、`medium`）を記載します。`[all]` はすべての低リスク評価を対象とする設定です。`gitlab-org/gitlab` と他のほとんどのプロジェクトはこの設定を使うため、メンテナー向けの経路で承認された中リスクのマージリクエストは作成者がマージします。この設定で決まるのは自動マージの可否だけです。上限を超えても承認は有効で、作成者がマージします。高リスクのマージリクエストに自動マージを設定することはありません。作成者がプロジェクトの `excluded_auto_merge_authors` に含まれる場合、マージリクエストに `~"automation:prevent-auto-merge"` ラベルがある場合、または GitLab が `@gitlab-bot` にターゲットブランチへのマージを許可していない場合も、自動マージは設定しません。
+- **GitLab Duo の承認：** `duo_approval` には、`@gitlab-bot` が承認する前に、評価対象のコミットについて GitLab Duo の承認を待つリスク評価を指定します。指定できるのは「なし」「中リスク」「低リスクと中リスク」です。プロジェクトで別途指定しない限り中リスクが対象なので、メンテナー向けの経路では GitLab Duo の承認を待ちます。登録済みのボットには個別の設定値があります。
+- **依存関係更新ボット：** プロジェクトは `bot_authors` にボットのアカウントを登録し、それぞれに `auto_merge_areas` と `duo_approval` を設定できます。登録済みボットによる依存関係の更新がプロジェクトの `auto_merge` の対象外でも、評価がそのボットの `auto_merge_areas` の範囲内なら、`@gitlab-bot` は自動マージを設定します。プロジェクト内のブランチからの更新では、そのボットだけがブランチにプッシュしており、すべてのコミットを GitLab がボットに代わって作成・署名していることが条件です。ボットの設定が中リスクまでを対象とする場合、`@gitlab-bot` はボットによる中リスクの更新も承認します。ボットの `duo_approval` で中リスクが対象外の場合を除き、GitLab Duo の承認を待ちます。この承認を行うのは同時に自動マージも設定する場合だけです。フォークからの更新や、GitLab が `@gitlab-bot` にターゲットブランチへのマージを許可していない場合は対象外です。ボットによる中リスクの更新がこれらの条件を満たさない場合は、人が担当します。`gitlab-org/gitlab` など、SCA 自動修復用のアカウントをこの方法で登録しているプロジェクトでは、そのアカウントによる更新が低リスク、または `deps` 領域だけで中リスクと評価されると、人の関与も GitLab Duo の承認もなくマージされます。
 
 プッシュまたはターゲットブランチの変更があると、承認は直ちに取り消されます。ドラフトへの切り替え、評価ラベルの削除、`~"automation:prevent-risk-flow"` または `~"Community contribution"` の追加でも同様です。メンテナー向けの経路では、GitLab Duo の承認が無効になった場合や、レビュアーが変更を要求した場合にも承認が取り消されます。
 
@@ -122,6 +129,12 @@ Maintainer の経路で、以下をすべて満たす場合に限ります。
 - 変更したパスに適用される CODEOWNERS エントリに `@gitlab-bot` が記載されていないと、コードオーナーの承認が引き続き必要です。
 - マージ権限がない可能性があります。権限を持つ人にマージを依頼してください。その人がレビューする必要はありません。
 - GitLab Duo の指摘、未解決のスレッド、パイプラインを確認してください。
+
+### `@gitlab-bot` によるマージを止めるには？ {#how-do-i-stop-gitlab-bot-from-merging-my-merge-request}
+
+自動マージをキャンセルしてください。`@gitlab-bot` の承認は有効なまま、マージリクエストは人がマージするまで待機します。プッシュして新しいコミットが評価された後や、マージリクエストをドラフトにしてから再度準備完了にした後は、`@gitlab-bot` が改めて承認する際に自動マージを再設定することがあります。
+
+自動マージの設定自体を防ぐには、マージリクエストの作成時に `~"automation:prevent-auto-merge"` を付けます。`@gitlab-bot` がラベルを確認するのは承認時だけで、承認と同時に自動マージを設定します。このラベルがある場合も承認は行いますが、自動マージは設定しません。後からラベルを付けても設定済みの自動マージは取り消されないため、自動マージもキャンセルしてください。
 
 ### 自分がマージグループに所属しているかを確認するには？ {#am-i-in-the-merge-group}
 

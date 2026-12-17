@@ -6,9 +6,9 @@ creation-date: "2026-10-28"
 authors: [ "@terrichu" ]
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/mcp_server_ssot_for_dap_tools/decisions/002_pairs_in_meta/
-upstream_sha: 6a074296e089e7f9f68bce1aa5bd5f410a75d3cb
-lastmod: "2026-11-18T13:21:18-08:00"
-translated_at: "2026-11-19T21:12:30Z"
+upstream_sha: a5274f2fd457e285bb03a47184a31de9b0ce1497
+lastmod: "2026-12-17T09:37:57+01:00"
+translated_at: "2026-12-17T21:04:05+00:00"
 translator: codex
 stale: false
 ---
@@ -40,8 +40,7 @@ stale: false
   ```
 
   一覧に載せるのは、有効になっているペアのみです（[決定 011](011_turn_on_each_pair.md)）。また、置き換えフラグ
-  （[決定 007](007_rollout_flags.md)）と `duo_mcp_tool_governance` が両方ともオンの間だけ一覧に載せます。
-  `duo_mcp_tool_governance` がないと、ネイティブツール名に対するルールは MCP ツールに適用されません。
+  （[決定 007](007_rollout_flags.md)）がオンの間だけ一覧に載せます。
 - Workhorse は、私たちの MCP サーバーのツールについてのみ、`com.gitlab/replaces` を DWS に渡します。現在送信するのは名前、
   説明、入力スキーマ、`trusted` だけなので、Workhorse と DWS の間のインターフェース仕様に新しいフィールドが必要です。この
   フィールドは、各ツールのサーバーと取得元も送信する [#635112](https://gitlab.com/gitlab-org/gitlab/-/work_items/635112)

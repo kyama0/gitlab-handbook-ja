@@ -4,11 +4,11 @@ description: "GitLab for Education プログラム特有のワークフローに
 aliases:
   - /handbook/marketing/developer-relations/strategy-programs/education-program/edu-program-workflows/
 upstream_path: /handbook/marketing/developer-relations/programs/education-program/edu-program-workflows/
-upstream_sha: 877082e5cd4baeabe3d6e802b3b4b1efdb6573f1
-translated_at: "2026-05-23T12:00:00Z"
+upstream_sha: a5274f2fd457e285bb03a47184a31de9b0ce1497
+translated_at: "2026-12-18T06:08:32+09:00"
 translator: claude
 stale: false
-lastmod: "2026-05-21T13:18:55+01:00"
+lastmod: "2026-12-17T13:35:34Z"
 ---
 
 ## 概要
@@ -19,7 +19,7 @@ lastmod: "2026-05-21T13:18:55+01:00"
 
 ## 申請ワークフロー
 
-GitLab for Education の申請プロセスのインタラクティブなステップバイステップのウォークスルーは、[Navattic](https://gitlab.navattic.com/g3x05ub) から利用できます。
+[GitLab for Education の申請デモ](https://click-through-demo-generator-v-2-d63870.gitlab.io/demos/gitlab-for-education-verification/)では、画面をクリックしながら申請手順を順に確認できます。
 
 ユーザーは [GitLab Customers Portal](https://customers.gitlab.com/subscriptions/community_program/coupons/new?program=EDU) でログインまたは登録して申請プロセスを開始する必要があります。
 

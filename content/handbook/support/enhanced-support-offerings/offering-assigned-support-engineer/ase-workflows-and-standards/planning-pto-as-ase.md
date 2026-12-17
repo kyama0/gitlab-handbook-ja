@@ -2,11 +2,11 @@
 title: ASE としての PTO 計画
 description: Assigned Support Engineer の PTO 計画
 upstream_path: /handbook/support/enhanced-support-offerings/offering-assigned-support-engineer/ase-workflows-and-standards/planning-pto-as-ase/
-upstream_sha: "fa96dbec1adcd6457e8819e6bd3d28fddfdddf4f"
-translated_at: "2026-09-19T21:13:38+00:00"
+upstream_sha: "a5274f2fd457e285bb03a47184a31de9b0ce1497"
+translated_at: "2026-12-17T21:11:31.813558+00:00"
 translator: codex
 stale: false
-lastmod: "2026-09-18T08:32:47+01:00"
+lastmod: "2026-12-17T15:15:02-05:00"
 ---
 
 ## ASE PTO 計画
@@ -83,7 +83,7 @@ Pod にはリーダーがいません。メンバーは共有アカウントを�
 - {{< member-by-gitlab "adamlauzon" >}} - 4 アカウント - カナダ
 - {{< member-by-gitlab "magomez3" >}} - 3 アカウント - 米国
 - {{< member-by-gitlab "m_lussier" >}} - 4 アカウント - 米国
-- {{< member-by-gitlab "japokatanidis" >}} - 2 アカウント - カナダ
+- {{< member-by-gitlab "japokatanidis" >}} - 4 アカウント - カナダ
 
 #### Pod gamma
 

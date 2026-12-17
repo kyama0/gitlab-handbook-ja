@@ -2,9 +2,9 @@
 title: "Co-Create & Community Engineering チーム"
 description: "Co-Create & Community Engineering チーム"
 upstream_path: /handbook/marketing/developer-relations/engineering/
-upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
-lastmod: "2026-12-07T10:44:05Z"
-translated_at: "2026-12-09T12:47:33+00:00"
+upstream_sha: "a5274f2fd457e285bb03a47184a31de9b0ce1497"
+lastmod: "2026-12-17T16:58:00Z"
+translated_at: "2026-12-18T06:08:32+09:00"
 translator: codex
 stale: false
 ---
@@ -46,7 +46,7 @@ block-beta
     columns 4
     space awareness(["Awareness"]):2 space
     space:4
-    advocacy(["Advocacy"]) onboardingEnablement(["Onboarding & Enablement"]):2 space
+    advocacy(["Advocacy"]) onboardingEnablement(["Bootstrapping"]):2 space
     space:4
     space contributing(["Contributing"]):2 space
     space:4
@@ -67,7 +67,7 @@ block-beta
 ファネルには、主に次の 3 つの支援領域があります。
 
 1. [認知](https://gitlab.com/groups/gitlab-org/developer-relations/contributor-success/-/work_items/54)：コントリビューションの機会を見つけられるようにします。
-1. [オンボーディングとコントリビューション支援](https://gitlab.com/groups/gitlab-org/developer-relations/contributor-success/-/work_items/56)：取り組み始める際の障壁を取り除き、最初の一歩から初回のコントリビューションをやり遂げるまで支援します。
+1. [初回のコントリビューションに向けた支援](https://gitlab.com/groups/gitlab-org/developer-relations/contributor-success/-/work_items/56)：取り組み始める際の障壁を取り除き、最初の一歩から初回のコントリビューションをやり遂げるまで支援します。
 1. [コントリビューション](https://gitlab.com/groups/gitlab-org/developer-relations/contributor-success/-/work_items/57)：価値のあるコントリビューションや協力が続くように支援します。
 
 [アドボカシー](https://gitlab.com/groups/gitlab-org/developer-relations/contributor-success/-/work_items/58)はフライホイールを加速させます。コントリビューターが開催するイベントや作成するコンテンツ、SNS への投稿が認知を広げます。

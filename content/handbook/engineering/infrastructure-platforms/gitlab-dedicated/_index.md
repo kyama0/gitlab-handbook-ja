@@ -1,11 +1,11 @@
 ---
 title: "GitLab Dedicated グループ"
 upstream_path: /handbook/engineering/infrastructure-platforms/gitlab-dedicated/
-upstream_sha: 28ae6b00c1474f6f7a903a7cf3c8a36a1963edb6
-translated_at: "2026-12-07T06:04:44+09:00"
+upstream_sha: a5274f2fd457e285bb03a47184a31de9b0ce1497
+translated_at: "2026-12-18T06:06:58+09:00"
 translator: codex
 stale: false
-lastmod: "2026-12-06T03:27:28Z"
+lastmod: "2026-12-17T13:16:42Z"
 ---
 
 ![GitLab Dedicated グループロゴ](/images/engineering/infrastructure-platforms/gitlab-dedicated/dedicated_team_logo.png)
@@ -47,7 +47,7 @@ GitLab のモジュール開発チームが私たちに頼らず Dedicated 向�
 
 マネージャー： {{< member-by-gitlab "cstankaitis" >}} · Tech Lead： {{< member-by-gitlab "mhuseinbasic" >}}
 
-{{< member-and-role-by-gitlab "cstankaitis" "mhuseinbasic" "vihangk" "pshetty6" "jbowe" >}}
+{{< member-and-role-by-gitlab "cstankaitis" "mhuseinbasic" "maali2" "vihangk" "pshetty6" "jbowe" >}}
 
 #### Platform Resilience
 

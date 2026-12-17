@@ -1,9 +1,9 @@
 ---
 title: CorpSec Engineering
 upstream_path: /handbook/security/corporate/engineering/
-upstream_sha: 37ce9f1fc6cb7cd8a0a8cf470c0de27d2cb53329
-lastmod: "2026-10-23T12:38:14-05:00"
-translated_at: "2026-10-24T21:08:36.079799+00:00"
+upstream_sha: a5274f2fd457e285bb03a47184a31de9b0ce1497
+lastmod: "2026-12-17T02:40:16Z"
+translated_at: "2026-12-18T06:09:45+09:00"
 translator: claude
 stale: false
 ---
@@ -79,7 +79,6 @@ AuthN および AuthZ のポリシー<br>
 <td>
 Andrew Rishwain<br>
 Erik Lentz<br>
-Jacob Waters<br>
 Jenny Wong<br>
 Madison Spry<br>
 Steve Ladgrove<br>
