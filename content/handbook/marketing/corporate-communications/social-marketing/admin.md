@@ -1,6 +1,6 @@
 ---
-title: "ソーシャルメディアプロジェクトマネジメントと管理"
-description: GitLab チームメンバー向けのワークフロー、テンプレートなど
+title: "ソーシャルメディアのプロジェクト管理と運用"
+description: GitLab のチームメンバー向けに、ワークフローやテンプレートなどを紹介します。
 twitter_image: "/images/opengraph/handbook/social-marketing/social-handbook-admin-pm.png"
 twitter_image_alt: "GitLab's Social Media Handbook branded image"
 twitter_site: "gitlab"
@@ -13,307 +13,304 @@ stale: false
 lastmod: "2026-08-27T23:30:57+02:00"
 ---
 
-
 {{% alert color="info" %}}
-ℹ️ このページは、GitLab ブランドソーシャルチャンネルに関するすべての管理タスク、テンプレート、プロジェクトマネジメントニーズの単一の情報源です。「どうすればいい？」という質問の答えはここにあります。
+ℹ️ GitLab 公式ソーシャルメディアの運用手順やテンプレート、プロジェクト管理に必要な情報は、すべてこのページにまとめています。やり方に迷ったら、ここを参照してください。
 {{% /alert %}}
 
+## ソーシャルメディアのプロジェクト管理 {#social-media-project-management}
 
-## ソーシャルメディアプロジェクトマネジメント
+[エピックのロードマップ](https://gitlab.com/groups/gitlab-com/-/roadmap?scope=all&utf8=✓&state=opened&label_name[]=Social%20Media)
+[マイルストーン別の Issue ボード](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/boards/1655815?&label_name[]=Social%20Media)
+[担当者別の Issue ボード](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/boards/968633?&label_name[]=Social%20Media)
 
-[Epic Roadmap](https://gitlab.com/groups/gitlab-com/-/roadmap?scope=all&utf8=✓&state=opened&label_name[]=Social%20Media)
-[マイルストーン別 Issue Board](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/boards/1655815?&label_name[]=Social%20Media)
-[アサイニー別 Issue Board](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/boards/968633?&label_name[]=Social%20Media)
+## ソーシャルメディアでの告知を依頼する <a name="requesting social promotion"></a> {#requesting-social-promotion}
 
-## ソーシャルプロモーションのリクエスト <a name="requesting social promotion"></a>
+ソーシャルメディアでの告知は、一見すると 1 件の依頼でも、読者に取ってほしい行動が複数あったり、紹介する素材やリンクがそれぞれ異なったりすることがよくあります。依頼を適切に管理できるよう、次の点にご留意ください。
 
-ソーシャルメディアでのカバレッジに関するリクエストは、一見同じ依頼に聞こえるかもしれませんが、最終的なエンドユーザーの目的が異なっていたり、宣伝するアセットやリンクが異なっていたりする場合があります。リクエストをよりよく管理するため、次の点を意識してください。
-
-### ソーシャルカバレッジをリクエストする新しい Issue を作成する {#open-a-new-issue-to-request-social-coverage}
-
+### 告知依頼用の Issue を新規作成する {#open-a-new-issue-to-request-social-coverage}
 
 {{% alert color="info" %}}
-ℹ️ ソーシャルでプロモートするためには、**専用のソーシャル Issue が必要です**。複数のアクティベーションポイントを持つキャンペーンの多くは、Epic も必要です。何が必要か分からない場合は、#social_media_action Slack チャンネルでチームにメッセージを送ってください。
+ℹ️ ソーシャルメディアで何かを告知する際は、**告知依頼専用の Issue が必須です**。複数の施策を展開するキャンペーンでは、ほとんどの場合、エピックも必要です。何が必要か分からない場合は、Slack の #social_media_action チャンネルでチームにご相談ください。
 {{% /alert %}}
 
+[Corporate Marketing プロジェクト](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/issues)を開き、以下から依頼内容に最も合うテンプレートを選んで、新しい Issue を作成してください。
 
-[コーポレートマーケティングプロジェクト](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/issues) に進み、下記から最適なテンプレートで新しい Issue を作成してください。
+#### 一般的な依頼のテンプレート {#general-request-templates}
 
-#### 一般リクエストテンプレート
+[一般的な依頼](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/issues/new?issuable_template=social-general-request)
+[ソーシャルリスニングのレポート作成依頼](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/issues/new?issuable_template=social-listening)
+[レポート作成依頼](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/issues/new?issuable_template=social-reporting)
 
-[General Request](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/issues/new?issuable_template=social-general-request)
-[Listening Report Requests](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/issues/new?issuable_template=social-listening)
-[Reporting Requests](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/issues/new?issuable_template=social-reporting)
+#### イベントの告知依頼用テンプレート {#event-request-templates}
 
-#### イベントリクエストテンプレート
+[エピック：GitLab のイベント](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/blob/master/epic_templates/social-event-epic.md)
+[Issue：GitLab 主催イベントの登壇者募集（CFP）、参加登録、交流促進用のテンプレート](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/issues/new?issuable_template=social-event-owned-request)
+[Issue：GitLab が協賛する外部イベントの告知依頼](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/issues/new?issuable_template=social-event-sponsored-request)
 
-[Epic: GitLab Events](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/blob/master/epic_templates/social-event-epic.md)
-[Issue: CFP、Reg、Engagement 用 GitLab 主催イベントテンプレート](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/issues/new?issuable_template=social-event-owned-request)
-[Issue: 3rd Party スポンサーイベントリクエスト](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/issues/new?issuable_template=social-event-sponsored-request)
+#### GTM のテンプレート {#gtm-templates}
 
-#### GTM テンプレート
+[GTM の告知用エピック](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/blob/master/epic_templates/social-gtm-epic.md)
+[GTM の施策ごとの告知用 Issue](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/issues/new?issuable_template=social-gtm-organic)
 
-[GTM Coverage Epic](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/blob/master/epic_templates/social-gtm-epic.md)
-[各タクティクス用の GTM Coverage Issue](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/issues/new?issuable_template=social-gtm-organic)
+#### その他の用途別テンプレート {#other-specialized-templates}
 
-#### その他の特殊テンプレート
+[導入事例の紹介](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/issues/new?issuable_template=social-case-study-promotion)
+[Partner Marketing の支援依頼](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/issues/new?issuable_template=social-partner-support-request)
 
-[Case Study Promotion](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/issues/new?issuable_template=social-case-study-promotion)
-[Partner Marketing Support](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/issues/new?issuable_template=social-partner-support-request)
+### ソーシャルメディアでの告知を依頼する際の注意点 {#things-to-remember-about-social-media-requests}
 
-### ソーシャルメディアリクエストに関する留意事項
+- 事情により、ご希望の日時に投稿を予約できないことがあります。その場合も、Social Media チームが依頼者と相談しながら必要な支援を提供します。
+- 緊急事態への対応や投稿予定の優先順位など、さまざまな事情から、Social Media チームの判断で掲載を見送ることがあります。お問い合わせがあれば、できる限り理由を説明します。
+- より多くの人に情報を届ける手段として、まだ利用していない場合は [GitLab のソーシャルアドボカシープログラム](/handbook/marketing/corporate-communications/social-marketing/team-member-social-advocacy/)もご検討ください。このプログラムでは、GitLab のチームメンバーにマーケティングメッセージを渡し、個人のソーシャルメディアアカウントで共有してもらえます。所属チームに専任の[キュレーター](/handbook/marketing/corporate-communications/social-marketing/social-advocacy-curators/#current-list-of-curators)がいない場合は、[Bambu](/handbook/marketing/corporate-communications/social-marketing/team-member-social-advocacy/#everyonesocial-our-social-advocacy-tool)からコンテンツを提案し、承認を求めることができます。
 
-- 様々な理由で、希望どおりの時間に投稿をスケジュールできない場合があります。ただし、ソーシャルチームはあなたが確実にサポートを受けられるよう協力します。
-- ソーシャルチームは、危機的状況、カレンダーの優先順位、その他の要素を含む様々な理由で公開しない権利を留保します。問われた場合は理由を説明するよう最善を尽くします。
-- まだ実施していない場合は、増幅のための追加リソースとして [GitLab のソーシャルアドボカシープログラム](/handbook/marketing/corporate-communications/social-marketing/team-member-social-advocacy/) の活用を検討してください。アドボカシーにより、マーケティングメッセージを GitLab チームメンバーに渡し、彼らの個人ソーシャルメディアチャンネルでシェアしてもらえます。あなたのチームに専任の [キュレーター](/handbook/marketing/corporate-communications/social-marketing/social-advocacy-curators/#current-list-of-curators) がいない場合は、[Bambu](/handbook/marketing/corporate-communications/social-marketing/team-member-social-advocacy/#everyonesocial-our-social-advocacy-tool) を通じてコンテンツを承認用に提案できます。
+### 依頼から対応までの流れ {#request-workflows}
 
-### リクエストワークフロー
+- ソーシャルメディア用の Issue テンプレートを使う場合、依頼者は対応に必要な情報を分かる限り記入する必要があります。
+- Issue は自動的に、Social Media チーム全員が所属する `@social` グループに割り当てられ、`social media - triage` マイルストーンに追加されます。
+- Social Media チームのメンバーは、自分の To-Do に表示された Issue を確認します。自分で引き受けることも、誰が担当するのが最適かをほかのチームメンバーと相談することもできます。
+- 作業を引き受けたチームメンバーは、ほかのメンバーの割り当てを解除し、自分だけを担当者として残します。
+- 担当者は、スケジュールや作業量、イベントの日程などを考慮し、作業の完了予定日 _または_ Social Media チームと依頼者が次に連絡を取り合う必要がある日に合わせて、Issue を `mktg: 202x-xx-xx` マイルストーンに追加します。マイルストーンの確認には[このような Issue ボードがお勧めです。](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/boards/1655815?&label_name[]=Social%20Media)時系列で作業量を把握しやすくなります。
+- 期日の設定が必須なのは、選んだマイルストーンが _作業の完了予定日を示していない場合_、つまり次に連絡を取り合う日を示している場合だけです。依頼者が自分で期日を設定することもあります。その日付を変更する必要がある場合は、コメントで依頼者をメンションし、変更理由を伝えれば十分です。
 
-- ソーシャルメディアの Issue テンプレートを使用する場合、リクエスト依頼者はリクエストを満たすために必要な情報を可能な限り記入することが求められます。
-- Issue は自動的に `@social` グループ（ソーシャルチーム全員を含む）にアサインされ、`social media - triage` マイルストーンに追加されます。
-- ソーシャルチームのメンバーが自分の To-Do で Issue を確認し、自分で取り組むか、リクエストの実現に最も適したメンバーについて他のチームメンバーと相談します。
-- 作業を実施するチームメンバーは、他のチームメンバーをアサイン解除し、自分のみをアサイニーとして残します。
-- チームメンバーはタイムライン、作業負荷、イベントの日付、その他の情報を考慮し、作業の完了予定時期 _または_ ソーシャルチームと依頼者の間で次のタッチポイントが必要な時期に応じて、Issue を `mktg: 202x-xx-xx` マイルストーンにアサインします。マイルストーンは [このような Issue Board](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/boards/1655815?&label_name[]=Social%20Media) で見るのが最適です。これにより作業負荷を理解しやすいタイムラインが表現されます。
-- 期日の追加は、選択されたマイルストーンが _作業の納品時期ではない場合_、つまりマイルストーンが別のタッチポイントである場合にのみ必須です。一部の依頼者は自分で期日を追加するかもしれません。依頼者が選択した日付から変更が必要な場合は、コメントでタグ付けし、変更の理由を伝えるだけで結構です。
+#### ブログ記事を紹介する手順 {#blog-coverage-workflow}
 
-#### ブログカバレッジワークフロー {#blog-coverage-workflow}
+GitLab の公式ソーシャルメディアで成果を上げるうえで、GitLab のブログ記事、特に技術的な話題を深く掘り下げた記事は重要な役割を果たします。公開した記事のすべてを紹介するわけではありませんが、約 90% を紹介しています。どの記事を紹介するかに決まった基準はありません。通常は編集チームから記事の背景を聞いたうえで、個別に判断します。たとえば、SEO などのマーケティング上の必要性だけで公開した記事は、フォロワーの大半にとって役に立たない可能性が高いため、紹介を見送ります。一方、GTM キャンペーンに関連する記事は、ほぼ必ず公式アカウントで紹介します。こうした記事の多くは、GitLab を初めて知る人に適した内容で、ソーシャルメディアの読者にも役立つからです。ソーシャルメディアを担当する私たちが最も重視するのは、「この記事へのリンクを見た人にとって、何か役に立つことがあるか？あるとしたら、どのように役立つか？」という点です。
 
-GitLab のブログは、特に技術的な詳細を深掘りするトピックの観点から、ブランドソーシャルの成功において重要な役割を果たします。公開されるすべてのブログをシェアするわけではありませんが、公開されたブログの約 90% をシェアしています。どのブログをシェアし、どれをシェアすべきでないかを決定する明確な要因はありません。具体的な判断は主観的で、通常はブログのコンテキストを理解するのに役立つ編集チームからの詳細を伴います。例えば、ブログが SEO や他のマーケティングニーズのみのために公開された場合、そのブログの内容は大多数のソーシャルフォロワーには有用でない可能性が高いため、スキップを決定します。逆に、ブログが GTM キャンペーンと結びついている場合、これらは通常、本物のトップオブファネルコンテンツであり、ソーシャルオーディエンスにとって有益なため、ほぼ常にブランドソーシャルでシェアされます。ソーシャルの観点から答えるべき重要な質問は「私たちのオーディエンスはこのブログへのリンクを見ることでメリットを得られるか？どのように？」です。
+公式ソーシャルメディアでブログ記事を紹介する手順は次のとおりです。
 
-ブランドソーシャルチャンネルでブログを公開するワークフローは以下のとおりです。
+- Social Media チームのメンバーが、Slack の #content-updates チャンネルで新しいブログ記事を確認します。
+- 担当者は記事のリンクをコピーし、UTM パラメーターを設定するために Sprout の投稿設定画面を開きます。 https://app.sproutsocial.com/settings/publishing/)
+- 「URL tracking」で「+add url」をクリックします。
+- campaign パラメーターの値を設定し、保存します。通常のブログ記事には blog を指定します。マーケティングキャンペーンに関連付けられる記事や、すでに明示的に関連付けてある記事には、そのキャンペーンの UTM 値（10years、seeingisbelieving、devopsplatform など）を使います。判断に迷ったら、Slack でその記事のスレッドを開き、編集チームに尋ねてください。
+- Sprout の投稿タブ https://app.sproutsocial.com/publishing/ を開き、ブログ記事を紹介する投稿を予約します。投稿に記事の URL を追加すると、Sprout がチャンネルに応じた UTM パラメーターを自動で付加します。キャンペーンには先ほど設定した UTM 値が使われます。
 
-- ソーシャルチームメンバーが #content-updates Slack チャンネルで新しいブログを確認する
-- ソーシャルチームメンバーがリンクを取得し、Sprout の publishing 設定（https://app.sproutsocial.com/settings/publishing/）で UTM を設定する
-- URL tracking の下で「+add url」をクリック
-- キャンペーンのパラメーターを設定して保存する。基本的なブログの場合、キャンペーンは blog です。マーケティングキャンペーンに紐づけられる（または明示的に紐づけられる）場合は、そのキャンペーン UTM を使用します。例：10years、seeingisbelieving、devopsplatform。不明な場合は、ブログの Slack スレッドで編集チームに尋ねてください。
-- Sprout の publishing タブ（https://app.sproutsocial.com/publishing/）に進み、ブログコンテンツをスケジュールします。投稿にブログの URL を追加すると、チャンネルに基づいて UTM が自動的に追加され、上記で事前構成したキャンペーン UTM が使用されます。
+ブログ記事を紹介する際のポイント
 
-ブログ共有時の主要パラメーター
+- 各記事の末尾にある「click to tweet」欄には、編集チームが用意した投稿文の案があります。そのまま使っても、必要に応じて書き換えても構いません。「click to tweet」欄がない場合は、記事の冒頭の 2 段落と最後の段落を読み返し、投稿文の参考にしてみてください。
+- 各記事は Twitter、Facebook、LinkedIn でそれぞれ少なくとも 1 回は紹介するように投稿を予約します。ただし、Twitter でのコミュニティ向けの投稿や LinkedIn での仕事関連の投稿など、特定のチャンネルの限られた読者層にしか役立たない記事は例外です。チャンネル間で読者層がかなり重なるため、多くの記事は複数のチャンネルで紹介する価値があります。
+- 新製品の発売を知らせる記事や、終了日が決まっている期間限定の情報を含む記事などでは、最初の投稿予定日から 2 〜 8 週間後に再び投稿するよう予約することも検討してください。投稿の間隔が数週間空く場合は、同じ文面でも構いません。毎週続けて投稿する場合は、文面を変えることを検討してください。
+- 個別に考慮すべき事情がない場合、たとえば次のようにブログ記事を紹介します。
+  - 投稿文 1 を FB、TW、LI で公開するよう予約します。
+  - 2 週間後に TW で同じ投稿文 1 を再び公開するよう予約します。
+  - 最初の投稿予定日から約 4 週間後に、投稿文 2 を FB、TW、LI で公開するよう予約します。
+- 決まった日時に公開する必要がある場合を除き、投稿数やスケジュールの細部にこだわるよりも、ほかの投稿との組み合わせを見ながら、紹介する記事や話題を柔軟に選び、内容に変化を持たせることが大切です。
 
-- 推奨コピーは、すべてのブログの最後にある「click to tweet」ボックスで編集チームから提供されます。このコピーをそのまま使用するか、必要に応じて調整するのは自由です。ブログの最後に「click to tweet」ボックスがない場合は、ブログの 1〜2 段落目および最後の段落をコピーアイデアとしてレビューすることを検討してください
-- 各ブログを Twitter、Facebook、LinkedIn それぞれで少なくとも 1 回スケジュールします。ただし、ブログが特定チャンネルの主要なニッチオーディエンスにのみメリットがある場合（例：Twitter のコミュニティ志向の投稿、LinkedIn の仕事関連投稿）は除きます。私たちのオーディエンスはチャンネル間で多くの相互流入があるため、多くのブログはチャンネルを跨いでも理にかなっています
-- 最初のスケジュール投稿の 2〜8 週間先に追加のタイムスロットをスケジュールすることを検討してください。例：新製品ローンチ、終了日付きの時間制限のある詳細など。投稿間に数週間ある場合、同じコピーを使用しても問題ありません。ただし、これらの投稿が週ごとに連続する場合は、コピーを変えることを検討してください
-- 主観的なニーズが追加されない一般的なブログカバレッジは、次のようになるかもしれません：
-  - コピー 1 を FB、TW、LI でスケジュール
-  - コピー 1 を 2 週間後に再度 TW でスケジュール
-  - コピー 2 を上記のオリジナルスケジュール日から約 4 週間後に FB、TW、LI でスケジュール
-- 日付／時間が特定の公開時間枠を要求しない限り、特定の公開ボリュームとタイムラインの重要性は、ブログとトピックを他の投稿と組み合わせてコンテンツとトピックの多様性を動的に作り出すことほど重要ではありません。
+## ソーシャルメディアのオーガニック投稿と GTM 施策 {#organic-social-and-gtm-motions}
 
-## オーガニックソーシャルと GTM モーション
+GTM の中心となるメッセージの作成や管理は、Social Media チームの担当外です。私たちは Campaign Manager が承認したメッセージをもとに、[GitLab らしい語り口](https://design.gitlab.com/brand/overview/#tone-of-voice)で、ソーシャルメディアに適した投稿文を作成します。
 
-ソーシャルチームは GTM のコアメッセージングを作成・所有しません。キャンペーンマネージャーが承認したメッセージングを取り、[GitLab トーンオブボイス](https://design.gitlab.com/brand/overview/#tone-of-voice) を適用し、ソーシャル実践を含めます。
+チーム間で認識をそろえ、効率よく作業を進めるために、次の手順を使います。
 
-チームが整列され、効果的に組織化できるよう、次のワークフローを使用します。
+### Social Media チームと GTM の連携手順（全 2 ステップ） {#social-and-gtm-two-step-process}
 
-### Social と GTM の 2 ステッププロセス
+#### 作業を依頼する {#requesting-the-work}
 
-#### 作業をリクエストする
+GTM Campaign Manager は新しい Issue を作成し、詳細を記入して、該当する GTM 施策の子エピックに紐付けます。新しいコンテンツ（または施策）ごとに、ソーシャルメディアでの告知依頼用に新しい Issue を作成してください。
 
-GTM キャンペーンマネージャーは新しい Issue を作成し、詳細を記入し、Issue を GTM タクティクス子 Epic にアタッチする必要があります。これは、新しいコンテンツ（またはタクティクス）ごとに新しいソーシャルリクエスト Issue を作成すべきという意味です。
+[GTM のソーシャルメディア告知依頼用 Issue](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/blob/master/.gitlab/issue_templates/social-gtm-organic.md)
 
-[Social GTM Request Issue](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/blob/master/.gitlab/issue_templates/social-gtm-organic.md)
+#### 完了した作業を記録する {#recording-the-work-once-its-done}
 
-#### 作業完了後に作業を記録する
+Social Media チームは、報告期間（四半期または半期）ごとにオーガニック投稿用の子エピックを作成し、作業が完了した Issue の保管先として使います。ウェビナーやホワイトペーパーなどの施策には、それぞれ専用の子エピックがすでにあります。作業は各施策の子エピックに紐付けた Issue で進め、完了したら Issue をクローズし、記録用にオーガニック投稿のエピックに移します。
 
-新しいレポーティング期間（四半期または半期）ごとに、ソーシャルチームは新しいオーガニックソーシャル子 Epic を開きます。Issue の作業が完了した後、この子 Epic を保管庫として使用します。タクティクス（ウェビナー、ホワイトペーパーなど）には既にそれぞれの子 Epic があるため、これらの Epic にアタッチされた Issue で作業を実行し、Issue をクローズし、記録保管のためにソーシャル Epic に移動します。
+[GTM のソーシャルメディア用子エピックのコード](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/blob/master/epic_templates/social-gtm-epic.md)
 
-[Social GTM Child Epic Code](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/blob/master/epic_templates/social-gtm-epic.md)
+## ソーシャルメディアでリンクを共有するためにページに必要な情報 {#data-needed-on-pages-in-order-for-links-to-work-on-social-media}
 
-## ソーシャルメディアでリンクが機能するためにページに必要なデータ {#data-needed-on-pages-in-order-for-links-to-work-on-social-media}
+ソーシャルメディアでリンクを正しく共有するには、GitLab が所有するページにいくつかの情報を含める必要があります。対象は、ハンドブックやマーケティングサイトの全リンク先のほか、Meetup、Hopin などの外部サービスを使って GitLab が運営するユーザー登録用やイベント用のサイトにも及びます。
 
-ソーシャルメディアでリンクを成功裏に共有するためには、ハンドブック、すべてのマーケティングウェブサイトリンク、Meetup、Hopin、その他ユーザー登録やイベントのために運用している「サードパーティ」サイトを含む GitLab 所有のページに含めるべき要素がいくつかあります。
+ソーシャルメディアでは、これらの情報をもとに Open Graph のカード（ソーシャル共有カードとも呼ばれます）を表示します。
 
-これらの要素はオープングラフ（ソーシャル共有カードと呼ばれることもある）の生成に役立ちます。
+必要な情報がないページへのリンクについては、Social Media チームが投稿での共有依頼をお断りすることがあります。
 
-ソーシャルチームは、これらの要素を含まないリンクのソーシャル投稿でのシェアリクエストを拒否することがあります。
+![Open Graph カードの構成要素](/images/handbook/marketing/growth-marketing/social-marketing/elements-of-an-opengraph.png)
 
-![オープングラフの要素](/images/handbook/marketing/growth-marketing/social-marketing/elements-of-an-opengraph.png)
+こうした情報が必要な理由はいくつかあります。
 
-これらの要素が必要な理由はいくつかあります。これらの要素は...
+- リンク先の内容を目で見て把握できない人にも、補足のテキストで内容を伝えられます。
+- ソーシャルメディア上の SEO に役立ち、検索でリンクを見つけやすくなります。
+- ソーシャルメディアでリンクを表示するための基本機能（タイトル、説明、画像、代替テキスト）を活用できます。
 
-- 要素の性質上、よりインクルーシブです - 視覚的にコンテンツを理解できない場合の代替として、リンクを記述する追加テキストを提供します
-- より多くの「Social SEO」を構築するのに役立ち、ソーシャルメディアチャンネルでリンクをより検索可能にします
-- ソーシャルネットワーク上でリンクを表現する基本機能を活用します（タイトル、説明、画像、alt テキスト）
+必要な情報は次のとおりです。
 
-要素は次のとおりです：
-
-- ページタイトル
+- ページのタイトル
 - ページの説明
-- ページコンテンツ固有の画像
-- 上記画像を聴覚障害者向けに記述する「alt text」
-- チャンネルが著者を特定し、リンクをより発見可能にするのに役立つ Twitter 固有要素
+- ページの内容に合わせて用意した固有の画像
+- 聴覚に障害のある人向けに上記の画像を説明する「代替テキスト」
+- Twitter が著者を特定し、ユーザーがリンクを見つけやすくするための Twitter 固有の情報
 
-すべてのページのフロントマターに追加できるコードを下記に示します。Hopin や Meetup のような「サードパーティ」の GitLab 所有インスタンスを使用する場合、これらのサイトはコア画像をアタッチし、イベント／ページにタイトルなどの要素を含めると、このニーズを自動化します。
+どのページのフロントマターにも追加できるコードを以下に示します。Hopin や Meetup などの外部サービスで GitLab が所有するインスタンスを使う場合は、メイン画像を添付し、イベントやページにタイトルなどを入力すると、サービス側で必要な情報が自動的に設定されます。
 
-### ソーシャルメディアでの共有用にリンクに画像埋め込みを追加する
+### ソーシャルメディアで共有するリンクに画像を埋め込む {#adding-an-image-embed-to-links-for-sharing-on-social-media}
 
-状況に関わらず、ソーシャルチームは投稿に伴うビジュアルアセットを必要とします。多くの場合、リンクされたページの開発と同時にこれらの画像が作成され、プロモーション活動のためにそれを使用する必要があるチームにリンクを公開する前にフロントマターに追加されると、最も効果的かつ時間効率が良くなります。GitLab が所有または運用するページのフロントマターに画像が既に埋め込まれていない場合、ソーシャルチームは独自に画像を作成するために時間を費やすか、リクエストを拒否することになります。多くの場合、ソーシャルチームが独自に画像を作成するのは、時間の使い方として適切ではありません。
+Social Media チームが投稿する際は、必ず画像などの素材が必要です。多くの場合、リンク先のページを作るのと並行して画像を用意し、告知を担当するチームにリンクを知らせる前にフロントマターに画像を設定しておくのが最も効果的で、時間も節約できます。GitLab が所有または運営するページのフロントマターに画像が設定されていなければ、Social Media チームは時間をかけて自分たちで画像を作るか、依頼を断ることになります。多くの場合、Social Media チームが自分たちで画像を作るのは、時間の有効な使い方とは言えません。
 
-#### Canva Enterprise アカウント
+#### Canva Enterprise アカウント {#canva-enterprise-account}
 
-これらの画像は使用が承認されているため、Canva Enterprise アカウントの既存テンプレートを使用することを検討してください。
+Canva Enterprise アカウントにある既存のテンプレートは、画像の使用が承認済みです。ぜひ利用をご検討ください。
 
-##### テンプレート
+##### テンプレート {#templates}
 
-- [Generic Website Template](https://www.canva.com/design/DAEefl8BdlA/L27eJQgZuophxErdjRMnDw/view?utm_content=DAEefl8BdlA&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton&mode=preview)
-- [Generic Brand Template](https://www.canva.com/design/DAEexdigCaQ/hd7RR6KYWWWEymV6f8Cy_A/view?utm_content=DAEexdigCaQ&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton&mode=preview)
-- [Brand Specific Content with Photo Template](https://www.canva.com/design/DAEextfdRJo/93kW1E--D3PqIZvqqxrmbA/view?utm_content=DAEextfdRJo&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton&mode=preview)
-- [Website Specific Content with Photo Template](https://www.canva.com/design/DAEexpNkq5Q/_5UM_sNe0YL7DJ_aOgK0Xw/view?utm_content=DAEexpNkq5Q&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton&mode=preview)
-- [Big Announcement Template](https://www.canva.com/design/DAEexVDOW3s/5ogpNGfPRZf-BPSZ4GMeJw/view?utm_content=DAEexVDOW3s&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton&mode=preview)
+- [ウェブサイト用の汎用テンプレート](https://www.canva.com/design/DAEefl8BdlA/L27eJQgZuophxErdjRMnDw/view?utm_content=DAEefl8BdlA&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton&mode=preview)
+- [ブランド用の汎用テンプレート](https://www.canva.com/design/DAEexdigCaQ/hd7RR6KYWWWEymV6f8Cy_A/view?utm_content=DAEexdigCaQ&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton&mode=preview)
+- [ブランド固有のコンテンツ用テンプレート（写真付き）](https://www.canva.com/design/DAEextfdRJo/93kW1E--D3PqIZvqqxrmbA/view?utm_content=DAEextfdRJo&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton&mode=preview)
+- [ウェブサイト固有のコンテンツ用テンプレート（写真付き）](https://www.canva.com/design/DAEexpNkq5Q/_5UM_sNe0YL7DJ_aOgK0Xw/view?utm_content=DAEexpNkq5Q&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton&mode=preview)
+- [重大発表用テンプレート](https://www.canva.com/design/DAEexVDOW3s/5ogpNGfPRZf-BPSZ4GMeJw/view?utm_content=DAEexVDOW3s&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton&mode=preview)
 
-サポートが必要ですか？#social_media_action Slack チャンネルでお知らせください。
+お困りの際は、Slack の #social_media_action チャンネルでご相談ください。
 
-### 適切なソーシャル共有のために GitLab 所有ページにフロントマターを追加する
+### ソーシャルメディアでの共有に向けて GitLab 所有のページにフロントマターを追加する {#adding-frontmatter-to-gitlab-owned-pages-for-proper-social-sharing}
 
-ソーシャルメディアでリンクを共有する際、すべてのチャンネルはオープングラフフロントマター情報を探し、それによりサイトはソーシャルメディア共有カードを取得できます。これにはタイトル、説明、固有の画像など、ページの固有の詳細が含まれます。ソーシャルメディアサイトで共有することを意図したすべてのページに、この情報がアタッチされていることが重要です。これにより、ユーザーがどこにリンクされているかを認識でき、ベストプラクティスに従えます。
+ソーシャルメディアでリンクを共有すると、どのチャンネルでも、サイト側がフロントマターの Open Graph 情報を読み取って共有カードを表示します。カードにはタイトル、説明、そのページ専用の画像など、ページ固有の情報が表示されます。ユーザーがリンク先を把握できるようにするためにも、推奨される方法で共有するためにも、ソーシャルメディアで共有する予定のページには必ずこの情報を設定してください。
 
-ソーシャルメディア共有タグは、投稿またはページのフロントマターで設定されます。次のテンプレートをフロントマターに追加してください：
+ソーシャルメディアでの共有に使うタグは、記事やページのフロントマターで設定します。次のテンプレートをフロントマターに追加してください。
 
 <details>
  <summary markdown='span'>
- フロントマターテンプレート
+ フロントマターのテンプレート
  </summary>
 
-<pre><code><span class="hljs-symbol">title:</span> ページタイトル/CTA
-<span class="hljs-symbol">description:</span> ページの説明
+<pre><code><span class="hljs-symbol">title:</span> your page title/cta
+<span class="hljs-symbol">description:</span> page description
 <span class="hljs-symbol">twitter_image:</span> <span class="hljs-string">"/images/opengraph/file-name.png"</span>
-<span class="hljs-symbol">twitter_image_alt:</span> <span class="hljs-string">"使用している画像の内容を記述"</span>
+<span class="hljs-symbol">twitter_image_alt:</span> <span class="hljs-string">"describe the image being used here"</span>
 <span class="hljs-symbol">twitter_site:</span> <span class="hljs-string">"gitlab"</span>
 <span class="hljs-symbol">twitter_creator:</span> <span class="hljs-string">"gitlab"</span>
 </code></pre>
 </details>
 
-`title`、`description`、`twitter_image`、`twitter_alt_image`、その他ページに必要な非ソーシャルタグを必ず更新してください。`twitter_site` と `twitter_creator` タグは、静的な値「@gitlab」のままにしてください。
+`title`、`description`、`twitter_image`、`twitter_alt_image` に加え、ソーシャルメディア用以外でページに必要なタグも必ず更新してください。`twitter_site` と `twitter_creator` の値は「@gitlab」のままにしてください。
 
-### Description（説明）
+### 説明（description） {#description}
 
-`description` メタタグは SEO にとって重要ですが、Facebook や Twitter のソーシャルカードの一部でもあります。`description` はページの短い概要であるべきです。サブタイトルとして考えてください。
+`description` メタタグは SEO に重要な役割を果たし、Facebook や Twitter の共有カードにも表示されます。サブタイトルを付けるつもりで、`description` にページの概要を短くまとめてください。
 
-説明は投稿やページのタイトルを繰り返すためのものではありません。創造性を発揮して、投稿やページの内容を記述してください。可能であれば、説明を 100 文字未満にするよう努めてください。
+説明では記事やページのタイトルを繰り返さず、表現を工夫して内容を伝えてください。できれば 100 文字未満に収めてください。
 
-### Twitter_image
+### Twitter_image {#twitter_image}
 
-フロントマターの `twitter_image` 用の画像ファイルは、[www-gitlab-com] プロジェクトの `/images/opengraph/` に追加し、ページのファイル名に基づいて命名する必要があります。Twitter 用の画像として記載されていますが、このコードはすべてのソーシャル共有サイトで機能します。
+フロントマターの `twitter_image` に指定する画像ファイルは、[www-gitlab-com] プロジェクトの `/images/opengraph/` に追加してください。ファイル名は必ずページのファイル名に合わせます。Twitter 用という名前ですが、この設定はすべてのソーシャルメディアでの共有に使えます。
 
-### Twitter_image-alt
+### Twitter_image-alt {#twitter_image-alt}
 
-可能な限りインクルーシブであることが重要です。だからこそ、画像に代替テキストを提供することが必要です。画像の alt は、画像を見るよりも読まれることを好むユーザー（スクリーンリーダーでソーシャルメディアを読むユーザーを思い浮かべてください）に、画像に何があるかの文章による要約を提供します。ここに含めるテキストは、タイトルや説明を繰り返してはならず、追加の SEO プロパティを加えるためのものでもありません - 画像を単純に記述すべきです。写真は GitLab Team Members が Contribute New Orleans に集まっている写真ですか？ それがあなたの画像 alt テキストです。
+できるだけ多くの人に情報を届けるため、画像には代替テキストが必要です。たとえばスクリーンリーダーでソーシャルメディアの投稿を読む人など、画像を目で見るよりも音声で説明を聞きたい人に、画像の内容を短い文章で伝えられます。タイトルや説明を繰り返したり、SEO 対策の情報を足したりせず、画像に何が写っているかをそのまま説明してください。Contribute New Orleans に GitLab のチームメンバーが集まっている写真なら、「Contribute New Orleans に集まる GitLab のチームメンバー」が代替テキストになります。
 
-### twitter_site や twitter_creator のような静的フロントマター
+### twitter_site や twitter_creator などの固定値を使うフロントマター {#static-frontmatter-like-twitter_site-and-twitter_creator}
 
-このフロントマターは、Twitter のようなサイトが追加コンテンツの提示方法を理解するのに役立ちます。Twitter でリンクが共有されると、ユーザーは Twitter が共有されたものに関連すると考えるコンテンツを目にする場合があります。これはより管理用のタグで、バックエンドで支援します。これらの値は常に同じであり、更新する必要はありません。
+Twitter などのサイトは、フロントマターのこうした情報をもとに、追加のコンテンツをどう表示するかを判断します。たとえば Twitter でリンクを共有すると、Twitter がリンク先と関連があると判断したコンテンツもユーザーに表示されることがあります。これらは主にバックエンドの処理に使われる管理用のタグです。値は常に同じなので、更新する必要はありません。
 
-### フロントマターのテスト
+### フロントマターのテスト {#testing-frontmatter}
 
-フロントマターはマージが必要なため、ページ作成のステップとして含める必要があります。マージ後、リンクをテストしてください。リンクを [Twitter Card Validator] または [Facebook Debugger] に追加して、ソーシャルカードをプレビューできます。
+フロントマターはマージしないと反映されないため、ページを作成する段階で設定しておく必要があります。マージ後にリンクをテストします。[Twitter Card Validator] または [Facebook Debugger] にリンクを入力すると、共有カードをプレビューできます。
 
-## URL トラッキング用 UTM
+## URL の追跡に使う UTM パラメーター {#utms-for-tracking-urls}
 
-UTM は投稿／リンクのトラフィックソースとリーチを追跡するために使用されます。GitLab 所有 URL を含むすべての投稿には UTM パラメーターが含まれていなければなりません。
+UTM パラメーターを使うと、投稿やリンクの流入元とリーチを追跡できます。GitLab が所有する URL を含む投稿には、必ず UTM パラメーターを付けてください。
 
-### オーガニックソーシャルメディア UTM 作成シート
+### オーガニック投稿用の UTM 作成シート {#organic-social-media-utm-creating-sheet}
 
-[Organic Social Media UTM Creating Sheet](https://docs.google.com/spreadsheets/d/1RJiPE11ZdFpP7R4vSx3PQPX5V2mr2SCYS39bYLsJEvY/edit?usp=sharing)（社内）
+[オーガニック投稿用の UTM 作成シート](https://docs.google.com/spreadsheets/d/1RJiPE11ZdFpP7R4vSx3PQPX5V2mr2SCYS39bYLsJEvY/edit?usp=sharing)（社内向け）
 
-[ソーシャルチームは独自のソーシャルメディア UTM トラッキングシートを管理しています。すべての関係者が閲覧可能で、ソーシャルメディアチームのみが管理しています。](https://docs.google.com/spreadsheets/d/1RJiPE11ZdFpP7R4vSx3PQPX5V2mr2SCYS39bYLsJEvY/edit?usp=sharing)
+[Social Media チームでは、ソーシャルメディア専用の UTM 追跡シートを使っています。関係者は全員閲覧できますが、管理を担当するのは Social Media チームだけです。](https://docs.google.com/spreadsheets/d/1RJiPE11ZdFpP7R4vSx3PQPX5V2mr2SCYS39bYLsJEvY/edit?usp=sharing)
 
-### トラッキング用のその他の UTM
+### その他の UTM パラメーターを使った追跡 {#other-utms-for-tracking}
 
-[デジタルマーケティングハンドブックの詳細](/handbook/marketing/growth-marketing/digital-agency/digital-strategy-management/#utm-tracking) を参照してください。要するに、より深く測定したい場合は、UTM キャンペーン、コンテンツ、その他の変数を概説することが重要です。campaign セクションは必須で、進行中のマーケティングキャンペーンに紐づいている可能性が高いです。質問がある、または URL のタグ付け方法が分からない場合は、デジタルマーケティングチームおよび／またはキャンペーンを担当するソーシャルメディアマネージャーに連絡してください。
+詳しくは [Digital Marketing のハンドブック](/handbook/marketing/growth-marketing/digital-agency/digital-strategy-management/#utm-tracking)を参照してください。より詳しく効果を測定したい場合は、キャンペーンやコンテンツなど、UTM で追跡する項目をあらかじめ決めておくことが重要です。キャンペーン欄は必須で、通常は進行中のマーケティングキャンペーンに関連付けます。質問がある場合や URL にタグを付ける方法が分からない場合は、Digital Marketing チームか、そのキャンペーンを担当する Social Media Manager、またはその両方にお問い合わせください。
 
-### LinkTree によるバイオ内リンク
+### LinkTree を使ってプロフィールにリンクを掲載する {#links-in-bio-with-linktree}
 
-[LinkTree](https://linktr.ee/) はバイオリンクツールです。ソーシャルメディアチームは LinkTree を使用してトラフィックを GitLab ウェブサイトに誘導しています。バイオ内リンクをクリックして、ウェブページに到達する前にいくつかのオプションから選択できます。GitLab ブランド Linktree は次のとおりです：https://linktr.ee/GitLab
+[LinkTree](https://linktr.ee/)は、プロフィールに複数のリンクをまとめて掲載できるツールです。Social Media チームは LinkTree を使ってユーザーを GitLab のウェブサイトに案内しています。ユーザーがプロフィールのリンクをクリックすると、移動先のウェブページをいくつかの候補から選べます。GitLab 公式の Linktree はこちらです。 https://linktr.ee/GitLab
 
-GitLab には複数の CTA とキャンペーン目標があります。ここでのアイデアは、LinkTree がコミュニティに退出ルートを与え、自分でどこに着地するかを決定できるようにすることです。バイオ内リンクをクリックすると、選択するためのタイル（ホームページ、ハンドブック、プレス、ブログ、無料トライアルを取得するなど）が表示されます。タイルオプションは現在のキャンペーンを反映するため、継続的に反復されます。
+GitLab では、ユーザーに促したい行動（CTA）もキャンペーンの目標も複数あります。LinkTree を使う狙いは、コミュニティの皆さんがソーシャルメディアからどのページに移動するかを自分で選べるようにすることです。プロフィールのリンクをクリックすると、ホームページ、ハンドブック、プレス、ブログ、無料トライアルの申し込みなどのタイルから移動先を選べます。タイルの内容は、実施中のキャンペーンに合わせて随時見直します。
 
-LinkTree の認証情報は 1 Password の Social Media Vault 経由で管理されます。LinkTree のリンクはソーシャルチームによって承認される必要があります。これらのリンクはオーガニックソーシャルのインベントリと見なされるからです。
+LinkTree の認証情報は 1 Password の Social Media Vault で管理しています。LinkTree に掲載するリンクはオーガニック投稿用の告知枠として扱うため、Social Media チームの承認が必要です。
 
-## ラベル
+## ラベル {#labels}
 
-ラベルを、私たちのマーケティング組織のあらゆるレベルで作業を透明にする方法と考えてください。任意のタイミング、任意のレベルで、チームメンバーは進行中の作業のボリュームと組み合わせを把握できます。これはソーシャルチームの整理に役立つだけでなく、組織の上位のチームメンバーが全チームをよりよく理解することにも役立ちます。
+ラベルを使うと、マーケティング組織の各階層で業務の透明性を確保できます。どの階層のチームメンバーも、進行中の業務の量と内訳をいつでも把握できます。Social Media チームが仕事を整理しやすくなり、組織の上位にいるチームメンバーも自分のチーム全体の状況をよりよく把握できます。
 
-### 必須ラベル
+### 必須ラベル {#required-labels}
 
-すべてのソーシャルメディア関連 Issue は次のラベルを持つべきです。各ラベルは、組織を上位までより広範に網羅します。
+ソーシャルメディア関連のすべての Issue に、次のラベルを付けてください。上位の組織を示すラベルほど、対象範囲が広くなります。
 
-#### 業務ライン別の組織化
+#### 担当組織別の分類 {#organizing-by-line-of-work}
 
 - ~"Social Media"（私たちのチーム）
 - ~"Corp Comms"（私たちの部門）
 - ~"Corporate Marketing"（私たちの組織）
 
-#### 作業ステータス別の組織化
+#### 作業の進捗状況別の分類 {#organizing-by-status-of-work}
 
-- ~"mktg-status::plan"（新規 Issue、まだ作業として承認されていない）
-- ~"mktg-status::wip"（チームメンバーが受け入れ、マイルストーンに追加された Issue）
-- ~"mktg-status::review"（ソーシャルメディアチームが投稿の「校正」をステークホルダーに承認のために提出した Issue）
-- ~"mktg-status::scheduled"（ソーシャルメディア投稿が承認され、Sprout カレンダーに追加され、Issue がクローズ可能な Issue）
-- ~"mktg-status::blocked"（ソーシャルチームが追加情報、アセット、その他のニーズを待っており、Issue の作業をまだ完了できない場合）
+- ~"mktg-status::plan"（新規の Issue で、まだ担当者が作業を引き受けていない）
+- ~"mktg-status::wip"（チームメンバーが作業を引き受け、Issue がマイルストーンに追加された）
+- ~"mktg-status::review"（Social Media チームが承認を得るために、投稿案を関係者に提出した）
+- ~"mktg-status::scheduled"（承認済みの投稿を Sprout のカレンダーに追加し、Issue をクローズできる状態になった）
+- ~"mktg-status::blocked"（Social Media チームが追加情報や素材などの提供を待っており、Issue の作業をまだ完了できない）
 
-#### オプションラベル
+#### 任意のラベル {#optional-labels}
 
-オプションラベルの詳細はまもなく利用可能になります。
+任意のラベルについては、近日中に詳細を掲載します。
 
-## ソーシャルメディアでの景品プレゼント
+## ソーシャルメディアでのプレゼント企画 {#giveaways-on-social-media}
 
-### 景品プレゼントのプロセス <a name="giveawaysprocess"></a>
+### プレゼント企画の進め方 <a name="giveawaysprocess"></a> {#giveaways-process}
 
 <details>
  <summary markdown='span'>
- 景品プレゼント前
+ 企画の実施前
  </summary>
 
 <ol>
-<li>#social_media_action Slack チャンネルでソーシャルメディアチームに連絡し、景品プレゼントの詳細と考えを話し合います。理にかなっている場合、下記のステップ 2 で法的承認を得ることを条件に、景品プレゼントへのサポートをコミットできます。</li>
-<li>法務チームと連携してプロモーションゲームをレビューし承認を得ます。<a href="https://handbook.gitlab.com/handbook/legal/marketing-collaboration/#promotional-games">法務が要求する事項に関する詳細はハンドブックでご覧いただけます</a>。代わりに、<a href="https://gitlab.com/gitlab-com/marketing/marketing-operations/-/blob/master/.gitlab/issue_templates/sweepstakes_legal_template.md">プロモーションゲームレビュー Issue テンプレートに直接進んで、法的承認のための Issue を起票することもできます</a>。</li>
-<li>承認されたら、Issue を作成し、エンゲージメントのルールを決定するためにソーシャルマーケティングマネージャーをタグ付けし、賞品のためにコーポレートイベントマネージャーをタグ付けします。</li>
-<li><a href="#officialrules">公式抽選ルールページ</a>を作成・公開します</li>
+<li>Slack の #social_media_action チャンネルで Social Media チームに連絡し、プレゼント企画の詳細やアイデアを相談します。企画の内容が適切であれば、次の手順 2 で Legal の承認を得た後に、私たちが企画の支援をお引き受けできます。</li>
+<li>Legal チームと一緒に懸賞企画の内容を確認し、承認を得ます。<a href="https://handbook.gitlab.com/handbook/legal/marketing-collaboration/#promotional-games">Legal が求める要件の詳細はハンドブックで確認できます</a>。また、<a href="https://gitlab.com/gitlab-com/marketing/marketing-operations/-/blob/master/.gitlab/issue_templates/sweepstakes_legal_template.md">懸賞企画のレビュー用テンプレートから直接 Issue を作成し、Legal に承認を依頼することもできます</a>。</li>
+<li>承認を得たら、Issue を作成し、参加ルールを決めるために Social Marketing Manager を、
+賞品の手配のために Corporate Events Manager をメンションします。</li>
+<li><a href="#officialrules">懸賞の公式応募規約ページ</a>を作成し、公開します。</li>
 </ol>
 
 </details>
 
 <details>
  <summary markdown='span'>
-公式抽選ルールページの作成方法 </summary>
+懸賞の公式応募規約ページの作成方法 </summary>
 
 <ol>
-<li>www-gitlab-com プロジェクトの <code>/source/community/sweepstakes</code> に新しいディレクトリを作成します。ディレクトリ名は景品プレゼントと同じにします <code>/source/community/sweepstakes/name-of-giveaway</code></li>
-<li><code>/name-of-giveaway/</code> フォルダーに index.html.md ファイルを追加します</li>
-<li><a href="#giveawaysprocess">景品プレゼント前プロセス</a>中に法務から提供された利用規約のコンテンツを <code>index.html.md</code> ファイルに追加します。</li>
-<li>マージリクエストを作成し公開します。</li>
+<li>www-gitlab-com プロジェクトの <code>/source/community/sweepstakes</code> に、企画と同じ名前のディレクトリを新規作成します（<code>/source/community/sweepstakes/name-of-giveaway</code>）。</li>
+<li><code>/name-of-giveaway/</code> フォルダーに index.html.md ファイルを追加します。</li>
+<li><a href="#giveawaysprocess">企画の実施前</a>に Legal から受け取った利用規約の内容を <code>index.html.md</code> ファイルに追加します。</li>
+<li>マージリクエストを作成し、ページを公開します。</li>
 </ol>
 
 </details>
 
 <details>
  <summary markdown='span'>
-景品プレゼント後 </summary>
+企画の実施後 </summary>
 
 <ol>
-<li>受賞者は適格性、責任、賠償、パブリシティの宣誓書に署名する必要があります。Google Drive にある「Affidavit of Eligibility - Sweepstakes」テンプレートを使用してください。</li>
-<li>受賞者を発表します</li>
+<li>当選者は、応募資格に関する宣誓と、免責、補償、氏名や肖像などの使用許諾に関する同意を記した書類に署名する必要があります。Google Drive にある「Affidavit of Eligibility - Sweepstakes」テンプレートを使ってください。</li>
+<li>当選者を発表します。</li>
 </ol>
-<p><a href="/handbook/marketing/brand-experience/merchandise-handling/">スワッグの景品プレゼントについて詳しくはこちら</a></p>
+<p><a href="/handbook/marketing/brand-experience/merchandise-handling/">ノベルティのプレゼント企画について詳しくはこちらをご覧ください。</a></p>
 
 </details>
 
 <details>
  <summary markdown='span'>
-キャンペーンの作成 </summary>
+キャンペーンの企画 </summary>
 
 <ul>
-<li>ローンチ日を設定する</li>
-<li>オファー／要求を説明するテキスト付きのソーシャル画像（オーガニック投稿のみの場合）を依頼する</li>
-<li>応募の初期期限を設定し、間隔を空けて複数回のプッシュを行い、エネルギーを高めていけるようにする</li>
-<li>配信方法を確定する：フォーム vs. ツイート vs. リツイート、キャンペーンの目標による<ul>
-<li>フォームのメリット：きれい、統一されている、追跡しやすい、低エンゲージメントのデメリットがない（つまり、応答が見えない）</li>
-<li>Twitter で応募を求めるメリット：クールな応答をより簡単に RT でき、ハッシュタグからより多くを得られるなど</li>
-<li>スワッグと引き換えに RT を求めるメリット：受賞者発表以外、後のソーシャルでのバックエンド作業がほとんどない</li>
+<li>開始日を決めます。</li>
+<li>プレゼントの内容や応募者にお願いすることを説明する、ソーシャルメディア用の画像を依頼します（オーガニック投稿のみの場合は画像に説明文を入れます）。</li>
+<li>間隔を空けて何度か告知し、徐々に盛り上げられるよう、最初の応募締め切りを決めます。</li>
+<li>キャンペーンの目的に応じて、フォーム、ツイート、リツイートのどの方法で応募を受け付けるかを決めます。<ul>
+<li>フォームの利点は、回答の形式がそろい、整理や管理がしやすいことです。回答は公開されないので、反応が少なくても人目に触れる心配がありません。</li>
+<li>Twitter で応募を募ると、面白い回答を手軽にリツイート（RT）したり、ハッシュタグを効果的に活用したりできます。</li>
+<li>RT を条件にノベルティをプレゼントする方法なら、後からソーシャルメディアの担当者がする作業は、ほぼ当選者の発表だけで済みます。</li>
 </ul>
 </li>
-<li>要求を確定し、何が起こってほしいかが極めて明確にする（<code>あなたの GitLab ストーリーをシェアしてください！</code> <code>GitLab で作ったお気に入りのものを教えてください</code> <code>GitLab がピンチから救ってくれた時を教えてください</code>）<ul>
-<li>使用する配信方法に応じて、要求が直感的に伝わることを確認してください。つまり、フォームやブログ記事を指している場合は、ツイートですべてを説明する必要はありません。何も指していない場合は、ツイートと画像テキストだけで意味が通る必要があります。スペースを増やすにはスレッドを使ってください！</li>
+<li>応募者に何をしてほしいかが一目で分かるように、呼びかけの文面を決めます（<code>Share your GitLab story!</code> <code>Tell us your favorite thing you made with GitLab</code> <code>tell us a time GitLab helped you out of a tight spot</code>）。<ul>
+<li>どの応募方法でも、何をすればよいかが直感的に伝わるようにしてください。たとえば、フォームやブログ記事に誘導する場合は、ツイートですべてを説明する必要はありません。誘導先がない場合は、ツイートの文面と、画像があればその中のテキストだけで内容が伝わるようにします。文字数が足りなければスレッドを活用してください！</li>
 </ul>
 </li>
 </ul>
@@ -322,155 +319,155 @@ LinkTree の認証情報は 1 Password の Social Media Vault 経由で管理さ
 
 <details>
  <summary markdown='span'>
-ローンチ前 </summary>
+キャンペーンの開始前 </summary>
 
 <ul>
-<li>リマインダー／フォローアップが配信されるタイミングを確定し、ソーシャルスケジュールに追加し、応答を RT／エンゲージするためのスペースを残しておきます</li>
-<li>すべてのプッシュのコピーを確定する</li>
-<li>スワッグが関与する場合、Event Marketing Manager からのスワッグコードで Google スプレッドシートを作成する</li>
-<li>ハッシュタグを確定する</li>
-<li>コミュニティアドボケイトにすべてのコピー（ツイート、フォーム、ブログ記事）をレビューしてもらい、提案に従って調整する</li>
-<li>コミュニティアドボケイトがキャンペーンのタイムライン／当日を認識していることを確認する</li>
-<li>当日「対応中」となるソーシャル担当者を 1 名指名し、バックアップとなれる 1 名を指定する</li>
-<li>より広い GitLab チームにソーシャルキャンペーンが近づいていることを伝え、サポートを求める</li>
+<li>リマインダーや追加のお知らせを出す日時を決め、投稿予定に追加します。寄せられた反応を RT したり、返信したりする時間を取れるよう、前後に余裕を持たせておきます。</li>
+<li>すべての告知の文面を確定します。</li>
+<li>ノベルティを配る場合は、Event Marketing Manager から受け取った引き換えコードを Google スプレッドシートにまとめます。</li>
+<li>ハッシュタグを決めます。</li>
+<li>Community Advocate にすべての文面（ツイート、フォーム、ブログ記事）のレビューを依頼し、提案に沿って修正します。</li>
+<li>Community Advocate がキャンペーンの日程と当日の予定を把握していることを確認します。</li>
+<li>当日のソーシャルメディア対応の「当番」を 1 人、代わりに対応できる人を 1 人決めます。</li>
+<li>ソーシャルメディアでのキャンペーンが近づいていることを GitLab のチーム全体に知らせ、協力を求めます。</li>
 </ul>
 
 </details>
 
-#### 景品プレゼント当日
+#### プレゼント企画の当日 {#day-of-giveaway}
 
 <details>
  <summary markdown='span'>
-景品プレゼント当日 </summary>
+プレゼント企画の当日 </summary>
 
 <ul>
-<li>スプレッドシートに景品プレゼントの応募がある場合、<a href="https://www.random.org/">random.org</a> を使ってランダムな数字を生成します。その数字をスプレッドシートの該当行に対応させて受賞者を特定します。<strong>応募者の電子メールアドレスや個人情報を、当社が制御しないサードパーティサイトやシステムに決して入力しないでください。</strong></li>
-<li>すべてのタイムゾーンとオーバーラップするように、最初のプッシュをスケジュールするか、チームメンバーに早朝（例：太平洋時間午前 4 時頃）に最初のアナウンスをツイートしてもらうよう試みる</li>
-<li>スワッグと引き換えに RT を求める場合、景品プレゼントが永遠に続かないよう、明確に伝えられたカットオフを設けます。1 日が景品プレゼントを伸ばすベストな最長期間でしょう。または、アイテム数を制限することもできます。</li>
-<li>人々とライブでエンゲージする計画を立てる<ul>
-<li>RT 25 件ごとにパーカー 1 枚をプレゼントすると約束した場合、そのマイルストーンを越えた直後に実行してください。興奮を高め、より多くの人々を巻き込みます</li>
+<li>応募者をスプレッドシートで管理している場合は、<a href="https://www.random.org/">random.org</a> で乱数を生成し、その数字に対応する行の応募者を当選者とします。<strong>GitLab が管理していない外部のサイトやシステムには、応募者のメールアドレスや個人情報を絶対に入力しないでください。</strong></li>
+<li>どのタイムゾーンの人も参加できる時間を少しでも確保するため、最初の告知は早朝（たとえば太平洋時間の午前 4 時頃）に投稿されるよう予約するか、チームメンバーにその時間帯のツイートを依頼してみてください。</li>
+<li>RT を条件にノベルティをプレゼントする場合は、企画がいつまでも続かないよう、終了条件を明確に伝えてください。期間は長くても 1 日程度がよいでしょう。配布数に上限を設けても構いません。</li>
+<li>参加者とリアルタイムでやり取りする計画を立てます。<ul>
+<li>たとえば、25 RT ごとにパーカーを 1 枚プレゼントすると告知した場合は、その数に達するたびにすぐにプレゼントしてください。企画が盛り上がり、参加者も増えます。</li>
 </ul>
 </li>
-<li>各景品プレゼントを発表し、できる限りハンドルを使用し、DM をチェックするよう伝える</li>
-<li>スワッグコードまたは何のアイテムでも DM で送る</li>
-<li>コピーで、対象者／対象者たちに直接、まるで実生活でチャットしているかのように呼びかける</li>
-<li>RT し、GIF を惜しみなく、しかし判断を持って使用する</li>
+<li>当選のたびに発表し、できるだけ当選者のアカウント名を添えて、DM を確認するよう呼びかけます。</li>
+<li>ノベルティの引き換えコードなど、当選者に渡すものを DM で送ります。</li>
+<li>投稿文では、目の前の相手と会話するように、相手に直接呼びかけます。</li>
+<li>場面をわきまえながら、RT や GIF を積極的に活用します。</li>
 </ul>
 
 </details>
 
-#### 景品プレゼント後
+#### プレゼント企画の終了後 {#after-the-giveaway}
 
 <details>
  <summary markdown='span'>
-景品プレゼント後 </summary>
+プレゼント企画の終了後 </summary>
 
 <ul>
-<li>社内外の全員に速やかに感謝する</li>
-<li>発生した問題やよりうまくできたことをロジスティクス Issue に書き込む</li>
-<li>次回のためにハンドブックを必要に応じて修正する</li>
+<li>社内外の関係者全員に速やかにお礼を伝えます。</li>
+<li>運営用の Issue に、発生した問題やもっと工夫できた点を記録します。</li>
+<li>次回に向けて、必要に応じてハンドブックを修正します。</li>
 </ul>
 
 </details>
 
-## Sprout Social
+## Sprout Social {#sprout-social}
 
-### タグ付け
+### タグ付け {#tagging}
 
-#### 公開後の投稿にタグを付ける
+#### 公開済みの投稿にタグを付ける {#tag-a-post-after-its-been-published}
 
-Sprout でのタグは、ソーシャルが一般レベルのメトリクスを超えてパフォーマンスを測定できるようにします。投稿にタグが必要だがスケジュール時に付かなかった場合、公開後に投稿にタグを付ける必要があります。これは Sprout でタグを追加するのを忘れたために起こることもありますが、最も多くはチャンネルでネイティブに公開する場合に関連します。例：Twitter Ads/Media Center を使ってユニークなカードコンテンツを公開する場合や、Instagram でストーリーを公開する場合。
+Sprout でタグを使うと、Social Media チームは全体の指標だけでは分からない個別の成果も測定できます。タグが必要な投稿に予約時にタグが付いていなかった場合は、公開後にタグを付ける必要があります。Sprout でタグを付け忘れることもありますが、最も多いのは、各チャンネルで直接投稿を公開した場合です。たとえば、Twitter Ads/Media Center で独自のカードを使ったコンテンツを公開した場合や、Instagram でストーリーズを公開した場合です。
 
-公開後に投稿にタグを付けるには：
+公開済みの投稿にタグを付ける手順は次のとおりです。
 
-1. `reports` タブに移動する
-1. `cross-network reports` カテゴリを選択する
-1. `post performance` レポートを選択する
-1. チャンネルと公開日のフィルターを使って、探している投稿を見つける
-1. タグアイコン 🏷 のアウトラインをクリックし、投稿のタグを選択する。タグアイコンが青色になり、タグが追加されたことを示します
+1. `reports` タブを開きます。
+1. `cross-network reports` カテゴリーを選択します。
+1. `post performance` レポートを選択します。
+1. チャンネルと公開日で絞り込み、目的の投稿を探します。
+1. 輪郭だけが表示されているタグアイコン 🏷 をクリックし、投稿に付けるタグを選択します。タグが付くと、アイコンが青色に変わります。
 
-## その他の管理項目
+## その他の管理業務 {#other-administrative-items}
 
-### LinkedIn Events
+### LinkedIn Events {#linkedin-events}
 
-私たちの LinkedIn Events 戦略は、それ以外で他で認知されないイベントや、ブランドマーケティング施策にとって重要なイベントの参加者数を、x から xx へ、または xx から xxx へ引き上げることです。
+私たちは、ほかの方法では人目に触れにくいイベントや、ブランドマーケティング上特に重要なイベントに LinkedIn Events を活用し、参加者数を x 人から xx 人へ、または xx 人から xxx 人へと増やすことを目指しています。
 
-LinkedIn Events は GitLab 主催イベントの認知度を拡大する素晴らしい方法です。LinkedIn Page Admin は LinkedIn Events を使って、プロフェッショナルコミュニティを安全にリアルタイムでまとめられます。GitLab ブランド LinkedIn ページの下でイベントを作成できるのはページ管理者のみです。
+LinkedIn Events は、GitLab 主催のイベントをより多くの人に知ってもらうのに効果的です。LinkedIn のページ管理者は、LinkedIn Events を使って仕事上のつながりを持つコミュニティの人々が安全にリアルタイムで集まれる場を設けられます。GitLab の LinkedIn 公式ページでイベントを作成できるのは、ページ管理者だけです。
 
-GitLab のすべてのイベントが LinkedIn Event ランディングページを持つべきではありません。フィールドマーケティングおよびコーポレートマーケティングの取り組みには、高度に厳選すべきです。GTM や他のトピックの特定のイベントがコミュニティの関心を引くと判断した場合、ケースバイケースでこれらのイベントを追加できます。
+GitLab のすべてのイベントに LinkedIn のイベント用ランディングページを作る必要はありません。Field Marketing と Corporate Marketing の取り組みの中から、対象を慎重に絞り込みます。GTM などに関するイベントでも、コミュニティの関心を引くと判断した場合は、個別に追加できます。
 
-ユーザージャーニーを考慮することも重要です。LinkedIn Event ページを使うことで、イベント登録のためのステップを増やしています。したがって、イベントに適切なランディングページや登録ページがある場合、特にこれらのページがイベントの内容について豊富な洞察を提供する場合、LinkedIn Event ページの必要性は小さくなります。
+ユーザーが登録に至るまでの流れも考慮することが大切です。LinkedIn のイベントページを使うと、イベントへの参加登録に必要な手順が増えます。そのため、すでに適切なランディングページや登録ページがある場合、特にそこでイベントの内容が詳しく分かる場合は、LinkedIn にイベントページを設ける必要性は低くなります。
 
-**LinkedIn Events 内のパフォーマンスがソーシャルチームのレポーティング構造の中で測定可能な結果を生むかどうかは、現時点で明確ではありません。このデータが存在しない場合、イベントページ自体に関連付けられたパフォーマンスデータがないため、コーポレートイベントに LinkedIn Events を使用するかどうかの決定が難しくなります。**
+**現時点では、Social Media チームのレポートの仕組みで LinkedIn Events の成果を測定できるかどうかは分かっていません。イベントページ自体の実績データが得られない場合、会社のイベントに LinkedIn Events を使うべきかどうかの判断が難しくなります。**
 
-#### LinkedIn Event スピーカーラインアップ
+#### LinkedIn のイベントへの登壇者の追加 {#linkedin-event-speaker-line-up}
 
-スピーカーが LinkedIn Event に追加されるためには、イベントページを立ち上げる管理者と個人的に接続している必要があります。これを行う相手をすでに知っている場合があるので、GitLab ソーシャルメディアチームの誰かからの接続招待を予期するようスピーカーに知らせるのが最善です。
+LinkedIn のイベントに登壇者を追加するには、その登壇者とイベントページを作成する管理者が LinkedIn 上で直接つながっている必要があります。すでに担当者が分かっている場合もあるでしょう。登壇者には、GitLab の Social Media チームのメンバーからつながり申請が届くことを事前に伝えておくとよいでしょう。
 
-#### LinkedIn Event ページに必要な要素
+#### LinkedIn のイベントページに必要な情報 {#required-elements-for-a-linkedin-event-page}
 
-以下の要素はすべて、イベント主催者であるチームメンバーから提供されるべきです。ソーシャルチームはイベントのためにブランドや目的を作成する責任はありません。
+以下の情報はすべて、イベントを主催するチームメンバーが用意してください。イベントのブランドや目的を決めるのは Social Media チームの役割ではありません。
 
 - イベント名（最大 75 文字）
-- 特定タイムゾーンでの開始／終了日時（LinkedIn は表示時にユーザーのローカルタイムゾーンに変換します）
-- イベントの説明 - イベントの誰、何、どこ、いつ、なぜに答える（最大 5,000 文字）
-- ユーザーの登録リンク（リンクを bit.ly で短くし、追跡用に LinkedIn Event ページ固有の UTM 追跡を追加することを検討する）
+- 開始・終了日時とタイムゾーン（LinkedIn が閲覧者のタイムゾーンに変換して表示します）
+- イベントの説明（誰が、何を、どこで、いつ、なぜ行うのかを最大 5,000 文字で説明します）
+- ユーザー向けの参加登録リンク（忘れずに bit.ly で短縮し、効果測定のために LinkedIn のイベントページ専用の UTM パラメーターを付けることも検討してください）
 
-#### LinkedIn Events のオプション項目
+#### LinkedIn Events の任意項目 {#optional-items-for-linkedin-events}
 
-- イベント固有のプロフィール画像（1:1 比率）
-- イベント固有のバナー画像（4:1 比率または 1584 x 296）
+- イベント専用のプロフィール画像（縦横比 1:1）
+- イベント専用のバナー画像（横と縦の比率が 4:1、または 1584 x 296）
 
-これらの要素が提供されないか不要な場合、イベントの画像はその時点での GitLab ブランドプロフィールのデフォルトになります。
+これらの画像が提供されない場合や、専用の画像が不要な場合は、その時点で GitLab 公式プロフィールに設定されているデフォルトの画像が使われます。
 
-[LinkedIn が提供する LinkedIn Events FAQ はこちらでご覧ください。](https://www.linkedin.com/help/linkedin/answer/a548521/linkedin-events-organized-by-pages-faqs?lang=en)
+[LinkedIn が提供する LinkedIn Events のよくある質問をご覧ください。](https://www.linkedin.com/help/linkedin/answer/a548521/linkedin-events-organized-by-pages-faqs?lang=en)
 
-### ソーシャルチーム外の特定ソーシャルチャンネル管理者アクセス
+### 一部のソーシャルメディアで Social Media チーム以外のメンバーに管理者権限を付与する場合 {#non-social-team-admin-access-to-select-social-channels}
 
-場合によっては、ソーシャルチームに所属していない GitLab チームメンバーがソーシャルチャンネルへの管理者アクセス権を持つことがあります。これは、チームメンバーがその役割の一環として有料ソーシャル広告を管理する、イベントを作成する、レポーティングを処理する場合に理にかなっています。
+Social Media チームに所属していない GitLab のチームメンバーにも、ソーシャルメディアの管理者権限を付与することがあります。たとえば、業務でソーシャルメディアの有料広告の管理、イベントの作成、レポートの作成を担当する場合です。
 
-ソーシャルチームの誰を含むすべてのチームメンバーで、任意のソーシャルチャンネルで管理者コンソールへのアクセス権を持つ人は、自分のアカウントが 2FA で保護されていることを証明する必要があります。モバイルデバイスではなく、アプリやコードジェネレーターでの保護が望ましいです。GitLab のチームメンバーとしてアクセスできる 1 Password の使用を推奨します。
+Social Media チームのメンバーを含め、いずれかのチャンネルの管理画面にアクセスできるチームメンバーは全員、自分のアカウントを 2 要素認証（2FA）で保護していることを証明する必要があります。認証には、できればモバイル端末の代わりにアプリかコード生成ツールを使ってください。GitLab のチームメンバーが利用できる 1 Password をお勧めします。
 
-ソーシャルチーム以外のチームメンバーがタスクを成功裏に実行するために必要な以上の権限設定が利用可能なチャンネルで管理者アクセスが付与される場合、ソーシャルチームから、ソーシャル運営に誤って干渉しないように、何をどこでクリックし管理するかについての明示的なガイドラインがあります。
+チャンネルによっては、設定できる管理者権限の範囲が、Social Media チーム以外のメンバーの業務に必要な範囲を超える場合があります。こうしたチャンネルで管理者権限を付与する際は、誤操作で運用に支障が出ないよう、Social Media チームがガイドラインを提供し、権限を付与されたメンバーがどの画面のどこをクリックし、何を管理するのかを明示します。
 
-チャンネルへの投稿、ユーザーへの応答、企業情報の編集ができるようになることは、コミュニティ、チーム、メディア、投資家、その他のステークホルダーの目から見たブランドを損ねる重大なリスクを伴います。これは些細なミスを防ぐことではなく、悪意のある活動や会社に影響を与え得る他の損害から GitLab、チームメンバー、コミュニティを保護することに焦点を当てています。
+チャンネルへの投稿、ユーザーへの返信、会社情報の編集ができる権限には、コミュニティ、社内のチーム、メディア、投資家などの関係者から見た GitLab のブランドイメージを大きく損なうリスクが伴います。こうした対策の主眼は、うっかりミスを防ぐことよりも、悪意のある行為や会社に影響が及びかねないその他の被害から、GitLab とチームメンバー、コミュニティを守ることにあります。
 
-#### Field Marketing チームの LinkedIn events 機能へのアクセス
+#### Field Marketing チームによる LinkedIn のイベント機能の利用 {#field-marketing-team-access-to-linkedin-events-feature}
 
-##### 🔗 field marketing LinkedIn admin for events のクイックトレーニングビデオを視聴
+##### 🔗 Field Marketing 向けの LinkedIn イベント管理の短い研修動画を見る {#-view-the-field-marketing-linkedin-admin-for-events-quick-training-video}
 
-[非公開 Unfiltered チャンネルで field marketing LinkedIn admin for events のクイックトレーニングビデオを視聴](https://youtu.be/VxVxdjeRkps)
+[非公開の Unfiltered チャンネルで、Field Marketing 向けの LinkedIn イベント管理の研修動画を見る](https://youtu.be/VxVxdjeRkps)
 
-field marketing チームは、GitLab がイベント主催者として見られるよう、GitLab ブランド LinkedIn チャンネルを使ってイベントを作成できるようになっています。field marketing LinkedIn events 管理者と接続する必要がある場合は、#social_media_action Slack チャンネルでソーシャルチームにメッセージを送ってください。
+Field Marketing チームは、イベントの主催者として GitLab が表示されるよう、GitLab の LinkedIn 公式ページでイベントを作成できます。Field Marketing の LinkedIn イベント管理者に連絡を取りたい場合は、Slack の #social_media_action チャンネルで Social Media チームにお知らせください。
 
-field marketing events 管理者は、GitLab LinkedIn ページのイベントリストの作成、編集、メンテナンスのみが可能で、投稿の作成、ページやその内容の編集、ユーザーへの応答は許可されていません。
+Field Marketing のイベント管理者に許可されているのは、GitLab の LinkedIn ページに掲載するイベント情報の作成、編集、管理だけです。投稿の作成、ページ自体やその内容の編集、ユーザーへの返信は許可されていません。
 
-GitLab ブランドが主催するイベントとしてプロモートが許可されているイベントには、デモ、ウェビナー、スピーカーセッション、Connect、Commit、その他 GitLab ブランドおよび会社が完全にサポートできるバーチャルおよび対面イベントが含まれます。
+GitLab 主催として告知できるのは、デモ、ウェビナー、講演、Connect、Commit など、GitLab がブランドとしても会社としても全面的に支援でき、実際に支援するオンラインイベントや対面イベントです。
 
-GitLab ブランドが主催するイベントとしてプロモートが許可されていないイベントには：チームメンバーの祝賀会、GitLab 主催でないイベント、パートナーがリードであり既にイベントページがあるイベント、リードジェネレーションのために社会的善行イニシアチブを使うイベントやキャンペーンを宣伝するイベントが含まれます。
+チームメンバーのお祝いの会、GitLab 主催ではないイベント、パートナーが主導し、すでにイベントページがあるイベントは、GitLab 主催として告知できません。社会貢献活動を見込み客の獲得に利用するイベントやキャンペーンも、GitLab 主催として告知することはできません。
 
-LinkedIn events はイベント専用にのみ使用すべきで、キャンペーンには使用すべきではありません。イベントは、ユーザーが同期的に参加することが期待される、カレンダー上の特定の瞬間と定義されます。キャンペーンは、特定の瞬間より長い期間にわたって実行され、ユーザーが非同期で参加できるイニシアチブと定義されます。
+LinkedIn のイベント機能はイベントにのみ使い、キャンペーンへの利用は避けてください。ここでいうイベントとは、決まった日時にユーザーが一斉に参加することを想定した催しです。キャンペーンとは、一定期間にわたって実施し、ユーザーがそれぞれの都合に合わせて参加できる取り組みです。
 
-### ソーシャルチャンネルの色
+### チャンネルごとの色 {#social-channel-colors}
 
-レポート、チャート、テキストでチャンネルを呼ぶときは、次の HEX カラーを使用してください。
+レポートやグラフ、本文中で各チャンネルを色で示すときは、次の 16 進数のカラーコードを使ってください。
 
 - Facebook - #1778F2
 - Insta - #8A3AB9
 - LI - #0E76A8
 - Twitter - #1DA1F2
 
-### ソーシャルメディアプロフィールアセット
+### ソーシャルメディアのプロフィール用素材 {#social-media-profile-assets}
 
-ソーシャルメディアプロフィールアセットには、プロフィール画像とバナーが含まれます。バナーは各サイト固有で、デザインがアセット内で表示される場所のサイズとケアに関する最新ベストプラクティスを含み、デスクトップとモバイルで適切に表示されるべきです。[この Google Drive フォルダーには既存の承認済みアセットが含まれています](https://drive.google.com/drive/folders/1OTF7Ef07OflOIt6lSTmzhbv3SXgHMczE)。なお、現時点でこのフォルダーはコミュニケーションおよびブランドデザインチームのみがアクセス可能です。
+ソーシャルメディアのプロフィール用素材には、プロフィール画像やバナーがあります。バナーはサイトごとに用意し、パソコンでもモバイル端末でも正しく表示されるよう、各サイトの最新の推奨サイズや画像内のデザイン要素の配置に注意してください。[承認済みの素材はこの Google Drive フォルダーにあります](https://drive.google.com/drive/folders/1OTF7Ef07OflOIt6lSTmzhbv3SXgHMczE)。現在このフォルダーにアクセスできるのは、Communications チームと Brand Design チームだけです。
 
-### ユーザー生成コンテンツの確認
+### ユーザーが作成したコンテンツの利用に関する同意 {#user-generated-content-confirmation}
 
-次のコードは、チームメンバーやより広いコミュニティのメンバーに、ソーシャルチームがコンテンツを作成しようとしている要素の提出を求める際に必要です。ルールページや Google Forms、ユーザーからコンテンツを求めるあらゆる場所にこれを含めてください。
+Social Media チームがコンテンツ制作に使う素材をチームメンバーやコミュニティの皆さんに提供してもらう際は、以下のコードが必要です。応募規約ページや Google フォームなど、ユーザーに素材の提供を依頼するすべての場所に記載してください。
 
 <details>
  <summary markdown='span'>
-UGC 開示 </summary>
+ユーザー生成コンテンツ（UGC）に関する開示事項 </summary>
 
 <pre><code>By submitting this [INSERT WHAT WE<span class="hljs-symbol">'RE</span> ASKING <span class="hljs-keyword">FOR</span> <span class="hljs-keyword">AND</span> <span class="hljs-keyword">WITH</span>; GOOGLE FORM, ETC] <span class="hljs-keyword">with</span> answers <span class="hljs-keyword">or</span> uploading a video response, you are providing perpetual consent <span class="hljs-keyword">to</span> GitLab Inc., its affiliates, subsidiaries, <span class="hljs-keyword">and</span> agents, <span class="hljs-keyword">to</span> <span class="hljs-keyword">use</span> your image, story, <span class="hljs-keyword">and</span> any other submitted materials ("Content"). You will continue <span class="hljs-keyword">to</span> own your original Content.
 
