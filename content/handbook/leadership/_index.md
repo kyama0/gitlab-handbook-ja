@@ -8,103 +8,103 @@ stale: false
 lastmod: "2026-12-15T14:04:37-07:00"
 ---
 
-このページはリーダーシップのポインターを掲載しています。
-最初のいくつかの見出しは、[チーム構造ページ](/handbook/company/structure/)で定義されているグループ分けを使って、どのグループに適用されるかを示しています。
+このページでは、リーダーシップを発揮するうえでのポイントを紹介します。
+冒頭のいくつかの見出しには、[チームの構成](/handbook/company/structure/)で定義したグループのうち、どのグループを対象とした内容かを示しています。
 
 ## Managers of One {#managers-of-one}
 
-オールリモートの組織では、私たちは各チームメンバーが [Manager of One](https://signalvnoise.com/posts/1430-hire-managers-of-one)であることを望みます。Manager of One は、私たちの[当事者意識](/handbook/company/operating-principles/#ownership-mindset)という運営原則に紐づく属性です。GitLab で成功するには、チームメンバーは目標を達成するための日々の優先事項を自ら立てる必要があります。Manager of One は自分の仕事のトーンを定め、アイテムを割り当て、何をやり遂げる必要があるかを判断します。どんなロールであっても、セルフリーダーシップは Manager of One として成功するために不可欠なスキルです。
+オールリモートで働く私たちは、チームメンバー一人ひとりに [Manager of One](https://signalvnoise.com/posts/1430-hire-managers-of-one)であってほしいと考えています。Manager of One として働く姿勢は、GitLab の運営原則の 1 つである[当事者意識](/handbook/company/operating-principles/#ownership-mindset)と結びついています。GitLab で成果を上げるには、目標の達成に向けて、日々の仕事の優先順位を自分で決める必要があります。Manager of One は、仕事をどう進めるかを自分で決め、タスクを割り振り、何をやり遂げる必要があるかを判断します。どんな役割を担っていても、Manager of One として力を発揮するには、自分自身を導く力が欠かせません。
 
-1. GitLab では、個人コントリビューターであれリーダーシップチームのメンバーであれ、全員にリーダーシップが求められます。
-1. リーダーとして、GitLab のチームメンバーはあなたの行動に倣うので、常に正しいことをしてください。努力をもって率先垂範してください。
-1. GitLab に加わる全員が、自らを私たちの[運営原則](/handbook/company/operating-principles/)のアンバサダーであり、私たちの [文化](/handbook/company/culture/)の守り手であると考えるべきです。
-1. 行動は社内でも社外でも一貫しているべきです。私たちは社外でも正しいことをします。
-1. GitLab はあなた自身が何が最善かについての判断を尊重します。あなたが自分自身を最もよく知っているからです。どこか別の場所により良い機会があるなら、会社への忠誠心から GitLab に留まる必要はありません。
-1. 厳しい時期には、人はお互いのためにやっているときに最大限の努力を注ぎます。
-1. 私たちは [非同期](/handbook/company/culture/all-remote/)で働きます。率先垂範し、[起きたことはその都度 Issue に書き留める必要がある](/handbook/company/culture/all-remote/)ことを全員に理解してもらってください。ドキュメントによってチームに説明責任を持たせてください。
-1. 私たちは民主主義やコンセンサス駆動の会社ではありません。コメントや意見を述べることは奨励されますが、最終的にはすべてのフィードバックを聞いたうえで [1 人が決定](/handbook/people-group/directly-responsible-individuals/)します。
-1. 意見が異なることや建設的な議論をすることは奨励されますが、どうか [知的に議論](https://www.themarginalian.org/2014/03/28/daniel-dennett-rapoport-rules-criticism/)してください。
+1. GitLab では、個人貢献者（IC）からリーダーシップチームのメンバーまで、全員にリーダーシップが求められます。
+1. GitLab のチームメンバーは、リーダーであるあなたの行動を手本にします。常に正しい行動を取り、自ら努力する姿を見せてください。
+1. GitLab に加わったら、誰もが[運営原則](/handbook/company/operating-principles/)を広め、[文化](/handbook/company/culture/)を守る役割を担っていると自覚しましょう。
+1. 社内でも社外でも、一貫した行動を心がけましょう。私たちは社外でも正しい行動を取ります。
+1. 自分のことを一番よく知っているのは自分自身です。だからこそ GitLab は、何が自分にとって最善かという皆さんの判断を尊重します。ほかにもっと良い機会があるなら、会社への忠誠心だけで GitLab にとどまらないでください。
+1. 厳しい状況の中で人が最も力を尽くせるのは、互いのために働いているときです。
+1. 私たちは[非同期](/handbook/company/culture/all-remote/)で働いています。まずは自分が手本を示し、[何かあったらその都度 Issue に記録する必要がある](/handbook/company/culture/all-remote/)ことを皆に理解してもらいましょう。記録をもとに、チームに説明責任を果たしてもらってください。
+1. GitLab では、多数決や全員の合意で物事を決めるわけではありません。コメントや意見は積極的に寄せてください。すべてのフィードバックに耳を傾けたうえで、[最終的な決定は 1 人が下します](/handbook/people-group/directly-responsible-individuals/)。
+1. 異論を唱えたり、建設的に議論したりすることを奨励しています。その際は、[筋道を立てて議論してください](https://www.themarginalian.org/2014/03/28/daniel-dennett-rapoport-rules-criticism/)。
 1. 私たちは結束よりも真実の探求を重んじます。
-1. 私たちは可能な限り [ミーティング](/handbook/company/culture/all-remote/meetings/)を避けます。ミーティングは非同期のワークフローを支えず、タイムゾーンの違いから実施が難しいからです。
-1. ミーティングは時間どおりに始め、自分も時間どおりに参加し、全員が揃っているか尋ねず、時間どおりに来た人を、遅れて来る人を待ったり遅れて来た人のために繰り返したりして罰しないでください。ミーティングがプロセスや意思決定のブロックを解消したときは、それを祝うのではなく、次の問いに向き合ってください: 今後、ミーティングを必要とせずにブロックを解消するにはどうすればよいか？
-1. ミーティングの準備と参加の仕方には意図を持ってください。非同期コミュニケーションは、皆が [自分のカレンダーを確認し、ミーティングの前に準備する](/handbook/company/culture/all-remote/meetings/#how-can-i-prepare-for-a-remote-meeting)ときに最もうまく機能します。
-1. 私たちは [フィードバック](/handbook/company/culture/all-remote/)を、たくさん与えます。改善のための提案を惜しまないでください。それが私たちの成長を助けます。フィードバックを通じて他者を助けることに誇りを持ってください。
-1. 改善に注力してください。社外の人と会うときは、いつも私たちが何を改善すべきだと思うか尋ねてください。
+1. 私たちはできるだけ[ミーティング](/handbook/company/culture/all-remote/meetings/)を開かないようにしています。非同期の働き方になじまず、時差のために開催も難しいからです。
+1. ミーティングには自分も遅れずに参加し、時間どおりに始めてください。「全員そろいましたか」とは聞かないでください。遅れてくる人を待ったり、その人のために同じ話を繰り返したりして、時間を守った人にしわ寄せがいかないようにしてください。ミーティングで滞っていた業務や意思決定が前に進んでも、それを喜んで終わりにせず、「次はどうすればミーティングを開かずに解決できるか」を考えてください。
+1. ミーティングの目的を意識して準備し、参加してください。全員が[カレンダーを確認し、ミーティングの前に準備を済ませておく](/handbook/company/culture/all-remote/meetings/#how-can-i-prepare-for-a-remote-meeting)と、非同期のコミュニケーションが最もうまくいきます。
+1. 私たちは頻繁に[フィードバック](/handbook/company/culture/all-remote/)を伝え合います。改善案があれば、遠慮せずに提案してください。私たちの成長につながります。フィードバックを通じて人の役に立てることに誇りを持ってください。
+1. 改善に力を注いでください。社外の人と会うときは、私たちのどこを改善するとよいと思うか、必ず尋ねてください。
 1. [Paul Graham のアドバイス](https://twitter.com/paulg/status/802102152319606784)に従い、組織をよりシンプルにするよう努めてください。
-1. 「お聞き及びかもしれませんが」「檻の中で暮らしていない限りご存じでしょうが」「誰もが知っているように」「ご存じかもしれませんが」といった趣旨の発言は有害です。知っている人にはそれを言う必要がありません。知らない人は何かを見逃したように感じ、その背景を尋ねるのを恐れるかもしれません。
-1. 物事を進めるために、[他人の名前を使ったり](https://twitter.com/emiliejayg/status/1198731054162432000?s=12)、自分の肩書きを持ち出したり、その他の方法で 「権威をかさにきたり」しないでください。
-1. 目標と適切なタイムラインを設定する責任を引き受けることで、自分自身と自分のロールの CEO として振る舞ってください。自分のコントリビューションに優先順位をつけ、すべてを知ることは不可能であることを認識してください。
-1. 自分の目標の状況について、チームやピープルリーダーと明確にコミュニケーションしてください。課題となる領域に対処したり、割り当てられた期間内に達成できない目標を再評価したりするために、迅速に行動してください。
+1. 「すでにお聞きかもしれませんが」「よほど世間に疎くない限りご存じでしょうが」「皆さんご存じのように」「ご存じかもしれませんが」といった前置きは害になります。知っている人には余計な一言ですし、知らない人は何かを聞き逃したように感じて、事情を尋ねるのをためらうかもしれません。
+1. 物事を進めるために、[他人の名前を持ち出し](https://twitter.com/emiliejayg/status/1198731054162432000?s=12)たり、自分の肩書きを強調したりするなど、権威を振りかざさないでください。
+1. 自分自身と自分の仕事の CEO として、責任を持って目標を定め、適切な日程を組んでください。すべてを知るのは不可能だと心得て、何に力を注ぐか優先順位をつけましょう。
+1. 目標の達成に向けてどこまで進んでいるかを、チームやピープルリーダーに明確に伝えてください。難航していることがあればすぐに対処し、期限内に達成できない目標は速やかに見直してください。
 
 ### GitLab における Manager of One の行動例 {#examples-of-actions-from-managers-of-one-at-gitlab}
 
-1. 同期的なブレインストーミングのコールへの参加を求められたとき、チームメンバーは代わりに Issue を開き、チームのアイデアを[非同期で](/handbook/communication/#asynchronous-communication)求める。
-1. ピープルリーダーが、メンターになることで、私たちの[卓越の文化](/handbook/company/operating-principles/#culture-of-excellence)の一部であるダイバーシティ、インクルージョン、ビロンギングを推進する。
-1. チームメンバーが学習と能力開発のための専用時間を確保し、セルフサービスとセルフラーニングを日常的に実践する。
-1. 新しいロールに就いたチームメンバーが、学習しているプロセスに非効率を見つける。求められたり監督されたりすることなく、変更を提案するマージリクエスト（MR）を開き、レビューのためにマネージャーにアサインする。
-1. 予定されていたミーティングのアジェンダがコール終了予定の 10 分前に完了したとき、参加者がコールを早めに終了する。
-1. ピープルリーダーが、私たちの[運営原則](/handbook/company/operating-principles/)を体現する新しいチームメンバーを採用する。
-1. あるトピックについて議論するために他者の時間をもらう前に、自分の考えを整理する時間を確保し、提案を作成する。
-1. Manager of One が、フィットネス、食事、[有給休暇](/handbook/people-group/time-off-and-absence/time-off-types/)、個人の予定のためにカレンダーをブロックすることで、ウェルビーイングを優先する。
-1. チームメンバーが、マネージャーやチームがすでに把握していると思い込むのではなくブロッカーを表面化させ、同時にパブリックに働くことと低い羞恥心をもって他者のブロック解消にも取り組む。
+1. チームメンバーが、ブレインストーミングのために通話への参加を求められた際、代わりに Issue を作成して、[非同期で](/handbook/communication/#asynchronous-communication)チームの皆にアイデアを募る。
+1. ピープルリーダーがメンターを務め、[卓越の文化](/handbook/company/operating-principles/#culture-of-excellence)の一環として、ダイバーシティ、インクルージョン、ビロンギングを推進する。
+1. チームメンバーが学習と能力開発のために時間を確保し、自分で調べ、学ぶ習慣をつける。
+1. 新しい役割に就いたチームメンバーが、仕事の手順を覚える中で非効率な箇所に気づく。誰かに頼まれたり監督されたりしなくても、自ら変更を提案するマージリクエスト（MR）を作成し、マネージャーに割り当ててレビューを依頼する。
+1. ミーティングの終了予定時刻の 10 分前にすべての議題を話し終えたので、参加者の 1 人がその時点で通話を終える。
+1. ピープルリーダーが、GitLab の[運営原則](/handbook/company/operating-principles/)を体現する人を新たにチームメンバーとして採用する。
+1. 話し合いのためにほかの人に時間を取ってもらう前に、自分の考えを整理する時間を取り、提案にまとめる。
+1. Manager of One が自分の心身の健康を優先し、運動や食事、[有給休暇](/handbook/people-group/time-off-and-absence/time-off-types/)、私用の時間をあらかじめカレンダーに確保する。
+1. チームメンバーが、自分の仕事が進まない原因をマネージャーやチームも知っているはずだと決めつけず、周囲に伝える。同時に、恥ずかしがらずに自分の作業を公開し、ほかの人の仕事が進むように手助けする。
 
-## Interim と Acting のリーダーシップ {#interim-and-acting-leadership}
+## リーダーの肩書きに付く Interim と Acting {#interim-and-acting-leadership}
 
-場合によっては、[Management group](/handbook/company/structure#management-group)、[Director group](/handbook/company/structure/#director-group)、[Senior Directors and VPs](/handbook/company/structure/#senior-directors-and-vps)、さらには [E-group](/handbook/company/structure/#e-group)の個人が「Interim」または「Acting」の肩書きを持つことがあります。
+[Management group](/handbook/company/structure#management-group)、[Director group](/handbook/company/structure/#director-group)、[Senior Directors and VPs](/handbook/company/structure/#senior-directors-and-vps)、さらには [E-group](/handbook/company/structure/#e-group)でも、メンバーの肩書きに「Interim」や「Acting」が付くことがあります。
 
-1. **Acting** は、その人が一時的にそのロールを担っており、一定の時間が経過した後、または外部からの採用など他の条件が満たされた後に、元のロールに戻ることを意味します。
-1. **Interim** は、その個人がそのロールへの昇進に向けて取り組んでいることを意味します。
+1. **Acting** は、一時的にその役職を務める人を指します。所定の期間が過ぎるか、社外から人材を採用するなどの条件が満たされると、元の役職に戻ります。
+1. **Interim** は、その役職への昇進を目指して取り組んでいる人を指します。
 
-いずれの場合も、その人はそのロールのすべての責任を果たします。そのロールの今後について質問があれば、本人またはそのマネージャーに尋ねてください。
+どちらの場合も、その役職に伴う責任をすべて担います。その役職が今後どうなるかについて質問があれば、本人かそのマネージャーに尋ねてください。
 
-各部門には、これらのロールを担う資格がある人についての独自の基準があるので、所属部門のキャリア開発ページを確認してください。
+誰がこうした役職に就けるかは部門ごとに基準が異なります。所属部門のキャリア開発のページを確認してください。
 
 ## 意思決定 {#making-decisions}
 
-[意思決定](/handbook/leadership/making-decisions/)のリーダーシップページを参照してください。
+リーダーシップの「[意思決定](/handbook/leadership/making-decisions/)」のページを参照してください。
 
-## コミュニケーションは階層的ではなく直接的であるべき {#communication-should-be-direct-not-hierarchical}
+## 組織の階層にとらわれず、直接やり取りする {#communication-should-be-direct-not-hierarchical}
 
-ほとんどの企業は、指揮命令系統を通じて上から下へとコミュニケーションを行います。このコミュニケーションの流れはしばしばマネージャーに権限を与えますが、同時に非効率も生み出します。チームメンバーが自分の仕事を進めるためにコミュニケーションを取る必要のある相手と直接つながれないからです。GitLab では、すべてのチームメンバーが、Issue を素早く解消したり、問題を解決したり、その他の方法で支援したりするために、誰であれ適切な人（または複数の人）に連絡を取ることが奨励されます。ただし、直属のマネージャーには配慮し、依頼の cc に入れてください。私たちは、チームメンバーにマネージャーを通じてエスカレーションさせ、返答が戻ってくるのを待たせるような不要な摩擦を奨励しません。重要なのは結果にたどり着く効率です。CEO に Slack を送る、VP に Slack を送る、同僚に Slack を送る。GitLab を成功させるために必要なことをしてください。
+ほとんどの企業では、指揮命令系統に沿って上から下に情報を伝えます。このやり方ではマネージャーの権限が強まる一方で、チームメンバーは仕事を進めるうえで必要な相手と直接やり取りできず、効率が落ちます。GitLab では、行き詰まりをすぐに解消したいときや、問題の解決などに力を借りたいときは、誰でも適任者に直接連絡するよう勧めています。相手が何人いても構いません。ただし、直属のマネージャーにも配慮し、依頼を送る際は CC に入れてください。マネージャーを通じてエスカレーションし、返事が戻ってくるまで待つようチームメンバーに求めると、余計な手間がかかります。GitLab ではこうしたやり方を勧めていません。大切なのは、いかに効率よく成果を上げるかです。CEO でも VP でも同僚でも、Slack で直接連絡してください。GitLab の成功のために必要なことをしましょう。
 
-マネージャーは、コミュニケーションのボトルネックやサイロになるべきではありません。
-誰もが、問題を解決するために持ちうる最善の情報をもって、誰にでも気兼ねなく連絡できると感じられるべきです。
-これは、より効率的で、透明で、協働的な働き方です。
+マネージャーが情報の流れを滞らせたり、情報を抱え込んだりしないようにしましょう。
+誰もが問題の解決に役立つ情報をできる限りそろえて、どんな相手にも気兼ねなく連絡できるのが理想です。
+そうすれば、より効率よく、透明性を保ちながら協力して仕事を進められます。
 
-## フィードバックを与える {#giving-feedback}
+## フィードバックを伝える {#giving-feedback}
 
-定期的に [フィードバック](/handbook/company/culture/all-remote/)を与えることは、マネージャーとチームメンバーの双方にとって極めて重要です。フィードバックは、[1-to-1 ミーティング](/handbook/leadership/1-1/)とは別の、コーチングセッションという形を取ることもできます。フィードバックを与えることは準備でもあり、状況に応じて、別個のアジェンダを作成し、次のように構成すべきです:
+マネージャーにとってもチームメンバーにとっても、定期的に[フィードバック](/handbook/company/culture/all-remote/)を伝えることは非常に重要です。[1-1 ミーティング](/handbook/leadership/1-1/)とは別にコーチングの時間を設けて、フィードバックを伝える方法もあります。事前の準備も大切です。状況に応じて、次の要領で専用のアジェンダを用意するとよいでしょう。
 
-1. [コンテキスト](/handbook/company/culture/all-remote/)を提供する。
-1. これは次の条件を満たすか自問する:
-    - アクションにつながるか
+1. [背景](/handbook/company/culture/all-remote/)を説明する。
+1. 伝えようとしているフィードバックについて、次の点を自問する。
+    - 相手が行動に移せる内容か
     - 具体的か
-    - 親切か（そのフィードバックはその人を助けるか？ 注: 親切（kind）であることは、感じが良い（nice）ことと同じではありません。）
-    - 客観的か（公平に近い）
-    - 職務ロールやコンパレシオに関連しているか
+    - 思いやりがあるか（相手の役に立つフィードバックでしょうか。相手を思いやることと、感じよく振る舞うことは別です）
+    - 客観的か（公平かどうかに近い観点です）
+    - 相手の職務とコンパレシオに関係があるか
 
 ### 根本原因を特定する {#identifying-root-causes}
 
-パフォーマンスが低下したとき、それに取り組む最善の方法は、根本原因を突き止めようとすることである場合があります。これは言うは易く行うは難しです。[CEB（現 Gartner）](https://www.gartner.com/en)が、これを助けるために作成した [パフォーマンスの問題の根本原因診断](https://offices.depaul.edu/human-resources/employee-relations/Documents/Performance%20Issue%20Root%20Cause%20Diagnostic.pdf)という優れたツールがあります。根本原因を特定することが常に可能または適切とは限らないので、その場合は [パフォーマンス不足プロセス](/handbook/leadership/underperformance/)に従うべきです。
+パフォーマンスが低下したときは、根本原因を探るのが最善の対処法となる場合があります。ただし、原因の特定は口で言うほど簡単ではありません。そんなときに役立つのが、[CEB（現 Gartner）](https://www.gartner.com/en)が作成した[パフォーマンスの問題の根本原因を診断するツール](https://offices.depaul.edu/human-resources/employee-relations/Documents/Performance%20Issue%20Root%20Cause%20Diagnostic.pdf)です。根本原因を特定できるとは限らず、特定するのが適切でない場合もあるため、[パフォーマンスが期待を下回ったときの対応手順](/handbook/leadership/underperformance/)に従うのが望ましいです。
 
 ## ネガティブなフィードバックへの対応 {#responding-to-negative-feedback}
 
-リーダーとして、ネガティブな [フィードバック](/handbook/company/culture/all-remote/)への対応の仕方は、あなたのチームに大きな影響を与えます。権威ある立場の人に懸念を伝えるのは難しいことがあると心に留め、感受性と感謝をもって対応してください。特に、次のことを念頭に置くことをおすすめします:
+リーダーがネガティブな[フィードバック](/handbook/company/culture/all-remote/)をどう受け止めるかは、チームに大きく影響します。立場が上の人に懸念を伝えるのは勇気がいることもあります。相手の気持ちに配慮し、感謝の気持ちを伝えてください。特に次の点を心に留めておくことをお勧めします。
 
-- 議論したり身構えたりしない。フィードバックをありのままに受け入れてください: それは、あなたの仕事やプロフェッショナルな関係を改善しようとする試みです。説明する必要がある場合でも、共感的であり続けるよう努めてください。
-- 行動を後回しにするのは問題ありません（むしろ望ましいことです）。ネガティブなフィードバックを受けると、私たちはしばしば自分の行動を正当化するか変化を約束しなければならないと感じます。そして、大きなチームに責任を負っているとき変化は必ずしも容易ではないため、正当化がデフォルトになります。フィードバックを評価してどう進めるかを決めるのに時間が必要だと言って構いません。
+- 反論したり、身構えたりしないでください。フィードバックは、あなたが仕事の進め方や職場の人間関係を改善できるよう、相手が力になろうとしてくれたものです。その気持ちを素直に受け止めましょう。自分の事情を説明する必要があるときも、相手の立場に立って考えるよう心がけてください。
+- どう行動するかは、その場で決めなくても構いません（むしろ、そのほうが望ましいくらいです）。ネガティブなフィードバックを受けると、自分の行動を正当化するか、改善を約束するか、どちらかを迫られたように感じがちです。大きなチームを率いていると、何かを変えるのは必ずしも簡単ではないため、つい自分の行動を正当化してしまいます。「いただいた意見をよく考えて、今後どうするか決めるまでに少し時間をください」と伝えても構いません。
 - [ネガティブなフィードバックへの正しい対応の仕方](https://hbr.org/2018/05/the-right-way-to-respond-to-negative-feedback)
-- あなたの部門や組織の別の部分のチームメンバーがあなたのところに来て、自分自身やその直属の部下の貢献があなたの直属の部下に評価されていないと感じると言った場合、マネージャーはこれを解決しようとすべきです。研究によれば、これはアンダーレプレゼンテッドなマイノリティにより起こりやすいとされています。なお、[DRI はフィードバックを認めずに無視する自由がある](/handbook/people-group/directly-responsible-individuals/)こと、そしてコントリビューションを評価することはそれに同意することと同じではないことに留意してください。ここで問題にしているのは、他人のアイデアを出典を示さずに横取りすること、または人身攻撃な発言でアイデアを退けることです。
+- 自分の部門や他部門のチームメンバーから、「あなたの直属のメンバーは、私や私の直属のメンバーが貢献しても評価してくれないように感じます」と相談されたら、マネージャーとして解決に努めましょう。研究によると、組織内で十分な割合を占めていない少数派の人たちは、こうした経験をしやすいとされています。なお、[DRI はフィードバックに対応しないことを選べます](/handbook/people-group/directly-responsible-individuals/)。受け取ったことを知らせる必要もありません。また、貢献を評価することと、意見に賛成することは別です。ここで問題にしているのは、誰の発案かを示さずに他人のアイデアを自分のものにしたり、提案者を個人的に攻撃してアイデアを退けたりすることです。
 
-## 1 対 1 {#1-to-1}
+## 1-1 {#1-to-1}
 
 [1-1](/handbook/leadership/1-1/)を参照してください。
 
 ## スキップレベルのやり取り {#skip-level-interactions}
 
-[skip-levels](/handbook/leadership/skip-levels/)を参照してください。
+[スキップレベル](/handbook/leadership/skip-levels/)を参照してください。
 
-## あなた個人の README {#your-individual-readme}
+## 個人 README {#your-individual-readme}
 
 個人 README は、一緒に働くとどんな感じかを、特にこれまで一緒に仕事をしたことのない人に知ってもらうためのページです。あえて自分の弱みも見せることで、信頼関係を築くきっかけにもなります。仕事をするうえでどんな関係を築きたいかを伝えておけば、今のチームメンバーや、これからチームに加わるかもしれない人の不安を和らげることもできます。
 
@@ -112,146 +112,146 @@ lastmod: "2026-12-15T14:04:37-07:00"
 
 ### ディビジョン別 README {#readmes-by-division}
 
-GitLab のディビジョン README ページを参考のために以下にリンクしています。他の README を読むことは、自分の README に何を含められるかについてのアイデアを得る重要な方法です。これらをガイドとインスピレーションとして活用してください。
+以下に、GitLab の各ディビジョンの README をまとめたページを紹介します。他の人の README を読むと、自分の README にどんなことを書けばよいか、たくさんのヒントが得られます。ぜひ参考にしてください。
 
 - [Engineering の README](/handbook/engineering/readmes/)
 - [Marketing チームの README](/handbook/marketing/readmes/)
 - [Sales チームの README](/handbook/sales/readmes/)
 - [Finance チームの README](/handbook/finance/readmes/)
 
-### あなたの README を作成する {#creating-your-readme}
+### 自分の README を作成する {#creating-your-readme}
 
-1. [README-template](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/.gitlab/issue_templates/README-template.md)をコピーして、お気に入りの Markdown エディターに貼り付けます。Markdown エディターを持っていない場合は、[Typora](https://www.typora.io/)や [Bear](https://bear.app/)がおすすめです。
-1. 推奨されるセクションを記入します。各セクションは *任意* であることに注意してください。記入するのが気が進まないものは削除でき、自分にとって興味深い、または重要なセクションを追加できます。
-    1. あなたの [ディビジョン](/handbook/company/structure/)に README をホストするページが *すでに* ある場合（上記参照）、そのディレクトリ内に [新しいページを追加する](/handbook/marketing/digital-experience)ガイドラインに従ってください（例えば、マーケティングチームのメンバーである [Darren M.](https://gitlab.com/dmurph)は、`/handbook/marketing/readmes` 内に新しいディレクトリとページを追加し、`/handbook/marketing/readmes/dmurph` を作成します）。
-    1. あなたの [ディビジョン](/handbook/company/structure/)に README のための受け皿ページがまだない場合、*まず* ディビジョンのハンドブックセクション内に [新しいページを追加する](https://gitlab.com/gitlab-com/marketing/digital-experience/buyer-experience/-/issues/new#)（`readmes`）ガイドラインに従い、その後 `readmes` 内に自分のユーザー名ディレクトリを作成してください。
-1. [.gitlab/CODEOWNERS](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/.gitlab/CODEOWNERS)ファイルに、自分の README と自分自身を codeowner として追加すればボーナスポイントです。
+1. [README-template](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/.gitlab/issue_templates/README-template.md)をコピーし、使い慣れた Markdown エディターに貼り付けます。Markdown エディターをお持ちでなければ、[Typora](https://www.typora.io/)や [Bear](https://bear.app/)がお勧めです。
+1. 推奨項目に沿って記入します。どの項目も記入は *任意* です。書きたくない項目は削除して構いません。興味のあることや大切にしていることがあれば、項目を追加できます。
+    1. 所属する[ディビジョン](/handbook/company/structure/)に README の一覧ページが *すでに* ある場合（上記参照）は、[新しいページを追加する手順](/handbook/marketing/digital-experience)に従って、そのディレクトリ内にページを追加します（たとえば、Marketing チームの [Darren M.](https://gitlab.com/dmurph)なら、`/handbook/marketing/readmes` 内に新しいディレクトリとページを追加して、`/handbook/marketing/readmes/dmurph` を作成します）。
+    1. 所属する[ディビジョン](/handbook/company/structure/)に README の一覧ページがまだない場合は、*まず* [新しいページを追加する手順](https://gitlab.com/gitlab-com/marketing/digital-experience/buyer-experience/-/issues/new#)に従って、ハンドブックの所属ディビジョンのセクションに一覧ページ（`readmes`）を追加します。次に、`readmes` 内に自分のユーザー名でディレクトリを作成します。
+1. さらに、[.gitlab/CODEOWNERS](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/.gitlab/CODEOWNERS) ファイルに自分の README を追加し、そのコードオーナーとして自分を登録しておくとなおよいでしょう。
 
-あるいは、GitLab の README プロフィールカスタマイズ機能をドッグフーディングして README を作成することもできます。GitLab プロフィールに README で詳細を追加する方法については、[ドキュメント](https://docs.gitlab.com/ee/user/profile/#add-details-to-your-profile-with-a-readme)に従ってください。あなたのプロフィールのリンクをディビジョンの受け皿ページに追加するのを忘れないでください。
+もう 1 つの方法は、GitLab のプロフィールを README でカスタマイズする機能をドッグフーディングして、自分の README を作成することです。[ドキュメント](https://docs.gitlab.com/ee/user/profile/#add-details-to-your-profile-with-a-readme)の手順に従い、README を使って GitLab のプロフィールに詳しい情報を追加してください。所属ディビジョンの一覧ページに自分のプロフィールへのリンクを追加するのも忘れないでください。
 
-### あなたの README を周知する {#advertising-your-readme}
+### 自分の README を周りに知らせる {#advertising-your-readme}
 
-README を作成したら、次の場所からそれへのリンクを追加することを検討してください:
+README を作成したら、次の場所にリンクを載せることを検討してください。
 
-- Google Doc のアジェンダやカレンダーの招待
-- あなたの GitLab.com プロフィール
-- あなたの Slack プロフィール
-- あなたのメール署名
+- Google ドキュメントのアジェンダやカレンダーの招待状
+- GitLab.com のプロフィール
+- Slack のプロフィール
+- メールの署名
 
-これにより、他者があなたと働く前にあなたの README を読めるよう、最大限の可視性が得られます。これにより、相手はあなたの働き方やコミュニケーションの好みを考慮でき、理想的には表される共感の全体的なレベルが高まります。
+こうすると、多くの人が README を見つけやすくなり、一緒に働き始める前に読んでもらえます。相手もあなたの働き方や好みの連絡方法を考慮できるので、お互いにより思いやりを持って接することが期待できます。
 
-README は、私たちの[運営原則](/handbook/company/operating-principles/)に馴染みのない、GitLab の *外部* の人々と働くときに特に強力です。README は透明性のビーコンであり、あらゆる働きの関係のトーンを定めるのに役立ちます。
+README が特に役立つのは、GitLab の[運営原則](/handbook/company/operating-principles/)をよく知らないかもしれない *社外* の人と仕事をするときです。README を通じて透明性を大切にする姿勢を示し、どんな相手にも一緒に働くうえでの基本姿勢を伝えられます。
 
 ## コーチング {#coaching}
 
 ### コーチングとは何か？ {#what-is-coaching}
 
-[コーチング](/handbook/leadership/coaching/)とは、他者が自分自身を助けるのを助けることです。アドバイスを与えたり、指示したり、何をすべきか伝えたりすることではありません。**コーチングとは、未来に注目し、コーチを受ける人がどこにいたいか、何を達成したいかを特定することです。** GitLab では、コーチングを、人々が自分で考え、自分なりの答えを見つけ、自ら設計したアクションにコミットするのを助ける会話と定義しています。コーチとしてのあなたの役割は、現在の状態から未来への道筋を明確にすることです。コーチは、コーチを受ける人がより深いインサイトに基づいて十分な情報に基づく選択をできるようにすることで、これを行います。
+[コーチング](/handbook/leadership/coaching/)とは、相手が自分の力で課題に取り組めるように支援することです。助言や指示を与えたり、何をすべきか教えたりすることではありません。**コーチングでは将来に目を向け、相手がどうなりたいのか、何を成し遂げたいのかを明らかにします。** GitLab では、コーチングを「相手が自分で考えて答えを見つけ、自ら立てた計画を実行する決意を固められるように支える対話」と定義しています。コーチの役割は、現状から目指す将来像までの道筋を明確にすることです。そのために、相手が理解を深め、十分な情報を踏まえて自分で選択できるように支援します。
 
-## マトリックス組織なし {#no-matrix-organization}
+## マトリックス組織を採用しない理由 {#no-matrix-organization}
 
-[no-matrix-organization](/handbook/leadership/no-matrix-organization/)を参照してください。
+[マトリックス組織を採用しない理由](/handbook/leadership/no-matrix-organization/)を参照してください。
 
-## 安定したカウンターパート {#stable-counterparts}
+## 他部門との連携相手を固定する {#stable-counterparts}
 
-私たちは、人々が一緒に働く必要のある他の機能のための安定したカウンターパートを与えることで、自然発生的なクロスファンクショナルな協働を促進したいと考えています。例えば、各 Strategic Account Executive（SAE）は 1 人の Sales Development Representative（SDR）と働きます。私たちの [カテゴリー](/handbook/product/categories/)では、開発者の各バックエンドチームが [Product Manager（PM）](/job-description-library/product/product-manager/)と [フロントエンドチーム](/handbook/engineering/)にマッピングされます。
+GitLab では、仕事で関わる他部門の誰と継続的に連携するかをあらかじめ決めておくことで、部門を超えた協力が自然に生まれるようにしたいと考えています。たとえば、各 Strategic Account Executive（SAE）は、1 人の Sales Development Representative（SDR）と組んで働きます。プロダクトの[カテゴリー](/handbook/product/categories/)ごとに、各バックエンド開発チームが連携する [Product Manager（PM）](/job-description-library/product/product-manager/)と[フロントエンドチーム](/handbook/engineering/)も決まっています。
 
-人々に **安定したカウンターパート** を与えることで、より社会的な信頼と親しみが生まれ、意思決定が速まり、コミュニケーションの問題が防がれ、対立のリスクが減ります。こうして私たちは、[マトリックス組織の欠点](#no-matrix-organization)なしに、効果的にクロスファンクショナルに働けます。
+**固定の連携相手** がいると、お互いをよく知り、信頼関係を深められます。その結果、意思決定が速くなり、意思疎通の行き違いを防げるうえ、対立するリスクも減ります。こうして、[マトリックス組織の欠点](#no-matrix-organization)を避けながら、部門を超えて効果的に協力できます。
 
-## ファクトリー vs. スタジオ {#factory-vs-studio}
+## 工場とスタジオ {#factory-vs-studio}
 
-私たちは [ファクトリーとスタジオ](https://medium.com/@mcgd/factory-vs-studio-fb83b3fe9e14)の最良の組み合わせを望んでいます。スタジオの要素とは、ユーザーから CEO まで、誰もが何についても口を挟めることを意味します。自分の作業領域の外に踏み出して貢献できます。ファクトリーの要素とは、全員が明確に割り当てられたタスクと権限を持つことを意味します。
+私たちが目指すのは、[工場とスタジオ](https://medium.com/@mcgd/factory-vs-studio-fb83b3fe9e14)のそれぞれの良さを生かすことです。スタジオのように、ユーザーから CEO まで誰もが、どんなことにも意見を出せます。自分の担当範囲を超えて貢献することもできます。一方、工場のように、一人ひとりの担当業務と権限は明確に決まっています。
 
 ## 効果的なエスカレーション {#effective-escalations}
 
-チームメンバーは、予期しない課題を解決するために助けが必要なとき、問題をエスカレーションすることに気兼ねを感じないようにすべきです。効果的なエスカレーションは良いものです。なぜなら、意思決定を速めるからです。チームメンバーが問題をエスカレーションするとき、他のチームメンバーの意見が異なる、アライメントに助けが必要、あるいは重大なトレードオフが必要であるために、別の人が意思決定者やアドバイザーとして加わります。エスカレーションは明確さと前に進む道筋をもたらすことができ、何を、どのように、いつエスカレーションするかを知っている場合、エスカレーションを始める人にとってシニアリティの証となり得ます。
+予想外の課題に直面して助けが必要なときは、チームメンバーが気兼ねなくエスカレーションできることが大切です。適切にエスカレーションすれば、意思決定が速くなります。たとえば、チームメンバーの間で意見が分かれたとき、認識をそろえるのに支援が必要なとき、難しい取捨選択を迫られたときなどです。エスカレーションすることで、別の人に意思決定者や助言者として加わってもらえます。状況が整理され、次にどう進めばよいかが見えてくることもあります。何を、どのように、いつエスカレーションすればよいかを心得ていることは、経験の豊かさの表れともいえます。
 
-この [Medium の記事](https://medium.com/capchase/escalation-manifesto-ac123d8941b)で述べられているように、明示的なエスカレーションは次の 4 つの問いに答えるべきです:
+この [Medium の記事](https://medium.com/capchase/escalation-manifesto-ac123d8941b)にもあるように、エスカレーションする旨を明示する際は、次の 4 つの問いに答えるとよいでしょう。
 
-1. これは、私がエスカレーションしている相手の人／チームにとってなぜ重要か？
-1. その課題の関連する詳細は何か？
-1. あなたは何を試したか？
-1. あなたは何を必要としているか？
+1. エスカレーション先の人やチームにとって、なぜこの件が重要なのか？
+1. 具体的にどのような課題があるのか？
+1. これまでに何を試したのか？
+1. 何が必要なのか？
 
-問題をエスカレーションする人は、マネジメントの系統にいる人々を驚かせるのを避けるべきです。これは、他の関連するチームメンバーがエスカレーションが起きていることを認識しているべきだということを意味します。例えば E-Group では、メンバーは、これが起きていることを他の関連するメンバーにまず知らせることなく、エスカレーションを CEO に持ち込まないことに同意しています。
+問題をエスカレーションする際は、上司たちが突然の知らせに驚くことのないようにしましょう。関係するほかのチームメンバーにも、エスカレーションすることを知らせておきます。たとえば E-Group では、CEO にエスカレーションする際には必ず先に関係するほかのメンバーに知らせると、メンバー同士で合意しています。
 
-マネージャーやピアにまず知らせることには、いくつかの例外があるかもしれません。例えば、チームメンバーがマネージャーやピアに懸念を表明することに [安全を感じず](/handbook/leadership/emotional-intelligence/psychological-safety/)、報復なしに標準的な通知をもって効果的にエスカレーションできないと感じる場合です。例外が適切な場合もありますが、それはまれであるべきです。
+マネージャーや同僚に事前に知らせるという原則には、例外もあり得ます。たとえば、マネージャーや同僚に懸念を伝えることに[不安を感じ](/handbook/leadership/emotional-intelligence/psychological-safety/)、通常どおりに事前に知らせると報復を受けるおそれがあって、効果的にエスカレーションできないとチームメンバーが感じている場合です。例外を認めるのが適切な場合もありますが、ごくまれなケースにとどめるのが望ましいです。
 
-チームメンバーが問題をエスカレーションした後、エスカレーション先の人が下した決定に同意しないが、コミットして擁護するとしても問題ありません。
+エスカレーションした相手の決定に同意できない場合でも、その決定の実行に責任を持って取り組み、周囲にも支持を呼びかけて構いません。
 
-## プロセスは悪い評判を得ている {#process-gets-a-bad-rep}
+## プロセスが敬遠される理由 {#process-gets-a-bad-rep}
 
-プロセスは悪い評判を得ています。それは、私たちが GitLab で避けようとしている事柄についての評判です。必要のないプロセスを持つと、それは官僚主義に変わります。良い例が承認プロセスです。私たちは、人々に自分で意思決定する権限を与えることと、必要な場所では素早く軽量な承認プロセスを持つことの両方によって、承認プロセスを最小限に抑えるべきです。
+プロセスはとかく敬遠されがちです。その原因は、GitLab でも避けようとしていることにあります。不要なプロセスがあると、組織は官僚的になります。典型的な例が承認プロセスです。一人ひとりに自分で判断する権限を与え、承認が必要な場合も簡単ですぐに済むようにして、承認の手続きは最小限に抑えましょう。
 
-しかし、プロセスには良い側面もあります。社内でどうコミュニケーションするかについての文書化されたプロセスを持つことは、オンボーディングに費やす時間を大幅に減らし、スピードを高め、ミスを防ぎます。直感に反する効果として、それはプロセスを変えることも容易にします。名前も場所もなく、人々の頭の中に異なるバージョンで存在するプロセスを変えるのは本当に難しいことです。文書化されたプロセスを変更し、[diff](https://en.wikipedia.org/wiki/Diff_utility#Usage)を配布する方がはるかに簡単です。
+一方で、プロセスには利点もあります。たとえば、社内での連絡の手順を文書にまとめておくと、オンボーディングにかかる時間を大幅に短縮でき、仕事が速くなり、ミスも防げます。意外かもしれませんが、プロセスそのものを変えやすくなるという利点もあります。名前も記載場所もなく、人によって覚えている内容が違う手順を変えるのは大変です。文書にした手順を書き換えて[差分](https://en.wikipedia.org/wiki/Diff_utility#Usage)を共有するほうが、はるかに簡単です。
 
 ## 人材の採用と定着 {#talent-acquisition-and-retention}
 
-マネージャーは、チームメンバーの採用と [定着](/handbook/people-group/people-success-performance-indicators/#team-member-retention)について多大な責任を負います。
+チームメンバーの採用と[定着](/handbook/people-group/people-success-performance-indicators/#team-member-retention)に、マネージャーは非常に大きな責任を負っています。
 
-- 自発的な離職、特に予期しない離職は少なくあるべきです。退職の最も一般的な理由は、マネージャーに紐づけられることがあります。
-- 私たちは、候補者がオファーを辞退することが少ないことを望みます。特に理由が報酬でない場合はそうです。
-- 私たちは、十分な量と質の候補者パイプラインを必要とします。特に重要なポジションではそうです。
-- オファーが提案された候補者は、基準を満たすべきです。特により上位のポジションではそうです。
-- *グローバルなチーム* を築いてください。ビジネスケースで示されない限り、「ベイエリア以外でタレントが見つからない」というのは、私たちの [ダイバーシティ、インクルージョン、ビロンギングのミッション](/handbook/company/culture/inclusion/#gitlabs-diversity-inclusion-and-belonging-mission)と [Location Factor KPI](/handbook/people-group/people-success-performance-indicators/#average-location-factor)に反します。
+- 自己都合による退職、特に予期しない退職は、少ないことが望まれます。よく挙がる退職理由をたどると、マネージャーに行き着くことがあります。
+- 採用のオファーを辞退する候補者を、できるだけ少なくしたいと考えています。特に減らしたいのは、報酬以外の理由による辞退です。
+- 要件に合う候補者を十分な人数確保する必要があります。重要なポジションでは特にそうです。
+- オファーを出そうとしている候補者が採用基準を満たしていることが望まれます。特に上位のポジションでは、この点が重要です。
+- *グローバルなチーム* を築いてください。「ベイエリア以外では人材が見つからない」という主張は、事業上の根拠を示せない限り、私たちの[ダイバーシティ、インクルージョン、ビロンギングのミッション](/handbook/company/culture/inclusion/#gitlabs-diversity-inclusion-and-belonging-mission)と [Location Factor KPI](/handbook/people-group/people-success-performance-indicators/#average-location-factor)に反します。
 
 ## High Output Management {#high-output-management}
 
-GitLab のリーダーシップとマネジメントのアプローチは、書籍「[High Output Management](https://www.goodreads.com/book/show/324750.High_Output_Management)」で扱われている原則を用いて構築されました。詳しくは [High Output Management](/handbook/leadership/high-output-management/)を参照してください。
+GitLab のリーダーシップとマネジメントの考え方は、書籍『[High Output Management](https://www.goodreads.com/book/show/324750.High_Output_Management)』で紹介されている原則に基づいています。詳しくは「[High Output Management](/handbook/leadership/high-output-management/)」を参照してください。
 
-## ハイパフォーマンスなチームの構築 {#building-high-performing-teams}
+## 高い成果を上げるチームづくり {#building-high-performing-teams}
 
-結果を出すためのチームを築くことは、効率とイテレーションを改善するうえで非常に重要な側面です。ハイパフォーマンスなチームは常に結果を出します。GitLab のリーダーとしてのあなたの役割は、望ましいレベルのパフォーマンスと生産性に到達するハイパフォーマンスなチームを育てることです。GitLab のハイパフォーマンスなチームが示す特定の特性があります:
+効率を高め、イテレーションの進め方を改善するうえで、成果を出せるチームづくりは非常に重要です。優れたチームは常に成果を上げます。GitLab のリーダーの役割は、求められる水準のパフォーマンスと生産性を達成できるよう、チームを育てることです。GitLab で高い成果を上げるチームには、次のような共通点があります。
 
-- 自分たちの目的と目標について明確なビジョンを持っている
-- 目標達成にコミットし続けている
-- 対立を管理している
-- お互いに効果的なコミュニケーションと健全な関係を保っている
-- チームとして全会一致の決定を下している
+- 自分たちの目的と目標がはっきりしている
+- 目標の達成に向けて一貫して取り組んでいる
+- 意見の対立にうまく対処している
+- 互いに意思疎通を図り、健全な関係を保っている
+- チーム全員の合意で意思決定している
 
-[Jeb Hurley、Brainware Partners の Co-founder and Managing Partner](https://www.brainware-partners.com/)との対話のリプレイをご覧ください。そこでは次のことについて議論しました:
+[Brainware Partners の Co-founder and Managing Partner を務める Jeb Hurley](https://www.brainware-partners.com/)との対談の録画をご覧ください。対談では次のテーマを取り上げました。
 
-1. リモートチームにおける信頼、生産性、ウェルビーイングの管理
-1. 信頼の行動、生化学、ダイナミクス
-1. 信頼を築くことのインパクトを測定し報告することの価値
+1. リモートチームで信頼関係を保ち、生産性と心身の健康を維持する方法
+1. 行動と生化学の観点から見た信頼と、信頼関係が変化する仕組み
+1. 信頼関係を築いた効果を測定し、報告することの意義
 
 {{< youtube "te3ZfJgFRxI" >}}
 
-**マネージャー向けの [ハイパフォーマンスなチームを構築するコンピテンシー](/handbook/people-group/competencies/#list)のスキルと行動**:
+**マネージャーが[高い成果を上げるチームをつくる能力](/handbook/people-group/competencies/#list)を発揮するために必要なスキルと行動**
 
-- 協働、コミュニケーション、[信頼](/handbook/leadership/building-trust/)、共有された目標、相互の説明責任とサポートを育むことで、チームワークを体現し奨励する
-- 重要なトピックについて、複数のアサインメントのタイムマネジメントと [Direct Responsible Individuals（DRI）](/handbook/people-group/directly-responsible-individuals/)とともに、結果とのバランスが取れた環境を育む
-- チームメンバーが Manager of One であることを後押しし、キャリアで専門的に成長するためのツールを与える
-- [信頼に基づく](/handbook/leadership/building-trust/)、委任、説明責任、学ぶ姿勢のインクルーシブな環境を作ることで、トップタレントを惹きつけ維持する
+- 協力と対話を促し、[信頼](/handbook/leadership/building-trust/)を育み、目標を共有し、互いに責任を果たして支え合うことで、自らチームワークの手本を示し、周囲にも働きかける
+- 複数の仕事に時間をどう配分するか、重要なテーマをどの [Direct Responsible Individuals（DRI）](/handbook/people-group/directly-responsible-individuals/)が担うかを考慮しながら、成果を追求できる環境を整える
+- チームメンバーが Manager of One として力を発揮できるようにし、キャリアを通じて専門性を高めるための手段を提供する
+- [信頼を土台に](/handbook/leadership/building-trust/)、権限委譲、説明責任、素直に学ぶ姿勢を大切にし、誰もが参加できる環境をつくる。そうすることで優秀な人材を引きつけ、定着を促す
 
-### ハイパフォーマンスなチームを構築する戦略 {#strategies-to-build-high-performing-teams}
+### 高い成果を上げるチームをつくるには {#strategies-to-build-high-performing-teams}
 
-[Drexler-Sibbet Team Performance Model](https://www.kaizenko.com/drexler-sibbet-team-performance-model/)は、GitLab で [ハイパフォーマンスなチームを構築する](https://internal.gitlab.com/handbook/company/high-performing-teams/)のを助ける優れたツールです。このモデルは、チームのためのロードマップと共通の言語を提供します。それは、チームがどう協働するかを簡略化して記述したもので、ハイパフォーマンスに到達するためにチームが注力すべき最も重要な事柄を浮き彫りにします。GitLab では、これをハイパフォーマンスなチームを育てるための参照枠として使えます。これは、マネージャーが新しい、そして既存のチームメンバーに、次のことによってチームのミッションと方向性を確実に知ってもらうのに役立ちます:
+[Drexler-Sibbet Team Performance Model](https://www.kaizenko.com/drexler-sibbet-team-performance-model/)は、GitLab で[高い成果を上げるチームをつくる](https://internal.gitlab.com/handbook/company/high-performing-teams/)のに役立つ優れたツールです。このモデルは、チームが協力して仕事を進める仕組みを簡潔に示し、成果を上げるために特に力を入れるべき点を明らかにします。チームが進む道筋と共通の言葉を示してくれるため、GitLab でもチームを育てる際の指針として活用できます。マネージャーが次のような場面でこのモデルを活用すると、新たに加わったメンバーにも、以前からいるメンバーにも、チームのミッションと方向性をしっかりと理解してもらえます。
 
-- チームを形成する
-- チームが何をするかを導く
-- チームがどれだけうまくいっているかをモニタリングする
-- チームがどこで苦戦しているかを診断する、またはチームの成功の鍵を特定する。
+- チームを結成する
+- チームが取り組むべきことを示す
+- チームがどれだけ成果を上げているかを継続的に確認する
+- チームがどこでつまずいているかを見極める、または成功の鍵を突き止める
 
-**ハイパフォーマンスなチームを育てる 7 つのステージ:**
+**高い成果を上げるチームに育つまでの 7 段階**
 
-1. オリエンテーション - なぜ私たちはここにいるのか？ チームメンバーは、チームのアイデンティティの感覚と、個々のチームメンバーがどう収まるかを見る必要があります。
-1. [信頼の構築](/handbook/leadership/building-trust/) - あなたは誰か？ チームメンバーは互いへの相互の敬意を共有し、信頼に基づく関係にオープンで協力的です。
-1. 目標の明確化 - 私たちは何をしているのか？ 前提が明確にされ、個々の前提が、終わりの状態の明確なビジョンとともに知られるようになります。
-1. コミットメント - どうやってそれを行うか？ チームメンバーは、どう意思決定し、どう仕事をするかを理解します。
-1. 実装 - 誰が、何を、いつ、どこで行うか？ チームメンバーは明確さの感覚を持ち、共有された目標のアライメントによって効果的に活動できます。
-1. ハイパフォーマンス - すごい！ チームは期待以上のことを成し遂げています。チームは飛躍し、創造性が育まれ、目標が上回られます。
-1. リニューアル - なぜ続けるのか？ チームは認知を与えられ、価値ある仕事を生み出す個人の達成を祝います。学んだ教訓を振り返り、未来のために再評価します。
+1. オリエンテーション - 私たちは何のために集まったのか？ どんなチームなのか、その中で一人ひとりがどんな役割を担うのかを、チームメンバーが理解する必要があります。
+1. [信頼の構築](/handbook/leadership/building-trust/) - あなたはどんな人？ チームメンバーは互いを尊重し、信頼に基づく関係を築こうと心を開き、支え合います。
+1. 目標の明確化 - 私たちは何に取り組んでいるのか？ 一人ひとりが何を前提に考えているかを明らかにし、最終的にどんな状態を目指すのかを明確にして共有します。
+1. コミットメント - どう進めるのか？ チームメンバーは、チームがどう意思決定し、どう仕事を進めるかを理解します。
+1. 実行 - 誰が、何を、いつ、どこで行うのか？ 目標を共有し、目指す方向がそろうことで、チームメンバーは自分がすべきことをはっきりと理解し、効果的に動けるようになります。
+1. 高い成果 - すごい！ チームは自分たちの予想を上回る成果を上げています。チームに勢いがつき、創造性が育まれ、目標を超える成果が出ます。
+1. 再出発 - なぜ続けるのか？ チームの働きが認められ、チームは価値ある仕事をした一人ひとりの成果を祝います。これまでに学んだことを振り返り、今後に向けて取り組みを見直します。
 
-**マネージャーのリソース: バーンアウトの特定と対処**
+**マネージャー向けの資料「バーンアウトに気づき、対処するには」**
 
-ハイパフォーマンスを構築し維持することには、チームのウェルビーイングと潜在的なバーンアウトに気を配り続けることが含まれます。GitLab の結果駆動の文化、AI を中心としたプロダクトイノベーションの要求、ペースが速く絶えず進化するビジネス環境のなかで、私たちの組織は、野心的な目標の達成とチームメンバーのウェルビーイングの維持との間の重要なバランスを認識しています。誰もがこのハンドブックの [マネージャーがバーンアウトを特定し対処するために設計されたリソース](/handbook/leadership/managing-burnout/#manager-guide-identifying--addressing-burnout)にアクセスできます。これはチームのパフォーマンスに継続的な影響を与えます。
+高い成果を上げ続けるチームを育てるには、チームの心身の健康に気を配り、バーンアウトの兆候を見逃さないことも大切です。GitLab には成果を重視する文化があり、事業環境が目まぐるしく変化する中で、AI を軸にプロダクトを革新することも求められています。だからこそ私たちは、高い目標を達成することと、チームメンバーの心身の健康を守ることを両立させるのが重要だと考えています。ハンドブックには、[マネージャーがバーンアウトに気づき、対処するための資料](/handbook/leadership/managing-burnout/#manager-guide-identifying--addressing-burnout)があり、誰でも利用できます。バーンアウトはチームのパフォーマンスに継続的な影響を及ぼします。
 
-### マネージャー M-Team グループ {#manager-m-team-groups}
+### マネージャー同士で支え合う M-Team {#manager-m-team-groups}
 
-M-team は、メンバー間での同期ミーティングを可能にするタイムゾーンにいる 3 〜 6 名のマネージャーで構成される、マネジメントのサポートグループです。M-team は、メンバーが合意したケイデンスで、「今週は何が大変か？」をアジェンダとする定例ミーティングを設定すべきです。誰がファシリテートするかを決め、各人がミーティングで自分の課題を議論してもらう機会を得ます。自分の番になったら、自分が苦労していることについて少し話します。M-group は、グループメンバーが弱さを見せることを厭わないよう、ある程度の [守秘](https://3plusinternational.com/confidentiality-and-the-potential-loss-of-trust/)に同意します。弱さを見せることは信頼につながり、グループにとってより良い成果につながります。
+M-team は、マネージャー同士で支え合うためのグループです。時差があっても全員が同時にミーティングに参加できるように、タイムゾーンを考慮して 3 〜 6 人で構成します。メンバーで合意した頻度で「今週はどんなことに苦労していますか？」を議題に定例ミーティングを開くことをお勧めします。進行役を決め、一人ひとりの悩みを皆で話し合う機会を設けます。自分の番が来たら、何に苦労しているかを簡単に話してください。M-group では、安心して弱みを見せられるように、[話した内容をどこまで秘密にするか](https://3plusinternational.com/confidentiality-and-the-potential-loss-of-trust/)をあらかじめ決めておきます。弱みを見せ合うことで信頼が生まれ、グループとしてより良い成果を上げられます。
 
-M-team ミーティングを始めること、または参加することに興味があれば、[#managers](https://gitlab.slack.com/archives/C5Z55R5J5) Slack チャンネルで他のマネージャーに連絡してください。
+M-team のミーティングを始めたい方や参加したい方は、Slack の [#managers](https://gitlab.slack.com/archives/C5Z55R5J5) チャンネルでほかのマネージャーに声をかけてください。
 
 ## 記事 {#articles}
 
@@ -262,37 +262,37 @@ M-team ミーティングを始めること、または参加することに興�
 1. [成長後期のスタートアップへのアドバイス](https://themacro.com/articles/2016/07/later-stage-advice-for-startups/)
 1. [繰り返し役立つメンタルモデル](https://medium.com/@yegg/mental-models-i-find-repeatedly-useful-936f1cc405d)
 1. [CEO が学ぶのに最も苦労するスキル](https://www.businessinsider.com/whats-the-most-difficult-ceo-skill-managing-your-own-psychology-2011-4)
-1. PIP についてどう考えるかに関する優れた記事は [こちら](https://mfbt.ca/how-i-talk-to-leaders-about-firing-people-8149dfcb035b)ですが、私たちのタイムスケールはより短いです。
-1. [Impraise ブログ：意欲的な従業員のための 1-on-1](https://web.archive.org/web/20220704002203/https://www.impraise.com/blog/how-to-support-effective-remote-performance-management-with-11s)
-1. [Mind Tools：フィードバックの提供：チームメンバーの高いパフォーマンスと連携を維持する](https://www.mindtools.com/a18a0wu/giving-feedback)
-1. [Remote.Co：リモートワーカーにフィードバックを提供する 5 つのヒント](https://remote.co/5-tips-for-providing-feedback-to-remote-workers/)
-1. [リモートチームのフィードバックに関する Hanno の非常に興味深いブログ記事](https://web.archive.org/web/20220810051106/https://hanno.co/journal/remote-team-feedback/)
+1. [PIP の考え方](https://mfbt.ca/how-i-talk-to-leaders-about-firing-people-8149dfcb035b)について参考になる記事です。ただし、GitLab ではこの記事で想定しているよりも短い期間で進めます。
+1. [Impraise ブログ「従業員の意欲を高める 1-on-1」](https://web.archive.org/web/20220704002203/https://www.impraise.com/blog/how-to-support-effective-remote-performance-management-with-11s)
+1. [Mind Tools「チームメンバーが高い成果を上げ、うまく連携し続けるためのフィードバックの伝え方」](https://www.mindtools.com/a18a0wu/giving-feedback)
+1. [Remote.Co「リモートで働く人にフィードバックを伝える 5 つのヒント」](https://remote.co/5-tips-for-providing-feedback-to-remote-workers/)
+1. [リモートチームでのフィードバックを取り上げた Hanno のとても興味深いブログ記事](https://web.archive.org/web/20220810051106/https://hanno.co/journal/remote-team-feedback/)
 1. [マネージャーとの 1-on-1 で尋ねる 51 の質問](https://getlighthouse.com/blog/74-questions-to-ask-your-manager/)
-1. [HBR：データに基づく意思決定は実際に増えているが、広がりに偏りがある](https://hbr.org/2016/02/the-rise-of-data-driven-decision-making-is-real-but-uneven)
-1. [Forbes：より良い意思決定のための 6 つのヒント](https://www.forbes.com/sites/mikemyatt/2012/03/28/6-tips-for-making-better-decisions/#966eb3b34dca)
+1. [HBR「データに基づく意思決定は確かに増えているが、広がりには偏りがある」](https://hbr.org/2016/02/the-rise-of-data-driven-decision-making-is-real-but-uneven)
+1. [Forbes「より良い意思決定のための 6 つのヒント」](https://www.forbes.com/sites/mikemyatt/2012/03/28/6-tips-for-making-better-decisions/#966eb3b34dca)
 
 ## 書籍 {#books}
 
-このセクションの書籍は [経費精算できます](/handbook/finance/spending-company-money/)。
+このセクションで紹介する書籍の購入費は[経費として精算できます](/handbook/finance/spending-company-money/)。
 
-[E-Group オフサイトの書籍セレクション](/handbook/company/offsite/#content-choice)からの注目すべき書籍が、以下のリストに追加されることがあります。
+[E-Group のオフサイトで選んだ書籍](/handbook/company/offsite/#content-choice)の中から、特に注目すべきものを以下のリストに追加することがあります。
 
-私たちは、これらの書籍をグループで読み進めるために、ときどき [読書会](/handbook/leadership/book-clubs/)を自主的に開催します。
+これらの本を一緒に読み進めるために、メンバーが自主的に[読書会](/handbook/leadership/book-clubs/)を開くこともあります。
 
 1. [High Output Management](https://www.goodreads.com/book/show/324750.High_Output_Management) - Andrew Grove
-    - [トップ 10 の引用](https://getlighthouse.com/blog/andy-grove-quotes-leadership-high-output-management/)
+    - [名言 10 選](https://getlighthouse.com/blog/andy-grove-quotes-leadership-high-output-management/)
     - [読書会](/handbook/leadership/book-clubs/#high-output-management)
 1. [The Hard Thing About Hard Things: Building a Business When There Are No Easy Answers](https://www.goodreads.com/book/show/18176747-the-hard-thing-about-hard-things) - Ben Horowitz
     - [Chase Wright のノート](https://docs.google.com/document/d/1Uxva11x1YX4zci1FHmF45UTYjGLPMU5HmrbmflINoG4/)
 1. [Crucial Conversations: Tools for Talking When Stakes Are High](https://www.goodreads.com/book/show/15014.Crucial_Conversations) - Kerry Patterson
-    - [E-group](/handbook/company/structure/#e-group)の読書からのノート:
-    - バーチャルなチームは、同じ場所にいるチームよりも、重要な対話に失敗する可能性がはるかに高い
-    - 私たちは、潜在的な問題を明らかにするために、非同期の会話のトーンを感じ取るスキルを身につける必要がある
-    - 私たちは、公式のチャンネルで人々に [心理的安全性](/handbook/leadership/emotional-intelligence/psychological-safety/)を作り出す方法を見つける必要がある
-    - 共感から始めることは、緊張した状況で必要なコンテキストを集める優れた方法である - これは非同期では難しいが、より重要である
-    - 後で後悔するかもしれないコメントを Issue に投稿する前に、（Slack で）1-on-1 でコンテキストを得ることを検討する
-    - リーダーとして、私たちもコンテキストを与える必要がある。良い問いは: 「X を優先順位付けしてもらうには、何が変わる必要があるか…」
-    - 何かをドキュメント化することは、難しい会話をすることの代わりには *ならない*
+    - [E-group](/handbook/company/structure/#e-group)で読んだときのメモ
+    - リモートチームは、同じ場所で働くチームに比べ、重要な話し合いがうまくいかない可能性がはるかに高い
+    - 表面化していない問題に気づくため、非同期のやり取りから相手の口調や場の雰囲気を読み取る力を養う必要がある
+    - 公式チャンネルで皆が[心理的安全性](/handbook/leadership/emotional-intelligence/psychological-safety/)を感じられるようにする方法を見つける必要がある
+    - 緊張が高まっているときは、まず相手に共感を示すと、必要な背景事情を聞き出しやすい。非同期では難しいことだが、それだけにいっそう重要になる
+    - 後で後悔しそうなコメントを Issue に投稿する前に、Slack で相手と 1 対 1 で話し、事情を聞いてみることを検討する
+    - リーダーの側からも背景を説明する必要がある。「どういう条件が変われば、X を優先してもらえるでしょうか…」と尋ねてみるとよい
+    - 文書に残すだけでは、難しい話し合いの代わりには *ならない*
     - [読書会](/handbook/leadership/book-clubs/#crucial-conversations)
     - [Crucial Conversations のハンドブックページ](/handbook/leadership/crucial-conversations/)
 
@@ -302,26 +302,26 @@ M-team ミーティングを始めること、または参加することに興�
 
 ## トレーニング {#training}
 
-リーダーシップのトレーニングを行う際は、[プレゼンテーションを作成する代わりにハンドブックを画面共有してください](/handbook/about/handbook-usage/#screenshot-the-handbook-instead-of-creating-a-presentation)。
+リーダーシップ研修の講師を務めるときは、[プレゼン資料を作る代わりに、ハンドブックを画面共有してください](/handbook/about/handbook-usage/#screenshot-the-handbook-instead-of-creating-a-presentation)。
 
-### リーダーシップ開発の機会 {#leadership-development-opportunities}
+### リーダーシップを磨く機会 {#leadership-development-opportunities}
 
-1. マネージャーは、オールリモートのチームを率いるためのマネジメントスキルの開発に焦点を当てた [Elevate プログラム](/handbook/people-group/learning-and-development/elevate-programs/)に参加できます。
-1. [成長と能力開発の福利厚生](/handbook/people-group/learning-and-development/growth-and-development/)を用いたリーダーシップ開発コーチング。正式な GitLab コーチングプログラムについての詳細は追って発表します。
-1. [女性 TMRG のメンターシップグループに参加](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-women/mentorship-program/)して、リーダーシップを実践するためのメンターになるか、リーダーと組んで学んでください。
-1. [Shadow プログラム](/handbook/people-group/learning-and-development/career-development/#job-shadow-programs)に参加する機会を探ってください。
-1. [GitLab Learn](https://gitlab.edcast.com/channel/coming-soon-transitioning-from-ic-to-manager)で、IC からマネージャーへの移行を成功させるために必要なスキルを探ってください。
-1. [LinkedIn Learning](https://www.linkedin.com/learning/topics/leadership-and-management)でリーダーシップとマネジメントのコースを探ってください。
-1. [Learning and Development](/handbook/people-group/learning-and-development/)は FY23 にいくつかのプログラムを開発しており、[Managing at GitLab Course](https://gitlab.com/groups/gitlab-com/people-group/learning-development/-/epics/78)、[New Manager Bootcamp](https://gitlab.com/gitlab-com/people-group/learning-development/training-curriculum/-/issues/33)、[LifeLabs Learning Pilot and Launch](https://gitlab.com/gitlab-com/people-group/learning-development/training-curriculum/-/issues/29)、[コーチングプログラム](https://gitlab.com/gitlab-com/people-group/learning-development/general/-/issues/342)などが含まれます！
+1. マネージャーは、オールリモートのチームを率いるためのマネジメントスキルを磨く [Elevate プログラム](/handbook/people-group/learning-and-development/elevate-programs/)に参加できます。
+1. [成長と能力開発のための福利厚生制度](/handbook/people-group/learning-and-development/growth-and-development/)を利用して、リーダーシップを磨くコーチングを受けられます。GitLab の正式なコーチングプログラムの詳細は、後日お知らせします。
+1. [女性 TMRG のメンターシップグループに参加](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-women/mentorship-program/)すると、メンターとしてリーダーシップを実践したり、リーダーとペアを組んで学んだりできます。
+1. [Shadow プログラム](/handbook/people-group/learning-and-development/career-development/#job-shadow-programs)に参加する機会を探してみてください。
+1. [GitLab Learn](https://gitlab.edcast.com/channel/coming-soon-transitioning-from-ic-to-manager)で、IC からマネージャーに転身する際に必要なスキルを確認してみてください。
+1. [LinkedIn Learning](https://www.linkedin.com/learning/topics/leadership-and-management)でリーダーシップとマネジメントのコースを探してみてください。
+1. [Learning and Development](/handbook/people-group/learning-and-development/)は FY23 に、[Managing at GitLab Course](https://gitlab.com/groups/gitlab-com/people-group/learning-development/-/epics/78)、[New Manager Bootcamp](https://gitlab.com/gitlab-com/people-group/learning-development/training-curriculum/-/issues/33)、[LifeLabs Learning Pilot and Launch](https://gitlab.com/gitlab-com/people-group/learning-development/training-curriculum/-/issues/29)、[コーチングプログラム](https://gitlab.com/gitlab-com/people-group/learning-development/general/-/issues/342)など、さまざまなプログラムを開発しています！
 
 ## People Group {#people-group}
 
-リーダーシップ開発のトピックについてさらなるサポートが必要な場合は、[People Group](/handbook/people-group/)の誰にでも気軽に連絡してください。[チームページ](/handbook/company/team/)で `People Group` のドロップダウンを使って私たちを見つけられます。チームには Compass 経由でも連絡できます。
+リーダーシップの磨き方についてさらにサポートが必要なときは、[People Group](/handbook/people-group/)の誰にでもお気軽にご相談ください。[チームページ](/handbook/company/team/)のドロップダウンで `People Group` を選ぶと、メンバーを確認できます。Compass からチームに連絡することもできます。
 
-## 上場企業であること {#being-a-public-company}
+## 上場企業としての考え方 {#being-a-public-company}
 
-GitLab の [上場企業であること](/handbook/company/being-a-public-company/)についての見解についてさらに詳しくご覧ください。
+GitLab が[上場企業であること](/handbook/company/being-a-public-company/)をどう捉えているかについて、詳しくはリンク先をご覧ください。
 
-## 懸念の緩和 {#mitigating-concerns}
+## 懸念への対応 {#mitigating-concerns}
 
-私たちは [懸念の緩和](https://internal.gitlab.com/handbook/leadership/mitigating-concerns/)を文書化したページを持っています。私たちの運営原則の多くは、これらの懸念の一部を緩和するのに役立ちます。
+[懸念への対応](https://internal.gitlab.com/handbook/leadership/mitigating-concerns/)をまとめたページがあります。GitLab の運営原則の多くは、こうした懸念の一部を和らげるのに役立ちます。

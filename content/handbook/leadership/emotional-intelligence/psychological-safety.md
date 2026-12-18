@@ -8,15 +8,15 @@ stale: false
 lastmod: "2025-10-23T15:19:35+00:00"
 ---
 
-## はじめに
+## はじめに {#introduction}
 
-このページでは、心理的安全性とその成功するチームにとっての重要性を確認します。
+ここでは、心理的安全性とは何か、チームが成果を上げるうえでなぜ大切なのかを説明します。
 
-## 心理的安全性とは何か
+## 心理的安全性とは何か {#what-is-psychological-safety}
 
-心理的安全性は、[Amy Edmondson によって定義](https://www.jstor.org/stable/2666999?seq=1)された「チームが対人リスクを取ることに安全であるという、チームメンバーによって共有される信念」です。
+[Amy Edmondson の定義](https://www.jstor.org/stable/2666999?seq=1)によれば、心理的安全性とは「このチームなら、対人関係でリスクを取っても大丈夫だという、メンバーに共通の認識」です。
 
-これは温かくて曖昧で自分の感情を共有することについてではありません。間違っているときや間違いを犯したときに認めることができること、そしてより良くなるために互いに挑戦することについてです。
+和やかな雰囲気で気持ちを分かち合えるだけでは十分ではありません。自分の考えが間違っていたときやミスをしたときに安心してそれを認められ、よりよい結果を目指して互いの意見に異議を唱えられることが大切です。
 
 以下の動画で Susan David が心理的安全性を説明しています。
 
@@ -24,113 +24,113 @@ lastmod: "2025-10-23T15:19:35+00:00"
 {{< youtube "O0kAMpRp2hU" >}}
 
 
-## どのように機能するか
+## 心理的安全性がチームにどう働くか {#how-it-works}
 
-以下の情報は PeopleTalking による[心理的安全性に関する記事](https://peopletalking.com.au/what-is-psychological-safety/)から要約されました。
+以下は、PeopleTalking の[心理的安全性に関する記事](https://peopletalking.com.au/what-is-psychological-safety/)を要約したものです。
 
-**心理的安全性**はチームのパフォーマンスへの重要な影響という点で主要な重要性を持っています。
+チームの成果を大きく左右する要因の中でも、特に重要なのが**心理的安全性**です。
 
-チームのパフォーマンスに影響を与える他の要因は：信頼性、構造、意味と明確さ、インパクトです。
+チームの成果には、互いを信頼して仕事を任せられること、チームの体制、仕事の意味と明確さ、仕事がもたらす影響も関わります。
 
-さらに、アカウンタビリティ、オープンなコミュニケーションと動機付け、対話実践、共有された仮定の要因は、チームがすでに心理的に安全な場合にのみ価値があります。図では、これらは各円の間の矢印の上に示されています。
+また、自分の仕事に責任を持つこと、率直なコミュニケーションと意欲、対話の習慣、共通の前提が力を発揮するのは、チームにすでに心理的安全性がある場合に限られます。下の図では、円と円を結ぶ矢印にこれらの要素が示されています。
 
-なぜ心理的安全性は重要なのでしょうか？職場で心理的安全性があると、以下のことが増加します。
+職場で心理的安全性が大切なのはなぜでしょうか。心理的安全性があると、次のような面で職場がよりよくなります。
 
 - コラボレーション
 - イノベーション
 - インクルージョン
 - ウェルビーイング
-- 文化
+- 職場の文化
 
 ![心理的安全性の仕組み](/images/handbook/leadership/psych-safety-how-it-works.png)
 
-Amy Edmondson は David Kantor のモデルを使って、[心理的安全性とアカウンタビリティと動機付けの関係](https://peopletalking.com.au/what-is-psychological-safety/)を示しています。心理的安全性が低いまたは存在しない環境では、非常にストレスや不安が多い可能性があります。心理的安全性が高いと、人々はより快適になれます。以下の図からこのことをよりよく理解できます。
+Amy Edmondson は David Kantor のモデルを使い、[心理的安全性が仕事への責任感や意欲とどう関わるか](https://peopletalking.com.au/what-is-psychological-safety/)を説明しています。心理的安全性が低い、あるいはまったくない職場では、強いストレスや不安を感じることがあります。心理的安全性が高ければ、より安心して働けます。下の図を見ると、その関係が分かります。
 
 ![心理的安全性モデル](/images/handbook/leadership/psych-safety-model.png)
 
-## 心理的安全性 vs. 危険
+## 心理的安全性があるときと、危険を感じるとき {#psychological-safety-vs-danger}
 
-心理的安全性があると、人々はよりリスクを取ることができると感じるため、より動機付けられます。心理的安全性があると、人々は失敗から学び、他者を責める必要性を感じなくなります。
+心理的安全性があると、リスクを取っても大丈夫だと思えるため、意欲が高まります。安心して働ける環境なら、失敗しても誰かを責める必要を感じず、失敗から学べます。
 
-![心理的安全性 vs. 危険](/images/handbook/leadership/psych-safety-vs-danger.png)
+![心理的安全性があるときと、危険を感じるときの比較](/images/handbook/leadership/psych-safety-vs-danger.png)
 
-## 多様性とインクルージョン
+## 多様性とインクルージョン {#diversity-and-inclusion}
 
-心理的安全性は組織の多様性とインクルージョンに影響を与えます。組織が多様性を持っていても、インクルージョンが存在するとは限りません。
+心理的安全性は、組織の多様性とインクルージョンにも影響します。多様な人が集まる組織でも、一人ひとりが受け入れられているとは限りません。
 
-## 心理的安全性の文化を育成するための戦略
+## 心理的安全性を育む文化をつくるには {#strategies-for-cultivating-a-culture-of-psychological-safety}
 
-1. 尊重ある議論の文化を取り入れる。
-1. 個人的なストーリーを奨励する。
+1. 意見が異なっても相手を尊重して議論する文化を大切にする。
+1. 一人ひとりが自分の経験を語れるよう促す。
 1. 質問をする。
-1. 実験と失敗を許可する。
-1. 階層の認識を解体する。
-1. フィードバックへのオープンさをモデルとして示す。
-1. 明確な目標と主要なパフォーマンス指標を設定する。
-1. 開発の機会を提供する。
-1. 発言する文化を構築する。
-1. コンピテンシーを強調する。
+1. 新しいことを試せるようにし、失敗も受け入れる。
+1. 上下関係にとらわれた見方を取り払う。
+1. フィードバックを素直に受け止める姿勢を自ら示す。
+1. 明確な目標と重要業績評価指標（KPI）を定める。
+1. 能力を伸ばせる機会をつくる。
+1. 誰もが声を上げられる文化を育てる。
+1. 一人ひとりが発揮している能力に光を当てる。
 
-上記のリストは[Grant Thornton の記事](https://web.archive.org/web/20220528223316/https://www.grantthornton.com/library/articles/advisory/2020/psychological-safety-speak-up-culture.aspx)からです。
+このリストの出典は [Grant Thornton の記事](https://web.archive.org/web/20220528223316/https://www.grantthornton.com/library/articles/advisory/2020/psychological-safety-speak-up-culture.aspx)です。
 
-人間対人間のアプローチを可能にし、相手が自分とは違うよりも似ていることを認識することが重要です。[Paul Santagata が開発した](https://hbr.org/2017/08/high-performing-teams-need-psychological-safety-heres-how-to-create-it)「Just Like Me」という省察活動では、以下のことを考慮するよう求めています。
+相手と一人の人間として向き合い、違いよりも共通点の方が多いことに気づけるようにするのが大切です。[Paul Santagata が考案した](https://hbr.org/2017/08/high-performing-teams-need-psychological-safety-heres-how-to-create-it)「Just Like Me（私と同じように）」という振り返りでは、次のように考えてみます。
 
-- この人は私と同様に、信念、視点、意見を持っています。
-- この人は私と同様に、希望、不安、脆弱性を持っています。
-- この人は私と同様に、友人、家族、そしておそらく自分を愛してくれる子供がいます。
-- この人は私と同様に、尊重され、感謝され、有能であると感じたいと思っています。
-- この人は私と同様に、平和、喜び、幸福を望んでいます。
+- 私と同じように、この人にも信念があり、ものの見方や意見がある。
+- 私と同じように、この人にも希望や不安があり、傷つくこともある。
+- 私と同じように、この人にも大切に思ってくれる友人や家族がいる。子どももいるかもしれない。
+- 私と同じように、この人も周囲から尊重され、感謝されたいし、自分の力を実感したいと思っている。
+- 私と同じように、この人も平穏や喜び、幸せを願っている。
 
-## ライブラーニングセッション
+## ライブ研修 {#live-learning-session}
 
-Manager Challenge Pilot の第3週に、インクルーシブでビロンギングできる環境の構築をカバーするコースがありました。[スライドデッキ](https://docs.google.com/presentation/d/1eBr33VeYePGck9K5Q5WGqrhqKmKT8zLgkO3kNNRCew0/edit?usp=sharing)と[会議アジェンダ](https://docs.google.com/document/d/13BofXLCDC2fafHlYij7sZetBidB2cycuz1BeJSSDsMo/edit?usp=sharing)がセッションに沿っています。
+Manager Challenge Pilot の第 3 週に、誰もが受け入れられ、自分の居場所があると感じられる環境づくりについて研修を行いました。[スライド](https://docs.google.com/presentation/d/1eBr33VeYePGck9K5Q5WGqrhqKmKT8zLgkO3kNNRCew0/edit?usp=sharing)と[ミーティングの議題](https://docs.google.com/document/d/13BofXLCDC2fafHlYij7sZetBidB2cycuz1BeJSSDsMo/edit?usp=sharing)で、研修の内容を順に確認できます。
 
-2回のセッションのうち2番目の録画はこちらです。
+全 2 回のうち、第 2 回の録画をこちらで視聴できます。
 
 
 {{< youtube "pdB-WWeXNjg" >}}
 
 
-### プログラム概要
+### プログラム概要 {#program-overview}
 
-- 3つの日次チャレンジ（20分）
-- 1つのライブラーニングセッション（1時間）
-- 毎週の自己省察と評価（10分）
-- 完了時の認定証
+- 日ごとの課題 3 回（20 分）
+- ライブ研修 1 回（1 時間）
+- 週の振り返りと評価 1 回（10 分）
+- 修了時に認定
 
-### 学習目標
+### 学習目標 {#learning-objectives}
 
 1. 心理的安全性を定義する
-1. 心理的安全性の重要性を特定する
+1. 心理的安全性がなぜ大切かを説明する
 1. 心理的安全性を高める方法を実演する
 
-### プログラム概要
+### 日ごとのプログラム {#program-outline}
 
-| 日 | チャレンジ | 時間 | 形式 | 活動 | コンピテンシー |
+| 日程 | 課題 | 所要時間 | 形式 | 取り組む内容 | 身につける能力 |
 | ------ | ------ | ------ | ------ | ------ | ------ |
-| 1日目 | 心理的安全性への入門 | 20分 | セルフペースの日次チャレンジ | [心理的安全性ハンドブックページ](/handbook/leadership/emotional-intelligence/psychological-safety/)を読む <br> 日次 Issue にコメントして回答する：あなたにとって心理的安全性とは何を意味しますか？| <ul><li>多様性、インクルージョン、ビロンギング</li><li>感情知性</li></ul> |
-| 2日目 | 心理的安全性の重要性 | 20分 | セルフペースの日次チャレンジ | [心理的安全性の重要性：Amy Edmondson](https://www.youtube.com/watch?v=eP6guvRt0U0)を見る <br> 日次 Issue にコメントして回答する：キャリアを通じて、どのゾーン（コンフォート、アパシー、学習、または不安 - ここに概説）にいましたか？| <ul><li>多様性、インクルージョン、ビロンギング</li><li>感情知性</li></ul> |
-| 3日目 | 心理的安全性を高める | 20分 | セルフペースの日次チャレンジ | [職場での心理的安全性を作る7つの方法](https://blog.jostle.me/blog/psychological-safety-at-work)を読む <br> 日次 Issue にコメントして回答する：GitLab であなたが参加しているチーム内の心理的安全性を高めるために何ができますか？過去にこれらのことのいずれかを試したり経験したりしましたか？| <ul><li>多様性、インクルージョン、ビロンギング</li><li>感情知性</li></ul> |
-| 4日目 | ライブラーニングに参加する | 50分 | ライブラーニング - 職場での心理的安全性 | ライブラーニングに参加する | <ul><li>多様性、インクルージョン、ビロンギング</li><li>感情知性</li></ul> |
-| 5日目 | 評価と自己省察フォーム | 20分 | 自己省察と評価フォーム | 自己省察と評価を完了する | <ul><li>多様性、インクルージョン、ビロンギング</li><li>感情知性</li></ul> |
+| Day 1 | 心理的安全性の基礎 | 20 分 | 各自で進める課題 | [ハンドブックの「心理的安全性」](/handbook/leadership/emotional-intelligence/psychological-safety/)を読む。<br>「自分にとって心理的安全性とは何か」を考え、その日の Issue にコメントする。 | <ul><li>多様性・インクルージョン・帰属意識</li><li>感情知性</li></ul> |
+| Day 2 | 心理的安全性の重要性 | 20 分 | 各自で進める課題 | [Amy Edmondson による「心理的安全性の重要性」](https://www.youtube.com/watch?v=eP6guvRt0U0)を視聴する。<br>これまでの仕事で、ここで紹介したどのゾーン（安心、無関心、学習、不安）を経験したか、その日の Issue にコメントする。 | <ul><li>多様性・インクルージョン・帰属意識</li><li>感情知性</li></ul> |
+| Day 3 | 心理的安全性を高める | 20 分 | 各自で進める課題 | [職場の心理的安全性を育む 7 つの方法](https://blog.jostle.me/blog/psychological-safety-at-work)を読む。<br>GitLab で自分が所属するチームの心理的安全性を高めるために何ができるか、紹介された方法をこれまでに試したり経験したりしたことがあるかを、その日の Issue にコメントする。 | <ul><li>多様性・インクルージョン・帰属意識</li><li>感情知性</li></ul> |
+| Day 4 | ライブ研修に参加 | 50 分 | ライブ研修「職場の心理的安全性」 | ライブ研修に参加する。 | <ul><li>多様性・インクルージョン・帰属意識</li><li>感情知性</li></ul> |
+| Day 5 | 評価と振り返り | 20 分 | 振り返り・評価フォーム | フォームに振り返りと評価を記入する。 | <ul><li>多様性・インクルージョン・帰属意識</li><li>感情知性</li></ul> |
 
-## 信頼と心理的安全性チームサーベイとフィードバックテンプレート
+## チームの信頼と心理的安全性を調べるアンケートとフィードバック用テンプレート {#trust-and-psychological-safety-team-survey-and-feedback-template}
 
-Elevate トレーニングの一部として、チームが信頼と心理的安全性を測定・議論するプロセスを管理するのを支援するために、信頼と心理的安全性の[チームサーベイ](https://docs.google.com/forms/d/1g8jXdTBItJW9JIWUU9XssUxgvXt2mwwShKWBTh4T6nk/edit?ts=64e679c9)とチーム追跡[Issue テンプレート](https://gitlab.com/gitlab-com/www-gitlab-com/-/edit/master/.gitlab/issue_templates/psych-trust-safety.md)の初期イテレーションが作成されました。目標は、各チームメンバーが自分のチーム内の心理的安全性についてどう感じているかをよりよく理解し、その感情を議論で共有することです。各マネージャーは、チームとこの信頼と心理的安全性のエクササイズを実施する際に使用するためにサーベイと Issue テンプレートのコピーを作成することをお勧めします。
+Elevate 研修の一環として、チーム内の信頼と心理的安全性を測り、その結果を話し合うための[チームアンケート](https://docs.google.com/forms/d/1g8jXdTBItJW9JIWUU9XssUxgvXt2mwwShKWBTh4T6nk/edit?ts=64e679c9)と、取り組みを記録する [Issue テンプレート](https://gitlab.com/gitlab-com/www-gitlab-com/-/edit/master/.gitlab/issue_templates/psych-trust-safety.md)の初版を作成しました。一人ひとりが自分のチームの心理的安全性をどう感じているかを理解し、その思いを話し合いの場で共有することが目的です。マネージャーがチームでこの取り組みを行う際は、アンケートと Issue テンプレートをコピーして使うことをお勧めします。
 
-サーベイの結果が各マネージャーによって収集・確認されると、これらの匿名の結果を同期ミーティングで、追跡[Issue（テンプレート）](https://gitlab.com/gitlab-com/www-gitlab-com/-/edit/master/.gitlab/issue_templates/psych-trust-safety.md)で、またはその両方でチームと共有し、収集したデータの各質問のトレンドを議論し、アクションアイテムを特定することが提案されています。意図は、各チームがどのように感じているかについての透明性を提供し、また結果から取り去るアクションアイテムを決定し、将来に適用することです。
+マネージャーは回答を集めて確認したら、匿名のままチームに結果を共有しましょう。同期ミーティングや記録用の [Issue（テンプレート）](https://gitlab.com/gitlab-com/www-gitlab-com/-/edit/master/.gitlab/issue_templates/psych-trust-safety.md)、あるいはその両方で共有し、質問ごとに回答の傾向を話し合い、具体的に何に取り組めるかを考えることをお勧めします。チーム内で皆の感じ方が見えるようにし、結果を踏まえて今後どう行動するかをチームで決めるのが目的です。
 
-## 追加リソース
+## 追加リソース {#additional-resources}
 
 - 読む：[多様性とインクルージョンにおける心理的安全性の役割](https://www.psychologytoday.com/us/blog/the-fearless-organization/202006/the-role-of-psychological-safety-in-diversity-and-inclusion) - Psychology Today
 - 読む：[Amy C. Edmondson 著「The Fearless Organization」](https://www.amazon.com/Fearless-Organization-Psychological-Workplace-Innovation/dp/1119477247/)
-- 読む：[職場で心理的安全性を作る7つの方法](https://blog.jostle.me/blog/psychological-safety-at-work)
-- 読む：[Google が完璧なチームを構築するための追求から学んだこと](https://www.nytimes.com/2016/02/28/magazine/what-google-learned-from-its-quest-to-build-the-perfect-team.html)
-- 読む：[心理的安全性の環境を構築する方法](https://trainingindustry.com/articles/compliance/how-to-build-an-environment-of-psychological-safety/)
-- 読む：[心理的安全性が実際にどのように機能するか](https://www.forbes.com/sites/shanesnow/2020/05/04/how-psychological-safety-actually-works/#c5be718f864c)
-- 読む：[ハイパフォーミングチームには心理的安全性が必要です。それを作る方法](https://hbr.org/2017/08/high-performing-teams-need-psychological-safety-heres-how-to-create-it)
-- 聴く：[職場での心理的安全性を作る](https://hbr.org/podcast/2019/01/creating-psychological-safety-in-the-workplace) - HBR
-- 見る：[なぜ優れたリーダーはあなたを安全に感じさせるのか - Simon Sinek](https://www.youtube.com/watch?v=lmyZMtPVodo&list=PLhVoCCkYxQDcdcU7j7H_w0-0BdOqIIYxa) - TED
+- 読む：[職場の心理的安全性を育む 7 つの方法](https://blog.jostle.me/blog/psychological-safety-at-work)
+- 読む：[理想のチームを追い求めて Google が学んだこと](https://www.nytimes.com/2016/02/28/magazine/what-google-learned-from-its-quest-to-build-the-perfect-team.html)
+- 読む：[安心して働ける環境をつくる方法](https://trainingindustry.com/articles/compliance/how-to-build-an-environment-of-psychological-safety/)
+- 読む：[心理的安全性は実際にどう働くのか](https://www.forbes.com/sites/shanesnow/2020/05/04/how-psychological-safety-actually-works/#c5be718f864c)
+- 読む：[成果を上げるチームに必要な心理的安全性と、その育み方](https://hbr.org/2017/08/high-performing-teams-need-psychological-safety-heres-how-to-create-it)
+- 聴く：[職場の心理的安全性を育む](https://hbr.org/podcast/2019/01/creating-psychological-safety-in-the-workplace) - HBR
+- 見る：[優れたリーダーのもとではなぜ安心できるのか — Simon Sinek](https://www.youtube.com/watch?v=lmyZMtPVodo&list=PLhVoCCkYxQDcdcU7j7H_w0-0BdOqIIYxa) - TED
 - 見る：[心理的安全性の重要性：Amy Edmondson](https://www.youtube.com/watch?v=eP6guvRt0U0)
 
-このページのスライドの SSOT は[このフォルダ](https://drive.google.com/drive/folders/1RLXcBUM1IKx8KmgQSR-dPDwvkso6bVJL)にあります。
+このページで紹介したスライドの原本は[こちらのフォルダー](https://drive.google.com/drive/folders/1RLXcBUM1IKx8KmgQSR-dPDwvkso6bVJL)にあります。
