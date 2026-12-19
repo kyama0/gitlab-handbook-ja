@@ -70,7 +70,7 @@ Slack またはメールで通知を開くか、Okta タイルから Lumos に�
 
 [Individual or Bulk Access Requests](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?description_template=Individual_Bulk_Access_Request) は、探している内容に他のテンプレートが一致しない場合に使用してください。
 
-このテンプレートは、すべての人が同じシステムへのアクセスをリクエストしている場合に、個人または複数の人へのアクセスをリクエストするために使用できます。複数の人が異なるシステムへのアクセスを必要とする場合は、複数の Issue を作成してください。
+このテンプレートで、1 人分のアクセス権を申請できます。複数人分をまとめて申請できるのは、全員が同じシステムへのアクセスを必要とする場合に限ります。必要なシステムが人によって異なる場合は、Issue を分けて作成してください。
 
 ### アクセス変更リクエスト
 

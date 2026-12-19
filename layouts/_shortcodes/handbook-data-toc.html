@@ -1,5 +1,12 @@
 {{ range .Site.Data.toc }}
-	<h3 id={{ .name | anchorize }}>{{ .name }}</h3>
+	{{/* 日本語の見出し ID と、英語原文から引き継いだリンク先を両方保つ。 */}}
+	{{ $id := .name | anchorize }}
+	<h3 id="{{ $id }}">
+		{{- if and .upstream_anchor (ne .upstream_anchor $id) -}}
+			<span id="{{ .upstream_anchor }}" class="td-offset-anchor"></span>
+		{{- end -}}
+		{{ .name }}
+	</h3>
 	<ul>
 		{{ $u := urls.Parse .url }}
 		{{ $url := .url }}

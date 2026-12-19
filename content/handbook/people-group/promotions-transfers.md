@@ -1,6 +1,6 @@
 ---
 title: 昇進と異動
-description: "GitLab の昇進と異動に関する情報とプロトコル。"
+description: "GitLab の昇進と異動に関する情報と手続き。"
 upstream_path: /handbook/people-group/promotions-transfers/
 upstream_sha: "47aaa9097bf954de99cc92d1eb6eaa15e3d199ea"
 lastmod: "2026-11-30T11:27:32+01:00"
@@ -15,463 +15,463 @@ stale: false
 最新情報については、[Loop の「GitLab での昇進」](https://theloop.gitlab.com/site/2730fca4-4f91-431d-9564-b61ae1d58fbe/page/069c99f3-8c95-444a-b74b-151adec9c16c)を参照してください。
 {{% /alert %}}
 
-## VP+ 役割の採用 {#hiring-for-vp-roles}
+## VP 以上の役職の採用 {#hiring-for-vp-roles}
 
-社内昇進と新しいリーダーシップ役割の両方に一貫したレベルのレビューを確保するため、すべての新規 VP 以上の「採用予定」役割は e-group によってレビューおよび承認されます。シニアリーダーは、提案された役割の正当化ドキュメントを作成するために、People Business Partner とパートナーシップを組む必要があります。[正当化ドキュメント](https://docs.google.com/document/d/1feA04oVpXYa1QWAnQA0OB1zC_KuaDNDq97gtmEJMUIk/edit#heading=h.o7rctrz9uxl7)により、e-group は役割のビジネスニーズと、組織内でどのように整合するかをよりよく理解できます。
+社内昇進と管理職の新設を同じ水準で審査するため、新設する VP 以上の「採用予定」のポジションは、すべて e-group が審査し、承認します。シニアリーダーは People Business Partner と協力して、提案するポジションの必要性を説明する文書を作成しましょう。[この文書](https://docs.google.com/document/d/1feA04oVpXYa1QWAnQA0OB1zC_KuaDNDq97gtmEJMUIk/edit#heading=h.o7rctrz9uxl7)は、業務上なぜそのポジションが必要なのか、組織内でどのような位置づけになるのかを e-group が理解するのに役立ちます。
 
-このレビューは、e-group オフサイト中に行われる組織設計議論の一部です。
+この審査は、e-group のオフサイトで行う組織設計の議論の一環です。
 
-提案された役割は、組織がビジネスニーズへの可視性を持ち次第すぐにレビューできます。ただし、新しい VP+ 役割のニーズがこれらの組織設計議論外で発生した場合、採用慣行のアジャイル性と競争力を引き続き確保するために、週次の e-group ミーティング中にレビューできます。
+組織として業務上の必要性を把握でき次第、提案されたポジションを審査できます。組織設計の議論の時期以外に VP 以上のポジションを新設する必要が生じた場合は、採用の機動性と競争力を保てるよう、週次の e-group ミーティングでも審査できます。
 
-[正当化ドキュメント](https://docs.google.com/document/d/1feA04oVpXYa1QWAnQA0OB1zC_KuaDNDq97gtmEJMUIk/edit#heading=h.o7rctrz9uxl7)は次の場合に使用される必要があります:
+次の場合は[ポジションの必要性を説明する文書](https://docs.google.com/document/d/1feA04oVpXYa1QWAnQA0OB1zC_KuaDNDq97gtmEJMUIk/edit#heading=h.o7rctrz9uxl7)を使用する必要があります。
 
-1. 既存の役割をより高いレベル (VP+) でバックフィルすることを決定した場合
-1. VP+ 役割の新規ヘッドカウントを開く場合 (現在の会計年度のヘッドカウント計画に組み込まれていなかった)
+1. 既存のポジションの欠員を補充する際に、職位を引き上げて VP 以上の役職にすることを決めた場合
+1. 当会計年度の人員計画に含まれていなかった VP 以上の採用枠を新たに設ける場合
 
-## マネージャーのプロセス: 昇進のリクエスト {#process-for-managers-requesting-a-promotion}
+## マネージャー向けの昇進申請手順 {#process-for-managers-requesting-a-promotion}
 
-1. 昇進の変更を年 2 回の昇進サイクルで処理するか、Greenhouse で処理するかを判断します
-1. 年 2 回の昇進サイクルで進める場合は、People Business Partner およびリーダーシップと協力して、計画プロセスに先立って昇進を推薦し、チームメンバーが計画とキャリブレーションに含まれるようにします。この時点で、昇進または報酬変更ドキュメントが作成されていることを確認します。
-   - 昇進を推奨しているチームメンバーが director またはそれ以上の場合は、Director 以上への昇進を参照してください。
-1. 昇進/報酬変更が Greenhouse を通じて処理されるべき場合は、[Greenhouse 昇進/異動プロセスセクション](/handbook/people-group/promotions-transfers/#process-for-managers-requesting-a-promotion)で概説されているステップに従ってください。
-1. 昇進が例外と見なされる場合は、例外の処理方法: Workday でのサイクル外昇進リクエストの提出で概説されているステップに従ってください。
+1. 年 2 回の昇進サイクルで手続きを進めるか、Greenhouse で進めるかを判断します
+1. 年 2 回の昇進サイクルで進める場合は、計画の策定が始まる前に、People Business Partner やリーダー層と協力してチームメンバーを昇進候補として推薦します。これにより、本人が計画と評価調整の対象に入ります。この時点で、昇進または報酬変更に関する文書が作成済みであることを確認します。
+   - 推薦するチームメンバーが Director 以上の場合は、「Director 以上への昇進」を参照してください。
+1. Greenhouse で昇進や報酬変更の手続きを行う場合は、[Greenhouse での昇進・異動の手続き](/handbook/people-group/promotions-transfers/#process-for-managers-requesting-a-promotion)に従ってください。
+1. 昇進が例外扱いとなる場合は、「例外の処理方法 - Workday で昇進サイクル外の申請を提出する」の手順に従ってください。
 
-**プロセスを開始する前に考慮すべきこと:**
+**手続きに入る前の検討事項:**
 
-- チームメンバーが昇進を通じて次のレベルに移動する準備ができていても、ビジネスの性質上、その特定の役割または次のレベルが利用できない場合があります。たとえば、チームメンバーは Manager または Director の役割の準備ができていますが、ビジネスにはその時点で追加のマネージャー/ディレクターのニーズ、予算、範囲がありません。そのポジションは将来利用可能になる場合とならない場合があります。
-- 空席が[ジョブページ](https://about.gitlab.com/jobs/all-jobs/)を通じて広告されている場合、個人は役割の応募を提出する必要があります。同様に、空席投稿がない場合は、誰もが応募し検討される機会を持てるよう、空席投稿を作成し `#new-vacancies` Slack チャンネルに共有する必要があります。
+- チームメンバーに次の職位に昇進するだけの実力があっても、事業上の事情から該当するポジションや次の職位を用意できない場合があります。たとえば Manager や Director を務める準備ができていても、その時点で増員の必要がない、予算がない、任せられるだけの業務がない、といった場合です。将来そのポジションが用意できるかどうかもわかりません。
+- [採用ページ](https://about.gitlab.com/jobs/all-jobs/)に求人を掲載している場合は、本人がそのポジションに応募する必要があります。未掲載の場合も、誰もが応募して選考を受ける機会を得られるよう、求人を作成し、Slack の `#new-vacancies` チャンネルで共有する必要があります。
 
-## 報酬の増加の推奨 {#recommending-a-compensation-increase}
+## 報酬の引き上げを提案する {#recommending-a-compensation-increase}
 
-GitLab では、昇進が報酬の観点でインパクトがあり、同じ役割のピアと公平であることを確保しています。マネージャーは、直接の部下のキャッシュ報酬の増加の推奨を提案します。質問がある場合は、People Business Partner または Total Rewards チームに気軽に連絡してください。
+GitLab では、昇進に見合う報酬の引き上げと、同じ職務に就く同僚との公平性を両立させています。マネージャーは直属の部下の現金報酬をどの程度引き上げるか提案します。質問がある場合は、担当の People Business Partner または Total Rewards チームに気軽にご連絡ください。
 
-### 昇進報酬ガイドライン {#promotion-compensation-guidelines}
+### 昇進時の報酬ガイドライン {#promotion-compensation-guidelines}
 
-- チームメンバーが同じ職務ファミリー内のあるレベルから次のレベルに昇進する場合、報酬範囲の最小値と中央値の間に持っていくのが一般的です。
-- Total Rewards チームは通常、昇進の一部としてキャッシュ報酬への 5 〜 10% の増加を推奨します。追加のエクイティは、[昇進のエクイティ](/handbook/total-rewards/stock-options/#promotions)に基づいて固定されます。
-  - ベンチマークデータは、通常[従業員の 4 〜 8% が毎年昇進する](https://www.shrm.org/content/dam/en/shrm/research/benchmarking/Human%20Capital%20Report-TOTAL.pdf)ことを示しており、平均[基本給与の 4.1% 増加](https://worldatwork.org/media/CDN/dist/CDN2/documents/pdf/resources/sbs/SBS2022-23_TopLevelData.pdf)を示しています。
-- 以下の条件を持つ昇進は、Total Rewards チームとエグゼクティブ承認者への追加の正当化が必要です。昇進ワークシートのコメントとしてビジネス上の正当化を追加してください。
-    1. 10% を超える増加
+- 同じ職種区分内で 1 つ上の職位に昇進する場合は、通常、新しい職位の報酬範囲の下限から中央値までの間に報酬を設定します。
+- Total Rewards チームは通常、昇進に伴い現金報酬を 5% 〜 10% 引き上げることを推奨しています。追加の株式報酬は、[昇進時の株式報酬](/handbook/total-rewards/stock-options/#promotions)に基づいてあらかじめ決まっています。
+  - ベンチマークデータによると、一般に[従業員の 4 〜 8% が毎年昇進](https://www.shrm.org/content/dam/en/shrm/research/benchmarking/Human%20Capital%20Report-TOTAL.pdf)し、[基本給の引き上げ率は平均 4.1%](https://worldatwork.org/media/CDN/dist/CDN2/documents/pdf/resources/sbs/SBS2022-23_TopLevelData.pdf)です。
+- 次の条件に該当する昇進については、Total Rewards チームと承認を担当する経営幹部に、追加で理由を説明する必要があります。業務上の理由を昇進ワークシートのコメント欄に記入してください。
+    1. 引き上げ率が 10% を超える場合
 
-### 異動報酬ガイドライン {#transfer-compensation-guidelines}
+### 異動時の報酬ガイドライン {#transfer-compensation-guidelines}
 
-Greenhouse で異動の報酬をレビューする際、Total Rewards チームは、以下の一般的なガイドラインを使用してオファー詳細を承認する前に、同じような役割間で内部公平性を確保します:
+Greenhouse で異動時の報酬を審査する際、Total Rewards チームはオファーの詳細を承認する前に、以下の一般的なガイドラインに沿って、社内で類似の職務に就く人との公平性を確保します。
 
-1. **ラテラル異動 (異なるまたは同じ職務ファミリー、同じグレード)**: 通常、チームメンバーがラテラル異動で増加を受けることは期待しません。これには、グレードまたは職務レベルの変更なしにテリトリー、セグメント、専門分野の変更を受けるチームメンバーが含まれます。
-1. **昇進異動 (異なるまたは同じ職務ファミリー、より高いグレード)**: 通常、チームメンバーが 5 〜 10% の増加を受けることを期待します (昇進の期待される増加に整合)。
-1. **その他の異動タイプ**: ケースバイケースでレビューできる他の異動があります。たとえば、誰かが異なるまたは同じ職務ファミリーのより低いグレードに異動する場合、役割の市場レートとの整合性を確保するために報酬が下方調整される場合があります。レビューを行うために Greenhouse で Total Rewards チームをタグ付けしてください。
+1. **同一等級での異動（職種区分の変更の有無を問わない）**: 通常、昇給は想定していません。等級や職務レベルが変わらず、担当エリア、担当セグメント、専門分野が変わる場合も含みます。
+1. **昇進を伴う異動（職種区分の変更の有無を問わず、等級が上がる場合）**: 通常、昇進時と同様に 5 〜 10% の昇給を見込んでいます。
+1. **その他の異動**: 個別に審査できる異動もあります。たとえば、職種区分が変わるかどうかにかかわらず、下の等級に異動する場合は、その職務の市場相場に合わせて報酬を引き下げることがあります。Greenhouse で Total Rewards チームをタグ付けして審査を依頼してください。
 
-## Workday サイクル外昇進承認プロセス {#workday-out-of-cycle-promotion-approval-process}
+## Workday での昇進サイクル外の承認手続き {#workday-out-of-cycle-promotion-approval-process}
 
-このセクションでは、People Business Partner が Workday で昇進リクエストを送信した後の承認チェーンについて説明します。
+People Business Partner が Workday で昇進を申請した後の承認の流れを説明します。
 
-1. 変更は、マネージャー、次のレベルマネージャー、e-Group リーダーに承認のためにルーティングされます。
-1. リクエストが承認された場合、People Operations チームは DocuSign で[職務変更レター](/handbook/people-group/promotions-transfers/#job-change-letter)をステージングします。
-1. DocuSign はマネージャーにチームメンバーと昇進について議論するよう促します。マネージャーは、`1-1 meeting by sharing the job change letter on the call` のとおり、1 対 1 のミーティング中に職務変更レターを共有して、変更をチームメンバーに伝えます。マネージャーとチームメンバーはレターを処理/署名します。署名後、マネージャーは Slack の `#team-member-updates` チャンネルで昇進をアナウンスします。アナウンスでは、マネージャーは個人が昇進基準をどのように満たしたかを記述し、お祝いを述べます。
-1. 部門とマネージャーの変更については、People Operations チームメンバーは組織変更チェックリスト Issue を作成します。
+1. 変更内容は、マネージャー、その 1 つ上のマネージャー、e-Group リーダーの順に承認を求めて送られます。
+1. 申請が承認されたら、People Operations チームが DocuSign で[職務変更通知書](/handbook/people-group/promotions-transfers/#job-change-letter)を準備します。
+1. DocuSign がマネージャーに、チームメンバーと昇進について話すよう促します。マネージャーは 1 対 1 の面談で職務変更通知書を共有し、本人に変更内容を伝えます（`1-1 meeting by sharing the job change letter on the call`）。マネージャーとチームメンバーは通知書の処理と署名を行います。署名後、マネージャーは Slack の `#team-member-updates` チャンネルで昇進を発表し、本人がどのように昇進基準を満たしたかを説明して、お祝いの言葉を贈ります。
+1. 部門やマネージャーが変わる場合は、People Operations チームのメンバーが組織変更チェックリストの Issue を作成します。
 
-### People Operations チーム向け: 昇進、内部異動、報酬変更の処理 {#for-people-operations-team-processing-promotions-internal-transfers--compensation-changes}
+### People Operations チーム向けの昇進・社内異動・報酬変更の手続き {#for-people-operations-team-processing-promotions-internal-transfers--compensation-changes}
 
-1. リクエストが Workday を通じて承認された場合、People Operations チームは[職務変更レター](/handbook/hiring)を作成しますが、リクエストが Greenhouse を通じての場合は、CES チームが[職務変更レター](/handbook/hiring)を作成し署名が完了したことについて、`People Operations Team will be notified via the People Operations team email` のとおり People Operations チームのメール受信箱に通知が届きます。
+1. Workday で申請が承認された場合は、People Operations チームが[職務変更通知書](/handbook/hiring)を作成します。Greenhouse 経由の申請の場合は、CES チームが[職務変更通知書](/handbook/hiring)を作成し、署名が完了すると、People Operations チーム宛てにメールで通知が届きます（`People Operations Team will be notified via the People Operations team email`）。
 
-#### 職務変更レター {#job-change-letter}
+#### 職務変更通知書 {#job-change-letter}
 
-1. [国別の署名要件](https://docs.google.com/spreadsheets/d/1soc-j0Z_UUqHX8X04zJUzBrDv0I1SNCjkbO8-OTZQ24/edit?gid=1838311656#gid=1838311656)をレビューし、それに従って職務変更レターを処理します。すべての法人と国の場所で職務変更レターが必要なわけではないことに注意してください (たとえば、米国のチームメンバーは職務変更レターを受け取りません)。
-1. 該当する[職務変更レターテンプレート](https://drive.google.com/drive/folders/1HZAj_REl_LSNHMsTT1BZUXBKKhhl3i6U)のコピーを作成し、Workday リクエストに基づいてすべての適用可能な情報を入力し、該当する[署名者](https://docs.google.com/document/d/1K3j3BE17ip8Bt7i6wTtU_oZGFE2gsCagntbiSJpKWA0/edit?tab=t.0#heading=h.n2154lhe0333)または[会社署名スタンプ](https://docs.google.com/document/d/1RWkI7zuFIUkW_sh1TmYii6e8zNOmz9USUoEr1wBIBpQ/edit?usp=sharing)を追加します。発効日は次のとおりです:
-    - 変動報酬の変更があるセールス担当者の場合、発効日は法人に関係なく常に月の 1 日です。
-    - チームメンバーが報酬の変更なしのラテラル移動を行う場合、開始日は任意の月曜日にできます。
-    - 米国のチームメンバーの場合、発効日は 1 日または 16 日のいずれかである必要があります。[ペイロール締切日](/handbook/finance/payroll)が現在のペイ期間で経過した場合、発効日は次のペイ期間の開始にする必要があります。発効日を決定する際は、GitLab Inc および Federal Payroll カレンダーを参照する必要があります。
-    - たとえば、変更が 6 月 22 日に処理される場合、この日付は 6 月 23 日のペイロール締切日より前なので、発効日は 6 月 16 日にする必要があります。
-    - 変更が代わりに 6 月 25 日に処理される場合、これはペイロール締切日後なので、発効日は 7 月 1 日にする必要があります。
-    - カナダのチームメンバーの場合、発効日は、変更が処理されるタイミングに応じて、[ペイロール締切日](/handbook/finance/payroll)に最も近く、それ以降ではないペイ期間の開始にする必要があります。発効日を決定する際は、GitLab Canada Corp Payroll カレンダーを参照する必要があります。
-    - たとえば、変更が 6 月 15 日に処理される場合、6 月 6 日のペイロール締切日は経過しているので、これは 6 月 20 日の締切日を持つ次のペイ期間に行きます。6 月 20 日の締切日に対応するペイ期間の開始は 6 月 21 日であるため、6 月 21 日が発効日になります。
-    - その他のすべての変更については、月の 8 日以前に処理される場合は当月の 1 日、月の 8 日を過ぎてから処理される場合は翌月の 1 日が発効日です。
-    - たとえば、GitLab Ltd チームメンバーが 6 月 7 日に処理される変更を持つ場合、これは 6 月 1 日に発効します。
-    - 変更が代わりに 6 月 15 日に処理される場合、これは 7 月 1 日に発効します。
-1. エクイティ報酬は、米国外の誰かの職務変更レターには含まれてはなりません。RSU 情報を含む別のレターが職務変更レターに含まれていることを確認してください。
-1. チームメンバーがフランスまたはスペインで雇用されている場合、POps 担当者は職務変更レターを Legal Employment チームに共有し、レターに記載した分類を確認してもらいます。分類が変わる場合、POps は `#payroll-peopleops` で給与計算担当者に通知します。
-1. 会社のスタンプのみが必要な場合、レターは変更をコミュニケートするためにチームメンバーのマネージャーにメールで送られる必要があります
-1. 電子署名が必要な場合、DocuSign でレターをステージングし、GitLab メールアドレス経由で署名する以下のチームメンバーを追加します:
-    - マネージャー用にラジオボタン (追加のものは削除) を追加して、マネージャーが 1:1 Zoom コール中に職務変更レターを共有することにより、チームメンバーに変更をコミュニケートし、そして再度ラジオボタンを 1 つ追加 (追加のものは削除) して、`#team-member-updates` Slack チャンネルでアナウンスします。
+1. [国別の署名要件](https://docs.google.com/spreadsheets/d/1soc-j0Z_UUqHX8X04zJUzBrDv0I1SNCjkbO8-OTZQ24/edit?gid=1838311656#gid=1838311656)を確認し、要件に沿って職務変更通知書の手続きを進めます。法人や勤務地の国によっては通知書が不要です（たとえば、米国のチームメンバーには職務変更通知書は届きません）。
+1. 該当する[職務変更通知書のテンプレート](https://drive.google.com/drive/folders/1HZAj_REl_LSNHMsTT1BZUXBKKhhl3i6U)をコピーし、Workday の申請内容に基づいて必要事項をすべて記入します。該当する[署名者](https://docs.google.com/document/d/1K3j3BE17ip8Bt7i6wTtU_oZGFE2gsCagntbiSJpKWA0/edit?tab=t.0#heading=h.n2154lhe0333)または[社印](https://docs.google.com/document/d/1RWkI7zuFIUkW_sh1TmYii6e8zNOmz9USUoEr1wBIBpQ/edit?usp=sharing)を追加します。発効日は次のように決めます。
+    - 営業担当者の変動報酬が変わる場合、発効日は所属法人にかかわらず必ず月の 1 日です。
+    - 同一等級での異動で報酬が変わらない場合、開始日はどの月曜日でも構いません。
+    - 米国のチームメンバーの発効日は 1 日または 16 日とします。現在の給与計算期間の[給与計算の締切日](/handbook/finance/payroll)を過ぎている場合は、次の給与計算期間の初日を発効日とします。発効日を決める際は、GitLab Inc と Federal の給与計算カレンダーを参照してください。
+    - たとえば、6 月 22 日に変更を処理する場合は、給与計算の締切日である 6 月 23 日より前なので、発効日は 6 月 16 日とします。
+    - 一方、6 月 25 日に変更を処理する場合は、給与計算の締切日を過ぎているので、発効日は 7 月 1 日とします。
+    - カナダのチームメンバーについては、変更を処理する時期に応じて、[給与計算の締切日](/handbook/finance/payroll)を過ぎない範囲で締切日に最も近い給与計算期間の初日を発効日とします。発効日を決める際は、GitLab Canada Corp の給与計算カレンダーを参照してください。
+    - たとえば、6 月 15 日に変更を処理する場合は、給与計算の締切日である 6 月 6 日を過ぎているため、次の給与計算期間（締切日は 6 月 20 日）に変更を適用します。6 月 20 日の締切日に対応する給与計算期間は 6 月 21 日に始まるため、発効日は 6 月 21 日とします。
+    - その他の変更については、処理日が月の 8 日までなら当月 1 日、8 日を過ぎていれば翌月 1 日を発効日とします。
+    - たとえば、GitLab Ltd のチームメンバーの変更を 6 月 7 日に処理する場合、発効日は 6 月 1 日です。
+    - 一方、6 月 15 日に処理する場合、発効日は 7 月 1 日です。
+1. 米国外のチームメンバーの職務変更通知書には、株式報酬を記載しないでください。RSU の情報は別の書面に記載し、必ず通知書に添付してください。
+1. チームメンバーがフランスまたはスペインで雇用されている場合、POps 担当者は職務変更通知書を Legal Employment チームと共有し、通知書に記載した分類を確認してもらいます。分類が変わる場合、POps は `#payroll-peopleops` で給与計算担当者に通知します。
+1. 社印だけでよい場合は、マネージャーから本人に変更を伝えられるよう、マネージャー宛てに通知書をメールで送ります
+1. 電子署名が必要な場合は、DocuSign で通知書を準備し、次のチームメンバーの GitLab メールアドレスを使って署名者に追加します。
+    - マネージャーが 1 対 1 の Zoom 通話で職務変更通知書を共有し、本人に変更を伝えたことを確認するラジオボタンを追加します（余分なボタンは削除します）。次に、Slack の `#team-member-updates` チャンネルで発表したことを確認するラジオボタンをもう 1 つ追加します（余分なボタンは削除します）。
     - チームメンバー用の署名フィールドを追加します
     - チームメンバー用の署名日フィールドを追加します
-    - **注:** **a)** ドキュメントを準備する際に「Set signing order」オプションが選択されていること、**b)** ラジオボタンのみが 必須フィールドのオプションの選択を可能にするため、チェックボックスではなくラジオボタンを選択することを確認してください。これにより、マネージャーがレターのタスクをチェックせずにレターを処理することを禁止します。
-1. 署名済みのレターを、Workday プロフィール内のそれぞれのチームメンバーの[ドキュメントタブ](https://docs.google.com/document/d/1ao_d_JxvqvZdqxlt4mBoHe1GcAhYT7B6YQoBgDxPdRE/edit)に保存します。
-1. 組織変更チェックリストの[ここで述べた基準](/handbook/people-group/promotions-transfers/#organization-change-checklist)を満たしている場合、People Operations Specialists は Workday からアラートを受け取り、異動するチームメンバーのために [Issue が開かれる](/handbook/people-group/promotions-transfers/#organization-change-checklist-creation-process)ことを確実にします。
+    - **注:** **a)** 文書を準備する際は「Set signing order」オプションを必ず選択してください。**b)** 必須項目に設定できるのはラジオボタンだけなので、チェックボックスではなくラジオボタンを選んでください。これで、マネージャーは通知書に記載されたタスクにチェックを入れないと手続きを進められなくなります。
+1. 署名済みの通知書は、該当するチームメンバーの Workday プロフィールの[ドキュメントタブ](https://docs.google.com/document/d/1ao_d_JxvqvZdqxlt4mBoHe1GcAhYT7B6YQoBgDxPdRE/edit)に保存します。
+1. 組織変更チェックリストが必要となる[こちらの条件](/handbook/people-group/promotions-transfers/#organization-change-checklist)を満たすと、Workday から People Operations Specialists にアラートが届きます。担当者は、異動するチームメンバーの [Issue が作成されていること](/handbook/people-group/promotions-transfers/#organization-change-checklist-creation-process)を確認します。
 
-## 暫定および代理役割 {#interim-and-acting-roles}
+## 暫定職と代理職 {#interim-and-acting-roles}
 
-### 暫定 (Interim) {#interim}
+### 暫定職 (Interim) {#interim}
 
-エンジニアリング部署内のキャリア開発構造の一環として、暫定 (interim) および代理 (acting) 役割の機会が時折発生します。暫定および代理役割がエンジニアリングキャリア開発にどのように適合するかについての詳細は、[エンジニアリングキャリア開発ハンドブックページ](/handbook/engineering/careers/)を参照してください。暫定および代理プロセスに関する情報については、以下を続けて読んでください。
+Engineering 部門では、キャリア開発の一環として暫定職や代理職に就く機会があります。キャリア開発における両者の位置づけについては、ハンドブックの [Engineering のキャリア開発のページ](/handbook/engineering/careers/)を参照してください。それぞれの手続きについては、以下をご覧ください。
 
 #### 暫定期間の開始 {#beginning-interim-period}
 
-定義セクションで強調されているように、すべての暫定役割は (応募者の数に関係なく)、Greenhouse 応募および面接プロセスを経る必要があります。面接プロセスのステップは、採用マネージャーと次のレベルリーダーによって決定されます。これには、標準の [GitLab 採用プロセス](/handbook/hiring/)のいくつかのステップが含まれます。暫定役割への応募に興味のあるチームメンバーのプロセスは次のとおりです:
+「定義」のセクションで述べたとおり、暫定職では応募者数にかかわらず、すべてのポジションで Greenhouse を使って応募と面接の手続きを進めます。面接の手順は、採用マネージャーとその 1 つ上のリーダーが決定します。[GitLab の標準的な採用プロセス](/handbook/hiring/)の一部が含まれます。暫定職への応募を希望するチームメンバーは、次の手順に従ってください。
 
-1. *チームメンバー*: Greenhouse で暫定ポジションに応募します。
+1. *チームメンバー*: Greenhouse で暫定職に応募します。
 
-*チームメンバーが面接プロセスを成功裏に完了し、暫定期間に選ばれたら、チームメンバーが暫定役割で成功するための準備が整うように、以下のステップを取る必要があります。*
+*チームメンバーが面接に合格して暫定職に選ばれたら、新しい職務で力を発揮できるよう、次の手順で準備を整えます。*
 
-1. *CES*: 暫定期間の開始を最終化するための[職務変更レター](/handbook/hiring)を発行します。レターには、暫定職務タイトル、開始日、終了日 (既知の場合) を含める必要があります。職務変更レターは重要です。これは、Total Rewards が Greenhouse からの変更を通知される方法です。
-1. *People Operations*: Workday でチームメンバーの職務およびビジネスタイトルを更新して、暫定役割を開始したことを反映します (例: `Senior Manager, Engineering (Interim)`)。この更新は、暫定の開始日と終了日を追跡するための SSOT として機能し、現在暫定役割で執行している人物に関する透明性を提供します。暫定期間は報酬への影響がないため、職務コードと職務レベルは同じままです。つまり、[Change Job プロセス](https://docs.google.com/document/d/1hpPikG0STncYKamaY8XlfMTwYdoszP-0Xogvpp5hyZ4/edit)を開始する際に他のフィールドを更新しないでください。
-1. *現在のマネージャー*: 暫定マネージャーに移動する必要のある直属の部下がいる場合、この変更は現在のマネージャーまたは必要に応じてそれぞれのグループの People Business Partner が [Change Manager プロセス](https://docs.google.com/document/d/1JEobACNSMeHU4pU5DaaF7aqmv9wmSDoXx7veZ6_SM_I/edit)に従って Workday で開始する必要があります。ここでの哲学は、チームメンバーが面接プロセスを成功裏に経て、マネージャー役割の暫定期間に対応できる準備ができていることを示したのであれば、Workday で直属の部下を持つために必要なレベルの EQ と裁量を持っているということです。もちろん、暫定期間が昇進で終わらない場合、チームメンバーは引き続き機密情報を機密として扱うことが期待されます。
+1. *CES*: [職務変更通知書](/handbook/hiring)を発行し、暫定期間の開始を正式に決定します。通知書には暫定の役職名、開始日、終了日（決まっている場合）を記載します。この手続きによって Greenhouse から Total Rewards に変更が通知されるため、職務変更通知書の発行は重要です。
+1. *People Operations*: 暫定職への就任を反映するため、Workday でチームメンバーの職務名と業務上の肩書きを更新します（例: `Senior Manager, Engineering (Interim)`）。この記録は、暫定期間の開始日と終了日を管理する唯一の情報源（SSOT）です。現在誰が暫定職に就いているかも明確になります。暫定期間中は報酬が変わらないため、職務コードと職務レベルはそのままにします。[Change Job の手続き](https://docs.google.com/document/d/1hpPikG0STncYKamaY8XlfMTwYdoszP-0Xogvpp5hyZ4/edit)を始める際に、ほかのフィールドは更新しないでください。
+1. *現在のマネージャー*: 直属の部下を暫定マネージャーの下に異動させる必要がある場合は、現在のマネージャー、または必要に応じて該当グループの People Business Partner が、[Change Manager の手続き](https://docs.google.com/document/d/1JEobACNSMeHU4pU5DaaF7aqmv9wmSDoXx7veZ6_SM_I/edit)に従って Workday で変更を開始する必要があります。面接に合格し、暫定的にマネージャーを務める準備と能力があることを示した人には、Workday で直属の部下を持つために必要な EQ と慎重な判断力も備わっていると考えるためです。もちろん、暫定期間の終了時に昇進しなかった場合も、引き続き機密情報を守ることが求められます。
 
 #### 暫定期間の終了 {#ending-interim-period}
 
-暫定期間が終了する際、次の 2 つの結果のいずれかが発生する可能性があります:
+暫定期間の終了時には、次のいずれかの結果になります。
 
-- チームメンバーが[成功基準](/handbook/engineering/careers/#interim-manager)に整合して暫定期間を成功裏に完了し、永続的に暫定役割に移動します。
-  - 一般的なガイドラインとして、暫定期間は 30 日*未満*にならず、4 か月を*超えない*ようにする必要があります。
-  - People Business Partner は、変更を公式にするために、昇進ドキュメントを含む [Change Job](https://docs.google.com/document/d/1hpPikG0STncYKamaY8XlfMTwYdoszP-0Xogvpp5hyZ4/edit) 操作ガイド を使用して Workday で昇進リクエストを送信する必要があります。Workday では、変更の理由を `Promotion - Promotion` にする必要があります。暫定までの達成と暫定中の達成を昇進ドキュメントに使用できます。マネージャーは、昇進ドキュメントを作成し、[報酬の増加を推奨する](/handbook/people-group/promotions-transfers/#recommending-a-compensation-increase)責任があります。*注: チームメンバーの移動が昇進につながる場合にのみ、昇進ドキュメントが必要です。ラテラル移動の場合、昇進ドキュメントは必要ありません。*
-- チームメンバーが暫定期間を成功裏に完了しないか、マネージャートラックを追求したいものではないと決定し、暫定期間前の役割に戻ります。
-  - 暫定期間が成功しなかった理由がチームメンバーに明確になるよう、チームメンバーと採用マネージャー間でフィードバックセッションが行われるべきです。
-  - People Business Partner は、マネージャーのリクエストに応じて、暫定期間が終了したらチームメンバーの職務タイトルを元に戻すために、[Workday Change Job プロセスおよび承認フロー](https://docs.google.com/document/d/1hpPikG0STncYKamaY8XlfMTwYdoszP-0Xogvpp5hyZ4/edit)を Workday で送信する必要があります。
-  - 暫定期間を成功裏に完了しないことは、チームメンバーが将来同様の役割に移動できないことを意味するわけではありません
+- チームメンバーが[成功基準](/handbook/engineering/careers/#interim-manager)を満たして暫定期間を終え、暫定的に務めていたポジションに正式に就任します。
+  - 暫定期間の目安は、30 日*以上*、4 ヶ月*以内*です。
+  - 正式な異動の手続きとして、People Business Partner は [Change Job](https://docs.google.com/document/d/1hpPikG0STncYKamaY8XlfMTwYdoszP-0Xogvpp5hyZ4/edit)の操作ガイドに従って昇進に関する文書を添付し、Workday で昇進を申請します。変更理由には `Promotion - Promotion` を指定します。昇進に関する文書には、暫定職に就くまでの実績と暫定期間中の実績を記載できます。この文書の作成と[報酬の引き上げの提案](/handbook/people-group/promotions-transfers/#recommending-a-compensation-increase)はマネージャーの責任です。*注: 昇進に関する文書が必要なのは、昇進を伴う異動の場合だけです。同一等級での異動には必要ありません。*
+- 暫定期間中に基準を満たせなかった場合や、本人がマネージャーの道を希望しないと決めた場合は、暫定職に就く前の職務に戻ります。
+  - うまくいかなかった理由を本人が理解できるよう、チームメンバーと採用マネージャーでフィードバックの場を設けましょう。
+  - 暫定期間が終了したら、People Business Partner はマネージャーの依頼を受けて、[Workday の Change Job の手続きと承認フロー](https://docs.google.com/document/d/1hpPikG0STncYKamaY8XlfMTwYdoszP-0Xogvpp5hyZ4/edit)に従い、本人の職務名を元に戻す申請を Workday で行います。
+  - 暫定期間中に基準を満たせなかったからといって、将来同様の職務に就けない*わけではありません*
 
-結果に関係なく、暫定期間が終了する際、マネージャーは[適格基準](/handbook/total-rewards/incentives/#criteria-for-eligibility)に従って[暫定ボーナス](/handbook/total-rewards/incentives/#calculation-of-interim-bonus)をレビューし、チームメンバーのために[暫定ボーナスリクエストを送信](/handbook/total-rewards/incentives/#submitting)する必要があります。完全なボーナス計算がボーナス提出のコメントに記載されていることを確認してください。
+結果にかかわらず、暫定期間が終了したら、マネージャーは[支給条件](/handbook/total-rewards/incentives/#criteria-for-eligibility)を確認のうえ、[暫定ボーナス](/handbook/total-rewards/incentives/#calculation-of-interim-bonus)を本人に代わって[申請してください](/handbook/total-rewards/incentives/#submitting)。申請のコメント欄には、ボーナスの計算過程をすべて記載してください。
 
-#### Workday での暫定の移動の更新 {#updating-interim-movements-in-workday}
+#### Workday で暫定職への異動を反映する {#updating-interim-movements-in-workday}
 
-[暫定役割への職務変更レター](/handbook/people-group/contracts-probation-periods/#job-change-letter)を受け取ったら、以下のように変更を処理します:
+暫定職への[職務変更通知書](/handbook/people-group/contracts-probation-periods/#job-change-letter)を受け取ったら、次の手順で変更を処理します。
 
-1. レターを Workday の `Documents` > `Contracts & Changes` Document Category に保存します
-1. 報酬変更をレビューします
+1. Workday の文書カテゴリー `Documents` > `Contracts & Changes` に通知書を保存します
+1. 報酬に変更があるか確認します
 1. アクセスレベル
-    - 暫定役割 - アクセス変更 (必要な場合)
-1. 職務タイトルを更新します (必要な場合)
-1. マネージャーを更新します (必要な場合)
+    - 暫定職では必要に応じてアクセス権を変更します
+1. 必要に応じて職務名を更新します
+1. 必要に応じてマネージャーを更新します
 
-注: 代理役割の場合、Workday で変更は行われません。代理ポジションを追跡するために、マネージャーはこの[フォーム](https://forms.gle/KdB4TBtfuHxgGLzE8)を完成させる必要があります。
+注: 代理職に就く場合は、Workday で変更を行いません。誰が代理職に就いているかを把握できるよう、マネージャーはこの[フォーム](https://forms.gle/KdB4TBtfuHxgGLzE8)に記入してください。
 
-### 代理 (Acting) {#acting}
+### 代理職 (Acting) {#acting}
 
-「代理」で役割にいる人は、一時的に役割を占有し、元の役割に戻る人です。役割で「代理」を務めることは、その役割が個人のキャリア開発パスの目標に合うかを判断するために役割を実験するためかもしれませんし、永続的に役割を埋めるために誰かを雇う間、空いた役割を埋めるためかもしれません。暫定はエンジニアリング部署にのみ適用されますが、代理は GitLab 全体で使用されます。
+「代理」とは、一時的に別の職務を担った後、元の職務に戻ることです。その職務が自分のキャリア目標に合うかを試す場合もあれば、正式な担当者を採用するまでの間、欠員を補う場合もあります。暫定職は Engineering 部門に限られますが、代理職は GitLab 全体で利用されています。
 
-*代理役割は通常昇進で終わらないため面接は必要ありません。また、通常、Workday で直属の部下が代理マネージャーに移動することもありません。* 代理ポジションのために誰かを選択するプロセスは次のとおりです:
+*代理職は通常、昇進にはつながらないため、面接は不要です。また、通常は Workday で直属の部下を代理マネージャーの下に異動させることもありません。* 代理を務める人は、次の手順で選びます。
 
-- 今後の代理役割はスタッフミーティング中に議論されます。
-- リーダーシップは、今後の代理役割のためにチームメンバーから関心を集めることができます。
-- 採用マネージャーは、代理役割に最も適したチームメンバーを決定します。
-- *先に進む前に、部門長が代理期間と選択された候補者を認識しサポートしていることを確認してください。*
+- 今後代理が必要になるポジションについて、スタッフミーティングで話し合います。
+- リーダーはチームメンバーに、代理を務めたい人がいるかを尋ねることができます。
+- 採用マネージャーが代理に最も適したチームメンバーを選びます。
+- *手続きを進める前に、代理期間と選んだ候補者について部門長に伝え、賛同を得ていることを確認してください。*
 
-*代理期間が終了する際、マネージャーは[適格基準](/handbook/total-rewards/incentives/#criteria-for-eligibility)に従って[暫定ボーナス](/handbook/total-rewards/incentives/#calculation-of-interim-bonus)をレビューし、チームメンバーのために[暫定ボーナスリクエストを送信](/handbook/total-rewards/incentives/#submitting)する必要があります。*
+*代理期間が終了したら、マネージャーは[支給条件](/handbook/total-rewards/incentives/#criteria-for-eligibility)を確認のうえ、[暫定ボーナス](/handbook/total-rewards/incentives/#calculation-of-interim-bonus)を本人に代わって[申請してください](/handbook/total-rewards/incentives/#submitting)。*
 
-### 代理役割と内部モビリティ {#acting-roles-and-internal-mobility}
+### 代理職と社内異動 {#acting-roles-and-internal-mobility}
 
-チームメンバーが代理の役割で働いていて、その役割が公式に募集中のポジションになる場合、非公式の代理の役割にいるチームメンバーは、他の候補者と一緒にオープン役割の検討対象となる可能性があります。チームメンバーが代理ポジションを永続的にすることに興味を示す場合、以下のプロセスに従う必要があります:
+チームメンバーが非公式に代理を務めているポジションで正式に募集が始まった場合、本人もほかの候補者とともに選考の対象になることがあります。本人がそのポジションへの正式な就任を希望したら、次の手順で進めます。
 
-1. チームメンバーがマネージャーに、ポジションを永続的に追求することへの興味を表明します。
-1. チームメンバーが、代理の役割でのこれまでのパフォーマンスについてフィードバックを受けるために、採用マネージャーに連絡します。
-1. チームメンバーは、標準的な採用慣行に整合して、Greenhouse でポジションに応募することを歓迎されます。
-  **注:** 採用マネージャーと代理チームメンバーが相互に同意して役割の検討を進める場合、ポジションが現在の役割と同じまたはより低い[職務レベル](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618)で、同じ部署内にあり、ピープルマネジメントポジションでない場合、正式な面接プロセスは必要ない場合があります。採用マネージャーが面接プロセスを含めないことを好む場合、整合する People Business Partner (PBP) と接続して、彼らがサポートしていることを確認する必要があります。代理ポジションにいるチームメンバーが時間をかけてポジションで成功する能力を実証する独自の経験のため、この面接例外の可能性が存在します。
-1. チームメンバーが正式にオープン役割に移動した後、バックフィルポジションが作成されます。
+1. チームメンバーは、そのポジションに正式に就きたいとマネージャーに伝えます。
+1. チームメンバーは採用マネージャーに連絡し、代理としてのこれまでの仕事ぶりについてフィードバックを求めます。
+1. チームメンバーは、通常の採用手順に従って Greenhouse からそのポジションに応募できます。
+  **注:** 次の条件がすべてそろえば、正式な面接が不要になる場合があります。採用マネージャーと代理を務める本人が選考を進めることに合意しており、募集ポジションの[職務レベル](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618)が現職と同じかそれより低く、同じ事業部内で、部下の管理を伴わないことです。面接を省略したい場合、採用マネージャーは担当の People Business Partner（PBP）に連絡し、賛同を得ていることを確認する必要があります。この例外を認める余地があるのは、代理を務めるチームメンバーには、実際にその職務を一定期間担い、成果を出す力を示す機会があるからです。
+1. チームメンバーが募集ポジションに正式に異動した後、元のポジションの欠員を補充するための採用枠が設けられます。
 
 ## 降格 {#demotions}
 
-降格は常に後退とは見なされません。チームメンバーが新しいスキルを習得する機会、または彼らの興味のある領域により密接に整合する役割に移動する機会である可能性があります。あなたの直属の部下の 1 人を降格するには、マネージャーは以下のステップに従う必要があります:
+降格は必ずしも後退を意味しません。新しいスキルを身につけたり、自分の関心により合った職務に移ったりする機会にもなります。直属の部下を降格させる場合、マネージャーは次の手順で進めます。
 
-- 降格がパフォーマンスによる場合、マネージャーは Team Member Relations とパフォーマンスの問題や可能な降格について議論する必要があります。
-- 降格には Google ドキュメントでの[報酬](/handbook/total-rewards/compensation/)と[エクイティ](/handbook/total-rewards/stock-options/#equity-incentive-plans)のレビューも含める必要があります。マネージャーはこれらのトピックについて Total Rewards チームに相談する必要があります。
-- チームでの降格と変更 (もしあれば) について合意に達したら、関連する Google ドキュメントが完了した後、降格を Compensation Group がレビューおよび承認するためのエスカレーションポイントとして機能します。
-- 承認されたら、マネージャーは個人に通知し、[Compass 経由でリクエスト](https://app.serval.com/new-request)を提出して必要な変更をリクエストする必要があります。その後[職務変更レター](https://docs.google.com/document/d/12AscsmP3qnTqCC9h6cx1UpIVrnZUfoN6AvfMjf8guyg/editm)が作成されます。
-- その後、People Operations チームは [People Operations チーム向け: 昇進と報酬変更の処理](/handbook/people-group/promotions-transfers/#for-people-operations-team-processing-promotions-internal-transfers--compensation-changes)の下にリストされているプロセスに従う必要があります。
-- コミュニケーションは個人への敬意のために必要な人に限定し、公開してはなりません。
-- マネージャーは必要なアクセスリクエストまたはアクセス変更リクエストを開始します。
+- 業績を理由に降格を検討する場合は、マネージャーが Team Member Relations に業績上の問題や降格の可能性について相談します。
+- 降格に際しては、Google ドキュメントで[報酬](/handbook/total-rewards/compensation/)と[株式報酬](/handbook/total-rewards/stock-options/#equity-incentive-plans)も見直します。マネージャーはこれらについて Total Rewards チームに相談してください。
+- 降格とそれに伴う変更（ある場合）についてチーム内で合意し、関連する Google ドキュメントが完成したら、所定の窓口を通じて Compensation Group に降格の審査と承認を求めます。
+- 承認されたら、マネージャーは本人に伝え、[Compass から申請](https://app.serval.com/new-request)して必要な変更を依頼します。その後、[職務変更通知書](https://docs.google.com/document/d/12AscsmP3qnTqCC9h6cx1UpIVrnZUfoN6AvfMjf8guyg/editm)が作成されます。
+- 続いて、People Operations チームは [People Operations チーム向けの昇進・報酬変更の手続き](/handbook/people-group/promotions-transfers/#for-people-operations-team-processing-promotions-internal-transfers--compensation-changes)に従います。
+- 本人への配慮から、情報を伝える相手は業務上知る必要がある人だけに限り、公開は控えてください。
+- マネージャーは、必要なアクセス権の申請や変更申請を行います。
 
-## 職務タイトル専門分野の変更 {#job-title-specialty-changes}
+## 職務の専門分野の変更 {#job-title-specialty-changes}
 
-職務タイトルの専門分野は、ステージ、グループ、および/または責任範囲内のチームメンバーの特定の焦点領域を示すために使用されます。これらの専門分野は職務タイトルの一部ではありませんが、ステージ、グループ、および/または焦点領域への投資に関するレポートに反映されるために使用されます。また、People Group とリーダーが組織健全性指標と比率をレビューするために活用するリソースでもあります。
+職務の専門分野は、チームメンバーが担当するステージやグループ、特に重点を置く領域を示します。専門分野は職務名の一部ではありませんが、ステージやグループ、重点領域ごとの投資状況を報告する際のデータとして使います。People Group やリーダーが組織の健全性を示す指標や比率を確認する際にも役立ちます。
 
-**チームメンバーの職務タイトル専門分野に変更が必要な場合、マネージャーは新しい職務タイトル専門分野情報と変更の発効日 （`Data Correction` を選択） を含む People Operations チーム向けの [Compass](https://app.serval.com/new-request) ケースを作成する必要があります。既に存在しない新しい職務タイトル専門分野を作成する必要がある場合は、`Workday: Job Title Specialty Request` テンプレートを使用して Workday で作成してもらうために [Issue](https://gitlab.com/gitlab-com/people-group/people-tools-technology/general/-/issues/new#)を開いてください。Workday でこのフィールドが正確であり続けることを確実にすることは、マネージャーの重要な責任です。**
+**チームメンバーの専門分野を変更する場合は、マネージャーが [Compass](https://app.serval.com/new-request)で `Data Correction` を選択し、People Operations チーム宛てにケースを作成して、新しい専門分野と変更の発効日を記載してください。未登録の専門分野を Workday に新設してもらう必要がある場合は、`Workday: Job Title Specialty Request` テンプレートを使って [Issue](https://gitlab.com/gitlab-com/people-group/people-tools-technology/general/-/issues/new#)を作成してください。Workday のこのフィールドを常に正確に保つことは、マネージャーの重要な責務です。**
 
-### マネージャー向けの職務タイトル専門分野ガイダンス {#job-title-specialty-guidance-for-managers}
+### マネージャー向けの専門分野の設定ガイド {#job-title-specialty-guidance-for-managers}
 
-GitLab のさまざまな部署は、職務タイトル専門分野をさまざまな方法で管理しています。以下に、一貫したアプローチを確保するために職務タイトル専門分野をどのように考えているかを文書化するために、特定の部署向けのガイダンスを概説しました。
+GitLab では、部門によって職務の専門分野の管理方法が異なります。各部門内で一貫して管理できるよう、いくつかの部門について専門分野の決め方を以下にまとめました。
 
-チームの現在の職務タイトル専門分野のレポートに簡単にアクセスするには、以下のステップに従うことができます:
+チームの現在の専門分野をまとめたレポートは、次の手順で確認できます。
 
 - Workday にログインします
-- 検索バーに "My Team Job Title Specialties" と入力します
-- あなたの組織のために "OK" をクリックします
+- 検索バーに「My Team Job Title Specialties」と入力します
+- 自分の組織で「OK」をクリックします
 
 #### Development および Infrastructure 部門の場合 {#for-development-and-infrastructure-departments}
 
-- 誰が専門分野を持つべきか:
-  - IC: ステージおよび/またはプライマリーグループ (該当する場合) を持つべきです
-  - ピープルマネージャー: IC を管理する Manager、Senior Engineering Manager、Group Product Manager は、ステージおよび/またはプライマリーグループ (該当する場合) を持つべきです
-- 職務タイトル専門分野の更新をリクエストする際は、以下のフォーマットに従ってください:
-  - Product/Categories をレビューし、使用するグループ名がこれらに一致することを確認します。一致しない場合は、Product Manager に接続して確認し、必要に応じて更新するために協働してください。
-  - 職務タイトル専門分野フィールドにステージとグループの両方を追加します
-    - 例: "Authentication" の代わりに "Govern: Authentication" を追加
-    - **重要: ステージとグループの間のコロン (:) の後にスペースを残してください。**。たとえば、`Create: Source Code` は*正しい*フォーマットで、`Create:Source Code` は*正しくない*フォーマットです。これは、レポートを取得する際に投資の整合性に対する正確なカウントを確保するのに役立ちます。
-  - 各人をレビューし、1 つのグループのみがリストされていることを確認します。
-    - 注: 2 つのグループがある状況では、プライマリーグループを選択します。
-  - すべての専門分野情報が `Job Title Specialty (Multi-Select)` フィールドではなく `Job Title Specialty` フィールドにあることを確認します。
+- 専門分野を設定する対象者
+  - IC: 該当する場合は、ステージと主な所属グループの一方または両方を設定します
+  - People Manager: IC を管理する Manager、Senior Engineering Manager、Group Product Manager には、該当する場合はステージと主な所属グループの一方または両方を設定します
+- 専門分野の更新を依頼する際は、次の書式に従ってください。
+  - 使用するグループ名が Product/Categories の記載と一致しているか確認します。一致しない場合は Product Manager に連絡して確認し、必要に応じて一緒に更新してください。
+  - 専門分野のフィールドにステージとグループの両方を入力します
+    - 例: 「Authentication」ではなく「Govern: Authentication」と入力します
+    - **重要: ステージとグループの間のコロン（:）の後に必ずスペースを入れてください。**。たとえば、`Create: Source Code` は*正しい*書式で、`Create:Source Code` は*誤った*書式です。これにより、レポートを作成する際に投資先ごとの人数を正確に集計できます。
+  - 登録されているグループが 1 つだけか、一人ずつ確認します。
+    - 注: 2 つのグループに所属している場合は、主な所属グループを選びます。
+  - 専門分野の情報はすべて `Job Title Specialty` フィールドに入力されていることを確認します。`Job Title Specialty (Multi-Select)` フィールドは使いません。
 
 #### Customer Support 部門の場合 {#for-customer-support-department}
 
-- 誰が専門分野を持つべきか:
-  - IC: 役割の焦点が Global、Federal、Readiness (該当する場合) であることを示します
-  - ピープルマネージャー: Manager と Senior Manager が役割のプライマリーフォーカスを示します (該当する場合)。
+- 専門分野を設定する対象者
+  - IC: 該当する場合は、担当する領域が Global、Federal、Readiness のどれかを示します
+  - People Manager: Manager と Senior Manager は、該当する場合は主な担当領域を示します。
 
-注: サポートの場合、ステージやグループではなく、職務タイトルに捉えられていない役割の焦点に紐付いています。
+注: Support では、ステージやグループに関係なく、職務名からはわからない重点領域を専門分野として設定します。
 
-- 職務タイトル専門分野の更新をリクエストする際は、People Operations に連絡する際に必ず以下のフォーカスエリアのいずれかを使用してください:
+- People Operations に専門分野の更新を依頼するときは、必ず次のいずれかの領域を指定してください。
   - Global
   - Federal
   - Readiness
 
-## Workday でのマネージャーセルフサービス: 職務情報変更 {#manager-self-service-in-workday-job-information-change}
+## Workday のマネージャー向けセルフサービスで職務情報を変更する {#manager-self-service-in-workday-job-information-change}
 
-職務情報の変更は、報酬関連ではない Workday のチームメンバーのプロフィール上の任意の情報を更新するために使用されます。現在のマネージャーがすべての職務情報変更リクエスト (チームメンバーのマネージャーを変更するリクエストを含む) を送信します。これらの変更は、コンプライアンス上の理由から承認証跡を持つために Workday を通じて必要です。
+Workday のチームメンバーのプロフィールで、報酬以外の情報を更新するには、職務情報の変更手続きを使います。マネージャーの変更も含め、職務情報の変更はすべて現在のマネージャーが申請します。コンプライアンス上、承認履歴を残すために Workday で手続きする必要があります。
 
 ### 現在のマネージャー向け: マネージャー変更の処理 {#for-current-manager-processing-manager-changes}
 
-[このジョブエイド](https://docs.google.com/document/d/1JEobACNSMeHU4pU5DaaF7aqmv9wmSDoXx7veZ6_SM_I/edit?usp=sharing)は、Workday 内でチームメンバーを別のマネージャーに移動する方法に関する指示をピープルマネージャーに提供するのに役立ちます。直属の部下を移動する必要のあるマネージャーが利用できない場合は、おそらく「supervisory organization」が作成されていないことを意味します。管理レベルが「Manager」と表示されていても、Workday でチームメンバーが直属の部下を持つには監督組織が必要です。監督組織は、彼らが管理しているチームに固有の名前を持つべきです (例: Commercial Sales - EMEA、Content Marketing (John Smith)、Backend Engineering - Ruby)。監督組織のセットアップが必要なチームメンバーの名前、固有の名前、監督組織の発効日を [Compass](https://app.serval.com/new-request) 経由で People Operations チームに連絡してください。Workday でセットアップをお手伝いします。
+Workday でチームメンバーの上司を別のマネージャーに変更する方法は、[こちらの操作ガイド](https://docs.google.com/document/d/1JEobACNSMeHU4pU5DaaF7aqmv9wmSDoXx7veZ6_SM_I/edit?usp=sharing)をご覧ください。異動先のマネージャーを選べない場合は、その人の監督組織（supervisory organization）がまだ作成されていない可能性が高いです。管理職レベルが「Manager」と表示されていても、Workday で直属の部下を持つには監督組織が必要です。監督組織には、管理するチームごとに固有の名前を付けます（例: Commercial Sales - EMEA、Content Marketing (John Smith)、Backend Engineering - Ruby）。設定が必要なチームメンバーの氏名、監督組織の固有名、発効日を [Compass](https://app.serval.com/new-request)から People Operations チームにお知らせください。Workday での設定をお手伝いします。
 
-セールスマネージャーへの注: チームメンバーが Workday で正しいセールスマネージャーの下に移動されない場合、セールスコミッションのクレジットが正しいマネージャーにロールアップされません。コミッション対象役割の追加の昇進と異動の考慮事項は[こちら](/handbook/people-group/promotions-transfers/#promotions-and-transfers-of-employees-in-commissionable-roles)を参照してください。
+営業マネージャーへの注意事項: Workday でチームメンバーを正しい営業マネージャーの下に異動させないと、営業コミッションの計算時に実績が正しいマネージャーの分として集計されません。コミッション対象の職務で昇進・異動する際のその他の注意点は[こちら](/handbook/people-group/promotions-transfers/#promotions-and-transfers-of-employees-in-commissionable-roles)をご覧ください。
 
 ### People Operations 向け: マネージャー変更の処理 {#for-people-operations-processing-manager-changes}
 
-1. People Operations Specialist は Okta 経由で Workday にログインして、Workday で異動を承認します > 右上隅の Inbox をクリック
-1. 'Transfer' というタイトルのビジネスプロセスと 'Manager to Another Manager' という理由をレビューします > クリック: approve
+1. 異動を承認するため、People Operations Specialist は Okta 経由で Workday にログインします > 右上の Inbox をクリックします
+1. ビジネスプロセスが「Transfer」、理由が「Manager to Another Manager」であることを確認します > 「approve」をクリックします
 
-**EBA がシニアリーダーシップを更新するプロセス:**
+**EBA がシニアリーダーの情報を更新する手順:**
 
-1. People Operations チームに変更を Workday で行うようリクエストし、発効日を提供するために、[Compass](https://app.serval.com/new-request)でケースを作成します。
+1. [Compass](https://app.serval.com/new-request)で People Operations チーム宛てのケースを作成し、発効日を伝えて Workday での変更を依頼します。
 1. People Operations チームが Workday で変更を処理します。
-1. 完了したら、チームは EBA にフォローアップして、すべての変更が行われたことを知らせます。
+1. 変更がすべて完了したら、People Operations チームが EBA にその旨を知らせます。
 1. その後、EBA はチームページで変更を行う必要があります。
 
-### People Operations 向け: 職務情報変更リクエストの処理 {#for-people-operations-processing-job-information-change-requests}
+### People Operations 向けの職務情報変更申請の処理手順 {#for-people-operations-processing-job-information-change-requests}
 
-1. すべての職務変更リクエストを監査し、変更が Payroll トラッカーで捕捉されていることを確認します。
-1. `Job Title Specialty` 変更リクエストの場合、マネージャーは Workday でチームメンバーの `Speciality` を更新してもらうために People Operations チーム [Compass](https://app.serval.com/new-request)に連絡します。
-    - People Operations チームメンバーは、タイトルが既に Workday に存在するかどうかを確認する必要があります。存在しない場合は、`Job Speciality` がそれぞれの部門ハンドブックページに追加されているかどうかをチェックします (例: <https://handbook.gitlab.com/handbook/engineering/ai/search/>、または People Operations チームメンバーがそれを追加するためにそれぞれの Issue にタグ付けされているかどうか。不明な場合は、[それぞれの People Business Partner](/handbook/people-group/people-business-partners/#people-business-partner-alignments)に連絡してください)。
+1. 職務変更の申請をすべて監査し、変更が Payroll トラッカーに記録されていることを確認します。
+1. `Job Title Specialty` を変更する場合、マネージャーは [Compass](https://app.serval.com/new-request)から People Operations チームに連絡し、Workday でチームメンバーの `Speciality` を更新するよう依頼します。
+    - People Operations チームの担当者は、該当する職務名がすでに Workday にあるか確認します。ない場合は、`Job Speciality` が該当部門のハンドブックのページに追加されているか確認します（例: <https://handbook.gitlab.com/handbook/engineering/ai/search/>、または追加を依頼する Issue で People Operations チームのメンバーがタグ付けされているかを確認します。不明な場合は[担当の People Business Partner](/handbook/people-group/people-business-partners/#people-business-partner-alignments)に連絡してください）。
 
 ## 部門異動 {#department-transfers}
 
-募集中の役割に応募することに興味がある場合は、[Greenhouse](https://job-boards.greenhouse.io/gitlab)または `#new-vacancies` Slack チャンネルで見つけられる社内求人掲示板リンクを通じてそうしてください。
+募集中のポジションには、[Greenhouse](https://job-boards.greenhouse.io/gitlab)または社内求人掲示板から応募してください。掲示板へのリンクは Slack の `#new-vacancies` チャンネルにあります。
 
-応募を進められるようにするには、以下の適格性ガイドラインを満たす必要があることを理解してください:
+応募手続きを進めるには、以下の条件を満たす必要があります。
 
-- パフォーマンス適格性のガイドライン:
-  - タレントアセスメント中に Performing または Exceeding Performance レベルと評価されたチームメンバーは、別の役割の検討対象となる資格があります
-  - パフォーマンスが Developing と評価されたチームメンバー、または書面によるパフォーマンスマネジメントを積極的に受けているチームメンバーは、対象とならない場合があります。これらの状況では、進めるためにマネージャーおよび/または PBP の承認が必要です。
-  - タレントアセスメントを受けていないチームメンバーは、進めるためにマネージャーおよび/または PBP の承認が必要です
-  - 役割での期間の適格性は、現在の役割で 6 か月になります。これらの例外:
-  - ビジネスインパクト (収益依存、暫定役割から永続役割への移行)
-  - ビジネス主導の異動 (再編成の例)
-  - SDR/BDR 12 か月の役割期間
+- 業績評価に関する応募条件
+  - タレントアセスメントで業績評価が Performing または Exceeding のチームメンバーは、別の職務の選考対象になります
+  - 業績評価が Developing の場合や、現在、書面による業績管理の対象となっている場合は、応募資格がない可能性があります。この場合、選考に進むにはマネージャーか PBP、またはその両方の承認が必要です。
+  - タレントアセスメントを受けていない場合は、選考に進むためにマネージャーか PBP、またはその両方の承認が必要です
+  - 現職に就いてから 6 ヶ月が経過していることが条件です。次の場合は例外です。
+  - 事業への影響がある場合（収益が左右される場合や、暫定職から正式に就任する場合）
+  - 事業上の理由による異動（組織再編など）
+  - SDR/BDR の場合は現職で 12 ヶ月
 
-**社内応募者は応募提出前に現在のマネージャーまたは People Business Partner と話す必要があることに注意してください。公式の応募は、チームメンバーが募集中の役割に応募するか、Talent Acquisition チームに連絡することによってシグナルされます。役割に関する非公式の会話では、チームメンバーがマネージャーに通知する必要はありません。内部役割への関心をマネージャーにコミュニケートすることに懸念がある場合は、People Business Partner に連絡してください。**
+**社内応募者は、応募前に現在のマネージャーまたは People Business Partner と話す必要があります。募集中のポジションに応募した時点、または Talent Acquisition チームに連絡した時点で、正式な応募とみなされます。ポジションについて非公式に話をするだけなら、マネージャーに知らせる必要はありません。社内の別のポジションに関心があることをマネージャーに伝えるのが不安な場合は、担当の People Business Partner に相談してください。**
 
-詳細については、私たちの[内部採用プロセス](/handbook/hiring/)ハンドブックページを参照してください。
+詳細はハンドブックの[社内採用プロセス](/handbook/hiring/)をご覧ください。
 
 ### 社内応募者向け {#for-internal-applicants}
 
-#### 異なる職務ファミリー {#different-job-family}
+#### 異なる職種区分への異動 {#different-job-family}
 
-- 異動に興味がある場合は、新しいポジションに応募するだけです。新しい役割が良いフィットかどうか確信が持てない場合は、採用マネージャーと時間を取って役割と必要なスキルについてさらに学んでください。その会話の後、社内の機会を追求することに興味がある場合は、役割に応募する意図を現在のマネージャーに伝えることをお勧めします。応募に許可は必要ありませんが、彼らに対して透明であることをお勧めします。ほとんどの人は、リファレンスチェックとして連絡してきた誰かからあなたの移動を知るより一般的に良いため、その透明性を評価するでしょう。これを、現在のマネージャーおよび/または過去のマネージャーからのあなたのパフォーマンスに関する潜在的な新しいマネージャーに与えられるフィードバックについて議論する機会としても使用できます。
-- 異動は、新しいポジションに応募する応募プロセスを経る必要があります ([ジョブページ](https://gitlab.greenhouse.io/internal_job_board)で応募)。チームメンバーは、空席記述で概説されているフルインタビュープロセス全体を経る場合があります。標準面接プロセスへの一般的な例外は、行動または「価値観の整合性」段階です。リクルーターは、標準面接プランへの変更の背後にある理由をチームメンバーの Greenhouse プロフィールに文書化します。役割またはプロセスに関する質問がある場合は、部門または部署の [People Business Partner](/handbook/people-group/people-business-partners/#people-business-partner-alignments)に連絡するか、私たちの[内部採用プロセス](/handbook/hiring/)ハンドブックページを訪問してください。いずれの場合も、異動が確認される前に、該当する People Business Partner にメールで通知する必要があります。
-- 異動の場合、異動先のマネージャーが GitLab の社内リファレンス (以前と現在のマネージャーに限定) で確認することが期待され、要求されます。ピアまたは直属の部下と社内リファレンスチェックを行わないでください。質問または例外については、リクルーターと People Business Partner に関与させてください。
-- 応募者、現在のマネージャー、または異動先のマネージャーが、異動を調整するためにプライベート Slack チャンネルを作成することが推奨されます (必須ではありません)。関連するマネージャー、ディレクター、People Business Partner、Finance Business Partner、リクルーターなど、関与する人を全員招待します。
-- 現在のマネージャーがエンジニアリングで役割をバックフィルする必要がある場合、彼らは[このプロセス](/handbook/engineering/workflow/hiring/#rd-new-headcount-ghpid-request-backfill--transfer-process)に従う必要があります。他の部署の場合、彼らは部門長、リクルーター、Finance Business Partner と協働してバックフィルが利用可能であることを確認する必要があります。異動が確認されたら、現在のマネージャーはリクルーターと Finance Partner と協働してバックフィルのための [GHP ID](/handbook/finance/financial-planning-and-analysis/#single-source-of-truth-ssot-headcount-forecast-and-hiring-plan)を取得し、Greenhouse で役割を開きます。
-- オファーが行われる前に、リクルーターは、チームメンバーと異動先のマネージャーが現在のマネージャーに実際に連絡を取ったことを確認します。彼らは新しい機会と、チームメンバーにオファーが行われることを議論します。
-- Talent Acquisition チームは、該当する場合、オファーが行われる前にポジションが少なくとも 3 営業日掲載されていることを確認します。
-- [報酬](/handbook/total-rewards/compensation/)と[エクイティ](/handbook/total-rewards/stock-options/#equity-incentive-plans)は、新しいレベルとポジションを反映するために採用プロセス中にレビューされる場合があります。
-- 面接後、マネージャーと GitLab チームメンバーが異動を進めたい場合、社内リファレンスをチェックする必要があります。マネージャーは異動をブロックできませんが、決定に情報を与えるのに役立つ良いフィードバックがあることがよくあります。GitLab チームメンバーは、新しいチームへの好みを説明し、新しいマネージャーに与えられるフィードバックを理解するために、マネージャーと話すことが推奨されます。また、パフォーマンス要件は役割間で常に等しいわけではないため、GitLab チームメンバーがある役割で苦労する場合、それらの弱点は新しい役割ではそれほど顕著ではないかもしれません、その逆もあります。
-- リクルーターと採用マネージャーは、社内候補者とオファー詳細をレビューし、採用プロセスに従って Total Rewards チームから[職務変更レター](/handbook/people-group/promotions-transfers/#job-change-letter)が送付されます
-- チームメンバーが異動した場合、新しいマネージャーは `#team-member-updates` Slack チャンネルでアナウンスし、必要な追加のオンボーディングまたはオフボーディングを開始します。新しいマネージャーが異動アナウンスを行う前に、チームメンバーの現在のマネージャーと、現在のチームがチームメンバーの新しいポジションと異動について通知されていることを確認する必要があります。
-- 機能的役割を変更するチームメンバーは、新しい機能のオンボーディングを完了する必要があります。たとえば、Frontend の仕事に移行または取り組む Backend Engineer は、Frontend Engineer のオンボーディングを行う必要があります。
+- 異動を希望する場合は、新しいポジションに応募してください。自分に合うかどうか迷っている場合は、採用マネージャーと話す時間を設け、職務内容や必要なスキルを詳しく聞いてください。話を聞いたうえで応募したいと思ったら、現在のマネージャーにその意向を伝えることをお勧めします。応募にマネージャーの許可は要りませんが、率直に伝えておきましょう。リファレンスチェックの連絡で初めて異動の話を聞くよりも、本人から直接聞く方がよいと感じるマネージャーがほとんどです。現在や過去のマネージャーがあなたの仕事ぶりについて異動先のマネージャーにどのようなフィードバックを伝えるか、話し合う機会にもなります。
+- 異動するには、[採用ページ](https://gitlab.greenhouse.io/internal_job_board)から新しいポジションに応募し、選考手続きを経る必要があります。求人情報に記載された面接をすべて受ける場合もあります。標準の面接のうち、行動面や「バリューとの一致」を確認する段階は例外扱いになることがよくあります。リクルーターは、標準の面接計画を変更した理由を応募者の Greenhouse プロフィールに記録します。職務や手続きに関する質問は、所属部門または事業部の [People Business Partner](/handbook/people-group/people-business-partners/#people-business-partner-alignments)にお問い合わせいただくか、ハンドブックの[社内採用プロセス](/handbook/hiring/)をご覧ください。いずれの場合も、異動が確定する前に、担当の People Business Partner にメールで知らせてください。
+- 異動先のマネージャーは、GitLab 社内でリファレンスチェックを行う必要があります。照会先は本人の過去と現在のマネージャーに限ります。同僚や直属の部下には照会しないでください。質問や例外については、担当のリクルーターと People Business Partner に相談してください。
+- 異動の調整のため、応募者、現在のマネージャー、異動先のマネージャーのいずれかが Slack に非公開チャンネルを作成することをお勧めします（必須ではありません）。関係するマネージャー、Director、People Business Partner、Finance Business Partner、リクルーターなどを全員招待します。
+- Engineering で欠員を補充する必要がある場合、現在のマネージャーは[こちらの手順](/handbook/engineering/workflow/hiring/#rd-new-headcount-ghpid-request-backfill--transfer-process)に従います。他の事業部では、部門長、リクルーター、Finance Business Partner とともに欠員を補充できるか確認します。異動が確定したら、現在のマネージャーはリクルーターや Finance Partner と協力し、欠員補充用の [GHP ID](/handbook/finance/financial-planning-and-analysis/#single-source-of-truth-ssot-headcount-forecast-and-hiring-plan)を取得して Greenhouse で募集を開始します。
+- オファーを出す前に、リクルーターは、現在のマネージャーにすでに連絡を取ったことを、本人と異動先のマネージャーの双方に確認します。新しいポジションについて、また本人にオファーを出す予定であることについて話し合います。
+- Talent Acquisition チームは、該当する場合、オファーを出す前に求人が少なくとも 3 営業日掲載されていることを確認します。
+- 新しい職位とポジションに合わせて、選考中に[報酬](/handbook/total-rewards/compensation/)と[株式報酬](/handbook/total-rewards/stock-options/#equity-incentive-plans)を見直すことがあります。
+- 面接後、マネージャーと GitLab チームメンバーの双方が異動を希望する場合は、社内でリファレンスチェックを行います。現在のマネージャーは異動を阻止できませんが、判断の参考になるフィードバックが得られることはよくあります。新しいチームを希望する理由を現在のマネージャーに説明し、異動先のマネージャーにどのようなフィードバックが伝わるかを確認しておくことをお勧めします。職務によって求められる成果が異なる点にも注意してください。ある職務で苦労していたことが新しい職務ではそれほど問題にならない場合もあれば、その逆もあります。
+- リクルーターと採用マネージャーが社内候補者とオファーの詳細を確認し、採用手続きに従って Total Rewards チームが[職務変更通知書](/handbook/people-group/promotions-transfers/#job-change-letter)を送付します
+- 異動が決まったら、新しいマネージャーは Slack の `#team-member-updates` チャンネルで発表し、必要な追加のオンボーディングやオフボーディングを開始します。発表の前に、本人の新しいポジションと異動について現在のチームにすでに伝えてあることを、現在のマネージャーに確認する必要があります。
+- 職種や担当業務が変わるチームメンバーは、新しい職務に応じたオンボーディングを完了しましょう。たとえば、Backend Engineer が Frontend Engineer に転じる場合や、フロントエンドの業務を担当するようになる場合は、Frontend Engineer 向けのオンボーディングを受けることをお勧めします。
 
-#### 同じ職務ファミリー、異なる部門または専門分野 {#same-job-family-different-department-or-specialty}
+#### 同じ職種区分で部門または専門分野が変わる場合 {#same-job-family-different-department-or-specialty}
 
-チームメンバーが現在の職務ファミリーに残るが、専門分野または部門を変更する場合 (例: Plan から Secure への移動、または Development から Infrastructure への移動)、上記のステップに従います。役割の要件が同じであれば、採用手順が短縮される場合があります。最低限、採用マネージャーがチームメンバーと面接することをお願いします。
+職種区分は変わらず、専門分野や部門が変わる場合（例: Plan から Secure、Development から Infrastructure への異動）も上記の手順に従います。職務要件が同じ場合は、採用手続きを短縮できることがあります。少なくとも、採用マネージャーは本人と面接してください。
 
-役割に選ばれた場合、People Operations チームから部門と専門分野への変更を概説する[職務変更レター](/handbook/people-group/promotions-transfers/#job-change-letter)が送付され、People Operations チームが Workday で処理します。現在のマネージャーが役割をバックフィルする必要がある場合、Finance Partner に連絡する必要があります。
+選考に通った場合は、People Operations チームが部門と専門分野の変更内容を記載した[職務変更通知書](/handbook/people-group/promotions-transfers/#job-change-letter)を送付し、Workday で変更を処理します。欠員補充が必要な場合は、現在のマネージャーが Finance Partner に連絡してください。
 
-### 社内部門異動 {#internal-department-transfers}
+### 部門内の異動 {#internal-department-transfers}
 
-部門内の別のポジションに興味があり、そのマネージャーがあなたのマネージャーでもある場合、以下を行う必要があります:
+所属部門内の別のポジションを希望し、そのポジションのマネージャーが現在のマネージャーと同じ場合は、次の手順を踏む必要があります。
 
-- Google ドキュメントでマネージャーに提案を提示します。
-- 空席が[ジョブページ](https://about.gitlab.com/jobs/all-jobs/)で広告されている場合、検討されるには応募を提出する必要があります。空席投稿がない場合は、誰もが応募し検討される機会を持てるよう、空席投稿を作成し `#new-vacancies` チャンネルに共有する必要があります。
-- マネージャーは機能要件を評価します。各レベルは空席記述で定義されている必要があります。
-- 承認された場合、マネージャーは関連する指揮系統を通じてマネージャーの承認を取得する必要があります。
-- [報酬](/handbook/total-rewards/compensation/)と[エクイティ](/handbook/total-rewards/stock-options/#equity-incentive-plans)が再評価されます。この部分が含まれるまで提案を送信しないでください。
-- チームメンバーが異動した場合、マネージャーは `#team-member-updates` Slack チャンネルでアナウンスし、必要な追加のオンボーディングまたはオフボーディングを開始します。
+- 提案を Google ドキュメントにまとめてマネージャーに提示します。
+- [採用ページ](https://about.gitlab.com/jobs/all-jobs/)に求人が掲載されている場合、選考を受けるには応募する必要があります。未掲載の場合は、誰もが応募して選考を受ける機会を得られるよう、求人を作成し、`#new-vacancies` チャンネルで共有する必要があります。
+- マネージャーが職務要件を評価します。求人情報には各職位の定義を記載してください。
+- 提案を承認したマネージャーは、所定の指揮系統に沿って、さらに自分の上司の承認を得る必要があります。
+- [報酬](/handbook/total-rewards/compensation/)と[株式報酬](/handbook/total-rewards/stock-options/#equity-incentive-plans)を再評価します。再評価の結果を盛り込むまで提案書を送らないでください。
+- 異動が決まったら、マネージャーは Slack の `#team-member-updates` チャンネルで発表し、必要な追加のオンボーディングやオフボーディングを開始します。
 
-## 内部異動の開始日 {#internal-transfer-start-date}
+## 社内異動の開始日 {#internal-transfer-start-date}
 
-GitLab チームメンバーが新しい役割に選ばれた場合、マネージャーは合理的で迅速な異動計画について合意する必要があります。通常、最大 4 週間が合理的な期間ですが、会社、影響を受ける人々、プロジェクトの最善の利益となる方法で異動を完了する判断を行うべきです。
+GitLab チームメンバーが新しいポジションに選ばれたら、双方のマネージャーは、無理なく速やかに異動できる計画を立てて合意しましょう。通常は 4 週間以内が目安ですが、会社、関係者、プロジェクトにとって何が最善かを考えて異動の進め方を判断してください。
 
-合意された異動日は、現在のマネージャー、新しいマネージャー、異動するチームメンバー間で異動日が整合するように、Greenhouse のオファーレターに反映されるべきです。これは、両方のチームが計画を立て成功への準備を整えるために不可欠です。バックフィルが採用される間、退職するチームメンバーの作業負荷をカバーするために、チームメンバーの以前のチームがシャッフルすることが通常であることに注意することが重要です。これは、スムーズで迅速な異動と前向きなチームメンバー体験を確保するためです。開始日について整合する際、開始日を選択する際に[ペイロール整合性](/handbook/hiring)も考慮してください。
+現在のマネージャー、新しいマネージャー、異動する本人の認識をそろえるため、合意した異動日を Greenhouse のオファーレターに記載しましょう。両チームが計画を立て、準備を整えるうえで欠かせません。通常、後任を採用するまでの間、異動する人の業務を引き継げるよう分担を調整するのは異動元のチームです。こうすることで本人が気持ちよく、円滑かつ速やかに異動できます。開始日を決める際は、[給与計算の日程](/handbook/hiring)も考慮してください。
 
-異動を遅らせることは、異動する個人にとって良いチームメンバー体験を確保するために避けるべきですが、不可抗力により異動日を延期する必要がある場合、両方のマネージャーがチームメンバーに伝える新しい異動日について合意する必要があります。
+本人が気持ちよく異動できるよう、延期はできるだけ避けましょう。やむを得ず延期する場合は、双方のマネージャーが新たな異動日に合意したうえで、本人に伝える必要があります。
 
-## 部門異動 マネージャー主導 {#department-transfers-manager-initiated}
+## マネージャーが提案する部門異動 {#department-transfers-manager-initiated}
 
-すべての異動は最終的にチームメンバーが開始する必要があります。
+どの異動でも、最終的にはチームメンバー本人が手続きを開始するのが望ましいです。
 
-- 応募プロセス中、採用マネージャーがチームメンバーの現在のマネージャーと透明であることを強く推奨します。そうすることで、現在のマネージャーが異動の計画を立てるための最大限の時間が確保され、全体のプロセスがスピードアップされます。
-- 採用マネージャーは、潜在的に興味のあるすべての候補者を引き付けるために、`#new-vacancies` Slack チャンネルにオープン役割を投稿する必要があります。
-- 最初にマネージャーと話さずに潜在的な候補者に直接連絡することは強く非推奨です。採用マネージャーは、透明性と認識を確保するために、現在のマネージャーのチームメンバーに連絡する意図を共有する必要があります。
+- 選考中は、採用マネージャーが応募者の現在のマネージャーに状況を率直に伝えることを強くお勧めします。現在のマネージャーが異動の計画を立てる時間を最大限に確保でき、手続き全体も早く進みます。
+- 関心がありそうな候補者全員に応募を呼びかけられるよう、採用マネージャーは Slack の `#new-vacancies` チャンネルに求人を掲載しましょう。
+- 候補者のマネージャーに相談せずに本人へ直接連絡することは、極力避けてください。採用マネージャーは、現在のマネージャーが事情を把握できるよう、チームメンバーに連絡する意向を事前に伝えましょう。
 
-### 昇進が考慮されるとき - 同じ職務ファミリー内 {#when-promotion-is-a-consideration---within-same-job-family}
+### 同じ職種区分内で昇進を検討する場合 {#when-promotion-is-a-consideration---within-same-job-family}
 
-自分の[職種](/handbook/hiring/job-description-library/)で 1 つ上のレベルの募集を見つけたら、応募を検討したいことをマネージャーに相談しましょう。たとえば、Intermediate Frontend Engineer が Senior Frontend Engineer の募集を見つけた場合です。
+自分の[職種区分](/handbook/hiring/job-description-library/)で 1 つ上のレベルの募集を見つけたら、応募を検討したいことをマネージャーに相談しましょう。たとえば、Intermediate Frontend Engineer が Senior Frontend Engineer の募集を見つけた場合です。
 
-マネージャーは、昇進準備状況に関連するチームメンバーのパフォーマンスについて正直であることが責任です。マネージャーがチームメンバーが準備ができていると同意する場合、彼らは周期的な昇進キャリブレーションプロセスに従います。彼らがチームメンバーが昇進の準備ができていないと考える場合、彼らはキャリア開発ドキュメントを見直し、チームメンバーと昇進プランに取り組む必要があります。マネージャーは、チームメンバーがこの時点で昇進の準備ができていないこと、および何に取り組む必要があるかを明確にする必要があります。マネージャーとの会話の後、チームメンバーがまだ役割への応募を提出したい場合、彼らは応募し、外部候補者と同じ面接プロセスを経ることができます。リクルーターは、社内面接プロセスが開始される前に、昇進準備状況の会話が行われたことをマネージャーと確認します。
+マネージャーには、本人の実績が昇進に見合うかどうかを率直に伝える責任があります。昇進する準備が整っていると判断した場合は、定期的な昇進の評価調整の手順に従います。まだ準備が整っていないと判断した場合は、本人と一緒にキャリア開発の文書を確認し、昇進に向けた計画を立てます。現時点では昇進の準備が整っていないことと、何に取り組む必要があるかを明確に伝えましょう。話し合った後も本人が希望する場合は、そのポジションに応募して社外の候補者と同じ面接を受けられます。リクルーターは社内面接が始まる前に、昇進の準備状況について本人と話し合ったことをマネージャーに確認します。
 
-### 社内応募者向け - 異なる職務ファミリー {#for-internal-applicants---different-job-family}
+### 社内応募者向け - 異なる職種区分への応募 {#for-internal-applicants---different-job-family}
 
-役割が完全に異なる職務ファミリー内 (自身の部署内、または完全に異なる部署内、たとえば、Product Designer が Product Manager の役割に興味がある場合)、チームメンバーは Greenhouse の GitLab [社内求人掲示板](https://gitlab.greenhouse.io/internal_job_board)に投稿されたものを通じて応募を提出する必要があります。
+たとえば Product Designer が Product Manager のポジションを希望するなど、職種区分がまったく異なる場合は、事業部が同じかどうかにかかわらず、Greenhouse にある GitLab の[社内求人掲示板](https://gitlab.greenhouse.io/internal_job_board)の募集から応募する必要があります。
 
-チームメンバーが応募した後、リクルーターはチームメンバーに連絡して、役割の報酬について連絡を取ります。場合によっては、報酬が現在のものより低いかもしれません。チームメンバーが新しい役割の報酬を理解し同意したら、プロセスを続けられます。
-社内と外部の候補者は、フルスクリーニングコール (上記のように、報酬について議論する短い会話になる) を除き、同じプロセスに従います。ただし、社内応募者が同じ部署にとどまっていて、エグゼクティブレベルの面接がプロセスの一部である場合、エグゼクティブは面接をスキップすることを選択できます。すべての面接フィードバックとノートは、チームメンバーから自動的に隠される社内チームメンバーの Greenhouse プロフィールに捕捉されます。面接が完了した後、社内「リファレンスチェック」が応募者の現在のマネージャーと新しい採用マネージャーによって行われます。
-チームメンバーが社内で異動する希望とキャリアの志向についてマネージャーに通知することが推奨されます。マネージャーは、新しい採用マネージャーからではなく、新しい採用マネージャーが現在のマネージャーにリファレンスを確認する前に、チームメンバーから新しい機会について聞くべきです。
+応募後、リクルーターから本人に連絡し、募集ポジションの報酬について話し合います。現職よりも報酬が下がる場合もあります。本人が新しい職務の報酬を理解し、同意したら、次の手続きに進めます。
+社内応募者には通常のスクリーニング面談に代えて、前述のとおり報酬について短い面談を行います。それ以外の選考手順は社外の候補者と同じです。ただし、同じ事業部内の異動で選考に経営幹部との面接が含まれる場合、その幹部の判断で面接を省略できます。面接のフィードバックやメモはすべて社内応募者の Greenhouse プロフィールに記録され、本人には自動的に非表示となります。面接終了後、異動先の採用マネージャーが応募者の現在のマネージャーに社内の「リファレンスチェック」を行います。
+社内異動の希望や将来のキャリアについて、現在のマネージャーに伝えておくことをお勧めします。異動先の採用マネージャーからの照会で初めて異動の話を聞くことがないよう、リファレンスチェックの前に本人から伝えましょう。
 
-役割について確信が持てない場合は、採用マネージャーとコーヒーチャットをセットアップして自己紹介してください。役割への興味と、空席要件と必要なスキルについてもっと学びたいという願望を表明します。その会話の後に、自分が資格を持っているか、移動を快適に行えると感じない場合、採用マネージャーに、次の機会のために準備ができるよう自分自身を開発するために何ができるかについてのガイダンスを提供するよう依頼してください。採用マネージャーと[学習のためのインターンシップ](/handbook/people-group/learning-and-development/internship-for-learning/)をセットアップすることも可能かもしれません。
+自分に合う職務か迷ったら、採用マネージャーとのコーヒーチャットを設定し、自己紹介をしてください。その職務に関心があり、応募要件や必要なスキルについて詳しく知りたいと伝えます。話を聞いて、要件を満たしていないと感じたり異動に不安が残ったりしたら、次の機会に備えてどんな力を伸ばせばよいか、採用マネージャーに相談してください。採用マネージャーと相談して[学習のためのインターンシップ](/handbook/people-group/learning-and-development/internship-for-learning/)を手配できる場合もあります。
 
-### 社内昇進/異動のアナウンス {#announcing-internal-promotionstransfers}
+### 社内での昇進・異動の発表 {#announcing-internal-promotionstransfers}
 
-[組織変更チェックリスト](/handbook/people-group/promotions-transfers/#organization-change-checklist)が役割を変更するロジスティクスをキックオフすることを目指す一方で、以下のガイドラインは、関与するすべての当事者からの一貫性と整合性を確保するために、社内昇進と移行のコミュニケーションを導くことを意図しています。
+[組織変更チェックリスト](/handbook/people-group/promotions-transfers/#organization-change-checklist)は職務変更の実務に着手するためのものです。以下のガイドラインでは、関係者の認識をそろえ、一貫した形で社内の昇進・異動を伝える方法を説明します。
 
-1. 会社全体のアナウンスの前に、チームメンバーは直近のチームメンバーとニュースを共有する機会を与えられる必要があります。
-1. 昇進には通常エクイティ付与も含まれます。エクイティ付与金額が職務変更レターに記載されていない場合、マネージャーは以下のステップに従って Workday にナビゲートしてチームメンバーにコミュニケートする金額を見つけられます:
-    - Workday にナビゲート
-    - 昇進したチームメンバーのプロフィールに行きます
+1. 全社に発表する前に、まず本人から身近なチームメンバーに知らせる機会を設けましょう。
+1. 昇進には通常、株式の付与も伴います。職務変更通知書に付与額が記載されていない場合、マネージャーは次の手順で Workday から本人に伝える金額を確認できます。
+    - Workday を開きます
+    - 昇進したチームメンバーのプロフィールを開きます
     - 左パネルの `Job` をクリックします
     - 上部のタブから `Worker History` をクリックします
-    - タイトルに `Stock Grant` を含み、昇進の発効日のビジネスプロセスをクリックします。
-    - これにより、イベントを表示する新しいページが開きます。`Stock Grant Details` テーブルまでスクロールダウンして、提案された金額を確認します。
+    - タイトルに `Stock Grant` を含み、発効日が昇進の発効日と一致するビジネスプロセスをクリックします。
+    - イベントの詳細を表示するページが開きます。`Stock Grant Details` の表までスクロールし、提案額を確認します。
 
-**注意してください**: エクイティ付与には取締役会の承認が必要です。コミュニケーションを取る際、マネージャーはこのエクイティ金額が提案された金額であるが、[公式に承認](/handbook/total-rewards/stock-options/#grant-levels)されるのは次の[取締役会ミーティング](/handbook/board-meetings/#board-meeting-schedule)であることを強調するべきです。
+**注意**: 株式の付与には取締役会の承認が必要です。マネージャーは本人に伝える際、その金額はあくまで提案額であり、[正式な承認](/handbook/total-rewards/stock-options/#grant-levels)は早くても次回の[取締役会](/handbook/board-meetings/#board-meeting-schedule)になることを強調してください。
 
-1. `new manager` は `#team-member-updates` Slack チャンネルにアナウンスを投稿する必要があります。これは理想的には (タイムゾーンが許す場合) **候補者が署名した同日**に、[職務変更レター](/handbook/people-group/promotions-transfers/#job-change-letter)への署名に合わせて行うべきです。
-1. 職務変更レターが署名された同日にアナウンスすることが不可能な場合、アナウンスは候補者が署名してから 24 時間以内である必要があります。
-1. この初期アナウンスに続いて、`current manager`は、他の関連するチーム固有のチャンネルでこのアナウンスを行えます。
+1. 新しいマネージャー（`new manager`）は Slack の `#team-member-updates` チャンネルに発表を投稿します。時差の都合がつく限り、候補者が[職務変更通知書](/handbook/people-group/promotions-transfers/#job-change-letter)に**署名した当日**に投稿するのが理想です。
+1. 当日の発表が難しい場合は、候補者が職務変更通知書に署名してから 24 時間以内に発表してください。
+1. 最初の発表が済んだら、現在のマネージャー（`current manager`）は他の関連するチームのチャンネルでも発表できます。
 
-すべての場合のアナウンスは、昇進の背後にある「なぜ」を説明する必要があります。チームメンバーの貢献または実際の昇進ドキュメントをいくつかのポイントで共有することは、透明性を促進し、パフォーマンス期待に関する明確さを提供し、他の人が昇進への道を理解するのを助けます。
+昇進を発表するときは、必ずその理由を説明しましょう。本人の貢献をいくつかの要点にまとめて共有したり、実際に使った昇進に関する文書を共有したりすると、透明性が高まり、期待される成果が明確になって、ほかの人も昇進までの道筋を理解しやすくなります。
 
-注: Total Rewards と People Operations チームは、その役割の一部として情報を更新する管理により昇進または異動を可視化できる場合がありますが、アナウンスが行われるまで昇進/異動についてチームメンバーとコミュニケーションを取ってはなりません。_
+注: Total Rewards と People Operations の両チームは、情報を更新する業務の中で昇進や異動を知る場合がありますが、発表があるまでは本人に昇進や異動の話をしないようにしてください。_
 
 ### People Success と Talent Acquisition チーム向け {#for-people-success--talent-acquisition-team}
 
-空席は、Greenhouse 社内求人掲示板を使用して少なくとも 3 営業日内部に投稿されます。役割が内部に投稿されない場合、新しい役割を受けたチームメンバーの Workday ドキュメントに文書化されたビジネスケースが必要です。詳細については[部門異動](/handbook/people-group/promotions-transfers/#department-transfers)を参照してください。
+求人は Greenhouse の社内求人掲示板に少なくとも 3 営業日掲載します。社内に掲示しなかった場合は、そのポジションに就いたチームメンバーの Workday の文書に、業務上の理由を記録する必要があります。詳細は[部門異動](/handbook/people-group/promotions-transfers/#department-transfers)を参照してください。
 
-詳細は[職務変更レター](/handbook/people-group/promotions-transfers/#job-change-letter)セクションで確認できます。
+詳細は[職務変更通知書](/handbook/people-group/promotions-transfers/#job-change-letter)のセクションで確認できます。
 
 ## 組織変更チェックリスト {#organization-change-checklist}
 
-以前は Career Mobility Issue として知られていた[組織変更チェックリスト](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates/-/blob/main/.gitlab/issue_templates/career_mobility.md)は、チームメンバーが以下の基準のいずれかを満たすときに、彼らのアクセスがレビューされることを確実にするために開かれます:
+チームメンバーが次のいずれかの条件を満たす場合は、アクセス権を確実に見直すため、[組織変更チェックリスト](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates/-/blob/main/.gitlab/issue_templates/career_mobility.md)（旧称 Career Mobility Issue）を作成します。
 
-- マネージャーから個人コントリビューターへの移行 (Workday 内で Mgr+ から IC への管理レベルの減少として定義)
-- チームの移行 (組織変更チェックリストの目的のために、チーム変更はマネージャーとコストセンターの両方の変更として定義)
+- マネージャーから個人コントリビューターへの異動（Workday で管理職レベルが Mgr+ から IC に下がる場合）
+- チームの変更（組織変更チェックリストでは、マネージャーとコストセンターの両方が変わる場合を指します）
 
-管理レベルに移動する個人コントリビューターは、彼らのアクセスがレビューされる必要がある場合とそうでない場合があります。このステップを確認するために、現在のマネージャーと新しいマネージャーに確認してください。アクセスを更新する必要がある場合は、[こちら](/handbook/eta/corporate-it/end-user-services/access-requests/access-requests/)に文書化された AR プロセスに従ってください。
+個人コントリビューターから管理職になる場合は、アクセス権の見直しが必要かどうかを現在のマネージャーと新しいマネージャーに確認してください。更新が必要な場合は、[こちら](/handbook/eta/corporate-it/end-user-services/access-requests/access-requests/)に記載された AR の手順に従ってください。
 
-または、チームメンバーが必要なシステムとツールへのアクセスを既に持っている場合、マネージャーは GitLab の[トレーニングプロジェクト](https://gitlab.com/gitlab-com/people-group/Training/-/issues/?sort=created_date&state=opened&first_page_size=100)内にハウスされている 'Becoming a GitLab Manager' と 'Interview Training' Issue を開けます。
+チームメンバーが必要なシステムやツールへのアクセス権をすでに持っている場合、マネージャーは GitLab の[トレーニングプロジェクト](https://gitlab.com/gitlab-com/people-group/Training/-/issues/?sort=created_date&state=opened&first_page_size=100)で「Becoming a GitLab Manager」と「Interview Training」の Issue を作成できます。
 
-- 'Becoming a GitLab Manager' と 'Interview Training' Issue を開くには、GitLab のトレーニングプロジェクトを訪問 -> Issue -> 新規 Issue。
-- 'Description' で指定されたプロジェクトテンプレートを選択し、下部の Create Issue を選択します。
+- 「Becoming a GitLab Manager」と「Interview Training」の Issue を作成するには、GitLab で Training プロジェクト -> Issues -> New Issue の順に進みます。
+- 「Description」で指定のプロジェクトテンプレートを選び、下部の「Create Issue」を選択します。
 
-組織変更チェックリストが必要ない場合 (リクエストは可能):
+次の場合は組織変更チェックリストが不要なこともあります（作成の依頼は可能です）。
 
-- チーム/専門分野の変更だが、アクセスリクエストは不要
+- チームまたは専門分野が変わってもアクセス申請が不要な場合
 
-マネージャーがチームメンバーの役割に組織変更チェックリストが必要だと感じる他の役割変更については、Compass 経由で People Operations チームに連絡してください。
+その他の職務変更で、チームメンバーに組織変更チェックリストが必要かもしれないと判断したマネージャーは、Compass から People Operations チームに連絡してください。
 
-## 組織変更チェックリスト作成プロセス {#organization-change-checklist-creation-process}
+## 組織変更チェックリストの作成手順 {#organization-change-checklist-creation-process}
 
-それぞれのローテーションの [People Operations Specialist](/job-description-library/people-group/people-operations)は、(基準に基づく適格なチームメンバーのために) Workday からアラートを受け取ると組織変更チェックリストを開き、サポートのために移行に割り当てられます。
+条件を満たすチームメンバーについて Workday からアラートが届いたら、当番の [People Operations Specialist](/job-description-library/people-group/people-operations)が組織変更チェックリストを作成し、異動のサポートを担当します。
 
-People Operations Lead は、適格なチームメンバーが組織変更チェックリストを開いたかどうかを確認するために、月次レポートを引きます。
+People Operations Leads は月次レポートを出力し、対象となるチームメンバー全員の組織変更チェックリストが作成されているか確認します。
 
-[組織変更チェックリスト](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates/-/blob/main/.gitlab/issue_templates/career_mobility.md)は、割り当てられた People Operations チームメンバーによって、[自動化された Slack コマンド](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854)を使用して、発効日に、またはマネージャーがチームメンバーの移行の準備を開始できるよう発効日後 3 日以内に作成されます。
+マネージャーが異動の準備に取りかかれるよう、People Operations チームの担当者は、異動の発効日当日またはその後 3 日以内に、[組織変更チェックリスト](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates/-/blob/main/.gitlab/issue_templates/career_mobility.md)を[自動化用の Slack コマンド](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854)で作成します。
 
-確実にする重要な事項:
+必ず次の点を確認してください。
 
-1. 移行発効日から 2 週間の期日を追加します。
-1. 以前のマネージャーと新しいマネージャーが Issue で正しくリストされていることを確認します。
-1. People Operations リストの下にあるすべての該当タスクを完了します。
+1. 期限を異動の発効日から 2 週間後に設定します。
+1. 異動前と異動後のマネージャーが Issue に正しく記載されていることを確認します。
+1. People Operations のリストにある該当タスクをすべて完了します。
 
-## 組織変更チェックリストが最終化された後の重要なタスク {#important-tasks-once-the-organization-change-checklist-has-been-finalized}
+## 組織変更チェックリストの確定後に行う重要なタスク {#important-tasks-once-the-organization-change-checklist-has-been-finalized}
 
-チームメンバーが成功するためのセットアップには、現在のマネージャーと新しいマネージャーの両方によるアクションが必要です:
+チームメンバーが異動先で力を発揮できるよう、現在のマネージャーと新しいマネージャーの双方が次の対応を取る必要があります。
 
-- 必要なシステムと、もはや必要のないシステムのために正しいアクセスリクエストを作成します。
+- 利用が必要になるシステムと不要になるシステムのそれぞれについて、適切なアクセス申請を作成します。
 - 必要なトレーニング Issue を作成します。
-- チームメンバーにチームページ、GitLab プロフィール、Zoom、Slack、LinkedIn などのプロフェッショナルネットワークでタイトルを更新するように思い出させます。関連する場合は、新しい名刺を注文することも思い出させます。
-- 年次報酬レビューの途中の場合、現在のマネージャーと新しいマネージャーが、同期または非同期でフィードバックの引き継ぎを成功裏に手配することが推奨されます。
-- 該当するチームメンバーによるすべての移行タスクは、移行開始日から 2 週間以内に完了する必要があります。
+- チームページ、GitLab プロフィール、Zoom、Slack、LinkedIn などのビジネス向け SNS で肩書きを更新するよう本人に伝えます。該当する場合は、新しい名刺の注文も忘れないように伝えます。
+- 年次報酬レビューの期間中であれば、現在のマネージャーと新しいマネージャーが同期または非同期でフィードバックを確実に引き継ぐことをお勧めします。
+- 関係するチームメンバーは、異動に伴うすべてのタスクを異動開始日から 2 週間以内に完了する必要があります。
 
-## コミッション対象役割の従業員の昇進と異動 {#promotions-and-transfers-of-employees-in-commissionable-roles}
+## コミッションの対象となる職務に就く従業員の昇進と異動 {#promotions-and-transfers-of-employees-in-commissionable-roles}
 
-このセクションでは、[セールスコミッションプラン](https://internal.gitlab.com/handbook/sales/sales-commission/#fy23-sales-commission-policies)を持つ従業員を昇進または異動するために必要なステップを説明します。昇進または異動が発生するとき、セールスマネージャーは、移行中のスムーズな従業員体験を確保するために特定のステップに従うことが重要です。Sales Operations、Sales Finance、Commissions チームは、必要なシステムを更新し、チームメンバーが新しい報酬プランを受け取ることができるよう通知される必要があります。
+このセクションでは、[営業コミッションプラン](https://internal.gitlab.com/handbook/sales/sales-commission/#fy23-sales-commission-policies)の対象者の昇進や異動に必要な手順を説明します。本人が円滑に新しい職務に移れるよう、営業マネージャーは所定の手順に従うことが重要です。必要なシステムを更新し、本人に新しい報酬プランを渡せるよう、Sales Operations、Sales Finance、Commissions の各チームに知らせる必要があります。
 
-**注** これらのステップは、People チームとパートナーシップを組んで昇進と異動に必要な他のすべてのステップに加えてのものです。
+**注** 以下の手順は、People チームと協力して進める通常の昇進・異動の手続きに加えて実施してください。
 
-### 現在のセールスマネージャー向け {#for-the-current-sales-managers}
+### 現在の営業マネージャー向け {#for-the-current-sales-managers}
 
-1. 昇進および/または異動の正しい道を決定します。私たちの[昇進プロセス](/handbook/people-group/promotions-transfers/)はハンドブックにあります。異動の場合、セールス採用チームにオープン役割があるかどうかを確認してください。昇進および/または異動を処理する前に、必要なステークホルダーとプロセスに従っていることを確認します。
-1. Sales Operations に変更を通知し、Salesforce とテリトリーマッピング SSOT を更新できるよう、[テリトリー変更リクエスト Issue](https://gitlab.com/gitlab-com/sales-team/field-operations/sales-operations/issues/new?issuable_template=Territory_Change_Request)を開きます。
+1. 昇進や異動に適した手続きを判断します。[昇進の手順](/handbook/people-group/promotions-transfers/)はハンドブックに記載されています。異動の場合は、Sales の採用チームに募集中のポジションがあるかを確認してください。昇進や異動の処理に入る前に、必要な関係者に連絡し、所定の手順を踏んでいることを確認します。
+1. [担当エリア変更申請の Issue](https://gitlab.com/gitlab-com/sales-team/field-operations/sales-operations/issues/new?issuable_template=Territory_Change_Request)を作成し、Sales Operations に変更を伝えます。これにより、Sales Operations が Salesforce と Territory Mapping SSOT を更新できます。
 
 ### Sales Recruiting 向け {#for-sales-recruiting}
 
-1. Sales Finance に昇進/異動を通知し、Adaptive を更新できるよう、[バックフィルヘッドカウント活用 Issue](https://gitlab.com/gitlab-headcount/sales-headcount/-/blob/master/.gitlab/issue_templates/utilizing_backfill_headcount.md)を開きます。
-1. Issue テンプレートの 'Approval' セクションに示されているように、Sales Finance とセールス Commissions チームの適切なメンバーにタグ付けします。
+1. [欠員補充枠を利用するための Issue](https://gitlab.com/gitlab-headcount/sales-headcount/-/blob/master/.gitlab/issue_templates/utilizing_backfill_headcount.md)を作成し、Sales Finance が Adaptive を更新できるよう、昇進や異動を知らせます。
+1. Issue テンプレートの「Approval」セクションに従い、Sales Finance と Sales Commissions の担当者をタグ付けします。
 
 ### Sales Finance 向け {#for-sales-finance}
 
-1. 昇進/異動を考慮してチームメンバーの Adaptive のプロフィールを更新します。
-1. チームメンバーが昇進/異動した空の役割をバックフィルする要請を開く必要があるかどうかについて、リーダーシップと People チームとパートナーシップを組みます。
+1. 昇進や異動を反映するため、Adaptive でチームメンバーのプロフィールを更新します。
+1. 昇進や異動で空いたポジションの補充を申請する必要があるかどうかを、リーダー層や People チームと一緒に検討します。
 
 ### Sales Commissions 向け {#for-sales-commissions}
 
-1. 毎月、Workday で新規採用、昇進、異動を特定します。
-1. ヘッドカウントの変更について Sales Strategy and Analytics チームに通知するための月次 Issue を作成します。Sales Strategy and Analytics チームは、従業員の採用/昇進/異動日から 4 週間以内に、セールス従業員にクォータ[^1]を割り当てます。
-1. クォータは Commissions チームに提出され、すべてのコミッションが管理および監視される Xactly システムに追加されます。
-1. **新しい**セールスマネージャーに承認とチームメンバーへのリリースのために新しい報酬プランを発行します。
+1. 毎月、Workday で新規採用者、昇進者、異動者を確認します。
+1. 毎月 Issue を作成し、Sales Strategy and Analytics チームに人員の変動を知らせます。同チームは、営業担当者の入社日、昇進日、異動日から 4 週間以内に、その人のクォータ[^1]を割り当てます。
+1. クォータは Commissions チームに提出されます。同チームは、すべてのコミッションを管理・監視するシステム Xactly にクォータを登録します。
+1. **新しい**営業マネージャーに新しい報酬プランを発行し、承認のうえで本人に渡してもらいます。
 
-[^1]: 会計年度計画中、Sales Strategy and Analytics は Sales Management と緊密に協働して、さまざまなセールステリトリーすべてに値 (フルクォータ) を割り当てます。新しいセールス従業員が参加するとき、ASM は彼らにテリトリーを割り当て (この時点で、事前に決定された値があります)、Sales Commissions は従業員の開始日と役割に基づいて[ランプスケジュール](https://internal.gitlab.com/handbook/sales/sales-commission/#month-1-ramp-schedule)を適用して、彼らが運ぶクォータに到達します。
+[^1]: 会計年度の計画を立てる際、Sales Strategy and Analytics は Sales Management と緊密に連携し、すべての営業担当エリアに目標値（フルクォータ）を設定します。新しい営業担当者が加わると、ASM は目標値が決まっているエリアをその人に割り当てます。Sales Commissions は、本人の業務開始日と職務に応じて[目標を段階的に引き上げるスケジュール](https://internal.gitlab.com/handbook/sales/sales-commission/#month-1-ramp-schedule)を適用し、実際に本人が担うクォータを算出します。
 
-## チームメンバー向け: 新しいマネージャーへの移行 {#for-team-members-transitioning-to-a-new-manager}
+## チームメンバー向け - マネージャーが変わるとき {#for-team-members-transitioning-to-a-new-manager}
 
-GitLab には、昇進、ラテラル異動、会社の再編、マネージャーの辞職など、チームメンバーがマネージャーを変更する原因となるいくつかの状況があります。新しいマネージャーとの新しい関係を構築するプロセスは時に不確実になる可能性がありますが、この移行プロセスをスムーズに進めるためのリソースがあります:
+GitLab では、昇進、同一等級での異動、組織再編、マネージャーの退職など、さまざまな理由でマネージャーが変わることがあります。新しいマネージャーと関係を築いていく中で不安を感じることもあるかもしれません。円滑に引き継ぎを進めるために、次の方法が役立ちます。
 
-- [1-1 の移行](/handbook/leadership/1-1/#transitioning-1-1s)は、マネージャー移行の非常に重要な部分です。これにより、新しいマネージャーが重要な議論、成果物などについて最新の状態になり、この情報が移行で失われないことを確実にします。
-- [組織変更チェックリスト引き継ぎテンプレート](https://docs.google.com/document/d/1iRbmS518CDjmhZEjvkaibqR1g0angWE83sWvtlH-elE/edit#heading=h.5ahg1o4v53q7)は、達成、強み、育成領域などが、今後すべて証拠とともに捕捉されることを確実にするのに役立ちます。これにより、キャリア開発の進捗が継続し、マネージャー変更で失われないようにします。
-- 最新の 360 フィードバックレビューと最新のパフォーマンスレビューを新しいマネージャーと共有することは、強みと改善領域について整合し、両方を発展させるためにパートナーシップを組む方法を議論する素晴らしい方法でもあります。
+- マネージャーが変わる際には、[1 対 1 の面談の引き継ぎ](/handbook/leadership/1-1/#transitioning-1-1s)が非常に重要です。これまでの重要な話し合いや成果物などの最新状況を新しいマネージャーに伝え、引き継ぎの際に情報が抜け落ちるのを防ぎます。
+- [組織変更チェックリストの引き継ぎテンプレート](https://docs.google.com/document/d/1iRbmS518CDjmhZEjvkaibqR1g0angWE83sWvtlH-elE/edit#heading=h.5ahg1o4v53q7)を使うと、これまでの成果や強み、今後伸ばすべき点などを根拠とともに漏れなく記録できます。マネージャーが変わっても、それまでの積み重ねを生かしてキャリア開発を続けられます。
+- 直近の 360 度フィードバックと業績評価の結果を新しいマネージャーと共有するのも効果的です。自分の強みと改善点について認識をそろえ、強みを伸ばしながら課題に取り組むためにどんな協力が得られるかを話し合えます。
 
-## マネージャー向け: チームメンバーをあなたのチームに移動 {#for-managers--moving-a-team-member-to-your-team}
+## マネージャー向け - 異動してくるチームメンバーを迎えるとき {#for-managers--moving-a-team-member-to-your-team}
 
-新しいチームメンバーがあなたのチームに移動するとき、上記の「新しいマネージャーへの移行」の項目に加えて、新しいマネージャーが考慮すべきいくつかの追加事項があります。
+チームに新しいメンバーを迎えるマネージャーは、上記の「マネージャーが変わるとき」に加え、次の点も考慮してください。
 
-- 以前のマネージャーと新しいマネージャーの間で機密トピックの初期 `confidential handover` を行います (以前のマネージャー、新しいマネージャー、チームマネージャーとの 1-1-1 とは別)。
-- この `confidential handover` を定期的に (おそらく移行後 2 週、4 週、6 週) 行います。これにより、初期の質問と考慮事項だけでなく、新しいものが発生したときにも出てくることができます。
-- この引き継ぎには、機密で 1-1-1 では議論されなかったタレントアセスメント計画のために必要な情報を含めます。
-- 新しい直属の部下が次の 6 か月で昇進する可能性がある場合、以前のマネージャーからサポートする情報の引き継ぎを必ず行い、1-1-1 で議論された情報と `confidential handover` で議論された機密情報の両方を含めて、これを推進する DRI になります。
+- 機密事項については、まず前任と後任のマネージャーの間で非公開の引き継ぎ（`confidential handover`）を行います（前任のマネージャー、後任のマネージャー、チームマネージャーによる 1-1-1 とは別に行います）。
+- この `confidential handover` は定期的に行います（たとえば異動から 2 週間後、4 週間後、6 週間後）。こうすれば、当初の疑問や検討事項に加えて、後から生じた疑問や検討事項もその都度取り上げられます。
+- タレントアセスメントの計画に必要な情報のうち、機密性が高く 1-1-1 で話し合わなかった内容も引き継ぎます。
+- 新たに直属の部下になる人が今後 6 ヶ月以内に昇進の候補になりそうな場合は、昇進を裏付ける情報を必ず前任のマネージャーから引き継ぎ、DRI として昇進に向けた取り組みを進めてください。1-1-1 で話し合った内容と、`confidential handover` で扱った機密情報の両方を引き継いでください。
 
-## チームメンバー向け: 役割変更後のタイトルの更新 {#for-team-members-updating-your-title-after-a-role-change}
+## チームメンバー向け - 職務変更後の肩書きの更新 {#for-team-members-updating-your-title-after-a-role-change}
 
-新しいタイトル変更を反映するために、いくつかの場所でプロフィールを更新する必要があります。以下に限定されません:
+新しい肩書きを反映するため、以下をはじめとする複数の場所でプロフィールを更新する必要があります。
 
 - [GitLab プロフィール](https://gitlab.com/-/user_settings/profile)
 - [GitLab チームページ](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master/data/team_members/person)
-- [Zoom プロフィール](https://zoom.us/profile) (Zoom web で更新)
-- [Slack プロフィール](/handbook/tools-and-tips/slack/#profile) (Slack 内で更新)
-- Gmail 署名 (Gmail 内で更新)、[ガイドライン](/handbook/tools-and-tips/#email-signature)を参照
-- 採用に参加する場合は、[ガイドプロフィール](https://app.guide.co/account/profile)
-- ハンドブック: README と他の静的タイトルエントリ (存在する場合)。
+- [Zoom プロフィール](https://zoom.us/profile)（ウェブ版の Zoom で更新）
+- [Slack プロフィール](/handbook/tools-and-tips/slack/#profile)（Slack 内で更新）
+- Gmail の署名（Gmail 内で更新）は[ガイドライン](/handbook/tools-and-tips/#email-signature)を参照
+- 採用に携わっている場合は [Guide のプロフィール](https://app.guide.co/account/profile)
+- ハンドブック内の自分の README や、他に肩書きを直接記載している箇所（ある場合）。
 
 フィールドチーム向け:
 
-- 必要に応じて、[名刺](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/frequently_requested/#ordering-business-cards)。
+- [名刺](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/frequently_requested/#ordering-business-cards)（必要な場合）。
 - GitLab コミュニティプラットフォーム: [Forum](/handbook/marketing/product-and-technical-marketing/developer-advocacy/tools-and-platforms/forum/)、[Discord](/handbook/marketing/product-and-technical-marketing/developer-advocacy/tools-and-platforms/discord/)
-- 講演活動のための略歴/履歴書 (Sessionize など)
-- ソーシャルメディアプラットフォーム (LinkedIn、X、Fediverse、Reddit など)
+- 講演用の略歴や履歴書（Sessionize など）
+- ソーシャルメディア（LinkedIn、X、Fediverse、Reddit など）
 
 ## 脚注 {#footnotes}

@@ -11,15 +11,15 @@ lastmod: "2026-10-16T19:52:00+02:00"
 
 ## Tech Stack のプロセスは Compass に移行しました {#tech-stack-process-has-now-moved-to-compass}
 
-**Tech Stack の管理プロセス全体は、10 月 22 日 (水) に正式に Compass へ移行しました**。
+**Tech Stack の管理プロセス全体は、10 月 22 日（水）に正式に Compass へ移行しました**。
 
-- システム情報は現在 [Compass 上の Tech Stack](https://app.serval.com/new-request) にあります。Tech Stack にはこちらからアクセスできます - [Tech Stack](https://techstack.gtlb.com)。
+- 現在、システム情報は [Compass 上の Tech Stack](https://app.serval.com/new-request)で管理しています。[Tech Stack](https://techstack.gtlb.com)にはこちらからアクセスできます。
 
-### 既存のマージリクエストがありますか? {#have-an-existing-merge-request}
+### 既存のマージリクエストがありますか？ {#have-an-existing-merge-request}
 
 - 心配は不要です。進捗状況に応じて、変更を完了し、[Tech Stack](https://techstack.gtlb.com)に反映します。
 
-### 新しいマージリクエストを作成する予定ですか? {#planning-to-create-a-new-merge-request}
+### 新しいマージリクエストを作成する予定ですか？ {#planning-to-create-a-new-merge-request}
 
 MR を提出する代わりに、新しい **Tech Stack 更新フォーム** をご利用ください。
 
@@ -27,133 +27,133 @@ MR を提出する代わりに、新しい **Tech Stack 更新フォーム** を
 
 ## 定義とアクセス {#definition-and-access}
 
-Tech Stack は、事業を支えるために GitLab が現在使用しているすべてのテクノロジーのリストです。すべての部門で使用されるシステム、アプリケーション、ツール、データに加えて、ビジネス目的/説明、オーナー、プロビジョナー、アクセスチーム、その他の関連属性が記載されています。
+Tech Stack は、GitLab が現在業務に使用している技術の一覧です。各部門で使っているシステム、アプリケーション、ツール、データを網羅し、業務上の用途や概要、責任者、アクセス権の付与担当者、利用するチームなどの情報を掲載しています。
 
-[Tech Stack](https://techstack.gtlb.com)は現在、すべてのシステム情報および変更の公式な単一情報源となっています。次の経路でアクセスできます。
+現在、すべてのシステム情報とその変更内容は、唯一の公式な情報源である [Tech Stack](https://techstack.gtlb.com)に集約されています。次のいずれかの方法でアクセスできます。
 
 - **Okta → Compass → New Request → Service Catalog → Tech Stack Update**
 - [Tech Stack](https://techstack.gtlb.com)にアクセスする
 
 多くのアプリケーションには **[Tech Stack ガイド](/handbook/business-technology/tech-stack-guide/)** があり、各アプリの使われ方や実装方法を理解できます。
 
-Tech Stack の [Jupyter Notebook ビュー](https://colab.research.google.com/drive/1C0sikfvoY46p2-dbYNtHwo77VJLixCe2?usp=sharing) を使うと、データのフィルタリングや CSV、JSON、Markdown 形式へのエクスポートが可能です。
+Tech Stack の [Jupyter Notebook ビュー](https://colab.research.google.com/drive/1C0sikfvoY46p2-dbYNtHwo77VJLixCe2?usp=sharing)では、データを絞り込んだり、CSV、JSON、Markdown 形式でエクスポートしたりできます。
 
 ## 役割と責任 {#roles-and-responsibilities}
 
 |役割|責任|
 |----------|------------------------------|
-|システムのビジネスオーナーおよびテクニカルオーナー|Tech Stack データの完全性と正確性に対する説明責任を負う。[Tech Stack の更新](/handbook/business-technology/tech-stack-applications/#tech-stack-updates) を処理する。システム関連の問い合わせと管理の一次窓口となる。|
-|IT Business Technology| Tech Stack の Code Owner。サポートシステムについてビジネスオーナーおよびテクニカルオーナーに助言する。 |
-|Security Risk|新規および既存システムの Tech Stack 更新を支援する。これには [ビジネス影響度分析](/handbook/security/security-assurance/security-risk/storm-program/business-impact-analysis/) の実施も含まれる。|
+|各システムの Business Owner と Technical Owner|Tech Stack のデータに漏れや誤りがないよう責任を負い、[Tech Stack の更新](/handbook/business-technology/tech-stack-applications/#tech-stack-updates)を処理します。システムに関する問い合わせや管理の一次窓口も務めます。|
+|IT Business Technology| Tech Stack の Code Owners として、システムのサポートについて Business Owner と Technical Owner に助言します。 |
+|Security Risk|新規および既存システムの[事業影響度分析](/handbook/security/security-assurance/security-risk/storm-program/business-impact-analysis/)を含め、Tech Stack の更新を支援します。|
 
 ## Tech Stack の定義 {#tech-stack-definitions}
 
-- **ビジネスオーナー**: ツールに関する予算と意思決定のすべてを担う個人 (複数の場合あり)。ツールがどのように、誰によって使われるかを定義します。通常はツールに `Owner` としてのログインアクセスを持ちますが、すべての場合でログインアクセスが必須というわけではありません。このフィールドには、チームではなく必ず個人の名前を記載してください。
-- **テクニカルオーナー**: システムの性質によっては、ビジネスオーナーと同じ場合があります。たとえば、一元管理されておらず、設定がほとんど必要ないシステムなどです。中央集権的に管理されている、あるいは設定が多いシステムの場合、テクニカルオーナーは、アプリケーションのアーキテクチャや機能 (扱うデータの種類を含む)、GitLab に対する全体的な重要度や影響を理解している人物です。テクニカルオーナーは通常、ツールの `administrators` です。これには、ツールのアクセスをプロビジョニング/デプロビジョニングする管理者権限を持つすべての人、および/またはツールを管理するために必要な技術的専門性を持つ人が含まれます。
-- **プロビジョナー/デプロビジョナー**: ツールへのチームメンバーのアクセスを付与・削除する責任者。ハンドブックに記載されるすべてのツールには、少なくとも 2 名のプロビジョナー/デプロビジョナーを指名する必要があります。プロビジョナーは Slack では `@provisioners` ハンドルで、GitLab では `@tech-stack-provisioner` ハンドルでグループとして連絡できます。
+- **Business Owner**：ツールに関するすべての予算と意思決定に責任を持つ人です。複数人で担当する場合もあります。誰がどのようにツールを使うかは Business Owner が定めるのが望ましいです。通常は `Owner` としてログインできますが、ログイン権限が不要な場合もあります。この欄にはチーム名を使わず、必ず個人名を記載してください。
+- **Technical Owner**：一元管理していないシステムや、設定がほとんど、あるいはまったく不要なシステムなど、システムの性質によっては Business Owner が兼任する場合があります。一元管理しているシステムや設定項目が多いシステムでは、アプリケーションの構成、機能（扱うデータの種類を含む）、GitLab にとっての重要性や影響の大きさを理解している人が担当します。通常、Technical Owner はツールの `administrators` です。アクセス権を付与・取り消しできる管理者権限を持つ人も、ツールの管理に必要な専門知識を持つ人も全員含まれます。
+- **Provisioner/Deprovisioner**：チームメンバーにツールへのアクセス権を付与したり、その権限を取り消したりする担当者です。ハンドブックには、ツールごとに少なくとも 2 名の担当者を記載することをお勧めします。Provisioner 全員に連絡するには、Slack では `@provisioners`、GitLab では `@tech-stack-provisioner` を使います。
 
 ## Tech Stack の更新 {#tech-stack-updates}
 
-Tech Stack のすべての変更は、Compass の **[Tech Stack 更新フォーム](https://app.serval.com/new-request)** を使って提出する必要があります。
+Tech Stack の変更はすべて、Compass の **[Tech Stack 更新フォーム](https://app.serval.com/new-request)** から申請する必要があります。
 
 ### Tech Stack 更新リクエストの提出方法 {#how-to-submit-a-tech-stack-update-request}
 
 1. **Compass → New Request → Service Catalog → Tech Stack Update** にアクセスします。
-2. Compass で Service Catalog セクション配下の **[Tech Stack 更新フォーム](https://app.serval.com/new-request)** を開きます。
+2. Compass で Service Catalog セクションにある **[Tech Stack 更新フォーム](https://app.serval.com/new-request)** を開きます。
 3. フォームが読み込まれたら、**「What can we help you with?」** から該当するオプションを選択します。
-   選択内容に応じて適切なフォローアップ質問が自動的に表示されます。
+   選択内容に応じて追加の質問が自動的に表示されます。
 
-4. 必要な詳細をすべて入力し、リクエストを送信します。
+4. 必須項目をすべて入力し、リクエストを送信します。
 
 ### 処理とワークフロー {#processing--workflow}
 
-- すべてのリクエストは Compass を介してルーティングされます。
-- **Corporate IT Team / IT EntApps Team** がエントリーをレビュー、検証、更新します。
-- オーナーシップの役割は変わりません。引き続き、各システムのビジネスオーナー、テクニカルオーナー、プロビジョナーを指定します。
+- Compass がすべてのリクエストを担当者に振り分けます。
+- **Corporate IT Team / IT EntApps Team** が登録内容をレビューして検証し、必要に応じて更新します。
+- 責任者の役割は変わりません。引き続きシステムごとに Business Owner、Technical Owner、Provisioner を指定します。
 
-### **Tech Stack にはどのようなデータが格納されますか?** {#what-data-lives-in-the-tech-stack}
+### **Tech Stack にはどのようなデータが格納されますか？** {#what-data-lives-in-the-tech-stack}
 
 Tech Stack を更新する際は、以下の手順に従い、各フィールドに正しい種類のデータを入力してください。
 
 | フィールド | データの種類 | 入力内容 | 入力責任者 |
 | ------ | ------ |------ |------ |
-| title | テキスト | Tech Stack に追加するシステムの名称。ツールに紐づく正式かつ正確なブランド名を入力してください。例: "[Zendesk](https://www.zendesk.com/) (ZenDesk ではない)" | MR 作成者および貢献者 |
-| team_member_baseline_entitlement | ブール値* | ベースラインエンタイトルメントとは、**全** GitLab チームメンバーがアクセスできるシステムを指します。例: "Zoom"。Tech Stack のほとんどのシステムはベースラインエンタイトルメントではありません。 | MR 作成者および貢献者 |
-| description | テキスト/Markdown | システムのビジネス目的。システムが何のために使われているかについての追加情報を提供できるハンドブックページや Web サイトへのリンクを追加してください。例: "[ContractWorks](https://www.contractworks.com/) は契約管理ソフトウェアです。[このプロセス](/handbook/legal/vendor-contract-filing-process/) は、契約や関連するベンダードキュメントを完全締結後にファイリングするために使用します。" | MR 作成者および貢献者 |
-| access_to | テキスト | このシステムへのアクセスを必要とする個人またはチームを定義。例: Strategic Marketing および Product Managers | MR 作成者および貢献者 |
-| provisioner | シングルクォート付きテキスト、GitLab ユーザー名 | このシステムへのアクセスのプロビジョニング担当者のユーザー名をカンマ区切りで追加。1 つのツールにつき少なくとも 2 名のプロビジョナーを記載する必要があります。例: '`@username`, `@username1`' | MR 作成者および貢献者 |
-| deprovisioner | シングルクォート付きテキスト、GitLab ユーザー名 | このシステムからのアクセス削除担当者のユーザー名をカンマ区切りで追加。1 つのツールにつき少なくとも 2 名のデプロビジョナーを記載する必要があります。チームメンバーはプロビジョナーとデプロビジョナーを兼任できます。例: '`@username`, `@username1`' | MR 作成者および貢献者 |
-| group_owner | テキスト | ツールのグループオーナー (チーム/部門/機能) を追加。例: Infrastructure | MR 作成者および貢献者 |
-| group_owner_slack_channel | テキスト | グループオーナーへ支援を依頼できる Slack チャンネルを追加。例: #infrastructure_platforms | MR 作成者および貢献者 |
-| business_owner | テキスト | ビジネスオーナーは、ツールに関する予算と意思決定のすべてを担う個人 (複数の場合あり) です。ツールがどのように、誰によって使われるかを定義します。通常はツールに `Owner` としてのログインアクセスを持ちますが、すべての場合でログインアクセスが必須というわけではありません。このフィールドには、チームではなく必ず個人の名前を記載してください。例: Jane Doe, John Doe | MR 作成者および貢献者 |
-| technical_owner | テキスト | テクニカルオーナーは、ツールのすべての `administrators` です。これには、ツールのアクセスをプロビジョニング/デプロビジョニングする管理者権限を持つすべての人、および/またはツールを管理するために必要な技術的専門性を持つ人が含まれます。例: Jane Doe, John Doe。システムに管理者機能を必要としない/有さないケースについては、[上記のガイダンス](/handbook/business-technology/tech-stack-applications/#tech-stack-definitions) を参照してください。 | MR 作成者および貢献者 |
-| data_classification | テキスト (Red, Orange, Yellow, Green) または Unknown** | Security チームによって決定されます。このプロセスが完了するまでは `null` のままにしておいてください。[データ分類標準](/handbook/security/policies_and_standards/data-classification-standard/) について詳細を確認できます。| Security Risk |
-| authentication_method | テキスト (Okta SWA, Okta SAML, ID とパスワード, その他) または Unknown** | システムにアクセスするための認証方式。[SWA](https://help.okta.com/en-us/content/topics/apps/apps_overview_of_managing_apps_and_sso.htm)、[SAML](https://support.okta.com/help/s/article/okta-saml?language=en_US)、または直接アクセス (メールとパスワードのログイン) などその他の方式があります。 | MR 作成者および貢献者 |
-|critical_systems_tier|テキスト (Tier 1 Mission Critical, Tier 2 Business Critical, Tier 3 Business Operational, Tier 4 Administrative, TBD) または Unknown**|このフィールドは、GitLab の [重要システム階層定義](/handbook/security/security-assurance/security-risk/storm-program/critical-systems/) に基づいてシステムを分類します。重要システム階層の割り当ては、[ビジネス影響度分析](/handbook/security/security-assurance/security-risk/storm-program/business-impact-analysis/) (BIA) アンケートの完了に依存します。Security Risk Team は、システムを Tech Stack に追加する時点で BIA がまだ完了していない場合、BIA の完了を調整します。|Security Risk|
-| collected_data | テキスト または Unknown** | ツールによって収集されるデータ | MR 作成者および貢献者 |
-| employee_or_customer_facing_app | テキスト (employee, customer) | アクセスが GitLab チームメンバーに限定される場合は `employee` を追加してください。アクセスが外部関係者にも付与可能な場合は `customer` を追加してください。 | MR 作成者および貢献者 |
-| notes | テキスト または Unknown** | 他のフィールドで捕捉されないシステムに関する追加の関連情報。例: 実装とロールアウト用の GitLab Epic など。 | 任意, MR 作成者および貢献者 |
-| handbook_link | テキスト/Markdown または Unknown** | 機能とシステム情報を含む `Tech Stack Guide` ハンドブックページへのリンク。例: "Marketing ハンドブックには [Marketo Tech Stack ガイド](/handbook/marketing/marketing-operations/marketo/tech-stack-guide-marketo/) が掲載されています。" | 任意, MR 作成者および貢献者 |
-| external_link | テキスト/Markdown または Unknown** | アプリの公式 Web サイトへのリンク。例: "[ContractWorks](https://www.contractworks.com/)" | 任意, MR 作成者および貢献者 |
-| google_group | テキスト または Unknown** | Okta 経由でシステムへのアクセスを管理するために使用される Google グループ | 任意, MR 作成者および貢献者 |
-| accessibility | ブール値 | アプリケーションはアクセシビリティ機能をサポートしていますか? Yes または No を選択してください。(既存アプリケーションには一時的に "TBD" が設定されています) | MR 作成者および貢献者 |
-| accessibility_description | テキスト | アクセシビリティ機能を有効化する、または有効化リクエストを送信する手順を記載します。(ハンドブックページやリクエスト入口へのリンクを含めることもできます) | MR 作成者および貢献者 |
-| now_id | テキスト/ServiceNow ID | ServiceNow 用の連携 ID。EntApps エンジニアが入力するので空欄にしてください。 | 貢献者, ServiceNow エンジニア |
+| title | テキスト | Tech Stack に追加するシステムの名称。ツールの正式なブランド名を省略せず、表記を正確に入力してください。例：「ZenDesk」ではなく「[Zendesk](https://www.zendesk.com/)」 | MR 作成者および貢献者 |
+| team_member_baseline_entitlement | ブール値* | ベースライン権限の対象は、GitLab の **すべての** チームメンバーにアクセス権が付与されるシステムです。Zoom がその一例です。Tech Stack の大半のシステムは対象外です。 | MR 作成者および貢献者 |
+| description | テキスト/Markdown | システムの業務上の用途を記載し、用途を詳しく説明したハンドブックページや Web サイトへのリンクを追加してください。例：「[ContractWorks](https://www.contractworks.com/)は契約管理ソフトウェアです。契約の締結が完了したら、[この手順](/handbook/legal/vendor-contract-filing-process/)で契約書や関連するベンダーの書類を保管します。」 | MR 作成者および貢献者 |
+| access_to | テキスト | このシステムへのアクセスを必要とする個人またはチームを記載してください。例：Strategic Marketing および Product Managers | MR 作成者および貢献者 |
+| provisioner | シングルクォート付きテキスト、GitLab ユーザー名 | このシステムへのアクセス権を付与する担当者のユーザー名をカンマ区切りで入力してください。ツールごとに少なくとも 2 名の Provisioner を記載する必要があります。例： '`@username`, `@username1`' | MR 作成者および貢献者 |
+| deprovisioner | シングルクォート付きテキスト、GitLab ユーザー名 | このシステムへのアクセス権を取り消す担当者のユーザー名をカンマ区切りで入力してください。ツールごとに少なくとも 2 名の Deprovisioner を記載する必要があります。同じチームメンバーが Provisioner と Deprovisioner を兼任できます。例： '`@username`, `@username1`' | MR 作成者および貢献者 |
+| group_owner | テキスト | ツールの担当組織（チーム、部門、職能別組織）を記入してください。例：Infrastructure | MR 作成者および貢献者 |
+| group_owner_slack_channel | テキスト | 担当組織にサポートを依頼できる Slack チャンネルを記入してください。例：#infrastructure_platforms | MR 作成者および貢献者 |
+| business_owner | テキスト | Business Owner は、ツールに関するすべての予算と意思決定に責任を持つ人です。複数人で担当する場合もあります。誰がどのようにツールを使うかは Business Owner が定めるのが望ましいです。通常は `Owner` としてログインできますが、ログイン権限が不要な場合もあります。この欄にはチーム名を使わず、必ず個人名を記載してください。例：Jane Doe, John Doe | MR 作成者および貢献者 |
+| technical_owner | テキスト | ツールの `administrators` 全員が Technical Owner です。アクセス権を付与・取り消しできる管理者権限を持つ人も、ツールの管理に必要な専門知識を持つ人も全員含まれます。例：Jane Doe, John Doe。管理者の役割が不要なシステムや、その役割がないシステムについては、[上記の説明](/handbook/business-technology/tech-stack-applications/#tech-stack-definitions)を参照してください。 | MR 作成者および貢献者 |
+| data_classification | テキスト (Red, Orange, Yellow, Green) または Unknown** | Security チームが分類を決定するまでは `null` のままにしてください。詳しくは[データ分類標準](/handbook/security/policies_and_standards/data-classification-standard/)を参照してください。| Security Risk |
+| authentication_method | テキスト (Okta SWA, Okta SAML, ID and password, other) または Unknown** | システムへのアクセスに使う認証方式です。[SWA](https://help.okta.com/en-us/content/topics/apps/apps_overview_of_managing_apps_and_sso.htm)、[SAML](https://support.okta.com/help/s/article/okta-saml?language=en_US)、直接アクセス（メールアドレスとパスワードでログイン）などがあります。 | MR 作成者および貢献者 |
+|critical_systems_tier|テキスト (Tier 1 Mission Critical, Tier 2 Business Critical, Tier 3 Business Operational, Tier 4 Administrative, TBD) または Unknown**|GitLab の[重要システムの階層定義](/handbook/security/security-assurance/security-risk/storm-program/critical-systems/)に基づいてシステムを分類します。階層を割り当てるには、[事業影響度分析](/handbook/security/security-assurance/security-risk/storm-program/business-impact-analysis/)（BIA）のアンケートへの回答を完了する必要があります。システムを Tech Stack に追加する時点で BIA が済んでいない場合は、Security Risk Team が完了に向けて調整します。|Security Risk|
+| collected_data | テキストまたは Unknown** | ツールによって収集されるデータ | MR 作成者および貢献者 |
+| employee_or_customer_facing_app | テキスト (employee, customer) | GitLab チームメンバーだけがアクセスできる場合は `employee`、社外の人にもアクセス権を付与できる場合は `customer` と入力してください。 | MR 作成者および貢献者 |
+| notes | テキストまたは Unknown** | 他の欄に記載していないシステムの補足情報を記入します。たとえば、導入や展開に使う GitLab のエピックなどです。 | 任意、MR 作成者および貢献者 |
+| handbook_link | テキスト/Markdown または Unknown** | 機能やシステムの情報を掲載したハンドブックの `Tech Stack Guide` ページへのリンク。例：「Marketing ハンドブックには [Marketo Tech Stack ガイド](/handbook/marketing/marketing-operations/marketo/tech-stack-guide-marketo/)が掲載されています。」 | 任意、MR 作成者および貢献者 |
+| external_link | テキスト/Markdown または Unknown** | アプリの公式 Web サイトへのリンク。例：[ContractWorks](https://www.contractworks.com/) | 任意、MR 作成者および貢献者 |
+| google_group | テキストまたは Unknown** | Okta 経由でシステムへのアクセスを管理するために使う Google グループ | 任意、MR 作成者および貢献者 |
+| accessibility | ブール値 | アプリケーションがアクセシビリティ機能に対応しているかどうかに応じて、Yes または No を選択してください（既存のアプリケーションには暫定的に「TBD」が設定されています）。 | MR 作成者および貢献者 |
+| accessibility_description | テキスト | アクセシビリティ機能を有効にする手順、または有効化を申請する手順を記載します（ハンドブックページや申請窓口へのリンクも記載できます）。 | MR 作成者および貢献者 |
+| now_id | テキスト/ServiceNow ID | ServiceNow との連携用 ID です。EntApps Engineer が入力するので空欄にしてください。 | 貢献者、Service Now Engineer |
 
 - *ブール値の場合、`true` または `false` のいずれかを明示的に入力する必要があります。
 - **Unknown: 情報が不明な場合は、フィールドを空欄にせず、代わりに `null` と入力してください。
 
 ### Tech Stack への新規システムの追加 {#adding-a-new-system-to-the-tech-stack}
 
-新規システムを Tech Stack に追加するプロセスは、完全に Compass へ移行しました。`tech_stack.yml` ファイルへのマージリクエスト作成ではなく、以下のプロセスに従ってください。
+新しいシステムを Tech Stack に追加する手続きは、すべて Compass に移行しました。`tech_stack.yml` ファイルのマージリクエストは作成せず、次の手順に従ってください。
 
 1. **Compass → New Request → Service Catalog → Tech Stack Update [Tech Stack 更新](https://app.serval.com/new-request)** にアクセスします。
    *(Okta 経路: Okta → Compass → New Request → Service Catalog → Tech Stack Update)*
 
 2. フォームを開き、**Add a New System** を選択します。
-   システムの説明、オーナーシップ、プロビジョナー、アクセスの詳細、データ分類、その他の関連属性など、必要なフィールドがすべて自動的に表示されます。
+   システムの説明、責任者、Provisioner、アクセス権の詳細、データ分類などの必須項目がすべてフォームに自動表示されます。
 
 3. 詳細を入力し、リクエストを送信します。
 
-> **注意:** Legal、IT Compliance、Internal Audit、Security Risk、Business Systems の各チームがワークフローに自動的に組み込まれ、リクエストが確定する前にそれぞれの担当セクションを完了します。
+> **注意：** Legal、IT Compliance、Internal Audit、Security Risk、Business Systems の各チームが自動的にワークフローに加わり、リクエストが確定する前にそれぞれの担当欄に記入します。
 
 ### Tech Stack 内の既存システムの更新 {#updating-an-existing-system-in-tech-stack}
 
-すべてのシステム更新は Compass を通じて行う必要があります。`tech_stack.yml` ファイルへのマージリクエスト作成ではなく、以下のプロセスに従ってください。
+システム情報はすべて Compass で更新する必要があります。`tech_stack.yml` ファイルのマージリクエストは作成せず、次の手順に従ってください。
 
 1. **Compass → IT → [Tech Stack 更新](https://app.serval.com/new-request)** に移動し、**Update an Existing System** を選択します。
 2. 修正したいシステムを選択します。
-3. 更新の種類に応じたフォローアップ質問がフォームに自動的に表示されます。
+3. 更新の種類に応じた追加の質問がフォームに自動的に表示されます。
 4. 必要な変更を入力し、フォームを送信します。
 
-該当するレビューグループが Compass ワークフローの一部として更新を検証・処理します。
+該当するレビューグループが Compass のワークフローで更新内容を確認し、処理します。
 
 ### Tech Stack からのシステムの削除 {#removing-a-system-from-tech-stack}
 
-Tech Stack からシステムを削除するには、`tech_stack.yml` ファイルへのマージリクエスト提出ではなく、[Tech Stack 更新](https://app.serval.com/new-request) フォームを使用してください。
+Tech Stack からシステムを削除するには、`tech_stack.yml` ファイルのマージリクエストは作成せず、[Tech Stack 更新](https://app.serval.com/new-request)フォームを使用してください。
 
 1. **Compass → IT → [Tech Stack 更新](https://app.serval.com/new-request)** にアクセスし、**Remove a System** を選択します。
-2. 廃止やオフボーディングの背景情報と、プロセスを開始するために必要な詳細を提供します。
-3. このワークフローの一部として、**ビジネスオーナー** は **Legal** および **IT Compliance** と連携し、データ削除および契約上の要件が完全に満たされていることを保証する必要があります。
+2. 廃止やオフボーディングの背景と、手続きの開始に必要な情報を入力します。
+3. この手続きでは、**Business Owner** は **Legal** および **IT Compliance** と連携し、データ削除に関する要件と契約上の要件をすべて満たす必要があります。
 4. すべてのステップが完了し検証されると、**Compass Team / EntApps Team** がシステムを Tech Stack から削除します。
 
-時折、Tech Stack に掲載されているシステムが廃止されることがあります。システムがオフボーディングされる場合 (使用されなくなる、または置き換えられる)、Compass の [Tech Stack 更新](https://app.serval.com/new-request) ワークフローを通じて Remove a System リクエストを提出してください。
+Tech Stack に掲載されているシステムを廃止することがあります。システムの使用を終了する場合や別のシステムに切り替える場合は、Compass の [Tech Stack 更新](https://app.serval.com/new-request)ワークフローで Remove a System リクエストを提出してください。
 
-このプロセスの一環として、ビジネスオーナーは Legal および IT Compliance と協力し、ベンダー契約に従ってデータ削除と契約上の要件がすべて完了することを保証する必要があります。すべてのステップが検証されると、システムは Compass ワークフローを通じて Tech Stack から削除されます。
+Business Owner は Legal および IT Compliance と協力し、ベンダーとの契約に従って、データ削除に関する要件と契約上の要件をすべて満たす必要があります。すべての手順の完了が確認されると、Compass のワークフローを通じてシステムが Tech Stack から削除されます。
 
 ## その他の関連プロセス {#other-related-processes}
 
 ### アクセスリクエスト {#access-requests}
 
-システムへのアクセスをリクエストする方法の詳細は、[アクセスリクエストハンドブックページ](/handbook/eta/corporate-it/end-user-services/access-requests/access-requests/) を参照してください。ユースケースに合った正しいテンプレートを選択し、手順に従ってください。
+システムへのアクセス権を申請する方法については、ハンドブックの[アクセスリクエスト](/handbook/eta/corporate-it/end-user-services/access-requests/access-requests/)を参照してください。目的に合ったテンプレートを選び、手順に従ってください。
 
 ### 調達 {#procurement}
 
-新しいアプリケーション/システムを調達したい場合は、[調達ハンドブックページ](/handbook/finance/procurement/) を参照して開始方法の詳細を確認してください。このプロセスを経たアプリケーションのみが Tech Stack に追加できます。
+新しいアプリケーションやシステムを調達する場合は、ハンドブックの[調達](/handbook/finance/procurement/)で手続きの始め方を確認してください。Tech Stack に追加できるのは、この手続きを経たアプリケーションだけです。
 
 ### サポート {#support}
 
-アプリケーション/システムに問題が発生していますか? [Tech Stack](https://techstack.gtlb.com) で `Group Owner/Slack Channel` を確認すれば、サポートを依頼すべき Slack チャンネルが分かります。
+アプリケーションやシステムに問題が発生した場合は、[Tech Stack](https://techstack.gtlb.com)の `Group Owner/Slack Channel` 欄で、サポートを依頼できる Slack チャンネルを確認してください。
 
 ### コンプライアンス {#compliance}
 
@@ -167,16 +167,16 @@ Tech Stack に掲載されている多くのアプリケーションは、規制
 
 ### オフボーディングテンプレートの更新 {#updating-the-offboarding-templates}
 
-新しいシステムが Tech Stack に追加されると、GitLab がコンプライアンスを保ち、退職後のチームメンバーをシステムから削除するために、オフボーディングテンプレートを更新する必要があります。オフボーディングテンプレートを更新する方法は 2 種類あります。新しいシステムの使用状況に最も適したオプションを選んでください。MR がマージ可能な状態になったら、People Operations チーム (`@gl-people-ops-team`) にタグ付けして承認とマージを依頼します。
+新しいシステムを Tech Stack に追加したら、オフボーディングテンプレートを更新する必要があります。GitLab がコンプライアンスを維持し、チームメンバーが退職したときにその人をシステムから削除できるようにするためです。更新方法は 2 通りあります。新しいシステムの利用状況に最も合う方法を選んでください。MR をマージできる状態になったら、People Operations チーム（`@gl-people-ops-team`）をタグ付けして承認とマージを依頼します。
 
 <details>
-<summary markdown="span">オプション 1: 複数部門にわたる多数のチームメンバーが使用する新規システム</summary>
+<summary markdown="span">選択肢 1：複数の部門にわたり、全員または多くのチームメンバーが新しいシステムを使う場合</summary>
 
-[メインのチームメンバーオフボーディング](https://gitlab.com/gitlab-com/people-group/employment-templates/-/blob/main/.gitlab/issue_templates/offboarding.md) テンプレートを更新します。
+[チームメンバーのオフボーディング用メインテンプレート](https://gitlab.com/gitlab-com/people-group/employment-templates/-/blob/main/.gitlab/issue_templates/offboarding.md)を更新します。
 
-メインテンプレートは 2 つのセクションに分かれています。最初のセクションは [Offboarding Tasks](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates/-/blob/main/.gitlab/issue_templates/offboarding.md#offboarding-tasks) セクションです。このセクションはすべての GitLab チームメンバーに適用され、マネージャー、People、Business Technology、Finance/Accounting の各チームによって実行されます。
+メインテンプレートは 2 つのセクションに分かれています。最初の [Offboarding Tasks](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates/-/blob/main/.gitlab/issue_templates/offboarding.md#offboarding-tasks)は GitLab の全チームメンバーが対象です。Manager と People、Business Technology、Finance/Accounting の各チームがこのセクションの作業を担当します。
 
-2 つ目のセクションは [Tech Stack System Deprovisioning / Offboarding](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates/-/blob/main/.gitlab/issue_templates/offboarding.md#tech-stack-system-deprovisioning-offboarding-tasks-that-need-to-be-completed-within-5-days) セクションです。このセクションを、Tech Stack に追加される新規システムで更新します。以下のフォーマットを使用して更新してください。
+2 つ目は [Tech Stack System Deprovisioning / Offboarding](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates/-/blob/main/.gitlab/issue_templates/offboarding.md#tech-stack-system-deprovisioning-offboarding-tasks-that-need-to-be-completed-within-5-days)です。このセクションに、Tech Stack に追加するシステムの情報を次の形式で記入してください。
 
 ```markdown
 ## Department that owns the new system. If new system is owned by multiple departments, list the department the main deprovisioner belongs to. Please make sure the department does not already exist within the template. If it does, ignore this header and just add the following information underneath the existing department header
@@ -198,21 +198,21 @@ Tech Stack に掲載されている多くのアプリケーションは、規制
 </table>
 ```
 
-完了したら、'Tech Stack - Add New System' MR の "Access Tasks" セクションに当該 MR をリンクしてください。
+更新が済んだら、「Tech Stack - Add New System」MR の「Access Tasks」セクションに、テンプレートを更新した MR へのリンクを追加してください。
 </details>
 
 <details>
-<summary markdown="span">オプション 2: 同一部門内の限定された人数のチームメンバーが使用する新規システム</summary>
+<summary markdown="span">選択肢 2：同じ部門の限られたチームメンバーだけが新しいシステムを使う場合</summary>
 
-このディレクトリ内の [部門レベルのオフボーディングテンプレート](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates/-/tree/main/.gitlab/issue_templates/offboarding_tasks) を更新します。
+このディレクトリ内の[部門別オフボーディングテンプレート](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates/-/tree/main/.gitlab/issue_templates/offboarding_tasks)を更新します。
 
-上記のリンクを使用して、新規システムを所有する部門のテンプレートを見つけ、更新します。例: Security チームのみが新規システムにアクセスする場合、[Security テンプレート](https://gitlab.com/gitlab-com/people-group/employment-templates/-/blob/main/.gitlab/issue_templates/offboarding_tasks/department_security.md) を見つけて、以下のフォーマットに従って新規システムを追加します。
+上のリンクから、新しいシステムを担当する部門のテンプレートを探して更新します。たとえば、Security チームだけが新しいシステムにアクセスする場合は、[Security テンプレート](https://gitlab.com/gitlab-com/people-group/employment-templates/-/blob/main/.gitlab/issue_templates/offboarding_tasks/department_security.md)に次の形式でシステムを追加します。
 
 `- [ ]  @usernameofdeprovisioner @usernameofdeprovisioner2: Remove the team member from System name`
 
-完了したら、'Tech Stack - Add New System' MR の "Access Tasks" セクションに当該 MR をリンクしてください。
+更新が済んだら、「Tech Stack - Add New System」MR の「Access Tasks」セクションに、テンプレートを更新した MR へのリンクを追加してください。
 </details>
 
 ### 例外 {#exceptions}
 
-Tech Stack へのテクノロジー追加には例外があり、それらはケースバイケースで処理されます。
+Tech Stack に技術を追加する際の例外には、個別に対応します。

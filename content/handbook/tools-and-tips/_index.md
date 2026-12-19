@@ -11,7 +11,7 @@ lastmod: "2026-12-09T14:26:07-05:00"
 
 ## 概要 {#overview}
 
-このページには、GitLab で働く際の役立つヒントと、私たちが使用するさまざまなツールに関するヒントが含まれています。
+このページでは、GitLab での仕事や、私たちが使うさまざまなツールの活用に役立つヒントを紹介します。
 
 ## GitLab のヒント {#gitlab-tips}
 
@@ -21,8 +21,8 @@ lastmod: "2026-12-09T14:26:07-05:00"
 
 [GitLab.com のプロフィール設定](https://gitlab.com/-/user_settings/profile)を開き、次のフィールドを記入します。
 
-- **フルネーム。** チームメンバーがあなたを識別できるように、フルネームを入力します。
-- **プロフィール写真。** チームメンバーがあなたを認識できるように、顔がはっきり見える写真を追加します。
+- **フルネーム。** 他のチームメンバーが誰のプロフィールかを確認できるよう、フルネームを入力します。
+- **プロフィール写真。** チームメンバーが見てすぐにわかるように、顔がはっきり写った写真を追加します。
 - **組織。** `GitLab` と入力します。
 - **役職。** GitLab での現在の役職を入力します。
 - **非公開プロフィール。** このチェックボックスはオフのままにします。
@@ -33,15 +33,15 @@ lastmod: "2026-12-09T14:26:07-05:00"
 
 ### GitLab.com でのユーザー名の変更 {#change-your-username-at-gitlabcom}
 
-各 GitLab アカウントは、数値の **ユーザー ID** で追跡されます。ユーザー名を変更してもユーザー ID は変わらないため、すべての権限、Issue、マージリクエスト、その他のアクティビティは引き続きアカウントに関連付けられます。
+GitLab は、数値の **ユーザー ID** で各アカウントを識別します。ユーザー名を変更してもユーザー ID は変わらないため、すべての権限、Issue、マージリクエスト、その他のアクティビティは引き続きアカウントに関連付けられます。
 
-GitLab では、プロフィール設定から直接ユーザー名を変更できるようになりました—別のアカウントやユーザー名の入れ替えは必要ありません。希望するユーザー名がすでに取得されており、非アクティブな場合は、[ネームスクワッティングのリクエストは現在サポートされていない](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/5170)ことに注意してください。別のユーザー名を選択する必要があります。
+GitLab では、プロフィール設定からユーザー名を直接変更できるようになりました。別のアカウントを作成したり、ユーザー名を入れ替えたりする必要はありません。希望するユーザー名をすでに他の人が取得している場合は、そのアカウントが使われていなくても、[ユーザー名の占有に関する申請は受け付けていない](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/5170)ため、別のユーザー名を選ぶ必要があります。
 
 **GitLab チームメンバーではありませんか？** すべての前提条件と手順について[ユーザー名の変更に関する GitLab ドキュメント](https://docs.gitlab.com/user/profile/#change-your-username)を参照してください。
 
 #### ユーザー名を変更する手順 {#steps-to-change-your-username}
 
-ユーザー名を変更する前に、自分の名前空間に [Container Registry](https://docs.gitlab.com/user/packages/container_registry/)タグを含むプロジェクトや、[GitLab Pages](https://docs.gitlab.com/user/project/pages/)をホストするプロジェクトがないことを確認してください。いずれかに該当する場合は、先に解決してください。
+ユーザー名を変更する前に、自分の名前空間に [Container Registry](https://docs.gitlab.com/user/packages/container_registry/) タグを含むプロジェクトや、[GitLab Pages](https://docs.gitlab.com/user/project/pages/)をホストするプロジェクトがないことを確認してください。いずれかに該当する場合は、先に解決してください。
 
 ユーザー名を変更するには、次の手順に従います。
 
@@ -65,15 +65,15 @@ GitLab は、古い名前空間から新しい名前空間へのリダイレク�
 
 チームメンバーは、それぞれ異なる方法で GitLab のアクティビティを管理しています。自分に最適な方法で通知を設定してください。
 
-1. **To-do リスト:** すべてのチームメンバーには、GitLab アカウント内に [to-do リスト](https://docs.gitlab.com/ee/user/todos.html)が表示されます。これにより、さまざまなアクションアイテムを追跡できます。完了したアイテムは完了としてマークできます。
-1. **メール:** チームメンバーは、[フィルタを使用](#filters)して Gmail アカウントに表示する通知（あれば）を選択できます。
-1. **Slack 通知:** チームメンバーは、[Slack 通知](https://docs.gitlab.com/ee/user/project/integrations/gitlab_slack_application.html)を有効化することを選択できます。GitLab slack は 90 日後に期限切れとなるため、長期的なアクティビティ管理のためのツールではないことに注意してください。
+1. **To-do リスト：** すべてのチームメンバーの GitLab アカウントに [To-do リスト](https://docs.gitlab.com/ee/user/todos.html)が表示されます。対応が必要な項目を管理し、作業が終わったら完了の印を付けられます。
+1. **メール：** [フィルタ](#filters)を使って、Gmail にどの通知を表示するか、あるいは何も表示しないかを選べます。
+1. **Slack 通知：** [Slack 通知](https://docs.gitlab.com/ee/user/project/integrations/gitlab_slack_application.html)を有効にすることもできます。GitLab の Slack ではメッセージの保存期間が 90 日間のため、長期にわたる作業の管理には向きません。
 
 ### GitLab チームメンバーのリソース {#gitlab-team-members-resources}
 
-[GitLab チームメンバーリソースプロジェクト](https://gitlab.com/gitlab-com/gitlab-team-member-resources)には、[GitLab チームメンバー](/handbook/company/structure/)間で共有するための wiki があります。
+[GitLab チームメンバー向けリソースプロジェクト](https://gitlab.com/gitlab-com/gitlab-team-member-resources)には、[GitLab チームメンバー](/handbook/company/structure/)同士で情報を共有するための Wiki があります。
 
-これは、子育てなど、人々が知識を共有したいかもしれないがハンドブックには最適でないトピック向けです。
+子育てなど、知識を共有したくてもハンドブックにはあまりなじまない話題に使えます。
 
 ### GitLab チームメンバーのセットアップ {#gitlab-team-members-setups}
 
@@ -81,45 +81,45 @@ GitLab は、古い名前空間から新しい名前空間へのリダイレク�
 
 ### Gravatar 写真のリンク {#linking-gravatar-photo}
 
-GitLab メールアドレスを GitLab、Slack、[Gravatar](https://gravatar.com/)上の認識しやすい自分の写真にリンクします。
-GitLab のすべてのアカウントでは、アバターやストック写真、サングラスをかけた写真ではなく、自分の写真を使用することが会社の方針です。GitLab には多くのチームメンバーがおり、私たちの脳は人を見分けることに慣れているので、その能力を活用しましょう。
+GitLab、Slack、[Gravatar](https://gravatar.com/)で、ひと目で自分だとわかる写真を GitLab のメールアドレスに関連付けてください。
+GitLab のどのアカウントにも、アバターや素材写真、サングラスをかけた写真を使わず、自分の顔写真を使うのが会社の方針です。GitLab には大勢のチームメンバーがいます。人の顔を見分けるのが得意な私たちの脳の働きを活かしましょう。
 
-***注**： gitlab.com メールに関連付けて Gravatar に写真をアップロードした場合、GitLab と Slack のプロフィールに画像を設定する必要はなく、Gravatar の写真が自動的に使用されます。GitLab と Slack のプロフィールにすでに個別の写真をアップロードしている場合、それらを削除するだけで、デフォルトで Gravatar の写真が使用されます。*
+***注**：gitlab.com のメールアドレスに関連付けた Gravatar に写真をアップロードしておくと、GitLab と Slack のプロフィールで画像を設定しない限り、Gravatar の写真が自動的に使われます。GitLab と Slack のプロフィールに個別の写真を設定済みの場合も、それぞれの写真を削除すれば、デフォルトで Gravatar の写真が使われます。*
 
 ### Mermaid の使用 {#using-mermaid}
 
 Mermaid は、GitLab 内でフローチャート、グラフ、図、ガントチャートなどを作成できるツールです！Mermaid の使用方法については [GitLab ドキュメントの例](https://docs.gitlab.com/ee/user/markdown.html#mermaid)をご覧ください。
 
-Mermaid を扱う際に役立つ追加リソース:
+Mermaid を使う際は、次の資料も参考になります。
 
 - 作業を確認するための [ライブ Mermaid エディタ](https://mermaid-js.github.io/mermaid-live-editor)！
 - [GitHub の Mermaid 概要](https://mermaid.js.org/#/)
 - チャートに色を追加するための [CSS カラーバンク](https://www.rapidtables.com/web/css/css-color.html)。
 - Mermaid チャートに画像を追加する方法の例は [こちら](https://mermaid-js.github.io/mermaid-live-editor/#/edit/eyJjb2RlIjoiZ3JhcGggVERcbiAgQVtDaHJpc3RtYXNdIC0tPnxHZXQgbW9uZXl8IEIoR28gc2hvcHBpbmcpXG4gIEIgLS0-IEN7TGV0IG1lIHRoaW5rfVxuICBDIC0tPnxPbmV8IERbTGFwdG9wXVxuICBDIC0tPnxUd298IEVbaVBob25lXVxuICBDIC0tPnxUaHJlZXwgRltmYTpmYS1jYXIgQ2FyXVxuICBDIC0tPiBHXG4gIEcoXCI8aW1nIHNyYz0naHR0cHM6Ly9pY29uc2NvdXQuY29tL21zLWljb24tMzEweDMxMC5wbmcnOyB3aWR0aD0nMzAnIC8-XCIpIiwibWVybWFpZCI6eyJ0aGVtZSI6ImRlZmF1bHQiLCJzZWN1cml0eUxldmVsIjoibG9vc2UifX0)で確認できます。
-- GitLab チームメンバーが作成した Mermaid チャートの例:
+- GitLab チームメンバーが作成した Mermaid チャートの例：
   - [人材開発プログラムのチャート](/handbook/people-group/talent-development-program/#talent-development-program-chart)、作成者は People Compliance Partner の [Cassiana Gudgenov](https://gitlab.com/cgudgenov)
   - [CEO の年間概要](/handbook/company/cadence/#year)
   - [データインフラストラクチャのシステム図](/handbook/enterprise-data/platform/)
 - Mermaid 図の [高度なレイアウトデモ](mermaid)
 
-*注: GitLab ハンドブックで Mermaid チャートを作成する際は、チャートの前に `three back tick symbols` の後に `mermaid` という単語を、チャートの最後に `three back tick symbols` を入力する必要があります。これにより、Markdown が .md と Mermaid を区別できるようになります。これがどのように見えるか確認するには、上記でリンクされている Mermaid チャートの例を参照してください。*
+*注：GitLab ハンドブックで Mermaid チャートを作成するときは、チャートの前にバッククォートを 3 つ（`three back tick symbols`）、続けて `mermaid` と入力し、末尾にもバッククォートを 3 つ（`three back tick symbols`）入力する必要があります。これで Markdown が .md と Mermaid を区別できます。実際の表示は上記の Mermaid チャートの例で確認してください。*
 
-### GitLab サーバーを区別するための視覚的な助け {#visual-help-to-differentiate-between-gitlab-servers}
+### GitLab サーバーを見た目で区別する {#visual-help-to-differentiate-between-gitlab-servers}
 
 複数の GitLab インスタンスで作業しており、視覚的に区別したい場合は、デフォルトの [ナビゲーションテーマ](https://docs.gitlab.com/ee/user/profile/preferences.html#navigation-theme)を別の色に変更できます。
 
 ### GitLab ハンドブックのページ数の計算 {#calculating-the-gitlab-handbook-page-count}
 
-ページ数は、シンプルな 2 段階のプロセスで決定されます:
+ページ数は次の 2 つの手順で求めます。
 
 1. ハンドブックの単語数をカウントします。
-これは、リポジトリのルートディレクトリから `find source/handbook -type f | xargs wc -w` を実行することで行えます。
-1. 単語数を [WordCounter](https://wordcounter.net/words-per-page)に提出してページ数に変換します。
+リポジトリのルートディレクトリで `find source/handbook -type f | xargs wc -w` を実行すると、単語数を確認できます。
+1. 単語数を [WordCounter](https://wordcounter.net/words-per-page)に入力してページ数に変換します。
 
-### メンテナー研修の Issue の管理 {#trainee-maintainer-issue-upkeep}
+### メンテナ研修の Issue の管理 {#trainee-maintainer-issue-upkeep}
 
-[メンテナーのトレーニングプロセス](/handbook/engineering/workflow/code-review/)の一部は、レビューしたマージリクエストを追跡し、メンテナーのトレーニング Issue にレビューに関する評価を書き留めることです。
-メンテナーのトレーニング Issue の手動管理は時間がかかる場合があります。このタスクを支援するために他の人が作成したツールがあります:
+[メンテナ研修](/handbook/engineering/workflow/code-review/)の一環として、レビューしたマージリクエストを記録し、そのレビューに対する評価を研修用の Issue に書き込みます。
+研修用の Issue を手作業で管理するには時間がかかることがあります。この作業に役立つツールを他の人が作成しています。
 
 - <https://gitlab.com/nolith/review-tanuki>
 - <https://gitlab.com/splattael/traintainer>
@@ -127,7 +127,7 @@ Mermaid を扱う際に役立つ追加リソース:
 - <https://gitlab.com/alberts-gitlab/review-tanuki>
 - <https://gitlab.com/gitlab-org/gitlab-dev-cli#maintainer-trainee-helper>
 
-**注意:** これらのツールを使うときは、既存のコメントを編集してメンテナーへのメンションを追加するのは避けてください。コメントの編集時にメンションを追加しても、相手にメール通知が届かないという[既知の問題](https://gitlab.com/gitlab-org/gitlab/-/issues/118779)があります。作成されるのは TODO だけで、メンテナーが TODO を使っているとは限りません。
+**注意：** これらのツールを使うときは、既存のコメントを編集してメンテナへのメンションを追加するのは避けてください。コメントの編集時にメンションを追加しても、相手にメール通知が届かないという[既知の問題](https://gitlab.com/gitlab-org/gitlab/-/issues/118779)があります。作成されるのは TODO だけで、メンテナが TODO を使っているとは限りません。
 
 ## ハンドブックのヒント {#handbook-tips}
 
@@ -135,27 +135,27 @@ Mermaid を扱う際に役立つ追加リソース:
 
 ## www-gitlab-com のヒント {#www-gitlab-com-tips}
 
-[https://about.gitlab.com](https://about.gitlab.com)サイトの一部は、[www-gitlab.com](https://gitlab.com/gitlab-com/www-gitlab-com/)リポジトリにあります。マーケティングウェブサイトは、[digital experience team](/handbook/marketing/digital-experience/)によって [GitLab グループ](https://gitlab.com/gitlab-com/marketing/digital-experience)で保守されています。
+[https://about.gitlab.com](https://about.gitlab.com)の一部は、[www-gitlab.com](https://gitlab.com/gitlab-com/www-gitlab-com/) リポジトリにあります。マーケティングサイトは [digital experience team](/handbook/marketing/digital-experience/)が [GitLab グループ](https://gitlab.com/gitlab-com/marketing/digital-experience)で管理しています。
 
 `data/*.yml` ファイルは `www-gitlab-com` リポジトリにあり、マーケティングウェブサイトとハンドブックを含む多数のサイトで使用されています。
 
-サイト自体のドキュメントは、[リポジトリの `doc` フォルダ](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master/doc)の下のマークダウンドキュメントにあります。サイトでローカル開発を行うには、[doc/development.md](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/doc/development.md)から始めるのがおそらく最善です。
+サイト自体のドキュメントは、[リポジトリの `doc` フォルダ](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master/doc)に Markdown 形式で保存されています。ローカルでサイトを開発する場合は、まず [doc/development.md](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/doc/development.md)を読むとよいでしょう。
 
 ## 画像と GIF のヒント {#image-and-gif-tips}
 
-このセクションで紹介されているヒントの多くは、画像操作ツールである ImageMagick を必要とします。インストール方法は [ImageMagick セクション](#imagemagick)で説明されています。
+このセクションのヒントの多くでは、画像処理ツールの ImageMagick を使います。インストール方法は [ImageMagick のセクション](#imagemagick)を参照してください。
 
 ### ImageMagick {#imagemagick}
 
 [ImageMagick](https://imagemagick.org/)は、画像のリサイズ、ドロップシャドウの追加、GIF の編集などに使用できる `convert` CLI コマンドを提供します。
 
-macOS では、Homebrew で ImageMagick をインストールします:
+macOS では、Homebrew で ImageMagick をインストールします。
 
 ``` shell
 brew install imagemagick
 ```
 
-Linux では、パッケージマネージャを使用します:
+Linux では、パッケージマネージャを使用します。
 
 ``` shell
 sudo dnf install ImageMagick
@@ -168,15 +168,15 @@ sudo apt install imagemagick
 
 ### 画像のリサイズ {#resizing-images}
 
-[ImageMagick](#imagemagick)は、画像のリサイズに使用できる `convert` CLI コマンドを提供します。私たちのブログ画像は 1920x1080 を超える解像度を必要としません。これにより帯域幅が節約され、ウェブサイトの読み込みが速くなります。
+[ImageMagick](#imagemagick)の CLI コマンド `convert` で画像のサイズを変更できます。ブログの画像には 1920x1080 を超える解像度は不要です。解像度を抑えると、通信量が減り、サイトの読み込みも速くなります。
 
-この例は、既存の画像を `1920x1080` 解像度に変換し、元のファイルに上書きします:
+この例は、既存の画像を `1920x1080` 解像度に変換し、元のファイルに上書きします。
 
 ``` shell
 convert blogimage.jpg -resize 1920x1080 blogimage.jpg
 ```
 
-`-resize` パラメータにパーセンテージ値を使用することもできます。`convert` CLI コマンドは [ドキュメント](https://imagemagick.org/script/convert.php)で説明されているもう少し多くのことができます。
+`-resize` パラメータには割合をパーセントで指定することもできます。CLI コマンド `convert` のその他の機能については、[ドキュメント](https://imagemagick.org/script/convert.php)を参照してください。
 
 複数の画像を変換する必要がある場合は、`convert` コマンドを `find` と組み合わせます。これにより元の画像が上書きされることに注意してください。
 
@@ -186,15 +186,15 @@ find . -type f -name '*.jpg' -exec sh -c 'convert {} -resize 1920x1080 {}' \;
 
 ### HEIC を JPG に変換 {#convert-heic-to-jpg}
 
-> ヒント: 最近の macOS バージョンは、Finder で右クリックメニュー `Quick Actions > Convert Image` を提供しており、画像を自動的に JPG に変換します。クイックな UI 変換にはこの方法を使用してください。
+> ヒント：最近の macOS では、Finder で画像を右クリックし、`Quick Actions > Convert Image` を選択すると、自動的に JPG に変換されます。画面上ですばやく変換したいときには、この方法を使ってください。
 
-[ImageMagick](#imagemagick)は、`HEIC` 画像形式をすべてのウェブサイトで受け入れられる `JPG` などの他の形式に変換できる `mogrify` CLI コマンドを提供します。
+[ImageMagick](#imagemagick)の CLI コマンド `mogrify` を使うと、`HEIC` 形式の画像を、どのウェブサイトでも使える `JPG` などの形式に変換できます。
 
 ```shell
 mogrify -format jpg icloudphoto.HEIC
 ```
 
-複数の画像を変換する必要がある場合は、`mogrify` コマンドを `find` と組み合わせます。これにより新しいファイルが作成され、`.heic|HEIC` ファイルの手動クリーンアップが必要になることに注意してください。`-iname` は大文字小文字を区別しない一致を使用します。
+複数の画像を変換するには、`mogrify` コマンドと `find` を組み合わせます。新しいファイルが作成されるため、元の `.heic|HEIC` ファイルは手動で削除する必要があります。`-iname` は大文字と小文字を区別せずに検索します。
 
 ```shell
 find . -type f -iname '*.heic' -exec sh -c 'mogrify -format jpg \"{}\"' \;
@@ -214,25 +214,25 @@ convert input.png \( +clone -background black -shadow 80x20+0+15 \) +swap -backg
 
 ### 2FA デバッグ {#2fa-debugging}
 
-予期せず 2FA が機能しなくなった場合（新しい電話やコンピュータがない場合）、通常はどちらかのデバイスで日付と時刻が正しく設定されていないためです。
+携帯電話やコンピュータを買い替えていないのに突然 2FA が使えなくなった場合は、たいていどちらかのデバイスで日付と時刻の設定が誤っています。
 両方のデバイスで「自動日付と時刻」が **有効** になっていることを確認してください。
-すでに有効になっている場合は、強制的に更新するためにオフ/オンを切り替えてみてください。
+すでに有効な場合は、一度無効にしてから再び有効にし、強制的に更新してみてください。
 これでうまくいかない場合は、IT Ops に 2FA 設定をリセットしてもらうようリクエストしてください。
 
-設定を見つけるためのリンク:
+設定の確認方法は次のリンクを参照してください。
 
 - iOS: [iPhone、iPad、iPod touch の日付と時刻でヘルプを得る - Apple Support](https://support.apple.com/en-us/101619)
 - macOS: [Mac で日付や時刻が間違っている場合 - Apple Support](https://support.apple.com/en-ca/guide/mac-help/mchlp2996/mac)
 - Linux (systemd を使用): [systemd-timesyncd - ArchWiki](https://wiki.archlinux.org/title/Systemd-timesyncd)
 
-Android については、ベンダーごとに設定の UI が異なるため、明確なリンクはありません。
+Android ではメーカーごとに設定画面が異なるため、共通の手順を案内できるリンクはありません。
 ただし、設定アプリで「日付と時刻」を探すと、「自動日付と時刻」のトグルがあるはずです。
 
 ### 特定のポートを占有しているプロセスを確認する {#check-which-process-occupies-a-given-port}
 
 #### Netstat を使用する {#using-netstat}
 
-Netstat はネットワーク接続、ルーティングテーブル、インターフェース統計などを表示するのに便利なコマンドラインツールです。トラブルシューティング中の netstat の最も一般的な使用方法の 1 つは、接続を待機している開いているポートのリストを表示することです。
+Netstat はネットワーク接続、ルーティングテーブル、インターフェース統計などを表示するのに便利なコマンドラインツールです。トラブルシューティングでは、接続を待ち受けているポートの一覧を表示するために netstat をよく使います。
 
 `sudo netstat -tulpn | grep -i listen`
 
@@ -246,18 +246,18 @@ Netstat はネットワーク接続、ルーティングテーブル、インタ
  tcp   0      0 0.0.0.0:80         0.0.0.0:*     LISTEN     18831/nginx: master
 ```
 
-すでに使用中のポートを見つけた場合、同じポートを利用するサービスやプログラムを正常に起動することはできません。解決方法のオプションは:
+ポートがすでに使用中の場合、同じポートを使うサービスやプログラムは正常に起動できません。次のいずれかの方法で対処できます。
 
 - 必要なポートで現在実行されているサービスを停止し、ポートが使用されていないことを確認する
 - ドキュメントを確認して、どちらかのプロセス（既存のものまたは新しいサービス）に代替ポートを指定できるかどうかを判断する
 
 #### 既知のポートの競合 {#known-port-conflicts}
 
-GitLab Development Kit が `./run` コマンドで起動できず、ポート 3000 がすでに使用されているために Unicorn が終了する場合、何のプロセスがそれを使用しているかを確認する必要があります。
+`./run` コマンドで GitLab Development Kit を起動しようとしても、ポート 3000 が使用中で Unicorn が終了してしまう場合は、どのプロセスがそのポートを使っているか確認する必要があります。
 `sudo lsof -iTCP:3000 -sTCP:LISTEN -n -P` を実行すると該当するプロセスが表示されるので、このプロセスを終了できます。
-このコマンドをシェルの `.bash_profile` または同等のものでエイリアスとして設定すると賢明かもしれません。
+`.bash_profile` や、お使いのシェルでそれに相当する設定ファイルに、このコマンドのエイリアスを登録しておくと便利です。
 
-シェル用の `.bash_profile`（または同等のファイル）に次のような関数を追加することもできます:
+シェル用の `.bash_profile`（または同等のファイル）に次のような関数を追加することもできます。
 
 ``` zsh
 function killport() {
@@ -275,10 +275,10 @@ function killport() {
 
 ## ターミナル {#terminal}
 
-### コンソールに現在の git ブランチを表示する {#display-current-git-branch-in-the-console}
+### コンソールに現在の Git ブランチを表示する {#display-current-git-branch-in-the-console}
 
-この小さな構成を追加することで、現在使用している git ブランチを見ることができます。
-git リポジトリ内にいない場合、ユーザー名と現在のディレクトリのみを表示します。
+次の設定を追加すると、現在の Git ブランチを確認できます。
+Git リポジトリの外では、ユーザー名と現在のディレクトリだけが表示されます。
 
 **Bash 用:**
 
@@ -291,7 +291,7 @@ git_branch() {
 export PS1="\u@\[\033[32m\]\w\[\033[33m\]\$(git_branch)\[\033[00m\]\$ "
 ```
 
-以下を行うと、現在のターミナルで変更が反映されます:
+以下を行うと、現在のターミナルで変更が反映されます。
 
 ``` sh
 source ~/.bashrc
@@ -300,9 +300,9 @@ source ~/.bashrc
 **Zsh 用:**
 
 macOS Catalina では、ZSH が [デフォルトシェル](https://support.apple.com/en-us/102360)です。
-[Oh My ZSH!](https://ohmyz.sh/)をインストールすると、git プラグインが自動的に読み込まれ、現在の git ブランチが表示されます。
+[Oh My ZSH!](https://ohmyz.sh/)をインストールすると、git プラグインが自動的に読み込まれ、現在の Git ブランチが表示されます。
 
-別のオプションは:
+次の方法もあります。
 
 `~/.zshrc` に次の行を追加します
 
@@ -321,9 +321,9 @@ PROMPT="%n@%d~%f%\$(parse_git_branch) %# "
 
 ### シェルエイリアス {#shell-aliases}
 
-シェルでコマンドエイリアスを使用してワークフローを高速化します。
-[これらのエイリアス](https://gitlab.com/sytses/dotfiles/blob/master/zsh/aliases.zsh)と [Sid の dotfiles プロジェクト](https://gitlab.com/sytses/dotfiles/tree/master)のその他のものを見てください。
-たとえば、`.bash_profile` または同等のシェル用に次を追加することで、<kbd>s</kbd>を入力するだけで、このウェブサイトの `master` ブランチをチェックアウトし、最新の変更をプルし、Sublime Text でリポジトリを開けます:
+シェルでコマンドのエイリアスを使うと、作業を効率化できます。
+[これらのエイリアス](https://gitlab.com/sytses/dotfiles/blob/master/zsh/aliases.zsh)や、[Sid の dotfiles プロジェクト](https://gitlab.com/sytses/dotfiles/tree/master)にある他の例を参考にしてください。
+たとえば、`.bash_profile` や、お使いのシェルでそれに相当する設定ファイルに次の行を追加します。すると、<kbd>s</kbd> と入力するだけで、このウェブサイトの `master` ブランチをチェックアウトし、最新の変更をプルして、Sublime Text でリポジトリを開けます。
 
 ``` sh
 alias gco='git checkout'
@@ -334,9 +334,9 @@ alias www='cd ~/Dropbox/Repos/www-gitlab-com/source'
 alias s='www;subl .;gco master;gl'
 ```
 
-編集後は、<kbd>gca</kbd>を入力してすべての変更をコミットし、続いて<kbd>gp</kbd>を入力してリモートブランチにプッシュできます。
+編集後は、<kbd>gca</kbd> を入力してすべての変更をコミットし、続いて <kbd>gp</kbd> を入力してリモートブランチにプッシュできます。
 
-[Oh My ZSH!](https://ohmyz.sh/)を使用している場合、以下に示すカスタムエイリアスを追加できます。ファイル名は自由に定義でき、`.zsh` という接尾辞のみが重要です。
+[Oh My ZSH!](https://ohmyz.sh/)を使っている場合は、次のように独自のエイリアスを追加できます。拡張子が `.zsh` であれば、ファイル名は自由に決められます。
 
 ``` sh
 vim ~/.oh-my-zsh/custom/aliases.zsh
@@ -344,16 +344,16 @@ vim ~/.oh-my-zsh/custom/aliases.zsh
 
 例は [Michael Friedrich の dotfiles プロジェクト](https://gitlab.com/dnsmichi/dotfiles/-/tree/701851b5cb36dc3fc2796e2e0f7fa3038fbd611a/.oh-my-zsh/custom)にあります。
 
-#### リモートブランチが削除されたローカル Git ブランチを削除する {#delete-local-git-branches-where-remote-branch-was-deleted}
+#### リモートで削除された Git ブランチをローカルでも削除する {#delete-local-git-branches-where-remote-branch-was-deleted}
 
-リモートサーバーで削除されたローカル Git ブランチを削除するには、`--prune` プル/フェッチコマンドを他のコマンドと組み合わせる必要があります。`git branch -vv` はローカルブランチのすべての詳細をリストし、続く `grep` はデフォルトのリモート `origin` で gone とマークされたすべてのものをフィルタリングし、結果を `awk` で出力します。この引数は `git branch -d` に渡され、すべての一致する結果に対して実行されます。`-d` はマージされていないブランチを削除しないことに注意してください。`-D` はより影響が大きいですが、誤ってブランチを削除する可能性があります。
+リモートで削除されたブランチをローカルでも削除するには、`--prune` を付けたプルまたはフェッチのコマンドに、他のコマンドを組み合わせます。まず `git branch -vv` でローカルブランチの詳細を一覧表示します。次に `grep` でデフォルトのリモート `origin` で gone と表示されるブランチを抽出し、`awk` で結果を出力します。該当するブランチ名が `git branch -d` に引数として渡され、それぞれのブランチが削除されます。`-d` はマージされていないブランチを削除しません。`-D` では削除の対象が広がり、誤ってブランチを削除するおそれがあります。
 
 ```sh
 # Delete all remote tracking Git branches where the upstream branch has been deleted
 alias git_prune="git fetch --prune && git branch -vv | grep 'origin/.*: gone]' | awk '{print \$1}' | xargs git branch -d"
 ```
 
-潜在的に影響を受けるブランチを確認するには、最終的な削除コマンドなしでコマンドを実行します。エイリアスでは `\$1` がシェルエスケープされ、`$1` として実行する必要があることに注意してください。
+削除対象のブランチを事前に確認するには、末尾の削除コマンドを除いて実行してください。エイリアスではシェル用に `\$1` とエスケープしていますが、直接実行する場合は `$1` と記述する必要があります。
 
 ```sh
 git fetch --prune && git branch -vv | grep 'origin/.*: gone]' | awk '{print $1}'
@@ -361,7 +361,7 @@ git fetch --prune && git branch -vv | grep 'origin/.*: gone]' | awk '{print $1}'
 
 ### Dotfiles {#dotfiles}
 
-dotfiles を使用してシステムをカスタマイズし、すべての構成を中央の場所に保管できます。`dot file` という名前は、すべての構成ファイルがドットで始まり、デフォルトのリスト表示 `ls` から隠していた Linux/Unix から派生しています。
+dotfiles を使うと、システムをカスタマイズし、すべての設定を 1 か所にまとめて管理できます。`dot file` という名前は、Linux/Unix で設定ファイルの名前をすべてドットで始め、通常の `ls` の一覧には表示されないようにしていたことに由来します。
 
 チームメンバーの dotfiles プロジェクト:
 
@@ -373,7 +373,7 @@ dotfiles を使用してシステムをカスタマイズし、すべての構�
 
 ### 長距離フライト {#long-haul-flights}
 
-注意: これらのアイテムは自分で支払う必要があります。
+注意：以下の品物の購入費用は自己負担です。
 
 - [Quiet comfort Bose オーバーイヤーノイズキャンセリングヘッドフォン](https://www.bose.com/p/noise-cancelling-headphones/quietcomfort-acoustic-noise-cancelling-headphones/QC-HEADPHONEARN.html)（乾いた目に触れないように）
 - カスタム成形耳栓（補聴器店で最大 200 ドルかかる場合がありますが、多くの状況で使用可能。[DIY キット](https://www.amazon.com/Radians-CEP001-Custom-Molded-Earplugs/dp/B003A28P4I)もありますが、Sid は試したことがありません）
@@ -382,114 +382,114 @@ dotfiles を使用してシステムをカスタマイズし、すべての構�
 
 ### WorkFrom {#workfrom}
 
-[WorkFrom](https://workfrom.com/)は、リモートワークに優しいコーヒーショップやそのような場所のクラウドソースリソースです。
+[WorkFrom](https://workfrom.com/)は、リモートワークに適したカフェなどの情報を利用者の投稿から集めたサイトです。
 
 ### Wi-Fi の使用 {#wi-fi-usage}
 
-セキュリティのない Wi-Fi を使用する場合、GitLab のために旅行する、または未知のネットワークを頻繁に使用するなら、[個人用 VPN](/handbook/tools-and-tips/personal-vpn/)を検討してください。
+GitLab の業務で出張する方や、知らないネットワークをよく使う方は、保護されていない Wi-Fi を利用する際に[個人用 VPN](/handbook/tools-and-tips/personal-vpn/)の利用を検討してください。
 
-地理的位置に基づく制限がある仕事の場合（たとえば、特定のデータ制限と国別アクセスを持つ顧客をサポートする）、個人用 VPN は最善の選択肢ではない可能性があることを覚えておいてください。VPN ベンダーはしばしばトラフィックを他の国経由でルーティングするためです。
+データの取り扱いやアクセス元の国に制限がある顧客をサポートする場合など、業務上、接続元の地域に制限がある場合は、個人用 VPN が適さないこともあります。VPN 事業者が他国を経由して通信を中継することが多いためです。
 この制限が当てはまる場合は、テザリングを検討してください。
-[テザリング](https://en.wikipedia.org/wiki/Tethering)は、携帯電話をホットスポットとして設定し、Wi-Fi 経由でラップトップを接続することで、安全でない Wi-Fi ネットワークを避けます。
-このトピックについての詳細情報は[こちら](https://www.computerworld.com/article/1536443/how-to-use-a-smartphone-as-a-mobile-hotspot.html)にあり、データプランがそれをサポートしていれば問題なく使用できます。
-国際旅行の前にダブルチェックしてください。サポートされていても隠れたコストがある場合があります。
+[テザリング](https://en.wikipedia.org/wiki/Tethering)では、携帯電話をホットスポットに設定し、ノートパソコンを Wi-Fi で接続します。こうすれば、保護されていない Wi-Fi ネットワークを使わずに済みます。
+詳しくは[こちら](https://www.computerworld.com/article/1536443/how-to-use-a-smartphone-as-a-mobile-hotspot.html)をご覧ください。契約中のデータプランがテザリングに対応していれば、問題なく使えるはずです。
+海外に行く前には、契約内容を再確認してください。テザリングに対応していても、思わぬ費用がかかる場合があります。
 
-[キャプティブポータル](https://en.wikipedia.org/wiki/Captive_portal)のあるネットワークに接続するとき、現代のサイトは HTTPS を使用するため、ほとんどのウェブサイトは読み込まれません。キャプティブポータルはそのプロセスを中断します。
-デバイスはこれを補おうとしますが、手動で管理するのは難しい場合があります。
-問題がある場合は、まず [https://captive.apple.com/](https://captive.apple.com/)に接続してみてください。これは意図的に HTTP のみで、キャプティブポータルを読み込みます。
+[キャプティブポータル](https://en.wikipedia.org/wiki/Captive_portal)のあるネットワークに接続すると、ほとんどのウェブサイトが読み込めません。現在のサイトの多くが使っている HTTPS の通信をキャプティブポータルが中断するためです。
+デバイス側で自動的に対処しようとしますが、手動で対処するのは難しい場合があります。
+うまくいかない場合は、まず [https://captive.apple.com/](https://captive.apple.com/)に接続してみてください。意図的に HTTP のみを使うようにしてあるため、キャプティブポータルが読み込まれます。
 
 ### FIDO2 / WebAuthn {#fido2--webauthn}
 
-FIDO2 は、暗号的に強力な 2FA（2 要素認証）方法です。これはハードウェアベースで、通常は USB、NFC、または MacBook の Touch ID や iPhone の Face ID などのデバイスに組み込まれて展開されます。標準はオープンで、[FIDO Alliance](https://fidoalliance.org/)によって維持されています。[WebAuthn](https://www.okta.com/sites/default/files/pdf/How_WebAuthn_Works_0.pdf)は、公開鍵暗号化を使用したウェブアプリケーションによる検証をサポートする FIDO2 のコンポーネントです。FIDO2/WebAuthn は推奨される 2FA の方法であり、GitLab の Security Departmentから強く推奨されています。2FA のポイントの 1 つは、第 1 要素としてユーザー名とパスワードで認証し、第 2 要素の認証には別の通信チャネル（または「アウトオブバンド (OOB)」）を使用するべきであるということです。FIDO2/WebAuthn デバイスは、他のどの方法よりも確実にこの基準を満たしています。他にも [以下に概説されている](#other-2fa-methods) 2FA 方法があります。
+FIDO2 は、強力な暗号技術を使ったハードウェアベースの 2FA（2 要素認証）方式です。通常は USB や NFC を使うか、MacBook の Touch ID や iPhone の Face ID のように端末に組み込まれた機能を使います。[FIDO Alliance](https://fidoalliance.org/)が管理するオープンな規格です。[WebAuthn](https://www.okta.com/sites/default/files/pdf/How_WebAuthn_Works_0.pdf)は FIDO2 の構成要素の 1 つで、ウェブアプリケーションが公開鍵暗号を使って本人確認を行えるようにします。FIDO2/WebAuthn は 2FA の第一選択肢であり、GitLab の Security Department も強く推奨しています。2FA で大切な点の 1 つは、第 1 要素のユーザー名とパスワードで認証した後、第 2 要素の認証には別の通信経路（帯域外通信、OOB）を使うことです。FIDO2/WebAuthn デバイスは、他のどの方式よりも確実にこの条件を満たしています。その他の 2FA 方式については[後述します](#other-2fa-methods)。
 
 #### 仕組み {#how-it-works}
 
-認証プロセス中、ユーザー名とパスワードを入力します。2FA が有効で FIDO2/WebAuthn を使用するシステムでは、ハードウェアトークンが照会されます。FIDO2 デバイスのボタンを押すかセンサーをタップすることで、FIDO2 デバイスは暗号的に強力な方法で認証プロセスを完了します。これは一般に最も安全な形式の 2FA とされています。また、[TOTP](https://en.wikipedia.org/wiki/Time-based_One-time_Password_algorithm)アプリケーションによって生成されたコードを手動で入力するよりも便利です。
+まずユーザー名とパスワードを入力します。2FA を有効にして FIDO2/WebAuthn を使っているシステムは、ハードウェアトークンに問い合わせます。FIDO2 デバイスのボタンを押すかセンサーに触れると、デバイスが強力な暗号技術を使って認証を完了します。一般に、最も安全な 2FA 方式とされています。[TOTP](https://en.wikipedia.org/wiki/Time-based_One-time_Password_algorithm) アプリが生成したコードを手入力するよりも手軽です。
 
-FIDO2/WebAuthn デバイスの登録時、公開/秘密キーペアが生成され、公開キーは認証するサービスに登録され、秘密キーはデバイス上の安全なチップに保存されます。認証時、ユーザー名とパスワードを入力した後、デバイスは秘密キーによってのみ認証できる暗号化されたメッセージで照会されるため、デバイス上のボタンまたはセンサーが押されてクエリが完了し、ユーザーにシステムへのアクセスが許可されます。
+FIDO2/WebAuthn デバイスを登録すると、公開鍵と秘密鍵のペアが生成されます。公開鍵は認証先のサービスに登録され、秘密鍵はデバイス内の安全なチップに保存されます。認証時にユーザー名とパスワードを入力すると、その秘密鍵でしか認証できない暗号化されたメッセージがデバイスに届きます。デバイスのボタンを押すかセンサーに触れると、問い合わせへの応答が完了し、システムへのアクセスが許可されます。
 
 #### FIDO2/WebAuthn デバイス {#fido2webauthn-devices}
 
-YubiKey: 最も人気のある FIDO2/WebAuthn デバイスは Yubico の YubiKey です。YubiKey にはさまざまなサイズとスタイルがあります。Yubico は Google とともに、FIDO Alliance に移管される前の FIDO2 標準の前身（U2F）の開発を支援しました。WebAuthn デバイスを持つほとんどの GitLab チームメンバーは YubiKey を持っています。注目すべきは、長い間 Yubico のファームウェアのソースコードがオープンソースだったことですが、新しいバージョンのファームウェアの一部はクローズドソースです。これにより、特に可能な限りオープンソースを使用することを好むセキュリティコミュニティ内で、いくつかの懸念が生じています。
+YubiKey: 最も人気のある FIDO2/WebAuthn デバイスは Yubico の YubiKey です。YubiKey にはさまざまなサイズとスタイルがあります。Yubico は Google とともに、FIDO Alliance に移管される前の FIDO2 標準の前身（U2F）の開発を支援しました。WebAuthn デバイスを持つほとんどの GitLab チームメンバーは YubiKey を持っています。Yubico のファームウェアは長年オープンソースでしたが、新しいバージョンの一部はソースコードが非公開です。セキュリティコミュニティでは、特にできる限りオープンソースを使いたいと考える人たちから懸念の声が上がっています。
 
 #### 安全ですか？ {#are-they-secure}
 
-YubiKey は、セキュリティ業界全体、サードパーティ監査、および Security Team によって調査されています。YubiKey は GitLab 内での使用に十分適しており、FIDO2/WebAuthn 互換システムでうまく機能します。
+YubiKey はセキュリティ業界で広く検証され、第三者による監査や Security Team による検証も受けています。GitLab 内で使うのに十分な安全性を備えており、FIDO2/WebAuthn 対応システムでも問題なく動作します。
 
 YubiKey にはいくつかの [セキュリティ上の問題](https://www.yubico.com/support/security-advisories/)があり、通常は迅速に解決されます。Yubico はセキュリティ勧告のための専用ページを持っています。
-まれに、ハードウェアトークンを含むセキュリティ上の問題が発生し、ファームウェアの更新では問題を緩和できないため、ハードウェアトークンの交換が必要になります。これは [2017 年の Yubico](https://support.yubico.com/hc/en-us/articles/360021803580-Infineon-RSA-Key-Generation-Issue-Customer-Portal)で発生しました。
+まれに、ハードウェアトークンにセキュリティ上の問題が見つかり、ファームウェアを更新してもリスクを軽減できず、トークン自体の交換が必要になることがあります。[2017 年に Yubico で起きた問題](https://support.yubico.com/hc/en-us/articles/360021803580-Infineon-RSA-Key-Generation-Issue-Customer-Portal)がその一例です。
 
-FIDO2/WebAuthn トークンに影響するほとんどの攻撃モデルは、トークン自体への物理的アクセスを必要とします。つまり、セキュリティ勧告には、トークンまたはトークンが差し込まれたコンピュータへのアクセスを介してのみ悪用できるコーディング上の問題が関係します。これにより、デバイス自体の安全性がさらに高まります。
+FIDO2/WebAuthn トークンを狙う攻撃の大半は、攻撃者がトークン自体に物理的にアクセスできることが前提です。つまり、セキュリティ勧告で取り上げられるコード上の問題を悪用するには、トークンか、それを挿したコンピュータにアクセスする必要があります。この制約だけでも、デバイスの安全性が高まります。
 
 ### 推奨事項 {#recommendations}
 
-GitLab で機能するその他のハードウェアトークンもまずまずですが、いくつか制限があります。チームメンバーへの推奨ソリューションは、Yubico の YubiKey です。
+GitLab で使える優れたハードウェアトークンは他にもありますが、中には制約があるものもあります。チームメンバーには Yubico の YubiKey をお勧めします。
 
 - YubiKey を注文する前にこの [フォーム](https://forms.gle/VZ7Q4RWXfmfB58FJ9)に記入してください。グループ購入サブスクリプションを通じて YubiKey を提供できる可能性があります。
 - 推奨される YubiKey モデルには、YubiKey 5Ci（iPhone ユーザー向け）と YubiKey 5 NFC（Android ユーザー向け）が含まれます。
 
-GitLab チームメンバーが心に留めておくべきことは、会社のラップトップを持って旅行する場合 - 出張、家族や友人の訪問だが仕事を続けるつもり、または単に地元のコーヒーショップへの旅行 - トークンをクレジットカードと同じレベルの注意で扱うことです。盗まれる可能性のある場所に置いておかないでください。
+GitLab チームメンバーの皆さんは、会社のノートパソコンを持って出かけるとき、トークンをクレジットカードと同じように大切に扱ってください。出張のときも、家族や友人を訪ねて滞在先で仕事をするときも、近所のカフェに行くだけのときも同じです。盗まれるおそれのある場所に放置しないでください。
 
-ハードウェアトークンを失う可能性が心配な場合は、[Touch ID](/handbook/eta/corporate-it/end-user-services/onboarding101/#set-up-okta-verify-on-mac)と、可能であれば [モバイルデバイス](/handbook/eta/corporate-it/end-user-services/onboarding101/onboarding-mobile-devices)を承認された認証トークンとして追加してください。FIDO2/WebAuthn 標準に従うサイトであれば、複数のトークンをサポートしているはずです。これにより、1 つを紛失または盗まれた場合でも、別の方法でログインできます。現在、YubiKey はユーザーごとに 1 つに制限されており、紛失または破損した場合は、#it_security_help Slack チャンネルで連絡してください。交換のサポートをします。
+ハードウェアトークンの紛失が心配な場合は、認証用トークンとして必ず [Touch ID](/handbook/eta/corporate-it/end-user-services/onboarding101/#set-up-okta-verify-on-mac)を登録し、可能であれば[モバイルデバイス](/handbook/eta/corporate-it/end-user-services/onboarding101/onboarding-mobile-devices)も追加してください。FIDO2/WebAuthn 規格に準拠したサイトでは、複数のトークンを登録できるはずです。こうすれば、1 つを紛失したり盗まれたりしても別の方法でログインできます。現在、YubiKey は 1 人 1 個までです。紛失や破損の際には Slack の #it_security_help チャンネルでご連絡ください。交換をお手伝いします。
 
 GitLab チームメンバーには 2FA の使用が必須です。
 
-## その他の 2FA 方法 {#other-2fa-methods}
+## その他の 2FA 方式 {#other-2fa-methods}
 
-[FIDO2/WebAuthn](#fido2--webauthn)に加えて、2FA に使用される追加のプロトコルがあります。「暗号プッシュ」、[TOTP](https://en.wikipedia.org/wiki/Time-based_One-Time_Password)、SMS ベースの認証（テキストメッセージ）があります。それぞれの長所と短所を以下に列挙します。
+2FA には [FIDO2/WebAuthn](#fido2--webauthn)のほかに、暗号技術を使ったプッシュ認証、[TOTP](https://en.wikipedia.org/wiki/Time-based_One-Time_Password)、SMS（テキストメッセージ）による認証があります。以下でそれぞれの長所と短所を説明します。
 
-### 暗号プッシュ {#cryptographic-push}
+### 暗号技術を使ったプッシュ認証 {#cryptographic-push}
 
-これは通常、単に「プッシュテクノロジー」と短縮されます。「プッシュ」と呼ばれるのは、認証プロセス中、ユーザー名とパスワードを入力した後、認証するサービスが、所有しているデバイスへの別の通信チャネルを介して二次認証を自動的に「プッシュ」するためです。これは通常、電話で、そのプロセス専用の電話アプリを介して促進されます。登録プロセス中、暗号的に安全なキーペアが生成され、アプリはそのキーペアを使用して認証先のサービスから来るプッシュを一意に識別します。通常、アプリは直接通知するか、アクセスすると、認証を試みていたかを尋ねるメッセージがポップアップ表示されます。「はい」と答えると認証プロセスが完了します。GitLab チームメンバーは、[Okta Verify](https://help.okta.com/eu/en-us/Content/Topics/end-user/ov-overview.htm)で使用されるため、このプッシュ方法に精通しているかもしれません。
+通常は略して「プッシュ技術」と呼びます。ユーザー名とパスワードを入力すると、認証先のサービスが別の通信経路を使って、手元のデバイスに 2 段階目の認証要求を自動的に送信（プッシュ）するためです。通常はスマートフォンの専用アプリを使います。登録時に暗号学的に安全な鍵ペアが生成され、アプリはその鍵ペアを使ってプッシュ通知の送信元が認証先のサービスであることを確認します。通常はアプリから直接通知が届くか、アプリを開くと、実際に自分が認証を試みたかどうかを尋ねるメッセージが表示されます。「はい」と答えると認証が完了します。GitLab チームメンバーには [Okta Verify](https://help.okta.com/eu/en-us/Content/Topics/end-user/ov-overview.htm)でおなじみの方式かもしれません。
 
 #### プッシュの注意事項 {#push-caveats}
 
-この方法はハードウェアトークンほど安全ではありません。通常、これらのデバイスはデバイス上の安全なチップにデータを安全に保存します。プッシュ電話アプリも電話のローカル安全チップに秘密データを保存している可能性がありますが、プロセス全体はサービスのサーバーが稼働していることに依存しており、WebAuthn はより自己完結型です。ただし、プッシュテクノロジーは依然として非常に安全で、構成すると使用するのが比較的便利です。
+この方式は、通常デバイス内の安全なチップにデータを保存するハードウェアトークンほど安全ではありません。プッシュ認証用のアプリもスマートフォン内の安全なチップに機密データを保存している可能性がありますが、認証処理全体がサービスのサーバーの稼働に依存します。その点、WebAuthn はデバイス側で完結する部分が多くなっています。それでもプッシュ認証は非常に安全とされ、一度設定すれば手軽に使えます。
 
 ### TOTP {#totp}
 
-時間ベースのワンタイムパスワードはかなり安全です。この方法では、サービスと認証を行うエンドユーザーの間の通信を一意に識別するための暗号シードに基づいて、定期的に変化する値を使用します。値は通常、30 秒ごとに変わる 6 桁の数字で、ユーザー名とパスワードを正常に入力した後の認証プロセス中、その値を入力するように求められます。GitLab チームメンバーは、TOTP コードを管理するために [1Password](/handbook/security/corporate/systems/1password/)を使用する必要があります。
+時間ベースのワンタイムパスワード（TOTP）は、かなり安全な方式です。サービスと認証を行うユーザーとの通信を一意に識別するための暗号シードをもとに、定期的に変わるコードを生成します。通常、コードは 30 秒ごとに変わる 6 桁の数字です。ユーザー名とパスワードを正しく入力すると、続いてこのコードの入力を求められます。GitLab チームメンバーには、TOTP コードの管理に [1Password](/handbook/security/corporate/systems/1password/)を使うことをお勧めします。
 
 #### TOTP の注意事項 {#totp-caveats}
 
-TOTP の主な問題は、この 2FA プロセス中、エンドユーザーが通常、単一の通信チャネル（通常はウェブブラウザ）を通じてすべての値を入力することです。これが事実であるため、攻撃者があなたに偽のウェブページを送り、TOTP 値を含む資格情報を入力させる可能性があります。確かに、攻撃者はあなたの返信を読み取ってすべての資格情報を非常に迅速に送信し、30 秒以内に全プロセスを完了する必要があるため、リスクは大幅に減少しますが、依然として存在します。WebAuthn とプッシュは TOTP よりも好ましいですが、コミュニケーションを開始するのが自分であり、メールのリンクをクリックしない限り、問題ないはずです。
+TOTP の主な問題は、通常、ユーザーが 2FA に必要な情報をすべて 1 つの通信経路（多くの場合はウェブブラウザ）で入力することです。そのため、攻撃者が偽のウェブページに誘導し、TOTP コードを含む認証情報を入力させる可能性があります。攻撃者は入力された情報をすぐに読み取って認証情報をすべて送信し、30 秒以内に一連の処理を終える必要があります。時間の制約でリスクは大幅に下がりますが、ゼロにはなりません。TOTP よりも WebAuthn やプッシュ認証の方が推奨されていますが、メール内のリンクをクリックせずに自分から接続を開始すれば、問題はないはずです。
 
 ### SMS {#sms}
 
-最も一般的な 2FA の方法の 1 つは、SMS ベースのテキストメッセージングです。これは TOTP に似ていますが、ローカルに保存されたアプリケーションを使用して 6 桁の数字を計算する代わりに、認証先のサービスが SMS テキストメッセージを介して 6 桁を送信します。アカウントを設定するときに、サービスに携帯電話番号を提供して、6 桁を送信する電話番号を知らせます。
+SMS（テキストメッセージ）による認証は、広く使われている 2FA 方式の 1 つです。TOTP に似ていますが、6 桁の数字を端末のアプリで計算する代わりに、認証先のサービスから SMS で受け取ります。アカウントを設定するときに、コードの送信先として携帯電話番号をサービスに登録します。
 
 #### SMS の注意事項 {#sms-caveats}
 
-注意事項の数のため、SMS は他に 2FA オプションがない場合にのみ推奨されます。SMS メッセージングの主な問題を以下に示します。
+SMS には注意点が多いため、他の 2FA 方式を利用できない場合に限り推奨されます。主な問題は次のとおりです。
 
-- SMS は TOTP と同じフィッシング攻撃の対象です。主な違いは、一部の SMS ベースの認証スキームは 30 秒ではなく 60 秒後にタイムアウトすることで、フィッシング攻撃を攻撃者にとってわずかに容易にします。
-- 携帯電話番号に関する情報は、電話の SIM カードに保存されています。電話への物理的アクセスを持つ攻撃者が SIM を盗む場合、自分の電話からあなたを偽装できます。もちろん、ハードウェアトークンでも同じことができますが、ハードウェアトークンを使用するにはユーザー名とパスワードがまだ必要です。残念ながら、サービスに電話してパスワードのリセットを依頼することは、しばしば SMS メッセージングを使用して確認されるため、SIM カードを所持する攻撃者は、あなたを装うことができます。再び、電話をクレジットカードや現金と同じように扱う場合、このタイプの攻撃は最小限に抑えられます。
+- SMS も TOTP と同じフィッシング攻撃を受けるおそれがあります。主な違いは、一部の SMS 認証方式ではコードの有効期間が TOTP の 30 秒より長い 60 秒で、フィッシング攻撃がやや容易になることです。
+- 携帯電話番号の情報は端末の SIM カードに保存されています。携帯電話から SIM カードを盗まれると、攻撃者は自分の端末であなたになりすますことができます。ハードウェアトークンも同様に盗まれるおそれがありますが、使うにはユーザー名とパスワードも必要です。残念ながら、サービスに電話してパスワードのリセットを依頼すると、SMS で本人確認を行うことが多く、SIM カードを手に入れた攻撃者が本人になりすませます。ここでも、携帯電話をクレジットカードや現金と同じように大切に扱うことで、この種の攻撃のリスクを最小限に抑えられます。
 - 攻撃者は携帯電話会社に連絡し、あなたになりすまして、電話を紛失したと主張し、新しい SIM カードを設定する可能性があります。残念ながら、多くの場合、アカウントは「母親の旧姓」、「お気に入りのレストラン」、またはその他の単純な質問といったセキュリティ質問で保護されています。これらの情報はすべて、家系図のウェブサイトや、夕食の写真を投稿しているソーシャルメディアから割り出せる可能性があります。
-- 「[SIMJacker](https://www.enea.com/info/simjacker/)」として知られる古い攻撃により、攻撃者は悪意のあるペイロードを含む SMS メッセージを電話に送信し、SIM カード自体の直接操作を可能にしました。この攻撃は古い SIM カードでもまだ機能しますが、より現代の SIM はもはや脆弱ではありません。SIMJacker を使用した既知の攻撃のほとんどは、ラテンアメリカと南アメリカ、中東、北アフリカ、東ヨーロッパの一部、東南アジアの一部で発生しました。
+- 以前からある「[SIMJacker](https://www.enea.com/info/simjacker/)」という攻撃では、不正なデータを含む SMS を携帯電話に送り、SIM カード自体を直接操作できました。新しい SIM カードにはこの脆弱性はありませんが、古い SIM カードは今も影響を受けます。既知の SIMJacker 攻撃の大半は、ラテンアメリカと南アメリカ、中東、北アフリカ、東ヨーロッパの一部、東南アジアの一部で発生しました。
 
 #### SMS を使用する必要がある場合 {#if-you-must-use-sms}
 
 サービスによっては、2FA の手段が SMS しかない場合があります。その場合は、2FA を使わないよりも SMS を使うほうが安全です。少しでも安全性を高めるために、できることがいくつかあります。
 
-- 古い電話（5 年以上前）がある場合、SIM を最近のものにアップグレードすることを検討してください。これらは SIMJacker の問題の影響を受けません。
-- 携帯電話会社に連絡し、PIN などのセキュリティ質問以外にアカウントを保護する追加のセキュリティ対策があるかどうかを尋ねてください。または、母親の旧姓や家族のペットについてのセキュリティ質問の回答を、もっとユニークなもの（例えば、`Hdyla86kajDF64asdlui`）に設定することもできます。
-- SIM PIN を設定します。iOS デバイスには、[Apple のこれらの手順](https://support.apple.com/en-us/118228)に従ってください。Android デバイスには、[これらの手順](https://www.digitalcitizen.life/how-change-or-remove-sim-pin-android-2-steps/)から始めますが、特定のモデルに合わない場合は、電話メーカーのウェブサイトに問い合わせてください。
-- SMS のみではなく、より多くの 2FA を提供するようサービスに苦情を申し立ててください！苦情が増えるほど、より安全なオプションを提供する可能性が高くなります。
+- 5 年以上前の携帯電話を使っている場合は、SIMJacker の影響を受けない新しい SIM カードへの交換を検討してください。
+- 携帯電話会社に連絡し、セキュリティ質問のほかに、PIN などアカウントを保護する追加の対策があるか確認してください。そうした対策がなければ、母親の旧姓や家族のペットについての質問に、少し変わった回答（たとえば `Hdyla86kajDF64asdlui`）を設定してみてもよいでしょう。
+- SIM PIN を設定してください。iOS の場合は [Apple の手順](https://support.apple.com/en-us/118228)に従ってください。Android の場合はまず[こちらの手順](https://www.digitalcitizen.life/how-change-or-remove-sim-pin-android-2-steps/)を試し、機種に合わない場合は端末メーカーのウェブサイトで問い合わせてください。
+- SMS 以外の 2FA 方式にも対応してほしいと、サービス提供元に声を上げてください！不満の声が多いほど、より安全な選択肢が提供される可能性も高まります。
 
 ### その他の 2FA に関する懸念 {#additional-2fa-concerns}
 
-2FA の目的を覚えておいてください - これは、主要な認証方法が成功した後に呼び出される二次認証方法です。直前に主要な認証を正常に完了した場合のみ、2FA リクエストを承認するべきです。要求されていない 2FA リクエストは、誰かがあなたのパスワードを持っていて、あなたとしてログインしようとしていることを意味します。これが 2FA が存在する理由で、パスワードを含む攻撃からユーザーアカウントを保護するためです。
+2FA の目的を思い出してください。2FA では、最初の認証に成功した後に 2 段階目の認証が行われます。2FA の認証要求を承認するのは、自分自身が最初の認証を正常に終えた直後だけにしましょう。身に覚えのない認証要求が届くのは、誰かがあなたのパスワードを入手し、あなたになりすましてログインしようとしているということです。こうしたパスワードを悪用する攻撃からアカウントを守るために、2FA があります。
 
 このような異常に気づいた場合は、Security Team に知らせてください。詳細については、[セキュリティ意識向上](/handbook/security/security-assurance/governance/sec-awareness-training/)に関するハンドブックを確認してください
 
 ## Slack {#slack}
 
-Slack に関する多くの情報があります。これは GitLab のコミュニケーションの重要な部分です。[Slack ハンドブックページ](slack.md)をご覧ください。
+Slack は GitLab のコミュニケーションに欠かせないため、関連情報を豊富に用意しています。ハンドブックの [Slack のページ](slack.md)をご覧ください。
 
 ## Zoom {#zoom}
 
-Zoom に関する多くの情報があります。これは GitLab のコミュニケーションの重要な部分です。
-[Zoom ハンドブックページ](/handbook/eta/corporate-it/end-user-services/supported-apps/zoom/)をご覧ください。
+Zoom は GitLab のコミュニケーションに欠かせないため、関連情報を豊富に用意しています。
+ハンドブックの [Zoom のページ](/handbook/eta/corporate-it/end-user-services/supported-apps/zoom/)をご覧ください。
 
 [Google Calendar](/handbook/tools-and-tips/#google-calendar)の招待は、Zoom リンクの唯一の正式な参照先です。Google Docs のアジェンダに Zoom リンクを記載するとすぐに古くなる可能性があるため、記載は避けてください。会議の開始前後に Zoom リンクが変更された場合は、一時的にアジェンダに記載しても構いません。
 
@@ -501,26 +501,26 @@ Zoom に関する多くの情報があります。これは GitLab のコミュ�
 
 #### Google Docs 活用のヒント {#google-docs-pro-tips}
 
-1. Chrome で Google Docs を素早く作成する: Chrome のアドレスバーに「docs.new」を入力します。
+1. Chrome のアドレスバーに「docs.new」と入力すると、Google Docs ですぐに新しいドキュメントを作成できます。
 同様に、Google Sheets の場合は「sheets.new」などを入力します…
-1. 多くの他の編集者がいる文書内では、文書の上部にあるユーザーの画像またはアイコンをクリックして、そのユーザーのカーソルと文書に何を入力しているかにフォーカスを移動できます。
-これは、誰かがビデオ通話で何かを話しており、文書のどこにいるかわからないときに便利です。
+1. 複数人で文書を編集しているときは、文書上部にあるユーザーの画像やアイコンをクリックすると、その人のカーソル位置に移動し、入力中の内容を確認できます。
+ビデオ通話で相手が入力しながら説明しているときに、文書のどこを編集しているかわからない場合に便利です。
 1. [`followup:actionitems` の検索](https://drive.google.com/drive/search?q=followup:actionitems)であなたに割り当てられたすべてのアクションアイテムを素早く見つけます。
-1. Google Docs の番号付きリストに追加の行を追加するには、`Return` を押して文書内の既存の番号付きリストの下に追加スペースを追加し、それらのスペースをハイライトし、フォーマットバーの番号付きリストアイコンをクリック（または Mac で `Command ⌘ + Shift + 7` を押す）してスペースから番号付きリストを作成します。クイックチュートリアルとして [番号付きリストに行を追加する方法](https://www.youtube.com/watch?v=dgyttEJi-ZQ)のビデオをご覧ください。
-1. `@` 文字を入力して、何もクリックせずに今日の日付、他の文書のタイトル、人への参照などを素早く埋め込みます（メニューがポップアップ表示されます）。詳細は [Smart Canvas](https://cloud.google.com/blog/products/workspace/delivering-new-innovations-in-google-workspace-with-smart-canvas)ブログ記事と [@ メニューでの項目の追加](https://support.google.com/docs/answer/11276813?hl=en)サポート文書を参照してください。
-    - [絵文字ライブ検索](https://support.google.com/docs/answer/3371015)は `@:` を入力するか、`:` 文字を使用してアクセスできます。絵文字を検索するために入力を開始し、Enter を押して挿入します。
+1. Google Docs で番号付きリストに行を追加するには、`Return` を押して既存のリストの下に空行を作ります。空行を選択し、書式設定バーの番号付きリストのアイコンをクリックするか、Mac では `Command ⌘ + Shift + 7` を押すと、空行に番号が付きます。短い解説動画「[番号付きリストに行を追加する方法](https://www.youtube.com/watch?v=dgyttEJi-ZQ)」もご覧ください。
+1. `@` と入力するとメニューが開き、何もクリックせずに今日の日付、他の文書のタイトル、人物への参照などをすばやく挿入できます。詳しくは [Smart Canvas](https://cloud.google.com/blog/products/workspace/delivering-new-innovations-in-google-workspace-with-smart-canvas)のブログ記事と、サポート文書「[@ メニューでの項目の追加](https://support.google.com/docs/answer/11276813?hl=en)」を参照してください。
+    - `@:` または `:` と入力すると、[絵文字のライブ検索](https://support.google.com/docs/answer/3371015)が開きます。検索語を入力して絵文字を探し、Enter キーで挿入します。
 1. ページ分けなしのドキュメントは、印刷する予定のない文書に最適で、[GitLab で推奨される形式](/handbook/communication/#pageless-is-the-gitlab-preferred-format)です。[ファイル > ページ設定で切り替えられます](https://support.google.com/docs/answer/11528737)。
 
 その他の Google Doc のヒントについては、[Live Doc Meetings](/handbook/company/culture/all-remote/live-doc-meetings/)もご覧ください。
 
 ### Google Analytics {#google-analytics}
 
-[Google Analytics (GA)](https://analytics.google.com/)は、データ駆動の意思決定を行うための必須ツールです。
+[Google Analytics (GA)](https://analytics.google.com/)は、データに基づいて意思決定をするために欠かせないツールです。
 about.gitlab.com と docs.gitlab.com の両方のウェブサイトからデータを受信します。
 GA に関する詳細情報は、[Google Analytics ハンドブック](/handbook/enterprise-data/marketing-analytics/google-analytics-4/)を読んでください。
 
-たとえば、選択した期間内に特定のページがどれだけ訪問されたかを GA データを見て分析できます。
-ユーザーがどこから来てどこに行くかを理解するために GA リファラルデータを見ることもできます。
+たとえば、GA のデータを使って、指定した期間に特定のページにどれだけのアクセスがあったかを分析できます。
+また、GA の参照元データを見ると、ユーザーがどこからそのページに来て、ページを離れた後にどこへ移動したかがわかります。
 
 ### Google プロフィール {#google-profile}
 
@@ -540,40 +540,40 @@ Google Docs やその他の Google サービスでチームメンバーがあな
 
 #### Google で名前の発音を追加する {#add-name-pronunciation-in-google}
 
-名前の発音を表す表記や発音の録音を Google プロフィールに追加することを検討してください。
+Google プロフィールに、名前の読み方を文字や録音で追加することを検討してください。
 
 - 任意の Google アカウントページ（例： Google Docs、Google Sheets）の右上のプロフィールアイコンをクリックします
 - 「Google アカウントを管理」を選択します
 - 左側のサイドパネルで「個人情報」を選択 >> ページの中央で「名前と発音」に進みます
-- 録音または発音を表す表記を追加します。例: Rochana (Rosh-ah-na)
+- 名前の発音を録音するか、読み方を文字で追加します。例：Rochana (Rosh-ah-na)
 
 ### Google Calendar {#google-calendar}
 
-#### 時間を見つける {#finding-a-time}
+#### 空き時間を探す {#finding-a-time}
 
-世界の他の場所のチームメイトとイベントをスケジュールするときは、特に Google Calendar の時間を探すタブを活用してください:
+特に世界各地のチームメンバーと予定を調整する際は、Google Calendar の「時間を探す」タブを活用してください。
 
 ![Google Calendar - 時間を探す](/images/tools-and-tips/google-calendar-find-a-time.png)
 
-時間を探すタブでは、必要に応じてタイムゾーンを調整して、すべての参加者の新しいまたは既存のイベントの時間を提示します。
-時間を探すタブを使用するには:
+「時間を探す」タブでは、新規または既存の予定の時刻を、参加者全員のタイムゾーンに合わせて確認できます。
+「時間を探す」タブは次の手順で使います。
 
 1. 新しいイベントを作成するか、既存のイベントを変更します。
-1. 「時間を探す」タブをクリックします。招待されたゲストは空き時間の表に表示され、列で表されます。
-    - 参加者の勤務時間外（デフォルトでは午前 9 時から午後 5 時）は薄いグレーで表示されます。
+1. 「時間を探す」タブをクリックします。空き時間の表に、招待したゲストが 1 人 1 列で表示されます。
+    - 各参加者の勤務時間（デフォルトでは午前 9 時から午後 5 時）に含まれない時間帯は薄いグレーで表示されます。
     - 参加任意のゲストは、デフォルトでは空き時間の表に表示されません。
     右側の「ゲスト」エリアで名前をチェックすることで追加できます。
 
-複数のタイムゾーンと外部関係者にまたがる会議では、[Time & Date Calculator](https://www.timeanddate.com/worldclock/meeting.html)がスケジュールに最適な時間を決定するのに役立ちます。
+複数のタイムゾーンにまたがり、社外の人も参加する会議では、[Time & Date Calculator](https://www.timeanddate.com/worldclock/meeting.html)を使うと適切な時間帯を見つけやすくなります。
 
-#### GitLab の可用性カレンダー {#gitlab-availability-calendar}
+#### GitLab の空き時間カレンダー {#gitlab-availability-calendar}
 
-GitLab Availability Calendar は、GitLab を効果的にスケーリングするために廃止されました。
+GitLab の規模拡大に対応するため、GitLab Availability Calendar は廃止されました。
 私たちは [休暇を管理するためのツールとヒント](/handbook/people-group/time-off-and-absence/time-off-types/)を作成しました。
 
 #### 勤務時間と場所の設定 {#setting-working-hours--location}
 
-他のチームメンバーがあなたと会議をスケジュールするのを手助けするために、[Google Calendar で通常の勤務時間と場所](https://support.google.com/calendar/answer/7638168)を設定できます。誰かがあなたとミーティングをスケジュールしようとすると、優先時間が表示されます。
+[Google Calendar に普段の勤務時間と勤務場所](https://support.google.com/calendar/answer/7638168)を設定しておくと、他のチームメンバーがあなたとの会議を設定する際に希望の時間帯が表示され、日程を調整しやすくなります。
 
 勤務時間を設定するには、`Settings` -> `General` -> `Working Hours & Location` に進みます。`Working location` はここで、または `All day` 行の丸みのあるボタンをクリックして直接カレンダーで設定できます。Settings には便利な `Copy to all` オプションもあります。
 
@@ -581,19 +581,19 @@ GitLab では全員がリモートで働き、移動することもあるので�
 
 #### GitLab Team Meetings カレンダー {#gitlab-team-meetings-calendar}
 
-GitLab Team Meetings カレンダーはすべてのチームメンバーが利用でき、追加後にカレンダーリストに表示されます。GitLab Team Meetings カレンダーをカレンダーリストに追加するには:
+GitLab Team Meetings カレンダーは、すべてのチームメンバーが利用できます。次の手順で追加すると、自分のカレンダー一覧に表示されます。
 
-1. [カレンダー](https://calendar.google.com/)に移動
-1. 左サイドバーを下にスクロールして `Other calendars` まで
-1. `+` を押す
-1. `Subscribe to calendar` を選択
-1. 検索フィールドに `gitlab.com_6ekbk8ffqnkus3qpj9o26rqejg@group.calendar.google.com` を入力し、キーボードで Enter を押す
+1. [カレンダー](https://calendar.google.com/)を開きます
+1. 左サイドバーを `Other calendars` まで下にスクロールします
+1. `+` を押します
+1. `Subscribe to calendar` を選択します
+1. 検索フィールドに `gitlab.com_6ekbk8ffqnkus3qpj9o26rqejg@group.calendar.google.com` を入力し、キーボードで Enter を押します
 
-ご質問があれば People Operations Team メンバーにお問い合わせください。注: このカレンダーまたはその他の共有カレンダーから会議を削除しないでください。これにより、すべての人のカレンダーからイベントが削除されます。
+ご質問は People Operations Team のメンバーにお問い合わせください。注意：このカレンダーを含め、共有カレンダーから会議を削除しないでください。全員のカレンダーからその予定が消えてしまいます。
 
-このカレンダーで Company Calls、Group Conversations、101s、その他のチームのミーティングの詳細を見つけることができるので、別のチームのミーティングに参加して質問したり、そのチームが何に取り組んでいるかを学んだり、GitLab の他の部門とチームについて知ったりできます。
+このカレンダーでは、Company Calls、Group Conversations、101s や他のチームのミーティングの詳細を確認できます。他のチームのミーティングに参加して質問したり、どんな仕事に取り組んでいるかを学んだりして、GitLab の他の部門やチームについて知ることができます。
 
-これらのミーティングは GitLab のすべての人に開かれています。
+これらのミーティングには GitLab の誰もが参加できます。
 
 新しいチームミーティングを作成する場合は、GitLab Team Meetings カレンダーに [追加](#adding-an-event-to-the-gitlab-team-meetings-calendar)してください
 
@@ -607,18 +607,18 @@ GitLab Team Meetings カレンダーに関する質問、リクエスト、変�
 1. ゲストの追加で、招待したい他の人に加えて `GitLab Team Meetings` を追加する（会社全体を招待したい場合は everyone@ を使用）
 
    {{% note %}}
-   会議室を追加するように表示されますが、想定どおりの動作です
+   会議室を追加するときと同じように表示されますが、想定どおりの動作です
    {{% /note %}}
 
    ![GitLab Team Meetings の追加](/images/tools-and-tips/adding-gitlab-team-meetings.png)
 
 #### 招待返信の管理 {#managing-invite-responses}
 
-Gmail のクエリに精通している場合、次のクエリでフィルタを追加して招待の返信を受信トレイから削除できます:
+Gmail の検索に慣れている場合は、次の検索式でフィルタを追加し、招待への返信が受信トレイに表示されないようにできます。
 
 `*.ics subject:("invitation" OR "accepted" OR "rejected" OR "updated" OR "canceled event" OR "declined") when where calendar who organizer`
 
-次の検索用語ですべての招待返信を受信トレイから削除するフィルタを作成することもできます:
+次の検索条件を使うと、招待への返信をすべて受信トレイから除外するフィルタも作成できます。
 
 - 件名: "invitation" OR "accepted" OR "rejected" OR "updated" OR "canceled event" OR "declined"
 - 含む単語: *.ics
@@ -626,7 +626,7 @@ Gmail のクエリに精通している場合、次のクエリでフィルタ�
 次に「フィルタを作成」をクリックします。
 
 - 受信トレイをスキップ
-- ラベル（あなたの選択）を適用
+- 選択したラベルを付ける
 
 #### カレンダーへの招待の追加 {#add-invitations-to-my-calendar}
 
@@ -639,8 +639,8 @@ Gmail のクエリに精通している場合、次のクエリでフィルタ�
 
 #### イベントの変更 {#modifying-events}
 
-「ゲストによる予定の変更」をクリックして、人々が他のチャネル経由で連絡することなくカレンダーで時間を更新できるようにしてください。
-これは [予定の設定](https://calendar.google.com/calendar/r/settings)でデフォルトでチェックされるよう設定できます。
+「ゲストによる予定の変更」をクリックしてください。参加者は別の手段で連絡を取らずに、カレンダー上で直接時刻を変更できるようになります。
+[予定の設定](https://calendar.google.com/calendar/r/settings)で、最初からこの項目にチェックが入るように設定できます。
 
 ![Google Calendar - ゲストがイベントを変更できる設定](/images/tools-and-tips/google-calendar-guestsmodifyevent.png)
 
@@ -648,22 +648,22 @@ Gmail のクエリに精通している場合、次のクエリでフィルタ�
 
 カレンダーごとにデフォルトの通知設定を変更できます（終日イベントの通知を追加または削除し、すべてのイベントに 2 番目のデフォルトの通知を追加するなど）。これは Settings -> `Settings for my calendars` -> カレンダーを選択 -> `Event notifications` および `All-day event notifications` でアクセスできます。
 
-デフォルトの通知を変更すると、すべての既存のイベントもそれを継承します（通知がカスタマイズされていない限り）。
+デフォルトの通知を変更すると、通知を個別に設定した予定を除き、既存の予定にも変更が適用されます。
 
 #### 削除されたカレンダーアイテムの復元 {#restore-deleted-calendar-items}
 
-（これは [Google の新しい Calendar](https://support.google.com/calendar/answer/7541906)を使用していると仮定しています）。
+（[新しい Google Calendar](https://support.google.com/calendar/answer/7541906)の利用を前提としています）。
 
-Team Meetings カレンダーから誤って何かを削除した場合、次の方法で復元できます:
+Team Meetings カレンダーから予定を誤って削除した場合は、次の手順で復元できます。
 
 - [Google Calendar](https://calendar.google.com/calendar/r)に進み、画面の左上の歯車アイコンをクリックします。
 - [ゴミ箱](https://calendar.google.com/calendar/r/trash)を選択します。
-- 左サイドバーのカレンダー名をクリックして、正しいカレンダーにいることを確認してください。
+- 左サイドバーで対象のカレンダー名をクリックし、正しいカレンダーを選択していることを確認します。
 - 復元したいアイテムにマウスオーバーし、矢印をクリックして「復元」します。
 
 #### 辞退したイベントの表示 {#show-declined-events}
 
-ミーティングに参加できないが、引き続きアジェンダや出席リストに非同期で貢献する場合は、「辞退した予定を表示」設定を有効にすることをお勧めします。他の何らかの理由で辞退したミーティングをカレンダービューで見ることが役立つ場合は、この設定を使用してください。
+ミーティングには参加できなくても、アジェンダや出席者リストに非同期で書き込む場合は、「辞退した予定を表示」を有効にすることをお勧めします。他にも、辞退したミーティングをカレンダーで確認できると便利な場合には、この設定を使ってください。
 
 - [予定の設定](https://calendar.google.com/calendar/u/0/r/settings)に移動
 - 「表示オプション」の下の「辞退した予定を表示」のボックスをチェック
@@ -672,40 +672,40 @@ Team Meetings カレンダーから誤って何かを削除した場合、次の
 
 #### 共有 {#sharing}
 
-Google Calendar のアクセス権限を「GitLab で利用可能にする - すべての予定の詳細を表示」に設定することをお勧めします。チームメンバーのカレンダーは、機密データの露出と[Zoom 会議への迷惑行為](https://en.wikipedia.org/wiki/Zoombombing)のリスクのため、アクセス権限を「一般公開して誰でも利用できるようにする」に設定するべき**ではありません**。
+Google Calendar のアクセス権限は「GitLab で利用可能にする - すべての予定の詳細を表示」に設定することをお勧めします。機密データの漏えいや[Zoom 会議への迷惑行為](https://en.wikipedia.org/wiki/Zoombombing)のリスクがあるため、チームメンバーのカレンダーでは「一般公開して誰でも利用できるようにする」の設定を **避ける** ことをお勧めします。
 
-以下の予定を「非公開」としてマークすることを検討してください:
+以下の予定を「非公開」としてマークすることを検討してください。
 
 - 個人的な予定
 - GitLab 外部の第三者との機密性の高いミーティング
 - 1 対 1 のパフォーマンスまたは評価ミーティング
 - 組織変更に関するミーティング
 
-GitLab のすべての人とカレンダーを共有することのいくつかの利点と理由があります:
+GitLab の全員とカレンダーを共有すると、次のような利点があります。
 
 1. 透明性は私たちの価値観の 1 つで、何に取り組んでいるかを共有することは「できるだけ多くのことについてオープンである」というメッセージに沿っています。
 1. タイムゾーンの違いにより、互いに都合がつく時間帯は限られています。
-他のメンバーが新しいミーティングをスケジュールする必要がある場合、定期的なミーティング（1 対 1 など）の詳細を見ることで、チームメンバーからの確認を待つことなくスケジュールに柔軟性が得られます。
+他のメンバーが新たにミーティングを設定するとき、1 対 1 などの定例ミーティングの詳細がわかれば、本人の確認を待たずに柔軟に日程を調整できます。
 これは、より効率的であるという私たちの価値観に沿っています。
 
 ![Google Calendar - カレンダーを利用可能にする設定](/images/tools-and-tips/google-calendar-share.png)
 
 Google Calendar をセットアップする際は、必ず[勤務時間を設定](https://support.google.com/calendar/answer/7638168?hl=en)してください。
 
-例えばパートナーとカレンダーを共有したい場合は、「特定のユーザーと共有」機能を使用し、権限を「時間枠のみを表示（詳細を非表示）」に設定できます:
+例えばパートナーとカレンダーを共有したい場合は、「特定のユーザーと共有」機能を使用し、権限を「時間枠のみを表示（詳細を非表示）」に設定できます。
 
 ![特定の人と共有](/images/tools-and-tips/share-with-specific-people.png)
 
 #### スピーディなミーティング {#speedy-meetings}
 
-スピーディなミーティングを有効にすると、スケジュールするイベントの最後にバッファが自動的に提供されます。
-これにより、連続したイベントを持つ参加者がトイレに行ったり、コーヒーを飲んだりする機会を持つことができ、次の予定に遅れることなくなります。
+「スピーディなミーティング」を有効にすると、予定の終了時刻が自動的に繰り上がり、次の予定までに余裕ができます。
+予定が続く参加者も、次の予定に遅れることなく、トイレに行ったりコーヒーを入れたりできます。
 
 ![Google Calendar - スピーディなミーティングを有効化](/images/tools-and-tips/google-calendar-speedy-meetings.png)
 
 #### 世界時計 {#world-clock}
 
-Google Calendar で `Settings -> World Clock` に進むことで、必要なだけ多くのタイムゾーンの世界時計を追加して、チームメンバーの現地時間を確認できます。
+Google Calendar の `Settings -> World Clock` で、必要な数だけタイムゾーンを世界時計に追加し、チームメンバーの現地時刻を確認できます。
 
 ![Google Calendar - 世界時計](/images/tools-and-tips/world-clock.png)
 
@@ -725,20 +725,20 @@ Google Calendar で `Settings -> World Clock` に進むことで、必要なだ�
 
 #### 最初に重要なメッセージ - Google Drive/Apps を使用しないでください（必要な場合を除く） {#first-an-important-message---dont-use-google-driveapps-unless-you-have-to}
 
-このセクションをこの重要なメッセージで始めるのを欠かすことはできません: **会社で他の人が利用できるよう永続化する必要のある情報のデフォルトの保存場所は、Google Drive と Google Apps ファイルではなく、ウェブサイト/会社のハンドブックにあるべきです！！** これは上層部からのものです。
-これは私たちの運営方法です。Google Docs/Apps はチームメンバーしか検索・編集できず、ユーザー、顧客、アドボケイト、将来の従業員、Google でハンドブックを検索する人、開発者は検索・編集できないからです。
+最初に、経営陣からの重要なメッセージをお伝えします。**情報を長く残して社内の他の人も使えるようにする場合は、原則として Google Drive や Google Apps のファイルに保存せず、ウェブサイトや会社のハンドブックに掲載しましょう！！**
+このように運用するのは、Google Docs/Apps のファイルを検索して編集に参加できるのがチームメンバーに限られるからです。ユーザー、顧客、支援者、将来の従業員、開発者は検索も編集もできず、Google でハンドブックを検索しても見つかりません。
 
 #### Google Drive/Apps に直接リンクしないでください {#do-not-link-directly-to-google-driveapps}
 
-それでも、ウェブサイトに直接作成することが意味をなさないコンテンツ（テーブルの大規模なデータコレクション、計算用のスプレッドシートなど）や、Google Drive ストレージが意味をなすコンテンツがあります。
+とはいえ、大量のデータをまとめた表や計算用のスプレッドシートなど、ウェブサイトに直接掲載するのに向かないものや、Google Drive に保存する方が適しているものもあります。
 
-これらのファイルに人々を Google Drive に誘導するときは、ハンドブックにファイル名を含めて、チームメンバーが Google Drive で検索できるようにしてください。直接 URL にリンクすると、組織外の人がアクセスをリクエストでき、作業負荷とミスの可能性が生じます。
+Google Drive 上のファイルを案内する際は、チームメンバーが Google Drive で検索できるよう、ハンドブックにファイル名を記載してください。ファイルに直接リンクすると、社外の人もアクセスを申請できるため、対応の手間が増え、ミスが起こるおそれがあります。
 
 #### 整理整頓を保つ {#keeping-it-organized}
 
-ファイルを共有 Google Drive のランダムまたは一般的な場所に投げ込まないことが重要です。
-そうすることで、他の人がコンテンツを見つけて作業することが難しくなります。
-Google Drive のコンテンツを整理するためのいくつかのガイドライン:
+共有 Google Drive では、ファイルを場当たり的に保存したり、用途を限定しない場所にまとめて置いたりしないことが大切です。
+保存場所が適切でないと、他の人がファイルを見つけて作業するのが難しくなります。
+Google Drive のファイルは次のように整理しましょう。
 
 - 最初に部門別（例: Strategic Marketing）
 - 次にテーマ別（例: アナリストリレーションズ）
@@ -746,72 +746,72 @@ Google Drive のコンテンツを整理するためのいくつかのガイド�
 
 #### Google Drive の使用 {#using-google-drive}
 
-まず、GitLab Google 会社アカウントが作成されると、自分の「ホーム」ディレクトリ（My Drive と呼ばれる）に無制限のストレージ割り当てを持つ Google Drive が自動的に取得されます。
-次のようにアクセスできます:
+GitLab の業務用 Google アカウントが作成されると、Google Drive に容量無制限の個人用ホームディレクトリ（マイドライブ）が自動的に用意されます。
+次の手順でアクセスできます。
 
-1. （オプション）ブラウザで GitLab アカウントにログイン（Chrome を使用している場合）
-1. ウェブブラウザを <https://drive.google.com> に開きます
-1. GitLab アカウントとしてまだログインしていない場合（Chrome ユーザーはログインしているはずです）、GitLab アカウントを使用して Google にログインします
-1. これで、ホームディレクトリのような Google Drive（My Drive と呼ばれる）に移動します。
+1. （任意）Chrome を使っている場合は、ブラウザで GitLab アカウントにログインします。
+1. ブラウザで <https://drive.google.com> を開きます。
+1. GitLab アカウントで Google にログインしていなければ、ログインします（Chrome を使っている場合は、すでにログインしているはずです）。
+1. ホームディレクトリにあたる Google Drive の「マイドライブ」が開きます。
 Google Apps を使用して Google ファイルを作成し、保存場所を指定しない場合、それらはこのホームディレクトリに置かれます。
 
 自分の作業ファイルを保存するには最適です。
-すでに述べたように、**これは社内の他の人々（または社外の人々）が使用することを目的とした共有ファイルの最終的な保管場所であってはなりません**。
+前述のとおり、社内の他の人や社外の人も使う共有ファイルの **最終的な保管場所にマイドライブを使ってはいけません**。
 
 #### 既存の GitLab Google Drive リポジトリ {#existing-gitlab-google-drive-repositories}
 
-GitLab 共有ファイルの Google Drive リポジトリがいくつかあります（もっとあるかもしれませんが、リストにない場合は追加してください）:
+GitLab の共有ファイルを保管する Google Drive のリポジトリをいくつか紹介します（ここに載っていないものがあれば追加してください）。
 
-- [UX Research Drive](https://drive.google.com/drive/folders/0AH_zdtW5aioNUk9PVA) - これは [Customer Discovery Meetings](/handbook/product/product-processes/#customer-discovery-meetings)からのすべての発見と、Design、UX Research、Product、Customer Success と共有された顧客からの生の機密資料を保管します。[ユーザーリサーチ](/handbook/upstream-studios/experience-research/)からの抽出された発見は [UXR_Insights リポジトリ](https://gitlab.com/gitlab-org/uxr_insights/)に保管されます。
-- [GitLab Marketing Drive](https://drive.google.com/drive/u/0/folders/0Bz6KrzE1R_3helZZQlV3ajFNTzg) - これはマーケティング組織全体からのすべての共有ファイルを保管します。
-ベストプラクティスは、サブ組織がこのスペース内に独自のディレクトリを持つことです（例: [Strategic Marketing](https://drive.google.com/drive/u/0/folders/0Bz6KrzE1R_3hNjJMNUt2LUJGREU)）。
-- [Sales Drive](https://drive.google.com/drive/u/0/folders/0BzQII5CcGHkKSFFJWkx3R1lUdGM) - これはセールス組織からのすべての共有ファイルを保管します。
-ベストプラクティスは、一部のサブ組織がこのスペース内に独自のディレクトリを持つことです（例: [Customer Success](https://drive.google.com/drive/u/0/folders/0B3MA-pZf8fAYdUl6Nk5ObzlQbjQ)）。
-- [GitLab Alliance Drive](https://drive.google.com/drive/folders/1ElkWOoepL1eAGi2WfxPNM3W9uEMx62US) - これは Alliance 組織全体からのすべての共有ファイルを保管します。
-ベストプラクティスは、サブ組織がこのスペース内に独自のディレクトリを持つことです（例: [Partner Discussions](https://drive.google.com/drive/folders/1tAmu6pnw0cwR7dXj1Yeylrpt-ijerXyQ)）。
+- [UX Research Drive](https://drive.google.com/drive/folders/0AH_zdtW5aioNUk9PVA) - [Customer Discovery Meetings](/handbook/product/product-processes/#customer-discovery-meetings)で得た知見をすべて保管しています。顧客から Design、UX Research、Product、Customer Success に共有された機密の原資料もここにあります。[ユーザーリサーチ](/handbook/upstream-studios/experience-research/)で得た知見をまとめたものは [UXR_Insights リポジトリ](https://gitlab.com/gitlab-org/uxr_insights/)に保管しています。
+- [GitLab Marketing Drive](https://drive.google.com/drive/u/0/folders/0Bz6KrzE1R_3helZZQlV3ajFNTzg) - Marketing 全体の共有ファイルをすべて保管しています。
+この中に各組織専用のディレクトリを作ることをお勧めします（例：[Strategic Marketing](https://drive.google.com/drive/u/0/folders/0Bz6KrzE1R_3hNjJMNUt2LUJGREU)）。
+- [Sales Drive](https://drive.google.com/drive/u/0/folders/0BzQII5CcGHkKSFFJWkx3R1lUdGM) - Sales の共有ファイルをすべて保管しています。
+この中に一部の組織専用のディレクトリを作ることをお勧めします（例：[Customer Success](https://drive.google.com/drive/u/0/folders/0B3MA-pZf8fAYdUl6Nk5ObzlQbjQ)）。
+- [GitLab Alliance Drive](https://drive.google.com/drive/folders/1ElkWOoepL1eAGi2WfxPNM3W9uEMx62US) - Alliance 全体の共有ファイルをすべて保管しています。
+この中に各組織専用のディレクトリを作ることをお勧めします（例：[Partner Discussions](https://drive.google.com/drive/folders/1tAmu6pnw0cwR7dXj1Yeylrpt-ijerXyQ)）。
 
-これらをどう使うのですか？これらの URL を覚える必要はありません。
-これらのリンクを Google Drive My Drive ディレクトリに追加するには、次のようにします:
+これらのリポジトリを使うにはどうすればよいでしょうか。URL を覚える必要はありません。
+Google Drive の「マイドライブ」にリンクを追加するには、次の手順に従います。
 
 ![Drive への追加手順のアニメーション](/images/tools-and-tips/add2drive.gif)
 
-1. ブラウザで GitLab アカウントの Google Drive にログインしていることを確認
-1. 上記から興味のあるリンクを開いて、そのディレクトリに移動
-1. （「ドライブを検索」フィールドの下の）上部に渡るディレクトリパスを見つける
-1. 自分のドライブに追加したいパス内のディレクトリの名前を見つける（例: Sales）
-1. その横の下矢印をクリック
-1. 結果のポップアップメニューから「マイドライブに追加」を選択
-1. これで、まずドライブに移動し（<https://drive.google.com>）、次にそのリンクを開いてそのディレクトリに行けるようになります
+1. ブラウザで GitLab アカウントを使って Google Drive にログインしていることを確認します
+1. 上の一覧で目的のリンクを開き、そのディレクトリに移動します
+1. 画面上部の「ドライブを検索」欄の下にあるディレクトリのパスを確認します
+1. そのパスの中から、自分のドライブに追加したいディレクトリ名（例：Sales）を探します
+1. ディレクトリ名の横にある下矢印をクリックします
+1. 表示されるメニューから「マイドライブに追加」を選択します
+1. 以後は、自分のドライブ（<https://drive.google.com>）でそのリンクを開くと、目的のディレクトリに移動できます
 
 #### Mac に Google Drive を追加する {#adding-google-drive-to-your-mac}
 
-Google Drive にアクセスしやすくするために、Mac Finder で通常のドライブとして Google Drive を表示できます。
-これにより、ビデオ、アナリストレポート（PDF）などのファイルの保存と表示が容易になります。
+Mac の Finder に Google Drive を通常のドライブとして表示しておくと、アクセスが簡単になります。
+動画やアナリストのレポート（PDF）などのファイルも、保存や閲覧がしやすくなります。
 
-これを行う方法:
+次の手順で設定します。
 
 ![Drive for Desktop をダウンロード](/images/tools-and-tips/drive-for-desktop.png)
 
-1. ブラウザで GitLab アカウントの Google Drive にログインしていることを確認
-1. Google Drive に進む（<https://drive.google.com>）
-1. 検索フィールドの右側の「設定」アイコン（歯車）をクリック
-1. 結果のメニューから「パソコン版ドライブをダウンロード」を選択
-1. 新しいページ/タブが表示され、個人ログインを使用する可能性があります。
-これが起こると、ページに「パソコン版ドライブをダウンロードしてインストール」が表示されません。
+1. ブラウザで GitLab アカウントを使って Google Drive にログインしていることを確認します
+1. Google Drive（<https://drive.google.com>）を開きます
+1. 検索フィールドの右側の「設定」アイコン（歯車）をクリックします
+1. 表示されるメニューで「パソコン版ドライブをダウンロード」を選択します
+1. 新しいページやタブが個人アカウントで開く場合があります。
+その場合、ページに「パソコン版ドライブをダウンロードしてインストール」が表示されません。
 GitLab アカウントに切り替えてください。
-1. ダウンロードしてインストール
+1. ダウンロードしてインストールします
 
 ### Google Forms {#google-forms}
 
-内部または外部のアンケートやフォームを作成するときは、これらの [GitLab ブランドフォームテンプレート](https://drive.google.com/open?id=0BxrZ6azkqZ1bVDl1TTZuelFOb1k)を使用してください。
+社内向けや社外向けのアンケートやフォームを作成するときは、[GitLab ブランドのフォームテンプレート](https://drive.google.com/open?id=0BxrZ6azkqZ1bVDl1TTZuelFOb1k)を使ってください。
 フォームのコピーを作成し、コピーのみを編集してください。テンプレート自体を編集しないでください。
 
-[GitLab でデータプライバシーが意味するもの](/handbook/legal/privacy/#what-data-privacy-means)を確認してください。次のガイドラインを適用して、参加者が情報に基づいた意思決定を行うことを支援してください:
+[GitLab のデータプライバシーに対する考え方](/handbook/legal/privacy/#what-data-privacy-means)を確認してください。参加者が必要な情報を得たうえで判断できるよう、次のガイドラインに従ってください。
 
-- *外部フォームの場合*: 収集された個人データは [GitLab プライバシーステートメント](https://about.gitlab.com/privacy/)に従って処理されることを述べてください。
-- *内部フォームの場合*: データを収集する目的を [チームメンバープライバシーポリシー](/handbook/legal/privacy/employee-privacy-policy/)に基づいて述べ、この目的がチームメンバーに明確になるようにしてください。
-- 個人データのフォームフィールドは、処理を達成するために絶対に必要でない限り、必須にしないでください。収集された不要な個人データは、自発的なフォームフィールドを通じて収集してください。
-- 当初収集された理由のためのみに個人データを処理してください。例: Google Form が旅行者情報を収集した場合、その個人データを使用してマーケティングリストを作成しないでください。
+- *社外向けフォームの場合*：収集した個人データはすべて [GitLab プライバシーステートメント](https://about.gitlab.com/privacy/)に従って処理することを明記してください。
+- *社内向けフォームの場合*：データの収集目的が[チームメンバープライバシーポリシー](/handbook/legal/privacy/employee-privacy-policy/)に記載されていることを確認し、チームメンバーにその目的を明確に伝えてください。
+- 個人データの入力を必須にしてよいのは、そのデータが処理に不可欠な場合だけです。不可欠ではない個人データも収集する場合は、入力を任意にするのが望ましいです。
+- 個人データは収集時の目的に限って処理してください。たとえば、Google Forms で旅行者の情報を収集した場合、その個人データを使ってマーケティング用のリストを作成しないでください。
 
 ### Google Mail (Gmail) {#google-mail-gmail}
 
@@ -840,11 +840,11 @@ GitLab アカウントに切り替えてください。
 
 #### ドイツ法人で雇用されている場合のメール署名 {#email-signature-if-employed-by-our-german-entity}
 
-オンボーディング中に、GitLab Gmail を設定し、[次の例をガイドラインとして](/handbook/tools-and-tips/#email-signature)メール署名を設定するよう依頼された可能性があります。ドイツ法人で雇用されている場合、メール署名の最後に [こちら](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/legal-and-compliance/germany/germany-works-council/#email-signature-if-employed-by-our-german-entity)に記載されている会社関連の詳細を追加する必要があります（*GitLab 社内のみアクセス可能*）。
+オンボーディング中に、[次の例](/handbook/tools-and-tips/#email-signature)を参考に、GitLab の Gmail とメール署名を設定するよう依頼されたかもしれません。ドイツ法人に雇用されている場合は、メール署名の末尾に[こちら](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/legal-and-compliance/germany/germany-works-council/#email-signature-if-employed-by-our-german-entity)に記載されている会社情報を追加する必要があります（*GitLab 社内のみアクセス可能*）。
 
-#### ドイツ法人で雇用されている場合の特定の社外コミュニケーションへの会社詳細の追加 {#add-company-details-to-certain-company-communications-if-employed-by-our-german-entity}
+#### ドイツ法人に雇用されている場合に会社情報の記載が必要な社外向けの連絡 {#add-company-details-to-certain-company-communications-if-employed-by-our-german-entity}
 
-以下にリストされたコミュニケーションの形式には、ドイツ法人 GitLab GmbH に雇用されているチームメンバーが社外に送信し、GitLab のビジネス活動に関連する場合、署名として特定の会社詳細を追加する必要があります:
+ドイツ法人 GitLab GmbH に雇用されているチームメンバーが、GitLab の事業活動について次のいずれかの方法で社外に連絡する場合は、所定の会社情報を署名として追加する必要があります。
 
 - 注文書
 - 郵便
@@ -856,55 +856,55 @@ GitLab アカウントに切り替えてください。
 - Zendesk
 - その他の電子コミュニケーション
 
-そのようなコミュニケーションを外部に送信する場合は、関連するアプリケーションの設定を確認し、コミュニケーションの最後に以下の会社詳細を追加してください。疑問がある場合は、詳細を追加してください。何らかの理由でこの情報を追加できない場合は、 legal-employment@gitlab.com に知らせてください。
+このような連絡を社外に送る際は、使用するアプリケーションの設定を確認し、末尾に以下の会社情報を追加してください。記載が必要かどうか迷った場合も追加してください。何らかの理由で追加できない場合は legal-employment@gitlab.com にお知らせください。
 
-ドイツ法人で雇用されている場合、オンボーディング中に必要な場所で署名を設定し、特定の会社詳細を含めるよう依頼された可能性があり、依頼されていない場合は、[こちら](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/legal-and-compliance/germany/germany-works-council/#add-company-details-to-certain-company-communications-if-employed-by-our-german-entity)に記載されているように今すぐ行ってください（*GitLab 社内のみアクセス可能*）。
+ドイツ法人に雇用されている場合は、オンボーディング中に、署名が必要な箇所すべてに所定の会社情報を含む署名を設定するよう依頼されたかもしれません。依頼を受けていない場合は、[こちら](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/legal-and-compliance/germany/germany-works-council/#add-company-details-to-certain-company-communications-if-employed-by-our-german-entity)の説明に従って今すぐ設定してください（*GitLab 社内のみアクセス可能*）。
 
 #### フィルタ {#filters}
 
 ##### メンション時にラベルを適用 {#apply-label-on-mention}
 
-特に言及された GitLab 通知メールに（Issue またはマージリクエストに購読していただけで受け取る通知ではなく）ラベルを追加する Gmail フィルタを追加すると便利な場合があります。
+GitLab からの通知のうち、自分が直接メンションされたメールにラベルを付ける Gmail フィルタを作成すると便利です。Issue やマージリクエストを購読しているだけで届く通知と区別できます。
 
 1. `from:(gitlab@mg.gitlab.com) "you+have+been+mentioned+on"` を検索します。
 1. 検索フィールドの右側の下矢印をクリックします。
 1. **この検索条件でフィルタを作成** をクリックします。
-1. **ラベルを付ける:** をチェックし、追加するラベルを選択するか、「Mentioned」のような新しいラベルを作成します。
+1. **ラベルを付ける：** をチェックし、追加するラベルを選択するか、「Mentioned」のような新しいラベルを作成します。
 1. **一致するスレッドにもフィルタを適用する** をチェックします。
 1. **フィルタを作成** をクリックします。
 
 ##### レビュアーに割り当てられた時にラベルを適用 {#apply-label-when-assigned-as-reviewer}
 
-レビュアーとして割り当てられた GitLab 通知メールにラベルを追加する Gmail フィルタを作成できます:
+自分がレビュアーに指定されたことを知らせる GitLab の通知メールに、ラベルを付ける Gmail フィルタを作成できます。
 
 1. `from:(gitlab@mg.gitlab.com) "(Reviewer) (Firstname Lastname)"` を検索します。
 1. 検索フィールドの右側の下矢印をクリックします。
 1. **この検索条件でフィルタを作成** をクリックします。
-1. **ラベルを付ける:** をチェックし、追加するラベルを選択するか、「Assigned」のような新しいラベルを作成します。
+1. **ラベルを付ける：** をチェックし、追加するラベルを選択するか、「Assigned」のような新しいラベルを作成します。
 1. **一致するスレッドにもフィルタを適用する** をチェックします。
 1. **フィルタを作成** をクリックします。
 
 ##### MR がマージされた時にラベルを適用 {#apply-label-when-mr-is-merged}
 
-MR がマージされた GitLab 通知メールにラベルを追加する Gmail フィルタを作成できます:
+MR がマージされたことを知らせる GitLab の通知メールに、ラベルを付ける Gmail フィルタを作成できます。
 
 1. `from:(gitlab@mg.gitlab.com) "Merge Request"+"was merged"` を検索します。
 1. 検索フィールドの右側の下矢印をクリックします。
 1. **この検索条件でフィルタを作成** をクリックします。
-1. **ラベルを付ける:** をチェックし、追加するラベルを選択するか、「Merged」のような新しいラベルを作成します。
+1. **ラベルを付ける：** をチェックし、追加するラベルを選択するか、「Merged」のような新しいラベルを作成します。
 1. **一致するスレッドにもフィルタを適用する** をチェックします。
 1. **フィルタを作成** をクリックします。
 
-##### すべての GitLab 生成メールにラベルを適用 {#apply-label-to-all-gitlab-generated-emails}
+##### GitLab が生成したすべてのメールにラベルを付ける {#apply-label-to-all-gitlab-generated-emails}
 
-GitLab Issue とマージリクエストは、設定とあなたの注意がどれだけ求められているかによって、多くのメール通知を生成する可能性があります。
-これらの生成されたメールにラベルを適用し、普段見る受信トレイから移動することが役立つ場合があります。
+通知設定や、自分が対応を求められる頻度によっては、GitLab の Issue やマージリクエストから大量の通知メールが届くことがあります。
+こうしたメールにラベルを付け、受信トレイに表示されないようにすると便利です。
 
 1. `from:gitlab@mg.gitlab.com` を検索します。
 1. 検索フィールドの右側の下矢印をクリックします。
 1. **この検索条件でフィルタを作成** をクリックします。
 1. **受信トレイをスキップ（アーカイブする）** をチェックします。
-1. **ラベルを付ける:** をチェックし、追加するラベルを選択するか、「GitLab.com」のような新しいラベルを作成します。
+1. **ラベルを付ける：** をチェックし、追加するラベルを選択するか、「GitLab.com」のような新しいラベルを作成します。
 1. **一致するスレッドにもフィルタを適用する** をチェックします。
 1. **フィルタを作成** をクリックします。
 
@@ -925,28 +925,28 @@ GitLab Issue とマージリクエストは、設定とあなたの注意がど�
 
 #### スプリットスクリーン {#split-screen}
 
-この設定変更で、1 つのビューで受信トレイをリストし、メールをプレビューできます:
+次のように設定すると、受信トレイの一覧とメールのプレビューを同じ画面で確認できます。
 
-- 受信トレイの右上の歯車/設定。
+- 受信トレイの右上にある設定アイコン（歯車）をクリックします。
 - 設定を選択します。
-- 受信トレイのタブを開きます
-- 閲覧ウィンドウを有効にします
-- 閲覧ウィンドウの位置を、受信トレイの右側または下に設定します
-- 変更を保存
-- 受信トレイをリロード
+- 「受信トレイ」タブを開きます。
+- 閲覧ウィンドウを有効にします。
+- 閲覧ウィンドウの位置を、受信トレイの右側または下に設定します。
+- 変更を保存します。
+- 受信トレイを再読み込みします。
 
 #### Inbox Zero {#inbox-zero}
 
-Gmail を最大限に活用するために、[Inbox Zero](https://www.youtube.com/watch?v=oLdHnWLbn4A)戦略を採用することを検討してください。これは Google 従業員が Gmail を使用する方法と同じです。
+Gmail を最大限に活用するために、[Inbox Zero](https://www.youtube.com/watch?v=oLdHnWLbn4A)の導入を検討してみてください。Google の従業員もこの方法で Gmail を使っています。
 
-これについての内部トレーニング録画もあります。詳細を扱い、より「パワーユーザー」に焦点を当て、キーボードショートカットなどを扱います。
+社内研修の録画もあります。上級者向けに、キーボードショートカットなどを詳しく解説しています。
 
 - [ビデオ](https://youtu.be/IwngC9NmcRs)（プライベートに設定されているので、GitLab Unfiltered でログインして視聴してください: 右上隅 > プロフィール画像をクリック > アカウントを切り替え > GitLab Unfiltered）
 - [ミーティングノート](https://docs.google.com/document/d/1EXEIENJrUkP75MmG6Nn9Ld4-T0P9SfpcQA4xmpx9Bck/edit?usp=sharing)
 
 ### Google Mail で Google Meet と Chat を無効化 {#disable-google-meet-and-chat-in-google-mail}
 
-Google Meet と Google Chat の統合はデフォルトで有効です。メールボックスフォルダをリストする左メニューでスペースを使い過ぎる可能性があります。Google Mail で統合を無効にするには、右上の `Settings` に移動し、`See all settings`、`Mail and Chat` の順に選択し、次のように選択します:
+Google Meet と Google Chat の連携はデフォルトで有効ですが、メールフォルダが並ぶ左側のメニューで場所を取りすぎることがあります。Google Mail で連携を無効にするには、右上の `Settings` から `See all settings`、`Mail and Chat` の順に進み、次のように設定します。
 
 - Chat: `Off`
 - Meet: `Hide the Meet section in the main menu`
@@ -955,8 +955,8 @@ Google Meet と Google Chat の統合はデフォルトで有効です。メー�
 
 ### Google Slides {#google-slides}
 
-内部および外部使用のスライド資料を作成するときは、汎用の [GitLab Slide Template](https://docs.google.com/presentation/u/0/?tgif=d&ftv=1)を使用してください。
-スライド資料のコピーを作成し、コピーのみを編集してください。テンプレート自体を編集しないでください。誤って元のスライド資料を編集することを避けるために、テンプレートギャラリーで `[Fiscal Year] GitLab Slide Template` を選択して、すぐにコピーを作成し、新しいスライド資料を開始します。スライド資料のすべてのページに番号を付け、タイトルページが常に番号 1 であることを確認してください。
+社内外向けのスライド資料を作成する際は、汎用の [GitLab Slide Template](https://docs.google.com/presentation/u/0/?tgif=d&ftv=1)を使用してください。
+スライド資料はコピーを作成し、コピーだけを編集してください。テンプレート自体は編集しないでください。テンプレートギャラリーで `[Fiscal Year] GitLab Slide Template` を選択すれば、元の資料を誤って編集することなく、すぐにコピーを作って新しい資料の作成に取りかかれます。タイトルページを必ず 1 ページ目として、すべてのページに番号を付けてください。
 
 #### 営業用スライド資料 {#sales-slide-decks}
 
@@ -964,23 +964,23 @@ Google Meet と Google Chat の統合はデフォルトで有効です。メー�
 
 ### Google Jamboard {#google-jamboard}
 
-Jamboard は <https://jamboard.google.com/> でアクセスできる共同作業用ホワイトボードプラットフォームです。結果は Drive に永続化され、他のオブジェクトのように共有可能です。
+Jamboard は <https://jamboard.google.com/> から利用できる共同作業用のホワイトボードです。作業内容は Drive に保存され、他のファイルと同じように共有できます。
 
 ### Google Chrome {#google-chrome}
 
-- ドキュメント/Issue などのページタイトルからの単語を URL バーに入力して、物事を検索して見つけます（ページタイトルに表示されるすべてのもの）。検索は「ベストエフォート」ですが、最近アクセスしたドキュメントや Issue を見つけるのに驚くほど効率的です。
-- 「検索エンジン」がさらに役立ちます！「drive」を入力して Tab を押すと、Google Drive で検索されます。これらを発見してカスタマイズするには、`Settings > Search engine` に移動します。
-- [Chrome キーボードショートカット](https://support.google.com/chrome/answer/157179?hl=en)を練習しましょう。よく使う便利なショートカットをいくつか:
+- ドキュメントや Issue などを探すには、ページのタイトルに含まれる語をアドレスバーに入力します。タイトルのどの部分でも検索できます。必ず見つかるとは限りませんが、最近開いたドキュメントや Issue を探すには驚くほど便利です。
+- 「検索エンジン」を使うとさらに便利です！たとえば「drive」と入力して Tab を押すと、Google Drive 内を検索できます。利用できる検索エンジンの確認やカスタマイズは `Settings > Search engine` で行います。
+- [Chrome キーボードショートカット](https://support.google.com/chrome/answer/157179?hl=en)を練習しましょう。よく使う便利なショートカットをいくつか紹介します。
   - アドレスバーにジャンプ: `cmd l`
   - 新しいタブを作成 `cmd t`、タブを閉じる `cmd w`、閉じたタブを元に戻す `cmd shift t`
   - 新しいシークレットウィンドウを開く: `cmd shift n`（例: UI バグやログイン問題を再現する）
   - すべての開いているタブを検索: `cmd shift a`
   - ブックマークバーを非表示にする: `cmd shift b`（例: スクリーンショットや共有画面プレゼンテーション用）
   - 開発者ツールを開く: `cmd option i`（例: ウェブサイトエラーのデバッグ用）
-- [タブをタブグループに整理](https://www.google.com/chrome/tips/#organize)し、名前とカスタムカラーを割り当て、折りたたみまたは並べ替えできます。タブをグループ間で移動することは、ブラウザウィンドウ間でも機能します。
-- ブラウザにログイン（GitLab Workspace アカウントで）すると、[インストール間でプロフィールが保持](https://www.google.com/chrome/tips/#customize)されます。これは、[ラップトップを更新するとき](/handbook/eta/corporate-it/end-user-services/laptop-management/laptop-ordering/#laptop-refreshes)にブックマーク、拡張機能、構成を移行するのに役立ちます。
+- [タブをグループに整理](https://www.google.com/chrome/tips/#organize)すると、グループごとに名前や色を設定したり、折りたたんだり、並べ替えたりできます。別のブラウザウィンドウにあるグループにもタブを移動できます。
+- GitLab Workspace アカウントでブラウザにログインすると、[別の環境にインストールした Chrome でも同じプロフィールを使えます](https://www.google.com/chrome/tips/#customize)。[ノートパソコンを交換するとき](/handbook/eta/corporate-it/end-user-services/laptop-management/laptop-ordering/#laptop-refreshes)に、ブックマーク、拡張機能、設定を移行するのに便利です。
 
 #### Chrome のパフォーマンス設定 {#chrome-performance-settings}
 
 1. [メモリセーバー](https://support.google.com/chrome/answer/12929150?hl=en)を有効にします。これにより、非アクティブなタブが一時停止され、メモリ消費が削減されます。
-1. [エネルギーセーバー](https://support.google.com/chrome/answer/12929150?hl=en)を有効にします。これは Chrome にバックグラウンドタスク活動を減らすよう指示することで、バッテリー寿命を延ばすのに役立ちます。
+1. [エネルギーセーバー](https://support.google.com/chrome/answer/12929150?hl=en)を有効にします。Chrome がバックグラウンドでの処理を減らすため、バッテリーの持ちがよくなる場合があります。

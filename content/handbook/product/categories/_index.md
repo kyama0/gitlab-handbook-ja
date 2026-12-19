@@ -12,7 +12,7 @@ stale: false
 
 ## インターフェース {#interfaces}
 
-私たちは、社内および幅広いコミュニティの双方で直感的なインターフェースを望んでいます。これにより、誰もが効率的に貢献したり質問に答えてもらったりできるようになります。したがって、以下のインターフェースは、本ページで定義する製品カテゴリに基づいています:
+社内のメンバーにも社外のコミュニティにも、直感的に分かる形で情報を提供したいと考えています。そうすれば、誰でも効率よく貢献したり、質問への回答を得たりできます。そこで、次のページや組織情報には、このページで定義する製品カテゴリを共通の分類として使っています。
 
 - [ホームページ](https://about.gitlab.com/)
 - [製品ページ](https://about.gitlab.com/stages-devops-lifecycle/)
@@ -23,131 +23,131 @@ stale: false
 - [製品の方向性](https://about.gitlab.com/direction/)
 - [ステージのビジョン](https://about.gitlab.com/direction/#devops-stages)
 - [ドキュメント](https://docs.gitlab.com/)
-- [Engineering](/handbook/engineering/) Engineering Manager/Developer/Designer のタイトル、専門領域、部門、チーム名。
+- [Engineering](/handbook/engineering/)の Engineering Manager、Developer、Designer の役職名、専門分野、所属部門、チーム名
 - [Product Manager](/handbook/product/)の責任。詳細は本ページに記載されています
-- [私たちのピッチデック](https://gitlab.highspot.com/spots/615dd7e3911d70c4887812a7)。会社を説明するために使用するスライド
+- [会社紹介資料](https://gitlab.highspot.com/spots/615dd7e3911d70c4887812a7)（会社の説明に使うスライド）
 - [Strategic marketing](/handbook/marketing/product-and-technical-marketing/product-and-solution-marketing/)の専門分野
 
 ## 階層 {#hierarchy}
 
-カテゴリは階層を形成します:
+製品カテゴリは、次の階層の中に位置付けられます。
 
-1. **セクション**: ステージの集合です。Dev、Sec、Ops のような共通のワークフローに沿って論理的に整合させようとしています。
+1. **セクション** は複数のステージをまとめたものです。Dev、Sec、Ops などの共通のワークフローに沿って整理するようにしています。
 セクションは [`data/sections.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/data/sections.yml)で管理されています。
-1. **ステージ**: [`data/stages.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/data/stages.yml)で管理されています。
+1. **ステージ** は [`data/stages.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/data/stages.yml)で管理されています。
 各ステージには、`gitlab-org` および `gitlab-com` グループ配下に対応する [`devops::<stage>` ラベル](https://docs.gitlab.com/development/labels/#stage-labels)があります。
-1. **グループ**: ステージは 1 つ以上の [グループ](/handbook/company/structure/#product-groups)を持ちます。
+1. **グループ** については、各ステージに 1 つ以上の[グループ](/handbook/company/structure/#product-groups)があります。
 グループは [`data/stages.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/data/stages.yml)で管理されています。
 各グループには、`gitlab-org` および `gitlab-com` グループ配下に対応する [`group::<group>` ラベル](https://docs.gitlab.com/development/labels/#group-labels)があります。
-1. **カテゴリ**: グループは 1 つ以上のカテゴリを持ちます。カテゴリは、他社では単独の製品となりうるような高水準の機能群です。例えば
-Portfolio Management のようなものです。可能な限り、私たちはカテゴリを [アナリスト](/handbook/marketing/corporate-communications/analyst-relations/)が定義するベンダーカテゴリにマッピングすべきです。
+1. **カテゴリ** は、他社なら単独の製品になり得るほどの機能のまとまりです。各グループは 1 つ以上のカテゴリを担当します。
+Portfolio Management がその一例です。可能な限り、各カテゴリを[アナリスト](/handbook/marketing/corporate-communications/analyst-relations/)が定義するベンダーの分類に対応させることをお勧めします。
 カテゴリは [`data/categories.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/data/categories.yml)で管理されています。
 各カテゴリには、`gitlab-org` グループ配下に対応する [`Category:<Category>` ラベル](https://docs.gitlab.com/development/labels/#category-labels)があります。
-1. **機能**: Issue の重みのような、小さく個別の機能です。一部の
-共通機能は、責任者の PM をキーワードで見つけやすくするためにカッコ内に併記されています。
+1. **機能** は、Issue の重みなど、個々の小さな機能単位です。
+担当の PM をキーワードで探しやすいよう、よく使われる機能の一部を括弧内に併記しています。
 機能は [`data/features.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/data/features.yml)で管理されています。
-[機能ラベル](https://docs.gitlab.com/development/labels/#feature-labels)を、[`data/categories.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/categories.yml?ref_type=heads)の `feature_labels` でカテゴリやグループに関連付けることが推奨されます。
+[機能ラベル](https://docs.gitlab.com/development/labels/#feature-labels)を、[`data/categories.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/categories.yml?ref_type=heads)の `feature_labels` でカテゴリやグループに関連付けることをお勧めします。
 
-注意:
+注意事項
 
-- グループは、ステージ内のすべてのカテゴリと同じ大きさのスコープを持つこともあれば、1 つのカテゴリだけと同じ大きさのスコープを持つこともありますが、多くはステージの一部を形成し、そのなかにいくつかのカテゴリを持ちます。
-- ステージ、グループ、カテゴリ、機能のラベルは、自動トリアージ
-オペレーション [「カテゴリラベルからのステージおよびグループラベル推定」](/handbook/engineering/infrastructure-platforms/developer-experience/triage-operations/)で使用されています。
-- 私たちはキャパシティに基づいてカテゴリを移動させません。顧客視点から論理的に適合するステージにカテゴリを置きます。何かが重要で、適切なグループにそのキャパシティがない場合は、そのグループの採用計画を調整するか、より早く到達するためにグローバル最適化を行います。
-- 私たちにサイロはありません。あるグループが、別のグループが所有するカテゴリの中で何かを必要としている場合、進んで貢献してください。
+- グループの担当範囲は、広ければステージ内の全カテゴリ、狭ければ 1 カテゴリだけです。ほとんどのグループはステージの一部を担当し、複数のカテゴリを受け持ちます。
+- ステージ、グループ、カテゴリ、機能のラベルは、自動トリアージの処理である
+[「カテゴリラベルからステージとグループのラベルを推定」](/handbook/engineering/infrastructure-platforms/developer-experience/triage-operations/)で使用されています。
+- 各グループの人員にどれだけ余力があるかを理由に、カテゴリの担当を移すことはありません。顧客の視点から見て自然なステージに各カテゴリを配置します。重要な取り組みに担当グループの人員を割く余裕がない場合は、そのグループの採用計画を調整するか、組織全体の人員配置を見直して、より早く対応できるようにします。
+- グループ間に垣根はありません。自分のグループが必要とするものが別のグループの担当カテゴリに含まれる場合も、遠慮なく貢献してください。
 - この階層は、有料機能と無料機能の両方を含みます。
 
 ### 命名 {#naming}
 
-階層内のあるレベルのスコープが、その上または下の階層と同じ場合、同じ名前を共有できます。
+上下に隣り合う階層で担当範囲が同じ場合は、同じ名前を使えます。
 
-2 つ以上のカテゴリを持ち、かつステージ内の _すべて_ のカテゴリを持つわけではないグループの場合、グループ名は [固有の単語](/handbook/communication/#mecefu-terms)または、カバーするカテゴリの集約名でなければなりません。
+ステージ内で 2 つ以上のカテゴリを担当し、かつ _すべて_ のカテゴリは担当していないグループには、[固有の単語](/handbook/communication/#mecefu-terms)か、担当カテゴリを総称する名前を付ける必要があります。
 
-ステージの文脈でグループを参照したい場合、「Stage:Group」と書けます。これはメール署名、職務名、その他のコミュニケーションで便利です。例えば、「Monitor Health」や「Monitor, Health」ではなく「Monitor:Health」とします。
+グループ名とともに所属ステージも示したい場合、「Stage:Group」と書けます。これはメール署名、職務名、その他のコミュニケーションで便利です。例えば、「Monitor Health」や「Monitor, Health」ではなく「Monitor:Health」とします。
 
-新しいステージ、グループ、カテゴリに命名する際は、お客様や従業員を混乱させる可能性のある他の命名上の衝突がないか、ハンドブックとメインのマーケティングサイトを検索してください。明確さを推進し混乱を減らすため、可能であれば一意性が望ましいです。追加情報については [製品機能命名ガイドライン](/handbook/product/categories/gitlab-the-product/#factors-in-picking-a-name)も参照してください。
+ステージ、グループ、カテゴリに新しく名前を付けるときは、ハンドブックとメインのマーケティングサイトを検索し、顧客や従業員が混同しそうな名前がないか確認してください。分かりやすく混乱を招かないよう、できるだけ他と重複しない名前を選びましょう。[製品機能の命名ガイドライン](/handbook/product/categories/gitlab-the-product/#factors-in-picking-a-name)も参照してください。
 
 ### より詳細な情報 {#more-details}
 
-このページにリストされるすべてのカテゴリは、ドキュメントページへのリンクを持つ必要があります。カテゴリは方向性ページとマーケティングページへのリンクを持つこともあります。カテゴリ名をアンカーテキストとして使用してカテゴリにリンクする場合 (例: ホームページのチャートから)、以下の階層に従って URL を使用するべきです:
+このページに掲載するすべてのカテゴリに、ドキュメントへのリンクが必要です。製品の方向性を示すページやマーケティングページへのリンクも掲載できます。ホームページの図などからカテゴリ名をリンクテキストにしてリンクを張るときは、次の優先順位で URL を選ぶことをお勧めします。
 
-マーケティングページにリンクします。マーケティングページがない場合、ドキュメントにリンクします。ドキュメントがない場合、方向性ページにリンクします。
+まずマーケティングページにリンクします。そのページがなければドキュメントに、ドキュメントもなければ製品の方向性を示すページにリンクします。
 
 ### ソリューション {#solutions}
 
-[ソリューション](/handbook/marketing/use-cases/)は複数のカテゴリで構成でき、通常はお客様の課題 (例えば、セキュリティとコンプライアンスのリスクを低減する必要性) や、アナリストが定義した市場セグメント (Software Composition Analysis (SCA) など) に合わせるために使用されます。ソリューションはまた、業界バーティカルに固有の課題 (例えば、金融サービス) や、セールスセグメント (例えば、SMB 対 Enterprise) に合わせるためにもよく使用されます。
+[ソリューション](/handbook/marketing/use-cases/)は複数のカテゴリで構成できます。通常は、セキュリティやコンプライアンスのリスクを減らしたいといった顧客の課題や、アナリストが定義した市場セグメント（Software Composition Analysis (SCA) など）に合わせて構成します。金融サービスなど特定の業界に固有の課題や、SMB、Enterprise といった営業上のセグメントに合わせることもよくあります。
 
-ソリューションは通常、お客様の課題を表現し、GitLab の機能群がどのようにその課題に対応するために組み合わさるかを、私たちのソリューションを使用することによるビジネス上のメリットとともに定義します。
+通常、ソリューションでは顧客の課題を示し、GitLab の機能をどう組み合わせてその課題を解決するのか、また、導入によって事業上どのようなメリットがあるのかを明らかにします。
 
-アナリストが定義した市場セグメントは、必ずしも GitLab のステージやカテゴリと整合せず、しばしば複数のカテゴリを含みます。最も頻繁に出会うものを 2 つ挙げます:
+アナリストが定義する市場セグメントは、必ずしも GitLab のステージやカテゴリと一致せず、複数のカテゴリにまたがることもよくあります。特によく見られるのが次の 2 つです。
 
 1. Software Composition Analysis (SCA) = Dependency Scanning + License Compliance + Container Scanning
 1. Enterprise Agile Planning (EAP) = Team Planning + Planning Analytics + Portfolio Management + Requirements Management
 
-私たちは、一部のアナリストが SAST と Code Quality もこれらのカテゴリに含めるためにこの用語を使用しているにもかかわらず、[SCA を SAST および Code Quality を含むものとして定義しないことを意図的に決めています](https://gitlab.com/gitlab-com/www-gitlab-com/merge_requests/26897#note_198503054)。
+一部のアナリストは SAST や Code Quality も含めて SCA と呼びますが、私たちは[あえてこの 2 つを SCA の定義に含めていません](https://gitlab.com/gitlab-com/www-gitlab-com/merge_requests/26897#note_198503054)。
 
-### 能力 {#capabilities}
+### 製品の機能範囲 {#capabilities}
 
-能力は、ステージ、カテゴリ、または機能を指すことができますが、ソリューションは指しません。
+ここでいう「製品の機能範囲」は、ステージ、カテゴリ、個々の機能のいずれかを指し、ソリューションは含みません。
 
 ### レイヤー {#layers}
 
-階層にレイヤーを追加することで詳細度は増しますが、以下の点でユーザビリティを損ねます:
+階層を増やせばより細かく分類できますが、次の点で使い勝手が悪くなります。
 
 1. [インターフェース](#interfaces)を最新に保つのが難しくなる。
-1. 自動的に物事を更新するのが難しくなる。
-1. 人を訓練・テストするのが難しくなる。
-1. より多くのレベルを表示するのが難しくなる。
-1. 推論し、反証し、議論するのが難しくなる。
-1. ものをどのレベルに置くべきかを定義するのが難しくなる。
+1. 情報の更新を自動化しにくくなる。
+1. 研修や理解度の確認が難しくなる。
+1. 階層が増えるほど表示が難しくなる。
+1. 分類の妥当性を考えたり、反例を示したり、議論したりするのが難しくなる。
+1. 各項目をどの階層に置くべきか決めにくくなる。
 1. このページを最新に保つのが難しくなる。
 
-私たちはこの階層を使って、Product および Engineering 組織内の組織構造を表現しています。
-そうすることで、以下の目標に資します:
+この階層は Product と Engineering の組織構成を表すのにも使います。
+目的は次の 2 つです。
 
-- 私たちのグループを DevOps ライフサイクルの一部として外部からも認識可能にすることで、ステークホルダーがどのチームがどのような作業を行うかを容易に理解できるようにする
-- 社内で各グループの安定したカウンターパートの数を妥当な範囲に保つ
+- 各グループが DevOps ライフサイクルのどの部分を担うかを社外からも分かるようにし、関係者がどのチームにどのような作業を依頼できそうか判断しやすくする
+- 各グループが社内で継続的に連携する相手の数を適正に保つ
 
-その結果、カテゴリが利用可能なキャパシティを懸念してグループ間を移動することは、私たちの組織編成におけるアンチパターンと見なされます。
+このため、人員の余力を懸念してカテゴリの担当を別のグループに移すことは、こうした組織編成の趣旨に反し、避けるべきだと考えています。
 
-階層を設計するとき、セクションの数は小さく保つべきであり、[管理範囲](/handbook/company/structure/#management-group)の理由で会社が再編成する必要が生じたときにのみ増やすべきです。すなわち、各セクションは Director of Engineering 1 名と Director of Product 1 名に対応するため、追加は高コストです。ステージについては、DevOps ループの
-ステージは [外部](https://en.wikipedia.org/wiki/DevOps_toolchain)のソースから決定されているため、まったく変更すべきではありません。いずれかの時点で
-別の確立されたバケット分けに変更する、または独自に作成するかもしれませんが、それには真剣なクロスファンクショナルな議論が伴います。追加の価値
-ステージは私たち独自の構造ですが、ループステージと価値ステージの組み合わせは、私たちがマーケティング、セールスなどで話す主要な
-ステージであり、軽率に変更すべきではありません。他のステージは現時点ではマーケティングされていないため、より柔軟性があります。しかし、それでもできる限り
-最小限に保つよう努めるべきです。多数のステージが乱立すると、製品のサーフェスエリア
-について推論し、いつ/もしそのサーフェスエリアをマーケティングすると決めた場合に伝達するのが難しくなります。そのため、これらはセクションと 1:1 に紐づけられ、私たちの組織構造に収まる最小限のステージ数になっています。例えば、
-Growth は Enablement の単一グループでしたが、Growth のためにディレクター
-層を追加することを決定したときに、専門グループを持つセクション に昇格しました。非 DevOps ステージ各々の下にあるさまざまなバケットは、
-異なるグループとして表現されています。グループも非マーケティングの構造であるため、
-組織的な目的に応じてグループの数を拡張します。各グループは通常、backend engineering manager と product manager に対応するため、
-追加は高コストでもあり、私たちはより整った階層のためだけにグループを作るのではなく、[管理範囲](/handbook/company/structure/#management-group)の観点から、または 1 人の product manager が扱える範囲の限界から正当化される必要があります。
+階層を設計する際は、セクションの数を少なく抑え、[管理範囲](/handbook/company/structure/#management-group)の都合で組織再編が必要になったときに限って増やすのが望ましいです。セクションごとに Director of Engineering と Director of Product が 1 名ずつ必要で、増設には費用がかかるためです。
+DevOps ループのステージは[外部の分類](https://en.wikipedia.org/wiki/DevOps_toolchain)に基づいているため、一切変更しないのが原則です。
+将来、別の確立された分類に移行したり独自の分類を作ったりする可能性はありますが、その際は部門を越えて十分に議論する必要があります。
+これに加えて設けた価値ステージは GitLab 独自のものです。ただし、ループステージと価値ステージはいずれもマーケティングや営業などで主に取り上げるステージなので、安易な変更は避けましょう。
+それ以外のステージは、現在マーケティングに使っていないため比較的自由に変更できますが、やはり数はできるだけ抑えたいと考えています。
+ステージが増えすぎると製品がどこまでをカバーするのか把握しにくくなり、将来その範囲をマーケティングで打ち出す際にも説明が難しくなります。
+そこで、これらのステージをセクションと 1 対 1 で対応させ、組織構成上必要な最小限の数に抑えています。
+例えば Growth は、もともと Enablement に属する 1 グループでした。
+Growth に Director を置くことが決まった段階で、複数の専門グループを傘下に持つセクションになりました。
+DevOps 以外の各ステージでは、その中の区分をそれぞれ別のグループとして表します。
+グループもマーケティング向けの区分ではないため、組織運営上の必要に応じて増やします。ただし、通常はグループごとに Backend Engineering Manager と Product Manager が 1 名ずつ必要なので、グループを増やすのにも費用がかかります。
+階層を整えるためだけにグループを新設することはありません。[管理範囲](/handbook/company/structure/#management-group)の観点から、あるいは 1 人の Product Manager が担当できる範囲の限界から、新設の必要性を説明できなければなりません。
 
 ### カテゴリのステータス {#category-statuses}
 
-カテゴリは、投資水準と開発作業のレベルが異なります。主に 4 つの投資ステータスがあります:
+カテゴリによって、投資額や開発にかける労力は異なります。投資状況は主に次の 4 つに分かれます。
 
 1. 加速 - 翌年に追加投資を受ける、製品戦略で最も重要なカテゴリ
 1. 維持 - 翌年に新機能が追加されるカテゴリ
-1. 縮小 - スコープと目標水準が引き下げられるが、翌年も新機能は追加されるカテゴリ
+1. 縮小 - 開発範囲と目標水準が引き下げられるが、翌年も新機能は追加されるカテゴリ
 1. 保守 - 新機能が追加されないカテゴリ
 
-通常、製品方向性ページは、年次の製品テーマと投資水準に基づいて、その会計年度におけるカテゴリの投資ステータスを透明性をもって示します。R&D 全体の投資は、R&D の優先区分（Foundational、Revenue、Strategic）に基づいて決まります。
+通常、製品の方向性を示すページには、年間の製品テーマと投資水準に基づいて、その会計年度のカテゴリ別の投資状況を明記します。R&D 全体の投資は、R&D の優先区分（Foundational、Revenue、Strategic）に基づいて決まります。
 
 ## 変更 {#changes}
 
-製品セクション、ステージ、グループ、カテゴリ、機能への変更は広範な影響を与えうるため、さまざまな承認と通知 (メンション) が必要です。
+製品のセクション、ステージ、グループ、カテゴリ、機能を変更すると、広範囲に影響が及ぶことがあります。そのため、変更内容に応じて承認と通知（メンション）が必要です。
 
 ### 役割と責任 {#roles-and-responsibilities}
 
-**MR 作成者** は、説明に変更点の明確な ローコンテキストな説明を含め、必要に応じて他の関連 Issue、ドキュメント、リソースへのリンクを含めることに責任を持ちます。
-関連するチームメンバーからの明示的な承認は推奨されますが、関連する作業項目で承認していれば必須ではありません。
-ただし、作成者は MR 外で必要な承認を一覧化し、直接リンクする必要があります。
-承認をリクエストする際、作成者は必要な内容に基づいて承認者がマージも行うべきかを明確に述べる必要があります。
+**MR 作成者** には、予備知識がなくても変更内容が分かるように MR の説明欄に明記し、該当する場合は関連する他の Issue、ドキュメント、資料へのリンクを載せる責任があります。
+関係するチームメンバーから明示的に承認を得ることをお勧めしますが、そのメンバーが関連する作業項目ですでに承認している場合は、改めて承認を得る必要はありません。
+ただし、必要な承認のうち MR 以外で得たものは、作成者がすべて列挙し、各承認への直接リンクを載せる必要があります。
+承認を依頼する際は、必要な手続きに応じて、承認者にマージも依頼するのかどうかを明示してください。
 
-**セクション、ステージ、グループの承認者** は、関連するすべての変更が行われていることと、セクション、ステージ、またはグループの決定が反映されていることを確認する必要があります。
+**セクション、ステージ、グループの承認者** は、必要な変更がすべて行われ、該当するセクション、ステージ、グループの決定が反映されているかを確認してください。
 
-**カテゴリと機能の承認者** は、製品全体、異なるセクション、それらがお客様にどのように関連するかを一般的に理解している Product 内のチームで構成されるべきです。Pricing & Packaging チームは「Required Approver」としてこの責任を引き受けています。彼らは懸念があればフラグを立て、すべての [「非常に重要な」変更](#very-significant)が関連する PLT メンバーによって議論・承認されていることを確認することが期待されます。追加要件については、Required Approver はタスクが完了しているか、関連する Issue がリンクされているかを記述で確認する必要があります。
+**カテゴリと機能の承認者** には、製品全体と各セクション、顧客にとってのそれぞれの意味を幅広く理解している Product 内のチームが適しています。Pricing & Packaging チームが「Required Approver」としてこの役割を担っています。同チームには、懸念点があれば指摘し、[非常に重要な変更](#very-significant)はすべて該当する PLT メンバーが議論のうえ承認したことを確認する役割があります。追加要件がある場合は、Required Approver は MR の説明欄で、該当する作業の完了や関連 Issue へのリンクを確認してください。
 
 技術的な制約により、承認が[必須でない](#less-significant)箇所には Strategy & Operations チームメンバーが追加のコードオーナーとして加えられています。
 
@@ -157,7 +157,7 @@ Growth は Enablement の単一グループでしたが、Growth のためにデ
 
 #### カテゴリと機能の変更 {#category-and-feature-changes}
 
-該当する部門/セクション の PLT メンバーが承認し、[カテゴリと機能の必要な承認者](#roles-and-responsibilities) (上記セクション参照)のうち 1 名が、状況に応じて承認するか、または認識を持つ必要があります。
+承認が必要な変更では、該当する部門またはセクションの PLT メンバーが承認します。変更の種類に応じて、上記の[カテゴリと機能の Required Approver](#roles-and-responsibilities)のうち 1 名からも承認を得るか、その 1 名に変更内容を知らせます。
 
 ```mermaid
 flowchart TD
@@ -187,9 +187,9 @@ flowchart TD
 
 ##### 非常に重要な変更 {#very-significant}
 
-**PLT + Required Approver の承認** が必要、認知のため PMM にメンション。
+**PLT と Required Approver の両方の承認** が必要です。PMM にも変更内容を知らせるため、MR でメンションしてください。
 
-例:
+変更の例
 
 1. カテゴリまたは機能の削除。コードレビューも完了する必要があります。[データ変更](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/.gitlab/issue_templates/Group-Stage-Category-Change.md#removing)と [コード変更](https://gitlab.com/gitlab-org/gitlab/-/blob/master/.gitlab/issue_templates/Group-Stage-Category-Change.md#categories-changes)のガイダンスを参照してください。
 1. ティアの引き上げ（下位ティアから上位ティアへ移動）
@@ -197,20 +197,20 @@ flowchart TD
 
 ##### 重要な変更 {#significant}
 
-**PLT 承認** が必要、認知のため PMM と Required Approver にメンション。
+**PLT の承認** が必要です。PMM と Required Approver には変更内容を知らせるため、MR でメンションしてください。
 
-例:
+変更の例
 
-1. カテゴリの追加（[機会キャンバス](/handbook/product/product-processes/#opportunity-canvas)のレビューも必要です）
-1. 機能を別のカテゴリに移動
+1. カテゴリの追加（[Opportunity Canvas](/handbook/product/product-processes/#opportunity-canvas)のレビューも受けてください）
+1. 別のカテゴリへの機能の移動
 
 これらのケースでは、Strategy & Operations チームメンバーに承認を求めることもできます。
 
 #### 重要度の低い変更 {#less-significant}
 
-承認は不要、メンションを推奨。
+承認は不要です。関係者をメンションすることをお勧めします。
 
-例:
+変更の例
 
 1. 説明やリンクを更新
 1. 機能ラベルを更新
@@ -238,33 +238,33 @@ flowchart TD
     Level -->|Section| SectionApproval[Section Product lead<br/>+ Section Engineering lead<br/>+ PLT member]
 ```
 
-**メンバー構成の変更**（セクション、ステージ、またはグループの所属者）は、影響を受けるチームメンバーが直属する関連マネージャーが承認する必要があります。
+**メンバー構成の変更**（セクション、ステージ、グループに誰が所属するかの変更）については、対象となるチームメンバーの直属のマネージャーから承認を得るのが望ましいです。
 
-**情報の変更**（説明やリンクの更新など）は、関連する Product または Engineering Lead のいずれかから承認が必要です。
+**情報の変更**（説明やリンクの更新など）には、該当する Product Lead または Engineering Lead のいずれかの承認が必要です。
 
-**セクション、ステージ、グループへのその他の変更** は、関連する Product Lead と、その 1 つ上のレベルの担当者が承認する必要があります。
+**セクション、ステージ、グループに関するその他の変更** では、次のとおり、該当する Product Lead とその 1 つ上の階層の責任者から承認を得るのが望ましいです。
 
-1. グループ：Product Manager、加えて ステージレベルの Product Lead
-1. ステージ：ステージレベルの Product Lead、加えて セクションレベルの Product Lead
-1. セクション：セクションレベルの Product Lead と Engineering Lead、加えて関連する Product Leadership Team (PLT) メンバー
+1. グループの場合は、Product Manager と、そのグループが属するステージの Product Lead
+1. ステージの場合は、そのステージの Product Lead と、そのステージが属するセクションの Product Lead
+1. セクションの場合は、そのセクションの Product Lead と Engineering Lead に加え、該当する Product Leadership Team（PLT）のメンバー
 
-Engineering 主導のセクション、ステージ、グループ については、同様のことが Product Lead の代わりに Engineering Lead に対して当てはまります。
+Engineering が主導するセクション、ステージ、グループでは、Product Lead を Engineering Lead に置き換えて、同じ基準を適用します。
 
 ### 変更の通知 {#notifications-of-changes}
 
-通知の一覧は [Group-Stage-Category-Change MR テンプレート](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/.gitlab/merge_request_templates/Group-Stage-Category-Change.md)に重複して記載されています。
+通知の一覧は [Group-Stage-Category-Change MR テンプレート](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/.gitlab/merge_request_templates/Group-Stage-Category-Change.md)にも記載しています。
 
 {{% alert title="注意" color="primary" %}}
 このセクションを更新する際は、テンプレートも更新してください。
 {{% /alert %}}
 
-以下の人々を MR でメンションして認識してもらってください:
+次の関係者には、MR でメンションして変更を知らせてください。
 
-1. 影響を受けるセクション の関連する Product Lead。すでに承認者になっていない場合
-1. 影響を受けるセクション の関連する Product Leadership Team (PLT) メンバー。すでに承認者になっていない場合
-1. 関連する Engineering Lead、加えて「上の」Engineering Lead
+1. 変更の影響を受けるセクションの担当 Product Lead（すでに承認者である場合を除く）
+1. 変更の影響を受けるセクションを担当する Product Leadership Team（PLT）のメンバー（すでに承認者である場合を除く）
+1. 該当する Engineering Lead と、その上位の Engineering Lead
    - 例えば、グループレベルの変更の場合、グループの Engineering Lead とグループが属するステージの Engineering Lead をメンションします。
-1. 影響を受けるセクション の Engineering Lead
+1. 影響を受けるセクションの Engineering Lead
 1. 関連する Product Marketing Manager
 1. [Technical Writing のカウンターパート](/handbook/marketing/product-and-technical-marketing/technical-writing/#assignments-to-devops-stages-and-groups)
 1. Lead (Director) of Technical Writing
@@ -275,20 +275,20 @@ Engineering 主導のセクション、ステージ、グループ について�
 1. Lead (VP) of (Infrastructure) Platforms Engineering
 1. Chief Technology Officer
 
-影響を受けるすべての関連する Product _および_ Engineering リーダーをメンションすることが推奨されます。
-例えば、セクションの変更の場合、すべてのステージおよびグループレベルのリーダーをメンションします。
-あるいは、他のコミュニケーションチャネルを通じてこれらの人々に認識してもらうことも選択できます。
+変更の影響を受ける Product _および_ Engineering のリーダー全員をメンションすることをお勧めします。
+例えば、セクションを変更する場合は、そのセクション内のすべてのステージとグループのリーダーをメンションします。
+メンションの代わりに、別の連絡手段でリーダーに知らせても構いません。
 
 ### チームタグ {#team-tags}
 
-すべてのセクション、ステージ、グループ は、以下のものを表示するために 1 つ以上の `team_tags` を持つことができます:
+各セクション、ステージ、グループには、次のメンバーを表示するために 1 つ以上の `team_tags` を設定できます。
 
 1. 各グループのメンバーである IC
 1. 一部のカウンターパート
 
-`*_team_tag` の名前は [`data/sections.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/data/sections.yml)と [`data/stages.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/data/stages.yml) （ステージとグループの場合）に存在します。各チームメンバーの個別の `data/team_members/person/` YAML には、関連する `team_tags` エントリが含まれている必要があります。
+`*_team_tag` の名前は、セクションの場合は [`data/sections.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/data/sections.yml)、ステージとグループの場合は [`data/stages.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/data/stages.yml)に記載されています。`data/team_members/person/` にある各チームメンバーの YAML ファイルには、該当する `team_tags` のエントリを記載してください。
 
-命名を決定する際、各チームタグが一意であることを確認してください。例えば、`cs_team_tag` は `sre_team_tag` と異なる値である必要があります。これらが同じである場合、そのタグを持つすべてのチームメンバーが表示され、リストが重複してしまいます。
+チームタグにはそれぞれ異なる名前を付けてください。例えば、`cs_team_tag` と `sre_team_tag` には異なる値を設定します。同じ値にすると、そのタグを持つチームメンバー全員が両方のリストに表示され、内容が重複します。
 
 例は [チームメンバーデータの README](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/team_members/person/README.md#team-tags)に示されています。
 
@@ -300,15 +300,15 @@ Engineering 主導のセクション、ステージ、グループ について�
 
 ## 将来のステージ候補 {#possible-future-stages}
 
-私たちは限りない [意欲](/handbook/product/product-principles/#how-this-impacts-planning)を持っており、GitLab は DevOps ライフサイクルに新しいステージ を追加し続けると考えています。以下は、私たちが検討している将来のステージ の一覧です:
+私たちは限りない[意欲](/handbook/product/product-principles/#how-this-impacts-planning)を持っており、GitLab は DevOps ライフサイクルに新しいステージを追加し続けると考えています。現在検討している候補は次のとおりです。
 
-1. データ。[Meltano 製品](https://meltano.com/)を活用するかもしれません
-1. ネットワーク。[ネットワークのオープンソース標準](https://www.linux.com/news/5-open-source-software-defined-networking-projects-know/)の一部や、[Terraform のネットワークプロバイダー](https://developer.hashicorp.com/terraform/language/providers)を活用するかもしれません
-1. デザイン。私たちは今日すでに [Design Management](https://gitlab.com/groups/gitlab-org/-/epics/1445)を持っています
+1. データ。[Meltano 製品](https://meltano.com/)を活用する可能性があります。
+1. ネットワーク。[ネットワークのオープンソース標準](https://www.linux.com/news/5-open-source-software-defined-networking-projects-know/)の一部や、[Terraform のネットワークプロバイダー](https://developer.hashicorp.com/terraform/language/providers)を活用する可能性があります。
+1. デザイン。すでに [Design Management](https://gitlab.com/groups/gitlab-org/-/epics/1445)を提供しています。
 
 ## その他の機能 {#other-functionality}
 
-このリストは、その他の機能を所有するチームを簡単に見つけられるようにするためのものです。
+その他の機能についても担当チームをすぐに見つけられるよう、一覧にまとめました。
 
 ### Developer Experience のその他の機能 {#other-functionality-in-developer-experience}
 
@@ -321,42 +321,42 @@ Engineering 主導のセクション、ステージ、グループ について�
 - [Zero Downtime Testing Tool](https://gitlab.com/gitlab-org/quality/zero-downtime-testing-tool)
 - [GitLab Development Kit (GDK)](https://gitlab.com/gitlab-org/gitlab-development-kit)
 
-内部のお客様: [Gitaly](/handbook/engineering/infrastructure-platforms/tenant-scale/gitaly/)、[SaaS Platforms セクション](/handbook/engineering/infrastructure-platforms/)、[Infrastructure Department](/handbook/engineering/infrastructure/)、[Support Department](/handbook/support/)、[Customer Success](/handbook/customer-experience/)
+社内の利用者: [Gitaly](/handbook/engineering/infrastructure-platforms/tenant-scale/gitaly/)、[SaaS Platforms セクション](/handbook/engineering/infrastructure-platforms/)、[Infrastructure Department](/handbook/engineering/infrastructure/)、[Support Department](/handbook/support/)、[Customer Success](/handbook/customer-experience/)
 
 ### 担当グループが支援する機能 {#facilitated-functionality}
 
-一部の製品領域は、複数のステージにまたがる広範な影響を持ちます。例として以下があります (他にもあります):
+一部の製品領域は、複数のステージにわたって広く影響を及ぼします。以下に例を挙げます。
 
 - [プロジェクト](https://docs.gitlab.com/user/project/#projects)の概要や設定ページのような、共有のプロジェクトビュー。
 - 特定のステージに属する機能に紐付かない、[管理者エリア](https://docs.gitlab.com/administration/settings/)に固有の機能。
 - 私たちのデザインシステム [Pajamas](https://design.gitlab.com/)を通じて利用可能な UI コンポーネント。
 - Product Analytics、Value Stream Analytics などの分析を表示するためのダッシュボード。
 
-これらの領域のメンタルモデルは特定のステージグループによって保守されていますが、それらのチームが確立したガイドラインの中で、誰もが貢献することが推奨されます。例えば、誰でも Settings の確立されたガイドラインに従って新しい設定を貢献できます。ガイドラインに沿わない貢献が提出された場合、私たちはマージして「フィックスフォワード」することでイノベーションを奨励します。
+こうした領域のメンタルモデルは、特定のステージのグループが管理しています。担当チームが定めるガイドラインに沿って、誰もが積極的に貢献することを奨励しています。例えば、Settings のガイドラインに従えば、誰でも新しい設定を追加できます。ガイドラインに沿わない変更が提出された場合も、新しい試みを後押しするため、まずマージし、その後で修正します。
 
 担当グループが支援する領域の Issue には、内容に応じて次のラベルを付けてください。
 
 - ガイドラインを更新する Issue には、支援を担当するグループの `group::category` ラベルを付けます。
 - 支援対象の領域にコンテンツを追加する Issue には、追加する内容と最も関係の深いグループの `group::category` ラベルを付けます。例えば、マージリクエストに新しい設定を追加する場合は、`group::source code` ラベルを付けます。
 
-### 共有責任機能 {#shared-responsibility-functionality}
+### 全員で責任を分担する機能 {#shared-responsibility-functionality}
 
-特定の製品能力には、その性質上、基盤的なものがあり、横断的にアーキテクチャのコンポーネントに影響したり関連するものがあり、部門横断やステージ横断の影響を持ちます。
+製品の基盤となる機能の中には、アーキテクチャ上の共通コンポーネントに影響を与えたり、それらを参照したりするものがあります。こうしたコンポーネントの影響は、複数の職能グループやステージに及びます。
 
-これらの能力は、メンタルモデルが特定のグループによって所有される一方で、誰でも貢献できる「担当グループが支援する機能」(上記のセクションを参照) を指すこともあります。ただし、いずれの特定のグループの製品カテゴリの管掌にも明確に当てはまらないため、明確な所有者がいないものもあります。代表的な例は、組織全体の複数または全グループで使用される基礎的コンポーネント、フレームワーク、ライブラリの改善や進化に関連する Issue です。別の例としては、過去の特別タスクグループによって作成されたコンポーネントで、そのグループが解散し、それらを保守する専任の永続的なグループへの資金を正当化するための継続的な開発を必要としなかったものが考えられます。
+こうした機能には、特定のグループがメンタルモデルを管理し、誰でも貢献できる「担当グループが支援する機能」（前節参照）が含まれる場合があります。一方で、どのグループの担当カテゴリにも明確に当てはまらず、担当がはっきりしない機能もあります。代表例は、組織内の複数またはすべてのグループが利用する基盤コンポーネント、フレームワーク、ライブラリの改善や拡張に関する Issue です。かつて特別に編成されたグループが作ったコンポーネントもその一例です。グループはすでに解散し、その後も、保守専任の常設グループに予算を割くほど継続的な開発が必要にならなかったケースです。
 
-機能の出所が何であれ、これらのコンポーネントを「所有者がいない」と考えるのではなく、共有責任の観点から全員が所有していると考えることが重要です。「共有責任」とは、すべてのグループがそれらの継続的な保守、改善、イノベーションに **貢献** することにコミットし、責任を持つべきであるという意味です。
+機能が生まれた経緯を問わず、こうしたコンポーネントは「担当者がいない」と捉えず、全員で責任を分担すると考えることが重要です。責任を分担するとは、すべてのグループが継続的な保守、改善、革新に責任を持って **貢献** するということです。
 
-この文脈における **貢献** は、さまざまな形で現れることがあります:
+ここでいう **貢献** には、次のようにさまざまな形があります。
 
-- 異なる機能や異なる階層のステークホルダーとの会話を調整し、適切な所有者および/または適切な優先度を見つけるトリアージ。
-- 動作するプロトタイプ、PRD、Engineering と合意して長期にわたり使用する仕様を通じた、プロダクト機能のスコープ設定と UX デザイン。
-- 実装に向けた技術的・アーキテクチャ的アプローチの可能性に対する、技術スコープ設定と実現可能性分析。
+- 部門や役職の異なる関係者の話し合いを調整し、適切な担当者や優先度を決めるトリアージ。
+- 動作するプロトタイプ、PRD、Engineering と合意した長期利用を前提とする仕様に基づく、製品機能の範囲の決定と UX デザイン。
+- 実装に使える技術やアーキテクチャの候補ごとに行う、技術的な作業範囲の決定と実現可能性の分析。
 - 実際の実装とリリース活動。
 
-ただし、これは単一のグループがこれらすべての活動を必ずしも単独で担当すべきだという意味ではありません。複数のグループが実行で協業することもあり得ます。ただしこの調整には、単一の [DRI](/handbook/people-group/directly-responsible-individuals/)がこれらの活動を調整する Issue トラッカーにおける、共有責任 Issue の注意深いトリアージが必要です。
+これらの活動すべてを 1 つのグループだけで担う必要はありません。複数のグループが協力して進めることもあります。その場合は、Issue トラッカーで共同責任の対象となる Issue を慎重にトリアージし、1 人の [DRI](/handbook/people-group/directly-responsible-individuals/)が各グループの活動を調整する必要があります。
 
-詳細については [ハンドブックのこのセクション](/handbook/product-development/how-we-work/issue-triage/#shared-responsibility-issues)をレビューして、これらのタイプの Issue をトリアージする分散型アプローチについて学んでください。
+この種の Issue のトリアージを分担する方法については、[ハンドブックの該当セクション](/handbook/product-development/how-we-work/issue-triage/#shared-responsibility-issues)をご覧ください。
 
 ### カテゴリ A-Z {#categories-a-z}
 
