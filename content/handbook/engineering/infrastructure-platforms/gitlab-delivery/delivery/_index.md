@@ -1,6 +1,6 @@
 ---
 title: "Release & Deploy グループ"
-description: "Release & Deploy グループは、GitLab Engineering が GitLab.com、GitLab Dedicated、および Self-Managed のお客様に対して、安全でスケーラブルかつ効率的な方法で機能を届けられるよう支援します。"
+description: "Release & Deploy グループは、GitLab Engineering が GitLab.com、GitLab Dedicated、GitLab Self-Managed のお客様に、規模の拡大にも対応できる方法で、安全かつ効率的に機能を届けられるよう支援します。"
 upstream_path: "/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/"
 upstream_sha: 268c06e14ae370d36a0ee4cc36d9feec84b6b906
 lastmod: "2026-12-11T16:36:10-07:00"
@@ -19,92 +19,92 @@ stale: false
 | **Slack チャンネル** | [#g_release_and_deploy](https://gitlab.slack.com/archives/g_release_and_deploy) / `@delivery-team` |
 | **Delivery ハンドブック** | [チームトレーニング](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/training/) |
 | **Delivery メトリクス** | [メトリクス](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/metrics/) |
-| デプロイメントとリリースのプロセス | [デプロイメントとリリース](/handbook/engineering/deployments-and-releases/) |
+| デプロイとリリースの手順 | [デプロイとリリース](/handbook/engineering/deployments-and-releases/) |
 | リリースツールのプロジェクト | [リリースツール](/handbook/engineering/infrastructure-platforms/release-tools) |
 | Release Manager ランブック | [release/docs/runbooks](https://gitlab.com/gitlab-org/release/docs/-/blob/master/runbooks/README.md) |
 
 ## ミッション {#mission}
 
-Release & Deploy グループは、GitLab Engineering が
-**安全**、**スケーラブル**、**効率的** な方法で、GitLab.com、GitLab Dedicated、および Self-Managed のお客様に機能を提供できるよう支援します。
-このグループは、GitLab の月次およびパッチリリースが GitLab.com、GitLab Dedicated に
-タイムリーにデプロイされ、公にリリースされることを保証します。
+Release & Deploy グループは、GitLab Engineering が GitLab.com、GitLab Dedicated、GitLab Self-Managed のお客様に、
+**安全** で **スケーラブル** かつ **効率的** な方法で機能を届けられるよう支援します。
+GitLab の月次リリースとパッチリリースを適時に GitLab.com と GitLab Dedicated にデプロイし、
+一般公開する責任も担っています。
 
 ## ビジョン {#vision}
 
-Release & Deploy グループは、舞台裏で活動し、主に社内ユーザー向けのチームです。
-そのプロダクトと出力は、Infrastructure の主要な目標である **可用性**、**信頼性**、
-**パフォーマンス**、**スケーラビリティ** に直接影響します。これはすべての GitLab のユーザー向けサービスと
-Self-Managed のお客様に当てはまります。グループは、エンジニアリングチームが効果的かつ効率的に作業を本番に届けるためのワークフロー、フレームワーク、アーキテクチャ、自動化を作成します。
+Release & Deploy グループは、主に社内ユーザーを裏方として支えるチームです。
+私たちのプロダクトや成果物は、GitLab のすべてのユーザー向けサービスと Self-Managed のお客様に関して、
+Infrastructure が重視する **可用性**、**信頼性**、**パフォーマンス**、**スケーラビリティ** に直接影響します。
+エンジニアリングチームが作業の成果を確実かつ効率的に本番環境に反映できるよう、ワークフロー、フレームワーク、アーキテクチャ、自動化の仕組みを整えます。
 
-Release & Deploy グループは、[CI/CD ブループリント](https://gitlab.com/gitlab-com/gl-infra/readiness/-/blob/master/library/ci-cd/index.md)の上に構築された完全に自動化されたデプロイメントおよびリリースプラットフォームの構築に注力しており、迅速なロールアウト、障害の検出と回復を備えた高速で柔軟なリリースとデプロイメントを可能にします。
+Release & Deploy グループは、[CI/CD ブループリント](https://gitlab.com/gitlab-com/gl-infra/readiness/-/blob/master/library/ci-cd/index.md)を基に、デプロイとリリースを完全に自動化するプラットフォームの構築に力を入れています。ロールアウトや障害の検知、復旧を迅速に行い、素早く柔軟にリリースやデプロイができるようにするためです。
 
-Release & Deploy グループの各メンバーは、このビジョンの一部です:
+Release & Deploy グループの全員が、次のビジョンの実現に関わります。
 
-- 各チームメンバーがすべてのチームプロジェクトに取り組むことができる
-- チームは常に独立して結論に達することができ、ほとんどの場合は合意に達する
-- キャリア開発パスが明確である
-- チームは、ドキュメント、トレーニングセッション、アウトリーチを通じて知識のデータベースを作成する
+- 各チームメンバーがチームのどのプロジェクトにも取り組める
+- チームが常に自分たちで結論を出せ、たいていの場合は合意に達する
+- キャリアを伸ばす道筋が明確である
+- チームがドキュメントや研修、周囲への働きかけを通じて知識を蓄積する
 
-GitLab Duo/AI を私たちのワークフローに組み込む方法のアイデアは、[こちら](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/ai-use-cases)で記録されています。
+ワークフローに GitLab Duo/AI を取り入れるアイデアを[こちら](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/ai-use-cases)に集めています。
 
 ### 短期 {#short-term}
 
-- [メンテナンスポリシー](https://docs.gitlab.com/ee/policy/maintenance.html)を 3 バージョンをフルでサポートするように拡張できるツールとプロセスを開発
-- 将来のチームとモジュールが各コンポーネントへの変更を簡単にリリースできるようにする Release Platform を開発
-- デプロイメントの非効率性を測定および削減できるように、デプロイメントパイプラインの可観測性を改善
-- プロセス改善を推進するために Release Manager の作業量を測定
+- [メンテナンスポリシー](https://docs.gitlab.com/ee/policy/maintenance.html)を拡張して 3 バージョンを全面的にサポートできるよう、ツールと手順を整える
+- 今後のチームやモジュールが各コンポーネントの変更を簡単にリリースできるよう、Release Platform を開発する
+- デプロイのどこにどれだけ無駄があるかを測定し、削減できるよう、デプロイパイプラインの可観測性を高める
+- Release Manager の作業量を測定し、プロセスの改善に役立てる
 
 ### 中期 {#mid-term}
 
-- プロセスと自動化の改善を通じて Release Manager の作業量を大幅に削減
-- テストおよびデプロイメントのために、私たちのインフラストラクチャ内でトラフィックを目的のリソースにルーティングする柔軟な機能を開発
-- 新しいテスト要件とロールアウト戦略を支援するために、オンデマンドで新しい環境を作成する機能を開発
-- 複数のパッケージの同時テストをシフトレフトして可能にするために、テスト実行の柔軟性を改善
-- ツールとプロセスの開発・テスト時間を削減するために、デプロイメントとリリースツールへの変更をテストするためのツールとプロセスを改善
-- Release Manager の作業量を維持または削減しながら、組織のニーズに合うように GitLab リリースをスケール
+- 手順の改善と自動化により、Release Manager の作業量を大幅に削減する
+- テストやデプロイの対象となるリソースにトラフィックを柔軟に振り分けられるよう、インフラストラクチャ内のルーティング機能を開発する
+- 新たなテスト要件やロールアウト戦略に対応するため、必要に応じて新しい環境を作成できる機能を開発する
+- テストをより早い段階で実施でき、複数のパッケージを同時にテストできるよう、実行方法の柔軟性を高める
+- デプロイツールやリリースツールの変更にかかる開発・テスト時間を短縮するため、変更のテストに使うツールと手順を改善する
+- Release Manager の作業量を維持または削減しながら、組織のニーズに合わせて GitLab のリリース規模を拡大する
 
 ### 長期 {#long-term}
 
-- 標準的、実験的、リスクの高い変更を、他のデプロイメントプロセスや MTTP への影響を最小限に抑えて迅速かつ安全にロールアウトできるように、プログレッシブデプロイメント戦略をサポート
-- Delivery 外のチームメンバーがデプロイメントとリリースタスクを安全にセルフサーブできるようにするツールを提供
-- リリース速度を向上させ、Release Manager の作業量を削減するために、Self-Managed ユーザー向けの月次およびパッチリリースのリリースプロセスを完全に自動化
-- MTTP を現在の 12 時間目標を大幅に下回るレベルまで削減
-- ヘルスチェックとロールバックプロセスを強化することにより、デプロイメント障害の検出と回復の速度を向上
+- 通常の変更、実験的な変更、リスクの高い変更を迅速かつ安全に展開し、ほかのデプロイ手順や MTTP への影響を最小限に抑えられるよう、段階的なデプロイ戦略に対応する
+- Delivery 以外のチームメンバーもデプロイやリリースの作業を自力で安全に行えるよう、ツールを提供する
+- リリースを速め、Release Manager の作業量を減らすため、Self-Managed ユーザー向けの月次リリースとパッチリリースの手順を完全に自動化する
+- MTTP が現在の目標値（12 時間）を大幅に下回るようにする
+- ヘルスチェックとロールバックの手順を強化し、デプロイ時の障害の検知と復旧を速める
 
-## ガイディング原則 {#guiding-principles}
+## 行動指針 {#guiding-principles}
 
-これらはグループ内で行っていることが正しいことかどうかを評価するために使用できる一連のステートメントまたは質問です。コミットする作業を決定する際は、その作業がこれらの原則に沿っているかを自問するべきです。原則は、Release & Deploy グループの戦略、ドメインエキスパート、Release & Deploy グループメンバーによって推進されます。これらは時間の経過とともに、学ぶにつれて少し変わる可能性があり、固定的なものとは見なされません。さらに、これらの原則は GitLab Values に加えるものであり、それらをここで重複しないことを目指しています。
+次の指針や問いを使って、グループとして適切なことに取り組んでいるかを判断できます。どの作業を引き受けるか決める際には、その作業が指針に沿っているかを自問することをお勧めします。指針は、Release & Deploy グループの戦略と、各分野の専門家やグループメンバーの意見をもとに定めます。学びを重ねるうちに少しずつ変わることが予想されるので、固定的に捉えないようにしましょう。指針は GitLab のバリューを補うもので、ここではバリューとの重複を避けるようにしています。
 
-これらの原則は、誰もがグループと戦略に沿った方法で独立して働けるよう支援することを意図しています。
+この指針は、誰もがグループの方針や戦略に沿って自律的に働けるようにするためのものです。
 
 ### ソリューションを設計するとき {#when-designing-a-solution}
 
-1. Release Management を単純化する。タスクを削除するか自動化を改善することによって、Release Manager の仕事を減らすことを常に望みます。何かを取り除かずに新しいタスクを導入することは非常に慎重に行う
-1. [Deployer](https://gitlab.com/gitlab-com/gl-infra/deployer)に機能を追加しない。VM からの移行作業の一部として [Deployer](https://gitlab.com/gitlab-com/gl-infra/deployer)を非推奨にすることを目指しています
-1. 常にメトリクスを考慮する。価値を追跡するためのメトリクスがない場合、追加することを検討すべきです
-1. UX の一貫性。ツールのインタラクションと命名で一貫性を目指す
-1. 低コンテキストデザイン。Delivery 外のチームメンバーが使用する必要があるかのようにツールを設計する。物事をシンプルに保ち、ツールに重い仕事をさせる
+1. リリース管理を簡素化します。常にタスクの廃止や自動化の改善を通じて Release Manager の作業を減らすことを目指します。既存のタスクを減らさずに新しいタスクを追加する際は、特に慎重に判断してください
+1. [Deployer](https://gitlab.com/gitlab-com/gl-infra/deployer)に機能を追加しないでください。VM からの移行の一環として、[Deployer](https://gitlab.com/gitlab-com/gl-infra/deployer)を非推奨にすることを目指しています
+1. 常にメトリクスを考慮します。作業の価値を追跡するメトリクスがなければ、追加を検討するのが望ましいです
+1. UX の一貫性を重視します。ツール間で操作方法や命名に一貫性を持たせるよう努めます
+1. 予備知識がほとんどなくても使えるようにします。Delivery 以外のチームメンバーも使うことを想定してツールを設計してください。使い方はシンプルに保ち、手間のかかる作業はツールに任せます
 
 ### ソリューションを実装するとき {#when-implementing-a-solution}
 
-1. 最小の実装を選ぶ。書くコードが少なければ少ないほど、保守する (またはデバッグする) コードも少なくなる
+1. 最小限の実装を選びます。書くコードが少ないほど、保守やデバッグの対象も少なくなります
 
 ## 戦略 {#strategy}
 
-このサブセクションは、[Delivery の方向性ページ](https://about.gitlab.com/direction/gitlab_delivery/)に移動しました。これは、製品の方向性の残りと同じ場所にあるようにするためです。
+プロダクトの方向性に関するほかの情報と一緒に参照できるよう、このセクションの内容を [Delivery の方向性](https://about.gitlab.com/direction/gitlab_delivery/)のページに移しました。
 
-## トップレベルの責任 {#top-level-responsibilities}
+## 主な責務 {#top-level-responsibilities}
 
-このグループは、優先順位の高い順に以下のタスクに定期的に取り組みます:
+グループが日常的に取り組む業務を、優先度の高い順に示します。
 
-1. GitLab SaaS への GitLab アプリケーションソフトウェアの継続的デリバリーの確保 (例: [GitLab SaaS の自動デプロイ](https://gitlab.com/groups/gitlab-org/release/-/epics/13))。
-1. Self-Managed ユーザー向けの月次パッチおよびセキュリティリリースのための GitLab リリースの調整と準備。
-1. SaaS および Self-Managed のソフトウェアデリバリーに関する、インシデント解決への参加と是正措置の実行。
-1. 基礎的なプロジェクト作業を通じた SaaS および Self-Managed のソフトウェアデリバリーの速度向上 (例: [Kubernetes 上での GitLab SaaS の実行](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/112))。
-1. ツールの作成および改善による SaaS ソフトウェアデリバリーの堅牢性の向上 (例: [デプロイメントのロールバック](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/282))。
-1. GitLab 内で機能を構築または強化することによるカスタムツールの使用の最小化 (例: [変更履歴を作成する機能](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/351))。
-1. GitLab SaaS 上のソフトウェアデリバリーに関連する他チームのニーズのサポート (例: [新しい Container Registry のデプロイメント](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/412))。
+1. GitLab のアプリケーションソフトウェアを GitLab SaaS に継続的にデリバリーできるようにする（[GitLab SaaS の自動デプロイ](https://gitlab.com/groups/gitlab-org/release/-/epics/13)など）。
+1. Self-Managed ユーザー向けに、GitLab の月次パッチリリースとセキュリティリリースを調整し、準備する。
+1. SaaS と Self-Managed のソフトウェアデリバリーに関わるインシデントの解決に参加し、是正措置を実施する。
+1. [Kubernetes 上での GitLab SaaS の実行](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/112)など、基盤を整備するプロジェクトを通じて、SaaS と Self-Managed のソフトウェアデリバリーを速める。
+1. [デプロイのロールバック](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/282)などのツールを開発・改善し、SaaS のソフトウェアデリバリーの堅牢性を高める。
+1. GitLab に[変更履歴を作成する機能](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/351)などを追加したり、既存の機能を強化したりして、独自ツールの使用を最小限に抑える。
+1. [新しい Container Registry のデプロイ](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/412)など、GitLab SaaS のソフトウェアデリバリーに関するほかのチームの要望に応える。
 
 ### Software Delivery Engineering Leadership {#software-delivery-engineering-leadership}
 
@@ -117,145 +117,145 @@ GitLab Duo/AI を私たちのワークフローに組み込む方法のアイデ
 
 ### チームメンバー {#team-members}
 
-以下のメンバーが Delivery:Releases&Deploy チームに所属しています:
+Delivery:Releases&Deploy チームのメンバーは次のとおりです。
 
 {{< team-by-departments departments="GitLab Delivery:Release-and-Deploy Team" >}}
 
 ## パフォーマンス指標 {#performance-indicators}
 
-Delivery グループは、[Infrastructure 部門のパフォーマンス指標] を通じて、[Engineering 機能のパフォーマンス指標](https://internal.gitlab.com/handbook/company/performance-indicators/engineering/)に貢献しています。
-グループの主なパフォーマンス指標は [**M**ean **T**ime **T**o **P**roduction](https://internal.gitlab.com/handbook/company/performance-indicators/product/saas-platforms-section/#mean-time-to-production-mttp) (MTTP)で、これは、マージリクエストを介して導入された変更が
-本番環境 (GitLab.com) にどれだけ迅速に到達しているかを示すものです。
-執筆時点で、この PI の目標は、この [主要な成果](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/107)エピックで定義されています。
+Delivery グループは、[Infrastructure 部門のパフォーマンス指標]を通じて、[Engineering 部門のパフォーマンス指標](https://internal.gitlab.com/handbook/company/performance-indicators/engineering/)の達成に貢献しています。
+グループの主なパフォーマンス指標は [**M**ean **T**ime **T**o **P**roduction](https://internal.gitlab.com/handbook/company/performance-indicators/product/saas-platforms-section/#mean-time-to-production-mttp)（MTTP）です。マージリクエストによる変更が
+本番環境（GitLab.com）に反映されるまでの時間を示します。
+執筆時点での目標値は、[主な成果](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/107)を扱うエピックで定めています。
 
-## Delivery チーム間の Delivery ドメインのオーナーシップ {#delivery-domain-ownership-between-delivery-teams}
+## Delivery 各チームの担当領域 {#delivery-domain-ownership-between-delivery-teams}
 
-Release & Deploy グループは、GitLab デプロイメントとリリースに必要なツールと機能を所有しています。下の図は、2 つのチームと現在の Release Manager の間のドメインオーナーシップの分担を示します。Release & Deploy グループ外のチームとドメインが重なる場合、私たちは主にデプロイメントとリリースの機能とニーズに注力します。
+Release & Deploy グループは、GitLab のデプロイとリリースに必要なツールや機能を担当します。下の図に、2 つのチームと現在の Release Manager の分担を示します。グループ外のチームと担当領域が重なる場合、私たちは主にデプロイやリリースに関わる機能とニーズに重点を置きます。
 
-![Release & Deploy グループのドメイン](/images/engineering/infrastructure/team/delivery/Delivery-domain.png)
+![Release & Deploy グループの担当領域](/images/engineering/infrastructure/team/delivery/Delivery-domain.png)
 
 - [図のソース](https://docs.google.com/presentation/d/1KdrrdYpjdHinYyUa2V3nUCWico74twXWfCCJg-m0ODI/edit?usp=sharing)
 
-### Release Manager のオーナーシップ {#release-manager-ownership}
+### Release Manager の担当業務 {#release-manager-ownership}
 
 Release Manager は Release & Deploy グループのメンバーですが、リリースを担当する間は普段と異なる役割を担います。このとき、主なお客様は GitLab のユーザーです。
 
-1. 自動デプロイ： Release Manager は auto-deploy プロセスを運用します。これは主に Deployments チームが提供する機能を活用しますが、Orchestration ツールは Deployments チームの機能を活用します。環境ヘルスチェックは、Release Manager が使用するプロセスとツールに不可欠な Deployments の機能の一例です。
-2. Self-Managed リリース: Release Manager は、Releases チームが提供する機能を使ってリリースプロセス (パッチおよびセキュリティ) を運用します。
-3. デプロイ後のマイグレーション： Release Manager は、Deployments チームが提供する機能を使って PDM プロセスを運用します。
-4. ホットパッチプロセス： Release Manager は、EOC と協力して、ホットパッチプロセスを管理します。ホットパッチ機能は Releases チームによって提供されますが、短縮されたプロセスとそれに伴うパイプラインジョブの削減により、Deployments 機能に大きく依存します。
-5. デプロイメントのブロッカー： Release Manager は、チームが改善を計画するために必要なデータを提供するために、デプロイメントのブロッカーを特定および報告する責任を負います。
-6. Release Manager のダッシュボード: Release Manager は <https://dashboards.gitlab.net/d/delivery-release_management/delivery-release-management?orgId=1> を所有しており、リリース管理に役立つと思われる追加のダッシュボードを自由に作成できます。ダッシュボードに必要なデータは、Deployments が所有する中央集中型の場所から利用可能になります。
-7. デプロイメントのブロッカーのエスカレーション。任意の環境で 2 時間以上明確な解決パスのないデプロイメントブロッカーに直面したとき、デプロイメントの調整とブロック解除を支援するために、PagerDuty の `Release Management Escalation` スケジュールに [エスカレーション](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/#release-management-escalation)してください。
+1. Release Manager は自動デプロイの手順を運用します。主に Deployments チームが提供する機能を使います。Orchestration ツールも同チームの機能を使います。たとえば、環境のヘルスチェックは、Release Manager が使う手順やツールに欠かせない Deployments の機能です。
+2. Self-Managed 向けのパッチリリースとセキュリティリリースは、Release Manager が Releases チームの提供する機能を使って運用します。
+3. デプロイ後のマイグレーション（PDM）は、Release Manager が Deployments チームの提供する機能を使って運用します。
+4. ホットパッチの手順は、Release Manager が EOC と協力して管理します。ホットパッチ機能は Releases チームが提供しますが、手順を短縮してパイプラインのジョブを減らしているため、Deployments の機能に大きく依存します。
+5. Release Manager は、各チームが改善計画を立てるのに必要なデータを提供するため、デプロイのブロッカーを特定して報告する責任を負います。
+6. Release Manager は <https://dashboards.gitlab.net/d/delivery-release_management/delivery-release-management?orgId=1> を管理し、リリース管理に役立つと考えるダッシュボードを自由に追加できます。必要なデータは Deployments が一元管理し、そこから利用できるようになります。
+7. どの環境でも、デプロイのブロッカーが発生し、解決の見通しが立たないまま 2 時間を超えた場合は、デプロイの調整とブロッカーの解消を支援してもらうため、PagerDuty の `Release Management Escalation` スケジュールに[エスカレーション](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/#release-management-escalation)してください。
 
-### Releases の作業の主な顧客は {#the-primary-customers-of-releases-work-are}
+### Releases の主な利用者 {#the-primary-customers-of-releases-work-are}
 
-- 変更をデプロイおよびリリースしたい社内 GitLab ユーザー、つまり、
-- Release Manager とステージグループ。
-- 月次リリースのお客様
+- 変更をデプロイしてリリースしたい社内の GitLab ユーザー
+- 具体的には Release Manager と Stage Groups
+- 月次リリースを利用するお客様
 
-1. リリースメトリクス： リリースに関するメトリクスのための中央集中型ストアの提供。Deployments は主に、すべてのデプロイメントパイプラインが必要なすべてのダッシュボードを駆動するために有用な方法でメトリクスを記録できるようにするメトリクス機能の提供に関心を持ちます。
-1. リリース/パッケージのパイプラインの可視性： パイプラインの構成、ステータス、結果の可視性の提供。
-1. リリース変更管理ツール： Self-Managed ユーザーへのリリースに変更を含めるか除外するかの機能の提供。
-1. リリース/パッケージ化の実行ログ： リリースの正確なログが維持されることの確保。
-1. デプロイメントとリリースのメタデータ： クオリティゲートが正確であり、予測可能なリリースを確保するために、コンポーネントのバージョンと依存関係の追跡。
-1. QA テストの実行と結果の可視性: すべてのデプロイメントとリリースが必要なテストを通過することの確保。Releases は特に、テスト実行のタイミングと、信頼できる結果のために正しい依存関係が整っていることに関心を持ちます。
-1. Releases ダッシュボード: Delivery:Releases は、効果的なリリースプロセスの設計に関するチームの作業を導くための一連のダッシュボードを所有します。個々のリリースパイプラインの有効性を評価するためのダッシュボードまたはテンプレートも必要になります。
-1. リリースの公開： 各種配布サイト (例: packages.gitlab.com、Docker Hub など) へのパッケージの公開、公開ツール、信頼性の高い公開プロセスの保証。
+1. リリースに関するメトリクスを一元管理する保存先を提供します。Deployments は主に、すべてのデプロイパイプラインで、必要な各ダッシュボードに活用できる形式でメトリクスを記録する機能を提供します。
+1. リリースやパッケージ作成用のパイプラインの設定、ステータス、結果を確認できるようにします。
+1. リリースの変更管理ツールで、Self-Managed ユーザー向けのリリースに変更を含めたり、除外したりできるようにします。
+1. リリースやパッケージ作成の実行ログとして、リリースの正確な記録を残します。
+1. デプロイとリリースのメタデータとして、コンポーネントのバージョンと依存関係を追跡します。品質ゲートの判定を正確にし、計画どおりにリリースできるようにするためです。
+1. QA テストの実行状況や結果を可視化し、すべてのデプロイとリリースが必要なテストに合格するようにします。Releases は特にテストの実行時期を重視し、信頼できる結果が得られるよう必要な依存関係を整えます。
+1. Delivery:Releases は、チームが効果的なリリース手順を設計する際に参考にするダッシュボード群を管理します。個々のリリースパイプラインの有効性を評価するためのダッシュボードやテンプレートも必要です。
+1. packages.gitlab.com や Docker Hub などの配布サイトにパッケージを公開します。公開用のツールを提供し、確実に公開できる手順を整えます。
 
-### Deployments の作業の主な顧客は {#the-primary-customers-of-deployments-work-are}
+### Deployments の主な利用者 {#the-primary-customers-of-deployments-work-are}
 
-- デプロイメントツールに依存する Release Manager
-- それぞれのインフラストラクチャに更新されたコードのデプロイメントを期待する GitLab SaaS (GitLab.com、Dedicated、Cells) のお客様。
+- デプロイツールを利用する Release Manager
+- 各自のインフラストラクチャに更新済みのコードがデプロイされることを期待する GitLab SaaS（GitLab.com、Dedicated、Cells）のお客様
 
-1. デプロイメントの変更ロック： すべてのデプロイメントが計画されたおよびアドホックな変更ロックを遵守することを確保します。例として、PCL、S1/S2 インシデント、その他の Change Request があります。
-1. 環境の変更ロック： 環境がスケジュールに従って、または計画されたメンテナンスや環境の不健康性によって必要な場合はアドホックにロックできることを確保します。変更が予測可能な方法でロールアウトされることを保証することも Deployments の責任です。
-1. 環境の健全性： 環境の健康が評価され、デプロイメント決定を導くために利用可能であることを確保します。
-1. リリースとデプロイメントのメトリクス： デプロイメントとリリースに関するメトリクスのための中央集中型ストアの提供。Deployments は主に、すべてのデプロイメントとリリースパイプラインが必要なすべてのダッシュボードを駆動するために有用な方法でメトリクスを記録できるようにするメトリクス機能の提供に関心を持ちます。
-1. デプロイメント変更管理ツール： デプロイメントに変更を含めるか除外するかの機能の提供。
-1. デプロイメント実行ログ： デプロイメントの正確なログが維持されることの確保。
-1. アプリケーションロールアウト: 必要なクラスターと環境に変更を適用する責任を負います。Canary、blue/green、段階的トラフィック増加などのロールアウト戦略は、Deployments が提供する機能です。
-1. ロールアウトのダッシュボード： すべての環境への効果的なロールアウトを管理するチームの作業を導くための一連のダッシュボードを所有します。例として、個々のサーバーに変更が適用されるタイミングや、環境利用の可視性が含まれる可能性があります。
-1. カナリア環境： canary 環境のロールアウト機能を所有します。完全な環境管理を確保するために、Reliability と密接に協力します。
-1. デプロイメントとリリースのテスト環境： Pre、Staging、Release: テスト環境のロールアウト機能を所有します。完全な環境管理を確保するために、Reliability と密接に協力します。
-1. デプロイメントとリリースの本番環境： 本番環境のロールアウト機能を所有します。完全な環境管理を確保するために、Reliability と密接に協力します。
-1. デプロイメントのダッシュボード： Delivery:Deployments は、効果的なデプロイメントプロセスの設計に関するチームの作業を導くための一連のダッシュボードを所有します。個々のデプロイメントおよびリリースパイプラインの有効性を評価するためのダッシュボードまたはテンプレートも必要になります。
+1. すべてのデプロイで、予定された変更ロックと臨時の変更ロックの両方を守るようにします。PCL、S1/S2 のインシデント、その他の Change Request などに伴うロックが該当します。
+1. スケジュールに従って環境をロックできるようにします。計画メンテナンスや環境の状態悪化で必要になったときは、臨時のロックもできるようにします。変更を計画どおりに展開できるようにすることも Deployments の責任です。
+1. 環境の健全性を評価し、デプロイするかどうかの判断にその結果を使えるようにします。
+1. デプロイとリリースに関するメトリクスを一元管理する保存先を提供します。Deployments は主に、すべてのデプロイパイプラインとリリースパイプラインで、必要な各ダッシュボードに活用できる形式でメトリクスを記録する機能を提供します。
+1. デプロイの変更管理ツールで、デプロイに変更を含めたり、除外したりできるようにします。
+1. デプロイの実行ログを正確に記録し、保管します。
+1. アプリケーションのロールアウトでは、必要なクラスターと環境に変更を適用する責任を負います。Deployments は、カナリア方式やブルーグリーン方式、トラフィックの段階的な増加などのロールアウト戦略に対応する機能を提供します。
+1. すべての環境へのロールアウトをチームが効果的に管理するためのダッシュボード群を担当します。たとえば、各サーバーに変更を適用した時刻や、環境の利用状況を確認できるものが考えられます。
+1. カナリア環境へのロールアウト機能を担当します。Reliability と緊密に連携して、環境全体を管理できるようにします。
+1. デプロイとリリースのテスト環境（Pre、Staging、Release）へのロールアウト機能を担当します。Reliability と緊密に連携して、環境全体を管理できるようにします。
+1. デプロイとリリースの本番環境へのロールアウト機能を担当します。Reliability と緊密に連携して、環境全体を管理できるようにします。
+1. Delivery:Deployments は、チームが効果的なデプロイ手順を設計する際に参考にするダッシュボード群を管理します。個々のデプロイパイプラインやリリースパイプラインの有効性を評価するためのダッシュボードやテンプレートも必要です。
 
 ## 私たちの働き方 {#how-we-work}
 
 ### チームへの連絡方法 {#reaching-our-team}
 
-| 理由 | 連絡先 | 経由 |
+| 用件 | 連絡先 | 連絡手段 |
 | ------ | ------- | --- |
-| S1/P1 のデプロイメント／リリース関連の問題 | `@release-managers` | Slack |
-| 任意の優先度のデプロイメント／リリース関連の問題 | `@gitlab-org/delivery` | GitLab |
+| デプロイやリリースに関する S1/P1 の問題 | `@release-managers` | Slack |
+| デプロイやリリースに関する問題（優先度を問わず） | `@gitlab-org/delivery` | GitLab |
 | Release Manager | release-management team | incident.io |
 | Release and Deploy team | release-and-deploy team | incident.io |
 
-Release Manager は平日の follow-the-sun ローテーションを持ち、Slack の `@release-managers` ハンドルから連絡できます。週末のサポートやその他のエスカレーションについては、以下の Release Management Escalation の手順を使用して Delivery Leader に連絡してください。
+平日は各地域の Release Manager が時差を利用して順に当番を引き継ぎます。Slack の `@release-managers` で連絡できます。週末に支援が必要な場合や、その他のエスカレーションを行う場合は、以下のリリース管理のエスカレーション手順に従って Delivery のリーダーに連絡してください。
 
-#### Release Management のエスカレーション {#release-management-escalation}
+#### リリース管理のエスカレーション {#release-management-escalation}
 
-平日の労働時間中は、Slack の `@release-managers` ハンドルから現在の Release Manager に連絡できます。
+平日の勤務時間内は、Slack の `@release-managers` で当番の Release Manager に連絡できます。
 
-労働時間外のリリースマネジメントサポート、または Delivery Leadership にエスカレーションする必要がある場合は、以下の手順に従って PagerDuty を使ってページしてください。
+勤務時間外にリリース管理の支援が必要な場合や、Delivery Leadership へのエスカレーションが必要な場合は、以下の手順で PagerDuty から担当者を呼び出してください。
 
 1. Incident.io で、Delivery - Leadership チームにエスカレーションします。
 
 ### プロジェクト管理 {#project-management}
 
-Release & Deploy グループの作業は、いくつかのエピック、Issue、Issue ボードを通じて追跡されます。
+Release & Deploy グループでは、複数のエピック、Issue、Issue ボードを使って作業を追跡します。
 
-エピックと Issue ボードは相互補完的で、私たちは常に作業中のエピックと Issue ボードの間の 1 対 1 のマッピングを目指しています。
-エピックは作業を説明し、一般的なディスカッションを可能にし、Issue ボードは任意のエピック内の進行順を説明するために存在します。
+エピックと Issue ボードは互いに補い合うため、作業用のエピックごとに 1 つの Issue ボードを用意するよう常に努めています。
+エピックには作業内容を記載し、作業全般について話し合います。Issue ボードには、そのエピックの作業を進める順序を示します。
 
-各プロジェクトには、Issue ボードがフルプロジェクトビューを表示できるようにするためのプロジェクトラベルがすべてのエピックと Issue に適用される必要があります。
+Issue ボードでプロジェクト全体を見渡せるよう、各プロジェクトのすべてのエピックと Issue にプロジェクトラベルを付けるのが望ましいです。
 
 作業の状況をチームで共有し、優先順位を付けやすくするため、Issue は原則として [Delivery の Issue トラッカー](https://gitlab.com/gitlab-com/gl-infra/delivery)に作成します。Delivery が管理するリポジトリでは、個別の Issue トラッカーを無効にしましょう。チームで把握し、優先順位を決める作業の情報を 1 か所に集めるためです。
 
 ### エピック {#epics}
 
-[Release Velocity](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/170)エピックは、グループのミッションに関連するすべての作業を追跡します。チームが作成する任意の作業中のエピックは、このトップレベル追跡の子として直接追加されるべきです。
+[Release Velocity](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/170) エピックでは、グループのミッションに関わるすべての作業を追跡します。チームが作成する作業用エピックはすべて、この最上位のエピックの直下に子エピックとして追加するのが望ましいです。
 
-作業中のエピックには常に以下が必要です:
+作業用エピックには、毎回次の項目を含めることをお勧めします。
 
-1. [問題提起](https://lamport.azurewebsites.net/pubs/state-the-problem.pdf)。
-1. プロジェクト完了の責任を負う [直接責任のある個人 (Directly Responsible Individuals, DRI)](/handbook/people-group/directly-responsible-individuals/)。
-1. 定義された終了基準
-1. 迅速なアクションのために、Issue の優先度、ラベル、エピックを提供するための Issue 管理セクション。[例](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/273#issue-template)。
-1. 何が、なぜ取り組まれているか、計画された次のステップを示す Status YYYY-MM-DD。DRI は毎週水曜日にエピックのステータスを更新する責任を負います。注: これは、自動化されたエピックサマリー更新をサポートするために、エピック内の最後の見出しでなければなりません
-1. 開始日と推定終了日
-1. ラベル:
+1. [解決すべき問題の説明](https://lamport.azurewebsites.net/pubs/state-the-problem.pdf)
+1. プロジェクトの完遂に責任を負う [DRI](/handbook/people-group/directly-responsible-individuals/)
+1. 明確な完了基準
+1. クイックアクションで使えるよう、Issue の優先度、ラベル、エピックを記載した Issue 管理セクション（[記載例](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/273#issue-template)）
+1. 現在の作業内容とその理由、次に予定している作業を示す「Status YYYY-MM-DD」セクション。DRI には毎週水曜日にエピックのステータスを更新する責任があります。エピックの概要を自動更新できるよう、この見出しは必ずエピックの最後の見出しにしてください
+1. 開始日と完了予定日
+1. ラベル
     - ![Release & Deploy グループラベル](/images/engineering/infrastructure/team/delivery/group-delivery-label.png)
-    - プロジェクトスコープの一部として使用されるラベル (例: `kubernetes`、`security-release`)。DRI は、必要に応じて適切なプロジェクトスコープラベルを作成し、[Delivery のトリアージルール](https://gitlab.com/gitlab-com/gl-infra/triage-ops)に追加すべきです。
-    - 'workflow-infra::triage'、'workflow-infra::proposal'、'workflow-infra::in-progress'、'workflow-infra::done' を使用したエピックステータスラベル
+    - プロジェクトの対象範囲を示すラベル（`kubernetes`、`security-release` など）。DRI は、必要に応じて適切なラベルを作成し、[Delivery のトリアージルール](https://gitlab.com/gitlab-com/gl-infra/triage-ops)に追加するのが望ましいです。
+    - エピックのステータスを示すラベル（'workflow-infra::triage'、'workflow-infra::proposal'、'workflow-infra::in-progress'、'workflow-infra::done'）
 
-私たちの正式なプロジェクトの場所の外のグループのプロジェクトで作業が追跡される場合、同じトピックに対して 2 つのエピックを作成し、どちらが作業中のエピックかをエピックの説明に記載します。
+私たちが通常使うプロジェクトとは別のグループのプロジェクトで作業を追跡する場合は、同じテーマのエピックを 2 つ作成し、どちらが作業用エピックかを説明欄に明記します。
 
 ### Issue ボード {#issue-boards}
 
-各作業中のエピックには Issue ボードが付随する必要があります。Issue ボードは特定のプロジェクトのニーズに合わせて調整されるべきですが、最低でも、ワークフロー図に示されている [ワークフローラベル](#workflow)を含む必要があります。
+作業用エピックごとに Issue ボードを用意することをお勧めします。ボードはプロジェクトのニーズに合わせて調整し、少なくともワークフロー図にある[ワークフローラベル](#workflow)は含めるのが望ましいです。
 
 ### ラベル {#labels}
 
-Release & Deploy グループの正式な Issue トラッカーは [gl-infra/delivery](https://gitlab.com/gitlab-com/gl-infra/delivery)にあります。ラベルが適用されていない場合、Issue は [triage ops](https://gitlab.com/gitlab-com/gl-infra/triage-ops)プロジェクトを使って自動的にラベル付けされます。
-[ラベリングライブラリ](https://gitlab.com/gitlab-com/gl-infra/triage-ops/-/blob/master/lib/delivery/default_labeling.rb)で定義されたデフォルトラベル。
+Release & Deploy グループの正式な Issue トラッカーは [gl-infra/delivery](https://gitlab.com/gitlab-com/gl-infra/delivery)です。ラベルのない Issue には、[triage ops](https://gitlab.com/gitlab-com/gl-infra/triage-ops) プロジェクトを使って自動的にラベルを付けます。
+デフォルトのラベルは[ラベル付けライブラリ](https://gitlab.com/gitlab-com/gl-infra/triage-ops/-/blob/master/lib/delivery/default_labeling.rb)で定義しています。
 
-デフォルトでは、Issue には以下が必要です:
+デフォルトでは、Issue に次のラベルを付ける必要があります。
 
-1. ワークフローラベル - デフォルト: `workflow-infra::Triage`
-1. 優先度ラベル - デフォルト: `Delivery::P4`
+1. ワークフローラベル - デフォルトは `workflow-infra::Triage`
+1. 優先度ラベル - デフォルトは `Delivery::P4`
 1. チームラベル - `team::release-and-deploy`
 1. グループラベル - `group::delivery-deploy` または `group::delivery-release`
-1. その他のラベル - プロジェクトまたはチーム管理関連のラベル。
+1. その他のラベル - プロジェクトやチームの管理に関するラベル
 
 #### ワークフロー {#workflow}
 
-Release & Deploy グループは、作業の異なる段階を追跡するためにスコープ付きの `workflow-infra` ラベルを活用します。
+Release & Deploy グループでは、スコープ付きの `workflow-infra` ラベルで作業の進捗を追跡します。
 
-すべての Issue が準備が整ってすぐに構築のために優先順位付けされるわけではありません。代わりに、私たちは [Build board](https://gitlab.com/gitlab-com/gl-infra/delivery/-/boards/1918862)を管理しています。これにはチームの現在の目標に焦点を当てたすべての `workflow-infra::In Progress` と `workflow-infra::Ready` の Issue が含まれます。
+着手できる状態になった Issue をすべてすぐに優先して実装するわけではありません。チームの現在の目標に関わる `workflow-infra::In Progress` と `workflow-infra::Ready` の Issue はすべて [Build board](https://gitlab.com/gitlab-com/gl-infra/delivery/-/boards/1918862)で管理しています。
 
-ワークフローの標準的な進行は以下のとおりです:
+標準的なワークフローを次の図に示します。
 
 ```mermaid
 sequenceDiagram
@@ -268,65 +268,65 @@ Note right of ready: Issue is assigned and<br/> work has started.
 Note right of progress: Issue is updated with<br/>rollout details,<br/> workflow-infra::Done<br/> label is applied,<br/> issue can be closed.
 ```
 
-上の図から省略された 3 つの他の重要なワークフローラベルがあります:
+上の図にはない重要なワークフローラベルがほかに 3 つあります。
 
 1. `workflow-infra::Cancelled`:
 
-    - Issue 内の作業は、外部要因または Issue を解決しないという決定により放棄されています。このラベルを適用後、Issue は閉じられます。
+    - 外部要因があるか、Issue を解決しないと決めたため、作業を取りやめます。このラベルを付けてから Issue をクローズします。
 
 1. `workflow-infra::Stalled`
 
-    - 作業は放棄されていないが、他の作業の優先順位が高いです。このラベルを適用後、優先順位を変更するか追加のヘルプを見つけるために、チームの Engineering Manager が Issue に言及されます。
+    - 作業を続ける予定ですが、ほかの作業を優先しています。このラベルを付けたら、Issue でチームの Engineering Manager をメンションし、優先度の変更や応援の手配を依頼します。
 
 1. `workflow-infra::Blocked`
 
-    - 作業は外部依存またはその他の外部要因によりブロックされています。このラベルを適用後、ラベルを削除できるまで Issue がチームによって定期的にトリアージされます。
+    - 外部への依存関係やその他の外部要因で作業が進められない状態です。このラベルを付けた後は、ラベルを外せるようになるまでチームが定期的に Issue をトリアージします。
 
-`workflow-infra::Done` ラベルは作業の完了を示すために適用されますが、その唯一の目的は、作業が完了したときに Issue が閉じられるようにし、Issue の衛生を確保することです。
+作業が完了したら `workflow-infra::Done` ラベルを付けます。このラベルの唯一の目的は、作業の完了時に Issue を確実にクローズし、整理された状態を保つことです。
 
 #### 優先度ラベル {#priority-labels}
 
-Release & Deploy グループは、次に取り上げる作業の順序を示すために優先度ラベルを使用します。優先度に付けられた意味は以下のとおりです:
+Release & Deploy グループでは、優先度ラベルで次にどの順序で作業に着手するかを示します。各優先度の意味は次のとおりです。
 
 | 優先度レベル  | 定義 |
 | --------------- | ---------- |
-| Delivery::P1 | 他のチームメンバーをブロックしているか、他の作業をブロックしている Issue。現在の作業を後回しにしてでも、即座に対処する必要があります。 |
-| Delivery::P2 | Issue は大きな影響を持ち、現在の OKR に貢献するか、追加の作業を生み出します。進行中のタスクを完了したらすぐに作業を開始すべきです。 |
-| Delivery::P3 | Issue は、他の緊急の作業が完了したら完了するべきです。 |
-| Delivery::P4 | **デフォルト優先度**。あると良い改善、ブロックしない技術的負債、またはディスカッション Issue。Issue は将来完了する可能性があり、完全に放棄される可能性もあります。 |
+| Delivery::P1 | ほかのチームメンバーやほかの作業の妨げになっている Issue です。現在の作業を後回しにしてでも、直ちに対処する必要があります。 |
+| Delivery::P2 | 影響が大きい、現在の OKR の達成に貢献する、または追加の作業が発生する Issue です。進行中のタスクを終えたら、できるだけ早く着手するのが望ましいです。 |
+| Delivery::P3 | ほかの緊急の作業が終わったら、この Issue の作業を完了するのが望ましいです。 |
+| Delivery::P4 | **デフォルトの優先度** です。できれば実施したい改善、作業を妨げていない技術的負債、議論用の Issue が該当します。将来対応を完了する場合も、作業自体を取りやめる場合もあります。 |
 
-このグループは、ステージチームと Infrastructure チームの間のタイムラインの違いから来るあいまいさを避けるために、[一般的な Issue トリアージ優先度の定義](/handbook/product-development/how-we-work/issue-triage/#priority)とは異なる方法で優先度ラベルを使用します。私たちは異なるタイムライン (リリースは Delivery に異なる期待をもたらす)、異なる DRI (Delivery には PM がない)、異なる重要性 (ブロックされたリリースは誰も何も出荷できないことを意味する) を持っています。
+Stage チームと Infrastructure チームでは作業の時間軸が異なります。その違いから生じる混乱を避けるため、このグループでは[一般的な Issue トリアージの優先度の定義](/handbook/product-development/how-we-work/issue-triage/#priority)とは異なる基準で優先度ラベルを使います。リリース時に Delivery に求められる対応の速さが異なるほか、DRI も異なります（Delivery には PM がいません）。作業の重要度にも違いがあります（リリースが止まれば、誰も変更を届けられなくなります）。
 
 #### Delivery impact ラベル {#delivery-impact-labels}
 
-インシデントには、アクティブな場合にインシデントが持つ影響を示すために、`Delivery impact:*` ラベルが任意で付くことがあります。このラベルは、複数のインシデント間で優先順位付けを行うのに役立つことを目的としています。
+インシデントが進行中に及ぼす影響を示すため、必要に応じて `Delivery impact:*` ラベルを付けられます。複数のインシデントに優先順位を付けるのに役立ちます。
 
 | **影響ラベル** | **定義** |
 | ----- | ---------- |
-| Delivery impact::1 | デプロイメントおよび/またはスケジュールされたリリースが、このインシデントによって完全にブロックされています。これを即座に解決するためのアクションが必要です |
-| Delivery impact::2 | デプロイメントおよび/またはスケジュールされたリリースが間もなくブロックされるようになります。できるだけ早く解決してください |
-| Delivery impact::3 | デプロイメントとリリースは現在ブロックされていませんが、デリバリープロセスにいくらかの影響があります |
+| Delivery impact::1 | このインシデントにより、デプロイと予定済みのリリースの一方または両方が完全に止まっています。直ちに解決に向けて行動するのが望ましいです |
+| Delivery impact::2 | デプロイと予定済みのリリースの一方または両方がまもなく止まります。できるだけ早く解決してください |
+| Delivery impact::3 | 現在、デプロイもリリースも止まっていませんが、デリバリーの手順に何らかの影響が出ています |
 
 #### その他のラベル {#other-labels}
 
-チーム管理に関連するラベルの一部は以下のように定義されています:
+チーム管理に使うラベルの定義をいくつか紹介します。
 
-1. `onboarding` - Issue はチームリソースへのアクセス付与に関するものです。
-1. `team-tasks` - 一般的なチームトピックに関する Issue。
-1. `Discussion` - 作業中のエピックに昇格する可能性が高い、または別の実装 Issue を生み出す可能性が高いメタ Issue。
-1. `Announcements` - 重要な変更を広範な視聴者にアナウンスするために使用される Issue。
+1. `onboarding` - チームのリソースへのアクセス権を付与するための Issue。
+1. `team-tasks` - チーム全般の話題を扱う Issue。
+1. `Discussion` - 作業用エピックに発展したり、そこから実装用の Issue を別途作成したりする可能性が高いメタ Issue。
+1. `Announcements` - 重要な変更を広く知らせるための Issue。
 
-プロジェクトラベルは必要に応じて定義されますが、Issue がチーム管理タスクを記述している場合を除き、必要です。
+プロジェクトラベルは必要に応じて定義します。チーム管理のタスクを扱う Issue を除き、プロジェクトラベルは必須です。
 
-Delivery に影響するインシデントには、[影響ラベル](#delivery-impact-labels)が任意で含まれる場合があります。
+Delivery に影響するインシデントには、必要に応じて[影響ラベル](#delivery-impact-labels)を付けられます。
 
 #### Delivery:Deployments 固有の働き方 {#deliverydeployments-specific-ways-of-working}
 
-チーム全体に共通するエピック、Issue ボード、ラベル、ワークフローのプラクティスに加えて、Delivery:Deployments チームは、コミュニケーションを改善し、チーム内での知識と決定をより良く共有するために、いくつかの追加アプローチを採用しています。
+エピック、Issue ボード、ラベル、ワークフローについてはチーム全体で共通の運用方法があります。Delivery:Deployments チームではさらに、チーム内のコミュニケーションを改善し、知識や決定事項を共有しやすくするため、次の取り組みを行っています。
 
-- 各エピックには `Decision Log` が含まれている必要があります: これは、プロジェクト作業中に行われたすべての決定がリストされる、単一の中央集中型の SSOT を維持するのに役立ちます。完全性のために、決定の日付、議論と決定に関わった人、決定の結果を報告すべきです。
+- 各エピックに `Decision Log` を設けることをお勧めします。プロジェクトでのすべての決定事項を一覧にし、信頼できる唯一の情報源（SSOT）として一元管理するためです。漏れのないように、決定日、議論や決定に関わった人、決定内容を記録するのが望ましいです。
 
-  簡便のため、エピックの説明に Decision Log を追加するには、以下のスニペットを使用できます:
+  次のスニペットを使うと、エピックの説明に Decision Log を簡単に追加できます。
 
   ```markdown
   ### Decision Log
@@ -341,74 +341,74 @@ Delivery に影響するインシデントには、[影響ラベル](#delivery-i
   </details>
   ```
 
-- 各 Issue にはコメントとして `Progress Thread` が含まれている必要があります: これは非同期環境で作業を見えるようにし、作業が進むにつれて知識を共有するのに役立ちます。
-進捗スレッド内のコメントは、達成した進捗、得られた中間的なステップ／結果、想定事項、発見、直面しているブロッカーを強調すべきです。
-このアプローチは、チームの内外の人々が明確なアイデアを構築し、最終的にコメントや提案で貢献できるようにします。
+- 各 Issue のコメントに `Progress Thread` を設けることをお勧めします。非同期で働く環境でも、作業の状況が見え、進捗に合わせて知識を共有できます。
+スレッドのコメントには、どこまで進んだか、途中の手順や結果、前提としたこと、新しい発見、直面しているブロッカーを明記するのが望ましいです。
+そうすれば、チーム内外の人が状況をはっきりと把握し、コメントや提案を通じて貢献できるようになります。
 
-### 取り組むことの選択 {#choosing-something-to-work-on}
+### 取り組む作業の選び方 {#choosing-something-to-work-on}
 
-Release & Deploy グループは一般的に、[DRI](/handbook/people-group/directly-responsible-individuals/)に割り当てられた作業中のエピックを持っており、その DRI は作業が Issue に分割され、適切な Issue が [Build board](https://gitlab.com/gitlab-com/gl-infra/delivery/-/boards/1918862)に移動されて、プロジェクトを順調に進めることを確保する責任を負います。ただし、誰でも所属するプロジェクトに関係なく、[Build board](https://gitlab.com/gitlab-com/gl-infra/delivery/-/boards/1918862)から任意のタスクを取り上げることを歓迎します。
+Release & Deploy グループでは通常、作業用エピックを [DRI](/handbook/people-group/directly-responsible-individuals/)に割り当てます。DRI は、プロジェクトが順調に進むよう、作業を Issue に分割し、適切な Issue を [Build board](https://gitlab.com/gitlab-com/gl-infra/delivery/-/boards/1918862)に移す責任を負います。どのプロジェクトのタスクでも、誰でも自由に [Build board](https://gitlab.com/gitlab-com/gl-infra/delivery/-/boards/1918862)から選んで取り組めます。
 
 ### マージリクエスト {#merge-requests}
 
-Release & Deploy グループは、[すべてをマージリクエストから始める](/handbook/communication/#start-with-a-merge-request)の会社の原則を尊重します。
+Release & Deploy グループは、[すべてをマージリクエストから始める](/handbook/communication/#start-with-a-merge-request)という会社の原則を尊重しています。
 
 1. すべてのマージリクエスト (MR) はレビュープロセスを経る必要があります。
-1. MR には [Delivery ラベル](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/#labels)を付ける必要があります。
-1. MR の作成者が、MR の準備ができたらレビューアを割り当てることが期待されます。
+1. MR には [Delivery ラベル](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/#labels)を付けるのが望ましいです。
+1. MR の作成者には、レビューの準備が整った時点でレビューアを割り当てることが期待されます。
 1. [GitLab コードレビューガイドライン](https://docs.gitlab.com/ee/development/code_review.html)に従ってください。
 1. MR にレビューアを割り当てるために、[レビューア機能をドッグフーディング](https://docs.gitlab.com/ee/development/code_review.html#dogfooding-the-reviewers-feature)します。
 
-さらに、マージリクエストを行う際に、いくつかのベストプラクティスを適用するように努めます:
+マージリクエストでは、次のベストプラクティスも取り入れるよう努めています。
 
-- レビューアの選択: 一般的に、Delivery の任意のチームメンバーをレビューに割り当てることができますが、いくつかの考慮事項があります:
-  - 多くの ping を避けるために、マージリクエストレビューに Release & Deploy グループ全体を追加することは避けます。
-  - GitLab チームはグローバルに分散しているので、誰かをレビューアとして割り当てる際はタイムゾーンを考慮してください。
-  - プロジェクト - レビューアはプロジェクトに精通しているか、少なくとも親しんでいるべきです。例えば、release-tools のレビューは通常バックエンドエンジニアが処理し、k8s-workloads のレビューは SRE が処理します。
-  - コンテキスト - ピアと密接に作業している場合、より短いレビューサイクルのためにそのチームメンバーに割り当てることが推奨されます。
-  - Release Manager (またはキャパシティ) - チームメンバーが [Release Manager](/handbook/engineering/releases/release-managers/)であり、リリースタスクに取り組んでいる場合、レビューで邪魔されるべきではありません。
+- 通常、Delivery のチームメンバーなら誰でもレビューアに指定できます。選ぶ際は次の点を考慮してください。
+  - 通知が多くなりすぎないよう、Release & Deploy グループ全体をマージリクエストのレビューアに追加するのは避けます。
+  - GitLab のチームメンバーは世界各地で働いているため、レビューアを割り当てる際はタイムゾーンを考慮してください。
+  - レビューアには、プロジェクトに詳しい人か、少なくとも概要を把握している人を選ぶのが望ましいです。たとえば、通常は release-tools のレビューをバックエンドエンジニアが、k8s-workloads のレビューを SRE が担当します。
+  - 一緒に作業を進めている同僚がいれば、レビューにかかる時間を短縮するため、その人に依頼することをお勧めします。
+  - レビューの余力も考慮します。[Release Manager](/handbook/engineering/releases/release-managers/)としてリリース作業に取り組んでいるチームメンバーには、レビューの依頼を控えることをお勧めします。
 - 通常の [コードレビューの対応時間](/handbook/engineering/workflow/code-review/#review-response-slo)は 2 営業日です。
-  - これはマージリクエストが ~Delivery::P1 項目に関連付けられている場合は適用されません。その場合、マージリクエストレビューは優先度と緊急性をもって扱う必要があります。
-- マージリクエストが必要なすべての承認を持っている場合、作成者がマージできます。
-- Reviewer に割り当てられ、マージリクエストに最適でないと考える場合 (労働時間外、十分な理解がない、レビューする余力がないなど)、別のメンテナーを見つけられるか、あなたが感じる別のチームメンバーを選択できるように、マージリクエストの作成者にこれを伝えてください。
-- Delivery チームのプロジェクトでは、MR をマージするには通常 1 つの承認で十分ですが、レビューアまたは作成者が好む場合は別のレビューをリクエストできます。レビューアが単独でレビューすることに不安を感じる場合、作成者がもう一組の目を望む場合、その他の理由など、2 番目のレビューがリクエストされる可能性があります。
+  - ただし、マージリクエストが ~Delivery::P1 の項目に関連する場合は例外です。そのマージリクエストのレビューを優先し、急いで対応する必要があります。
+- 必要な承認がすべてそろったら、マージリクエストの作成者がマージできます。
+- レビューアに指定されても、勤務時間外である、内容を十分に理解していない、レビューする余力がないなどの理由で自分が適任でないと感じたら、マージリクエストの作成者に伝えてください。作成者が対応可能な別のメンテナーを探したり、あなたがより適任だと思うチームメンバーを代わりに選んだりできるようにするためです。
+- Delivery チームのプロジェクトでは、通常は承認が 1 件あれば MR をマージできますが、レビューアや作成者は希望すれば追加のレビューを依頼できます。レビューアが 1 人で判断することに不安を感じる場合や、作成者が別の人にも見てもらいたい場合など、理由は問いません。
 
 ## プロジェクトデモ {#project-demos}
 
-プロジェクトの一部として、プロジェクトデモを開催することを決定する場合があります。デモを作成するかどうかの判断は、プロジェクトの予想される寿命と、その複雑さによります。
+プロジェクトの一環としてデモを開催することがあります。開催するかどうかは、プロジェクトがどれくらい続く見込みか、また、どれほど複雑かによって決めます。
 
-デモの目的は、プロジェクトに参加するすべての人が、通常の非同期ワークフロー外で発見した内容や直面した課題を共有する方法を持つことを確実にすることです。デモにはプレゼンテーションは付随せず、事前準備は必要ありません。
-デモ実施者は、準備不足で言い訳する必要があると感じるべきではなく、自分の説明に欠点がないことを期待するべきではありません。実際、デモされている内容が弱点を示していない場合、適切な時期にスコープをカットしていない可能性があります。
+デモの目的は、プロジェクトの参加者全員が、普段の非同期のやり取りとは別に、気付いたことや直面した課題を共有できる場を設けることです。発表資料も事前準備も必要ありません。
+デモをする人は、準備していないことを詫びる必要も、完璧に説明しようと気負う必要もありません。むしろデモで弱点がまったく見えないなら、作業範囲を絞るタイミングが遅かったのかもしれません。
 
-以下を表示および議論することが推奨されます:
+次のような点を実際に見せながら話し合うことをお勧めします。
 
-1. 特定のコード実装の不完全さ。
-1. 使用しているツールがどれほど壊れている可能性があるか。
-1. 確立されたプロセスがどう破綻するか。
-1. 解決される問題がどれほど挑戦的になり得るか。
+1. 実装したコードにどんな不備があるか
+1. 使っているツールがどれほどうまく動かないか
+1. 確立した手順がどこで破綻するか
+1. 解決に取り組んでいる問題がどれほど難しいか
 
 ## チームトレーニング {#team-training}
 
-すべての Release & Deploy グループメンバーは、グループの残りのためにトレーニングセッションを作成するか、ペア作業を通じて、スキルを共有する責任を負います。
+Release & Deploy グループのメンバー全員に、ほかのメンバー向けに研修を企画するか、ペアで作業することで、スキルを共有する責任があります。
 詳細は [チームトレーニング](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/training/)のページを参照してください。
 
 ## 歴史 {#history}
 
-Delivery チームは [2018-10-23 に正式に発足](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/15348/)しました。これは、その年を通じて起きていたより大きな調整の集大成であり、Self-Managed ユーザー向けのリリースを合理化し、GitLab.com ユーザー向けに良い体験を作り出す必要性によって明らかになったものでした。
+Delivery チームは [2018 年 10 月 23 日に正式に発足](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/15348/)しました。Self-Managed ユーザー向けのリリースを効率化し、GitLab.com のユーザー体験を向上させる必要性が明らかになり、その年を通じて進めてきた大規模な調整がチームの発足に結び付きました。
 
-GitLab の存在中ずっと、Release Management は開発者によって毎月ローテーションする役割でした。背後にあるアイデアは、開発者が自分たちが作成するソフトウェアのライフサイクル全体に近接し続けることと、開発者自身が自分の作業を自動化することを確保することでした。これは、アプリケーションの変更数や開発者のタスクが二次的なタスクとして誰も処理できないほど大きくなるまで、うまく機能していました。変化の必要性を示す出来事は 2017 年の終わり頃のヒヤリ・ハット事象で、最初のリリース候補が 22 日のわずか 2 日前に GitLab.com にデプロイされました。その月全体はチャレンジに満ちており、Release Manager は日々の開発タスクと RM タスクを提供するのに苦労し、GitLab.com への複数の失敗したデプロイメントに直面しました。最も重要なのは、これは会社が成長していること、以前にうまくいっていたプロセスが計画されているより大きな成長に対応するために変える必要があるかもしれないという最初の兆候でした。
+GitLab が誕生して以来、開発者が月替わりでリリース管理を担当していました。自分が作ったソフトウェアのライフサイクル全体に開発者自身が関わり、作業の自動化を進めるためです。当初はうまくいっていましたが、アプリケーションの変更や開発者のタスクが増え、誰も兼務できないほどの作業量になりました。変化の必要性を示したのが、2017 年末近くのニアミスです。最初のリリース候補を GitLab.com にデプロイできたのは、22 日のわずか 2 日前でした。その月は、Release Manager が日常の開発作業とリリース管理の両立に苦労し、GitLab.com へのデプロイも何度も失敗するなど、問題続きでした。何よりも、会社が成長し、今後計画しているさらなる成長に対応するには、これまでうまくいっていた手順を変える必要があるかもしれないと初めて気付かされた出来事でした。
 
-いくつかの内部議論の後、私たちは [プロセス改善に取り組む](https://gitlab.com/gitlab-org/release/tasks/-/issues/39)という試みで 2018 年に入りました。すべてを一度に変えるのではなく、月次ローテーションから 2 ヶ月の [Release Manager ローテーション](/handbook/engineering/releases/release-managers/)に変更し、[費やした時間を記録](https://gitlab.com/gitlab-org/release/tasks/-/issues/1)し始めました。その後の数ヶ月にわたって、プロセスの全体的な安定化が見られましたが、Release Manager ローテーションに 4 人のエンジニアの時間を費やすことは GitLab.com のデプロイメントプロセスを改善することに近づくことはなく、私たちが採用する各開発者でタスクリストが大きくなっていることが明らかになりました。
+社内で話し合いを重ね、2018 年の初めには、すべてを一度に変えずに[手順の改善に取り組む](https://gitlab.com/gitlab-org/release/tasks/-/issues/39)ことにしました。[Release Manager の交代周期](/handbook/engineering/releases/release-managers/)を 1 か月から 2 か月に延ばし、[作業時間の記録](https://gitlab.com/gitlab-org/release/tasks/-/issues/1)を始めました。その後数か月で手順は全体として安定しました。しかし、エンジニア 4 人が Release Manager の当番に時間を割いても GitLab.com のデプロイ手順の改善は一向に進まず、開発者を 1 人採用するたびにタスクが増えていくことが明らかになりました。
 
-GitLab.com で [継続的デリバリーを達成するために何が前に立ちはだかっているか](https://gitlab.com/gitlab-com/gl-infra/delivery/-/issues/1)の最初の議論は、この特定のタスクに焦点を当てたチームの明確な必要性を露呈しました。
+GitLab.com で[継続的デリバリーを実現するための課題](https://gitlab.com/gitlab-com/gl-infra/delivery/-/issues/1)について最初に話し合ったとき、この課題に専念するチームが必要だとはっきりしました。
 
-チームが作成されたとき、私たちは [私たちが設計したリリース](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/16028)、 [GitLab.com へのデプロイ方法を変える](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/17842/diffs)、[GitLab Rails コードベースをマージ](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/19037/diffs)など、多くの他のタスクに取り組み始めました。
+チームが発足すると、私たちは[自分たちで設計したリリース](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/16028)や [GitLab.com へのデプロイ方法の変更](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/17842/diffs)、[GitLab Rails のコードベースの統合](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/19037/diffs)など、多くの作業に取りかかりました。
 
-[チームオンサイト (別名 Fast boot)](https://gitlab.com/groups/gitlab-org/release/-/epics/17)で初めて一緒の部屋でタスクを実行した後、[GitLab.com での継続的デリバリーへの第一歩を発表しました](https://gitlab.com/gitlab-com/gl-infra/delivery/-/issues/345)。これはデプロイ頻度をデフォルトブランチからの月に 1 回 (バグ修正を含めて合計 4-6 回のデプロイ)から、デフォルトブランチから週に 1 回のコミットを取るように変更した非常に大きな変化でした。
+初めて同じ部屋に集まって作業した[チームの対面ミーティング（通称 Fast boot）](https://gitlab.com/groups/gitlab-org/release/-/epics/17)は成功し、その後、[GitLab.com での継続的デリバリーに向けた第一歩を発表しました](https://gitlab.com/gitlab-com/gl-infra/delivery/-/issues/345)。それまではデフォルトブランチから月 1 回デプロイしていましたが（バグ修正を含めると合計 4 〜 6 回）、週 1 回デフォルトブランチからコミットを取り込むようになりました。デプロイ頻度が大きく変わりました。
 
-チームの焦点はその後、デプロイ時間を時間単位にまで短縮すること、GitLab.com の Kubernetes への移行に移りました。
+その後、チームはデプロイの所要時間を時間単位にまで短縮することと、GitLab.com を Kubernetes に移行することに力を注ぎました。
 
-2020 年以前は、チームインパクトの概要は Slack で作成され、その後の年では Issue で記録されました:
+2020 年より前は Slack でチームの成果をまとめていました。2020 年以降は Issue に記録しています。
 
 1. [2020 年の年次概要](https://gitlab.com/gitlab-com/gl-infra/delivery/-/issues/1446)
 1. [2021 年の年次概要](https://gitlab.com/gitlab-com/gl-infra/delivery/-/issues/2171)

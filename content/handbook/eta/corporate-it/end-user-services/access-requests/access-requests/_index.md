@@ -15,141 +15,141 @@ stale: false
 
 アクセスリクエストは IT チームが担当し、オンボーディング、オフボーディング、社内異動のリクエストは People Operations Team が担当します。
 
-アクセスリクエストに関する質問がある場合は、Slack の Compass アプリ（上部の検索バーに「Compass」と入力して見つけます）または it-help@gitlab.com へメールで IT にお問い合わせください。
+アクセスリクエストについて質問がある場合は、Slack の Compass アプリかメールで IT にお問い合わせください。メールの宛先は it-help@gitlab.com です。Compass アプリは Slack 上部の検索バーに「Compass」と入力すると見つかります。
 
-## アクセスリクエストに関連するページ
+## アクセスリクエストに関連するページ {#access-requests-related-pages}
 
 - [よくある質問](/handbook/eta/corporate-it/end-user-services/access-requests/#application-specific-templates)
 - [ベースライン権限](https://internal.gitlab.com/handbook/eta/corporate-it/end-user-services/access-request/baseline-entitlements/)
 - [一時的なサービスプロバイダーのアクセスリクエストとオンボーディング](https://internal.gitlab.com/handbook/eta/corporate-it/end-user-services/access-request/temporary-service-providers/)
 
-## お困りの場合
+## お困りの場合 {#need-help}
 
-- 特定の SLA はありませんが、Issue で `@gitlab-com/gl-security/corp/helpdesk` に @メンションしてください。
-- リクエストが緊急の場合は、Slack の Compass アプリ（上部の検索バーに「Compass」と入力して見つけます）または it-help@gitlab.com へメールで IT にお問い合わせください。
+- Issue で `@gitlab-com/gl-security/corp/helpdesk` をメンションしてください。特定の SLA は設けていません。
+- お急ぎの場合は、Slack の Compass アプリかメールで IT にお問い合わせください。メールの宛先は it-help@gitlab.com です。Compass アプリは Slack 上部の検索バーに「Compass」と入力すると見つかります。
 
 ## どのテンプレートを使用すればよいですか？ {#how-do-i-choose-which-template-to-use}
 
-### 個別または一括のアクセスリクエスト
+### 個別または一括のアクセスリクエスト {#individual-or-bulk-access-request}
 
-*すべての人が同じシステムへのアクセスをリクエストする場合、個人または複数人へのアクセスをリクエストするには[このテンプレート](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?issuable_template=Individual_Bulk_Access_Request)を使用できます。複数の人が異なるシステムへのアクセスを必要とする場合は、同じテンプレートを使用して複数の Issue を作成してください。同じ部門または部に所属しながら異なる Manager に報告する複数の人にアクセスをリクエストする場合は、部門または部の最上位の Manager、すなわち Director、Vice President、または Executive から承認を取得できます。*
+*[このテンプレート](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?issuable_template=Individual_Bulk_Access_Request)で、1 人分のアクセス権を申請できます。複数人分をまとめて申請できるのは、全員が同じシステムへのアクセスを必要とする場合に限ります。必要なシステムが人によって異なる場合は、同じテンプレートを使って Issue を分けて作成してください。複数人分を申請する際、対象者の直属の Manager が異なっていても、全員が同じ部または部門に所属していれば、その部または部門の最上位の Manager（Director、Vice President、または Executive）から承認を得られます。*
 
 {{% panel header="**手順**" header-bg="success" %}}
-アクセス情報をリクエストする人の詳細を使用して、Issue のタイトルを `Full Name, System(s), Role` とします。一括アクセスをリクエストする場合は、`Bulk Access, System(s), Role` とします。
+アクセス権が必要な人の情報を使って、Issue のタイトルを `Full Name, System(s), Role` の形式で入力してください。一括申請の場合は `Bulk Access, System(s), Role` とします。
 
 **ステップ 1. 個人情報**
 
-1. *個人情報：* アクセスをリクエストする人のリストを提供してください。関連する情報を含めてください。
+1. *個人情報：* アクセス権が必要な人を一覧にし、各人の必要事項を記入してください。
 1. *SSH キー：* リクエストするアクセスの種類で必要な場合にのみ、SSH 公開鍵を追加してください。
 
 **ステップ 2. アクセスリクエスト**
 
-1. アクセスが必要なシステムに合わせて行を削除または追加します。**テンプレートの形式に必ず従ってください（以下にも記載しています）**。リクエストするロール、ボルト、グループ、チャンネル、またはプロジェクトを追加して、リクエストするアクセスをできるだけ具体的に示してください。
-1. 管理アクセスが付与される場合は、admin-access ラベルを追加してください。[最小権限レビュー](https://internal.gitlab.com/handbook/security/access-management-standard/#least-privilege-reviews-for-access-requests)に従って必要最小限のアクセスをリクエストし、根拠セクションでアクセスが必要な理由を説明してください。
-1. リクエストに Infrastructure チームが所有するシステムへのアクセスが含まれる場合は（[Tech Stack](/handbook/business-technology/tech-stack-applications/)に従って、`@gitlab-com/gl-infra/managers` にメンションし、~InfrastructureApproved ラベルを追加して承認するよう依頼してください。
+1. アクセスが必要なシステムに合わせて行を削除または追加してください。**必ずテンプレートの形式に従ってください（下記参照）**。必要なロール、ボルト、グループ、チャンネル、プロジェクトなどを記入し、どのアクセス権を申請するのかをできるだけ具体的に示してください。
+1. 管理者権限の付与を申請する場合は、admin-access ラベルを追加してください。[最小権限レビュー](https://internal.gitlab.com/handbook/security/access-management-standard/#least-privilege-reviews-for-access-requests)に従って必要最小限のアクセス権を申請し、根拠欄にその権限が必要な理由を記入してください。
+1. Infrastructure チームが管理するシステムへのアクセスを申請する場合は（[Tech Stack](/handbook/business-technology/tech-stack-applications/)を参照、`@gitlab-com/gl-infra/managers` をメンションし、~InfrastructureApproved ラベルを追加して承認するよう依頼してください。
 
    ```text
    - [ ] System name: Which vault, which group, which channel, which project, which role?
    - Justification for this access: Please explain why this access is needed.
    ```
 
-**ステップ 3: 承認のため Manager に割り当てる**
+**ステップ 3：Manager に Issue を割り当てて承認を依頼する**
 
-1. 自分の直属の部下のためにアクセスをリクエストする Manager の場合は、ステップ 4 に進んでください。
+1. Manager が直属の部下のアクセス権を申請する場合は、ステップ 4 に進んでください。
 1. Issue に `AR-Approval::Needs Manager Approval` ラベルを追加してください。
-1. Issue を自分の Manager に割り当ててください。同じ部門または部に所属しながら異なる Manager に報告する複数の人にアクセスをリクエストする場合は、部門または部の最上位の Manager、すなわち Director、Vice President、または Executive から承認を取得できます。
+1. Issue を自分の Manager に割り当ててください。複数人分を申請する際、対象者の直属の Manager が異なっていても、全員が同じ部または部門に所属していれば、その部または部門の最上位の Manager（Director、Vice President、または Executive）から承認を得られます。
 
-**ステップ 4: Managers が行うこと**
+**ステップ 4：Manager が行うこと**
 
-1. この人の Manager である場合は、Issue に `AR-Approval::Manager Approved` と `ReadyForProvisioning` のラベルを追加してください。自分がアクセスを求める人である場合は、承認のために*自分の* Manager に割り当てる必要があり、その Manager が `AR-Approval::Manager Approved` と `ready for provisioning` のラベルを追加する必要があります。
+1. アクセス権が必要な人の Manager であれば、Issue に `AR-Approval::Manager Approved` と `ReadyForProvisioning` のラベルを追加してください。自分自身のアクセス権を申請する場合は、必ず Issue を *自分の* Manager に割り当てて承認を依頼してください。承認する Manager は `AR-Approval::Manager Approved` と `ready for provisioning` のラベルを追加する必要があります。
 1. 承認後、**Issue をシステムのプロビジョニング担当者に必ず割り当ててください**。担当者は [Tech Stack に記載されています](/handbook/business-technology/tech-stack-applications/)。
 
-**ステップ 5: プロビジョニング担当者が行うこと**
+**ステップ 5：プロビジョニング担当者が行うこと**
 
-1. プロビジョニングの前に、チームメンバーには職務を遂行するために必要な最小限のアクセスのみを付与すべきであることを考慮してください。アクセスレベルが必要か、より低いアクセスレベルで十分かを判断してください。
+1. チームメンバーに付与するアクセス権は、職務に必要な最小限の範囲にとどめるのが原則です。プロビジョニングの前に、申請されたアクセスレベルが必要か、より低いレベルでも十分かを判断してください。
 1. アクセスレベルが適切な場合は、AR-Approval::Manager Approved ラベルがあることを確認してから、アカウントのプロビジョニングに進んでください。
 1. ステップ 2 で、プロビジョニングしたシステムにチェックを入れてください。
-1. 管理アクセスが付与される場合は、Security Operations が誰に管理アクセスがあるかを把握できるよう、このリクエストに admin-access ラベルを追加してください。
-   - GitLab.com への管理アクセスを付与する場合は、ユーザーが GitLab Instance Administrators グループに追加されていることを確認してください。
-   - 2fa が必要であり、すぐに設定しないとロックアウトされることをユーザーに通知してください。
+1. 管理者権限を付与する場合は、Security Operations が誰に管理者権限があるかを把握できるよう、このリクエストに admin-access ラベルを追加してください。
+   - GitLab.com の管理者権限を付与する場合は、ユーザーが GitLab Instance Administrators グループに追加されていることを確認してください。
+   - 2 要素認証（2FA）は必須で、すぐに設定しないとロックアウトされることをユーザーに伝えてください。
 {{% /panel %}}
 
 ---
 
-### 共有アカウントのアクセスリクエスト
+### 共有アカウントのアクセスリクエスト {#shared-account-access-request}
 
 {{% panel header="**手順**" header-bg="success" %}}
-**この Issue リクエストを送信する前に**
+**申請の Issue を作成する前に**
 
-1. リクエストが GitLab のポリシーと手順に沿っていることを確認するため、[アクセス制御ポリシーと手順](/handbook/security/)を確認してください。確認後も共有アカウントが必要だと判断した場合は、テンプレートを使用して Issue を送信してください。**PCI データを含むシステムでは共有アカウントは許可されないことに注意してください。**
-1. 共有アカウントのリクエストは、IT Ops と記載されている Tech Stack Owner によるレビューと承認が必要です。
-**追加をリクエストするユーザーごとに、[Exception Request](https://gitlab.com/gitlab-com/gl-security/security-assurance/sec-compliance/compliance/issues/new?issuable_template=Exception%20Request)を記録する必要があります。** Exception Request の例外期間は最大 90 日です（デバイスの例外のみ 365 日）。
-例外期間の後は、レビューと承認のために別の例外リクエストを送信する必要があります。**例外リクエストが記録、レビューされ、延長を承認されない場合、共有アカウントは無効になります。** 詳細については、[情報セキュリティポリシー例外管理プロセス](/handbook/security/controlled-document-procedure/#exceptions) ハンドブックページを参照してください。
+1. [アクセス制御ポリシーと手順](/handbook/security/)を読み、申請内容が GitLab のポリシーと手順に沿っていることを確認してください。そのうえで共有アカウントが必要だと判断した場合は、テンプレートを使って Issue を作成してください。**PCI データを含むシステムでは共有アカウントを使用できません。**
+1. 共有アカウントの申請には、IT Ops と、Tech Stack に記載されている Tech Stack Owner の双方によるレビューと承認が必要です。
+**共有アカウントへの追加を申請するユーザーごとに、[例外申請](https://gitlab.com/gitlab-com/gl-security/security-assurance/sec-compliance/compliance/issues/new?issuable_template=Exception%20Request)を記録する必要があります。** 例外の有効期間は最長 90 日です（デバイスに関する例外のみ最長 365 日）。
+有効期間が過ぎたら、改めて例外申請を提出し、レビューと承認を受ける必要があります。**例外申請の記録、レビュー、延長の承認のいずれかが欠けると、共有アカウントは無効になります。** 詳しくは、ハンドブックの[情報セキュリティポリシーの例外管理プロセス](/handbook/security/controlled-document-procedure/#exceptions)を参照してください。
 
-**この Issue リクエストを送信する手順**
+**申請の Issue を作成する手順**
 
 1. 自分の情報を使用して、Issue のタイトルを「Shared Account Request, Role, System(s)」とします。
 1. `User Details` セクションに記入し、必要に応じて**行を削除または追加**してください。
 1. 必要なシステムだけが Issue に残るよう、アクセスが必要なシステムの**行を追加**してください。**チェックを入れないでください。**
-   - *[最小権限レビュー](https://internal.gitlab.com/handbook/security/access-management-standard/#least-privilege-reviews-for-access-requests)に従って必要最小限のアクセスをリクエストし、根拠セクションでアクセスが必要な理由を説明して、リクエストするロールを指定してください。具体的に記載してください。*
-1. この人の Manager である場合は、Issue に `AR-Approval::Manager Approved` と `ready for provisioning` のラベルを追加してください。自分がアクセスを求める人である場合は、承認のために*自分の* Manager に割り当てる必要があり、その Manager が `AR-Approval::Manager Approved` と `ready for provisioning` のラベルを追加する必要があります。
+   - *[最小権限レビュー](https://internal.gitlab.com/handbook/security/access-management-standard/#least-privilege-reviews-for-access-requests)に従って必要最小限のアクセス権を申請してください。根拠欄には、その権限が必要な理由と申請するロール名を具体的に記入してください。*
+1. アクセス権が必要な人の Manager であれば、Issue に `AR-Approval::Manager Approved` と `ready for provisioning` のラベルを追加してください。自分自身のアクセス権を申請する場合は、必ず Issue を *自分の* Manager に割り当てて承認を依頼してください。承認する Manager は `AR-Approval::Manager Approved` と `ready for provisioning` のラベルを追加する必要があります。
 1. 承認後、**Issue をシステムのプロビジョニング担当者に必ず割り当ててください**。担当者は [Tech Stack に記載されています](/handbook/business-technology/tech-stack-applications/)。
 1. 完了したら Issue をクローズしてください。
 {{% /panel %}}
 
-#### 共有アカウントに関する IT 向けの手順とガイダンス
+#### 共有アカウントに関する IT 向けの手順とガイダンス {#instructions-and-guidance-for-it-for-shared-accounts}
 
-1. 共有アカウントのアクセスリクエストをレビューし、共有アカウントに追加する各ユーザーについて [Exception Request](https://gitlab.com/gitlab-com/gl-security/security-assurance/sec-compliance/compliance/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=Exception%20Request)があることを確認してください。Exception Request をレビューし、アクセスリクエスト Issue に例外期間を記載してください。承認を追加したり共有アカウントを設定したりする前に、Exception Request が Security によりレビューおよび承認されていることを確認してください。
-1. すべての共有アカウントは Okta 経由で管理する必要があります。1Password を使用する必要がある場合（Okta を技術的に使用できない場合）は、そのことをアクセスリクエストに明記する必要があります。
-1. 共有アカウントを Okta で管理する場合 - 例外のタイムラインに応じて共有アカウントアクセスをレビューし、Issue をクローズするためのレビュー／リマインダー日を Okta に設定してください。
-   1. タイムラインの期限が近づいていることに関する通知を Okta から受け取った場合は、新しい共有アカウントのアクセスリクエストを記録し、完了するために Shared Account Owner に割り当ててください。
-1. 共有アカウントを 1Password で管理する場合 - 例外のタイムラインに応じた期限を追加し、Issue をオープンのままにしてください。
-   1. タイムラインの期限が近づいていることに関する通知を `GitLab.com` から受け取った場合は、既存の Issue をクローズし、新しい共有アカウントのアクセスリクエストを記録して、完了するために Shared Account Owner に割り当ててください。
+1. 共有アカウントのアクセスリクエストをレビューし、追加するユーザーごとに[例外申請](https://gitlab.com/gitlab-com/gl-security/security-assurance/sec-compliance/compliance/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=Exception%20Request)があることを確認してください。各申請をレビューし、アクセスリクエストの Issue に例外の有効期間を記載してください。IT が承認したり共有アカウントを設定したりする前に、Security が例外申請をレビューし、承認したことを確認してください。
+1. すべての共有アカウントを Okta で管理する必要があります。技術的な理由で Okta を利用できず、1Password を使う必要がある場合は、その旨をアクセスリクエストに明記してください。
+1. 共有アカウントを Okta で管理する場合は、例外の有効期間に合わせて、共有アカウントのアクセス権を見直す日またはリマインダーの日付を Okta に設定し、Issue をクローズしてください。
+   1. 例外の期限が近づいたという通知が Okta から届いたら、共有アカウントのアクセスリクエストを新たに作成し、Shared Account Owner に割り当てて対応を依頼してください。
+1. 共有アカウントを 1Password で管理する場合は、例外の有効期間に合わせて Issue に期日を設定し、Issue はオープンのままにしてください。
+   1. 例外の期限が近づいたという通知が `GitLab.com` から届いたら、既存の Issue をクローズしてください。共有アカウントのアクセスリクエストを新たに作成し、Shared Account Owner に割り当てて対応を依頼してください。
 
 ---
 
-### アクセス変更リクエスト
+### アクセス変更リクエスト {#access-change-request}
 
-チームメンバーが現在プロビジョニング済みのシステムへのアクセスを必要としなくなった場合、または同じアクセスレベルを必要としなくなった場合（管理者からユーザーへのアクセスのダウングレードなど）、アクセス変更リクエストが記録されます。
+チームメンバーが現在利用できるシステムへのアクセス権を必要としなくなった場合や、今より低い権限で十分になった場合（管理者権限から一般ユーザー権限への変更など）に、アクセス変更リクエストを記録します。
 追加情報については、GitLab ハンドブックの [`For Total Rewards Analysts: Processing Promotions & Compensation Changes`](/handbook/people-group/promotions-transfers/) セクションを参照してください。
 
-Okta にはプロビジョニング／プロビジョニング解除の自動化がありますが、これはアクセスのプロビジョニングおよびプロビジョニング解除を完全かつ正確に反映するものではないことに注意してください。
-Okta は、ユーザーのロール／グループに基づいて統合済み／実装済みのアプリケーションを割り当てるよう設定されています。
-これによりアプリケーションには Okta 経由でアクセスできますが、ユーザーはシステムに直接アクセスすることも可能です。
+Okta ではアクセス権の付与と取り消しが自動化されていますが、Okta 上の情報が各システムでの実際の権限の状態をすべて正確に反映しているとは限りません。
+Okta は、連携・導入済みのアプリケーションをユーザーのロールや所属グループに応じて割り当てるように設定されています。
+この設定により、ユーザーは Okta 経由でアプリケーションにアクセスできますが、システムに直接アクセスできる場合もあります。
 Okta で設定されているアプリケーションの一覧については、[Okta Application Stack](/handbook/business-technology/tech-stack-applications/)を参照してください。
 
-これは、次のことを意味します。
+具体的には、次のような流れになります。
 
 1. GitLab チームメンバーが別のロールに異動します。
-1. Workday のチームメンバーのプロファイルが変更されます。
-1. このプロファイルの変更により、チームメンバーの Okta プロファイルの変更が自動的にトリガーされます。
+1. そのチームメンバーの Workday プロファイルが更新されます。
+1. Workday での変更が、チームメンバーの Okta プロファイルに自動的に反映されます。
 1. これにより、新しい部門とロールに基づいて、チームメンバーに新しいアプリケーションが割り当てられます。
-1. 同時に、新しいロールに関連しない古いアプリケーションはすべて取り消し／割り当て解除されます。
-1. さらに、Okta 管理者はユーザープロファイルに変更があったことを Okta からメールで受け取ります（メールの件名：1 existing user updated）。Okta の自動化はすでにバックグラウンドで実行されており、このメールは情報提供のみを目的としています。
+1. 同時に、以前割り当てられていたアプリケーションのうち、新しいロールと関係のないものはすべて割り当てが解除されます。
+1. また、Okta はユーザープロファイルの変更を管理者にメールで通知します（件名：1 existing user updated）。Okta はすでにバックグラウンドで自動処理を進めているため、このメールは通知のみを目的としています。
 
-このアプリケーションの自動化は Okta で行われますが、「真の」システムのプロビジョニングとプロビジョニング解除は、影響を受けるシステム内でアクセス変更リクエストを介して手動で完了する必要があります。
+Okta ではこのようにアプリケーションの割り当てを自動で変更しますが、実際のアクセス権の付与や取り消しは、引き続きアクセス変更リクエストに基づいて対象の各システムで手動で行う必要があります。
 
 ---
 
-### Google Groups、1Password ボルト、またはグループのアクセスリクエスト
+### Google Groups、1Password のボルトやグループへのアクセスリクエスト {#google-groups-1password-vaults-or-groups-access-requests}
 
-*すべての人が同じシステムへのアクセスをリクエストする場合、個人または複数人へのアクセスをリクエストするには[このテンプレート](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?issuable_template=googlegroup_1Passwordgroupvault)を使用できます。複数の人が異なるシステムへのアクセスを必要とする場合は、同じテンプレートを使用して複数の Issue を作成してください。同じ部門または部に所属しながら異なる Manager に報告する複数の人にアクセスをリクエストする場合は、部門または部の最上位の Manager、すなわち Director、Vice President、または Executive から承認を取得できます。*
+*[このテンプレート](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?issuable_template=googlegroup_1Passwordgroupvault)で、1 人分のアクセス権を申請できます。複数人分をまとめて申請できるのは、全員が同じシステムへのアクセスを必要とする場合に限ります。必要なシステムが人によって異なる場合は、同じテンプレートを使って Issue を分けて作成してください。複数人分を申請する際、対象者の直属の Manager が異なっていても、全員が同じ部または部門に所属していれば、その部または部門の最上位の Manager（Director、Vice President、または Executive）から承認を得られます。*
 
 {{% panel header="**手順**" header-bg="success" %}}
 
-1. **タイトル**には、自分の情報を使用して「Full Name - System - Role」（例：Laura Croft Google Group: adventurer）と入力します。
-1. 必要なアクセスの行を**削除または追加**します。
-1. このリクエストが以下に該当する**場合**は、ラベルによる承認を得るために Manager に割り当ててください（Manager は `AR-Approval::Manager Approved` と `ReadyForProvisioning` のラベルを適用する必要があります:
+1. Issue の**タイトル**を「Full Name - System - Role」の形式で入力してください（例：Laura Croft Google Group: adventurer）。
+1. 必要なアクセス権に合わせて**行を削除または追加**してください。
+1. 次のいずれかに該当する**場合**は、Issue を自分の Manager に割り当ててラベルによる承認を依頼してください（Manager は `AR-Approval::Manager Approved` と `ReadyForProvisioning` のラベルを付ける必要があります：
    - 1Password ボルトまたはグループへのアクセス
-   - 管理アクセス
-   - 共有 Slack チャンネルを含む、社内関係者以外の人の Slack グループへのアクセス
-   - 社内関係者以外の人が Slack チャンネルから削除され、再度アクセスをリクエストする場合は、新しいアクセスリクエストと Manager の承認が必要であることに注意してください。
+   - 管理者権限
+   - 社外の人に付与する Slack グループへのアクセス権（共有 Slack チャンネルを含む）
+   - Slack チャンネルから削除された社外の人が再びアクセスを求める場合は、新たなアクセスリクエストと Manager の承認が必要です。
 1. 完了したら Issue を**クローズ**してください。
 {{% /panel %}}
 
 ---
 
-### 氏名変更リクエスト
+### 氏名変更リクエスト {#name-change-request}
 
 *名前が変更された場合は、[このテンプレート](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/blob/master/.gitlab/issue_templates/Name_change_request.md)を使用できます。*
 
@@ -161,13 +161,13 @@ Okta で設定されているアプリケーションの一覧については、
 
 ---
 
-## アクセスリクエストへの取り組み
+## アクセスリクエストへの対応 {#working-on-access-requests}
 
-### 部門のアクセスリクエストボード
+### 部門のアクセスリクエストボード {#department-access-request-boards}
 
 - 完全に自動化できるまでの間に追加のラベルが必要な場合や、プロセス改善の提案がある場合は、[Issue を作成してください](https://gitlab.com/gitlab-com/it/end-user-services/issues/it-help-issue-tracker/-/issues/new)。
-- AR は可能な場合に部門別に自動割り当ておよび自動ラベル付けされます。場合によっては、ツールごとに複数のプロビジョニング担当者がいます。テンプレートを自動割り当てできない場合、Business Technology はプロビジョニング担当者がラベルごとに部門の Issue を確認できるボードを提供します（例：`dept::to do`。Issue を完了まで担当する人のワークフロー管理は部門の責任です。
-- **Issue をある列から別の列へ移動すると、最初のラベル（列ヘッダーごと）が削除され、2 番目のラベルが追加されます。列間で Issue を移動する際は注意してください。**
+- AR には可能な限り部門ごとに担当者とラベルが自動で設定されます。1 つのツールに複数のプロビジョニング担当者がいる場合もあります。テンプレートで担当者を自動設定できない場合は、Business Technology がボードを用意します。プロビジョニング担当者はこのボードで自部門の Issue をラベル別に確認できます（例：`dept::to do`。誰が Issue を完了まで担当するかなど、作業の進め方は各部門が管理します。
+- **Issue を別の列に移すと、移動元の列見出しに対応するラベルが外れ、移動先の列のラベルが付きます。列をまたいで Issue を移動する際は注意してください。**
 - 部門は以下のボードを表示して、未解決のアクセスリクエスト Issue を確認できます。
 
 {{% panel header="**AR ボード：対応待ち：**" header-bg="success" %}}
@@ -185,10 +185,10 @@ Okta で設定されているアプリケーションの一覧については、
 1. [Support](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/boards/1319053)
 {{% /panel %}}
 
-## Tech Stack の新しい項目にアクセスリクエストプロセスを追加する
+## Tech Stack の新しい項目にアクセスリクエストプロセスを追加する {#adding-access-request-process-for-a-new-item-in-the-tech-stack}
 
-Tech Stack の新しい項目に対するアクセスリクエストプロセスを開始する必要がある場合：
+Tech Stack の新しい項目についてアクセスリクエストの手続きを開始するには、以下の手順に従ってください。
 
 1. ツールが [Tech Stack](/handbook/business-technology/tech-stack-applications/)に追加されていることを確認してください。
-1. チームメンバーが `provisioner` `deprovisioner` として含まれていることを確認してください。
-1. 関連するハンドブックページにアクセスリクエストを送信する要件を文書化してください。
+1. `provisioner` と `deprovisioner` にチームメンバーが登録されていることを確認してください。
+1. アクセスリクエストの提出が必要であることを、関連するハンドブックの各ページに明記してください。

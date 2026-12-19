@@ -10,193 +10,193 @@ lastmod: "2026-06-29T11:36:24-06:00"
 
 ## GitLab のバグバウンティプログラムの目的と概要 {#purpose-and-overview-of-gitlabs-bug-bounty-program}
 
-### プロセスの全体像
+### プロセスの全体像 {#high-level-description-of-the-process}
 
-GitLab の HackerOne プロセスは、構造化されたワークフローを通じて脆弱性報告を管理します。セキュリティ研究者は HackerOne を通じて発見内容を提出し、それを HackerOne チームがトリアージしたうえで GitLab セキュリティチームに引き渡します。ローテーション中の PSIRT エンジニアが有効な報告をアサイン・検証して GitLab Issue にインポートし、CVSS スコアを算出して重大度とバウンティ額を判定します。脆弱性の種類 (公開されたシークレット、脆弱性チェイニング、DNS テイクオーバー) ごとに特定のプロトコルに従い、報告者と定期的なコミュニケーションを維持し、適切な修復追跡を確保します。修正がデプロイされた後、報告はクローズされ、90 日間の待機期間を経て公開される場合があります。優れた報告者はバウンティと Ultimate ライセンスの両方を獲得できる可能性があります。
+GitLab では、HackerOne を通じて寄せられる脆弱性の報告を決まった手順で管理します。セキュリティ研究者が HackerOne で調査結果を報告すると、HackerOne チームがトリアージし、GitLab の Security チームに引き継ぎます。当番の PSIRT エンジニアは、報告の割り当てと検証を行い、有効な報告を GitLab の Issue にインポートします。さらに CVSS スコアを算出して重大度と報奨金額を決定します。脆弱性の種類（シークレットの漏洩、複数の脆弱性の組み合わせ、DNS の乗っ取り）に応じた手順に従い、報告者と定期的に連絡を取り、修正の進捗を追跡します。修正のデプロイ後に報告をクローズし、90 日間の待機期間を経て公開する場合があります。成果を上げた報告者は、報奨金と Ultimate ライセンスの両方を受け取れる場合があります。
 
-## 主要なステークホルダーと責任
+## 主要なステークホルダーと責任 {#key-stakeholders-and-responsibilities}
 
-- HackerOne トリアージチーム
-- GitLab PSIRT セキュリティエンジニアリング
-- PSIRT セキュリティプログラムマネージャー
+- HackerOne Triage Team
+- GitLab PSIRT Security Engineering
+- PSIRT Security Program Manager
 - 発見された問題の影響を受ける機能の GitLab Product Manager
 - 発見された問題の影響を受ける機能の GitLab Engineering (Development) Manager
 - SIRT (Security Operations)
-- インフラストラクチャチーム
+- Infrastructure Team
 
-## HackerOne ワークフロー
+## HackerOne ワークフロー {#hackerone-workflow}
 
 - GitLab はバグバウンティプログラムに HackerOne を使用しており、セキュリティ研究者が脆弱性を報告します。
-  - 報告ステータスの変更通知は #hackerone-feed Slack チャンネルに送信されます。
-- プロセス内の主要なキュー:
-  - New: New 状態のすべての報告を含む
-  - GitLab Team: 検証済みでチームメンバーへのアサイン待ちの報告
-  - H1 Triage: HackerOne トリアージチームがレビュー中の報告
-  - Pending Disclosure: レビューと公開準備が整った報告
-- 報告の取り扱いに関する基本原則:
-  - H1 Triage キューでクリティカルまたは High の報告を監視
-  - Medium/Low の報告は自動化で処理
-  - ローテーション中の PSIRT エンジニアは適切なアサインとトリアージを確保すべき
-  - 必要に応じて報告は次のローテーション担当者に再アサイン可能
-- キュー業務プロセス:
-  - 再現テストには Ultimate ライセンス付きの専用 namespace を使用
-  - HackerOne トリアージチームの検証は信頼するが必ず検証する
-  - 作業を始める際は報告を自分にアサイン
-  - 重大度で優先順位付け、重複をクローズ、最古の報告から順にトリアージ
-- 報告検証ワークフロー:
-  - HackerOne によって行われた検証をレビュー
-  - 報告者とコミュニケーションを取り、必要に応じて調査
-  - 報告がスコープ外、機能、Informative、または重複であるかを判定
-- 有効でスコープ内の報告について:
-  - CVSS スコアを算出し適切な重大度を設定
-  - 報告を GitLab Issue にインポート
-  - 適切なラベル、期限を割り当て、関係するチームメンバーに通知
-  - HackerOne で報告状態を「Triaged」に変更
-- 特別な処理プロセスが存在する対象:
-  - 脆弱性チェイニング (1 つの報告に複数の脆弱性)
-  - 公開されたシークレット (トークン、認証情報)
-  - 公開された個人情報
-  - フィーチャーフラグの背後にある機能
-  - DNS レコードのテイクオーバー
-- アワードとバウンティプロセス:
-  - トリアージ時に部分的なアワードが付与される場合あり
-  - アワード承認は重大度レベルに基づく
-  - 30 日後、修正が確認される前に承認されたアワードが支払われる場合あり
-- Issue の管理と公開:
-  - 報告者と定期的に (少なくとも月次で) コミュニケーション
+  - 報告のステータスが変わると、Slack の #hackerone-feed チャンネルに通知が届きます。
+- プロセス内の主要なキュー
+  - New：ステータスが New のすべての報告
+  - GitLab Team：検証済みでチームメンバーへの割り当てを待つ報告
+  - H1 Triage：HackerOne Triage Team がレビュー中の報告
+  - Pending Disclosure：レビューと公開の準備が整った報告
+- 報告の取り扱いに関する基本原則
+  - H1 Triage キューに重大度が Critical または High の報告がないか確認する
+  - 重大度が Medium または Low の報告は自動処理される
+  - 当番の PSIRT エンジニアは、報告が適切に割り当てられ、トリアージされるようにする
+  - 必要に応じて次の当番に報告を割り当て直すことができる
+- キューの処理手順
+  - 再現テストには Ultimate ライセンス付きの専用の名前空間を使う
+  - HackerOne Triage Team の検証結果を信頼しつつ、自分でも確認する
+  - 作業を始める際は報告を自分に割り当てる
+  - 重大度に応じて優先順位を決め、重複をクローズし、古い報告から順にトリアージする
+- 報告の検証手順
+  - HackerOne による検証内容を確認する
+  - 報告者と連絡を取り、必要に応じて調査する
+  - 対象外の報告、セキュリティ機能の追加・改善の提案、Informative に該当する報告、重複のいずれかに当てはまるか判断する
+- 有効で対象範囲内の報告への対応
+  - CVSS スコアを算出し、適切な重大度を設定する
+  - 報告を GitLab の Issue にインポートする
+  - 適切なラベルと期限を設定し、関係するチームメンバーに通知する
+  - HackerOne で報告のステータスを「Triaged」に変更する
+- 特別な対応手順があるケース
+  - 複数の脆弱性の組み合わせ（1 件の報告に複数の脆弱性）
+  - シークレットの漏洩（トークン、認証情報）
+  - 個人データの漏洩
+  - フィーチャーフラグで制御する機能
+  - DNS レコードの乗っ取り
+- 報奨金の決定と支払い
+  - トリアージ時に報奨金の一部を支給する場合がある
+  - 報奨金の支給には重大度に応じた承認が必要となる
+  - 30 日が経過すると、修正の確認前でも承認済みの報奨金を支払う場合がある
+- Issue の管理と公開
+  - 報告者と定期的に（少なくとも月に 1 回）連絡を取る
   - 必要に応じて SLA 例外プロセスに従う
-  - パッチがリリースされた後 (90 日間の待機期間後) に Issue をクローズして公開
-- 追加の特典:
-  - 3 件以上の有効な報告を行った研究者は 1 年間の Ultimate ライセンスを取得可能
-  - HackerOne トリアージチームのメンバーは Ultimate ライセンスを取得
+  - パッチのリリース後に Issue をクローズし、90 日間の待機期間を経て公開する
+- 追加の特典
+  - 有効な報告が 3 件以上ある研究者は、1 年間の Ultimate ライセンスの付与対象となる
+  - HackerOne Triage Team のメンバーには Ultimate ライセンスが付与される
 
-## HackerOne 報告ライフサイクルのタイムライン
+## HackerOne での報告から対応完了までの流れ {#hackerone-report-lifecycle-timeline}
 
- TBD
+ 未定
 
-## ステップバイステップのトリアージと修復手順
+## トリアージと修正の具体的な手順 {#step-by-step-triage-and-remediation-procedure}
 
-### キュー
+### キュー {#queues}
 
-- `New` は New 状態のすべての報告を含みます
-- `GitLab Team` は HackerOne トリアージチームによって検証されたものの、まだ特定の GitLab チームメンバーにアサインされていない報告を含みます
-- `H1 Triage` は HackerOne トリアージチームによってトリアージ中の報告です
-- `Pending Disclosure` はレビューおよび公開すべき報告です
+- `New` には、ステータスが New のすべての報告が入ります。
+- `GitLab Team` には、HackerOne Triage Team が検証済みで、まだ個々の GitLab チームメンバーに割り当てていない報告が入ります。
+- `H1 Triage` には、HackerOne Triage Team がトリアージ中の報告が入ります。
+- `Pending Disclosure` には、レビューして公開する予定の報告が入ります。
 
-### 基本原則
+### 基本原則 {#guiding-principles}
 
-- `GitLab Team` キューが空の場合は、`H1 Triage` キューに `Critical` または `High` と評価された報告がないかを定期的にチェックします。そのように評価された報告がある場合、それらが本当に `Critical` または `High` であるかを評価し、もしそうであれば `H1 Triage` を待たずに直接処理します。
-  - 一般的に、`H1 Triage` と `New` キューに常に目を配り、`Critical` と `High` を探すのが良い習慣です。
-  - `New` キュー内の `Critical` 報告が PSIRT エンジニアによって低い重大度であると評価された場合、なぜこの報告が `Critical` に見えないかを詳述する `Team only` コメントを報告に入力します。これにより、他のチームメンバーに既に簡単にレビューされていることが伝わり、作業の重複を回避できます。報告は `New` キューに残し、HackerOne トリアージチームに引き続きトリアージするよう知らせるメモを残してください。
-- ローテーション中の PSIRT エンジニアは、トリアージ週内に `GitLab Team` にアサインされた_すべての_報告が、(自分自身に) アサインされ、適切にトリアージされるよう、あらゆる努力をすべきです。
-  - 報告がローテーション担当者に再アサインされなかった場合、次のローテーション担当者は自由にそれをアサインできます。
+- `GitLab Team` キューが空のときは、`H1 Triage` キューに `Critical` または `High` と評価された報告がないか定期的に確認します。該当する報告があれば、その評価が妥当かどうかを判断します。実際に `Critical` または `High` であれば、`H1 Triage` の対応を待たずに直接処理します。
+  - 普段から `H1 Triage` と `New` の両キューを確認し、`Criticals` や `Highs` に該当する報告がないか注意しておくことをお勧めします。
+  - `New` キューの `Critical` の報告について、PSIRT エンジニアが実際の重大度はもっと低いと判断した場合は、`Critical` に該当しないと考える理由を報告の `Team only` コメントに詳しく記載します。他のチームメンバーにも初回の簡単な確認が済んでいることが伝わり、作業の重複を防げます。報告は必ず `New` キューに残し、HackerOne Triage Team にトリアージの継続を依頼するメモを残してください。
+- 当番の PSIRT エンジニアは、担当週に `GitLab Team` に割り当てられた _すべての_ 報告を自分に割り当て、適切にトリアージできるよう最善を尽くしてください。
+  - 当番に割り当て直されていない報告があれば、次の当番の判断でその担当者に割り当てても構いません。
 
-### GitLab チームのオンボーディング
+### GitLab チームのオンボーディング {#gitlab-team-on-boarding}
 
-- GitLab セキュリティチームの新メンバーには、適切な[ロールベースのエンタイトルメントテンプレート](https://internal.gitlab.com/handbook/it/end-user-services/access-request/baseline-entitlements/)を使用したアクセスリクエスト Issue で GitLab HackerOne チームへのアクセスが付与されます。これはオンボーディング中にマネージャーによって提出されるべきです。
-- オンボーディング中、新しい GitLab セキュリティチームメンバーは、ロール上必要であれば HackerOne プログラムへの参加を招待されます。
+- GitLab の Security チームの新メンバーには、適切な[ロール別の権限テンプレート](https://internal.gitlab.com/handbook/it/end-user-services/access-request/baseline-entitlements/)を使ったアクセスリクエスト Issue を通じて、GitLab の HackerOne チームへのアクセス権が付与されます。オンボーディング中にマネージャーがこの Issue を提出することをお勧めします。
+- GitLab の Security チームの新メンバーは、担当するロールで必要な場合、オンボーディング中に HackerOne プログラムに招待されます。
 
-### キューの作業
+### キューの処理 {#working-the-queue}
 
-#### トリアージ用 Ultimate ライセンス付き namespace
+#### トリアージ用の Ultimate ライセンス付き名前空間 {#namespace-with-ultimate-license-for-triaging}
 
-脆弱性のテストに必要なプロジェクトとグループを作成するため、必ず[こちらの namespace](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/bug-reproduction) を使用してください。この namespace は HackerOne Issue の再現専用です。
+脆弱性のテストに必要なプロジェクトやグループは、必ず[この名前空間](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/bug-reproduction)に作成してください。この名前空間は HackerOne で報告された問題の再現専用です。
 
-#### HackerOne トリアージチーム
+#### HackerOne Triage Team
 
-GitLab のバグバウンティプログラムは HackerOne によって管理されています。HackerOne トリアージチームはファーストレスポンダーであり、研究者と協力して報告を検証してから `GitLab Team` にアサインします。
+GitLab のバグバウンティプログラムは HackerOne が管理しています。初動対応を担う HackerOne Triage Team は、研究者と協力して報告を検証してから `GitLab Team` に割り当てます。
 
-私たちは通常 HackerOne トリアージチームを信頼し、必ずしも報告を再度検証するわけではありません。ただし、ローテーション中の GitLab チームメンバーが再検証したいケースもあります。例 (網羅的ではありません):
+私たちは通常、HackerOne Triage Team の検証結果を信頼し、必ずしも再検証はしません。ただし、次のような場合は、当番の GitLab チームメンバーが再検証を検討してもよいでしょう。
 
-- さらなる調査が必要な追加の影響がある場合
+- さらに調査が必要な影響が他にも考えられる場合
 - さらなる調査なしには重大度を適切に評価できない場合
 
 #### GitLab Team
 
-- 報告の作業を開始する際、セキュリティチームメンバーは即座に
-報告を自分にアサインすべきです。
-- Medium/Low の報告はトリアージが自動化されています。PSIRT エンジニアは特別な処理について [Medium/Low 重大度の問題に関する PSIRT セキュリティエンジニア手順](#psirt-security-engineer-procedures-for-mediumlow-severity-issues)を参照してください。
-- すぐには取り掛からない報告を取得することは問題ありません。特に
-重複であったり、自分が詳しい別の報告に関連している場合などです。ただし、推定トリアージ時間を満たせない場合は必ず再アサインしてもらってください。
-- トリアージ作業サイクルを開始する際、チームメンバーは以下のように優先順位を付けるべきです:
+- Security チームメンバーは、報告への対応に着手したら、
+すぐにその報告を自分に割り当てることをお勧めします。
+- 重大度が Medium または Low の報告は自動でトリアージされます。PSIRT エンジニアは、特別な対応について[重大度が Medium または Low の問題に対する PSIRT Security Engineer の手順](#psirt-security-engineer-procedures-for-mediumlow-severity-issues)を参照してください。
+- すぐには着手しない報告を引き受けても構いません。特に、重複している報告や、
+よく知っている別の報告に関連するものが該当します。ただし、トリアージの予定時間に間に合わない場合は、必ず担当を変更してもらってください。
+- トリアージを始める際は、次の順序で対応することをお勧めします。
   1. キューを問わず、新規の severity::1/priority::1 Issue を最初に[特定・トリアージ・エスカレーション](/handbook/security/product-security/psirt/runbooks/handling-s1p1/)します。
   1. 重複と無効な報告をクローズします。
-  1. "Oldest" でソートしてさらにトリアージします。
+  1. 「Oldest」で並べ替えて、古い報告からトリアージを続けます。
   1. `GitLab Team` キューをトリアージします。
 
-  報告者から応答順序について質問された場合は、`06 - Duplicates/Invalid Reports Triaged First` の common response を使用できます。
-- HackerOne トリアージチームによって実行された検証をレビューします
-- 報告者とコミュニケーションを取り、必要に応じて以下のガイドラインに従って調査します:
-  - 報告者またはトリアージチームのいずれかから[明確化を依頼します](#if-a-report-is-unclear)
-  - 自分で報告を検証します
-- 報告に再現用の外部ホストの静的コンテンツが含まれている場合 (例えば CSRF をトリガーする HTML ファイルや `postMessage` Issue を悪用する脆弱性など)、内部で再ホストするために[このプロジェクト](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/vuln-repro-static-pages)の手順に従います
+  報告者から回答の順序について質問された場合は、定型文 `06 - Duplicates/Invalid Reports Triaged First` を使えます。
+- HackerOne Triage Team の検証内容を確認します。
+- 報告者とコミュニケーションを取り、必要に応じて以下のガイドラインに従って調査します。
+  - 報告者かトリアージチームに[詳しい説明を求めます](#if-a-report-is-unclear)
+  - 自分で報告を検証します。
+- 再現に使う静的コンテンツ（CSRF を引き起こす HTML ファイルや `postMessage` の問題を悪用する脆弱性など）が外部でホストされている場合は、[このプロジェクト](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/vuln-repro-static-pages)の手順に従って社内でホストし直します。
   - HackerOne 報告者の PoC は使用しないでください。悪意のあるペイロードのリスクを排除しつつ脆弱性をテストする攻撃ペイロードを開発してください。
-- 潜在的な、バウンティ以外の結果:
-  - 報告がスコープ外。アクション可能であれば、Issue は引き続き作成される場合があります。
-  - 報告が上述のように `~"type::feature"` であり、confidential 化や修復スケジューリングは不要。Issue を作成するか、希望すれば報告者に作成を依頼できますが、報告は「Informative」としてクローズできます。
-  - 報告がそうでなければ [Informative、Not Applicable、または Spam](#closing-reports-as-informative-not-applicable-or-spam) となります。
-    例えば、markdown 自体の機能を超えない[markdown 内のインライン HTML](https://docs.gitlab.com/ee/user/markdown.html#inline-html) に関する報告を多数受けています。
-  - 報告が重複。Issue が以前に HackerOne で報告されていなかったか、または GitLab に既に Issue が存在しないかを確認します。重複の場合:
+- 報奨金の対象にならないケース
+  - 報告が対象範囲外の場合。対応可能であれば、Issue を作成することもあります。
+  - 報告が前述の `~"type::feature"` に該当し、非公開にする必要も修正日程を組む必要もない場合。必要に応じて自分で Issue を作成するか、報告者に作成を依頼できます。報告自体は「Informative」としてクローズできます。
+  - その他の理由で報告が [Informative、Not Applicable、Spam のいずれか](#closing-reports-as-informative-not-applicable-or-spam)に該当する場合。
+    たとえば、[Markdown 内のインライン HTML](https://docs.gitlab.com/ee/user/markdown.html#inline-html)に関して、Markdown 自体でできる範囲を超えない動作の報告が多数寄せられています。
+  - 報告が重複している場合。HackerOne に同じ問題の報告がないか、GitLab に既存の Issue がないかを確認します。重複していれば、次の手順に従います。
     - 報告の状態を「Duplicate」に変更します。
-    - Issue が以前に H1 で報告されていた場合、報告者の評判に影響する可能性があるため、報告 ID を含めます
-    - `01 - Duplicate` の common response を埋めます。GitLab Issue へのリンクを含めます。
+    - H1 で報告済みの問題なら、報告者の評価に影響することがあるため、元の報告 ID を記載します。
+    - 定型文 `01 - Duplicate` に必要事項を記入し、GitLab の Issue へのリンクを含めます。
     - 報告者が元の H1 報告にコントリビューターとして追加されることを依頼してきた場合、チームメンバーは裁量で判断できます。
-        ただし、対応する GitLab Issue はパッチリリース後 90 日で公開されるため、デフォルトでは追加しません。重複報告者を追加することを決定した場合、アクセスを許可する前に報告に報告者の機微情報が含まれていないことを確認してください。
-        コントリビューターとして追加する依頼を断る場合は、`05 - Duplicate Follow Up, No Adding Contributors/Future Public Release` common response を使用できます。
-    - 新しい報告によって以前の報告を誤って処理していたことに気付いた場合 (例: informative としてクローズしたが実は有効なバグだった)、元の報告を再オープンし、レーダーから外れていた問題を再び持ち込んでくれた報告者への感謝として新しい報告にバウンティを授与します
-      - 感謝として授与するバウンティは、低重大度の報告については $100、より高重大度については私たちがトリアージ時に支払う初期バウンティと同等にすべきです
-      - プロセスの後半で間違いに気付き、すでに新しい報告にバウンティを授与している場合、バウンティは上記の金額に引き上げるか、すでに高い場合はそのままにします
-      - 重複報告の作成者は、CVE クレジットとブログ記事でも感謝されるべきです
-      - 新しい報告がより高い影響を示している場合、CVSS スコアを算出し、新しい重大度と元の報告に授与した金額の差を新しい報告者に授与します
-- 報告が情報開示に関するものである場合は、[公開されたシークレットのトリアージ](#triaging-exposed-secrets)プロセスに従います。
-- 報告が有効でスコープ内・オリジナルであり、対応・セキュリティ関連のドキュメント変更が必要、または責任ある engineering チームによるさらなる調査が必要な場合:
-  - [CVSS スコアを算出](https://gitlab-com.gitlab.io/gl-security/product-security/appsec/cvss-calculator/)し、得られたベクター文字列 (例: `AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:L`) を報告内の internal comment として投稿します。これは後で CVE ID をリクエストする際に使用されます
-  - 算出した CVSS を使用して、H1 で適切な重大度を検証および/または設定します
-    - 必要に応じて研究者に CVSS を説明し、CVSS スコアはピアによって検証されること、重大度と支払いに関する非効率な誤解を避けるため Awards プロセスへリンクすることを伝えます
-  - H1 で適切な Weakness を検証および/または設定します
-  - 報告が[権限関連](https://docs.gitlab.com/ee/development/secure_coding_guidelines.html#permissions)である場合、適切に API、GraphQL、Elasticsearch で類似 Issue がないかを確認します。Deploy Token、Deploy Key、Trigger Token などの代替認証メカニズムでも確認してください。
-  - H1 で初期[推奨バウンティ](https://docs.hackerone.com/en/articles/8524543-bounties#h_13d3d2c2b7)を追加します
-  - Slack で `/h1 import <report> [project] [options]` を使用して報告を GitLab Issue にインポートします
-    - 注: デフォルトでは、プレースホルダー [CVE Issue](https://gitlab.com/gitlab-org/cves/-/issues) が作成され、最新の [bug bounty council issue](https://gitlab.com/gitlab-com/gl-security/security-department-meta/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=Bug%20Bounty%20Council) に簡単なメモが追加されます。それぞれの作成を防ぐには、`/h1 import` コマンドに `~no-cve` または `~no-bounty` を渡します。
-  - インポートされた GitLab Issue で:
-    - `h1import` によって割り当てられた重大度/優先度を検証します ([重大度と優先度](/handbook/security/engaging-with-security#severity-and-priority-labels-on-security-issues) と [修復 SLA](/handbook/security/product-security/vulnerability-management/sla/#vulnerability-management-slas-and-labels))
-    - 適切な[期限](/handbook/security/engaging-with-security/#due-date-on-security-issues)を割り当てます
-    - 例えば HackerOne triager によって書かれた最終的な再現手順を Issue にコピーするなどして、適切な[`再現方法`](/handbook/security/engaging-with-security/#reproducibility-on-security-issues)セクションを設けます。
-    - 報告がセキュリティ関連のドキュメント変更である場合、`~documentation` ラベルを追加します
-    - [製品カテゴリページ](/handbook/product/categories/)に基づいて Product Manager と Engineering Manager に @ メンションします。トリアージを完了するために engineering からのフィードバックが必要な場合は依頼します
-    - [DevOps ステージ](/handbook/product/categories/#devops-stages)とソースグループに対応するラベルを追加します (`/label ~` コマンド) (階層を形成するカテゴリの概要については[Hierarchy](/handbook/product/categories/#hierarchy) を参照)
+        ただし、パッチのリリースから 90 日後に対応する GitLab の Issue が公開されるため、原則として追加しません。重複した報告の提出者を追加する場合は、アクセスを許可する前に、元の報告に報告者の機密情報が含まれていないことを確認してください。
+        コントリビューターとしての追加を断る場合は、定型文 `05 - Duplicate Follow Up, No Adding Contributors/Future Public Release` を使えます。
+    - 新しい報告をきっかけに以前の報告への対応の誤りに気づいた場合（有効なバグを Informative としてクローズした場合など）は、元の報告を再度開きます。見落としていた問題を改めて知らせてくれたことに感謝し、新しい報告に報奨金を支給します。
+      - 謝礼の目安は、重大度が Low の報告なら $100、それより高い場合はトリアージ時に支払う初回の報奨金と同額です。
+      - 後になって誤りに気づき、新しい報告に対してすでに報奨金を支給していた場合は、上記の金額まで引き上げるか、すでに上回っていればそのままとするのが望ましいです。
+      - CVE のクレジットとブログ記事でも、重複した報告の提出者に謝意を示すことをお勧めします。
+      - 新しい報告で、これまでに知られていなかった、より大きな影響が実証された場合は、CVSS スコアを算出し、新しい重大度に応じた報奨金額と元の報告への支給額との差額を新しい報告者に支払います。
+- 情報漏洩に関する報告の場合は、[漏洩したシークレットのトリアージ](#triaging-exposed-secrets)の手順に従います。
+- 有効かつ対象範囲内で重複のない報告で、対応やセキュリティ関連のドキュメント変更が必要な場合、または担当の Engineering チームによる追加調査が必要な場合は、次の手順に従います。
+  - [CVSS スコアを算出](https://gitlab-com.gitlab.io/gl-security/product-security/appsec/cvss-calculator/)し、得られたベクター文字列（例：`AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:L`）を報告に内部コメントとして投稿します。この文字列は後で CVE ID を申請するときに使います。
+  - 算出した CVSS スコアに基づき、H1 の重大度を確認し、必要に応じて設定します。
+    - 重大度や支払額をめぐる誤解で時間を取られないように、必要に応じて研究者に CVSS を説明し、別の担当者がスコアを検証することを伝え、報奨金の支給手順へのリンクを共有します。
+  - H1 の「Weakness」を確認し、必要に応じて適切な値を設定します。
+  - [権限に関する](https://docs.gitlab.com/ee/development/secure_coding_guidelines.html#permissions)報告の場合は、必要に応じて API、GraphQL、Elasticsearch でも同様の問題がないかを確認します。Deploy Token、Deploy Key、Trigger Token など、他の認証方式でも確認してください。
+  - H1 に初回の[報奨金の提案額](https://docs.hackerone.com/en/articles/8524543-bounties#h_13d3d2c2b7)を入力します。
+  - Slack で `/h1 import <report> [project] [options]` を使用して報告を GitLab Issue にインポートします。
+    - 通常は、仮の [CVE Issue](https://gitlab.com/gitlab-org/cves/-/issues)が作成され、最新の [Bug Bounty Council の Issue](https://gitlab.com/gitlab-com/gl-security/security-department-meta/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=Bug%20Bounty%20Council)に短いメモが追加されます。Issue の作成を省くには `/h1 import` コマンドに `~no-cve` を、メモの追加を省くには `~no-bounty` を指定します。
+  - インポート先の GitLab の Issue で次の作業を行います。
+    - `h1import` が設定した重大度と優先度を確認します（[重大度と優先度](/handbook/security/engaging-with-security#severity-and-priority-labels-on-security-issues)および[修正 SLA](/handbook/security/product-security/vulnerability-management/sla/#vulnerability-management-slas-and-labels)を参照）。
+    - 適切な[期限](/handbook/security/engaging-with-security/#due-date-on-security-issues)を割り当てます。
+    - HackerOne のトリアージ担当者がまとめた最終的な再現手順を Issue にコピーするなどして、[`How to reproduce`](/handbook/security/engaging-with-security/#reproducibility-on-security-issues) セクションに適切な手順を記載します。
+    - 報告がセキュリティ関連のドキュメント変更である場合、`~documentation` ラベルを追加します。
+    - [製品カテゴリページ](/handbook/product/categories/)に基づいて Product Manager と Engineering Manager に @ メンションします。トリアージを完了するために Engineering からのフィードバックが必要な場合は依頼します。
+    - `/label ~` コマンドで、[DevOps のステージ](/handbook/product/categories/#devops-stages)とソースグループに対応するラベルを追加します（階層を構成するカテゴリの概要は[階層構造](/handbook/product/categories/#hierarchy)を参照）。
     - 該当する場合は、選択したセキュリティレベルに応じて、Issue、チャット、メールを通じて他の関連チームメンバーに通知します。
-  - HackerOne で報告の状態を「Triaged」に変更します:
-    - トリアージ時に授与されるバウンティ報酬の部分については、[GitLab の H1 ポリシー](https://hackerone.com/gitlab) の `Rewards` を参照してください
-    - 以下の common responses から選択します:
-      - 重大度や有効性が不確実で engineering チームと議論中の報告の場合は `00 - Triaged pending further investigation`
-      - トリアージ時に初期バウンティがない低重大度の報告の場合は `00 - Triaged`
-      - トリアージ時に初期バウンティがある medium、high、critical の報告の場合は `00 - Triaged with Bounty`
-    - コメントに confidential Issue へのリンクを含めます
-  - 関連詳細が頭に新しいうちに CVE Issue と Bug Bounty Council のメモを更新します
-    - CVSS スコアが GitLab.com で self-managed より高い場合、両方のスコアを算出し Bug Bounty Council Issue で共有します。Council がセキュリティ影響が GitLab.com で self-managed より高いことに同意した場合、バウンティ授与は GitLab.com の CVSS に基づきます。CVE とセキュリティリリースのブログ記事は常に self-managed の CVSS を使用します。
-    - bug bounty council のメモで「Public description」フィールドの使用を検討します。関連性があり詳細を明らかにしすぎていない場合、自動的に作成された Duo 生成の Public description を使用できます。このフィールドは [CVE description update automation](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/tooling/security-release-tools/-/blob/master/scripts/cve_description_update.rb) によって取得され、存在する場合は CVE description として使用されます。
-    - 「Suggested Bounty」行には_バウンティ額のみ_を入力します — このバウンティ授与額に関するすべての追加詳細は「Notes」に記載すべきです
-  - HackerOne トリアージチームによる Issue の検証に依拠した場合、自分で検証する時間をカレンダーに設定することを検討してください。これは後で修正を検証する際に役立ちます。
-  - GitLab インフラに対する完全な影響を評価する必要がある場合、<https://gitlab.com> でテストする代わりに、<https://staging.gitlab.com/help> を使用して GitLab メールアカウントでサインインしてください
-    - 複数のユーザーが必要な場合、ステージング環境にアクセスするために 1password Team Vault に保存されている `gitlab-qa-user*` ユーザーの認証情報を使用します
-  - 報告が認証なしで検出可能なバグ (GitLab またはホストしている他のもの) である場合、Red Team または Vulnerability Management に連絡し、スキャンに含められる Nuclei テンプレートの作成に協力してもらうことを検討します
-- 必ず `Pending Disclosure` タブをレビューし、[公開プロセス](#closing-out--disclosing-issues)に従ってください
+  - HackerOne で報告の状態を「Triaged」に変更します。
+    - トリアージ時に支給する報奨金の割合については、[GitLab の H1 ポリシー](https://hackerone.com/gitlab)の `Rewards` を参照してください。
+    - 次の定型文から選びます。
+      - 重大度や有効性が不確実で Engineering チームと議論中の報告の場合は `00 - Triaged pending further investigation`
+      - トリアージ時に初回の報奨金を支給しない、重大度が Low の報告には `00 - Triaged`
+      - トリアージ時に初回の報奨金を支給する、重大度が Medium、High、Critical の報告には `00 - Triaged with Bounty`
+    - コメントに非公開 Issue へのリンクを含めます。
+  - 記憶が新しいうちに、CVE Issue と Bug Bounty Council のメモに関連情報を記入します。
+    - GitLab.com の CVSS スコアが Self-Managed より高い場合は、両方のスコアを算出して Bug Bounty Council の Issue で共有します。GitLab.com の方が Self-Managed よりもセキュリティへの影響が大きいと Bug Bounty Council が認めた場合は、GitLab.com の CVSS スコアをもとに報奨金額を決めます。CVE とセキュリティリリースのブログ記事には、常に Self-Managed の CVSS スコアを使います。
+    - Bug Bounty Council のメモで「Public description」欄の使用を検討してください。Duo が自動生成した説明文が適切で、詳細を明かしすぎていなければ、そのまま使えます。この欄に記入があると、[CVE の説明を更新する自動処理](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/tooling/security-release-tools/-/blob/master/scripts/cve_description_update.rb)が読み取り、CVE の説明として使用します。
+    - 「Suggested Bounty」の行に入力するのは報奨金額 _のみ_ です。金額に関する補足はすべて「Notes」に記載することをお勧めします。
+  - HackerOne Triage Team による検証結果を使った場合は、後で修正を確認する際に役立つので、自分でも問題を検証する時間をカレンダーに確保しておくことを検討してください。
+  - GitLab のインフラへの影響を全面的に評価する必要がある場合は、<https://gitlab.com> でのテストを避け、<https://staging.gitlab.com/help> から GitLab のメールアカウントでサインインしてください。
+    - 複数のユーザーが必要な場合、ステージング環境にアクセスするために 1Password Team Vault に保存されている `gitlab-qa-user*` ユーザーの認証情報を使用します。
+  - GitLab または私たちがホストする他のサービスで、認証なしで検出できるバグが報告された場合は、スキャンに組み込める Nuclei テンプレートの作成について、Red Team または Vulnerability Management に協力を依頼することを検討します。
+- 必ず `Pending Disclosure` タブをレビューし、[公開プロセス](#closing-out--disclosing-issues)に従ってください。
 
-##### 脆弱性チェイニングの CVSS 算出
+##### 複数の脆弱性を組み合わせた場合の CVSS の算出 {#calculating-cvss-for-vulnerability-chaining}
 
-通常、各 HackerOne 報告は単一の脆弱性を開示します。しかし、時には単一の報告で 2 つ以上の新たに発見された脆弱性をチェイニングして影響を増大させる場合があります。
+通常、HackerOne の報告 1 件で取り上げる脆弱性は 1 つです。ただし、新たに見つかった 2 つ以上の脆弱性を組み合わせて影響が大きくなることを、1 件の報告で示す場合もあります。
 
-単一の報告が 2 つ以上の新しい脆弱性をチェイニングしてより大きな影響を開示する場合、各個別の脆弱性の CVSS を算出_し_、組み合わせた影響に対する追加の「脆弱性チェイニング」CVSS スコアも算出します。対応する bug bounty council Issue で個別の CVSS スコアと「脆弱性チェイニング」CVSS スコアの両方を共有します。
+1 件の報告で、新たな脆弱性を 2 つ以上組み合わせると影響が大きくなることが示された場合は、個々の脆弱性の CVSS スコアを算出し、_さらに_、組み合わせた場合の影響を評価する CVSS スコアも算出します。対応する Bug Bounty Council の Issue で、個別のスコアと組み合わせた場合のスコアの両方を共有します。
 
-各個別脆弱性の CVSS は、各脆弱性に対して発行される CVE に使用されます。「脆弱性チェイニング」CVSS は、その報告に対するバウンティ授与の判定に使用されます。
+個別の CVSS スコアは、各脆弱性に対して発行する CVE に使用します。組み合わせた場合の CVSS スコアは、その報告に対する報奨金の決定に使用します。
 
-以前に開示された脆弱性との「脆弱性チェイニング」を伴う将来の報告については、新たに開示された脆弱性の CVSS のみを算出します。そのような場合、チェイン内の新しい脆弱性のみが「脆弱性チェイニング」CVSS ベースのバウンティの対象となります。
+以前に開示された脆弱性と組み合わせた報告が今後寄せられた場合は、新たに開示された脆弱性についてのみ CVSS スコアを算出します。この場合、組み合わせたときの CVSS スコアに基づく報奨金の対象となるのは、新たな脆弱性だけです。
 
-### 公開されたシークレットのトリアージ {#triaging-exposed-secrets}
+### 漏洩したシークレットのトリアージ {#triaging-exposed-secrets}
 
 <details>
-<summary>公開されたシークレットのトリアージに役立つコピー&ペースト可能な Appsec トリアージチェックリストの markdown を表示するにはクリック</summary>
+<summary>クリックすると、漏洩したシークレットのトリアージに使える、コピー可能な Markdown 形式の Appsec トリアージチェックリストが表示されます</summary>
 
 ```markdown
 ### Appsec Triage checklist
@@ -236,14 +236,14 @@ GitLab のバグバウンティプログラムは HackerOne によって管理�
 
 </details>
 
-情報やシークレットの公開は、パッチを当てるものがなく、したがって GitLab プロジェクト Issue、CVSS、または CVE が必要ないため、脆弱性とは少し異なる扱いを受けます。漏洩が発生した場合:
+情報やシークレットの漏洩には、パッチを適用する対象がないため、GitLab プロジェクトでの Issue の作成も、CVSS や CVE も不要です。このため脆弱性とは対応が少し異なります。漏洩が発生した場合は、次の手順に従います。
 
-- 可能であればインシデントを緩和します
-  - 公開されたシークレットが Agent Token の場合:
-    - [こちらの手順](https://gitlab.com/gitlab-com/gl-security/security-research/verify-kas-token#testing-kas-token-for-validity)に従ってトークンが有効なものであるかを検証し、SIRT インシデントの出力を収集します。
+- 可能であればインシデントの影響を軽減します。
+  - 漏洩したシークレットが Agent Token の場合
+    - [こちらの手順](https://gitlab.com/gitlab-com/gl-security/security-research/verify-kas-token#testing-kas-token-for-validity)でトークンが有効かを確認し、SIRT のインシデント対応に必要な出力を収集します。
     - [トークンをリセット](https://docs.gitlab.com/ee/user/clusters/agent/work_with_agent.html#reset-the-agent-token)し、Slack DM でトークン所有者に連絡します。
-  - 公開されたシークレットが Personal Access Token の場合:
-    - API を使用して、SIRT インシデント用に [`/api/v4/user`](https://docs.gitlab.com/ee/api/users.html#for-normal-users-1) と [`/api/v4/personal_access_tokens/self`](https://docs.gitlab.com/ee/api/personal_access_tokens.html#using-a-request-header) の出力を収集します。
+  - 漏洩したシークレットが Personal Access Token の場合
+    - API を使用して、SIRT インシデント用に [`/api/v4/user`](https://docs.gitlab.com/ee/api/users.html#for-normal-users-1)と [`/api/v4/personal_access_tokens/self`](https://docs.gitlab.com/ee/api/personal_access_tokens.html#using-a-request-header)の出力を収集します。
 
       ```bash
       curl -H "Authorization: Bearer LEAKED_TOKEN" https://gitlab.com/api/v4/user
@@ -256,92 +256,92 @@ GitLab のバグバウンティプログラムは HackerOne によって管理�
         curl --request DELETE -H "Authorization: Bearer LEAKED_TOKEN" https://gitlab.com/api/v4/personal_access_tokens/self
         ```
 
-  - [このメッセージテンプレート](https://gitlab.com/gitlab-com/gl-security/security-operations/sirt/runbooks/-/blob/main/misc/exposed_secrets.md#general-revocation-template-for-secrets)を使用して `#security-revocation-self-service` にコメントを投稿します
-  - 情報が Issue で漏洩した場合、Issue を confidential にし、なぜ confidential にしたかを説明する internal note を残します。
-- `/security` Slack コマンドを使用してインシデントを開始します
-  - SEOC の巻き込みについて詳しくは: <https://handbook.gitlab.com/handbook/security/security-operations/sirt/engaging-security-on-call/#engage-the-security-engineer-on-call>
-  - 説明セクションに HackerOne 報告へのリンクとその他の有用な情報を含めます
+  - [このメッセージテンプレート](https://gitlab.com/gitlab-com/gl-security/security-operations/sirt/runbooks/-/blob/main/misc/exposed_secrets.md#general-revocation-template-for-secrets)を使用して `#security-revocation-self-service` にコメントを投稿します。
+  - Issue で情報が漏洩した場合は、その Issue を非公開にし、理由を内部メモに残します。
+- Slack で `/security` コマンドを使ってインシデント対応を開始します。
+  - SEOC への連絡方法の詳細は次のページを参照してください。 <https://handbook.gitlab.com/handbook/security/security-operations/sirt/engaging-security-on-call/#engage-the-security-engineer-on-call>
+  - 説明セクションに HackerOne の報告へのリンクとその他の有用な情報を含めます。
     - インシデント対応を支援するため、報告者の IP アドレスと、報告者が機密データにアクセスした時刻を共有します。
-  - 修復セクションに、トークンを失効させた、または漏洩を検証した時刻と IP を文書化します。
+  - 修正内容の欄に、トークンの失効処理や漏洩の確認を行った時刻と、その際に使った IP アドレスを記録します。
   - 迷ったら「Urgent」を選択します。
-  - インシデントを緩和できた場合、「Not Urgent」を選択しても問題ありません。SEOC は通常、いずれにせよ迅速に応答します。
-- SIRT Tines ケース/インシデントに情報を追加します。
-  - Tines にログインし、`/security` を使用してインシデントを起動した結果として開かれたケースを特定します。
-  - (まだ共有していない場合) シークレットが漏洩した日、HackerOne 報告が届いた日、何らかのアクションを取った日を含むメモを Tines ケースに追加します。
-  - 役立つ可能性のあるコンテキストや情報を SIRT Tines Case にコメントします。
-- 報告と Tines ケースを将来の参照のために結び付けるため、関連する Tines ケースへのリンクを含む internal note を残します。
-- 最も適切な [non-CVSS バウンティ額](https://gitlab-com.gitlab.io/gl-security/product-security/appsec/cvss-calculator/) を特定し、H1 で初期[推奨バウンティ](https://docs.hackerone.com/en/articles/8524543-bounties#h_13d3d2c2b7)を追加します
-- `/h1 bounty REPORT_ID` を使用して Bug Bounty Council Issue にコメントを作成します (`/h1 import` が以前に `~no-bounty` オプションなしで実行されている場合、このステップは不要です。)
-- 必要に応じて SIRT を支援し、該当する場合は [severity::1/priority::1 Issue の取り扱い](/handbook/security/product-security/psirt/runbooks/handling-s1p1/)プロセスに従います
-- 公開された場所、およびそれに似た場所を、さらなる公開のために調査します。
-  - Issue / MR の説明の履歴を確認します
-  - git コミット履歴を確認します
-  - ビルドアーティファクトを確認します
-  - Advanced Search を使用して、GitLab チームメンバーが使用する他のプロジェクトで類似のパターンを探します
-- GitLab Unfiltered を通じて漏洩した場合、報告を[追跡 Issue](https://gitlab.com/gitlab-com/gl-security/security-research/video-scanner/youtube-video-scanner/-/issues/17) に追加します
+  - インシデントの影響を軽減できた場合、「Not Urgent」を選択しても問題ありません。どちらを選んでも、通常は SEOC がすぐに応答します。
+- Tines で SIRT のケースやインシデントに情報を追加します。
+  - Tines にログインし、`/security` でインシデント対応を開始したときに作成されたケースを探します。
+  - まだ共有していない場合は、シークレットの漏洩日、HackerOne で報告を受けた日時、各対応を行った日時を Tines のケースにメモとして追加します。
+  - 対応に役立ちそうな背景や情報があれば、Tines の SIRT のケースにコメントします。
+- 後から報告と Tines のケースを照合できるように、関連するケースへのリンクを内部メモに残します。
+- [CVSS に基づかない報奨金額](https://gitlab-com.gitlab.io/gl-security/product-security/appsec/cvss-calculator/)のうち最も適切な金額を選び、H1 に初回の[報奨金の提案額](https://docs.hackerone.com/en/articles/8524543-bounties#h_13d3d2c2b7)を入力します。
+- `/h1 bounty REPORT_ID` を使って Bug Bounty Council の Issue にコメントを投稿します（すでに `~no-bounty` オプションなしで `/h1 import` を実行した場合、この手順は不要です。
+- 必要に応じて SIRT を支援し、該当する場合は [severity::1/priority::1 Issue の取り扱い](/handbook/security/product-security/psirt/runbooks/handling-s1p1/)プロセスに従います。
+- 漏洩が起きた場所とよく似た場所も含め、他にも漏洩がないか調査します。
+  - Issue や MR の説明の変更履歴を確認します。
+  - git コミット履歴を確認します。
+  - ビルドアーティファクトを確認します。
+  - Advanced Search を使用して、GitLab チームメンバーが使用する他のプロジェクトで類似のパターンを探します。
+- GitLab Unfiltered を通じて漏洩した場合、報告を[追跡 Issue](https://gitlab.com/gitlab-com/gl-security/security-research/video-scanner/youtube-video-scanner/-/issues/17)に追加します。
 
-### 公開された個人情報のトリアージ
+### 漏洩した個人データのトリアージ {#triaging-exposed-personal-data}
 
-公開されたシークレットを処理する方法と同様に、GitLab プロジェクト Issue、CVSS、または CVE が必要ない、公開された個人情報を処理することがあります。
+個人データの漏洩にも、シークレットの漏洩と同様に、GitLab プロジェクトでの Issue の作成や CVSS、CVE が不要なケースがあります。
 
-- 可能であればインシデントを緩和します
-  - 情報が Issue で漏洩した場合、Issue を confidential にし、なぜ confidential にしたかを説明する internal note を残します。
-  - :warning: Issue を confidential にしても添付ファイルは confidential にならないことに注意してください。
-- `/security` Slack コマンドを使用してインシデントを開始します
-  - SEOC の巻き込みについて詳しくは: <https://handbook.gitlab.com/handbook/security/security-operations/sirt/engaging-security-on-call/#engage-the-security-engineer-on-call]>
-  - インシデントの性質として「Information Disclosure」を選択します
-  - 説明セクションに HackerOne 報告へのリンクとその他の有用な情報を含めます
+- 可能であればインシデントの影響を軽減します。
+  - Issue で情報が漏洩した場合は、その Issue を非公開にし、理由を内部メモに残します。
+  - :warning: Issue を非公開にしても添付ファイルは非公開にならない点に注意してください。
+- Slack で `/security` コマンドを使ってインシデント対応を開始します。
+  - SEOC への連絡方法の詳細は次のページを参照してください。 <https://handbook.gitlab.com/handbook/security/security-operations/sirt/engaging-security-on-call/#engage-the-security-engineer-on-call]>
+  - インシデントの性質として「Information Disclosure」を選択します。
+  - 説明セクションに HackerOne の報告へのリンクとその他の有用な情報を含めます。
     - 可能であれば、インシデント対応を支援するため、報告者の IP アドレスと、報告者が機密データにアクセスした時刻を共有します。
-  - こうした漏洩には通常「Not Urgent」で十分です。SEOC は通常、いずれにせよ迅速に応答します。
-- SIRT Tines ケース/インシデントに情報を追加します。
-  - Tines にログインし、`/security` を使用してインシデントを起動した結果として開かれたケースを特定します。
-  - (まだ共有していない場合) シークレットが漏洩した日、HackerOne 報告が届いた日、何らかのアクションを取った日を含むメモを Tines ケースに追加します。
-  - 役立つ可能性のあるコンテキストや情報を SIRT Tines Case にコメントします。
-- 報告と Tines ケースを将来の参照のために結び付けるため、関連する Tines ケースへのリンクを含む internal note を残します。
-- 最も適切な [non-CVSS バウンティ額](https://gitlab-com.gitlab.io/gl-security/product-security/appsec/cvss-calculator/) を特定し、H1 で初期[推奨バウンティ](https://docs.hackerone.com/en/articles/8524543-bounties#h_13d3d2c2b7)を追加します
-- `/h1 bounty REPORT_ID` を使用して Bug Bounty Council Issue にコメントを作成します
+  - こうした漏洩には通常「Not Urgent」で十分です。どちらを選んでも、通常は SEOC がすぐに応答します。
+- Tines で SIRT のケースやインシデントに情報を追加します。
+  - Tines にログインし、`/security` でインシデント対応を開始したときに作成されたケースを探します。
+  - まだ共有していない場合は、シークレットの漏洩日、HackerOne で報告を受けた日時、各対応を行った日時を Tines のケースにメモとして追加します。
+  - 対応に役立ちそうな背景や情報があれば、Tines の SIRT のケースにコメントします。
+- 後から報告と Tines のケースを照合できるように、関連するケースへのリンクを内部メモに残します。
+- [CVSS に基づかない報奨金額](https://gitlab-com.gitlab.io/gl-security/product-security/appsec/cvss-calculator/)のうち最も適切な金額を選び、H1 に初回の[報奨金の提案額](https://docs.hackerone.com/en/articles/8524543-bounties#h_13d3d2c2b7)を入力します。
+- `/h1 bounty REPORT_ID` を使用して Bug Bounty Council Issue にコメントを作成します。
   - ここでは `bounty` のみを使用してインポートしている点に注意してください。
-- 必要に応じて SIRT を支援し、該当する場合は severity::1/priority::1 Issue の取り扱いプロセスに従います
-- 公開された場所、およびそれに似た場所を、さらなる公開のために調査します。
-  - Issue / MR の説明の履歴を確認します
-  - Advanced Search を使用して、GitLab チームメンバーが使用する他のプロジェクトで類似のパターンを探します
+- 必要に応じて SIRT を支援し、該当する場合は severity::1/priority::1 Issue の取り扱いプロセスに従います。
+- 漏洩が起きた場所とよく似た場所も含め、他にも漏洩がないか調査します。
+  - Issue や MR の説明の変更履歴を確認します。
+  - Advanced Search を使用して、GitLab チームメンバーが使用する他のプロジェクトで類似のパターンを探します。
 
-### フィーチャーフラグの背後にある機能のトリアージ {#triaging-features-behind-a-feature-flag}
+### フィーチャーフラグで制御する機能のトリアージ {#triaging-features-behind-a-feature-flag}
 
-研究者が[フィーチャーフラグ](https://docs.gitlab.com/ee/operations/feature_flags.html) の背後にある機能の脆弱性を報告することがあります。これらの報告は、デフォルト設定を使用する広範なオーディエンスに影響を与える前に脆弱性を修正できるため、優れたものです。これらの報告は算出されたバウンティの全額の対象となります。
+研究者から、[フィーチャーフラグ](https://docs.gitlab.com/ee/operations/feature_flags.html)で制御する機能の脆弱性が報告されることがあります。デフォルト設定を使う多くのユーザーに影響が及ぶ前に修正できるため、こうした報告は非常に貴重です。算出した報奨金の全額が支給対象になります。
 
-**注:** フィーチャーフラグの背後にある機能は、しばしば Experimental または Beta ステージにあります。これらの機能の CVE 割り当てとブログ記事への含有に関するガイダンスについては、[Experimental および Beta 機能における脆弱性のトリアージ](#triaging-vulnerabilities-in-experimental-and-beta-features)を参照してください。
+**注：** フィーチャーフラグで制御する機能の多くは Experimental または Beta の段階にあります。こうした機能への CVE の割り当てやブログ記事への掲載については、[Experimental および Beta 機能における脆弱性のトリアージ](#triaging-vulnerabilities-in-experimental-and-beta-features)を参照してください。
 
-`Attack Complexity` を判定するため、報告全体に注意を払います。以下の項目内の `complex` という用語は、[CVSS 3.1 仕様書](https://www.first.org/cvss/v3.1/specification-document)の **2.1.2 Attack Complexity** セクションで定義されているとおりです。前述のセクションでは **2.1.2 Attack Complexity** に以下のように記載されている点に留意してください — _**「攻撃が成功するために特定の合理的な構成が必要な場合、Base メトリクスは脆弱なコンポーネントがその構成にあると仮定してスコアリングすべきです」**_。
+報告全体をよく読んで `Attack Complexity` を判断します。以下の箇条書きでいう「複雑」（`complex`）は、[CVSS 3.1 仕様書](https://www.first.org/cvss/v3.1/specification-document)の **2.1.2 Attack Complexity** の定義に従います。**2.1.2 Attack Complexity** には次の記載があることに注意してください。 _**「攻撃の成功に特定の妥当な設定が必要な場合、基本評価基準では、脆弱なコンポーネントがその設定になっていると仮定して採点するのが望ましい」**_。
 
-- 複雑でないフィーチャーフラグの背後にある機能の脆弱性は `AC:L` で支払われます (これはフィーチャーフラグが脆弱なインスタンスで有効化されていると仮定した後)。ただし、トリアージと SLO のためには `AC:H` として処理します。
-- かなり複雑なフィーチャーフラグの背後にある機能の脆弱性は依然として `AC:H` です (これはフィーチャーフラグが脆弱なインスタンスで有効化されていると仮定した後)
+- 脆弱なインスタンスでフィーチャーフラグが有効だと仮定して、その機能の脆弱性を悪用する攻撃が複雑でなければ、報奨金は `AC:L` として支払います。ただし、トリアージと SLO では `AC:H` として扱います。
+- 脆弱なインスタンスでフィーチャーフラグが有効だと仮定しても、その機能の脆弱性を悪用する攻撃がかなり複雑であれば、引き続き `AC:H` とします。
 
-デフォルトで無効なフィーチャーフラグの背後にある脆弱性には CVE は不要です (インポート時に `~no-cve` を使用)。これらは[セキュリティリリースではなく通常リリースでパッチされる](https://docs.gitlab.com/ee/administration/feature_flags.html#risks-when-enabling-features-still-in-development)ためです。
+デフォルトで無効なフィーチャーフラグで制御する機能の脆弱性には、セキュリティリリースではなく[通常リリースでパッチを適用する](https://docs.gitlab.com/ee/administration/feature_flags.html#risks-when-enabling-features-still-in-development)ため、CVE は不要です（インポート時に `~no-cve` を使用してください）。
 
 ### Experimental および Beta 機能における脆弱性のトリアージ {#triaging-vulnerabilities-in-experimental-and-beta-features}
 
 GitLab は、開発の Experimental または Beta ステージにある機能で発見された脆弱性に対して CVE 識別子を発行しません。これらの機能は、本番利用の準備ができていないと明示されており、オプトインでの有効化が必要であり、標準的な脆弱性修復 SLO に従いません。
 
-**機能の成熟度ステージの判定:** 機能の成熟度ステージを特定するには、[GitLab ドキュメント](https://docs.gitlab.com/) で機能を検索します。Experimental または Beta ステージの機能は、ドキュメントページの上部にステータスバナーを表示します (例: [GitLab Observability](https://docs.gitlab.com/operations/observability/) を参照)。ステータスバナーが存在しない場合、その機能は Generally Available とみなされます。
+**機能の成熟度の確認：** [GitLab ドキュメント](https://docs.gitlab.com/)で機能を検索します。Experimental または Beta の段階にある機能では、ドキュメントのページ上部にステータスを示すバナーが表示されます（例：[GitLab Observability](https://docs.gitlab.com/operations/observability/)）。バナーがない場合、その機能は一般提供（Generally Available）とみなします。
 
-Experimental または Beta 機能に影響する報告をトリアージする際:
+Experimental または Beta の機能に影響する報告のトリアージでは、次の点に注意してください。
 
-- `~no-cve` フラグを使用して報告をインポート: `/h1 import <report> [project] ~no-cve`
-- 重大度評価と修復のための通常のトリアージプロセスに従う
-- 脆弱性はセキュリティリリースのブログ記事には含めない
-- これらの機能には標準の修復 SLO は適用されない
-- Experimental または Beta ステータスの機能については、セキュリティ修正が canonical (公開で) リリースされる場合がある
+- `~no-cve` フラグを指定して `/h1 import <report> [project] ~no-cve` で報告をインポートします。
+- 重大度の評価と修正は通常のトリアージ手順に従います。
+- この脆弱性はセキュリティリリースのブログ記事には掲載されません。
+- これらの機能には標準の修正 SLO は適用されません。
+- Experimental または Beta の機能では、セキュリティ修正を正規のリポジトリで公開のままリリースする場合があります。
 
-**根拠:** Experimental および Beta 機能には、CVE Records に必要な正式なバージョニング、サポートコミットメント、本番準備が欠けています。これらの機能をオプトインするユーザーは、[機能成熟度ポリシー](https://docs.gitlab.com/policy/development_stages_support/)に文書化されているとおり、関連するリスクを受け入れます。
+**理由：** Experimental および Beta の機能では、CVE レコードに必要な正式なバージョン管理、サポートの保証、本番環境で利用できるだけの準備が整っていません。[機能の成熟度に関するポリシー](https://docs.gitlab.com/policy/development_stages_support/)に記載のとおり、これらの機能を自ら有効にするユーザーは、付随するリスクを受け入れます。
 
-成熟度ステージの要件 (セキュリティに関するものを含む) の詳細については、[Development Stages Support ポリシー](https://docs.gitlab.com/policy/development_stages_support/) を参照してください。
+セキュリティを含む成熟度別の要件の詳細は、[開発段階別のサポートポリシー](https://docs.gitlab.com/policy/development_stages_support/)を参照してください。
 
-### 古い Ruby バージョンの Issue のトリアージ
+### 古いバージョンの Ruby で発生する問題のトリアージ {#triaging-issues-in-lower-ruby-versions}
 
-一部の脆弱性は特定の Ruby バージョンでのみ動作します。GDK を使用してローカルで再現するため、Ruby バージョンを変更する方法を以下に示します。
+特定のバージョンの Ruby でしか再現しない脆弱性もあります。GDK を使ってローカルで再現するには、次の手順で Ruby のバージョンを変更します。
 
-1. 以下のファイル内の Ruby バージョンを必要なバージョンに更新します:
+1. 次のファイルで、Ruby のバージョンを必要なバージョンに書き換えます。
    - `gitlab-development-kit/.tool-versions`
    - `gitlab-development-kit/gitlab/.tool-versions`
 1. GDK ディレクトリ内で `asdf install ruby <required-version>` を実行します。
@@ -349,218 +349,218 @@ Experimental または Beta 機能に影響する報告をトリアージする�
 1. GDK ディレクトリ内の `./gitlab` ディレクトリに移動し、`bundle install` を実行します。
 1. `gdk restart` を実行して `https://127.0.0.1:3000/admin` にアクセスし、Ruby バージョンを確認します。
 
-### 非推奨機能のトリアージ
+### 非推奨機能のトリアージ {#triaging-deprecated-features}
 
 非推奨機能の脆弱性は通常通りトリアージされます。詳細は[ディスカッション](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-team/-/issues/336)を参照してください。
 
-### DNS レコードテイクオーバーのトリアージ
+### DNS レコードの乗っ取りのトリアージ {#triaging-dns-record-takeovers}
 
-DNS レコードテイクオーバーは通常、トリアージのために複数のチームを必要とします。ワークフローは少し異なります。
+DNS レコードの乗っ取りのトリアージには通常、複数のチームが関わるため、手順が少し異なります。
 
-- 該当ページ (または MX/TXT レコードの場合はサービス) を担当するチームにメンションする代わりに、SIRT と SRE Oncall と協力します
-- HackerOne 報告を `/h1 import $REPORT infrastructure` でインフラリポジトリにインポートします
-- Slack で `/security` を使用して SIRT を巻き込みます。これにより、SIRT がこの種類の攻撃に関連する調査業務を実行できるようになります。
-- Slack で `@sre-oncall` を巻き込みます。これにより、注意が必要な状況についてオンコール SRE に通知されます (PagerDuty ピンは送られません)。
-この脆弱性の修復は通常、ぶら下がっている CNAME レコードの削除を含みます。MX レコードのテイクオーバーに関する Issue については、通常、レコードの制御を取得するために MX SaaS ベンダーである Mailgun と協力します。MX レコードのテイクオーバーに関する詳細は[こちら](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-team/-/issues/334)。
+- 対象ページ（MX または TXT レコードの場合はサービス）の担当チームには連絡せず、SIRT と SRE Oncall に協力を依頼します。
+- HackerOne 報告を `/h1 import $REPORT infrastructure` でインフラリポジトリにインポートします。
+- Slack で `/security` を使って SIRT に対応を依頼します。これで SIRT がこの種の攻撃に関する調査を行えます。
+- Slack で `@sre-oncall` に連絡します。対応が必要な状況であることが当番の SRE に通知されます（PagerDuty の通知は送信されません）。
+この脆弱性を修正するには、通常、参照先が存在しない CNAME レコードを削除します。MX レコードの乗っ取りの場合は、通常、MX の SaaS ベンダーである Mailgun と協力してレコードの管理権を取得します。詳細は[こちら](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-team/-/issues/334)をご覧ください。
 
-### アワード
+### 報奨金の支給 {#awards}
 
-- トリアージ時に授与されるバウンティ報酬の部分については、[GitLab の H1 ポリシー](https://hackerone.com/gitlab) の `Rewards` を参照してください
-  - トリアージ時のアワード付与を遅らせるのは構いません。例として、報告が意図された動作なのか、ドキュメントの変更になるかが不明な場合などです。必要であれば戻って部分授与を行うことを忘れないでください。
-  - トリアージ時に部分的なバウンティを授与した後、有効性または重大度の調整により過剰支払いだったと後で判明することは構いません
-- 報告に既存の council Issue がない場合、`/h1 bounty <report>` Slack ボットを使用して現在の[~"bug bounty council"](https://gitlab.com/gitlab-com/gl-security/security-department-meta/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=Bug%20Bounty%20Council) Issue にメモを投稿します
-  - 必要に応じて説明、類似 Issue、その他のコメントを追加します
-- アワードの承認:
-  - ドキュメント更新については、アワードはすぐに支払えます
-  - Low と Medium の CVSS については、少なくとも 1 名のチームメンバーが thumbsup 絵文字でリアクションした後にアワードを支払えます
-  - High と Critical の CVSS については、メモに 2 名のチームメンバーが thumbsup 絵文字でリアクションする必要があります
-  - 必要に応じて、メモに十分な票が集まっていない場合は `#sec-appsec-team-only` でリクエストします
-- Bug Bounty Council 承認後:
-  - canonical Issue で CVSS スコアと council 議論ポイントを説明することを検討します。これは、修復中にチームが重大度を理解するのに役立ち、Issue が公開された際には、研究者と顧客に対して特定のスコアに到達した方法の透明性を提供します。
-  - Issue がトリアージされてから 30 日が経過した場合、`04 - Bounty Award / Reviewed and Awarded Prior to Fix` common response を使用して、修正が確認される前に承認されたアワードを支払えます。
-  - 修正が出荷されたら、`02 - Bounty Award` common response を使用して残りの金額 (またはトリアージ時に何も授与されていなかった場合は全額) を授与します
-  - バウンティアワード支払い後、bug bounty council スレッドに 💰 絵文字を追加します。
+- トリアージ時に支給する報奨金の割合については、[GitLab の H1 ポリシー](https://hackerone.com/gitlab)の `Rewards` を参照してください。
+  - 報告された動作が仕様どおりか、ドキュメントの変更で対応することになるかがわからない場合などは、トリアージ時の支給を保留しても構いません。後で一部を支給するのが適切と判断したら、忘れずに支給してください。
+  - トリアージ時に報奨金の一部を支給した後で、有効性や重大度の見直しにより支払いが過剰だったと判明しても問題ありません。
+- 報告に対応する Bug Bounty Council の Issue がまだない場合は、Slack ボットで `/h1 bounty <report>` を使い、現在の [~"bug bounty council"](https://gitlab.com/gitlab-com/gl-security/security-department-meta/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=Bug%20Bounty%20Council)の Issue にメモを投稿します。
+  - 必要に応じて説明、類似 Issue、その他のコメントを追加します。
+- 報奨金の承認
+  - ドキュメントの更新には、すぐに報奨金を支払えます。
+  - CVSS の重大度が Low または Medium の場合、少なくとも 1 名のチームメンバーが thumbsup の絵文字で反応した後に報奨金を支払えます。
+  - CVSS の重大度が High または Critical の場合、2 名のチームメンバーがメモに thumbsup の絵文字で反応する必要があります。
+  - 必要に応じて、メモに十分な票が集まっていない場合は `#sec-appsec-team-only` でリクエストします。
+- Bug Bounty Council の承認後
+  - 正式な Issue に CVSS スコアと Bug Bounty Council での論点を記載することを検討してください。修正を担当するチームが重大度を把握しやすくなります。Issue が公開されると、研究者や顧客にもスコアの算出根拠がわかります。
+  - Issue のトリアージから 30 日が経過していれば、定型文 `04 - Bounty Award / Reviewed and Awarded Prior to Fix` を使い、修正を確認する前に承認済みの報奨金を支払っても構いません。
+  - 修正がリリースされたら、定型文 `02 - Bounty Award` を使い、残額（トリアージ時に支給しなかった場合は全額）を支払います。
+  - 報奨金の支払い後、Bug Bounty Council のスレッドに 💰 の絵文字を追加します。
 
-私たちのバグバウンティプログラムで金銭報酬の対象とならない品質の高い報告を提出した報告者には、[Contributor Success ストア](https://rewards.gitlab.com/)のクレジットを授与できます。
+質の高い報告であれば、バグバウンティプログラムで金銭報酬の対象にならなくても、報告者に [Contributor Success ストア](https://rewards.gitlab.com/)のクレジットを付与できます。
 クレジットを授与するには、Slack で Contributor Success チームに連絡してください。
 
-報酬クレジットには金銭的な価値はなく、GitLab Forest に木を植えることにも使用できます。これは、報告者がさまざまな理由でグッズや金銭報酬を受け取れない場合に役立ちます。クレジットの数は重大度によって異なるため、連絡時にこれを示してください。
+報酬のクレジットに金銭的な価値はなく、GitLab Forest への植樹にも使えます。事情があってグッズや金銭報酬を受け取れない報告者にとって便利です。クレジット数は重大度によって異なるので、Contributor Success に連絡する際は重大度を伝えてください。
 
-### Issue の管理
+### Issue の管理 {#managing-issues}
 
-脆弱性に関する議論と修復には、希望よりも長い時間がかかる場合があります。それでも、進捗が遅くても、報告者を放置するよりも頻繁にコミュニケーションを取ることがはるかに良いです。したがって:
+脆弱性の検討や修正に予想以上の時間がかかることがあります。進捗が遅くても、報告者が状況を把握できるように、こまめに連絡する方がはるかに望ましいので、次のように対応してください。
 
-- 対応する GitLab Issue にマイルストーンが割り当てられると、自動プロセスが計画された修正日付で H1 報告にコメントを追加します。Issue が、Product Manager が Issue で @ メンションされてから **1 週間** 以内にマイルストーンに割り当てられない場合、product management チームにフォローアップしてください。
-- 修正が明確でない、またはパッチが作成されるかどうかについて議論が継続中の場合、報告者は少なくとも **月次で** 更新を通知されるべきです。
-- いずれにしても、過去 1 ヶ月以内に更新が提供されない「stale」状態になる報告があってはなりません。
+- 対応する GitLab の Issue にマイルストーンが設定されると、H1 の報告に修正予定日がコメントとして自動で追加されます。Issue で Product Manager に @ メンションしてから **1 週間** 以内にマイルストーンが設定されなければ、Product Management チームに確認してください。
+- 修正方法がはっきりしない場合や、パッチを作成するかどうかをまだ議論している場合でも、少なくとも **月に 1 回** は報告者に進捗を伝えることをお勧めします。
+- どの報告についても、進捗を伝えないまま 1 ヶ月が過ぎないようにしましょう。
 
-### SLA 例外
+### SLA 例外 {#sla-exceptions}
 
-HackerOne ボットは、インポートされた Issue の重大度に基づいて自動的に正しい期限を割り当てます。ただし、Issue がさまざまな理由でその期間内にパッチされない場合があります。これが発生した場合、開発チームは [SLA 例外](/handbook/security/product-security/vulnerability-management/sla/) を開き、Vulnerability Management チームによって承認されるべきです。Application Security チームはこれらの例外リクエストに関するガイダンスを提供することで支援可能ですが、開発チームがこれらのリクエストを提出し、正当性と例外タイプを提供することが期待されます。
+HackerOne ボットは、インポートした Issue の重大度に応じて適切な期限を自動で設定します。何らかの理由で期限内にパッチを適用できない場合は、開発チームが [SLA の例外](/handbook/security/product-security/vulnerability-management/sla/)を申請し、Vulnerability Management チームの承認を受けるのが望ましいです。例外申請については Application Security チームに相談できますが、理由と例外の種類を明記して申請を提出するのは開発チームの役割です。
 
 ### Issue のクローズと公開 {#closing-out--disclosing-issues}
 
-パッチがリリースされ、アワードプロセスが完了したら、HackerOne Issue をクローズする時間です。
+パッチがリリースされ、報奨金の支給手続きが完了したら、HackerOne の報告をクローズします。
 
-90 日後、[セキュリティ Issue を公開するプロセス](/handbook/security/engaging-with-security/#process-for-disclosing-security-issues)に従います。
-これが完了したら、HackerOne Issue もケースバイケースで公開できます。機密情報を削除するための同じプロセスに従います。
-GitLab Issue が confidential のままである間は、HackerOne Issue を公開する、または公開を依頼すべきではありません。
+パッチのリリースから 90 日後に、[セキュリティ Issue の公開手順](/handbook/security/engaging-with-security/#process-for-disclosing-security-issues)に従います。
+その後、同じ手順で機密情報を削除したうえで、個別の判断で HackerOne の報告も公開できます。
+GitLab の Issue が非公開の間は、HackerOne の報告を公開したり、公開を依頼したりするのは避けましょう。
 
-GitLab Security Bot (`@gitlab-securitybot`) によって行われたコメントは、PSIRT チームメンバーが `/h1 redact <comment_url>` Slack コマンドを使用して redact できます。
+PSIRT チームメンバーは、Slack の `/h1 redact <comment_url>` コマンドで GitLab Security Bot（`@gitlab-securitybot`）のコメントを編集し、機密情報を伏せることができます。
 
-他の研究者が品質の高い報告について学ぶのに役立つ HackerOne Hacktivity ページを作成するため、ユニークで興味深い解決済み報告の公開を歓迎します。
+他の研究者が質の高い報告の書き方を学べるように、HackerOne の Hacktivity ページでは、解決済みの報告のうち独自性があって興味深いものの公開を歓迎しています。
 
-研究者がクローズされた未解決の報告 (例: Informative または Not Applicable) の公開を要求する場合、`08 - Canceled Disclosure Message` テンプレートを使用して公開リクエストをキャンセルすることを選択します。報告者は代わりに [GitLab の公開 Issue を開く](https://about.gitlab.com/submit-feedback/)ことを検討すべきです。これは、脆弱性以外の Issue を提起し、対処する最良の方法です。
+研究者から、未解決のままクローズした報告（Informative や Not Applicable など）の公開を求められた場合は、`08 - Canceled Disclosure Message` テンプレートを使って公開リクエストをキャンセルします。脆弱性以外の問題を提起して解決する最善の方法は、[GitLab で公開 Issue を作成する](https://about.gitlab.com/submit-feedback/)ことです。報告者には、この方法を検討するようお勧めします。
 
-研究者が HackerOne での公開を_主張する_場合、特に理由がない限り、品質に関係なく公開に同意すべきです。
+研究者が HackerOne での公開を _強く求める_ 場合は、公開しない正当な理由がない限り、報告の質にかかわらず公開に同意するのが望ましいです。
 
-### severity::1/priority::1 Issue に関する PSIRT セキュリティエンジニア手順
+### severity::1/priority::1 の Issue に対する PSIRT Security Engineer の手順 {#psirt-security-engineer-procedures-for-severity1priority1-issues}
 
 [severity::1/priority::1 Issue の取り扱い](/handbook/security/product-security/psirt/runbooks/handling-s1p1/)を参照してください。
 
-### Medium/Low 重大度の問題に関する PSIRT セキュリティエンジニア手順 {#psirt-security-engineer-procedures-for-mediumlow-severity-issues}
+### 重大度が Medium または Low の問題に対する PSIRT Security Engineer の手順 {#psirt-security-engineer-procedures-for-mediumlow-severity-issues}
 
-HackerOne によってトリアージされ、Medium/Low 重大度として評価され、`GitLab Team` にアサインされた報告は、自動的に Issue としてインポートされます。報告に文書化されている脆弱な製品機能のそれぞれの EM/PM がコメントで通知されます。
+HackerOne がトリアージし、重大度を Medium または Low と評価して `GitLab Team` に割り当てた報告は、自動的に Issue としてインポートされます。報告に記載された脆弱性のある製品機能を担当する EM と PM には、コメントで通知が届きます。
 
-自動化により PSIRT エンジニアが council Issue に「imported by [engineer name]」としてアサインされ、Issue に対する所有権と説明責任が確立されます。アサインされたエンジニアは、CVSS スコアを検証し、必要に応じて適切なアクションを取る責任を負います。PSIRT エンジニアは、入ってくるアサインメントを監視するために、定期的に to-do リストをレビューすべきです。
+自動処理により、Bug Bounty Council の Issue に PSIRT エンジニアが「imported by [engineer name]」として割り当てられ、担当者とその説明責任が明確になります。担当エンジニアには、CVSS スコアを検証し、必要に応じて適切な措置を取る責任があります。PSIRT エンジニアは定期的に To-Do リストを見て、新しい割り当てがないか確認しましょう。
 
-自動化によって作成された Issue の不正確さは、以下のラベルを適用することで追跡されます。
+自動作成された Issue に誤りがあれば、次のラベルを付けて追跡します。
 
-- インポートされた GitLab Issue が誤った製品チーム/DRI にアサインされた場合、ラベル `H1-Assignment::Incorrect` を適用します
-- インポートされた GitLab Issue が偽陽性であると判定された場合、ラベル `H1-Status::FalsePositive` を適用します
-- インポートされた GitLab Issue が Bug Bounty プログラムのスコープ外であると判定された場合、ラベル `H1-Policy::OOS` を適用します
-- インポート後に PSIRT の介入が必要な場合、ラベル `H1-Escalation::PSIRT` を適用します
+- インポートされた GitLab Issue が誤った製品チーム/DRI に割り当てられた場合、ラベル `H1-Assignment::Incorrect` を適用します。
+- インポートされた GitLab Issue が偽陽性であると判定された場合、ラベル `H1-Status::FalsePositive` を適用します。
+- インポートされた GitLab Issue が Bug Bounty プログラムの対象範囲外であると判定された場合、ラベル `H1-Policy::OOS` を適用します。
+- インポート後に PSIRT の介入が必要な場合、ラベル `H1-Escalation::PSIRT` を適用します。
 
 ### Informative、Not Applicable、または Spam として報告をクローズ {#closing-reports-as-informative-not-applicable-or-spam}
 
-報告が GitLab または GitLab ユーザーへのセキュリティリスクを引き起こさない場合、GitLab.com で Issue を開かずにクローズできます。
+報告された内容が GitLab にも GitLab ユーザーにもセキュリティ上のリスクをもたらさない場合は、GitLab.com で Issue を作成せずに報告をクローズできます。
 
-これが発生した場合、なぜそれが脆弱性ではないかを研究者に通知します。報告を「Informative」、「Not Applicable」、または「Spam」のいずれとしてクローズするかは、Security Engineer の裁量に委ねられます。HackerOne はこれらの各ステータスに関して以下のガイドラインを提供しています。
+この場合、脆弱性に該当しない理由を研究者に伝えます。「Informative」「Not Applicable」「Spam」のどのステータスでクローズするかは Security Engineer が判断します。HackerOne では、各ステータスの目安を次のように定めています。
 
-- Informative: 報告には有用な情報が含まれていたが、即時のアクションを保証しなかった。
-- Not Applicable: 報告が無効、不適格、または無関係だった。
-- Spam: 報告がセキュリティ問題を説明する正当な試みではない。
+- Informative：有用な情報を含んでいるものの、直ちに対応する必要はない報告。
+- Not Applicable：無効、条件を満たさない、または無関係な報告。
+- Spam：セキュリティ上の問題を真摯に伝える意図がない報告。
 
-私たちはほとんどの場合、GitLab へのセキュリティ影響がほとんどまたは全くない報告に対して「Informative」ステータスを使用し、セキュリティ概念の理解が乏しい報告や明らかにスコープ外の報告に対して「Not Applicable」を使用します。「Spam」は研究者の評判に最大のペナルティをもたらすため、明らかな悪用ケースでのみ使用すべきです。
+通常、GitLab のセキュリティへの影響がほとんど、あるいはまったくない報告には「Informative」を使い、セキュリティの概念について理解が不十分な報告や明らかに対象範囲外の報告には「Not Applicable」を使います。「Spam」は研究者の評価に最も重いペナルティが科されるので、使用は明らかな不正行為の場合に限るのが望ましいです。
 
-脆弱性ではない[再現可能なバグについては公開 GitLab Issue を開くこと](https://about.gitlab.com/submit-feedback/#reproducible-bugs)を提案するのが適切な場合があります。
+脆弱性には該当しなくても、[再現可能なバグについては GitLab で公開 Issue を作成する](https://about.gitlab.com/submit-feedback/#reproducible-bugs)よう提案するのが適切な場合があります。
 
 ### 報告が不明確な場合 {#if-a-report-is-unclear}
 
-報告が不明確である場合、またはレビューアーが発見の有効性や悪用方法について質問がある場合は、今が質問する時です。研究者が発見の有効性と影響を判定するために必要なすべての情報を提供するまで、報告を「Needs More Info」状態に移動します。とにかく confidential Issue を開くことが理にかなっているかを判断するために、最善の判断力を使用してください。報告者からさらなる情報を求めていることをそこに記載します。迷った場合は、Issue を開く側に倒します。
+報告が不明確な場合や、指摘の妥当性や悪用方法についてレビュアーに疑問がある場合は、この段階で質問します。指摘の妥当性と影響を判断するために必要な情報を研究者がすべて提供するまで、報告のステータスを「Needs More Info」にしておきます。回答を待つ間に非公開 Issue を作成するかどうかは、状況に応じて判断してください。作成する場合は、報告者に追加情報を求めていることを記載します。迷ったら Issue を作成してください。
 
 報告が明確化されたら、上記の「通常のフロー」に従います。
 
-### 効果的なコミュニケーションの破綻
+### 報告者とのやり取りがうまくいかない場合 {#breakdown-of-effective-communication}
 
-時には、報告者との効果的なコミュニケーションが破綻することがあります。これは複数の理由で発生する可能性がありますが、さらなるコミュニケーションが [GitLab の効果的かつ責任あるコミュニケーションのためのガイドライン](/handbook/communication/#effective--responsible-communication-guidelines)に従うことが重要です。報告者とのコミュニケーションがこの段階に達した場合、この目標を達成するために以下のステップを取るべきです。
+さまざまな理由で、報告者との意思疎通が難しくなることがあります。その後のやり取りでも、[効果的で責任あるコミュニケーションのための GitLab のガイドライン](/handbook/communication/#effective--responsible-communication-guidelines)に従うことが重要です。そのため、次の手順で対応することをお勧めします。
 
 - 状況から一歩引きます。即座に応答しないでください。
-- H1 トリアージエンジニア、または、より楽な場合はマネージャーに、最善の進め方についてアドバイスを求めます。
-- 応答を複数回書くことを検討し、相談した人に応答をレビューしてもらいます。
-- 状況が落ち着いたら、一般的な状況が現在文書化されていない場合は、将来どのように対応できるかについてハンドブックへ MR を開きます。
+- 今後の進め方について H1 のトリアージ担当エンジニアに相談します。マネージャーの方が相談しやすければ、そちらに相談します。
+- 返信を何度か書き直すことを検討し、相談相手に内容を確認してもらいます。
+- 状況が落ち着いたら、同様の状況への対応方法がまだ文書化されていない場合は、今後の対応方法をハンドブックに記載する MR を作成します。
 
 状況が行動規範違反につながる場合、行動規範違反の対処プロセスに従います。
 
 ### Rules of Engagement または行動規範違反への対処 {#addressing-rules-of-engagement-or-code-of-conduct-violations}
 
-行動が私たちの[Rules of Engagement](https://hackerone.com/gitlab?type=team#user-content-rules-of-engagement-testing-and-proof-of-concepts)または HackerOne の[行動規範](https://www.hackerone.com/policies/code-of-conduct)に違反する場合、Bug Bounty Council を使用して私たちの応答を議論し、合意し、文書化します。Issue 説明にあるテンプレートを使用して現在の Bug Bounty Council Issue にコメントを追加します。
+GitLab の [Rules of Engagement](https://hackerone.com/gitlab?type=team#user-content-rules-of-engagement-testing-and-proof-of-concepts) または HackerOne の[行動規範](https://www.hackerone.com/policies/code-of-conduct)に違反する行為があった場合は、Bug Bounty Council で対応を話し合い、合意した内容を記録します。現在の Bug Bounty Council の Issue に、説明欄のテンプレートを使ってコメントを追加してください。
 
-私たちの透明性の価値観に沿って、なぜアクションを取ったのか、それらのアクションが何だったのかを研究者に説明するように努めるべきです。ただし、特定のケース (例: プログラム禁止) では、潜在的な虐待や報復からチームメンバーを安全に保つため、HackerOne にすべてのコミュニケーションを処理させるのが適切な場合があります。
+透明性という私たちのバリューに沿って、取った措置とその理由を研究者に説明するよう努めましょう。ただし、プログラムへの参加を禁止する場合などには、嫌がらせや報復からチームメンバーを守るため、すべてのやり取りを HackerOne に任せるのが適切な場合もあります。
 
-### 第三者に影響する可能性のある報告
+### 第三者に影響する可能性のある報告 {#reports-potentially-affecting-third-parties}
 
-GitLab が HackerOne またはその他の手段で第三者に影響する可能性のある報告を受け取った場合、報告者はアップストリームに脆弱性を報告するよう奨励されます。緊急またはクリティカルな問題などのケースバイケースで、GitLab は、報告者に透明性を保ち、元の報告者がクレジットされることを確認しながら、セキュリティ問題をアップストリームに積極的に報告する場合があります。ただし、GitLab チームメンバーは、バグバウンティ関連の提出から観察された独自の手法を、影響を受ける可能性のある無関係な第三者に再適用することはありません。
+GitLab が HackerOne などを通じて第三者に影響する可能性のある報告を受けた場合は、報告者に上流の開発元へ脆弱性を報告するよう勧めます。緊急性や重大度が高い場合などは、個別の判断で GitLab から先に開発元へ報告することもあります。その際は、報告者に対応状況を明らかにし、元の報告者の功績が明記されるようにします。ただし、GitLab チームメンバーが、バグバウンティへの報告で知った独自の手法を、同じ影響を受ける可能性のある無関係な第三者に試すことはありません。
 
-第三者ソフトウェアの脆弱性は、[HackerOne ポリシー](https://hackerone.com/gitlab?type=team)に記載されているとおり、以下のルールに従って受け入れられます。
-報告には、パッチがまだ利用できない新しい脆弱性が含まれている、または
+第三者製ソフトウェアの脆弱性については、[HackerOne ポリシー](https://hackerone.com/gitlab?type=team)に従い、次の条件で報告を受け付けます。
+パッチがまだ提供されていない新たな脆弱性を含む報告、または次の条件を満たす報告が対象です。
 
-- パッチが 30 日以上利用可能である。
-- GitLab への影響を示す明確で動作する PoC がある。
-- GitLab への Critical または High の影響がある。
+- パッチの提供開始から 30 日を超えている。
+- GitLab への影響を明確に示す、実際に動作する PoC がある。
+- GitLab への影響が Critical または High に該当する。
 
-これには、第三者ソフトウェアおよびサービスのウェブサイトは含まれず、依存関係とパッケージソフトウェアのみが含まれます。
+対象は依存関係とパッケージソフトウェアに限ります。第三者製ソフトウェアやサービスのウェブサイトは含まれません。
 
-### HackerOne プロセスの FAQ とトラブルシューティング
+### HackerOne プロセスの FAQ とトラブルシューティング {#hackerone-process-faq-and-troubleshooting}
 
-#### H1 報告を誤ってインポートしたらどうすればよいですか?
+#### H1 報告を誤ってインポートしたらどうすればよいですか？ {#what-should-i-do-if-i-accidentally-import-a-h1-report}
 
-関連性のないまたは実行不可能な (例: スコープ外、informative、または重複) H1 報告を誤ってインポートした場合:
+無関係な報告や対応できない報告（対象外、Informative、重複など）を H1 から誤ってインポートした場合は、次の手順に従います。
 
-1. 結果として作成された Issue をクローズし、報告が誤ってインポートされたことを示すコメントを残します。
-1. 関連する CVE リクエスト Issue をクローズし、誤って作成されたことも記載します。
-1. 関連する HackerOne bug bounty council スレッドで、誤ったインポートを記載し、自動的に作成されたコメントに ❌ を追加し、スレッドを resolve します。
+1. インポートで作成された Issue をクローズし、誤ってインポートしたことをコメントに残します。
+1. 関連する CVE 申請用の Issue をクローズし、誤って作成されたことも記載します。
+1. 該当する HackerOne の Bug Bounty Council のスレッドに誤ってインポートしたことを記載し、自動作成されたコメントに ❌ を付けて、スレッドを解決済みにします。
 
-#### CVE Issue が自動的に作成されたが CVE が発行されない状況はどう処理しますか?
+#### CVE の Issue が自動作成されたものの CVE が発行されない場合はどうしますか？ {#how-do-we-handle-situations-where-a-cve-issue-was-automatically-created-but-no-cve-will-be-issued}
 
-CVE リクエスト Issue が自動的に作成されたが CVE が発行されない場合:
+CVE 申請用の Issue が自動作成されても CVE が発行されない場合は、次の手順に従います。
 
-- なぜ CVE が発行されないのかを説明するコメントを CVE リクエスト Issue に追加します。
-- CVE リクエスト Issue をクローズします。
+- なぜ CVE が発行されないのかを説明するコメントを CVE 申請用の Issue に追加します。
+- CVE 申請用の Issue をクローズします。
 
-#### 重複の H1 報告をインポートしたらどうなりますか?
+#### 重複する H1 の報告をインポートしたらどうなりますか？ {#what-happens-if-i-import-a-duplicate-h1-report}
 
-- Issue と関連する CVE リクエストまたは bug bounty council スレッドをクローズします。
-- 報告が重複であるため Issue と bug bounty council スレッドをクローズしているとコメントします。
+- Issue に加え、関連する CVE 申請や Bug Bounty Council のスレッドもすべてクローズします。
+- 報告が重複しているために Issue と Bug Bounty Council のスレッドをクローズすることをコメントに残します。
 
-#### HackerOne 報告を再現できない場合はどうしますか?
+#### HackerOne 報告を再現できない場合はどうしますか？ {#what-if-i-cannot-reproduce-a-hackerone-report}
 
-理想的には、報告された脆弱性を検証して再現してから製品チームを巻き込むべきです。
-PSIRT が Issue を再現できない場合、製品チームも再現できない可能性が高いです。脆弱性を確実に再現する手順がなければ、根本原因を特定し、意味のある修正を提案し、解決策が問題を完全に解決するかを検証することが困難になります。
+製品チームに協力を求めるのは、報告された脆弱性を検証して再現できてからが理想です。
+PSIRT が再現できない問題は、製品チームでも再現できない可能性が高いからです。脆弱性を確実に再現する手順がないと、根本原因の特定や効果的な修正案の提示、修正によって問題が完全に解消されるかどうかの検証が難しくなります。
 
-- 報告を検証した報告者または H1 triager に、再現手順が不明確または不足している場合は連絡します。
-- 最善の判断力を使用します。
-- 報告された脆弱性が特に深刻または影響力があるように見えるが、再現が困難な状況では、ピアに助けを求めてください。
+- 再現手順が不明確だったり不足していたりする場合は、報告者または報告を検証した H1 のトリアージ担当者に連絡します。
+- 状況に応じて適切に判断します。
+- 特に深刻な脆弱性や影響の大きな脆弱性が疑われるものの、再現が難しい場合は、同僚に協力を求めます。
 
-#### どの H1 報告が公開されませんか?
+#### どの H1 報告が公開されませんか？ {#which-h1-reports-are-not-publicly-disclosed}
 
 GitLab 製品に影響し、CVE が発行されている脆弱性を公開します。
 
-GitLab ソフトウェア製品のソースコードを変更しても解決できない問題の報告で、CVE (CVSS 付き) が発行されないものは、通常公開されません。
+GitLab 製品のソースコードを変更しても解決できず、CVSS スコア付きの CVE も発行されない問題の報告は、通常は公開しません。
 
-#### 報告者が別のスレッドで他の報告について尋ねた場合はどうしますか?
+#### 報告者が別のスレッドで他の報告について尋ねた場合はどうしますか？ {#what-should-i-do-if-a-reporter-asks-about-another-report-in-a-different-thread}
 
-私たちの HackerOne ポリシーには次のように記載されています:
+GitLab の HackerOne ポリシーには次の記載があります。
 
-> HackerOne レポートのステータスについて問い合わせるのに適切な場所は、そのレポート自体だけです。関係のない別の HackerOne レポートを含む追加のチャンネルを通じて、レポートを提出したりステータスを問い合わせたりしないでください。セキュリティチームのリソースが不必要に拘束されます。
+> HackerOne の報告の状況については、必ずその報告の中でお問い合わせください。無関係な別の HackerOne の報告など、他の経路で報告を提出したり状況を問い合わせたりすることはお控えください。Security チームに不要な負担がかかります。
 
-そのため、報告者が報告を使用して別の報告のステータスについて尋ねた場合、「Common Responses」の `51 - Reminder for asking about other reports` テンプレートを使用して応答します。
+そのため、ある報告の中で別の報告の状況を尋ねられた場合は、「Common Responses」の `51 - Reminder for asking about other reports` テンプレートを使って返信します。
 
 ### Ultimate ライセンスの授与 {#awarding-ultimate-licenses}
 
-3 件以上の有効な報告を行った GitLab 報告者は、最大 5 ユーザーの 1 年間 Ultimate ライセンスの対象となります。[H1 ポリシー](https://gitlab.com/gitlab-com/gl-security/hackerone/configuration/-/blob/master/program-policy.md#gitlab-ultimate-license)のとおり、報告者は自分の Issue の 1 つにコメントしてライセンスをリクエストします。報告者がライセンスをリクエストした場合、以下のステップを取るべきです。
+GitLab に有効な報告を 3 件以上提出した報告者は、最大 5 ユーザーが 1 年間使える Ultimate ライセンスの付与対象となります。[H1 ポリシー](https://gitlab.com/gitlab-com/gl-security/hackerone/configuration/-/blob/master/program-policy.md#gitlab-ultimate-license)に従い、報告者は、自分が HackerOne に提出した報告のいずれかにコメントしてライセンスを申請します。申請があれば、次の手順で対応してください。
 
-1. 3 件の報告が有効であったことを検証します。これは、`Triaged` または `Resolved` であることを意味します。
+1. 3 件の報告がいずれも有効であること、つまりステータスが `Triaged` または `Resolved` であることを確認します。
 1. 3 件の報告が以前のライセンスを取得するために使用されていないことを検証します。
 1. 報告が有効でない場合、ライセンスが発行されない理由を説明して H1 で報告者に応答します。
-1. 報告が有効である場合、Zendesk Global アカウント (お持ちでない場合は[こちら](../../../../support/internal-support/_index.md#requesting-a-zendesk-light-agent-account)からリクエストできます) を使用してログインし、[Submit a request](https://gitlab-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=22783840298780) フォームに移動してください:
-    - `Choose the reason why you are reaching out to us today` には **L&R Internal Request** デフォルトオプションを保ちます
-    - `What category of request?` ではまず **Other** を選択し、次に **Hacker One Reporter license** を選択します
-    - `What expiration date should be used?` には、リクエスト日からちょうど 1 暦年後の日付を選択します
-    - `What is the contact's name?` には、利用可能であれば報告者のフルネームを使用し、そうでなければ H1 ハンドルを使用します
-    - `What is the contact's email?` には、報告者の `[username]@wearehackerone.com` メールアドレスを使用します
-1. 関連するライセンス情報を [H1 License Award シート](https://docs.google.com/spreadsheets/d/1qJZ9jfIvQuSU5u4odj4Db_CRKJ_GHegtSZQvJx36FUE/edit)に入力します
+1. 報告が有効であれば、Zendesk Global アカウント（お持ちでない場合は[こちら](../../../../support/internal-support/_index.md#requesting-a-zendesk-light-agent-account)から申請できます）でログインし、[Submit a request](https://gitlab-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=22783840298780) フォームを開きます。
+    - `Choose the reason why you are reaching out to us today` は、デフォルトの **L&R Internal Request** のままにします。
+    - `What category of request?` ではまず **Other** を選択し、次に **Hacker One Reporter license** を選択します。
+    - `What expiration date should be used?` には、リクエスト日からちょうど 1 暦年後の日付を選択します。
+    - `What is the contact's name?` には、報告者の氏名がわかればフルネームを、わからなければ H1 のハンドル名を入力します。
+    - `What is the contact's email?` には、報告者の `[username]@wearehackerone.com` メールアドレスを使用します。
+1. 関連するライセンス情報を [H1 License Award シート](https://docs.google.com/spreadsheets/d/1qJZ9jfIvQuSU5u4odj4Db_CRKJ_GHegtSZQvJx36FUE/edit)に入力します。
 1. `20 - Ultimate License Creation` テンプレートを使用して H1 で報告に返信します。
 
-ライセンスは CustomersDot から報告者に送信されます。報告者がライセンスが届いていないと主張する場合、アプリを使用してライセンスを再送信できます。
-それが発生した場合、新しいライセンスの作成は避けるべきです。
+ライセンスは CustomersDot から報告者に送信されます。報告者から届いていないと連絡があった場合は、アプリからライセンスを再送できます。
+その場合は、新しいライセンスの作成を避けましょう。
 
-### 質問?
+### 質問の受付 {#questions}
 
-一般のメンバーは、こちらで私たちのバグバウンティプログラムについて質問できます: [https://gitlab.com/gitlab-com/gl-security/product-security/appsec/hackerone-questions/](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/hackerone-questions/)。このリポジトリは報告と脆弱性を議論または開示する場所では**ありません**ので注意してください。
+GitLab の HackerOne バグバウンティプログラムについては、どなたでも [https://gitlab.com/gitlab-com/gl-security/product-security/appsec/hackerone-questions/](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/hackerone-questions/)で質問できます。このリポジトリは報告や脆弱性について議論したり、公開したりする場では **ありません**。
 
-### HackerOne トリアージチーム GitLab ライセンス {#hackerone-triage-team-gitlab-licenses}
+### HackerOne Triage Team 向け GitLab ライセンス {#hackerone-triage-team-gitlab-licenses}
 
-HackerOne トリアージチームのすべてのメンバーは GitLab Ultimate ライセンスにアクセスできます。HackerOne は、ライセンスの更新が必要な時期について毎年通知します。
+HackerOne Triage Team のメンバー全員が GitLab Ultimate ライセンスを利用できます。毎年、ライセンスの更新時期になると HackerOne から連絡が届きます。
 
-- [Zendesk ポータル](https://gitlab-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=22783840298780)にアクセスします
-  - `Choose the reason why you are reaching out to us today` には **L&R Internal Request** デフォルトオプションを保ちます
-  - `What category of request?` ではまず **Other** を選択し、次に **Hacker One Reporter license** を選択します
-  - `What expiration date should be used?` には、リクエスト日からちょうど 1 暦年後の日付を選択します
-  - `What is the contact's name?` には "HackerOne analysts" を使用します
-  - `What is the contact's email?` には `analysts@h1triage.com` を使用します
+- [Zendesk ポータル](https://gitlab-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=22783840298780)にアクセスします。
+  - `Choose the reason why you are reaching out to us today` は、デフォルトの **L&R Internal Request** のままにします。
+  - `What category of request?` ではまず **Other** を選択し、次に **Hacker One Reporter license** を選択します。
+  - `What expiration date should be used?` には、リクエスト日からちょうど 1 暦年後の日付を選択します。
+  - `What is the contact's name?` には "HackerOne analysts" を使用します。
+  - `What is the contact's email?` には `analysts@h1triage.com` を使用します。
 
-- 説明には、以下を貼り付けます:
+- 説明欄に次の内容を貼り付けます。
 
 ```text
 A new license is needed for our HackerOne Triage+ team. This team helps us triage HackerOne reports and will need a license with 50 users each. They need an ultimate license to validate reports affecting any feature of the product.

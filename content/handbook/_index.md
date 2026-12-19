@@ -3,7 +3,6 @@ title: "ハンドブック"
 no_list: true
 menu:
   main:
-    weight: 10
     name: Handbook
     pre: '<i class="fa-solid fa-book"></i>'
 cascade:
@@ -16,13 +15,13 @@ stale: false
 lastmod: "2025-04-10T15:50:45-07:00"
 ---
 
-## はじめに
+## はじめに {#introduction}
 
-GitLab チームハンドブックは、私たちが会社をどのように運営しているかを集約した中心的なリポジトリです。印刷すると [2,000 ページを超える](/handbook/about/#count-handbook-pages) 分量になります。透明性という私たちの価値観の一環として、ハンドブックは [世界に公開](https://gitlab.com/gitlab-com/content-sites/handbook/) されており、フィードバックを歓迎します。改善の提案や補足の追加は [マージリクエスト](https://gitlab.com/gitlab-com/content-sites/handbook/merge_requests) からお願いします。質問には [Issue](https://gitlab.com/gitlab-com/content-sites/handbook/issues) をご利用ください。
+GitLab のチームハンドブックには、私たちがどのように会社を運営しているかをまとめています。印刷すると本文だけで [2,000 ページを超えます](/handbook/about/#count-handbook-pages)。私たちは透明性を大切にしているため、ハンドブックを[世界中に公開](https://gitlab.com/gitlab-com/content-sites/handbook/)しています。皆さんからのフィードバックを歓迎します。改善の提案や説明の補足には[マージリクエスト](https://gitlab.com/gitlab-com/content-sites/handbook/merge_requests)を作成してください。質問には [Issue](https://gitlab.com/gitlab-com/content-sites/handbook/issues)をご利用ください。
 
-ごく限定的な [社内向け](/handbook/communication/confidentiality-levels/#internal) 情報については、別途 [Internal Handbook](https://internal.gitlab.com/handbook/) も運用しています。
+[社内限定](/handbook/communication/confidentiality-levels/#internal)の情報のうち、ごく一部は別途[社内ハンドブック](https://internal.gitlab.com/handbook/)にまとめています
 
-## ハンドブックの目次
+## ハンドブックの目次 {#handbook-contents}
 
 {{< handbook-data-toc >}}
 

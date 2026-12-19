@@ -40,7 +40,8 @@
   <div class="td-navbar-nav-scroll ms-md-auto" id="main_navbar">
     <ul class="navbar-nav">
       {{ $p := . -}}
-      {{ range .Site.Menus.main -}}
+      {{/* weight 未指定の Handbook（0）も含めて昇順で表示する。 */ -}}
+      {{ range sort .Site.Menus.main "Weight" -}}
       {{ if in $hiddenNavNames .Name -}}{{ continue }}{{ end -}}
       <li class="nav-item">
         {{ $active := or ($p.IsMenuCurrent "main" .) ($p.HasMenuCurrent "main" .) -}}
