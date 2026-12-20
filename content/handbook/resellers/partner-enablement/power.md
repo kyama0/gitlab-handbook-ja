@@ -2,11 +2,11 @@
 title: "GitLab POWER"
 description: "GitLab パートナーのオンボーディングワークフローとイネーブルメントリソース"
 upstream_path: /handbook/resellers/partner-enablement/power/
-upstream_sha: 8fce82673398dbfad74c667e7b35eb75d101d55d
-translated_at: "2026-11-14T08:35:06.703137+00:00"
+upstream_sha: b2025709ace96c3fd79005150d91a665c8a397cb
+translated_at: "2026-12-20T21:04:23.012Z"
 translator: claude
 stale: false
-lastmod: "2026-11-09T12:18:30Z"
+lastmod: "2026-12-20T12:52:30Z"
 ---
 
 このページは、パートナー向けの GitLab イネーブルメントリソースを集めたものです。主な目的は、パートナーのテクニカルプリセールスチームを私たちの [Channel Partner Program](/handbook/resellers/) にオンボーディングすることです。他のセールスプロフェッショナルやサービスエンジニアにとっても、有用な情報が多数含まれています。
@@ -172,9 +172,9 @@ GitLab は、開発ツールの競争が激しい市場における複雑な製�
 
   [Demo Project Pull 起動パイプライン](https://gitlab.com/gitlab-learn-labs/sample-projects/demo-project-pull)を使用して、デモプロジェクトのセットアップと後片付けを自動化してください。
 
-* **インタラクティブ製品ツアー**
+* **インタラクティブなクリックスルーデモ**
 
-  Developer Advocacy チームは、[インタラクティブ製品ツアーのカタログ](/handbook/marketing/product-and-technical-marketing/developer-advocacy/content/#product-tours)を維持しています。個々の機能を扱うセルフガイドの旅です。迅速で焦点を絞ったデモとしても、GitLab が想定どおりに動作しないときの代替手段としても有効です。
+  Developer Advocacy チームは、[インタラクティブなクリックスルーデモのカタログ](/handbook/marketing/product-and-technical-marketing/developer-advocacy/content/#click-through-demos)を管理しています。各デモでは、個々の機能を自分のペースで試せます。特定の機能を短時間で紹介したいときや、GitLab が想定どおりに動作せず代わりのデモが必要なときに役立ちます。
 
 ## 5. サービスを構築する
 

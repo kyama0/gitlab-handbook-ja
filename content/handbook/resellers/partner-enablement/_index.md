@@ -1,11 +1,11 @@
 ---
 title: "パートナーテクニカルプリセールスイネーブルメント"
 upstream_path: /handbook/resellers/partner-enablement/
-upstream_sha: "ab93800e4c241789ac67785899fa20ffa1eb0854"
-translated_at: "2026-11-05T13:17:36.457407+00:00"
+upstream_sha: "b2025709ace96c3fd79005150d91a665c8a397cb"
+translated_at: "2026-12-20T21:03:37.255Z"
 translator: claude
 stale: false
-lastmod: "2026-11-04T20:19:30+01:00"
+lastmod: "2026-12-20T12:52:30Z"
 ---
 
 パートナープログラムハンドブックの本セクションでは、GitLab パートナーのテクニカル担当の視点から、アセットとイネーブルメントを確認します。
@@ -98,8 +98,8 @@ GitLab とは何か、何を提供し、何を行うのかを学びます。
 
 **プラットフォームを示すのに役立つデモリソース**
 
-- [製品ツアー](/handbook/marketing/product-and-technical-marketing/developer-advocacy/content/#product-tours)（インタラクティブデモ）
-  - [Navattic](https://www.navattic.com/)を利用した、（潜在）顧客向けのセルフガイド型ハンズオン体験集です。ライブデモの代替や、安全なフォールバックとしても活用できます。
+- [クリックスルーデモ](/handbook/marketing/product-and-technical-marketing/developer-advocacy/content/#click-through-demos)（インタラクティブデモ）
+  - 顧客や見込み客が自分のペースで操作を体験できる、対話形式の演習がそろっています。ライブデモの代わりにも、ライブデモがうまくいかないときの予備の手段としても使えます。
 - [無料トライアルの開始](https://gitlab.com/-/trials/new)（Web ページ）
   - GitLab.com 上の GitLab SaaS の無料トライアルを開始するための汎用リンクです。人気が高まっています。
 - [GitLab Learn Labs - Tanuki Racing](https://gitlab.com/gitlab-learn-labs/sample-projects/tanuki-racing)（GitLab プロジェクト）

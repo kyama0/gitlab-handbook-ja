@@ -3,9 +3,9 @@ linkTitle: "Cloud resources"
 description: "Developer Advocacy プロジェクトのクラウドインフラストラクチャーへのアクセス、所有、リソース管理。"
 title: "Developer Advocacy のクラウドリソース"
 upstream_path: /handbook/marketing/product-and-technical-marketing/developer-advocacy/tools-and-platforms/cloud-resources/
-upstream_sha: 37ce9f1fc6cb7cd8a0a8cf470c0de27d2cb53329
-lastmod: "2026-10-20T18:48:04+02:00"
-translated_at: "2026-10-25T21:02:30Z"
+upstream_sha: b2025709ace96c3fd79005150d91a665c8a397cb
+lastmod: "2026-12-20T12:52:30Z"
+translated_at: "2026-12-20T21:03:37.255Z"
 translator: codex
 stale: false
 ---
@@ -46,7 +46,7 @@ Google Cloud プロジェクト `group-community-a29572` は、次の用途に�
 顧客向けのデモ環境については、新しい環境を作成する前に既存のリソースを確認してください。
 
 1. [デモシステムのハンドブック](/handbook/customer-experience/demo-systems/)にある [GitLab Learn Labs](https://gitlab.com/gitlab-learn-labs)。
-1. [Developer Advocacy コンテンツのハンドブック](/handbook/marketing/product-and-technical-marketing/developer-advocacy/content/)にあるプロダクトツアー、クリックスルーデモ、ワークショップなど。
+1. [Developer Advocacy コンテンツのハンドブック](/handbook/marketing/product-and-technical-marketing/developer-advocacy/content/)にあるクリックスルーデモ、ワークショップなど。
 
 ### 長期的な本番環境 {#long-term-production-environments}
 

@@ -3,9 +3,9 @@ linkTitle: "Events"
 title: "Developer Advocacy のイベント"
 description: "Developer Advocacy がイベントを評価、支援し、報告する方法。"
 upstream_path: "/handbook/marketing/product-and-technical-marketing/developer-advocacy/events/"
-upstream_sha: "fa96dbec1adcd6457e8819e6bd3d28fddfdddf4f"
-lastmod: "2026-09-18T21:20:33+02:00"
-translated_at: "2026-09-20T01:42:40+00:00"
+upstream_sha: "b2025709ace96c3fd79005150d91a665c8a397cb"
+lastmod: "2026-12-20T12:52:30Z"
+translated_at: "2026-12-20T21:03:37.255Z"
 translator: codex
 stale: false
 ---
@@ -179,9 +179,9 @@ Developer Advocacy チームは、ブーススタッフが顧客に GitLab の�
 
 #### インタラクティブなウォークスルー {#interactive-walkthroughs}
 
-インタラクティブなウォークスルー（プロダクトツアーとも呼ばれる）は、主要な機能とワークフローを紹介するために設計されています。デモには [Developer Advocacy コンテンツライブラリ](/handbook/marketing/product-and-technical-marketing/developer-advocacy/content/#content-library)からアクセスできます。
+インタラクティブなウォークスルーは、クリックスルーデモとも呼ばれ、主要な機能やワークフローを紹介するためのものです。デモは[Developer Advocacy コンテンツライブラリ](/handbook/marketing/product-and-technical-marketing/developer-advocacy/content/#content-library)から利用できます。
 
-ブーススタッフとしてイベントに参加する場合は、プロダクトツアーに精通していることを確認してください。製品のさまざまな領域について質問が出る可能性があり、これらのデモは特定の機能を素早く効果的に紹介するための手段となります。
+イベントでブースを担当する方は、事前にクリックスルーデモの使い方を把握しておいてください。製品のさまざまな領域について質問を受けたときに、デモを使えば、質問に合った機能を短時間でわかりやすく紹介できます。
 
 来場者は、ブースで見たデモを自分のチームと共有したいと希望することがよくあります。これを促進するために、デモハブで利用可能な QR コードをスキャンすれば、リンクに簡単にアクセスして後で共有できます。
 
