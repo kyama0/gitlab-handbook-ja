@@ -11,8 +11,12 @@ Scope:
 - Read `.claude/translation-glossary.md` before translating. It is the single source of truth for terminology, style, and context-dependent examples. Report new candidates separately.
 - Repository architecture and commands are documented in `AGENTS.md`, `CLAUDE.md`, and `README.md`.
 
+When assigned a batch group N:
+- Run `npm run --silent batch -- context N`. Read all hunks from the pinned revisions for updates and the full source for new pages. Read the relevant Japanese sections before editing. Expand both English revisions with `git -C upstream show` whenever surrounding context, references, terminology, tables or conditions require it. Split long output to avoid truncation.
+- Leave existing tracking values intact in drafts. Once the group is translated and reread, run `npm run batch -- track N --translator codex --model <actual-model>`. It applies the tracking and manifest rules below and checks the group in memory. Do not update these fields manually. Only use `--unchanged <path>` after verifying the translation still covers the changes, and report why. Return group number, results and exceptions. The parent runs `check:translations` across all groups via `verify`.
+
 Updating an existing translation:
-- Read the Japanese page before editing. Resolve the source at its recorded `upstream_sha` with `git -C upstream show <old-sha>:<path>`. Check the same relative path, then its legacy `.html.md` form at that revision. Stop work on that page and report missing history if unavailable.
+- Outside a batch group, read the Japanese page before editing. Resolve the source at its recorded `upstream_sha` with `git -C upstream show <old-sha>:<path>`. Check the same relative path, then its legacy `.html.md` form at that revision. Stop work on that page and report missing history if unavailable.
 - Compare that source with the assigned target revision. For upstream updates, edit changed passages and affected context only. Keep reviewed wording, anchors, approved exceptions, and original attribution. For review-only fixes, retain the recorded revision and tracking metadata.
 - Reread the entire page for consistency. Report unrelated problems separately.
 
@@ -58,7 +62,7 @@ Filename rules:
 
 Before finishing:
 - Read each translated paragraph on its own. Can the reader tell who does what, under which conditions, and in what order? If two readings are plausible, check the English before revising. Confirm the revision preserves the source meaning and tone.
-- After the manifest update run `npm run check:translations -- <Japanese paths>`. Inspect headings, lists, code fences, tables, links, images, and shortcodes. Confirm fragments that worked upstream still resolve. Report any check that could not run.
+- Outside a batch group, after the manifest update run `npm run check:translations -- <Japanese paths>`. Inspect headings, lists, code fences, tables, links, images, and shortcodes. Confirm fragments that worked upstream still resolve. Report any check that could not run.
 - Verify frontmatter is valid YAML.
 - Verify no English prose remains unless it is a proper noun, product term, code, URL, or glossary-preserved term.
 - Report processed paths and any files intentionally skipped.
