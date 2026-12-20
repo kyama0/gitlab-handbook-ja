@@ -2,11 +2,11 @@
 title: GitLab Support - サポートチケット注目リクエスト (STAR)
 description: サポートリーダーシップにチケットへの追加的な注目を求めるためのプロセスドキュメント。
 upstream_path: /handbook/support/internal-support/support-ticket-attention-requests/
-upstream_sha: "d717b9da633f2989a0b1854384a69a0c31bae680"
-translated_at: "2026-11-07T00:40:40Z"
+upstream_sha: "dbaf3e99a5cb5b1aa7bc08008557dfa33b9eaace"
+translated_at: "2026-12-20T09:55:11+09:00"
 translator: claude
 stale: false
-lastmod: "2026-11-05T16:06:54-05:00"
+lastmod: "2026-12-18T15:34:24-05:00"
 ---
 
 ## 概要 {#overview}
@@ -20,7 +20,7 @@ lastmod: "2026-11-05T16:06:54-05:00"
 このプロセスを使用して追加的な注目を依頼できるチケットは、次の 2 種類です。
 
 1. ライセンスまたはサブスクリプションを持つ顧客からの Zendesk Support チケット。
-1. ライセンスまたはサブスクリプションを持つ顧客のために GitLab チームメンバーが作成した [Zendesk の Internal Request](/handbook/support/internal-support/#internal-requests)。
+1. ライセンスまたはサブスクリプションを持つ顧客のために GitLab チームメンバーが作成した [Zendesk の Internal Request](/handbook/support/internal-support/#internal-requests)。社内リクエストに STAR を付けられるのは [Compass 経由](#via-compass)のみです。
 
 >**Slack チャンネルに投稿する代わりに STAR プロセスを使用してください。** Support 関連のいずれかの Slack チャンネルで、チケットへの目通し、即時の意見、または追加的な注目を求めることは、他の優先チケットに取り組んでいる可能性がある Support Engineer に不必要なストレスを与えます。
 
@@ -77,6 +77,14 @@ lastmod: "2026-11-05T16:06:54-05:00"
 1. 正しい SLA が割り当てられていないように見えるチケット。代わりに、[SLA ワークフロー](/handbook/support/workflows/sla_and_views/)の要件を確認し、`#customer_support_systems` Slack チャンネルで呼びかけてください。
 
 ## サポートチケット注目リクエスト (STAR) の送信 / チケットの STAR 付け {#submitting-a-support-ticket-attention-request-star--starring-a-ticket}
+
+STAR は Compass または Zendesk の `STAR` アプリから送信できます。どちらから送信しても、処理や対応は同じです。社内リクエストに STAR を付ける場合は Compass を使ってください。Zendesk アプリでは社内リクエストに STAR を付けられません。
+
+### Compass 経由 {#via-compass}
+
+[Compass の STAR 送信フォーム](https://gitlab.serval.com/catalog/services/01a21e42-73e7-7843-ae76-03e8b52ef9d7)を開いて記入します。対象となる条件は同じなので、まず[チケットを STAR する前に](#before-you-star-a-ticket)を確認してください。
+
+Compass フォームに関する質問やフィードバックは、[support-team-meta#7955](https://gitlab.com/gitlab-com/support/support-team-meta/-/work_items/7955)に投稿してください。
 
 ### **重要** {#important}
 

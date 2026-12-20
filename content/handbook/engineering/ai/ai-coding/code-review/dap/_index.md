@@ -2,9 +2,9 @@
 title: "AI Coding：DAP Code Review"
 description: "AI Coding 内の DAP Code Review ファンクショナルチーム。マージリクエスト向けの AI を活用したコードレビュー機能に注力しています。"
 upstream_path: /handbook/engineering/ai/ai-coding/code-review/dap/
-upstream_sha: 3f489816f1fcde506cae1427b280d744ab382621
-lastmod: "2026-11-27T18:04:05Z"
-translated_at: "2026-11-28T06:21:47+09:00"
+upstream_sha: "dbaf3e99a5cb5b1aa7bc08008557dfa33b9eaace"
+lastmod: "2026-12-18T14:38:18Z"
+translated_at: "2026-12-20T10:00:10+09:00"
 translator: codex
 stale: false
 ---
@@ -25,6 +25,7 @@ DAP Code Review チームは、[Duo Code Review](https://docs.gitlab.com/user/pr
 | | |
 |---|---|
 | **Slack チャンネル** | `#g_code-review` |
+| **Slack メンション名** | `@dap-code-review-eng` |
 | **Stage ラベル** | `devops::ai coding` |
 | **Group ラベル** | `group::code review` |
 | **Category ラベル** | `category:dap code review` |

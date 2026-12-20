@@ -3,11 +3,11 @@ title: GitLab Self-Managed のトライアルおよび延長の取り扱い
 category: GitLab Self-Managed licenses
 description: Self-managed トライアルを「延長」するためのライセンス発行
 upstream_path: /handbook/support/license-and-renewals/workflows/self-managed/trials/
-upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
-translated_at: "2026-12-12T07:53:35+09:00"
+upstream_sha: dbaf3e99a5cb5b1aa7bc08008557dfa33b9eaace
+translated_at: "2026-12-20T09:51:20+09:00"
 translator: claude
 stale: false
-lastmod: "2026-12-11T14:01:52-08:00"
+lastmod: "2026-12-18T15:12:06-05:00"
 ---
 
 ## 概要 {#overview}
@@ -48,26 +48,22 @@ Support はトライアル以外のライセンスを発行することをでき
         1. 一時延長が存在しない場合、ステップ 2 (3)に進みます。
     1. チケットの種類が `Extend an (almost) expired subscription` であること。
         - 営業担当者が異なるフォーム（例： IR の `Other`）を選択している場合、`Deviation from SM License Extension Workflow` マクロを使用して新しいチケットを提出するようリダイレクトし、チケットをクローズします。
-        - `I acknowledge that approval for this extension has been granted..` チェックボックスがチェックされており、依頼者が Manager または Director による延長承認の証拠を提供していること。提出者が必要な証拠を提供していない場合は `Deviation from SM License Extension Workflow` マクロを使用し、その後チケットをクローズします。
+        - `I acknowledge that approval for this extension has been granted..` にチェックが入っており、依頼者が承認の証拠として Salesforce の承認済み Late Renewal Extension ケースへのリンクを添えていること。ケースには VP, Global Renewals またはその代理人による承認が記録されているはずです。2026 年 7 月 15 日より前に承認された場合は、Salesforce Chatter の承認リンクも引き続き有効です。提出者が承認の証拠を提示していない場合は、`Deviation from SM License Extension Workflow` マクロを使用してチケットをクローズします。
         - チケットの種類が正しく、かつライセンスの有効期限が経過している場合は、ステップ 3 にも進みます。
-1. `Duplicate License` を選択します。
-1. `License type` を `Legacy License` に設定します。
-1. `Zuora subscription ID` フィールドが存在する場合、その内容を削除します。
-1. `Users count` の数値をリクエストされた値に設定します。
-1. `Previous users count` の数値を、**トゥルーアップがある場合、または `User Count` のリクエスト値が `Previous User Count` より少ない場合**は以前のライセンスの値に設定します。それ以外の場合は内容を削除します。
-1. `Trueup count` の数値が存在する場合は設定します。
-1. `Plan code` をリクエストされた値に設定します。
-1. `Trial` チェックボックスがチェックされていることを確認します。
-1. `Starts at` を今日の日付に設定します。
-1. `Expires at` をリクエストされた日付に設定します（その日付の 0:00 に有効期限が切れます）。
-1. `Notes` をチケットまたは Issue の URL に設定します。
-1. `Save` をクリックします。ライセンスは自動的に `Email` フィールドに指定されたメールアドレスに送信されます。
-
-[トライアルライセンスを別の連絡先に送信する](/handbook/support/license-and-renewals/workflows/self-managed/sending_license_to_different_email#overview)必要がある場合は、新しいライセンスを保存した後に `Forward license email` タブを使用してください。
+1. [ライセンスを複製する手順](/handbook/support/license-and-renewals/workflows/self-managed/creating_licenses/#duplicate-a-license)に従ってライセンスを作成します。
+   複製できない場合は、[Legacy License を作成する手順](/handbook/support/license-and-renewals/workflows/self-managed/creating_licenses/#create-a-legacy-license)に従います。
+   どちらの場合も、[ライセンスタイプ別の入力値](/handbook/support/license-and-renewals/workflows/self-managed/creating_licenses/#field-values-by-license-type)の「ライセンス延長」列の値を使います。
 
 ### 新しいトライアルライセンスを作成する方法 {#how-to-create-a-new-trial-license}
 
-ユーザーは次のリンクをクリックして自身でリクエストを開始する必要があります： <https://about.gitlab.com/free-trial/?hosted=self-managed>
+初めてトライアルを利用する場合は、ユーザー自身が次のリンクから申し込みます。<https://about.gitlab.com/free-trial/?hosted=self-managed>
+
+**注**：現在、トライアルにはオンラインクラウドライセンスが発行されます。このライセンスを直接変更したり延長したりすることはできません。
+
+- ユーザーまたは見込み客が GitLab Duo Agent Platform など、オンラインクラウドライセンスを必要とする機能を試したい場合は、Sales に相談する必要があります。Sales が 0 ドルのサブスクリプションを作成します。
+- オンラインクラウド機能を含まないトライアルでよい場合、またはユーザーがすでにレガシートライアルライセンスを持っている場合は、次のいずれかの方法で、後続のレガシートライアルライセンスを手動で作成できます。
+  - [ライセンスを複製する手順](/handbook/support/license-and-renewals/workflows/self-managed/creating_licenses/#duplicate-a-license)に従って既存のレガシートライアルライセンスを複製し、[ライセンスタイプ別の入力値](/handbook/support/license-and-renewals/workflows/self-managed/creating_licenses/#field-values-by-license-type)の「トライアル」列の値を使って変更します。
+  - [Legacy License を作成する手順](/handbook/support/license-and-renewals/workflows/self-managed/creating_licenses/#create-a-legacy-license)に従って、新しいトライアルライセンスを作成します。
 
 ### 緊急の週末ライセンス {#emergency-weekend-licenses}
 

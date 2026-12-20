@@ -3,14 +3,14 @@ title: Sales との連携
 category: General
 description: Sales との連携方法について説明するページです。
 upstream_path: /handbook/support/license-and-renewals/workflows/working_with_sales/
-upstream_sha: 9da08370100b76603b2eb82901592f9d21c9766c
-translated_at: "2026-05-08T11:18:50Z"
+upstream_sha: dbaf3e99a5cb5b1aa7bc08008557dfa33b9eaace
+translated_at: "2026-12-20T09:51:20+09:00"
 translator: claude
 stale: false
-lastmod: "2025-04-11T10:43:43-07:00"
+lastmod: "2026-12-18T22:11:18-05:00"
 ---
 
-## 一般的なワークフロー
+## 一般的なワークフロー {#general-workflow}
 
 ### 1. Zendesk で顧客に応答する
 
@@ -76,7 +76,7 @@ lastmod: "2025-04-11T10:43:43-07:00"
 
 ### 4. エスカレーション手順
 
-**エスカレーションする前に、誰かが顧客に連絡したか、アカウントの Salesforce ページの「Activity」セクションを確認することを検討してください。最初の Chatter 投稿以降に活動が見られる場合は、エスカレーションする前に、顧客または Sales 担当者にステータスを確認することを検討してください。** Sales に確認するには、元の Chatter に返信して連絡したかを尋ねるだけです。Chatter を開始してから活動が見られない場合は、以下の手順でエスカレーションしてください。
+**エスカレーションする前に、誰かが顧客に連絡したか、アカウントの Salesforce ページの「Activity」セクションを確認することを検討してください。最初の Chatter 投稿以降に活動が見られる場合は、エスカレーションする代わりに、顧客または Sales 担当者に状況を確認することを検討してください。** Sales に確認するには、元の Chatter に返信して連絡したかを尋ねるだけです。Chatter を開始してから活動が見られない場合は、以下の手順でエスカレーションしてください。
 
 ### Salesforce の `Account Owner` が誤っている、または対応できない／意思がない場合
 
@@ -84,7 +84,7 @@ lastmod: "2025-04-11T10:43:43-07:00"
   - アカウントオーナーがすでに GitLab に在籍していない。
   - アカウントオーナーが「もう自分のアカウントではない」と言う。
   - アカウントオーナーが「対応する時間がない」と言う。
-  - 妥当な時間（24 時間以上）が経過しても応答がない
+  - 妥当な時間（24 時間超）が経過しても応答がない。
 
 #### Salesforce アカウントに名前付きの `Account Owner` がいる場合
 
@@ -133,25 +133,25 @@ Sales に回さない:
 - 顧客が更新のために Sales に連絡しようとしているが返信を受け取っていない場合 - 代わりに何の支援が必要かを尋ね、私たちが対応できるか確認してください
 - 顧客が製品やプロセスについて質問をしている（多くの場合は私たちが回答するか、別の Support キューに入れることができます）
 - 顧客が更新したが、ユーザー数が足りない場合 - customers portal の Add more seats ボタンを使うよう案内します。
-- 顧客が現在のサブスクリプションよりも少ないシート数で更新したい場合。顧客は現在の利用数以上で更新する必要があります。少ないシート数で更新したい場合は、更新前にシート使用数を減らし、[自動更新を無効化](https://docs.gitlab.com/subscriptions/gitlab_com/#enable-or-disable-automatic-subscription-renewal) し、サブスクリプションを手動で更新する必要があります（[SaaS](https://docs.gitlab.com/subscriptions/gitlab_com/#renew-or-change-a-gitlab-saas-subscription) と [Self-Managed](https://docs.gitlab.com/subscriptions/self_managed/#renew-a-subscription)）。
+- 顧客が現在のサブスクリプションよりも少ないシート数で更新したい場合。更新時のシート数は、使用中のシート数以上である必要があります。使用中のシート数より少ない数で更新するには、更新前に使用するシートを減らし、[自動更新を無効にして](https://docs.gitlab.com/subscriptions/manage_subscription/#turn-off-automatic-subscription-renewal)、[サブスクリプションを手動で更新します](https://docs.gitlab.com/subscriptions/manage_subscription/#renew-subscription)。
 
-NB、Sales は単純に True-Up を免除することはせず、例外的なケースには承認プロセスがあります。料金が免除されるという期待を抱かせないでください。判断に迷ったら、Slack でセカンドオピニオンを求めてください。
+注：Sales がトゥルーアップをそのまま免除することはありません。例外として免除するには承認手続きが必要です。料金の免除を顧客に期待させないでください。判断に迷ったら、Slack でほかの人の意見を聞いてください。
 
-## True-Up 免除リクエストに関する Support の責務
+## トゥルーアップの免除申請に関する Support の責務 {#support-responsibilities-regarding-true-up-waiver-requests}
 
-True-Up 免除リクエストに関する状況において、L&R Support は以下を行えます。
+トゥルーアップの免除申請について、L&R Support は以下の対応ができます。
 
-- True-Up の超過が発生したかどうかを顧客や Sales が特定するのを支援します。
+- トゥルーアップの対象となる超過があったかどうかを、顧客や Sales が確認できるよう支援します。
 - サブスクリプションが許可する範囲でリクエストされたライセンスを生成します。
-- True-Up 免除リクエストが解決するまでの間、一時的なライセンスやサブスクリプションを生成します。
+- トゥルーアップの免除申請の結果が出るまでの間、一時的なライセンスまたはサブスクリプションを発行します。
 
 L&R Support は以下のことは行えません。
 
 - 超過が発生した理由について詳細な説明を提供すること。Support が提供できるのは、超過が発生したかどうかを示すデータの収集のみです。
 - 超過の性質に関する詳細な分析（例：超過アカウントにログインがあったかどうかの確認、アカウントの作成方法・時期の確認、超過期間のタイムライン提供など）を提供すること。
-- True-Up 免除の可否を決定する裁定者となること。これは [waived true-ups policy and approval requirements](/handbook/sales/field-operations/order-processing/#waived-true-ups-policy-and-approval-requirements) で詳述されているとおり、Sales の責務です。
+- トゥルーアップを免除できるかどうかを決定すること。この判断は Sales が担当します。詳細は[トゥルーアップの免除方針と承認要件](/handbook/sales/field-operations/order-processing/#waived-true-ups-policy-and-approval-requirements)を参照してください。
 
-## Sales に回す具体的なワークフロー
+## Sales に回す具体的なワークフロー {#specific-workflows-to-pass-to-sales}
 
 以下のワークフローの多くは `Chatter Sales` を行うよう指示しています。手順は [expired license](/handbook/support/workflows/sla_and_views#handling-customers-with-incorrect-expired-support) のプロセスで説明されています。
 

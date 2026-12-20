@@ -2,11 +2,11 @@
 title: GitLab サポートとの連携
 description: GitLab チームメンバーが GitLab サポートと連携する方法とサポートに連絡する最善の方法。
 upstream_path: /handbook/support/internal-support/
-upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
-translated_at: "2026-12-12T07:53:35+09:00"
+upstream_sha: "dbaf3e99a5cb5b1aa7bc08008557dfa33b9eaace"
+translated_at: "2026-12-20T09:55:11+09:00"
 translator: claude
 stale: false
-lastmod: "2026-12-11T14:01:52-08:00"
+lastmod: "2026-12-18T15:34:24-05:00"
 ---
 
 ## 概要 {#overview}
@@ -75,7 +75,7 @@ GitLab サポートの Slack チャンネルは、GitLab サポートのさま�
 - 私たちが現在の顧客の問題を解決しようとしているとき、Zendesk で解決済みのチケットを頻繁に検索します。Slack のコンテンツは 90 日後に削除されるため、顧客の問題やその解決策が Zendesk チケットの代わりに Slack で議論されると、貴重な情報が失われる可能性があります。
 - 私たちは顧客の技術サポート問題とその解決策のすべての記録を一箇所（Zendesk）に保管したいと考えています。
 
-**既存の** チケットまたは社内リクエストに追加の注意を向けるよう依頼したい場合は、Zendesk の `STAR` アプリを使用して [Support Ticket Attention Request（STAR）](/handbook/support/internal-support/support-ticket-attention-requests/#via-the-zendesk-star-app)を送信してください。
+**既存の**チケットまたは社内リクエストについて、サポートに重点的な対応を依頼するには、[Support Ticket Attention Request（STAR）](/handbook/support/internal-support/support-ticket-attention-requests/#submitting-a-support-ticket-attention-request-star--starring-a-ticket)を [Compass](/handbook/support/internal-support/support-ticket-attention-requests/#via-compass) または Zendesk の `STAR` アプリから送信してください。社内リクエストに STAR を付けるには Compass を使用してください。
 
 ### アカウントまたはログインの問題のある GitLab.com ユーザーのサポートを依頼する {#requesting-support-for-gitlabcom-users-that-have-account-or-login-issues}
 
@@ -198,6 +198,23 @@ SFDC ツールの制限やエラーについては、[更新時の一時延長](
 ライセンス、サブスクリプション、トライアルに関するすべての社内リクエストは、[グローバルサポート](https://gitlab-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=22783840298780) または [米国政府サポート](https://gitlab-federal-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=41826474429588)のいずれかの GitLab Support Internal Zendesk インスタンスを使用して提出する必要があります。`Customer Support Internal Request` ではなく、`L&R Internal Request` フォームを選択していることを確認してください。これらは別々のキューにルーティングされ、そうしないとあなたや顧客、見込み顧客にとって遅延が発生する可能性があります。
 
 **顧客は社内リクエストの cc に含めるべきではありません。**
+
+#### L&R 社内リクエストフォームの記入方法 {#filling-in-the-lr-internal-request-form}
+
+必要事項がそろっていれば対応が早くなります。不備のあるリクエストは差し戻されます。送信する前に、[ライセンスや更新に関するリクエストの担当窓口](#who-owns-my-license-or-renewal-request)を確認してください。判断や承認が必要なリクエストは、このフォームを使わず Deal Desk に依頼します。
+
+1. **フォーム：** [グローバルサポート](https://gitlab-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=22783840298780)または[米国政府サポート](https://gitlab-federal-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=41826474429588)の L&R 社内リクエストフォームを開きます。一般の社内リクエストフォームから始める場合は、問い合わせ理由に `L&R Internal Request` を選択してください。
+1. **リクエストのカテゴリ：** 状況に合ったカテゴリと選択肢を選びます。各選択肢については、[一般的な社内リクエストシナリオ](#common-internal-request-scenarios)を参照してください。該当する選択肢がある場合は、*Other* を選ばないでください。リクエストがクローズされ、再申請が必要になります。
+1. **優先度：** [社内リクエスト SLO](#internal-request-slo)にある該当のシナリオに従って選びます。Urgent は、Self-Managed ライセンスの期限切れや GitLab.com グループのダウングレードなど、サービスが利用できなくなった場合に選びます。
+1. **Salesforce のリンク：** 商談へのリンクを記入します。Deal Desk が関与した場合は、Deal Desk のケースへのリンクも記入してください。
+1. **承認（有料ライセンスまたは有料サブスクリプションの延長リクエストのみ）：** `I acknowledge that approval for this extension has been granted..` にチェックを入れます。承認欄には Chatter のリンクを求める表示がありますが、承認済みの Late Renewal Extension ケースへのリンクを貼り付けてください。2026 年 7 月 15 日より前に承認を受けた場合は、Chatter の承認リンクも引き続き有効です。
+1. **選択肢ごとの項目：** 選択肢に応じて追加される項目をすべて記入します。たとえば、GitLab.com のトライアル延長では、`Namespace`（グループのパスを入力します。Salesforce のリンクやメールアドレスは使えません）、`Extend the date to`（延長後の期限）、`Trial license plan`（トライアルのライセンスプラン）を入力します。
+1. **説明：** 依頼内容を 1 文で述べてから、次の情報を記入します。
+    - 顧客情報：アカウント名、サブスクリプション名、および GitLab.com グループまたはライセンス保有者。
+    - 期限と、期限を過ぎた場合の顧客への影響。
+    - 延長を依頼する場合は、[SFDC での一時延長](/handbook/product/groups/fulfillment/#creating-an-extension-from-sfdc)を利用できなかった理由。
+
+ライセンスまたはサブスクリプション 1 件につき、リクエストを 1 件提出してください。顧客を CC に含めないでください。提出済みのリクエストについて重点的な対応を依頼するには、[Compass から STAR を付けてください](/handbook/support/internal-support/support-ticket-attention-requests/#via-compass)。
 
 #### 社内リクエスト SLO {#internal-request-slo}
 

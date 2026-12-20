@@ -10,9 +10,9 @@ owning-stage: "~devops::data stores"
 participating-stages: []
 toc_hide: true
 upstream_path: "/handbook/engineering/architecture/design-documents/data_retention_policy_framework/"
-upstream_sha: e3b4a7e417dc051c665375d9ef55272927dca0c6
-lastmod: "2026-10-01T14:41:42+02:00"
-translated_at: "2026-10-03T21:08:02+00:00"
+upstream_sha: dbaf3e99a5cb5b1aa7bc08008557dfa33b9eaace
+lastmod: "2026-12-18T10:47:42Z"
+translated_at: "2026-12-20T09:57:15+09:00"
 translator: codex
 stale: false
 ---
@@ -224,3 +224,7 @@ GitLab.com の標準要件に基づくデフォルトは次のとおりです。
 テーブルサイズを監視し、平均サイズが 50 GB のソフトリミットを超えるテーブルにフラグを立てるツールです。テーブルが
 リミットを超えると、所有チームに Issue が作成されます。チームは保持を適用するか、100 GB のハードリミットに達する前に
 テーブルをリミット未満へ戻すために必要な移行処置（パーティション化など）を計画して対応します。
+
+## 決定記録
+
+- [ADR-001：アーカイブのアーキテクチャ](decisions/001-archival-architecture.md)

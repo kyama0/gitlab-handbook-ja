@@ -1,11 +1,11 @@
 ---
 title: "変更管理"
 upstream_path: /handbook/engineering/infrastructure-platforms/change-management/
-upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
-translated_at: "2026-12-05T09:34:58+00:00"
+upstream_sha: dbaf3e99a5cb5b1aa7bc08008557dfa33b9eaace
+translated_at: "2026-12-20T09:57:15+09:00"
 translator: codex
 stale: false
-lastmod: "2026-12-03T19:17:38Z"
+lastmod: "2026-12-16T14:23:34-07:00"
 ---
 
 ## 目的
@@ -422,7 +422,7 @@ Production Change Lock（PCL）は、（休日のような繰り返しのイベ�
 | 繰り返し: [スケジュールされたFamily and Friends Day](/handbook/company/family-and-friends-day/)         | ソフト       | Family and Friends Day                   |
 | 繰り返し: 土曜日 01:00 UTC -> 日曜日 21:00 UTC | ソフト       | 週末                   |
 | 繰り返し: US Thanksgiving週（水曜日 22:00 UTCから月曜日 02:00 UTC） | ハード | Thanksgiving、Black Friday、およびCyber Monday |
-| 繰り返し: 年末の休日（12月20日 23:00 UTCから1月5日 09:00 UTCまで） | ハード | 年末の休日（チームの可用性が低下） |
+| 繰り返し: 年末の休日（12 月 23 日 20:00 UTC から 1 月 4 日 09:00 UTC まで） | ハード | 年末の休日（チームの可用性が低下） |
 
 ## フィーチャーフラグと変更管理プロセス {#feature-flags-and-the-change-management-process}
 

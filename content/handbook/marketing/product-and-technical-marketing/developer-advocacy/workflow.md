@@ -3,9 +3,9 @@ description: "Developer Advocacy の業務を計画し、追跡するための I
 linkTitle: "Team workflow"
 title: "Developer Advocate チームのワークフロー"
 upstream_path: "/handbook/marketing/product-and-technical-marketing/developer-advocacy/workflow/"
-upstream_sha: "fa96dbec1adcd6457e8819e6bd3d28fddfdddf4f"
-lastmod: "2026-09-18T21:20:33+02:00"
-translated_at: "2026-09-20T01:55:39+00:00"
+upstream_sha: "dbaf3e99a5cb5b1aa7bc08008557dfa33b9eaace"
+lastmod: "2026-12-18T15:14:40+01:00"
+translated_at: "2026-12-20T09:57:15+09:00"
 translator: codex
 stale: false
 ---
@@ -36,6 +36,18 @@ Developer Advocate チームのワークフローページへようこそ。チ�
 - イベント：[Issue テンプレート](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy/developer-advocacy-meta/-/issues/new?issuable_template=events)
 - リリースエバンジェリズム：[Issue テンプレート](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy/developer-advocacy-meta/-/issues/new?issuable_template=release-evangelism)
 - その他：[Issue テンプレート](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy/developer-advocacy-meta/-/issues/new?issuable_template=other-activities)
+
+#### グループテンプレート {#group-templates}
+
+[Developer Advocacy グループ](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy)のエピックと、グループ内の全プロジェクトの Issue に使うテンプレートは、[group-templates プロジェクト](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy/group-templates)にあります。グループの **Settings > General > Templates** でこのプロジェクトを指定しているため、`.gitlab/issue_templates/` フォルダー内のファイルは、次の項目の説明テンプレートとして使えます。
+
+- Developer Advocacy グループのエピック。
+- Developer Advocacy グループ内のすべてのプロジェクトの Issue。
+
+Developer Relations など、親グループのエピックにはこのグループのテンプレートを使えません。プロジェクト固有の Issue テンプレートは、引き続き Developer Advocacy Meta プロジェクトで管理します。エピックまたは複数のプロジェクトで使う必要がある場合に限り、テンプレートを group-templates プロジェクトに追加し、同プロジェクトの README にも記載してください。
+
+- 製品リリースの支援：[エピックテンプレート](https://gitlab.com/groups/gitlab-com/marketing/developer-relations/developer-advocacy/-/work_items/new?description_template=product-launch-support)
+- イベント戦略：[エピックテンプレート](https://gitlab.com/groups/gitlab-com/marketing/developer-relations/developer-advocacy/-/work_items/new?description_template=events-strategy)
 
 ### Issue ボード {#issue-boards}
 

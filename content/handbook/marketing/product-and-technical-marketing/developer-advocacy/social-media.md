@@ -3,9 +3,9 @@ description: "ソーシャルメディアで技術コンテンツを共有し、
 linkTitle: "Social media"
 title: "ソーシャルメディアにおける Developer Advocacy"
 upstream_path: "/handbook/marketing/product-and-technical-marketing/developer-advocacy/social-media/"
-upstream_sha: "fa96dbec1adcd6457e8819e6bd3d28fddfdddf4f"
-lastmod: "2026-09-18T21:20:33+02:00"
-translated_at: "2026-09-20T01:54:53+00:00"
+upstream_sha: "dbaf3e99a5cb5b1aa7bc08008557dfa33b9eaace"
+lastmod: "2026-12-18T14:10:43+01:00"
+translated_at: "2026-12-20T09:57:15+09:00"
 translator: codex
 stale: false
 ---
@@ -28,14 +28,11 @@ GitLab の Developer Advocate には、共有したコンテンツの成果に�
 
 ## ターゲットプラットフォーム {#target-platforms}
 
-LinkedIn は、コンテンツ配信、リリースエバンジェリズム、顧客エンゲージメントの主要なターゲットプラットフォームです。
+Developer Advocate が使うプラットフォームを、優先度の高い順に紹介します。
 
-> 注: 2024 年の Twitter/X のプラットフォーム変更と、それに伴うコンテンツエンゲージメントの欠如により、私たちは FY25Q4 で Developer Advocate 向けのプラットフォームとしての Twitter/X を非優先化しました。
-
-ソーシャルプラットフォームの評価:
-
-- Bluesky、進行中。[評価 Issue](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy/developer-advocacy-meta/-/issues/277)。
-- Mastodon、停止。[評価 Issue](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy/developer-advocacy-meta/-/issues/123)。
+1. LinkedIn：コンテンツの配信、新しいリリースの紹介、顧客との交流に使う主要なプラットフォームです。
+1. X：コンテンツの配信や交流に加え、AI 業界の動向、競合他社の最新情報、開発ツール、開発者の反応を把握するためにも使います。[X の活用方針](#x-strategy)を参照してください。
+1. Bluesky：コンテンツの配信に使います。
 
 ### 一般的なソーシャルメディアのヒント {#general-social-media-tips}
 
@@ -51,17 +48,17 @@ LinkedIn は、コンテンツ配信、リリースエバンジェリズム、�
   - 🌱 新しいことを始める、または最初の MR がコントリビューションとしてマージされたことは、この絵文字で表現できます。
 - ハッシュタグは最大 3〜4 個まで、メッセージの末尾に使います。LinkedIn はハッシュタグを検索できますが、Instagram や Threads のように多くのハッシュタグを付けたコンテンツを増幅することはありません。
   - `#development` や `#DevSecOps` はよい例です。ただし毎回含める必要はありません。
+  - Bluesky では、カスタムフィードがハッシュタグやキーワードを使って投稿を拾うため、これらが特に重要です。投稿のテーマに合ったフィードが収集対象にしているタグを使ってください。
 - 絵文字が多すぎると、重要なメッセージが隠れてしまいます。
 - 魅力的なスクリーンショット画像やアニメーション GIF を使って、スクロール中の人を立ち止まらせます。
   - 投稿に画像を添付する際は、コンテンツを説明する ALT テキストを必ず含めてください。
-- Bluesky と Twitter/X では `@` 文字で始めないでください。これは返信として隠され、オーディエンスのリーチを妨げます。先頭の `.` または絵文字でエスケープしてください。例: `.@gitlab 13.9 adds ...`。
+- X と Bluesky では、投稿を `@` で始めないでください。返信として扱われ、人目に触れにくくなります。先頭に `.` または絵文字を置くと回避できます。例：`.@gitlab 13.9 adds ...`。
 
 文字数制限:
 
 - LinkedIn: 3000 文字（URL を含む）。
+- X：280 文字。[X Premium](https://help.x.com/en/using-x/x-premium)では最大 25,000 文字。
 - Bluesky: 300 文字
-- Twitter/X: 280 文字
-- Mastodon: 500 文字
 
 ##### メッセージのメディアファイル {#media-files-for-messages}
 
@@ -73,19 +70,43 @@ LinkedIn は、コンテンツ配信、リリースエバンジェリズム、�
   - [ファイルサイズ制限: 5 MB](https://www.linkedin.com/help/lms/answer/a527229)
   - 画像と動画を混在させることはできません。
   - 投稿エディタでは、ドラッグ＆ドロップまたはカーソルキーで画像を並べ替えられます。
+- X では、画像 4 枚、または長さ 140 秒、サイズ 512 MB までの動画 1 本を投稿できます。
+  - X Premium では[より長い動画](https://help.x.com/en/using-x/premium-longer-videos)を投稿できます。上限はウェブ版と iOS で 4 時間、Android で 10 分です。
 - Bluesky は最大 4 枚の画像、または 60 秒の動画 1 本をアップロードできます（[2024-09 以降](https://bsky.social/about/blog/09-11-2024-video)）。
-- Twitter/X: 4 枚の画像、または 140 秒・512 MB の動画 1 本。
-- Mastodon: 4 枚の画像。
 
 ##### ユーザーのタグ付け {#tagging-users}
 
 - LinkedIn では、`@` を入力して企業、ブランドアカウント、ユーザーを検索してタグ付けを開始します。
-- Bluesky、Mastodon、Twitter/X では、`@` を使ってユーザーをメンションできます。
+- X と Bluesky では、`@` を使ってユーザーをメンションできます。
 
 ##### アクセシビリティ {#accessibility}
 
 - 添付するメディアファイル（画像、GIF、動画）には常に ALT タグを追加します。
 - 太字/斜体に見えるよう書式設定されたテキストを使わないでください。ジェネレーターツールは特殊な Unicode 文字を使用し、これがスクリーンリーダーとアクセシビリティを壊します。代わりに絵文字や書式設定のテクニックを使用してください。
+
+#### 投稿への反応と表示順位について {#engagement-insights}
+
+_2026 年 12 月時点の調査です。_ 各プラットフォームは、表示順位を決める際の各要素の重みを公表していません。以下は、各社の発表と第三者の分析をまとめたものです。おおよその傾向として参考にしてください。
+
+- LinkedIn：
+  - 投稿を読むのに費やした時間（滞在時間）は、表示順位を決める重要な要素です。短い行で書いた文章、ドキュメントやカルーセル、直接アップロードした動画があると、読者は投稿に長くとどまります。
+  - 内容のあるコメントやコメントへの返信は、リアクションよりも重視されます。
+  - 本文に外部リンクを含む投稿は、今も届く範囲が狭くなる傾向があります。[コメント内のリンク](#linkedin-link-in-comments)を参照してください。
+- X：
+  - 「For You」フィードでは、Grok をベースにしたモデルが、いいね、返信、リポスト、読み飛ばしを予測して投稿の表示順位を決めます。最も重視されるのは返信で、特に投稿者自身が返信を返すと効果があります。
+  - 2026 年 7 月、X の製品責任者らは、リンクを返信に載せる必要はなくなったと述べています。リンクは投稿本文に入れてください。
+- Bluesky：
+  - リンクを含んでいても、Bluesky は投稿の表示順位を下げません。
+  - 「Following」フィードには投稿が時系列で並びます。「Discover」フィードやコミュニティが作成したカスタムフィードを通じて、新しい投稿を見つけられます。
+  - 返信やリポストは、いいねよりも広く投稿を届けるのに役立ちます。
+
+こうした傾向を踏まえ、投稿時には次のことを心がけてください。
+
+1. 最も伝えたいことを最初の行に書きます。読者がスクロールを止めるかどうかは、その一行で決まります。
+1. スクリーンショット、GIF、短い動画、LinkedIn のドキュメントなどを投稿に直接添付し、ALT テキストを付けます。
+1. リンクの載せ方はプラットフォームに合わせます。LinkedIn では、読者がリンクを目当てに投稿を保存する場合を除き、最初のコメントに載せます。X では投稿本文に、Bluesky ではソーシャルカードの画像とともに投稿本文に載せます。
+1. 投稿後も反応を確認し、最初の 1 時間はコメントに返信します。
+1. 自分のコンテンツを共有する前後には、他の人の投稿でも交流します。
 
 #### ソーシャルカードバリデーター {#social-card-validators}
 
@@ -118,10 +139,10 @@ LinkedIn は 2025 年にフィードアルゴリズムを変更し、ユーザ�
 
 LinkedIn は、ユーザーが参加してコミュニティがキュレーションしたコンテンツのストリームをフォローできる [グループ](https://www.linkedin.com/help/linkedin/answer/a540824/linkedin-groups-membership-overview?lang=en)を提供しています。ソートリーダーシップ戦略やより広いコミュニティとの関わりに関連するグループを特定してください。
 
-- [DevOps and SRE discussions](https://www.linkedin.com/groups/6585254/): 2023-07-04 時点で 137,000 メンバー
-- [Artificial Intelligence (AI), Digital Transformation, Data Science, Automation, Machine Learning, and Analytics Group](https://www.linkedin.com/groups/4376214/): 2023-07-04 時点で 101,000 メンバー
+- [DevOps and SRE discussions](https://www.linkedin.com/groups/6585254/)
+- [Artificial Intelligence (AI), Digital Transformation, Data Science, Automation, Machine Learning, and Analytics Group](https://www.linkedin.com/groups/4376214/)
 
-メリット: コンテンツ共有（例: [GitLab ブログ](https://about.gitlab.com/blog/)/）のリーチを増やし、[クリエイターモードのプロフィール](/handbook/marketing/product-and-technical-marketing/developer-advocacy/social-media/#linkedin-use-creator-mode-profile)を使って新しいフォロワーを引きつけます。
+グループで共有すると、より多くの人にコンテンツを届けられます（例：[GitLab ブログ](https://about.gitlab.com/blog/)/）。[プロフィールの主なアクションをフォローに設定する](#linkedin-make-follow-your-primary-action)と、新しいフォロワーも獲得できます。
 
 一部のグループでは、投稿の承認にモデレーターが必要です。以下のガイドラインに従ってください:
 
@@ -131,26 +152,23 @@ LinkedIn は、ユーザーが参加してコミュニティがキュレーシ�
 
 例: CLI インターフェースを CI/CD パイプライン、ジョブトレース、CLI API 呼び出しとともに添付したスクリーンショットで示した [Michael による GitLab CLI 発表投稿](https://www.linkedin.com/posts/dnsmichi_everyonecancontribute-activity-7006375881359130624-1812)は、24 時間で 92 いいねと 5,200 インプレッションを獲得しました。同じ投稿を [LinkedIn の DevOps グループ](https://www.linkedin.com/groups/2825397/)に投稿したところ、承認後 9 時間で 40 いいねと 9000 インプレッションを獲得しました。
 
-#### LinkedIn: クリエイターモードのプロフィールを使う {#linkedin-use-creator-mode-profile}
+#### LinkedIn：プロフィールの主なアクションをフォローにする {#linkedin-make-follow-your-primary-action}
 
-LinkedIn はデフォルトでユーザー間のつながりを基本としており、誰もがつながりを管理するために異なる戦略を使っています（例: 直接会った人のみなど）。ユーザーが、直接の LinkedIn のつながりを必要とせずに、あなたのコンテンツをフォローして関わりたい場合があります。これは、Twitter と同じように [自動スケジュール](/handbook/marketing/product-and-technical-marketing/developer-advocacy/social-media/#sharing-content)で LinkedIn でもソートリーダーシップコンテンツを共有するのに最適な戦略です。
+LinkedIn ではユーザー同士がつながるのが標準ですが、直接会った人とだけつながるなど、使い方は人によって異なります。直接つながらずに、あなたの投稿をフォローしてコメントなどで交流したい人もいます。フォローは、LinkedIn で専門家としての見解を発信するときにも効果的です。
 
-LinkedIn は、複数のメリットをもたらすプロフィール向けの [クリエイターモード](https://www.linkedin.com/help/linkedin/answer/a522537/creator-mode)を提供しています:
+LinkedIn は 2024 年にクリエイターモードを廃止し、その機能をすべてのプロフィールで利用できるようにしました。Developer Advocate には、プロフィールの主なアクションをフォローに設定することをお勧めします。**Me > Settings & privacy > Visibility** を開き、フォロワーの設定で主なアクションを **Connect** から **Follow** に変更します。
 
-- `Activity` と `Featured` セクションをプロフィールの上部に移動することで、コンテンツが強調されます。
+この設定には次のメリットがあります。
+
 - ユーザーはデフォルトのアクションとしてあなたをフォローできます。
-  - つながりは、3 点リーダーメニュー内の追加ステップになります。これは、レビューするつながりリクエストを減らすのにも役立ちます。
+  - 「Connect」は `More` メニューに移動します。確認が必要なつながりリクエストを減らすのにも役立ちます。
   - フォロワーはフィードであなたのコンテンツを見て、関わることができます。
-  - つながりリクエストは、リクエストを拒否した場合でも自動的にあなたをフォローします。
-- フォロワー数がプロフィールに表示されます。あなたのプロフィールが、インフルエンサープロフィールやフォロー提案として他者に表示される場合があります。
+  - つながりリクエストを送ったユーザーは、あなたがリクエストを断っても、自動的にあなたをフォローします。
+- フォロワー数がプロフィールに表示されます。あなたのプロフィールが、フォローの候補として他のユーザーに表示される場合があります。
 - そこへのトラフィックを促進するため、[プロフィール紹介に URL を追加](https://www.linkedin.com/help/linkedin/answer/a727760)できる可能性があります。
-- [クリエイター分析](https://www.linkedin.com/help/linkedin/answer/a701208)
+- [投稿とプロフィールの分析](https://www.linkedin.com/help/linkedin/answer/a701208)
   - インプレッション、エンゲージメント、プロフィールビューのメトリクスが LinkedIn プロフィールに表示されます。
   - Developer Advocacy のソートリーダーシップ戦略メトリクスに必要です。
-
-クリエイターモードを有効にした [Michael Friedrich](https://www.linkedin.com/in/dnsmichi/)のプロフィール例:
-
-![クリエイターモードを有効にした LinkedIn プロフィール: Michael Friedrich](/images/handbook/marketing/product-and-technical-marketing/developer-advocacy/social-media/linkedin_creator_mode_profile_michael_friedrich.png)
 
 #### LinkedIn: モバイルでの QR コード接続 {#linkedin-qr-code-connect-on-mobile}
 
@@ -170,6 +188,29 @@ LinkedIn は、複数のメリットをもたらすプロフィール向けの [
    ![LinkedIn iOS アプリ: QR コードビュー](/images/handbook/marketing/product-and-technical-marketing/developer-advocacy/social-media/linkedin_mobile_app_qr_code_connect_03_qr_code_view.png)
 
 5. QR コードビューには、他の QR コードをスキャンするタブもあります。LinkedIn アプリにカメラへのアクセスを許可したくない場合は、モバイルカメラを使って QR コードをスキャンし、スキャンしたプロフィール URL から LinkedIn アプリを開くこともできます。
+
+### X のヒント {#x-tips}
+
+AI の研究機関や研究者、開発ツールのベンダー、エンジニアリング部門のリーダーは、新しい情報や意見をまず X で発信することがよくあります。たとえば、ニュースレター [The Pragmatic Engineer](https://newsletter.pragmaticengineer.com/)の著者 Gergely Orosz は、X で [@GergelyOrosz](https://x.com/GergelyOrosz)として活動しています。
+
+#### X の活用方針 {#x-strategy}
+
+1. 情報を集めます。AI 業界の動向、競合他社の最新情報、開発ツールのリリース、開発者の反応を追います。
+1. チームに役立つ情報を見つけたら、社内の [#competition](https://gitlab.slack.com/archives/C1BBL1V3K)などの Slack チャンネルで共有します。X の投稿を読むにはログインが必要なので、スクリーンショットか投稿本文のコピーを添えてください。
+1. GitLab のコンテンツを発信します。GitLab の専門知識を活かせる議論を見つけたら、投稿に返信したり、投稿を広めたりします。
+1. GitLab について話題になっている議論を追い、対応が必要な場合は[コミュニティへの対応手順](/handbook/marketing/product-and-technical-marketing/developer-advocacy/community-response/)に従います。
+
+#### X のリスト {#x-lists}
+
+リストを使えば、アカウントを一つずつフォローしなくても、選ばれたアカウントの投稿をタイムラインで読めます。リストを登録して、X アプリのタブに固定してください。
+
+まずは [@dnsmichi のリスト一覧](https://x.com/dnsmichi/lists)を見てみましょう。次のリストがおすすめです。
+
+| リスト | 主な内容 |
+|------|-------|
+| [GitLab Dev Advocates](https://x.com/i/lists/1252291272456486912) | GitLab の Developer Advocacy チームメンバー。[@dnsmichi](https://x.com/dnsmichi)が管理しています |
+| [AI/ML](https://x.com/i/lists/1611383448035364866) | AI 業界の動向、AI の研究機関、AI 開発ツール |
+| [DevRel](https://x.com/i/lists/1288789359865606145) | Developer Relations の実務者と、コミュニティから得られる知見 |
 
 ### Bluesky のヒント {#bluesky-tips}
 
@@ -292,28 +333,15 @@ GitLab チームメンバーは、以下のスターターパックの作成と�
 1. 投稿に関わってディスカッションを始め、自分の経験からユーザーの質問を助けます。
 1. GitLab に焦点を当てたコンテンツと、一般的なテクノロジーの考察、役立つチュートリアル、ヒント、ミーム、写真とのバランスを取ります。
 
-### Mastodon のヒント {#mastodon-tips}
-
-1. 信頼できるコミュニティとモデレーションを持つ Mastodon サーバーを選び、アカウントを作成します。
-    - [hachyderm.io](https://hachyderm.io): [@sugaroverflow](https://hachyderm.io/@sugaroverflow)、[@john_cogs](https://hachyderm.io/@john_cogs)
-    - [crashloop.social](https://crashloop.social)（#EveryoneCanContribute cafe のメンバーが運営する小規模なコミュニティインスタンス）: [@dnsmichi](https://crashloop.social/@dnsmichi)
-1. モバイルアプリ
-    - Mastodon: [iOS](https://apps.apple.com/de/app/mastodon/id1571998974)、[Android](https://play.google.com/store/apps/details?id=org.joinmastodon.android&hl=en&gl=US&pli=1)
-    - Metatext: [iOS](https://apps.apple.com/de/app/metatext/id1523996615?l=en)
-1. Tweetdeck の代替が Mastodon ウェブインターフェースに組み込まれています。
-    - [`Preference > Appearance`](https://docs.joinmastodon.org/user/preferences/)に移動し、`enable advanced web interface` を選択します。
-1. Mastodon は投稿のインプレッションを追跡しません。GitLab 所有のコンテンツには **常に** [短縮 URL による UTM トラッキング](/handbook/marketing/product-and-technical-marketing/developer-advocacy/social-media/#utm-tracking)を使用してください。
-
 ## コンテンツ {#content}
 
 ### コンテンツの共有 {#sharing-content}
 
-Twitter、LinkedIn、Mastodon などのコンポーザー機能は、ライブコンテンツの投稿に利用できます。**注**: GitLab のブログ記事やマーケティングウェブサイトを指すコンテンツを共有する際は、常に UTM トラッキング付きの短縮 URL を作成してください。
+LinkedIn、X、Bluesky の投稿画面では、リアルタイムで情報を発信できます。**注**：GitLab のブログ記事やマーケティングサイトへのリンクを共有するときは、必ず UTM トラッキング付きの短縮 URL を作成してください。
 
 - [LinkedIn ウェブアプリ](https://www.linkedin.com/)。新しい投稿を開始し、右下隅の時計アイコンを見つけて [投稿をスケジュール](https://www.linkedin.com/help/linkedin/answer/a1347212/schedule-posts?lang=en)します。
+- [X ウェブアプリ](https://x.com/home)。投稿画面では予約投稿もできます。
 - Bluesky: アプリにログインしてコンテンツを投稿します。
-- [Twitter/X ウェブアプリ](https://twitter.com/home)。コンポーザーでも、スケジュールされたツイートを送信できます。
-- Mastodon: インスタンスにログインしてコンポーザーフォームを使用します。[Mastodon scheduler](https://www.scheduler.mastodon.tools/)で投稿をスケジュールできます。
 
 _2023-07-01:_ Twitter/X はプラットフォーム上のすべてのユーザーに対する [レート制限を発表](https://techcrunch.com/2023/07/01/twitter-imposes-limits-on-the-number-of-tweets-users-can-read-amid-extended-outage/)し、認証済みユーザーのみがツイートを見られるようになりました。これはアクセシビリティの問題を引き起こします: ウェブサイトに埋め込まれたツイートとプレビューは表示されますが、追加のエンゲージメントには Twitter/X アカウントとログインが必要です。Twitter/X によると、これらの制限は一時的なものでしたが、ログイン要件は 2024-11-11 時点でもまだあります。_Twitter/X の URL を内部で共有する際は、誰もがコンテンツにアクセスしてコントリビュートできるよう、常にスクリーンショット/テキストコピーを作成してください。_
 
@@ -324,6 +352,7 @@ _2023-07-01:_ Twitter/X はプラットフォーム上のすべてのユーザ�
 - [GitLab Community newsletter](https://about.gitlab.com/community/newsletter/)（GitLab、DevOps、クラウド）
 - [CloudSecList](https://cloudseclist.com/)（クラウド、セキュリティ）
 - [The Pragmatic Engineer](https://newsletter.pragmaticengineer.com/)（大手テックと高成長スタートアップ - 有料購読が必要、@dnsmichi に問い合わせ）
+  - Gergely Orosz は X でも知見を共有しています。[@GergelyOrosz](https://x.com/GergelyOrosz)を参照してください。他の情報源は [X のリスト](#x-lists)で紹介しています。
 - [Last week in AWS](https://www.lastweekinaws.com/)（クラウド）
 - [The New Stack](https://thenewstack.io/newsletter/)（クラウドネイティブ、DevOps）
 - [allesnurgegloud.com](https://allesnurgecloud.com/)（クラウド、ドイツ語）

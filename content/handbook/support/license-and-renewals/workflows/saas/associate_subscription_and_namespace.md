@@ -3,11 +3,11 @@ title: サブスクリプションと名前空間の関連付けおよびエラ�
 description: "GitLab.com サブスクリプションのプロビジョニング方法"
 category: GitLab.com subscriptions & purchases
 upstream_path: /handbook/support/license-and-renewals/workflows/saas/associate_subscription_and_namespace/
-upstream_sha: d717b9da633f2989a0b1854384a69a0c31bae680
-translated_at: "2026-11-07T00:48:39.213994+00:00"
+upstream_sha: dbaf3e99a5cb5b1aa7bc08008557dfa33b9eaace
+translated_at: "2026-12-20T09:51:20+09:00"
 translator: claude
 stale: false
-lastmod: "2026-11-05T16:03:27-05:00"
+lastmod: "2026-12-18T23:37:08-05:00"
 ---
 
 ## リセラー顧客向けのサブスクリプションのプロビジョニング {#provisioning-subscriptions-for-reseller-customers}
@@ -28,12 +28,9 @@ GitLab Partners、リセラー、AWS、または GCP から購入する顧客は
 
 > <i class="fas fa-exclamation-triangle"></i> **注**： 近日中に [非推奨化](/handbook/support/license-and-renewals/workflows/customersdot/mechanizer#mechanizer-notice)されます
 
-サブスクリプションのプロビジョニングリクエストの処理中、顧客ポータル管理者を使用した通常の手順（上記のワークフロー）に従ってもサブスクリプションを関連付けることができないケースに遭遇することがあります。
+サブスクリプションのプロビジョニング依頼に対応する際、顧客ポータルの管理画面で上記の手順に従っても、サブスクリプションを関連付けられない場合があります。
 
 - 名前空間にサブスクリプションのシート数より多くのアクティブユーザーがいる場合、システムは GitLab.com グループのアクティブユーザー数に合わせるために追加シートを購入するための支払いページにリダイレクトします。このシナリオで顧客が事前に追加シートを購入することに関心がない場合、サブスクリプションを強制的に関連付けることができ、追加シートはグループの課金ページにトゥルーアップとして反映されます。
-
-- 別のシナリオ： EDU/OSS の顧客向けのプロビジョニングリクエスト。この場合、サブスクリプション上の ```Change Linked Namespace``` ボタンが存在しないため、[Force Associate Zendesk App](/handbook/support/license-and-renewals/workflows/customersdot/support_tools/#force-associate)を使用してサブスクリプションを関連付ける必要があります。
-
 - 成功した場合、レスポンスは {:success=>true} となります -> 名前空間を確認して Issue をクローズすることもできます。
 - 成功しなかった場合は `~Console Escalation - customers` ラベルを追加します。これはコンソールアクセス権を持つエンジニアが調査します。
 

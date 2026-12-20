@@ -1,11 +1,11 @@
 ---
 title: CorpSec チームディレクトリ
 upstream_path: /handbook/security/corporate/team/
-upstream_sha: a5274f2fd457e285bb03a47184a31de9b0ce1497
-translated_at: "2026-12-18T06:09:45+09:00"
+upstream_sha: "dbaf3e99a5cb5b1aa7bc08008557dfa33b9eaace"
+translated_at: "2026-12-20T09:55:11+09:00"
 translator: claude
 stale: false
-lastmod: "2026-12-17T02:40:16Z"
+lastmod: "2026-12-18T13:59:43+11:00"
 ---
 
 Corporate Security 部門は、チームメンバーと一時的なサービスプロバイダー（契約社員、ベンダーなど）向けのテックサポート[ヘルプデスクサービス](/handbook/eta/corporate-it/end-user-services)と、私たちが管理する社内システムの構成管理[エンジニアリング](/handbook/security/corporate/engineering/)を提供します。
@@ -22,23 +22,6 @@ Corporate Security 部門は、チームメンバーと一時的なサービス�
 </tr>
 </thead>
 <tbody>
-<!-- Team Member -->
-<tr>
-<td>
-<a href="https://gitlab.com/arishwain"><div style="display: inline-block; vertical-align: top;"><img class="avatar" src="/images/gitlab-logo-extra-whitespace.png" style="max-width: 50px !important; width: 50px !important; max-height: 50px !important; height: 50px !important;" alt="Andrew Rishwain"></div><div style="display: inline-block; vertical-align: top">Andrew Rishwain</a><br>
-<small>
-<i class="fas fa-earth-americas" style="padding-right: 5px;"></i>AMER<br>
-<i class="fas fa-address-card" style="padding-right: 5px;"></i><code>arishwain</code><br>
-<i class="fa-brands fa-gitlab" style="padding-right: 5px;"></i><a target="_blank" href="https://gitlab.com/arishwain">@arishwain</a>
-</small>
-</td>
-<td><small>
-<i class="fas fa-address-card" style="padding-right: 5px;"></i><code>corpsec_eng_identity</code>
-</small></td>
-<td><small>
-<i class="fa-brands fa-gitlab" style="padding-right: 5px;"></i><a target="_blank" href="https://gitlab.com/groups/gitlab-com/gl-security/corp/identity">@gitlab-com/gl-security/corp/identity</a><br>
-</small></td>
-</tr>
 <!-- Team Member -->
 <tr>
 <td>
@@ -165,6 +148,23 @@ Corporate Security 部門は、チームメンバーと一時的なサービス�
 <!-- Team Member -->
 <tr>
 <td>
+<a href="https://gitlab.com/sladgrove"><div style="display: inline-block; vertical-align: top;"><img class="avatar" src="/images/team/sladgrove.jpg" style="max-width: 50px !important; width: 50px !important; max-height: 50px !important; height: 50px !important;" alt="Steve Ladgrove"></div><div style="display: inline-block; vertical-align: top">Steve Ladgrove</a><br>
+<small>
+<i class="fas fa-earth-asia" style="padding-right: 5px;"></i>APAC<br>
+<i class="fas fa-address-card" style="padding-right: 5px;"></i><code>sladgrove</code><br>
+<i class="fa-brands fa-gitlab" style="padding-right: 5px;"></i><a target="_blank" href="https://gitlab.com/sladgrove">@sladgrove</a>
+</small>
+</td>
+<td><small>
+<i class="fas fa-address-card" style="padding-right: 5px;"></i><code>corpsec_eng_identity</code>
+</small></td>
+<td><small>
+<i class="fa-brands fa-gitlab" style="padding-right: 5px;"></i><a target="_blank" href="https://gitlab.com/groups/gitlab-com/gl-security/corp/identity">@gitlab-com/gl-security/corp/identity</a><br>
+</small></td>
+</tr>
+<!-- Team Member -->
+<tr>
+<td>
 <a href="https://gitlab.com/stevesagan"><div style="display: inline-block; vertical-align: top;"><img class="avatar" src="/images/gitlab-logo-extra-whitespace.png" style="max-width: 50px !important; width: 50px !important; max-height: 50px !important; height: 50px !important;" alt="Steve Sagan"></div><div style="display: inline-block; vertical-align: top">Steve Sagan</a><br>
 <small>
 <i class="fas fa-earth-americas" style="padding-right: 5px;"></i>AMER<br>
@@ -209,7 +209,7 @@ CORPSEC_SVC["<b>Corporate Security (CorpSec)</b><br><i><b>Engineering Managers:<
 
 
 CORPSEC_ENG_DEVICE["<b>CorpSec Devices</b><br><i><b>Eng Manager:</b> Lenny Vaknine</i><br><i><b>Engineers:</b> Nathaniel, Peter, Steve</i><br><br>Fleet MDM<br>Google Chrome<br>Mobile Devices<br>NordLayer VPN<br>Okta Verify<br>SentinelOne EDR<br>Software Version Updates<br>YubiKey"]:::fuchsia
-CORPSEC_ENG_IDENTITY["<b>Identity Engineering</b><br><i><b>Eng Manager:</b> David Zhu</i><br><i><b>Engineers:</b> Andrew, Erik, Jenny,<br>Madison, Vlad</i><br><br>1Password<br>ABAC and RBAC<br>ARs and IAM (AWS/Azure/GCP)<br>AuthN and AuthZ Policies<br>GitLab.com IAM Policies<br>Google Workspace<br>Identity Governance (IGA)<br>No Code Automation<br>Okta Configuration<br>Onboarding<br>Offboarding<br>Role Entitlements<br>Sandbox Cloud<br>Service Accounts<br>Slack"]:::fuchsia
+CORPSEC_ENG_IDENTITY["<b>Identity Engineering</b><br><i><b>Eng Manager:</b> David Zhu</i><br><i><b>Engineers:</b> Erik, Jenny,<br>Madison, Steve, Vlad</i><br><br>1Password<br>ABAC and RBAC<br>ARs and IAM (AWS/Azure/GCP)<br>AuthN and AuthZ Policies<br>GitLab.com IAM Policies<br>Google Workspace<br>Identity Governance (IGA)<br>No Code Automation<br>Okta Configuration<br>Onboarding<br>Offboarding<br>Role Entitlements<br>Sandbox Cloud<br>Service Accounts<br>Slack"]:::fuchsia
 
 
 classDef slate fill:#cbd5e1,stroke:#475569,stroke-width:1px;
@@ -243,10 +243,10 @@ end
 
 subgraph "Identity Engineering"
 DZHU["David Zhu<br>Manager<br>(Identity)"]:::orange
-ARISHWAIN["Andrew Rishwain"]:::fuchsia
 ELENTZ["Erik Lentz"]:::fuchsia
 JWONG["Jenny Wong"]:::fuchsia
 MSPRY["Madison Spry"]:::fuchsia
+SLADGROVE["Steve Ladgrove"]:::fuchsia
 VSTOIANOVICI["Vlad Stoianovici"]:::fuchsia
 end
 
@@ -258,10 +258,10 @@ LVAKNINE --- NSTRAUSS
 LVAKNINE --- PHANSEN
 LVAKNINE --- SSAGAN
 
-DZHU --- ARISHWAIN
 DZHU --- ELENTZ
 DZHU --- JWONG
 DZHU --- MSPRY
+DZHU --- SLADGROVE
 DZHU --- VSTOIANOVICI
 
 classDef slate fill:#cbd5e1,stroke:#475569,stroke-width:1px;
