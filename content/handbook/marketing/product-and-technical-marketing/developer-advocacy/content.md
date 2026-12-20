@@ -3,9 +3,9 @@ linkTitle: "Content"
 title: "Developer Advocates のコンテンツライブラリとワークフロー"
 description: "Developer Advocacy チームのコンテンツライブラリ、コンテンツ作成と配信のワークフローについて学びます。"
 upstream_path: "/handbook/marketing/product-and-technical-marketing/developer-advocacy/content/"
-upstream_sha: dbaf3e99a5cb5b1aa7bc08008557dfa33b9eaace
-lastmod: "2026-12-18T14:11:12+01:00"
-translated_at: "2026-12-20T09:57:15+09:00"
+upstream_sha: b2025709ace96c3fd79005150d91a665c8a397cb
+lastmod: "2026-12-20T13:23:21Z"
+translated_at: "2026-12-20T21:03:37.255Z"
 translator: codex
 stale: false
 ---
@@ -31,8 +31,7 @@ Developer Advocacy チームは、キャンペーン、フィールドイネー�
 
 デモには、対象者と環境に適した形式を選んでください。
 
-- [製品ツアー](#product-tours)：機能とその価値を紹介する、短いガイド付きウォークスルーです。
-- [クリックスルーデモ](#click-through-demos)：ライブ環境を使わずにワークフローのリハーサルやプレゼンテーションを行うための製品シミュレーションで、オフラインでも利用できます。
+- [クリックスルーデモ](#click-through-demos)：短い操作ガイドで、機能とその価値を紹介します。
 - [デモ環境](#demo-environments)：実際に操作して調べたり、ワークショップやライブデモに使用したりするために保守されている環境です。使用前に各環境のセットアップ手順を確認してください。
 
 ### Highspot {#highspot}
@@ -79,19 +78,15 @@ Developer Advocacy チームは、キャンペーン、フィールドイネー�
 | [Co-Create Program：顧客が協力して GitLab を構築する方法](https://about.gitlab.com/blog/the-co-create-program-how-customers-are-collaborating-to-build-gitlab/) | [Fatima Sarah Khalid](https://about.gitlab.com/blog/authors/fatima-sarah-khalid/) |
 | [GitLab の Developer Relations：立ち上げから学んだこと](https://about.gitlab.com/blog/developer-relations-at-gitlab-what-weve-learned-since-our-start/) | [John Coghlan](https://about.gitlab.com/blog/authors/john-coghlan/) |
 
-### 製品ツアー {#product-tours}
+### クリックスルーデモ {#click-through-demos}
 
-製品ツアーは、機能が「何か」を強調し、価値を直接紹介する自己ガイド型のジャーニーです。
+クリックスルーデモでは、利用者が自分のペースで操作を進めながら、その機能で何ができ、どんな価値があるのかを体験できます。
 
-**[Demo Zone を見る →](https://about.gitlab.com/demo-hub/)** - Developer Advocacy チームが管理し、GitLab のマーケティング Web サイトでホストしている一元化されたデモハブでは、すべての製品ツアーを 1 か所にまとめ、**Duo Agent Platform**、**Security**、**DevSecOps Platform** の 3 つの主要領域に整理しています。
+**[Demo Hub を見る →](https://about.gitlab.com/demo-hub/)** - Developer Advocacy チームは、GitLab のマーケティングサイトで Demo Hub を管理しています。すべてのクリックスルーデモをここに集め、**Agent Orchestration**、**Security & Governance**、**Workflow Execution** の 3 つの主要領域に分類しています。
 
 [![Demo Hub のスクリーンショット](/images/handbook/marketing/product-and-technical-marketing/developer-advocacy/content/demohub.png)](https://about.gitlab.com/demo-hub/)
 
-{{% details summary="アーカイブ済みの製品ツアー" %}}
-
-参照用に残しています。この資料を再利用する前に、製品のバージョン、リンク、手順を確認してください。
-
-#### 翻訳済みの製品ツアー {#translated-product-tours}
+#### 翻訳済みのクリックスルーデモ {#translated-click-through-demos}
 
 | タイトル | 領域 | 最終更新 | DRI |
 |-------|------|--------------|-----|
@@ -103,8 +98,6 @@ Developer Advocacy チームは、キャンペーン、フィールドイネー�
 | [Advanced SAST - 日本語](https://click-through-demo-generator-v-2-d63870.gitlab.io/demos/gitlab-advanced-sast-ja/) | DevSecOps Platform | 2025-08-31 | @nakiyama-ext |
 | [AI インパクト分析 - 日本語](https://click-through-demo-generator-v-2-d63870.gitlab.io/demos/ai-impact-analytics-ja/) | GitLab Duo Agent Platform | 2025-09-01 | @nakiyama-ext |
 | [CI/CD Catalog - 日本語](https://click-through-demo-generator-v-2-d63870.gitlab.io/demos/cicd-catalog-ja/) | CI/CD | 2025-08-31 | @nakiyama-ext |
-
-{{% /details %}}
 
 ### 動画 {#videos}
 
@@ -176,26 +169,6 @@ Developer Advocates は、導入と効率化のユースケースを支援する
 | [GitLab Duo のユースケース](https://docs.gitlab.com/ee/user/gitlab_duo/use_cases.html) | GitLab Duo/AI | 2024-03 | @dnsmichi |
 | [ストレージ管理の自動化](https://docs.gitlab.com/ee/user/storage_management_automation.html) | 利用、API | 2023-08 | @dnsmichi |
 | [パイプラインの効率化](https://docs.gitlab.com/ee/ci/pipelines/pipeline_efficiency.html) | CI/CD | 2020-09 | @dnsmichi |
-
-### クリックスルーデモ {#click-through-demos}
-
-クリックスルーデモは、自己ガイド型トレーニングに使用できる製品シミュレーションのデモンストレーションです。インターネット接続が限られている地域や複雑な環境で顧客にデモを提供する際に非常に役立ちます。そのような環境では、フローを紹介するために事前準備が必要です。fn+F2 でクリックボックスとスピーカーノートをオフに切り替えると、製品の実際のルックアンドフィールを体験できます。
-
-{{% details summary="アーカイブ済みのクリックスルーデモ" %}}
-
-参照用に残しています。この資料を再利用する前に、製品のバージョン、リンク、手順を確認してください。
-
-| タイトル | 領域 | 最終更新 |
-|-------|------|--------------|
-| [GitLab Duo Chat](https://tech-marketing.gitlab.io/static-demos/duo-chat.html) | GitLab Duo | 2024-06-19 |
-| [GitLab Duo (AI)](https://tech-marketing.gitlab.io/static-demos/ai-demos.html) | GitLab Duo | 2023-07-23 |
-| [Workspaces](https://tech-marketing.gitlab.io/static-demos/workspaces/ws_html.html) | Dev section、Create | 2023-05-23 |
-| [フィーチャーフラグ](https://tech-marketing.gitlab.io/static-demos/feature-flags/feature-flags-html.html) | CD | 2023-06-23 |
-| [CI の概要](https://tech-marketing.gitlab.io/static-demos/ci_overview_v1.html) | CI | 2023-10-23 |
-
-注： デモは、インターネット接続がない場合でもオフラインで実行できます。そのためには、必要な HTML ファイルを[こちら](https://gitlab.com/tech-marketing/static-demos/-/tree/master/public)から直接入手できます。
-
-{{% /details %}}
 
 ### 製品導入の取り組み {#product-adoption-initiatives}
 
@@ -514,80 +487,6 @@ Click-Through Demo Generator は、GitLab の Developer Advocacy チームが開
 誰でも利用できます。[リポジトリをフォーク](https://gitlab.com/gitlab-da/projects/click-through-demo-generator-v-2/-/forks/new)して試してみてください。
 
 [プロジェクトの README](https://gitlab.com/gitlab-da/projects/click-through-demo-generator-v-2/-/blob/main/README.md)
-
-### 製品ツアーガイドライン {#product-tours-guidelines}
-
-#### Navattic で GitLab ツアーを作成するためのガイドライン {#guidelines-for-creating-gitlab-tours-with-navattic}
-
-1. **簡潔に保つ** - 製品ツアーは 5 〜 12 ステップにし、各ステップで明確な価値を提供します。チュートリアルとは異なり、製品ツアーはすばやく魅力的なものにします。
-2. **コンテキストを提供する** - 追加リソースとして、ポップアップダイアログにブログ記事やドキュメントへのリンクを追加します。
-3. **GitLab ブランディングを適用する** - テーマ設定で「GitLab Branding [Navattic Team]」を選択し、一貫したデザインにします。
-4. **適切なキャプチャタイプを使用する**：
-   - Web captures（推奨）は製品内体験を作り出します
-   - Web ベースでないアプリケーション（例： IDE）には Screenshots を使用します
-5. **正しい解像度を設定する** - Chrome でキャプチャする際は、1440x900（Navattic の推奨解像度）を使用します。Navattic 録画ツールバーの組み込みリサイズツールを使用します。
-6. **コールトゥアクションを含める** - 最終ステップには CTA（通常は無料トライアルへのリンク）を配置します。
-7. **Beacons を使って関連要素を強調する** - Highlight の外観設定を適用して重要な要素を強調します。
-8. **キーボードナビゲーションを有効にする** - 矢印キーでツアーを移動できるようにし、よりスムーズな体験を提供します。
-9. **Presenter Mode を使用する** - 必要に応じてポップアップを非表示にし、よりすっきりとしたビジュアルプレゼンテーションにします。
-10. **ポップアップを適切に設定する**：
-    - 最初と最後のステップには、強い背景を持つ Modals を使用します
-    - 中間ステップには Tooltips を使用し、適切な場合は Backdrop 設定を有効にします
-11. **アクション固有のラベルを使用する** - ユーザーが積極的に関与していると感じられるように、「Next」の代わりに「Commit」「Install」「Submit」などのラベルを使用します。
-12. **例を確認する** - 推奨されるフォーマットを理解するため、[既存の製品ツアー](#product-tours)を確認します。
-13. **レビューを依頼する** - 公開向け製品ツアーをリリースする前に、Developer Advocacy チームへレビューを依頼します。
-
-#### Navattic へのアクセスをリクエストする {#requesting-access-to-navattic}
-
-チームにツアーに関する特別な要件があり、Navattic でツアーを開発したい場合：
-
-- 正当なビジネス上の理由があるチームメンバーは、3 か月のトライアルライセンスを利用できます
-- アクティブユーザーは、必要に応じてアクセス期間の延長や追加ライセンスを受けられる場合があります
-- 非アクティブユーザーのライセンスは、別のチームメンバーに再割り当てされる場合があります
-- アクセスをリクエストするには、Lumos（Okta ダッシュボードで利用可能）でリクエストを開きます
-
-質問がある場合は、[#developer-advocacy](https://app.slack.com/client/T02592416/CMELFQS4B)で私たちに連絡してください
-
-#### 新しい Navattic ユーザーの追加（Developer Advocacy チームのプロセス） {#adding-a-new-navattic-user-developer-advocacy-team-process}
-
-チームメンバーが Navattic へのアクセスをリクエストしたら、次のプロセスに従います：
-
-1. **リクエストを受け取る** - Navattic 管理者が Slack またはメール経由で Lumos リクエストを受け取ります
-2. **検証する** - リクエスト者が正当なビジネス上の理由を提供していることを確認します
-3. **空き状況を確認する** - [Navattic ユーザー追跡スプレッドシート](https://docs.google.com/spreadsheets/d/1x5T3rXhsqUZYHdMAz1BWt5gExNA_MLO9AtFpTVbzDwc/edit?gid=0#gid=0)でライセンスの空き状況を確認します
-4. **Lumos で承認する** - 検証後、Okta アクセスのためにアクセスリクエストを承認します
-5. **Navattic の招待を送る** - GitLab チームの Builder ロールでチームメンバーを招待します
-6. **ガイドラインを共有する** - [Navattic ガイドライン](#guidelines-for-creating-gitlab-tours-with-navattic)を送ります
-7. **トライアル期間を伝える** - デフォルトのアクセス期間が 3 か月であることをチームメンバーに伝えます
-8. **追跡情報を更新する** - [Navattic ユーザー追跡スプレッドシート](https://docs.google.com/spreadsheets/d/1x5T3rXhsqUZYHdMAz1BWt5gExNA_MLO9AtFpTVbzDwc/edit?gid=0#gid=0)に、名前、メール、開始日、予定終了日を追加します
-9. **Slack に追加する** - [#navattic-updates](https://gitlab.slack.com/archives/navattic-updates)チャンネルに招待します
-
-#### 製品ツアーの公開 {#publishing-product-tours}
-
-製品ツアーは次の場所で公開されます：
-
-- [Developer Advocacy コンテンツライブラリ](#product-tours)
-- [Highspot](#highspot)
-- [GitLab ドキュメント](https://docs.gitlab.com/)（デモの[リンク](https://docs.gitlab.com/ee/development/documentation/styleguide/#link-to-click-through-demos)についてはスタイルガイドに従います）
-- [Demo Hub ポータル](https://about.gitlab.com/gitlab-da/projects/dap-demo-hub) - すべての製品デモを一元化するプラットフォーム
-
-選ばれたツアーはウェブサイトで紹介される場合もあります。
-
-#### 製品ツアーへのコントリビュート {#contributing-to-product-tours}
-
-Developer Advocacy チームは、Advanced SAST、GitLab Duo、GitLab Duo with Amazon Q、[その他](#product-tours)の主要なワークフローと新機能を紹介する製品ツアーを作成しています。コンテンツ、スクリプト、環境を用意して追加のツアーを提案することで、コントリビュートできます。
-
-**コラボレーションの方法：**
-
-1. [製品ツアー提出テンプレート](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy/developer-advocacy-meta/-/issues/new?issuable_template=product-tour-submission-template)を使ってアイデアを提案します
-2. 効果的に評価できるよう、テンプレートのすべての質問に回答します
-3. Developer Advocacy チームがレビューし、次のいずれかを行います：
-   - ツアーを承認し、優先事項に基づいてタイムラインを提案します
-   - 改善案を提供します
-   - 適さない理由を説明し、代替案を提供します
-4. 承認後、製品ツアーテンプレート（Google Doc）を使ってスクリプトを起草します（リンクは提出テンプレート内にあります）
-5. 提出 Issue のコメントにスクリプトのリンクを追加します
-6. Developer Advocacy チームがスクリプト作成で協力し、Navattic でツアーを作成して、公式な公開先（ウェブサイト、ドキュメント、Highspot、ハンドブック）に公開します
 
 ## コンテンツ配信 {#content-distribution}
 

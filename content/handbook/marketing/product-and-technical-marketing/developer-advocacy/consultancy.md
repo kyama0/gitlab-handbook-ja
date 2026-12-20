@@ -3,9 +3,9 @@ linkTitle: "Consulting"
 title: "Developer Advocate のコンサルティングワークフロー"
 description: "Developer Advocacy チームのコンサルティングワークフローとリクエストについて学びます。"
 upstream_path: "/handbook/marketing/product-and-technical-marketing/developer-advocacy/consultancy/"
-upstream_sha: "7a2e264cb798305fd5c92b586ef9fe633a730244"
-lastmod: "2026-09-24T21:34:11+02:00"
-translated_at: "2026-09-26T23:49:49.632104+00:00"
+upstream_sha: "b2025709ace96c3fd79005150d91a665c8a397cb"
+lastmod: "2026-12-20T12:52:30Z"
+translated_at: "2026-12-20T21:03:37.255Z"
 translator: codex
 stale: false
 ---
@@ -43,7 +43,7 @@ Developer Advocate には、次のような支援が推奨されます。
 - （ライブの）プログラミングワークショップ（依頼された言語に堪能で自信がある場合）。
 - GitLab UI と IDE のセットアップおよびトラブルシューティング。
 - 最新の製品アップデートと改善。
-- ベストプラクティスのリソース、デモ、プロダクトツアー、ユースケース（[コンテンツライブラリ](/handbook/marketing/product-and-technical-marketing/developer-advocacy/content/#content-library)を参照）
+- ベストプラクティスのリソース、クリックスルーデモ、ユースケース（[コンテンツライブラリ](/handbook/marketing/product-and-technical-marketing/developer-advocacy/content/#content-library)を参照）
 - Slack [#sme-ai](https://gitlab.enterprise.slack.com/archives/C05GK6M7FBQ)でのフィールドチームのサポート
 
 顧客向けワークショップでは、部門横断的なコラボレーションが必要です。[Solution Architects](/handbook/solutions-architects/)が [GitLab Duo と AI の Proof of Value (PoV) ワークショップ](/handbook/solutions-architects/playbooks/pov/ai/)をリードします。彼らは [SA Demo Architects](/handbook/solutions-architects/center-of-excellence/demo-architecture/)と [Customer Success Management チーム](/handbook/customer-experience/)から、ワークショップのアウトラインを作成する支援を受けます。Developer Advocate には、プログラミングワークショップ、IDE のセットアップとトラブルシューティング、そして顧客の（エンジニアリング）チームとともに開発者としてベストプラクティスを広く共有することによる支援が推奨されます。
