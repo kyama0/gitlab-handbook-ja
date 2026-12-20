@@ -15,7 +15,7 @@ stale: false
 
 ## チームページに自分を追加する {#add-yourself-to-the-team-page}
 
-[当社のウェブサイト](https://about.gitlab.com/company/team/)および[ハンドブック内](/handbook/company/team/)にあるチームページにあなたを掲載できることを、私たちはとても嬉しく思います！[同期処理](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854)により、GitLab に入社して 3 日目にあなたの基本エントリが追加されます。このエントリをパーソナライズし、より多くの情報を追加することをお勧めします。更新が正しく反映されない場合は、Workday の設定が正しいか確認してください。両方のチームページで同じファイルが参照されていますが、表示されるフィールドの一部は異なります。利用可能なすべてのフィールドは、[チームメンバーデータスキーマ](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/team_members/person/README.md)に文書化されています。
+GitLab へのご入社を歓迎します！[当社のウェブサイト](https://about.gitlab.com/company/team/)および[ハンドブック内](/handbook/company/team/)のチームページにあなたのプロフィールを掲載できることを嬉しく思います。[自動同期](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854)により、入社 3 日目に基本的なエントリが自動作成されます。ぜひ内容を自分らしく編集し、詳しい情報を追記してください。更新が正しく反映されない場合は、Workday の設定が正しいか確認してください。両方のチームページで同じファイルを参照していますが、表示されるフィールドは一部異なります。利用可能な全フィールドは[チームメンバーデータスキーマ](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/team_members/person/README.md)に記載されています。
 
 チームページのエントリ用に Workday の設定を更新する方法のヘルプについては、[こちらのドキュメント](https://docs.google.com/document/d/16_G0jQEjV3f08rGZ65g6RHTCSX5IfFalo9ZUdLEqH1s/edit?tab=t.0)を確認してください。
 
@@ -80,8 +80,8 @@ stale: false
      ```
 
    - プロフィール写真のファイル名を追加し、大文字小文字も一致させてください。`../gitlab-logo-extra-whitespace.png` がある場合は削除してください。完成した行は以下のようになります：`picture: yournameinlowercase.jpg`。
-   - 代名詞を追加してください。
-   - 他の人があなたの名前を正しく発音できるよう、フルネームの `pronunciation` を追加することを検討してください（例：Sid Sijbrandij の場合は `Sid See-brandy`）。
+   - 自分の代名詞（pronouns）を追加してください。
+   - 周囲のメンバーが名前を正しく発音できるよう、フルネームの読み方（`pronunciation`）を追加することをお勧めします（例：Sid Sijbrandij の場合は `Sid See-brandy`）。
    - Twitter および GitLab のハンドルを先頭の `@` なしで追加してください。
    - Mastodon アカウントを `mastodon.instance/@username` の形式で追加してください。基本的に、`https://` を除いたプロフィールリンクです。
    - `departments` のリストが正確であることを確認してください。他のチームメンバーを参考にしてください。
@@ -92,11 +92,11 @@ stale: false
    - 入力されているが正しくないデータを更新してください。
 
      **重要:** ページのフォーマットが崩れないように、`tab` 文字を使用せず、行間のスペースを保持してください。参照されるファイル名/拡張子は大文字小文字を区別し、見つからないファイルはパイプラインの失敗を引き起こします。ファイルは空の改行で終わる必要があり、そうでないとパイプラインの失敗を引き起こします。
-1. 画像をアップロードするには、[写真の要件](#picture-requirements)に従って準備されていることを確認してください。
-   1. `sites/uncategorized/source/images/team/` のパスを使って `team` フォルダを見つけます。これを行うには、まず（デフォルトで）左側のファイルツリーで、`person` フォルダ内のファイルにいることに気付く必要があります。これは `team_members` フォルダ内、さらに `data` フォルダ内です。フォルダ名の左の ⋁ をクリックすることでフォルダを閉じられます。`data` フォルダを閉じると、6 つ下のフォルダに `sites` フォルダが表示されます。> をクリックして `sites` を開き、次に `uncategorized`、`source`、`images`、最後に `team` を開きます。
+1. 画像をアップロードする前に、[写真の要件](#picture-requirements)を満たしていることを確認してください。
+   1. `sites/uncategorized/source/images/team/` のパスをたどって `team` フォルダを開きます。左側のファイルツリー（デフォルト表示）を見ると、現在開いているファイルは `data` フォルダ配下の `team_members` > `person` フォルダ内にあります。フォルダ名の左にある ⋁ をクリックするとフォルダを折りたたむことができ、`data` フォルダを閉じると 6 つ下に `sites` フォルダが表示されます。> をクリックして `sites`、`uncategorized`、`source`、`images`、`team` の順に開いてください。
    1. `team` フォルダを右クリックし、`Upload` を選択します。
    1. アップロードする画像を選択し、`Open` をクリックします。
-   1. 画像のファイル名が以前に更新したチームページファイルと異なる場合、チームページエントリに戻る必要があります。`sites` フォルダを閉じて `data`、その後 `team members`、`person`、ファイルを含むフォルダを開くか、上部のバーにあるファイルタブに気付き、それをクリックしてそのファイルに移動します。
+   1. アップロードした画像のファイル名が、先ほどチームページのエントリに入力した名前と異なる場合は、エントリのファイルに戻る必要があります。`sites` フォルダを閉じて `data` > `team_members` > `person` から該当フォルダをたどるか、画面上部のバーにあるファイルタブをクリックしてそのファイルに戻ってください。
    1. 前の手順を行った場合、`picture` フィールドをファイル名に更新します。`picture:` の後にある `../gitlab` などで始まる内容を削除してください。画像ファイルの大文字小文字を一致させてください。完成した行は、たとえば `picture: yournameinlowercase.jpg` のようになります。
 1. 完了したら、左の `Source Control` アイコンをクリックします。中に数字が入った小さな円があるはずです。詳細は [Web IDE を使ったハンドブックの編集](/handbook/about/editing-handbook/#use-the-web-ide-to-edit-the-handbook)のポイント 5 を参照してください。
 1. `Commit and push` ボタンの上のボックスに変更点の簡単な説明を追加します。例の説明は `Update details to my team page entry` のようになります。
@@ -184,15 +184,15 @@ Here is my updated biography: <text>. Find my existing entry and show me the pro
 
 MR を作成し、パイプラインが通過したら：
 
-1. MR の「Overview」タブのパイプラインウィジェットで「View app」ボタンを探します。これがレビューアプリのリンクを提供します。`company/team/` をその末尾に追加してください。
-   - たとえば、レビューアプリのドメイン `https://your-branch.about.gitlab-review.app/` を使い、`company/team/` を追加して `https://your-branch.about.gitlab-review.app/company/team/` を形成してチームページの変更をプレビューします。
-1. 変更を加えた場合、プレビューを見る前に最新のパイプラインが通過していることを確認してください。そうでないと、最新の変更は反映されません。
+1. MR の「Overview」タブにあるパイプラインウィジェットで「View app」ボタンを探します。このボタンからレビューアプリの URL を開けますので、末尾に `company/team/` を追加してください。
+   - たとえば、レビューアプリのドメインが `https://your-branch.about.gitlab-review.app/` の場合、`company/team/` を付けた `https://your-branch.about.gitlab-review.app/company/team/` にアクセスするとチームページの変更をプレビューできます。
+1. 追加で変更を加えた場合は、最新のパイプラインが完了してからプレビューを確認してください。完了前だと最新の変更が反映されません。
 
 ## ペットをチームペットページに追加する {#add-your-pets-to-the-team-pets-page}
 
-[上記の手順](#add-yourself-to-the-team-page)で学んだことを使って、ペットを[チームペットページ](https://about.gitlab.com/company/team-pets/)に追加することを検討してください。
+[上記の手順](#add-yourself-to-the-team-page)を応用して、ぜひペットも[チームペットページ](https://about.gitlab.com/company/team-pets/)に追加してみてください。
 
-主な違いは、物事の名前と場所です。
+主な違いは、ファイル名と保存先のパスだけです。
 
 1. 写真は同じ[写真の要件](#picture-requirements)で `petname.jpg` または `petname.png` にしてください。
 1. 写真を `sites/uncategorized/source/images/team/pets` にアップロードしてください。

@@ -21,39 +21,39 @@ Secrets Manager グループは、[Security Platform ステージ](/handbook/eng
 
 ## ビジョン
 
-私たちは、ソフトウェアサプライチェーンのプロセスにセキュリティを提供し、パイプラインとジョブへの適切なレベルの可視性を確保します。これにより、組織は CI パイプラインを安全に運用できます。
+ソフトウェアサプライチェーンのプロセス全体にセキュリティを提供し、パイプラインとジョブに対する適切な可視性を確保します。これにより、組織は CI パイプラインを安全に運用できます。
 
-私たちのチームは、以下のカテゴリーの提供を担当しています：
+当チームは以下のカテゴリーの提供を担当しています。
 
 - [Secrets Management](https://about.gitlab.com/direction/software_supply_chain_security/pipeline_security/secrets_management/)
 - [Artifact Security](https://about.gitlab.com/direction/software_supply_chain_security/pipeline_security/artifact_security/)
 
 ## ミッション
 
-私たちのミッションは、組織に、運用効率が高く非常にセキュアな方法で、大規模に安全なパイプライン運用を可能にする機能を提供することです。
+高い運用効率と高度なセキュリティを両立しながら、組織が大規模かつ安全にパイプラインを運用できる機能を提供することです。
 
 ## パフォーマンス指標 {#performance-indicators}
 
-私たちは、[プロダクトパフォーマンス指標](https://internal.gitlab.com/handbook/company/performance-indicators/product/)を使って、私たちが貢献する価値を測定します。PI プロセスの目標の 1 つは、製品チームとして、将来の成功の前兆となる先行指標を改善するための戦略的・運用的な改善に集中していることを確保することです。
+チームが生み出す価値は、[プロダクトパフォーマンス指標](https://internal.gitlab.com/handbook/company/performance-indicators/product/)を用いて測定しています。PI プロセスの目標の 1 つは、プロダクトチームとして将来の成功につながる先行指標を伸ばすために、戦略面および運用面の改善に確実に注力することです。
 <!-- Our current PI for the Pipeline Security group is still to be determined. [View Sec Section performance indicators (internal handbook)](https://internal.gitlab.com/handbook/company/performance-indicators/product/sec-section/).-->
 
 ## チームメンバー
 
-以下の人々が Software Supply Chain Security:Pipeline Security グループの常任メンバーです：
+Software Supply Chain Security:Pipeline Security グループの常任メンバーは以下のとおりです。
 
 {{< engineering/stable-counterparts role="Software Supply Chain Security:Pipeline Security" >}}
 
 ## ステーブルカウンターパート {#stable-counterparts}
 
-私たちの Stable Counterpart を見つけるには、Pipeline Security の[製品カテゴリーリスト](/handbook/product/categories/#pipeline-security-group)を参照してください。
+当チームのステーブルカウンターパートについては、Pipeline Security の[製品カテゴリー一覧](/handbook/product/categories/#pipeline-security-group)を参照してください。
 
 ## JTBD
 
-現在の [JTBD とジョブステートメントのリスト](/handbook/engineering/development/sec/security-platform/secrets-manager/jtbd/#jobs-to-be-done)を閲覧し、貢献できます。
+現在の [JTBD とジョブステートメントの一覧](/handbook/engineering/development/sec/security-platform/secrets-manager/jtbd/#jobs-to-be-done)を閲覧し、コントリビュートできます。
 
 ## テクノロジー
 
-ほとんどの GitLab バックエンドチームと同様に、私たちはメインの [GitLab アプリ](https://gitlab.com/gitlab-org/gitlab)で Rails での作業に多くの時間を費やします。Docker と Kubernetes への精通も私たちのチームでは役立ちます。
+他の多くの GitLab バックエンドチームと同様に、メインの [GitLab アプリ](https://gitlab.com/gitlab-org/gitlab)における Rails 開発に多くの時間を費やしています。また、Docker や Kubernetes の知識も当チームの業務で役立ちます。
 
 ## 共通リンク
 
@@ -63,11 +63,11 @@ Secrets Manager グループは、[Security Platform ステージ](/handbook/eng
 - [グループの方向性ページ](https://about.gitlab.com/direction/software_supply_chain_security/pipeline_security/)
 - [GitLab Unfiltered YouTube プレイリスト](https://www.youtube.com/playlist?list=PL05JrBw4t0Kq53VUOvTk3VdXN79PA0SXT)
 
-## 私たちのリポジトリ
+## リポジトリ
 
 - [GitLab](https://gitlab.com/gitlab-org/gitlab)
 
-## 私たちの働き方
+## 働き方
 
 ### 計画
 
@@ -83,168 +83,168 @@ PM、EM、Product Design は共同で計画を立てます。それぞれの担�
 
 #### リリース計画 Issue
 
-私たちは[リリース計画 Issue](https://gitlab.com/gitlab-org/ci-cd/pipeline-security-group/-/issues/new?issuable_template=ReleasePlan)を使って、各マイルストーンでのリリースレベルの優先事項を計画します。この Issue は、成果物、キャパシティ、チームメンバーの休暇などを強調するために使用されます。これにより、チームメンバーとマネージャーは、各リリースで達成しようとしていることを高レベルで把握でき、情報を収集する中心的な場所として機能します。この計画 Issue はマイルストーンが始まると静的になり、マイルストーンへの変更（例： 開始後により高優先度の項目がマイルストーンに追加され、計画された Issue が削除される）を反映するために更新されないことに注意することが重要です。これにより、レトロスペクティブ Issue の一環として、ベースラインの計画と最終リリースを比較できます。
+各マイルストーンにおけるリリース単位の優先事項は、[リリース計画 Issue](https://gitlab.com/gitlab-org/ci-cd/pipeline-security-group/-/issues/new?issuable_template=ReleasePlan)を使って計画します。この Issue では、成果物（Deliverable）、キャパシティ、チームメンバーの休暇予定などを整理します。これにより、各リリースで何を達成しようとしているかの全体像をチームメンバーやマネージャーが把握でき、情報を集約する場としても機能します。なお、この計画 Issue はマイルストーン開始後に内容を固定し、マイルストーン途中の変更（例: 開始後により優先度の高い項目が追加され、計画されていた Issue が外れた場合など）を反映して更新することはありません。これにより、レトロスペクティブ Issue の一環として、当初のベースライン計画と最終的なリリース実績を比較できます。
 
-#### Issue の重み付けと洗練 {#issue-weighting-and-refinement}
+#### Issue のウェイト設定とリファインメント {#issue-weighting-and-refinement}
 
-Issue を `workflow::planning breakdown` ステータスから `workflow::ready for development` ステータスに移動できる前に、Issue に 0 より大きい重みが適用されていなければなりません。
+Issue を `workflow::planning breakdown` ステータスから `workflow::ready for development` ステータスへ移動するには、事前に 0 より大きいウェイトを設定しておく必要があります。
 
-私たちは 2 ステップの見積もりプロセスを適用します：
+見積もりは以下の 2 段階のプロセスで行います。
 
-- フェーズ 1：概算。複数のマイルストーンを見越してキャパシティに応じた計画を立てられるよう、EM が各 Issue に概算のウェイトを設定し、PM と合意した優先順位に従って特定のマイルストーンに割り当てます。
-- フェーズ 2： 洗練／検証された見積もり。エンジニアは、Issue のスケジュールされたマイルストーンに先立つマイルストーンの最初の 2 週間に、見積もり重みを洗練・調整（必要であれば）するために割り当てられます。
+- フェーズ 1: 概算見積もり。複数のマイルストーンを見越してキャパシティに応じた計画を立てられるよう、EM が各 Issue に概算のウェイトを設定し、PM と合意した優先順位に従って特定のマイルストーンに割り当てます。
+- フェーズ 2: リファインメント / 検証済み見積もり。エンジニアが担当となり、対象 Issue が予定されているマイルストーンの 1 つ前のマイルストーンの最初の 2 週間で内容を精査し、必要に応じて見積もりウェイトを調整します。
 
-このフェーズ分けされたプロセスの意図は、アジャイルな計画を可能にし、各マイルストーンを通じて Issue を調査・洗練するために必要な頻繁なコンテキストスイッチの負担をエンジニアから減らすことです。さらに、これはグループの方向性についてチームに四半期ごとの先読みを提供します。
+この段階的なプロセスには、アジャイルな計画立案を可能にするとともに、マイルストーン期間中に随時 Issue の調査・リファインメントを行うことで生じるエンジニアの頻繁なコンテキストスイッチの負担を軽減する狙いがあります。また、グループの方向性について四半期単位の見通しをチームに共有することにもつながります。
 
-洗練プロセス中の詳細な実装プランの作成支援については、私たちの [Issue リファインメント用 AI プロンプト](/handbook/engineering/development/sec/security-platform/secrets-manager/ai-prompts/#issue-refinement)を参照してください。
+リファインメント時に詳細な実装計画を作成する際のサポートについては、[Issue リファインメント用 AI プロンプト](/handbook/engineering/development/sec/security-platform/secrets-manager/ai-prompts/#issue-refinement)を参照してください。
 
 #### 実装テンプレート {#implementation-template}
 
-洗練プロセス（フェーズ 2）中、Issue は一貫性と明確さを確保するために [GitLab 実装 Issue テンプレート](https://gitlab.com/gitlab-org/gitlab/-/blob/master/.gitlab/issue_templates/Implementation.md)を使用しなければなりません。このテンプレートは以下を強調します：
+リファインメントプロセス（フェーズ 2）では、一貫性と明確さを保つために [GitLab 実装 Issue テンプレート](https://gitlab.com/gitlab-org/gitlab/-/blob/master/.gitlab/issue_templates/Implementation.md)を使用する必要があります。このテンプレートでは以下の項目を重視しています。
 
-- **なぜこの作業を行うのか**： 解決される問題の明確な明示。「何を」と「なぜ」の両方を含む
-- **非機能要件**： 必要であれば、ドキュメント、フィーチャーフラグ、パフォーマンス、テストなどの項目に関する詳細
-- **Implementation Plan（実装計画）**： 詳細な技術的アプローチと実装ステップ
-- **Verification Steps（検証手順）**： 実装を検証するための段階的な手順
+- **なぜこの作業を行うのか**: 解決する課題の明確な言語化（「何を」と「なぜ」の両方を含む）
+- **非機能要件**: 必要に応じて、ドキュメント、フィーチャーフラグ、パフォーマンス、テストなどに関する詳細
+- **Implementation Plan（実装計画）**: 詳細な技術的アプローチと実装手順
+- **Verification Steps（検証手順）**: 実装を検証するための具体的な手順
 
-Issue を洗練する際、エンジニアは以下を行うべきです：
+Issue のリファインメントを行う際、エンジニアは以下の点に沿うことが推奨されます。
 
-1. Issue の説明で実装テンプレートの構造を使う
-2. すべてのセクションが関連情報で完成していることを確保する
-3. どのエンジニアでもアプローチを理解してすぐに開発を開始できるよう、十分な詳細を提供する
-4. 信頼できる唯一の情報源として、必要なすべての情報を（コメントではなく）Issue の説明に含める。コメントは必要に応じて追加のコンテキストのために使うべき。
+1. Issue の説明欄で実装テンプレートの構成を使用する
+2. すべてのセクションに関連情報を漏れなく記入する
+3. どのエンジニアが見てもアプローチを理解し、すぐに開発に着手できるだけの十分な詳細を記載する
+4. 信頼できる唯一の情報源（SSOT）として、必要な情報はすべて（コメントではなく）Issue の説明欄に記載する。コメントは必要に応じて補足コンテキストの共有に使用する
 
-この標準化されたアプローチは明確さを向上させ、洗練の時間を減らし、すべてのチームメンバーが実装 Issue に対して一貫した期待を持つことを確保します。
+この標準化されたアプローチにより、内容が明確になってリファインメントの時間が短縮され、実装 Issue に対するチーム全員の認識が揃います。
 
-#### Issue の重みシステム {#issue-weight-system}
+#### Issue のウェイト体系 {#issue-weight-system}
 
-Issue の重みは、以下の基準における複雑さに基づいて決定されます：
+Issue のウェイトは、以下の観点における複雑さに基づいて決定します。
 
-- コード変更 - 必要なコード変更を行うのはどれだけ難しいか？
-- 他チームとのやりとりと依存 - 他チームとのやりとりはどれだけ必要か？
-- 本番への道筋 - コード変更を安全に本番環境に投入するために何をする必要があるか（例： フィーチャーフラグ、後方互換性など）？
-- パフォーマンスへの影響 - システムで高いパフォーマンスを維持するために何が必要か？
+- コード変更 - 必要なコード変更を行う難易度はどの程度か？
+- 他チームとの連携と依存関係 - 他チームとのやり取りがどの程度必要になるか？
+- 本番環境へのリリース手順 - コード変更を安全に本番環境へ投入するために何が必要か（例: フィーチャーフラグ、後方互換性の維持など）？
+- パフォーマンスへの影響 - システムの高いパフォーマンスを維持するためにどのような対応が必要か？
 
-これらの基準に基づき、Issue は以下の重みのいずれかを持てます：
+これらの基準に基づき、Issue には以下のいずれかのウェイトを設定します。
 
-| 重み | 説明  |
+| ウェイト | 説明  |
 | --- | --- |
-| 1: Trivial | 非常によく理解されている Issue。正確な解決策がすでに分かっており、単純明快である。変更範囲は非常に隔離されている。<br><br>例は、ドキュメントの更新、単純な回帰、数行のコードで修正できるバグや技術的負債。 |
-| 2: Small | よく理解されており、概略の解決策がある Issue。驚きは予想されない。他のチームや人々との調整は不要。<br><br>例は、既存のデータや機能を公開する新しい API エンドポイントのような単純な機能、または通常のバグやパフォーマンス Issue。 |
-| 3: Medium | よく理解されており、概略の解決策がある Issue。これらの Issue は、フィーチャーフラグのように、リリースのために外部チームの関与や調整を必要とする。<br><br>例は、バックエンドとフロントエンドのコンポーネントを持つ可能性のある通常の機能、またはほとんどのバグやパフォーマンス Issue。 |
-| 5: Large | 複雑であることが分かっている Issue。解決策が概略されている。対処すべき主要なエッジケースが多数ある。驚きが予想される。他のチームとの広範な調整が必要。慎重なリリースプロセスを考慮する必要がある。これらの Issue は、悪影響を与えるパフォーマンスへの影響や壊滅的な障害の可能性がある。また、複数のコンポーネント（backend、frontend、gitaly、workhorse、runner など）に関わるか、コンポーネント間のやりとりを変更する可能性がある。<br><br>例は、後方互換性を必要とする API コントラクトを変更する Issue、安全にリリースするために複数のフィーチャーフラグを必要とするもの。チームが既存の専門知識や知識を持たない Issue、またはチームが通常作業しないコンポーネントの変更を必要とする Issue でもあり得る。 |
-| 8: Unknown | 重み 8 の Issue はスケジュールされず、代わりにより小さな Issue に分解するためにさらに調査されるべきである<br><br>例は、よく理解されていない、または容易に再現できないバグ、提案された解決策のないバグや機能。 |
+| 1: Trivial | 内容が十分に把握されている Issue。具体的な解決策がすでに判明しており単純明快で、変更範囲も局所的に限定されている。<br><br>例: ドキュメントの更新、軽微なリグレッション、数行のコードで修正できるバグや技術的負債。 |
+| 2: Small | 内容がよく理解されており、解決策の方針が立っている Issue。想定外の問題は起きない見込みで、他チームや他メンバーとの調整も不要。<br><br>例: 既存のデータや機能を公開する新規 API エンドポイントのようなシンプルな機能、または一般的なバグやパフォーマンス課題。 |
+| 3: Medium | 内容がよく理解されており、解決策の方針が立っている Issue。ただし、フィーチャーフラグの運用など、リリースにあたって他チームの関与や調整が必要になる。<br><br>例: バックエンドとフロントエンドの両方にまたがる一般的な機能、または大半のバグやパフォーマンス課題。 |
+| 5: Large | 複雑であることが判明している Issue。解決策の方針は立っているが、考慮すべき主要なエッジケースが多数あり、想定外の事態も見込まれる。他チームとの広範な調整や、慎重なリリース手順の検討が必要になる。パフォーマンスへの悪影響や重大な障害につながるリスクがある場合や、複数のコンポーネント（backend、frontend、gitaly、workhorse、runner など）にまたがる変更、コンポーネント間の連携方法の変更を伴う場合もある。<br><br>例: 後方互換性が求められる API コントラクトの変更、安全なリリースに複数のフィーチャーフラグを要する Issue、チーム内に既存の知見がない領域の Issue、普段チームが扱わないコンポーネントの変更を伴う Issue。 |
+| 8: Unknown | ウェイト 8 の Issue はそのままスケジュールせず、より小さな Issue に分割できるよう追加調査を行う。<br><br>例: 原因がよくわかっていない、または再現が難しいバグ、解決策の案がまだないバグや機能。 |
 
-Issue の重みを 1 日以内に判断できない場合は、詳細な調査のために別の[調査 Issue](/handbook/engineering/development/sec/security-platform/secrets-manager/#technical-investigation)を作成します。
+1 日以内に Issue のウェイトを判断できない場合は、詳細を調べるための[技術調査 Issue](/handbook/engineering/development/sec/security-platform/secrets-manager/#technical-investigation)を別途作成します。
 
 #### デザインと開発のコラボレーション
 
-Issue がデザイン提案を必要とする場合、私たちは[プロダクト開発フロー](/handbook/product-development/how-we-work/product-development-flow/)に従います。デザインと開発は最初から協働して、Issue が私たちの [MLP ガイドライン](/handbook/product/product-principles/#the-minimal-lovable-product-mlp)に従いつつ、価値と使いやすい体験を提供することを確保すべきです。
+デザイン提案が必要な Issue では、[プロダクト開発フロー](/handbook/product-development/how-we-work/product-development-flow/)に従います。価値があり使いやすい体験を提供しつつ [MLP ガイドライン](/handbook/product/product-principles/#the-minimal-lovable-product-mlp)に沿った内容になるよう、デザインと開発は初期段階から連携して進めます。
 
-SSOT を維持するため、デザインと開発には同じ Issue を使うべきです。これにより、両チームの重複作業が減ります。プロダクトデザイナーは [UX 完了の定義](https://docs.gitlab.com/development/contributing/merge_request_workflow/#definition-of-done) テンプレートを使って、Issue が製品開発フローのどこに位置するかを明確に示すべきです。これが実践されている例は https://gitlab.com/gitlab-org/gitlab/-/issues/33418/ です。
+SSOT を維持するため、デザインと開発で同じ Issue を使用します。これにより両チームの重複作業を減らせます。Product Designer は [UX 完了の定義](https://docs.gitlab.com/development/contributing/merge_request_workflow/#definition-of-done)テンプレートを使用して、その Issue がプロダクト開発フローのどの段階にあるかを明示します。実際の例として https://gitlab.com/gitlab-org/gitlab/-/issues/33418/ を参照してください。
 
-デザインが完了し、適切なワークフローラベルが適用されたら、デザイン、品質、開発（FE、BE、EM を含む）は、必要であれば、実装のために Issue をさらに分解するために協働すべきです。
+デザインが完了し、適切なワークフローラベルが付与されたら、必要に応じてデザイン、品質、開発（FE、BE、EM を含む）が協力して実装向けに Issue をさらに細分化します。
 
 #### 技術調査 {#technical-investigation}
 
-洗練のプロセスの中で、新しい機能が[ブループリント](https://gitlab.com/gitlab-com/gl-infra/readiness/-/blob/master/doc/workflow.md)を必要とすることを発見したり、メンテナーからのインプットが問題のスコープを縮小し、機能のパフォーマンスを確保し、および／または将来の技術的負債を減らすのに役立つとチームが感じたりすることがあります。これが起きると、チームは調査のための技術調査 Issue を作成します。この Issue は 1 人のチームメンバーに割り当てられます。そのチームメンバーは、問題へのアプローチを明確にするドキュメント、概念実証、または他の成果物を作成するために最小限の時間（理想的には 5 営業日未満）を費やすべきです。これは、情報を収集し、他者と解決策を検証し、実行のための計画を提案するのに役立ちます。そのチームメンバーは、機能の作業を開始する前に、技術調査 Issue で概説された具体的な質問に答えます。このプロセスは[スパイク](/handbook/product/product-processes/#spikes)の概念に類似しています。
+リファインメントの過程で、新機能に[ブループリント](https://gitlab.com/gitlab-com/gl-infra/readiness/-/blob/master/doc/workflow.md)が必要だと判明したり、問題のスコープの絞り込み・パフォーマンスの確保・将来の技術的負債の削減のためにメンテナーからの意見を得たいとチームが判断したりすることがあります。その場合、チームは技術調査（Technical Investigation）Issue を作成し、1 人のチームメンバーに割り当てます。担当メンバーは、課題へのアプローチを明確にするためのドキュメント、概念実証（PoC）、その他の成果物を最小限の時間（理想的には 5 営業日以内）で作成します。これは情報収集や他メンバーとの解決策の検証、実行計画の立案に役立ちます。機能本体の開発に着手する前に、技術調査 Issue に記載された具体的な疑問点への回答をまとめます。このプロセスは[スパイク](/handbook/product/product-processes/#spikes)の考え方に相当します。
 
-可能な場合、割り当てられたチームメンバーには、別の開発者と調査と結果の公開でペアを組むために同期の時間をスケジュールすることが奨励されます（技術調査 Issue の例 [gitlab#336617](https://gitlab.com/gitlab-org/gitlab/-/issues/336617)）。デフォルトでは技術調査 Issue は重み 2 で、開始からデータの提示まで 3 営業日にタイムボックスします。チームメンバーはこの重みおよび／または時間枠を裁量で変更できます。
+可能な限り、担当メンバーは別の開発者と同期の時間を設けてペアで調査と結果の共有を行うことが推奨されます（技術調査 Issue の例: [gitlab#336617](https://gitlab.com/gitlab-org/gitlab/-/issues/336617)）。デフォルトでは、技術調査 Issue のウェイトは 2 とし、着手から結果共有までを 3 営業日にタイムボックス化しています。担当メンバーの裁量でこのウェイトや期間を変更しても構いません。
 
 調査がデリバリーを圧迫しないよう、各マイルストーンに割り当てる技術調査 Issue は 2 件までとします。
 
 #### Issue の分割
 
-Issue が複数のコンポーネント（例： ~frontend、~backend、~documentation）を持つ場合、別々の実装 Issue に分割すべきです。これらの Issue を作成する際、Issue は `Frontend: [Issue title]` または `Backend: [Issue title]` というタイトルにし、一方が他方をブロックしている場合は `blocked by` とマークすべきです。元の Issue は機能に関するすべての議論を保持し、実装 Issue は行われた作業を追跡するために使われます。Issue を分割することで、いくつかのメリットがあります：
+1 つの Issue に複数のコンポーネント（例: ~frontend、~backend、~documentation）が含まれる場合は、個別の実装 Issue に分割することを推奨します。分割後の Issue には `Frontend: [Issue title]` や `Backend: [Issue title]` のようなタイトルを付け、一方が他方の完了を待つ関係にある場合は `blocked by` を設定します。機能全体に関する議論は元の Issue に集約し、分割した実装 Issue は実作業の進捗追跡に使用します。Issue を分割することには以下のメリットがあります。
 
-1. Issue ごとに DRI が 1 人だけになる。
-1. ワークフローラベルとヘルスステータスがより関連性を持つ。
-1. より正確に Issue を重み付けできる。
-1. 1 つの実装を別の実装のブロッカーとしてマークできる。
-1. 各機能グループがどの作業を取り上げられるかが見やすくなる。
-1. 複数のマイルストーンにまたがって機能作業をスケジュールできる。
-1. チームメンバーが[グループワークフローボード](https://gitlab.com/groups/gitlab-org/-/boards/4876910?label_name[]=group%3A%3Apipeline%20security)から作業を選択する際、どの Issue がどのコンポーネントに関連するかが単純になる。
+1. Issue ごとに DRI が 1 人に定まる。
+1. ワークフローラベルやヘルスステータスが実態を正確に表すようになる。
+1. より高い精度でウェイトを見積もれる。
+1. ある実装を別の実装のブロッカーとして明示できる。
+1. 各職種（FE・BE など）が着手可能な作業を把握しやすくなる。
+1. 複数のマイルストーンにまたがって機能開発をスケジュールできる。
+1. チームメンバーが[グループワークフローボード](https://gitlab.com/groups/gitlab-org/-/boards/4876910?label_name[]=group%3A%3Apipeline%20security)から作業を選ぶ際、どの Issue がどのコンポーネントに対応するのかが一目でわかる。
 
 #### エラーバジェットの Issue
 
-ステージグループの[エラーバジェット](/handbook/engineering/error-budgets/)は、顧客とインフラのパフォーマンスに影響を与えている Issue をグループが特定し、優先順位付けするのを助けるために確立されました。
+ステージグループごとの[エラーバジェット](/handbook/engineering/error-budgets/)は、顧客やインフラのパフォーマンスに影響を与えている課題を特定し、優先順位を付けるために設けられています。
 
-[Pipeline Security グループのエラーバジェットダッシュボード](https://dashboards.gitlab.net/d/stage-groups-pipeline_security/stage-groups-pipeline-security-group-dashboard?orgId=1)は、Pipeline Security グループのエラーバジェット消費に寄与している Issue を特定するために使用されます。
+Pipeline Security グループのエラーバジェット消費の要因となっている課題の特定には、[Pipeline Security グループのエラーバジェットダッシュボード](https://dashboards.gitlab.net/d/stage-groups-pipeline_security/stage-groups-pipeline-security-group-dashboard?orgId=1)を使用します。
 
-Engineering Manager は、毎週エラーバジェットダッシュボードをレビューして、バジェットを超過しているかどうかを判断し、エラーバジェット消費に（もしあれば）何が寄与しているかを判断し、Product Manager の優先順位付けのために根本原因に対処する Issue を作成します。エラーバジェット消費に対処するために作成された Issue は、適切なラベルを使って作成され、私たちの[技術的負債プロセス](#prioritizing-technical-debt-and-deferred-ux)に従って優先順位付けされるべきです。
+Engineering Manager は毎週エラーバジェットダッシュボードを確認して、バジェット超過の有無やエラーバジェット消費の要因（該当するものがある場合）を特定し、根本原因に対処するための Issue を作成して Product Manager が優先順位を判断できるようにします。エラーバジェット消費への対策 Issue には適切なラベルを付与し、[技術的負債のプロセス](#prioritizing-technical-debt-and-deferred-ux)に従って優先順位を決定します。
 
 #### 技術的負債と Deferred UX の優先順位付け {#prioritizing-technical-debt-and-deferred-ux}
 
-私たちは、[会社のガイダンス](/handbook/engineering/development/principles/#prioritizing-technical-decisions)に従って、技術的負債と [Deferred UX](/handbook/upstream-studios/operations/#ux-labels)の優先順位を決めます。これを効果的に管理するため、私たちは、取り組む準備ができている技術的負債、Deferred UX、機能メンテナンスの Issue を「~workflow::scheduling」列で追跡することにしました。Product が、これらの Issue が私たちの将来のベロシティに与える影響を踏まえて、優先順位を決めます。私たちは、各マイルストーンで重みベースのキャパシティの一定の割合（約 30%）を、技術的負債と Deferred UX の解消に充てるよう努めます。私たちはバグを負債とは見なさず、残りの重みベースのキャパシティの一環として優先順位付けします。
+技術的負債と [Deferred UX](/handbook/upstream-studios/operations/#ux-labels) の優先順位付けは、[全社のガイダンス](/handbook/engineering/development/principles/#prioritizing-technical-decisions)に従って行います。これらを効果的に管理するため、着手可能な状態にある技術的負債、Deferred UX、および機能メンテナンスの Issue は「~workflow::scheduling」列で追跡し、将来の開発ベロシティへの影響を踏まえたうえで Product が優先順位を決定します。各マイルストーンでは、ウェイトベースのキャパシティの一定割合（約 30%）を技術的負債と Deferred UX の解消に充てることを目指します。なお、バグは技術的負債とは見なさず、残りのウェイトベースのキャパシティの中で優先順位を付けます。
 
 #### マイルストーンの成果物
 
-Engineering Manager は、以下の基準を満たす Issue に `Deliverable` ラベルを適用します：
+Engineering Manager は、以下の基準を満たす Issue に `Deliverable` ラベルを付与します。
 
-- ユーザーに見える価値を提供している
-- Issue ボードの上部近くにある（高優先度）
-- Issue がよく定義されている
+- ユーザーが目に見える価値を得られるもの
+- Issue ボードの上位に位置している（優先度が高い）
+- Issue の内容が明確に定義されている
 - UX DoD が適用されている
-- Issue が重み付けされている
-- Engineering Manager が、割り当てられたマイルストーンで作業を完了するキャパシティがあると信じている
-- チームが Issue をマイルストーンに受け入れ、~"workflow::ready for development" ステータスに移動した
+- Issue にウェイトが設定されている
+- 割り当てられたマイルストーン内で完了できるキャパシティがあると Engineering Manager が判断している
+- チームがその Issue をマイルストーンに受け入れ、~"workflow::ready for development" ステータスへ移動している
 
 #### 準備完了の定義 {#definition-of-ready}
 
-チームが作業のために Issue をマイルストーンに受け入れる前に、以下の基準を満たさなければなりません：
+チームが作業対象として Issue をマイルストーンに受け入れるには、事前に以下の基準を満たしている必要があります。
 
-- ~"type::feature" とラベル付けされた Issue は、よく記述された「なぜ」と顧客の問題を含む
-- ~"type::bug" とラベル付けされた Issue は、再現手順を含む
-- 必要であれば、デザインがデザインタブにある
-- Issue が Software Supply Chain Security:Pipeline Security エンジニアによって取り組まれる場合、[重み](/handbook/engineering/devops/create/source-code/backend/#weighting-issues)を持つ
-- デザイン提案が [UX 完了の定義（DoD）](https://docs.gitlab.com/development/contributing/merge_request_workflow/#definition-of-done)を満たす
+- ~"type::feature" ラベルが付いた Issue には、「なぜ行うのか」と顧客の課題が明確に記載されている
+- ~"type::bug" ラベルが付いた Issue には、再現手順が記載されている
+- 必要に応じて、デザインタブにデザインが添付されている
+- Software Supply Chain Security:Pipeline Security のエンジニアが担当する Issue には、[ウェイト](/handbook/engineering/devops/create/source-code/backend/#weighting-issues)が設定されている
+- デザイン提案が [UX 完了の定義 (DoD)](https://docs.gitlab.com/development/contributing/merge_request_workflow/#definition-of-done) を満たしている
 
 #### ブロックの定義 {#definition-of-blocked}
 
-`Canary` で検証できる前に別の Issue が完了することに依存する Issue は blocked と見なされ、`~workflow::blocked` ラベルが適用されるべきです。これらの Issue は、Issue の[関連 Issue セクション](https://docs.gitlab.com/ee/user/project/issues/related_issues.html#adding-a-related-issue)内でも blocked としてマークされるべきです。
+`Canary` 環境での検証を行う前に別の Issue の完了を待つ必要がある Issue はブロック状態（blocked）と見なし、`~workflow::blocked` ラベルを付与します。あわせて、Issue の[関連 Issue セクション](https://docs.gitlab.com/ee/user/project/issues/related_issues.html#adding-a-related-issue)でもブロック関係を登録します。
 
 #### フォローアップ Issue
 
-私たちは、他の Issue のフォローアップであり、作成されたのと同じマイルストーンで取り組まれている Issue に `~follow-up` ラベルを追加するプロセスを活用しています。チームが作成して `~follow-up` とラベル付けする可能性のある項目の例には、機能のスコープクリープ、コードレビューからのブロックしないリクエスト、追加の UI ポリッシュ、行えるブロックしないリファクタリング、低優先度（P2 以下）のバグ修正などがありますが、これらに限りません。
+他の Issue からの派生で作成され、かつ作成と同じマイルストーン内で対応する Issue には、`~follow-up` ラベルを付与して管理しています。チームが `~follow-up` ラベルを付けて作成する項目の例としては、機能のスコープ追加、コードレビューで出たブロッカーではない改善提案、UI の追加ブラッシュアップ、後回し可能なリファクタリング、優先度の低い（P2 以下の）バグ修正などが挙げられます。
 
 #### リリース記事チェックリスト Issue
 
-各マイルストーン中、私たちは[リリース記事チェックリスト](https://gitlab.com/gitlab-org/ci-cd/pipeline-security-group/-/issues/new?issuable_template=Release-Post-Issue) Issue を作成します。これは、チームの[リリース記事](https://docs.gitlab.com/development/documentation/release_notes/)の進捗を追跡するのに役立つようチームメンバーが使用します。私たちはチェックリスト Issue を使って、リリース記事のマージリクエストを実装 Issue へのリンク、更新されたドキュメントへのリンクと関連付け、どのエンジニアが各 Issue に取り組んでいるかをリストします。チェックリスト Issue は、このすべての情報を 1 か所で見られる場所を提供します。
+各マイルストーンでは、チームの[リリース記事](https://docs.gitlab.com/development/documentation/release_notes/)の進捗をチームメンバーが追跡できるよう、[リリース記事チェックリスト](https://gitlab.com/gitlab-org/ci-cd/pipeline-security-group/-/issues/new?issuable_template=Release-Post-Issue) Issue を作成します。このチェックリスト Issue では、リリース記事のマージリクエストと、実装 Issue へのリンク、更新されたドキュメントへのリンク、各 Issue の担当エンジニアを紐付けて一覧化します。これにより、必要な情報を 1 か所でまとめて確認できます。
 
 ### ワークフロー
 
-特に以下に記載がない限り、Software Supply Chain Security:Pipeline Security グループは標準の[エンジニアリング](/handbook/engineering/workflow/)、[製品](/handbook/product-development/how-we-work/product-development-flow/)、[プロダクトデザイン](/handbook/upstream-studios/product-design/workflow/)のワークフローに従います。
+以下に特記がない限り、Software Supply Chain Security:Pipeline Security グループは標準の[エンジニアリング](/handbook/engineering/workflow/)、[プロダクト](/handbook/product-development/how-we-work/product-development-flow/)、[プロダクトデザイン](/handbook/upstream-studios/product-design/workflow/)のワークフローに従います。
 
 #### 新しい作業の開始 {#starting-new-work}
 
-Software Supply Chain Security:Pipeline Security のチームメンバーには、[私たちのマイルストーンボード](https://gitlab.com/groups/gitlab-org/-/boards/364216?label_name[]=group%3A%3Apipeline%20security&milestone_title=Started)で **_右から左へ_** 作業を探し始めることが奨励されています。これは _「右から引く（Pulling from the right）」_ としても知られています。チームメンバーがボード上で進められる Issue がある場合は、新しい作業を始める代わりにそれを行うべきです。これには、価値を加えて Issue をボード上で進められると感じる場合、チームメンバーが割り当てられていない Issue のコードレビューを行うことも含まれます。
+Software Supply Chain Security:Pipeline Security のチームメンバーには、[マイルストーンボード](https://gitlab.com/groups/gitlab-org/-/boards/364216?label_name[]=group%3A%3Apipeline%20security&milestone_title=Started)を **_右から左へ_** 見て着手する作業を探すことが推奨されています。これは _「右から引く（Pulling from the right）」_ とも呼ばれます。ボード上で前進を手助けできる Issue がある場合は、新しい作業を始めるよりもそちらを優先します。自分が担当に割り当てられていない Issue であっても、貢献してボード上の進捗を後押しできそうであればコードレビューを行うこともこれに含まれます。
 
-具体的には、順番に以下を意味します：
+具体的には、以下の順序で対応します。
 
-- コードが staging、canary、または production に到達したことの検証を行う
-- `workflow::in review` の Issue でコードレビューを行う
-- `workflow::in development` 列にいる人のブロックを解除する
-- そして最後に、`workflow::ready for development` 列から `Deliverable` を選ぶ。
+- コードが staging、canary、または production に反映されたことの検証を行う
+- `workflow::in review` の Issue のコードレビューを行う
+- `workflow::in development` 列でブロックされているメンバーの解消を手伝う
+- 上記をすべて確認したうえで、最後に `workflow::ready for development` 列から `Deliverable` を選ぶ
 
-このプロセスの目標は WIP を減らすことです。WIP を減らすことで、私たちは「Start less, finish more（始めることを減らし、完了させることを増やす）」を強いられ、サイクルタイムも短縮されます。エンジニアは、マージリクエストの DRI は **作成者** であることを念頭に置くべきです。チームワークの重要性を強調しているからといって、[DRI が私たちの価値観で奨励されている](/handbook/people-group/directly-responsible-individuals/#dris-and-our-values)という事実を薄めるべきではありません。
+このプロセスの目的は WIP（仕掛かり作業）を減らすことです。WIP を減らすことで自然と「着手を減らし、完了を増やす（Start less, finish more）」動きになり、サイクルタイムも短縮されます。なお、マージリクエストの DRI はあくまでも **作成者** である点を忘れないでください。チームワークを重視するからといって、[GitLab のバリューで DRI が奨励されている](/handbook/people-group/directly-responsible-individuals/#dris-and-our-values)という原則が薄れるわけではありません。
 
-##### 取り上げる Deliverable Issue がもうない場合はどうするか？
+##### 着手できる Deliverable Issue が残っていない場合はどうするか？
 
-チームメンバーが「右から引ける」`Deliverable` Issue がもうない場合、チームメンバーは以下のいずれかを行えます：
+「右から引ける」`Deliverable` Issue がもう残っていない場合、チームメンバーは以下のいずれかに取り組めます。
 
-- `workflow::ready for development` と `SSCS::P2` ラベルの付いた Issue を引き受ける。
-- 今後のマイルストーンに備えるのを助けるため、`workflow::planning breakdown` と `needs weight` ラベルの付いた Issue を洗練する。
-- 興味のある技術的負債や手の届きやすい Issue に取り組む機会を持つ。これらの Issue は、成果物として計画されるほどの優先度がないことが多いため、エンジニアにはキャパシティがあるときにこれらの Issue にプロアクティブに取り組むことが奨励されます。
+- `workflow::ready for development` と `SSCS::P2` ラベルが付いた Issue を引き受ける。
+- 今後のマイルストーンの準備を進めるため、`workflow::planning breakdown` と `needs weight` ラベルが付いた Issue のリファインメントを行う。
+- 関心のある技術的負債や取り組みやすい改善 Issue（low-hanging fruit）に着手する。こうした Issue は成果物（Deliverable）として計画されるほどの優先度が付かないことが多いため、キャパシティに余裕があるときに主体的に取り組むことが推奨されます。
 
 ##### 優先順位
 
-私たちは一連のラベルを使って、マイルストーンで最も優先度の高い Issue を示します。
+マイルストーン内で優先度の高い Issue を示すために、一連のラベルを使用しています。
 
-- 当該マイルストーンの最優先事項は、`Deliverable` と `SSCS::P1` とラベル付けされた Issue です。
-- `bug::vulnerability` ラベルの付いた `Deliverable` Issue もある場合、それらは他の成果物よりも最優先されるべきです。
-- 私たちは `SSCS::P2` と `SSCS::P3` ラベルを使って、将来のマイルストーンの成果物のために計画された Issue を優先順位付けします。
+- 各マイルストーンにおける最優先事項は、`Deliverable` および `SSCS::P1` ラベルが付いた Issue です。
+- `Deliverable` の中に `bug::vulnerability` ラベルも付いた Issue がある場合は、他のどの成果物よりも最優先で対応します。
+- 将来のマイルストーンの成果物として計画されている Issue の優先順位付けには、`SSCS::P2` および `SSCS::P3` ラベルを使用します。
 
-チームメンバーが特定の Issue を `Deliverable` またはより高い優先度と見なすべきだと考える場合、議論して決定できる Issue で製品とエンジニアリングのマネージャーをピングすることが奨励されます。`Deliverable` ラベルの対象として検討されるには、Issue が重み付きで洗練されている必要があることに注意してください。
+特定の Issue を `Deliverable` にすべき、または優先度を引き上げるべきだと考える場合、チームメンバーは該当 Issue 上で Product Manager と Engineering Manager にメンションして議論・判断を仰ぐことが推奨されます。なお、`Deliverable` ラベルの対象として検討するには、Issue のリファインメントとウェイト設定が完了している必要があります。
 
 #### コードレビュー
 
@@ -274,29 +274,29 @@ Product Designer は、自ら構築、変更する UI コンポーネントも�
 
 #### Issue ヘルスステータスの定義
 
-- **On Track** - この Issue が現在のマイルストーンで完了して稼働すると確信している。[ここからは下り坂](https://basecamp.com/shapeup/3.4-chapter-13#work-is-like-a-hill)である。
-- **Needs Attention** - 放置すると Issue が目標のリリースを逃すことになる懸念、新たな複雑さ、未回答の質問がある。週内に `On Track` に戻すためにコラボレーションが必要。
-  - 項目をこのステータスに移動する場合は、Issue で、項目の停滞を解消して `On Track` ステータスに戻すのを助けられると思う個人をメンションしてください。
-- **At Risk** - 現在の状態の Issue は計画されたリリースに間に合わず、今日中に `On Track` に戻すために即座の対応が必要。
-  - 項目をこのステータスに移動する場合は、Slack の [#g_pipeline-security](https://gitlab.slack.com/archives/CPANF553J) チャンネルに投稿することを検討してください。項目の停滞を解消して `On Track` ステータスに戻すためにできることがあれば、メッセージに含めるようにしてください。
-  - 注： 現在のマイルストーンで項目を軌道に戻すためにできることが何もない可能性があります。その場合は、それに気づき次第できるだけ早くマネージャーに知らせてください。
+- **On Track** - 現在のマイルストーン内で完了しリリースできる確信がある状態。あとは[山を下るだけ（方針が固まり実装を進めるだけ）](https://basecamp.com/shapeup/3.4-chapter-13#work-is-like-a-hill)の状態です。
+- **Needs Attention** - 放置すると目標リリースに間に合わなくなる懸念事項、新たな複雑さ、または未解決の疑問がある状態。今週中に `On Track` へ戻すために協力が必要です。
+  - このステータスに変更する際は、停滞を解消して `On Track` に戻すうえで力を貸してくれそうなメンバーに Issue 上でメンションしてください。
+- **At Risk** - 現状のままでは予定リリースに間に合わず、今日中に `On Track` へ戻すための即時対応が必要な状態。
+  - このステータスに変更する際は、Slack の [#g_pipeline-security](https://gitlab.slack.com/archives/CPANF553J) チャンネルへの投稿を検討してください。停滞を解消して `On Track` に戻すためにできることがあれば、メッセージに添えてください。
+  - 注: 現在のマイルストーン内で軌道に戻す手立てが残っていないケースもあり得ます。その場合は、判明した時点で速やかにマネージャーへ知らせてください。
 
 #### Issue の進捗アップデート {#issue-progress-updates}
 
-エンジニアが Issue に積極的に取り組んでいる（現在のマイルストーンで ~workflow::"In dev" 以降のワークフロー）か、割り当てられた Issue について共有すべき重要な詳細がある場合、そのエンジニアは週末の要約を提供するために、Issue にトップレベルのコメントとしてステータスアップデートを残します。
+エンジニアが現在 Issue の作業を進めている場合（現在のマイルストーンで ~workflow::"In dev" 以降のステータスにある場合）、または担当 Issue について共有すべき重要な情報がある場合は、週次のまとめとして Issue にトップレベルコメントで進捗アップデートを残します。
 
-ステータスコメントには以下を含めるべきです：
+進捗コメントには以下の内容を含めることを推奨します。
 
-- 更新されたヘルスステータス
-- ブロッカーがあれば
-- 達成されたことについてのメモ
-- レビューが始まったかどうか
-- エンジニアが有益と感じるその他の情報
-- アップデートで EM を cc する
+- 最新のヘルスステータス
+- ブロッカー（ある場合）
+- 完了した作業のメモ
+- レビューが開始されているかどうか
+- その他、共有しておくと有益だと判断した情報
+- コメント内で EM に cc（メンション）を付ける
 
-複数の人が Issue に取り組んでいる場合は、これがフロントエンドかバックエンドのアップデートかも含めます。Issue に関連する各 MR のアップデートをアップデートコメントに含めるべきです。エンジニアはこのときに Issue の[ヘルスステータス](https://docs.gitlab.com/ee/user/project/issues/#health-status)も更新すべきです。
+1 つの Issue に複数人で取り組んでいる場合は、フロントエンドとバックエンドのどちらの進捗かも明記します。また、その Issue に紐付く各 MR の進捗も含めてください。あわせて、このタイミングで Issue の[ヘルスステータス](https://docs.gitlab.com/ee/user/project/issues/#health-status)も更新します。
 
-このアップデートは特定の形式に従う必要はありません。形式のいくつかのアイデア：
+フォーマットは厳密に決まっているわけではありませんが、以下のような形式が参考になります。
 
 ```text
 Health status: (On track|Needs attention|At risk)
@@ -320,44 +320,44 @@ What's left to be done:
 1. !MyMR3
 ```
 
-このアプローチにはいくつかのメリットがあります：
+このアプローチには以下のようなメリットがあります。
 
-- チームメンバーが、Issue をボード上で進めるために何ができるかをより良く特定できる
-- アイデアがあれば他のエンジニアが関与して協働する機会を作る
-- ステータスアップデートを残すことは、質問をして議論を始める良いきっかけになる
-- より広い GitLab コミュニティが製品開発をより簡単に追える
-- レトロスペクションの場合に備えて、Issue が遭遇した障害の履歴がすぐに利用できる
-- 製品とエンジニアリングのマネージャーが作業の進捗をより簡単に把握できる
+- ボード上で Issue を前に進めるために何を手伝えるかを、他のチームメンバーが判断しやすくなる
+- アイデアを持つ他のエンジニアが議論に加わり、協力するきっかけになる
+- 進捗を書き残すことが、疑問点を質問したり議論を始めたりする良い機会になる
+- より広い GitLab コミュニティがプロダクト開発の状況をより追いやすくなる
+- 振り返り（レトロスペクティブ）を行う際に、直面した障害の経緯をすぐに確認できる
+- Product Manager と Engineering Manager が作業の進捗を把握しやすくなる
 
-いくつかのメモ／提案：
+補足とヒント:
 
-- 特別な状況を除き、私たちは通常、エンジニアが週に少なくとも 1 回ステータスアップデートを残すことを期待します
-- 理想的には、混乱を最小限に抑えるため、ステータスアップデートはエンジニアのワークフローの論理的な部分で行われます
-- アップデートが毎週同じ時刻／曜日に行われる必要はありません
-- 一般的に、アップデートを残す論理的なタイミングがあれば、それが最適なタイミングです
-- エンジニアには、Issue に取り組む中で技術的なメモや考えを集めたり「考えを声に出す」場所として、これらのアップデートを使うことが奨励されます
+- 特別な事情がない限り、エンジニアは少なくとも週に 1 回は進捗アップデートを残すことが期待されます
+- 作業の中断を最小限にするため、自身のワークフローの中で区切りの良いタイミングで記入するのが理想です
+- 毎週決まった曜日や時刻に投稿する必要はありません
+- 基本的に、進捗を残しやすい自然な区切りのタイミングが最適なタイミングです
+- 作業を進める中での技術的なメモや思考の整理（考えを書き出す場）としても、このアップデートを積極的に活用してください
 
-#### フィーチャーフラグの背後にある変更の監視
+#### フィーチャーフラグ配下の変更の監視
 
-[GitLab でフィーチャーフラグを使って開発する](https://docs.gitlab.com/ee/development/feature_flags/)ためにドキュメント化された手順に加えて、Software Supply Chain Security:Pipeline Security のエンジニアは、可能な場合、ダッシュボードとログを使って、変更がインフラに与える影響を監視します。フィーチャーフラグによりエンジニアは本番環境でのコードを完全に制御できるため、変更が本番インフラに与える影響を監視するオーナーシップも取れます。変更を監視するため、私たちはこの[役立つダッシュボードのセレクション](/handbook/engineering/monitoring/#selection-of-useful-dashboards-from-the-monitoring)、特に本番環境での変更を監視するための [Rails コントローラーダッシュボード](https://dashboards.gitlab.net/d/web-rails-controller/web-rails-controller)（社内のみ）を使います。私たちが評価する指標には、変更の期待される影響と Issue で指摘された考慮事項に応じて、レイテンシ、スループット、CPU 使用率、メモリ使用率、データベース呼び出しが含まれます。
+[GitLab におけるフィーチャーフラグを使った開発](https://docs.gitlab.com/ee/development/feature_flags/)に記載されている手順に加え、Software Supply Chain Security:Pipeline Security のエンジニアは可能な限りダッシュボードやログを用いて、自身の変更がインフラに与える影響を監視します。フィーチャーフラグを使うことで本番環境でのコードの挙動をエンジニア自身が完全に制御できるため、変更が本番インフラに与える影響の監視についても主体的にオーナーシップを持てます。変更の監視には[監視用の便利なダッシュボード集](/handbook/engineering/monitoring/#selection-of-useful-dashboards-from-the-monitoring)、特に本番環境での変更監視には [Rails コントローラーダッシュボード](https://dashboards.gitlab.net/d/web-rails-controller/web-rails-controller)（社内専用）を使用します。変更で想定される影響や Issue で指摘された考慮事項に応じて、レイテンシ、スループット、CPU 使用率、メモリ使用率、データベース呼び出し回数などの指標を評価します。
 
-このプロセスの目標は、変更が本番インフラに与える可能性のある時間を可能な限り小さなウィンドウに減らすことです。このプロセスの副次的なメリットは、私たちの監視ツールへのエンジニアの精通を高め、変更がインフラ指標に関連してどんな結果をもたらすかを予測することについてより多くの経験を積むことです。
+このプロセスの目標は、変更が本番インフラに悪影響を及ぼし得る時間を最小限に抑えることです。副次的なメリットとして、エンジニアが監視ツールに習熟し、変更がインフラ指標にどのような結果をもたらすかを予測する経験を深められます。
 
 #### Issue のクローズ
 
-エンジニアが Issue について[完了の定義](https://docs.gitlab.com/ee/development/contributing/merge_request_workflow.html#definition-of-done)が満たされていることを確認した後、Issue をクローズする責任はそのエンジニアにあります。Issue が完了したことを検証する責任のあるエンジニアは、その Issue の DRI であるエンジニア、または Issue の作業を完了する最終マージリクエストの DRI であるエンジニアです。
+Issue が[完了の定義](https://docs.gitlab.com/ee/development/contributing/merge_request_workflow.html#definition-of-done)を満たしていることを確認したエンジニアが、責任を持ってその Issue をクローズします。完了確認の責任を持つのは、その Issue の DRI であるエンジニア、またはその Issue の作業を完了させる最終マージリクエストの DRI であるエンジニアです。
 
-#### コミュニティ貢献のための Issue
+#### コミュニティコントリビューションの Issue
 
-私たちは、コード、ドキュメント、UX など、何らかの形で GitLab に貢献することに興味のあるすべての人にとって歓迎される環境を作りたいと考えています。
+コード、ドキュメント、UX など、どのような形であれ GitLab へのコントリビュートに関心を持ってくれたすべての人を温かく迎える環境を作りたいと考えています。
 
-[コミュニティ貢献者](https://about.gitlab.com/community/contribute/)が作成したマージリクエストで Issue が解決されている場合、Engineering Manager はより良く追跡するために、関連する Issue を自分自身に割り当てます。Engineering Manager は、マージリクエストプロセスを通じてコミュニティ貢献者をコーチングするのを助けるか、そのコーチングをチームメンバーのエンジニアに委任する責任があります。
+[コミュニティコントリビューター](https://about.gitlab.com/community/contribute/)が作成したマージリクエストによって Issue の解決が進められている場合、状況を確実に把握できるよう Engineering Manager が関連 Issue を自分自身に割り当てます。Engineering Manager は、マージリクエストのプロセスを通じてコミュニティコントリビューターをサポート（コーチング）するか、チームメンバーのエンジニアにそのサポートを委任する責任を担います。
 
 ### ラベル
 
 #### カテゴリーラベル
 
-Pipeline Security グループは、以下に説明する製品マーケティングカテゴリーをサポートします：
+Pipeline Security グループは、以下のプロダクトマーケティングカテゴリーを担当しています。
 
 | ラベル                 | |  | | |
 | ----------------------| -------| ----|------------| ---|
@@ -368,11 +368,11 @@ Pipeline Security グループは、以下に説明する製品マーケティ�
 
 | ラベル                 | |  | 説明 |
 | ----------------------| -------| ----|------------|
-| `CI job token` | [Issue](https://gitlab.com/groups/gitlab-org/-/issues/?sort=updated_desc&state=opened&label_name%5B%5D=CI%20job%20token) | [MR](https://gitlab.com/gitlab-org/gitlab/-/merge_requests?scope=all&state=opened&label_name[]=CI%20job%20token) | Build 環境で利用可能な `CI_JOB_TOKEN` を取り巻く機能に関連する。 |
-| `secrets storage` | [Issue](https://gitlab.com/gitlab-org/gitlab/-/issues/?sort=popularity&state=opened&label_name%5B%5D=secrets%20storage) | [MR](https://gitlab.com/gitlab-org/gitlab/-/merge_requests?scope=all&state=opened&label_name[]=secrets%20storage) | Build 環境での、シークレットストレージプロバイダーとの統合を含むシークレットマネージャーの使用を取り巻く機能に関連する。 |
-| `external authentication` | [Issue](https://gitlab.com/groups/gitlab-org/-/issues/?sort=updated_desc&state=opened&label_name%5B%5D=external%20authentication) | [MR](https://gitlab.com/gitlab-org/gitlab/-/merge_requests?scope=all&state=opened&label_name[]=external%20authentication) | Build 環境で利用可能な外部認証用のトークンを取り巻く機能に関連する。 |
-| `SLSA` | [Issue](https://gitlab.com/groups/gitlab-org/-/issues/?sort=updated_desc&state=opened&label_name%5B%5D=SLSA) | [MR](https://gitlab.com/gitlab-org/gitlab/-/merge_requests?scope=all&state=opened&label_name[]=SLSA) | [Supply-chain Levels for Software Artifacts (SLSA)](https://slsa.dev/)の機能に関連する。 |
-| `ID tokens` | [Issue](https://gitlab.com/gitlab-org/gitlab/-/issues/?sort=popularity&state=opened&label_name%5B%5D=ID%20tokens) | [MR](https://gitlab.com/gitlab-org/gitlab/-/merge_requests?scope=all&state=opened&label_name[]=ID%20tokens) | ID トークン（`id_token`）の使用を取り巻く機能に関連する。ID トークンは GitLab CI/CD ジョブに追加できる JSON Web Token（JWT）である。サードパーティサービスとの OIDC 認証に使用できる。 |
+| `CI job token` | [Issue](https://gitlab.com/groups/gitlab-org/-/issues/?sort=updated_desc&state=opened&label_name%5B%5D=CI%20job%20token) | [MR](https://gitlab.com/gitlab-org/gitlab/-/merge_requests?scope=all&state=opened&label_name[]=CI%20job%20token) | ビルド環境で利用可能な `CI_JOB_TOKEN` に関する機能。 |
+| `secrets storage` | [Issue](https://gitlab.com/gitlab-org/gitlab/-/issues/?sort=popularity&state=opened&label_name%5B%5D=secrets%20storage) | [MR](https://gitlab.com/gitlab-org/gitlab/-/merge_requests?scope=all&state=opened&label_name[]=secrets%20storage) | ビルド環境におけるシークレットマネージャーの利用（シークレットストレージプロバイダーとの連携を含む）に関する機能。 |
+| `external authentication` | [Issue](https://gitlab.com/groups/gitlab-org/-/issues/?sort=updated_desc&state=opened&label_name%5B%5D=external%20authentication) | [MR](https://gitlab.com/gitlab-org/gitlab/-/merge_requests?scope=all&state=opened&label_name[]=external%20authentication) | ビルド環境で利用可能な外部認証用トークンに関する機能。 |
+| `SLSA` | [Issue](https://gitlab.com/groups/gitlab-org/-/issues/?sort=updated_desc&state=opened&label_name%5B%5D=SLSA) | [MR](https://gitlab.com/gitlab-org/gitlab/-/merge_requests?scope=all&state=opened&label_name[]=SLSA) | [Supply-chain Levels for Software Artifacts (SLSA)](https://slsa.dev/)に関する機能。 |
+| `ID tokens` | [Issue](https://gitlab.com/gitlab-org/gitlab/-/issues/?sort=popularity&state=opened&label_name%5B%5D=ID%20tokens) | [MR](https://gitlab.com/gitlab-org/gitlab/-/merge_requests?scope=all&state=opened&label_name[]=ID%20tokens) | ID トークン（`id_token`）の利用に関する機能。ID トークンは GitLab CI/CD ジョブに付与できる JSON Web Token (JWT) であり、サードパーティサービスとの OIDC 認証に使用できる。 |
 
 ### ミーティング
 
@@ -384,33 +384,33 @@ Pipeline Security グループは、以下に説明する製品マーケティ�
 
 #### 非同期スタンドアップ
 
-私たちは非同期スタンドアップのために、Slack と統合された [geekbot](https://geekbot.com/)を使います。スタンドアップの目的は、各自が何に取り組んでいるかをチームに知らせ続け、ブロッカーを表面化させて取り除けるようにすることです。スタンドアップボットは火曜日と金曜日のチームメンバーの現地時間午前 10 時に実行され、3 つの質問をします：
+非同期スタンドアップには、Slack と連携した [geekbot](https://geekbot.com/)を使用しています。スタンドアップの目的は、各自が取り組んでいる作業をチーム内で共有し、ブロッカーを早期に可視化して解消できるようにすることです。スタンドアップボットは火曜日と金曜日の現地時間午前 10 時に実行され、以下の 3 つを質問します。
 
-1. 前回のアップデートから何をしましたか？
-2. 現在何に取り組んでいますか？
-3. 進捗をブロックしているものはありますか？
+1. 前回のアップデート以降に完了したことは何ですか？
+2. 現在取り組んでいることは何ですか？
+3. 進捗の妨げになっていること（ブロッカー）はありますか？
 
-毎週、チームメンバーは現在のマイルストーンに割り当てられた Issue について簡潔なアップデートを共有します。
-アップデートは [Issue の進捗アップデート](#issue-progress-updates)ガイドラインに従ってコメントの形で Issue に共有されます。
-Engineering Manager が翌月曜日にグループの週次アップデートを公開できるよう、これらは金曜日（または週の最終営業日）に投稿すべきです。
+毎週、チームメンバーは現在のマイルストーンで担当している Issue について簡潔な進捗を共有します。
+進捗は [Issue の進捗アップデート](#issue-progress-updates)のガイドラインに従い、該当 Issue へのコメントとして共有します。
+Engineering Manager が翌月曜日にグループの週次アップデートを公開できるよう、金曜日（またはその週の最終稼働日）に投稿することが推奨されます。
 
 #### 非同期月次レトロスペクティブ {#async-monthly-retrospectives}
 
-私たちは月次レトロスペクティブのために、[このプロジェクト](https://gitlab.com/gl-retrospectives/sscs/pipeline-security/-/issues)の GitLab Issue を使います。Issue は現在のマイルストーンの終わりごろに自動的に作成されます。月次レトロスペクティブ Issue の目的は、マイルストーンを振り返り、何がうまくいったか、何があまりうまくいかなかったか、何をより良くできるかについて話すことです。
-レトロスペクティブ Issue に項目を追加するのにマイルストーンの終わりまで待つ代わりに、私たちはチームメンバーに月を通じてコメントを追加することを奨励しています。毎週金曜日に Issue に項目を追加するのを思い出させる Slack リマインダーが #g_pipeline-security チャンネルにあります。
+月次レトロスペクティブには、[こちらのプロジェクト](https://gitlab.com/gl-retrospectives/sscs/pipeline-security/-/issues)の GitLab Issue を使用します。この Issue は現在のマイルストーンの終盤に自動作成されます。月次レトロスペクティブ Issue の目的は、マイルストーンを振り返り、うまくいったこと、うまくいかなかったこと、今後改善できることについて話し合うことです。
+マイルストーンの終わりまで待ってからまとめて書き込むのではなく、月間を通じて随時コメントを追加していくことを推奨しています。記入忘れを防ぐため、毎週金曜日に #g_pipeline-security チャンネルへ Slack リマインダーが届くよう設定しています。
 
-レトロスペクティブのコメントの分析と実行可能な知見の抽出の支援については、私たちの[レトロスペクティブ要約用 AI プロンプト](/handbook/engineering/development/sec/security-platform/secrets-manager/ai-prompts/#retrospective-summary)を参照してください。
+レトロスペクティブのコメントを分析して具体的なアクションにつながる知見を抽出する際には、[レトロスペクティブ要約用 AI プロンプト](/handbook/engineering/development/sec/security-platform/secrets-manager/ai-prompts/#retrospective-summary)を活用できます。
 
-## 私たちとの協働方法
+## 当チームとの連携方法
 
-### Issue について
+### Issue での連絡
 
-Pipeline Security グループが取り組む Issue には、グループラベル ~"group::pipeline security" が付きます。DevOps ツールチェーンの SSCS ステージに貢献する Issue には、~"devops::software supply chain security" ラベルが付きます。
+Pipeline Security グループが担当する Issue には ~"group::pipeline security" のグループラベルが付与されます。また、DevOps ツールチェーンの SSCS ステージに関連する Issue には ~"devops::software supply chain security" ラベルが付与されます。
 
-特定の対象者がいる場合は、Issue で `@mention` でチームメンバーをタグ付けできます。グループ全体の注意を引く必要がある場合は、`@gitlab-com/pipeline-security-group` をタグ付けすると、チーム全体に通知されます。
+特定のメンバーに連絡したい場合は、Issue 内で `@mention` を使ってメンションできます。グループ全体に知らせたい場合は、`@gitlab-com/pipeline-security-group` にメンションするとチーム全員に通知されます。
 
 ## AI プロンプト
 
-私たちは、日々の一般的なタスクを支援するために GitLab Duo で使うように設計された AI プロンプトのコレクションを維持しています。これらのプロンプトは、私たちのチーム固有のワークフローとプロセスに合わせて調整されています。
+日々の定常業務を効率化するため、GitLab Duo で利用できる AI プロンプト集を整備しています。これらのプロンプトは、当チーム固有のワークフローやプロセスに合わせて調整されています。
 
 - [Secrets Manager グループ向け AI プロンプト](/handbook/engineering/development/sec/security-platform/secrets-manager/ai-prompts/)

@@ -11,329 +11,329 @@ lastmod: "2026-10-30T14:17:26-04:00"
 
 ## クイックリンク {#quick-links}
 
-* GitLab のサステナビリティについてさらに学ぶには、[LevelUp](https://levelup.edcast.com/insights/ECL-627ad07b-b21d-4044-a109-34b12e711988)および [ハンドブック](/handbook/legal/esg/esg-training/)で提供されているサステナビリティトレーニングコースを受講してください
-* [#sustainability-esg](https://gitlab.enterprise.slack.com/archives/CPWSJBCDP) Slack チャンネルに参加して、最新情報をフォローし、質問し、フィードバックを提供してください
-* 顧客が ESG 関連の質問をしていますか？ 以下の [お客様の ESG 質問へのサポートリクエスト](#requesting-support-with-customer-esg-questions)のセクションで概説された手順に従ってください
+* GitLab のサステナビリティについてさらに学ぶには、[LevelUp](https://levelup.edcast.com/insights/ECL-627ad07b-b21d-4044-a109-34b12e711988) および[ハンドブック](/handbook/legal/esg/esg-training/)で提供されているサステナビリティトレーニングコースを受講してください
+* [#sustainability-esg](https://gitlab.enterprise.slack.com/archives/CPWSJBCDP) Slack チャンネルに参加して、最新情報の確認や質問、フィードバックの共有にご活用ください
+* 顧客から ESG 関連の質問を受けましたか？以下の[顧客からの ESG に関する質問へのサポート依頼](#requesting-support-with-customer-esg-questions)セクションに記載された手順に従ってください
 * [サステナビリティプログラム](#esg--sustainability-programs)
 
-**企業のサステナビリティ** とは、社会的、環境的、経済的な進歩を遂げる際に、ビジネスがどのように運営されているかのあらゆる側面を考慮した戦略を実装することで、長期的なステークホルダー価値を高めるビジネスのアプローチです。
+**コーポレートサステナビリティ**とは、社会・環境・経済の発展を図るうえで事業運営のあらゆる側面を考慮した戦略を実行し、長期的なステークホルダー価値を高めるビジネスアプローチです。
 
-**ESG** は Environmental（環境）、Social（社会）、Governance（ガバナンス）の略で、ビジネスや企業への投資のサステナビリティと倫理的なインパクトを測定する際の 3 つの主要な要素を指します。
+**ESG** は Environmental（環境）、Social（社会）、Governance（ガバナンス）の頭字語であり、事業や企業への投資における持続可能性と倫理的インパクトを評価する際の 3 つの主要要素を指します。
 
-GitLab では、サステナビリティと ESG を互換的に使用します。どちらの用語も私たちの仕事に関連しており、やり取りするオーディエンスに応じて、それぞれが異なる目的を果たします。
+GitLab では「サステナビリティ」と「ESG」をほぼ同義で使用しています。いずれも私たちの業務に関わる重要な概念であり、対話する相手（オーディエンス）に応じてそれぞれの言葉を使い分けています。
 
 ## チームの概要とビジョン {#team-overview--vision}
 
-Sustainability [チーム](/job-description-library/legal-and-corporate-affairs/environmental-social-governance/)は、責任あるビジネス慣行と ESG 規制コンプライアンスを推進・統合することで、GitLab のコーポレートサステナビリティ戦略とプログラムを作成・維持します。
+Sustainability [チーム](/job-description-library/legal-and-corporate-affairs/environmental-social-governance/)は、責任ある事業慣行と ESG 規制へのコンプライアンスを推進・統合することで、GitLab のコーポレートサステナビリティ戦略および各種プログラムを策定・運営しています。
 
-Sustainability チームは、顧客、投資家、チームメンバーを含むステークホルダーの期待を理解するために、強固な社内外の関係を構築・維持します。このエンゲージメントにより、私たちは株主とチームメンバーの期待に応えながら、顧客中心で取引しやすい存在であり続けられます。
+また、顧客、投資家、チームメンバーをはじめとするステークホルダーの期待を把握するため、社内外との強固な関係性を構築・維持しています。こうした対話を通じて、株主やチームメンバーの期待に応えながら、顧客中心で取引しやすい企業であり続けることができます。
 
-Sustainability チームには 2 つの主要な機能と、それに対応する 4 つのプログラムがあります:
+Sustainability チームは 2 つの主要機能と、それに対応する 4 つのプログラムで構成されています:
 
 ### コンプライアンス・レポーティング・気候アクション {#compliance-reporting--climate-action}
 
-* [**コンプライアンスとレポーティング**](#compliance--reporting): 顧客および見込み顧客の ESG 関連の質問票、提案依頼、サステナビリティの契約条項を管理します。年次のサステナビリティレポートと外部保証プロセスを主導します。グローバルな ESG 規制をモニタリングし、適用される ESG 規制へのコンプライアンスの文化を GitLab で前進させるために、クロスファンクショナルに取り組みます。投資家向けの ESG 格付け機関に対応し、ピアの間で競争力のある ESG スコアを維持します。
+* [**コンプライアンスとレポーティング**](#compliance--reporting): 顧客および見込み顧客からの ESG 関連質問票、提案依頼書（RFP）、サステナビリティに関する契約条項に対応します。年次サステナビリティレポートの発行と第三者保証プロセスを主導します。世界の ESG 規制動向をモニタリングし、適用される ESG 規制を遵守する文化を社内に根付かせるため部門横断で連携します。また、投資家向けの ESG 評価機関に対応し、同業他社と比較して競争力のある ESG スコアを維持します。
 
-* [**気候アクション**](#climate-action): 戦略的な気候プログラムを特定・実行します。これには、GitLab の温室効果ガスインベントリの年次測定、排出削減目標の設定、Procurement と連携したサステナブルなサプライヤープログラムの運営、ビジネス全体での排出削減機会の特定、高品質なカーボンクレジットの購入が含まれます。GitLab の環境サステナビリティへのコミットメントに関連する、チームメンバーおよび顧客とのコミュニケーションを管理します。
+* [**気候アクション**](#climate-action): 戦略的な気候変動対策プログラムを企画・実行します。具体的には、GitLab の温室効果ガス（GHG）インベントリの年次算定、排出量削減目標の設定、Procurement 部門と連携したサステナブル調達プログラムの運営、事業全体での排出削減機会の特定、および高品質なカーボンクレジットの購入を行います。あわせて、環境サステナビリティに対する GitLab の取り組みについて、チームメンバーおよび顧客向けの情報発信を担います。
 
 ### ソーシャルインパクト {#social-impact}
 
-* [**GiveLab**](#givelab): GiveLab は GitLab のチームメンバーボランティアプログラムで、通年のボランティア活動、GiveLab 30 days of Impact（年次の全社的ボランティアキャンペーン）、GiveLab Champions Program が含まれます。ボランティア活動は、社会的なつながりを通じて信頼を築く効果的な方法です。これは、個人とチームのより高いモチベーション、そしてより大きなクロスファンクショナルな協働につながります。
+* [**GiveLab**](#givelab): GitLab のチームメンバー向けボランティアプログラムであり、通年のボランティア活動、年次の全社ボランティアキャンペーン「GiveLab 30 Days of Impact」、および「GiveLab Champions Program」が含まれます。ボランティア活動は社会的なつながりを通じて信頼関係を築く有効な手段であり、個人とチームの意欲向上や部門横断のコラボレーション活性化につながります。
 
-* [**GitLab for Non-Profits**](#gitlab-for-non-profits): GitLab の現物寄付プログラムです。チームメンバーおよび顧客との社会的インパクトに関するコミュニケーションを管理し、GitLab の ESG 目標を前進させ、非営利コミュニティへのコミットメントを示すことでブランドの評判を高めるための、戦略的な非営利パートナーシップを構築します。
+* [**GitLab for Non-Profits**](#gitlab-for-non-profits): GitLab の製品現物寄付（インカインド寄付）プログラムです。チームメンバーや顧客に向けた社会的インパクトに関する情報発信を担うとともに、非営利団体との戦略的パートナーシップを築くことで GitLab の ESG 目標を推進し、非営利コミュニティへの貢献姿勢を示してブランド評価の向上につなげます。
 
 ## サステナビリティ戦略 {#sustainability-strategy}
 
-GitLab のサステナビリティ戦略は、すべてのステークホルダーに永続的な価値を生み出しながら、顧客のために結果を届けるという私たちのコミットメントによって推進されています。私たちの会社が成長するにつれ、イノベーションを推進しよりサステナブルな未来に貢献するためにビジネス全体にサステナビリティを統合するという私たちのコミットメントも高まりました。私たちは引き続きステークホルダーとパートナーシップを組み、顧客、パートナー、投資家、チームメンバー、コミュニティのために価値を生み出す新たな機会を切り開いていきます。
+GitLab のサステナビリティ戦略の原動力は、すべてのステークホルダーに持続的な価値を生み出しながら顧客に成果を届けるという私たちのコミットメントにあります。企業の成長に伴い、事業全体にサステナビリティを組み込んでイノベーションを推進し、より持続可能な未来に貢献するという決意もいっそう強まりました。今後もステークホルダーと緊密に連携し、顧客、パートナー、投資家、チームメンバー、そして地域社会に価値をもたらす新たな機会を切り拓いていきます。
 
-これらのマテリアルなトピックが、私たちの戦略のもとでのプログラム、ポリシー、施策を推進します。私たちのダブルマテリアリティ評価により、テーマごとに整理された以下の主要なサステナビリティのトピックへの注力が妥当であると裏付けられました:
+こうした重要課題（マテリアルなトピック）をもとに、戦略配下のプログラム、ポリシー、各種イニシアチブを推進しています。ダブルマテリアリティ評価の結果、テーマ別に整理された以下の主要なサステナビリティ課題に注力することの妥当性が裏付けられました:
 
 信頼と透明性: 情報セキュリティとデータプライバシー、責任ある製品開発、ビジネス倫理
 
-地球: 気候アクション
+地球環境: 気候アクション
 
-人々とコミュニティ: タレントとエンゲージメント、ダイバーシティ・インクルージョン・ビロンギング、ソーシャルインパクト
+人とコミュニティ: 人材とエンゲージメント、ダイバーシティ・インクルージョン・ビロンギング（DIB）、ソーシャルインパクト
 
 ## サステナビリティの監督体制 {#sustainability-oversight}
 
-取締役会: Nominating and Corporate Governance Committee が、企業の責任とサステナビリティに関する会社のプログラムを監督します。サステナビリティのトピックは、年に少なくとも 2 回、本委員会でレビューされ、必要に応じて取締役会全体でもレビューされます。
+取締役会: 指名・コーポレートガバナンス委員会（Nominating and Corporate Governance Committee）が、企業の社会的責任およびサステナビリティに関する全社プログラムを監督します。サステナビリティに関する議題は、少なくとも年 2 回は同委員会で審議され、必要に応じて取締役会全体でも審議されます。
 
-サステナビリティのリーダーシップ: Senior Director of Sustainability は、継続的に Chief Legal Officer（CLO）兼 Head of Corporate Affairs に報告し、必要に応じて GitLab のシニアエグゼクティブに最新情報を伝えます。
+サステナビリティのリーダーシップ: Senior Director of Sustainability は、Chief Legal Officer（CLO）兼 Head of Corporate Affairs に継続的に報告を行い、必要に応じて GitLab の経営陣に最新状況を共有します。
 
-アドバイザリー委員会: GitLab の Senior Director of Sustainability は、社内の Sustainability Advisory Committee を運営します。この委員会は、サステナビリティの目標についてフィードバックを提供し、ビジネス全体にサステナビリティの情報を伝え、規制および自主的なサステナビリティレポートを支援する、クロスファンクショナルなリーダーシップグループです。
+アドバイザリー委員会: GitLab の Senior Director of Sustainability は、社内の Sustainability Advisory Committee を運営しています。この委員会は部門横断のリーダー層で構成され、サステナビリティ目標に対するフィードバックの提供、社内全体へのサステナビリティ情報の周知、および法定・任意のサステナビリティ情報開示の支援を担います。
 
 ## ESG | サステナビリティプログラム {#esg--sustainability-programs}
 
 ### コンプライアンスとレポーティング {#compliance--reporting}
 
-GitLab のすべての機能と同様に、透明性が中核的な焦点です。GitLab は毎年、年次サステナビリティレポートを公開しており、そこでは主要なサステナビリティ重点領域の管理に対する私たちのアプローチを共有し、プログラムやポリシーの最新情報、これまでの成果、メトリクスと目標、将来の計画を提供しています。
+GitLab のあらゆる部門と同様に、ここでも透明性を中核に据えています。GitLab では毎年、年次サステナビリティレポートを発行し、主要なサステナビリティ注力領域に対するマネジメントのアプローチ、プログラムやポリシーの更新情報、これまでの実績、指標と目標、今後の計画を公開しています。
 
-最新の[サステナビリティレポート](https://about.gitlab.com/sustainability/)を参照してください。
+最新の[サステナビリティレポート](https://about.gitlab.com/sustainability/)をご覧ください。
 
-Sustainability チームは、GitLab が ESG 規制を遵守できるよう、クロスファンクショナルに取り組みます。
+Sustainability チームは部門横断で連携し、ESG 規制への対応体制を整えています。
 
-Sustainability チームはまた、顧客の ESG 質問票や RFP について社内チームを支援します。顧客や見込み顧客は、GitLab の気候コミットメントや温室効果ガス排出に関連する質問を含め、GitLab のサステナビリティプログラムについてますます多くを尋ねるようになっています。私たちの顧客の多くも ESG 規制の対象であり、顧客が新しい規制によりよく適合しようとするにつれ、顧客の ESG 質問は今後も増え続けると予想しています。
+また、顧客からの ESG 質問票や RFP への回答について社内チームを支援しています。気候変動へのコミットメントや温室効果ガス排出量に関する質問をはじめ、GitLab のサステナビリティプログラムに対する顧客や見込み顧客からの問い合わせは年々増加しています。顧客企業の多くも ESG 規制の対象となっているため、新たな規制への対応が進むにつれて顧客からの ESG 関連の質問は今後も増え続けると見込んでいます。
 
-#### お客様の ESG 質問へのサポートリクエスト {#requesting-support-with-customer-esg-questions}
+#### 顧客からの ESG に関する質問へのサポート依頼 {#requesting-support-with-customer-esg-questions}
 
-* 顧客または見込み顧客が **RFP の一環として** GitLab の ESG 慣行に関連する質問をした場合は、[RFP プロセス](/handbook/security/security-assurance/field-security/field-security-rfp/)に従ってください
-* 顧客または見込み顧客が ESG 質問票を通じて情報をリクエストした場合は、[こちら](https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/new)で Issue を開き、'ESG Questionnaire' テンプレートを選択してください
-* Sustainability チームを直接つなぐ機会がある場合は、[#sustainability-esg](https://gitlab.enterprise.slack.com/archives/CPWSJBCDP) Slack チャンネルで連絡してください
+* 顧客または見込み顧客から **RFP の一部として** GitLab の ESG の取り組みに関する質問を受けた場合は、[RFP プロセス](/handbook/security/security-assurance/field-security/field-security-rfp/)に従ってください
+* 顧客または見込み顧客から ESG 質問票による情報提供を求められた場合は、[こちら](https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/new)から Issue を作成し、`ESG Questionnaire` テンプレートを選択してください
+* Sustainability チームと顧客が直接対話する機会を設定できる場合は、[#sustainability-esg](https://gitlab.enterprise.slack.com/archives/CPWSJBCDP) Slack チャンネルでご連絡ください
 
 ### 気候アクション {#climate-action}
 
-GitLab は、事業運営に伴う温室効果ガス（GHG）排出の削減への取り組みを含め、環境フットプリントを最小限に抑えるために自らの役割を果たすことにコミットしています。顧客、投資家、規制当局、チームメンバーを含む GitLab のステークホルダーは、会社がサステナブルに事業を運営し、環境フットプリントの削減のために自らの役割を果たすことを期待しています。
+GitLab は、事業運営に伴う温室効果ガス（GHG）排出量の削減をはじめ、環境フットプリントを最小限に抑えるための責任を果たすことに取り組んでいます。顧客、投資家、規制当局、チームメンバーを含むステークホルダーからも、持続可能な事業運営と環境負荷低減への貢献が期待されています。
 
-GitLab の顧客の多くは GHG 削減目標を持っており、ベンダーとして GitLab のカーボン排出は顧客の排出フットプリントに寄与します。取引しやすい存在であり続けるために、GitLab は気候変動に対して行動を起こすことで顧客の期待に応える必要があります。
+GitLab の顧客の多くは独自の GHG 削減目標を掲げており、サプライヤーである GitLab の炭素排出量は顧客側の排出量（フットプリント）の一部となります。顧客にとって取引しやすいパートナーであり続けるためにも、気候変動対策に積極的に取り組んで顧客の期待に応える必要があります。
 
-GitLab の Climate Action Program は 4 つの柱で構成されています:
+GitLab の Climate Action Program は、次の 4 つの柱で構成されています:
 
-1. **測定とレポート:** GitLab は毎年、グローバルなベストプラクティスのカーボン会計基準である GHG Protocol に準拠して、年次の温室効果ガス（GHG）インベントリを実施します。私たちはインベントリの結果を年次 ESG レポートで公開し、そのデータを第三者によって保証してもらいます。
+1. **測定と開示（Measure & Report）:** 炭素会計の国際的なベストプラクティス基準である GHG プロトコルに準拠し、毎年温室効果ガス（GHG）インベントリを算定しています。算定結果は年次 ESG レポートで公開し、第三者機関による保証を受けています。
 
-2. **行動:** GitLab はカーボン排出を削減するために行動を起こしています。オールリモートのソフトウェア企業として、私たちの排出の大部分はサプライヤーから生じます。サプライヤーに自らのカーボン排出を測定し独自の削減目標を設定するよう働きかけることは、私たちの削減経路の重要な要素であり、これが私たちが意欲的なサプライヤーエンゲージメント目標を設定した理由です。詳細については [サステナブル調達プログラム](#sustainable-procurement-program)を参照してください。Sustainability チームは、排出を削減する他の方法を引き続き探求しており、追加の削減経路についてさらなる分析を行っています。
+2. **削減行動（Act）:** 炭素排出量の削減に向けた具体的なアクションを進めています。フルリモートのソフトウェア企業である GitLab では、排出量の大部分をサプライヤー由来（スコープ 3）が占めています。そのため、サプライヤーに対して自身の排出量算定と削減目標の設定を働きかけることが排出削減の鍵となっており、意欲的なサプライヤーエンゲージメント目標を掲げています。詳しくは[サステナブル調達プログラム](#sustainable-procurement-program)を参照してください。Sustainability チームでは、さらなる排出削減の手段や道筋についても継続的に調査・分析を進めています。
 
-3. **エンゲージ:** これには、GitLab のチームメンバーを気候の教育と行動に巻き込むことが含まれます。2024 年には、[GitLab Team Member Sustainability Guide](/handbook/legal/esg/team-member-sustainability-guide/)を立ち上げ、チームメンバーが自宅で環境への影響を最小限に抑えるために実践できる手順を提供しました。FY26 には、気候リテラシーとチャレンジのプラットフォームである [Mammoth Climate](https://www.mammothclimate.io/en)とのパートナーシップを開始し、教育資料、アクティビティ、報酬でチームメンバーをさらに巻き込みました
+3. **社内啓発と参画（Engage）:** GitLab チームメンバーが気候変動について学び、行動を起こせるよう促す取り組みです。2024 年には [GitLab Team Member Sustainability Guide](/handbook/legal/esg/team-member-sustainability-guide/) を公開し、自宅での環境負荷を抑えるために実践できる具体的なアクションを紹介しました。FY26 には、気候リテラシー向上と実践チャレンジのプラットフォームである [Mammoth Climate](https://www.mammothclimate.io/en) との提携を開始し、学習教材やアクティビティ、リワードを通じてチームメンバーの参画をさらに後押ししています。
 
-4. **加速:** GitLab は排出の削減に取り組む一方で、カーボンフットプリントの一部をカバーするために高品質なカーボンクレジットを購入することで、気候ソリューションの加速にもコミットしています。私たちは [Rubicon Carbon](https://rubiconcarbon.com/)と提携し、Rubicon の [高品質基準](https://drive.google.com/file/d/1nZgd4nRqNQibnYaJI_MVAfkv0giGvlqj/view)を満たすカーボン除去プロジェクトに資金を提供する、多様な高品質カーボンクレジットのポートフォリオを購入していることを誇りに思います。
+4. **気候ソリューションの加速（Accelerate）:** 自社の排出削減に取り組むと同時に、カーボンフットプリントの一部を補う高品質なカーボンクレジットの購入を通じて、気候変動対策ソリューションの普及加速にも貢献しています。[Rubicon Carbon](https://rubiconcarbon.com/) と提携し、同社の[厳格な品質基準](https://drive.google.com/file/d/1nZgd4nRqNQibnYaJI_MVAfkv0giGvlqj/view)を満たす炭素除去プロジェクトへの資金提供につながる、多様で高品質なカーボンクレジットのポートフォリオを購入しています。
 
 #### サステナブル調達プログラム {#sustainable-procurement-program}
 
-FY25 に、GitLab は Scope 3 排出を削減するための、意欲的な科学に整合したサプライヤーエンゲージメント目標を設定しました: FY29 までに、私たちのサプライヤー（排出量ベース）の 70% が科学に整合した気候目標を持つようにします。
+FY25 に、GitLab は Scope 3 排出量を削減するため、科学的根拠に整合した意欲的なサプライヤーエンゲージメント目標を設定しました。具体的には、**FY29 までにサプライヤーの 70%（排出量ベース）が科学的根拠に基づく気候目標を設定すること**を目指しています。
 
-私たちのサステナブルな調達プログラムには、以下の施策が含まれます:
+サステナブル調達プログラムには、以下の取り組みが含まれます:
 
-* フットプリントの精度を向上させる取り組みの一環として、サプライヤーにデータを依頼する年次排出調査
-* 戦略的なビジネスレビューを活用して、サプライヤーが排出を測定・報告する際に直面する主要な障壁を理解する
-* 温室効果ガス排出を測定・削減する方法について、サプライヤーにリソースとトレーニングを提供する
-* サプライヤー選定を担当するチームメンバーに対し、適用される法律に整合した、サプライヤーへの新しい期待についてのリソースとトレーニングを提供する。
+* 排出量算定の精度向上に向け、サプライヤーにデータ提供を求める年次排出量調査の実施
+* 戦略的ビジネスレビュー（SBR）の場を活用し、サプライヤーが排出量の算定・報告において直面している主な障壁を把握する
+* 温室効果ガス排出量の算定・削減方法に関するリソースやトレーニングをサプライヤーに提供する
+* サプライヤー選定を担当する社内チームメンバーに対し、適用法令に準拠したサプライヤーへの新たな期待事項に関するリソースとトレーニングを提供する。
 
-この新しい施策の最新情報を共有できることを楽しみにしています。
+この新しいイニシアチブの進捗を今後共有していきます。
 
-#### グリーン DevOps {#greendevops}
+#### GreenDevOps {#greendevops}
 
-GitLab の Green DevOps Working Group は、運用とビジネスの価値を引き出しながら環境への影響を削減するために、ソフトウェア開発ライフサイクル全体にサステナビリティを組み込むことを目指しています。
+GitLab の Green DevOps Working Group は、ソフトウェア開発ライフサイクル全体にサステナビリティを組み込み、運用面およびビジネス上の価値を高めながら環境負荷を低減することを目指しています。
 
-その中核的な目標には、カーボン排出とエネルギー使用の削減、ビジネスプロセスへのグリーンな慣行の統合、規制とサステナビリティの目標を達成するための顧客のケイパビリティの強化、そしてサステナブルな DevOps とグリーンソフトウェアのリーダーとしての GitLab の位置づけが含まれます。
+中核となる目標は、炭素排出量とエネルギー消費の削減、業務プロセスへの環境配慮型プラクティスの統合、顧客が規制対応やサステナビリティ目標を達成するための機能強化、そしてサステナブルな DevOps およびグリーンソフトウェア分野のリーダーとしての GitLab の地位確立です。
 
-ワークストリームは、クラウドのサステナビリティ、[CI/CD のエネルギー消費の追跡と削減](https://docs.gitlab.com/ci/sustainability/)、コミュニティのイノベーションとエンゲージメント、サステナブルな AI と調達、レポーティングといった領域に取り組みます。各ワークストリームは、Sustainability チームと関連する機能のチームメンバーが主導します。
+各ワークストリームでは、クラウドのサステナビリティ、[CI/CD のエネルギー消費量の計測と削減](https://docs.gitlab.com/ci/sustainability/)、コミュニティのイノベーションと参画、サステナブルな AI と調達、レポーティングなどの領域に取り組んでおり、Sustainability チームと関連部門のチームメンバーが共同で主導しています。
 
-サステナビリティ機能についてのインサイトやフィードバックの提供に関心のある顧客は、詳細について esg@gitlab.com の Sustainability チームに連絡することをおすすめします。
+サステナビリティ関連機能についてのご意見やフィードバックをお寄せいただけるお客様は、詳細について Sustainability チーム（<esg@gitlab.com>）までぜひご連絡ください。
 
 ### GiveLab {#givelab}
 
-GitLab では、すべてのチームメンバーが会社を支える仕事をしており、それがオープンソースのコードベースの強化を支えています。このコードベースは誰もが自由に利用でき、より良いソフトウェアをより速く作り、人々が構築するものを通じて進歩を推進できます。
+GitLab のすべてのチームメンバーは、日々の業務を通じて会社を支え、ひいては誰もが自由に利用できるオープンソースのコードベースの進化を支えています。世界中の人々がこのコードベースを活用してより良いソフトウェアをより速く開発し、社会の前進を生み出しています。
 
-しかし、恩返しをする他の方法もあり、多くのチームメンバーが GitLab を超えて貢献することを選択しています。GitLab への貢献に加えて、GitLab は、GiveLab（GitLab のチームメンバーボランティアプログラム）などのプログラムを通じて、チームメンバーが自分ならではのスキルや情熱を活かしながら恩返しをするための、追加の任意の経路を提供しています。
+その一方で、社会に還元する方法は他にもあり、多くのチームメンバーが本業の枠を超えて社会貢献に取り組んでいます。GitLab では本業を通じた貢献に加え、チームメンバー向けボランティアプログラム「GiveLab」などを通じて、一人ひとりが持つスキルや情熱を活かして社会に貢献できる任意の機会を用意しています。
 
-GitLab は、チームメンバーが地域コミュニティを支援したり、バーチャルなボランティア活動に参加したり、チームイベントの一環としてボランティア活動を企画したりといったボランティア施策に参加することを奨励しています。企業のボランティア活動は、[エンゲージメントの向上](https://bc-ccc.uberflip.com/i/1510320-community-involvement-study-2023-executive-summary/0?_gl=1%2An3v02c%2A_ga%2ANzYwODcyNTg5LjE3Mjc3MTEzNzY.%2A_ga_50520H9ZLC%2AMTcyOTA1NTM1MC4yLjEuMTcyOTA1NTQyNS4wLjAuMA..)、従業員維持の改善、[職場での関係の強化](https://blog.catchafire.org/5-corporate-volunteering-stats-you-should-know#:~:text=Studies%20show%20that%2080%25%20of,enhances%20the%20overall%20work%20culture)に効果的な戦略であることが証明されています。GiveLab でのボランティア活動は、チームメンバーがコミュニティにポジティブなインパクトを与えながら、互いにつながりを育み信頼を築くのを支援します。
+地域社会への支援、オンラインでのバーチャルボランティアへの参加、チームイベントの一環としてのボランティア企画など、チームメンバーがボランティア活動に参加することを奨励しています。企業ボランティアは、[エンゲージメントの向上](https://bc-ccc.uberflip.com/i/1510320-community-involvement-study-2023-executive-summary/0?_gl=1%2An3v02c%2A_ga%2ANzYwODcyNTg5LjE3Mjc3MTEzNzY.%2A_ga_50520H9ZLC%2AMTcyOTA1NTM1MC4yLjEuMTcyOTA1NTQyNS4wLjAuMA..)、定着率の改善、および[職場の人間関係の強化](https://blog.catchafire.org/5-corporate-volunteering-stats-you-should-know#:~:text=Studies%20show%20that%2080%25%20of,enhances%20the%20overall%20work%20culture)に有効な施策であることが実証されています。GiveLab でのボランティア活動は、地域社会にプラスの影響を届けながら、チームメンバー同士のつながりを深め信頼関係を築く支えとなります。
 
-2026 年 6 月時点で、GiveLab はセルフサービスプログラムです。チームは、自分たちに響くボランティア機会を見つけ、自分たちで活動を企画することを奨励されています。始めるには次の手順に従います。
+2026 年 6 月より、GiveLab はセルフサービス型のプログラムとして運用されており、各チームが共感できるボランティア機会を自ら見つけて企画することを推奨しています。始める手順は以下のとおりです:
 
-1. [GiveLab Nonprofit Directory](https://docs.google.com/spreadsheets/d/1koFKQbKqm4jpKtZlteLDTPM3HYv20nffXaqRJ2C8YBA/edit?gid=1439615563#gid=1439615563)を参照します。まず GiveLab Nonprofit Directory を見て、チームの関心に合う登録済み非営利団体を探してください。このディレクトリは、さまざまな活動分野と地域にわたる審査済み団体のキュレーションリストです。
-2. 活動を選びます。チームが地域で対面ボランティアをしたいのか、バーチャル活動に参加したいのかを決めます。対面ボランティアはすべてチームメンバーの居住地域で行う必要があり、ボランティアイベントへの出張は払い戻し対象外です。
-3. イベントを調整します。非営利団体に直接連絡し、チームの参加を確認してロジスティクスを調整します。
-4. その非営利団体が GitLab の [フィランソロピーポリシー](/handbook/legal/philanthropy-policy/)要件を満たしていることを確認するために Issue を開きます。[Volunteer_Support Template](https://gitlab.com/gitlab-com/www-gitlab-com/-/work_items/new?description_template=volunteer_support)を使用してください。
-5. 対象経費を提出します。チームメンバーは、対象経費についてボランティアイベント 1 回あたり最大 $25 まで経費精算できます。Navan で「GiveLab」の分類を使って提出してください。
+1. [GiveLab Nonprofit Directory](https://docs.google.com/spreadsheets/d/1koFKQbKqm4jpKtZlteLDTPM3HYv20nffXaqRJ2C8YBA/edit?gid=1439615563#gid=1439615563) を探す。まずはディレクトリを閲覧し、チームの関心に合った登録非営利団体を見つけます。このディレクトリには、多様な支援分野や地域にわたる審査済み団体がまとめられています。
+2. 活動形式を選ぶ。地域での対面ボランティアにするか、バーチャル活動に参加するかを決めます。対面ボランティアはすべて各メンバーの居住地域内で行う必要があり、ボランティアイベント参加のための遠方への出張旅費は精算対象外です。
+3. 団体と調整する。非営利団体に直接連絡を取り、チームの参加可否の確認や当日の段取りを調整します。
+4. 対象の非営利団体が GitLab の[フィランソロピーポリシー](/handbook/legal/philanthropy-policy/)の要件を満たしているか確認するため、[Volunteer_Support Template](https://gitlab.com/gitlab-com/www-gitlab-com/-/work_items/new?description_template=volunteer_support) を使用して Issue を作成します。
+5. 対象経費を精算する。対象となる経費については、ボランティアイベント 1 回あたり最大 $25 まで精算できます。Navan で「GiveLab」の区分を選択して申請してください。
 
-チームメンバーが 15 名を超えるチームメンバーとの大規模なグループ活動を企画している場合、企画するチームメンバーは、[フィランソロピーリクエストのエピック](https://gitlab.com/groups/gitlab-com/-/epics/2145)にアクセスし、[Volunteer_Support Template](https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/new?issuable_template=volunteer_support)を使って新しい Issue を開くことで、Sustainability チームに自分に代わってローカルまたはバーチャルのボランティア機会を企画してもらうサポートをリクエストできます。「Would you like the Sustainability team's help organizing the volunteer activity?」という質問に「yes」と記入してください。リソースが許せば、Sustainability チームは、活動の調整を助ける第三者サービスと企画者をつなげる場合があります。ただし、第三者の調整やイベント自体に関連するコストは、企画するチームの予算で負担する必要があることに注意してください。
+15 名を超えるチームメンバーが参加する大規模なグループ活動を企画する場合、企画担当者は[フィランソロピーリクエストのエピック](https://gitlab.com/groups/gitlab-com/-/epics/2145)から [Volunteer_Support Template](https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/new?issuable_template=volunteer_support) を使って新規 Issue を作成し、地域またはバーチャルのボランティア企画について Sustainability チームにサポートを依頼できます。設問「Would you like the Sustainability team's help organizing the volunteer activity?」に「yes」と記入してください。リソースに余力がある場合、Sustainability チームからイベント調整を支援する外部サービスを案内できることがあります。ただし、外部サービスによる調整費用やイベント自体にかかる費用は、企画するチームの予算で負担する必要がある点にご留意ください。
 
-すべてのチームメンバーとボランティア活動は、[GitLab Philanthropy Policy](/handbook/legal/philanthropy-policy/)を遵守する必要があります。チームメンバーは、勤務時間中にボランティアを行う場合、GitLab の有給休暇（PTO）ポリシーに従い、Workday の「public service/volunteer」オプションを使用する必要があります。
+すべてのチームメンバーおよびボランティア活動は、[GitLab Philanthropy Policy](/handbook/legal/philanthropy-policy/) を遵守する必要があります。業務時間中にボランティア活動を行う場合は、GitLab の有給休暇（PTO）ポリシーに従い、Workday で「public service/volunteer」を選択して申請してください。
 
-対面でボランティアを行う場合、チームメンバーには一部の経費が発生することがあります。チームメンバーは、払い戻し基準を満たす発生経費について、ボランティアイベント 1 回あたり合計 $25 まで経費精算できます。すべての経費は、Navan で「GiveLab」の分類を使って提出する必要があります。GitLab は、チームメンバーが対面のボランティアイベントに出張することを認めていないことに注意してください。すべての対面ボランティアは、チームメンバーの居住地の近くで行う必要があります。
+対面でのボランティア活動では、一部費用が発生する場合があります。払い戻し基準を満たす実費については、ボランティアイベント 1 回あたり合計 $25 を上限として経費精算が可能です。申請はすべて Navan で「GiveLab」の区分を選択して行ってください。なお、対面のボランティアイベントに参加するための出張は認められておらず、対面ボランティアはすべてチームメンバーの居住地域近郊で行う必要があります。
 
-すべての [会社経費](https://internal.gitlab.com/handbook/finance/expenses/#1-policy)と同様に、チームメンバーは会社のお金の使い方に思慮深くあり、すべての経費が「通常かつ必要」とみなされるよう最善の判断を使う必要があります。チームメンバーは、すべての [チームメンバーの経費の責任](https://internal.gitlab.com/handbook/finance/expenses/#2-responsibilities)に従う必要があります。
+すべての[会社経費](https://internal.gitlab.com/handbook/finance/expenses/#1-policy)と同様に、会社の資金を適切に扱う意識を持ち、すべての支出が「通常かつ必要」と認められる範囲に収まるよう良識ある判断を行ってください。また、[チームメンバーの経費に関する責任](https://internal.gitlab.com/handbook/finance/expenses/#2-responsibilities)をすべて遵守してください。
 
 払い戻しが認められる経費（対面ボランティアイベントの場合）:
 
-* ローカルの移動のみ - [マイレージ](https://internal.gitlab.com/handbook/finance/expenses/#mileage)、[電車](https://internal.gitlab.com/handbook/finance/expenses/#train)、[タクシー／ライドシェア](https://internal.gitlab.com/handbook/finance/expenses/#transportationparkingfuel)。私たちの Expense Policy の現行の上限に従い遵守する必要があります。各自の移動カテゴリーでコーディングし、Navan で「GiveLab」の分類を使用してください
-* イベントのための [駐車場](https://internal.gitlab.com/handbook/finance/expenses/#transportationparkingfuel)。私たちの Expense Policy の現行の上限に従い遵守する必要があります。Navan で「GiveLab」の分類を使用してください
-* イベント中の [食事](https://internal.gitlab.com/handbook/finance/expenses/#meals-company-provided-while-traveling)。私たちの Expense Policy の現行の上限に従い遵守する必要があります。Travel-Meals for Myself でコーディングし、Navan で「GiveLab」の分類を使用してください
+* 近距離の移動交通費のみ - [マイレージ（自家用車走行距離）](https://internal.gitlab.com/handbook/finance/expenses/#mileage)、[電車](https://internal.gitlab.com/handbook/finance/expenses/#train)、[タクシー／ライドシェア](https://internal.gitlab.com/handbook/finance/expenses/#transportationparkingfuel)。Expense Policy（経費規定）の現行上限額を遵守のうえ、各移動手段のカテゴリで計上し、Navan で「GiveLab」の区分を選択してください
+* イベント参加時の[駐車場代](https://internal.gitlab.com/handbook/finance/expenses/#transportationparkingfuel)。Expense Policy の現行上限額を遵守のうえ、Navan で「GiveLab」の区分を選択してください
+* イベント中の[食事代](https://internal.gitlab.com/handbook/finance/expenses/#meals-company-provided-while-traveling)。Expense Policy の現行上限額を遵守のうえ、`Travel-Meals for Myself` で計上し、Navan で「GiveLab」の区分を選択してください
 
 払い戻しが認められない経費:
 
-* 航空運賃、宿泊、レンタカー、コワーキングスペース、インターネットの経費はすべて認められません
-* イベントに必要な物品やアイテム
-* 非営利団体への寄付
-* 上記で「認められる」と記載されていない経費はすべて払い戻しの対象外で、例外はありません
+* 航空券、宿泊費、レンタカー、コワーキングスペース利用料、インターネット費用はすべて対象外です
+* イベントで使用する物品や備品
+* 非営利団体への寄付金
+* 上記で「認められる」と明記されていない費用はすべて払い戻し対象外であり、例外は認められません
 
-私たちの独自の働き方と同様に、GitLab とそのチームメンバーは、私たちのバリューだけでなく [オールリモート](/handbook/company/culture/all-remote/guide/)の性質にも語りかけるインパクトの機会を特定し求めてきました。チームメンバーが参加した過去の機会を確認するには、[過去のアクティビティのページ](/handbook/people-group/givelab-volunteer-initiatives/#gitlab-donation-drives)を参照してください。
+独自の働き方を実践する GitLab とチームメンバーは、これまでにも私たちのバリューだけでなく[オールリモート](/handbook/company/culture/all-remote/guide/)という特性にも合致した社会貢献の機会を見つけ、取り組んできました。過去にチームメンバーが参加した活動については、[過去のアクティビティ一覧ページ](/handbook/people-group/givelab-volunteer-initiatives/#gitlab-donation-drives)をご覧ください。
 
 #### GiveLab 30 Days of Impact {#givelab-30-days-of-impact}
 
-GiveLab 30 Days of Impact は、チームメンバーがコミュニティにポジティブなインパクトを与えながら、つながりを育み、互いに信頼を築き、私たちの CREDIT バリューを体現することを奨励するために作られた、GitLab の年次ボランティアキャンペーンです。私たちは、ハイパフォーマンスなチーム文化と顧客のための結果を念頭に置いて、このプログラムを設計しました。
+GiveLab 30 Days of Impact は、地域社会にプラスの影響を届けながら、チームメンバー同士のつながりを深め、信頼を築き、CREDIT バリューを体現することを後押しする GitLab の年次ボランティアキャンペーンです。高い成果を出すチーム文化と「顧客のための結果」を念頭に置いて設計されています。
 
-GiveLab 30 days of Impact は毎年 Q4 に実施され、私たちの目標はできるだけ多くのチームメンバーが 30 日間にわたってボランティアを行うよう奨励することです。GiveLab 30 Days of Impact 2025 に関する情報は、内部の [Loop ページ](https://theloop.gitlab.com/site/9194c4c7-97eb-40dc-937c-2ae644bdbc0b/page/030b1d87-486d-4821-beb9-1a9889e57b21)で確認できます。
+毎年 Q4 に開催され、30 日間の期間中になるべく多くのチームメンバーがボランティアに参加することを目標としています。GiveLab 30 Days of Impact 2025 の詳細については、社内の [Loop ページ](https://theloop.gitlab.com/site/9194c4c7-97eb-40dc-937c-2ae644bdbc0b/page/030b1d87-486d-4821-beb9-1a9889e57b21)で確認できます。
 
-この月の間、チームメンバーはわずか 1 時間の時間でもボランティアしてインパクトを与えられます。私たちは、チームメンバーがさまざまな要因によって動機づけられていることを理解しており、ボランティア参加が一人ひとり異なる形になることを歓迎します。GiveLab 30 days of Impact を通じて、私たちは次のような、チームメンバーが関わるさまざまな方法を提供することを目指します:
+この月間中は、わずか 1 時間からでもボランティアに参加して社会に貢献できます。一人ひとり動機や関心は異なるため、それぞれのスタイルに合った参加の形を歓迎しています。GiveLab 30 Days of Impact では、以下のように多様な参加方法を用意しています:
 
-* 会社後援のバーチャルイベントを通じて
-* GitLab Sustainability チーム、[GiveLab Champions](#givelab-champions)、チームメンバーが企画するローカルの対面ボランティアイベント
-* 個人のボランティアの取り組み
-* [GiveLab Volunteer Directory](#givelab-volunteer-directory)で機会を見つけて貢献する
-* all-hands やチームビルダーにボランティア活動を取り入れる
-* [GitLab のコードベース](https://about.gitlab.com/community/contribute/)に貢献する
-* [維持](https://benevity.com/talent-retention-study)と採用の取り組みを支援する
+* 会社主催のバーチャルイベントへの参加
+* GitLab Sustainability チーム、[GiveLab Champions](#givelab-champions)、およびチームメンバーが企画する地域での対面ボランティアイベント
+* 個人でのボランティア活動
+* [GiveLab Volunteer Directory](#givelab-volunteer-directory) から活動機会を探して貢献する
+* 部門の全体会議（オールハンズ）やチームビルディングにボランティア活動を取り入れる
+* [GitLab のコードベース](https://about.gitlab.com/community/contribute/)へコントリビュートする
+* [人材定着（リテンション）](https://benevity.com/talent-retention-study)および採用活動を支援する
 
-#### GiveLab 30 Days of Impact が存在する理由 {#why-givelab-30-days-of-impact-exists}
+#### GiveLab 30 Days of Impact を実施する理由 {#why-givelab-30-days-of-impact-exists}
 
-GitLab は [GiveLab](#givelab)を通じて通年のボランティア活動を奨励していますが、GiveLab 30 days of Impact は、特定の期間にわたってより大きな集合的インパクトを生み出すために、私たちの取り組みを年次キャンペーンに集約します。企業のボランティア活動は、[エンゲージメントの向上](https://bc-ccc.uberflip.com/i/1510320-community-involvement-study-2023-executive-summary/0?_gl=1%2An3v02c%2A_ga%2ANzYwODcyNTg5LjE3Mjc3MTEzNzY.%2A_ga_50520H9ZLC%2AMTcyOTA1NTM1MC4yLjEuMTcyOTA1NTQyNS4wLjAuMA..)、従業員維持の改善、[職場での関係の強化](https://blog.catchafire.org/5-corporate-volunteering-stats-you-should-know#:~:text=Studies%20show%20that%2080%25%20of,enhances%20the%20overall%20work%20culture)に効果的な戦略であることが証明されています。さらに、このプログラムは、世界の多くの地域で大きなホリデーシーズンの前後にボランティアの機会を提供します。これは、多くの人が恩返しの機会を求めている時期です。
+GitLab では [GiveLab](#givelab) を通じて通年のボランティア活動を奨励していますが、GiveLab 30 Days of Impact では取り組みを年次キャンペーンに集約することで、一定期間により大きな全社的インパクトを生み出すことを目指しています。企業ボランティアは、[エンゲージメントの向上](https://bc-ccc.uberflip.com/i/1510320-community-involvement-study-2023-executive-summary/0?_gl=1%2An3v02c%2A_ga%2ANzYwODcyNTg5LjE3Mjc3MTEzNzY.%2A_ga_50520H9ZLC%2AMTcyOTA1NTM1MC4yLjEuMTcyOTA1NTQyNS4wLjAuMA..)、定着率の改善、および[職場の人間関係の強化](https://blog.catchafire.org/5-corporate-volunteering-stats-you-should-know#:~:text=Studies%20show%20that%2080%25%20of,enhances%20the%20overall%20work%20culture)に効果的であることが実証されています。さらに、世界の多くの地域で大型ホリデーシーズンと重なるこの時期は、社会への恩返しを考える人が増えるタイミングでもあります。
 
-#### ボランティア活動のチームメンバーへの恩恵 {#team-member-benefits-of-volunteerism}
+#### ボランティア活動がチームメンバーにもたらすメリット {#team-member-benefits-of-volunteerism}
 
-* 新しいスキルと知識を身につける
-* プロフェッショナルなネットワークとつながりを広げる
-* 非営利コミュニティのニーズと、自分のスキルがどう役立つかを理解する
-* コミュニティに意味のある違いをもたらす
+* 新しいスキルと知識を身につけられる
+* 社内外のネットワークと人脈を広げられる
+* 非営利コミュニティが抱える課題と、自分のスキルがどう役立つかを理解できる
+* 地域社会に有意義な変化をもたらせる
 
-#### GitLab におけるボランティア活動の重要性 {#importance-of-volunteerism-at-gitlab}
+#### GitLab におけるボランティア活動の意義 {#importance-of-volunteerism-at-gitlab}
 
-* GitLab というプラットフォームと会社への貢献を通じてチームメンバーが日々生み出すインパクトを超えて、ボランティアを行いポジティブなインパクトを与える追加の選択肢をチームメンバーに提供する
-* ボランティア活動と社会的インパクトを通じて、チームメンバーが私たちの CREDIT バリューを体現する別の方法を提供する
-* コミュニティ全体にわたって GitLab のポジティブなインパクトを広げる
-* 社会的なつながりを通じてチームメンバー間の信頼を築く
+* GitLab のプラットフォームと会社への日々の貢献を通じて生み出す価値に加え、ボランティアを通じて社会にプラスの影響をもたらす新たな選択肢を提供する
+* ボランティア活動と社会的インパクトを通じて CREDIT バリューを体現するもう一つの場をつくる
+* 地域社会全体に GitLab のポジティブなインパクトを広げる
+* 社会的なつながりを通じてチームメンバー間の信頼関係を築く
 * [チームメンバーのエンゲージメントを高める](https://bc-ccc.uberflip.com/i/1510320-community-involvement-study-2023-executive-summary/0?_gl=1%2An3v02c%2A_ga%2ANzYwODcyNTg5LjE3Mjc3MTEzNzY.%2A_ga_50520H9ZLC%2AMTcyOTA1NTM1MC4yLjEuMTcyOTA1NTQyNS4wLjAuMA..)
 
-#### GitLab の PTO ポリシーを活用したボランティア {#utilizing-gitlabs-pto-policy-to-volunteer}
+#### GitLab の PTO ポリシーを活用したボランティア参加 {#utilizing-gitlabs-pto-policy-to-volunteer}
 
-チームメンバーの参加は任意であり、業務上のコミットメントを妨げるべきではなく、休暇は GitLab の [PTO ポリシー](/handbook/people-group/time-off-and-absence/time-off-types/)に整合している必要があります。このプログラムでは出張は認められません。チームメンバーは、バーチャルで、またはローカルの対面イベントを通じてボランティアすることを選択できます。ボランティアイベントは通常 1 時間から 4 時間続きます。マネージャーは、チームメンバーが自分自身や家族のための時間を取れるよう支援すると同時に、結果への説明責任とチームおよびその目標のカバーを確保するうえで重要な役割を果たします。私たちの「顧客のための結果」バリューはバリュー階層の最上位にあり、私たちの PTO ポリシーは、マネージャーがワークロードと成果物を適切に管理すると同時に、チームメンバーに必要な仕事からの時間を与える権限を持たせます。
+参加は任意であり、業務上の責任に支障が出ないようにしたうえで、休暇の取得は GitLab の [PTO ポリシー](/handbook/people-group/time-off-and-absence/time-off-types/)に従う必要があります。本プログラムでの出張は認められておらず、バーチャル形式または居住地域の対面イベントから選んで参加できます。ボランティアイベントの所要時間は通常 1 〜 4 時間程度です。マネージャーは、成果への責任とチームの業務・目標のフォロー体制を確保しつつ、チームメンバーが自分自身や家族のための時間を取れるよう支える重要な役割を担います。私たちのバリュー階層の最上位には「顧客のための結果（Results for Customers）」が位置づけられており、PTO ポリシーによってマネージャーは業務量と成果物を適切に管理しながら、チームメンバーが仕事から離れて必要な時間を確保できるよう支援できます。
 
-#### ボランティア休暇のリクエスト方法 {#how-to-request-volunteer-time-off}
+#### ボランティア休暇の申請方法 {#how-to-request-volunteer-time-off}
 
-ボランティアのために休暇を取るチームメンバーは、事前にマネージャーに休暇を伝えるべきです。ボランティア休暇をリクエストするには、ハンドブックで概説されている [有給休暇](/handbook/people-group/time-off-and-absence/time-off-types/)の手順に従い、懸念があれば Compass を通じて People Operations に連絡してください。有給休暇のリクエスト方法のステップバイステップガイドは [こちら](https://docs.google.com/document/d/1CZvTbPfvCOHDqA9riifMNNN0wsZyaxIql14cj_M5TK8/edit?tab=t.0)で確認できます。ボランティア休暇は、許容されるボランティア活動に向けて、私たちの [GitLab Philanthropy Policy](/handbook/legal/philanthropy-policy/)を遵守して使用すべきであることに注意してください。
+ボランティア活動のために休暇を取得する場合は、事前にマネージャーへ伝えてください。申請にあたってはハンドブックの[有給休暇（Paid Time Off）](/handbook/people-group/time-off-and-absence/time-off-types/)の手順に従い、不明点や懸念がある場合は Compass から People Operations にお問い合わせください。有給休暇の具体的な申請手順ガイドは[こちら](https://docs.google.com/document/d/1CZvTbPfvCOHDqA9riifMNNN0wsZyaxIql14cj_M5TK8/edit?tab=t.0)で確認できます。なお、ボランティア休暇は、[GitLab Philanthropy Policy](/handbook/legal/philanthropy-policy/) に準拠した承認対象のボランティア活動に限って利用できる点にご注意ください。
 
-#### 参加に関する経費と払い戻し {#expenses-and-reimbursements-for-participation}
+#### 参加に伴う経費と精算 {#expenses-and-reimbursements-for-participation}
 
-ボランティアコストに関連する現行の許容範囲を理解するには、私たちの [GiveLab 払い戻しポリシー](#givelab)を参照してください。
+ボランティア活動に伴う費用の現行の上限および対象範囲については、[GiveLab の経費精算ポリシー](#givelab)を参照してください。
 
 ### GiveLab ボランティアディレクトリ {#givelab-volunteer-directory}
 
-私たちは、利用可能なボランティア機会を持つ精査済みの非営利団体の一覧を掲載した、内部の [GiveLab Volunteer Directory](https://docs.google.com/spreadsheets/d/1koFKQbKqm4jpKtZlteLDTPM3HYv20nffXaqRJ2C8YBA/edit?usp=sharing)を作成しました。チームメンバーは、このドキュメントでバーチャルのボランティア機会、[GitLab Foundation](https://www.gitlabfoundation.org/)の助成先とのボランティア機会を検索し、ローカルの機会を探せます。
+ボランティア募集中の審査済み非営利団体をまとめた社内向けの [GiveLab Volunteer Directory](https://docs.google.com/spreadsheets/d/1koFKQbKqm4jpKtZlteLDTPM3HYv20nffXaqRJ2C8YBA/edit?usp=sharing) を用意しています。このスプレッドシートでは、バーチャルボランティア、[GitLab Foundation](https://www.gitlabfoundation.org/) の助成対象団体でのボランティア、および各地域での対面ボランティアの機会を検索できます。
 
-私たちは、すべてのチームメンバーが GiveLab Volunteer Directory に貢献することを奨励します。ディレクトリに追加する非営利団体を推薦するには、[Volunteer Recommendation Issue](https://gitlab.com/gitlab-com/legal-and-compliance/-/blob/master/.gitlab/issue_templates/volunteer_recommendation.md)を開いてください。
+GiveLab Volunteer Directory への皆さまからの情報提供も歓迎しています。ディレクトリへの追加を推薦したい非営利団体がある場合は、[Volunteer Recommendation Issue](https://gitlab.com/gitlab-com/legal-and-compliance/-/blob/master/.gitlab/issue_templates/volunteer_recommendation.md) を作成してください。
 
 ### GiveLab Champions {#givelab-champions}
 
-GiveLab Champions は、自分のコミュニティに恩返しすることに情熱を持ち、他のチームメンバーにも同じことを奨励したいと考えるチームメンバーです。
+GiveLab Champions とは、地域社会への貢献に情熱を持ち、他のチームメンバーにも参加を呼びかけたいと考える有志のチームメンバーです。
 
-GiveLab Champions は、Sustainability チームが運営する任意の Champions グループに参加するために自己申告します。GiveLab Champions は、GiveLab のシグネチャープログラムの活性化を助けるとともに、通年でボランティア機会を企画・推進するためにも取り組みます。
+GiveLab Champions は自ら手を挙げて、Sustainability チームが運営する任意の Champions グループに参加します。GiveLab の主要キャンペーンを盛り上げるだけでなく、年間を通じたボランティア機会の企画・推進にも取り組みます。
 
 #### GiveLab Champions の重要性 {#the-importance-of-givelab-champions}
 
-GiveLab Champions は、チームメンバーが社会的なつながりを通じて信頼を築き、コミュニティ内でつながりを築くのを助け、GitLab がチームメンバーに恩返しの意味ある機会を提供するのを支援します。GiveLab Champions は、チームメンバーがどこに住んでいるかに基づいて、グローバルな声が聞かれ、関連する大義が代表されるようにします。GiveLab Champions は、GitLab をより良い職場にするのに役立ちます。
+GiveLab Champions は、社会的なつながりを通じたチームメンバー間の信頼構築や地域社会との結びつきを後押しし、有意義な社会貢献の機会づくりを支えます。また、世界各地に暮らすチームメンバーの声を集め、地域ごとの課題や支援ニーズが反映されるようにする役割も担い、GitLab をより良い職場にすることに貢献しています。
 
-#### ボランティアのチームメンバーへの恩恵 {#team-member-benefits-of-volunteering}
+#### Champions として活動するメリット {#team-member-benefits-of-volunteering}
 
-* Champions は、新しいチームメンバーや現在のチームメンバーに GitLab の文化を紹介し、エンゲージメントの構築と維持を助けます
-* Champions は、社会的なつながりを通じて信頼を築くのを助けます
-* Champions は、プロフェッショナルおよびリーダーシップのスキルを開発し、会社全体で関係を築き、職場やローカルコミュニティで違いをもたらす機会を得られます
-* Champions は、ネットワークを築き、ビジネスにポジティブなインパクトを提供できます
+* 新入社員や既存メンバーに GitLab のカルチャーを伝え、エンゲージメントの醸成・維持に貢献できる
+* 社会的なつながりを通じて信頼関係の構築を後押しできる
+* 専門スキルやリーダーシップを磨くとともに、全社規模での人脈を築き、職場や地域社会に前向きな変化を生み出せる
+* ネットワークを広げ、ビジネスにもプラスの影響をもたらせる
 
-#### GiveLab Champion の責任 {#givelab-champion-responsibilities}
+#### GiveLab Champion の役割と責任 {#givelab-champion-responsibilities}
 
-* GitLab のボランティア活動の資格基準を満たす、ローカルの [登録非営利団体](/handbook/legal/philanthropy-policy/#who-we-support)を推薦する
-* チームメンバーが参加するローカルのボランティアイベントの企画を助ける
-* バーチャルのボランティア機会について Sustainability チームに推薦を提供する
-* チームメンバーにボランティアを奨励する
-* GiveLab のシグネチャープログラムの計画と実行を助ける
+* GitLab のボランティア対象基準を満たす地域の[登録非営利団体](/handbook/legal/philanthropy-policy/#who-we-support)を推薦する
+* チームメンバーが参加できる地域の対面ボランティアイベントの企画を支援する
+* バーチャルボランティアの候補を Sustainability チームに提案する
+* チームメンバーにボランティアへの参加を呼びかける
+* GiveLab の主要キャンペーンの企画・運営を支援する
 * 四半期ごとの Champion グループミーティングに参加する
-* GiveLab およびサステナビリティプログラムについて Sustainability チームにフィードバックを提供する
+* GiveLab およびサステナビリティプログラムに関するフィードバックを Sustainability チームに共有する
 
-#### 時間のコミットメント {#time-commitment}
+#### 活動時間の目安 {#time-commitment}
 
-GiveLab Champion の時間のコミットメントは、四半期あたり 3 〜 5 時間と見積もられています。参加は年間を通じて変動することがあります。
+GiveLab Champion の活動時間は四半期あたり 3 〜 5 時間程度が目安ですが、時期によって前後する場合があります。
 
-#### 選定基準 {#selection-criteria}
+#### 選考基準 {#selection-criteria}
 
-* チームメンバーは、自分のロールでパフォーマンスを発揮しており、People Group が確認したとおり、いかなるパフォーマンス管理プロセスの対象でもないこと
-* フルタイムの GitLab チームメンバーであること。これには、PEO を通じて雇用されている、または CXC や GitLab IT BV と直接契約しているチームメンバーが含まれます
-* GitLab での在籍が少なくとも 3 ヶ月であること
-* 直属のマネージャーからの承認と、時間をコミットしこのリーダーシップロールを専門能力開発の機会として活用することへのサポート
-* このロールでの最低 1 年間のコミットメント。ただし、これがそれより短くなる可能性があり、より長くなる場合もあることを理解していること
+* 現在の役割で期待される成果を上げており、People Group の確認のもとパフォーマンス改善プロセス（PIP 等）の対象となっていないこと
+* フルタイムの GitLab チームメンバーであること（PEO 経由で雇用されているメンバー、および CXC または GitLab IT BV と直接契約しているメンバーを含む）
+* GitLab での在籍期間が 3 ヶ月以上であること
+* 活動時間の確保およびこのリーダーシップ機会を能力開発に活かすことについて、直属マネージャーの承認と支援を得ていること
+* 原則として最低 1 年間継続する意思があること（状況により短縮または延長となる場合があることを理解したうえで参加すること）
 
-#### 選定プロセス {#selection-process}
+#### 選考プロセス {#selection-process}
 
-* 関心のあるチームメンバーは、関心を表明する [GiveLab Champions サーベイ](https://docs.google.com/forms/d/e/1FAIpQLSf1Nx999ruN-_Ja0T6nd-ClkNOMRXNEEj-P40R7rQ64iV7ABQ/viewform)に記入してください
-* チームメンバーは、参加についてマネージャーから承認を得ていることを確認する必要があります
-* Sustainability チームは、最低でも月次のケイデンスで関心を評価し、フォローアップの質問のために関心のある個人に連絡します
+* 参加を希望するチームメンバーは、[GiveLab Champions アンケート](https://docs.google.com/forms/d/e/1FAIpQLSf1Nx999ruN-_Ja0T6nd-ClkNOMRXNEEj-P40R7rQ64iV7ABQ/viewform)に記入して関心がある旨をお知らせください
+* 応募にあたっては、参加についてマネージャーの承認を得ていることを確認する必要があります
+* Sustainability チームが少なくとも月 1 回の頻度で応募内容を確認し、確認事項がある場合は応募者に個別に連絡します
 
 ### GitLab for Non-Profits {#gitlab-for-non-profits}
 
-GitLab は 2023 年に現物寄付プログラムである [GitLab for Nonprofits](https://about.gitlab.com/solutions/nonprofit/join/)を立ち上げました。このプログラムを通じて、GitLab は、私たちのバリューに整合する適正な運営状態にある登録済みの 501c3 非営利団体（または管轄区域における同等の団体）を、無料のライセンスとシートを提供することで支援します。このプログラムは先着順で運営されます。[年間 5,000 シートの寄付](/handbook/legal/philanthropy-policy/#2-in-kind-product-donation)に達すると、その年は応募が締め切られます。
+GitLab は 2023 年に製品現物寄付プログラム [GitLab for Nonprofits](https://about.gitlab.com/solutions/nonprofit/join/) を開始しました。このプログラムでは、GitLab のバリューと合致し、適法かつ健全に運営されている登録済みの 501(c)(3) 非営利団体（または各法域における同等の非営利団体）に対し、無償ライセンスとシートを提供して活動を支援します。受付は先着順で行われ、[年間 5,000 シートの寄付上限](/handbook/legal/philanthropy-policy/#2-in-kind-product-donation)に達した時点でその年の募集は締め切られます。
 
 #### FAQ {#faqs}
 
-**GitLab for Nonprofits プログラムの恩恵は何ですか？**
+**GitLab for Nonprofits プログラムにはどのような特典がありますか？**
 
-GitLab は、プロジェクト管理、コラボレーション、ソースコード管理、git、自動化、セキュリティなどのための単一のプラットフォームです。使いやすく、柔軟で、すべてが 1 か所にあるため、非営利団体が自分たちの仕事をスケールさせるための最良の選択肢です。GitLab for Nonprofits プログラムは、登録された非営利団体に GitLab の無料ライセンスを提供します。
+GitLab は、プロジェクト管理、コラボレーション、ソースコード管理、Git、自動化、セキュリティなどを 1 つに統合したプラットフォームです。使いやすく柔軟で、すべてが一元化されているため、非営利団体が活動を拡大していくうえで最適な選択肢となります。GitLab for Nonprofits プログラムでは、登録非営利団体に GitLab の無償ライセンスを提供します。
 
-プログラムに受け入れられた非営利団体には、最大 20 シートまで、1 年間無料の Ultimate ライセンス（SaaS または self-managed）が提供されます。追加のシートは割引料金でリクエストできます。
+審査を通過した非営利団体には、最大 20 シートまでの Ultimate ライセンス（SaaS 版または Self-Managed 版）が 1 年間無償で提供されます。追加シートについても割引価格で申請可能です。
 
-**誰がプログラムの対象となりますか？**
+**どのような団体が対象になりますか？**
 
-GitLab は、私たちのバリューに整合する適正な運営状態にある登録済みの 501c3 非営利団体（または管轄区域における同等の団体）を支援します。「登録非営利団体」とは、適用されるローカル、州、地方、連邦、または国家の政府内で、地方政府または認可された機関に登録されている団体です。
+GitLab のバリューに合致し、適正な運営状態にある登録済みの 501(c)(3) 非営利団体（または各法域における同等の団体）が対象です。「登録非営利団体」とは、該当する市区町村・州・省・連邦・国の自治体または公認機関に正式に登録されている団体を指します。
 
-2026 年の暦年については、現物プログラムを 5,000 シートに制限します。これは [Philanthropy Policy](https://docs.google.com/document/d/1b40Z-5uVebZ05RQehn5qq86c2qP_0w8T40MrygP3VEU/edit)で Finance と取締役会によって承認されました。各団体は最大 20 シートの資格があります。これにより、私たちはできるだけ多くの団体を支援できます。これは年間を通じて見直され、必要に応じて調整されます。新規顧客である関心のある団体は追加のシートをリクエストできますが、リクエストが付与されない場合があります。チャーンを抑えるため、Nonprofit Program への移行を申請する現行の GitLab 顧客には、20 シートを超える特別なリクエストは付与されません。
+2026 年（暦年）については、[Philanthropy Policy](https://docs.google.com/document/d/1b40Z-5uVebZ05RQehn5qq86c2qP_0w8T40MrygP3VEU/edit) において Finance 部門および取締役会の承認を受け、現物寄付プログラムの上限を合計 5,000 シートとしています。可能な限り多くの団体を支援できるよう、1 団体あたりの上限は最大 20 シートとなります（年間を通じて状況を見直し、必要に応じて調整します）。新規顧客として申し込む団体は追加シートを申請できますが、必ずしも承認されるとは限りません。また、解約（チャーン）を抑制するため、既存の有償 GitLab 顧客が Nonprofit Program への移行を申請する場合は、20 シートを超える特別枠は認められません。
 
-**GitLab for Nonprofits プログラムの条件は何ですか？**
+**GitLab for Nonprofits プログラムの利用条件はどうなっていますか？**
 
-受け入れ後、プログラムメンバーは [GitLab Subscription Agreement](/handbook/legal/subscription-agreement/)の対象となります。GitLab for Nonprofits ライセンスを発行する決定は、常に GitLab の単独の裁量によります。
+承認後、プログラム参加団体には [GitLab Subscription Agreement](/handbook/legal/subscription-agreement/) が適用されます。なお、GitLab for Nonprofits ライセンスの発行可否は、常に GitLab の単独の裁量により決定されます。
 
-**どのように応募しますか？**
+**どのように申し込めばよいですか？**
 
-関心のある団体は、[GitLab for Nonprofits](https://about.gitlab.com/solutions/nonprofit/)ページにアクセスして応募を提出する必要があります。
+希望する団体は、[GitLab for Nonprofits](https://about.gitlab.com/solutions/nonprofit/) ページにアクセスして申請を提出してください。
 
-**応募はどのように処理されますか？**
+**申請はどのように審査・処理されますか？**
 
-非営利団体は [GitLab for Nonprofits](https://about.gitlab.com/solutions/nonprofit/join/)ページで応募します。応募リンクをクリックすると、団体はログインまたはアカウントの作成が必要になります。それが完了すると、団体は自動的に Goodstack の検証にリダイレクトされます。検証と資格の確認が成功すると、団体はコードと製品を引き換える手順が記載されたメールを受け取ります。
+非営利団体は [GitLab for Nonprofits](https://about.gitlab.com/solutions/nonprofit/join/) ページから申し込みます。申請リンクをクリックするとログインまたはアカウント作成が求められ、完了すると自動的に Goodstack の審査画面へリダイレクトされます。審査および適格性の確認が完了すると、引き換えコードと製品の利用開始手順を記載したメールが届きます。
 
-応募と検証のプロセスには最大 15 営業日かかることがあります。
+申請から審査完了までには最大 15 営業日ほどかかる場合があります。
 
-**非営利団体はメンバーシップを更新する必要がありますか？**
+**毎年メンバーシップを更新する必要はありますか？**
 
-はい。すべての非営利団体は、毎年メンバーシップを更新する必要があり、これには再検証プロセスが含まれます。非営利団体は、最初にプログラムに応募したのと同じ方法で更新を提出します。
+はい。すべての非営利団体は毎年メンバーシップの更新（再審査を含む）を行う必要があります。初回申し込み時と同じ手順で更新申請を行ってください。
 
-**メンバーはどこでサポートを受けられますか？**
+**参加団体はどこでサポートを受けられますか？**
 
-GitLab for Nonprofits プログラムの恩恵には製品 [サポート](https://about.gitlab.com/support/)は含まれませんが、プログラムメンバーはさまざまな方法で GitLab に関する助けを受けられます。一般的に、私たちは以下をおすすめします:
+GitLab for Nonprofits プログラムの特典には通常の製品[サポート](https://about.gitlab.com/support/)は含まれませんが、以下の方法で支援を受けることができます:
 
-* 即時の対応が必要な質問や問題、機密情報を含む質問や問題は、GitLab for Nonprofits チームの Nonprofits@GitLab.com に送ってください
-* 一般的な製品関連の質問への回答については、[GitLab Docs](https://docs.gitlab.com/)を確認してください
-* [GitLab Forum](https://forum.gitlab.com/)に質問を投稿してください。そこでは、コミュニティメンバーや GitLab チームメンバーがそれらをレビューし議論できます
-* バグレポートや動作不良を、製品チームがレビューし対処できるよう [Issue として](https://gitlab.com/gitlab-org/gitlab/-/issues)提出してください
+* 緊急の対応を要する質問・問題や機密情報を含む問い合わせは、GitLab for Nonprofits チーム（<Nonprofits@GitLab.com>）宛てにメールでお送りください
+* 一般的な製品仕様や使い方に関する疑問は、[GitLab Docs](https://docs.gitlab.com/) をご確認ください
+* [GitLab Forum](https://forum.gitlab.com/) に質問を投稿すると、コミュニティメンバーや GitLab チームメンバーから回答やアドバイスを得られます
+* バグ報告や不具合については、製品チームが確認・対応できるよう [Issue として](https://gitlab.com/gitlab-org/gitlab/-/issues)起票してください
 
-**私は GitLab チームメンバーで、プログラムに応募する顧客がいます。どうすればよいですか？**
+**GitLab チームメンバーですが、担当顧客がこのプログラムへの申し込みを検討しています。どう対応すればよいですか？**
 
-* 非営利団体が必要とするシートが 20 未満の場合は、プログラム、資格、応募について学べる GitLab for Nonprofits ページを案内してください。20 を超えるシートが必要な場合は、営業担当者による支援プロセスとなります。Slack チャンネル #gitlab-for-nonprofits で連絡してください
-* 非営利団体が応募の資格やステータスについて質問がある場合は、nonprofits@gitlab.com に連絡するよう案内してください。または、チームメンバーは #gitlab-for-nonprofits で応募のステータスについて問い合わせられます
-* 顧客のチャーンについて質問や懸念がある場合は、#gitlab-for-nonprofits Slack チャンネルで提起してください。Sustainability チームのメンバーが連絡します
+* 必要なシート数が 20 シート未満の場合は、プログラム概要・対象資格・申込方法を確認できる GitLab for Nonprofits ページを案内してください。20 シートを超える場合は営業担当による個別対応プロセスとなるため、Slack チャンネル `#gitlab-for-nonprofits` でご相談ください
+* 適格性や申請状況について団体から質問がある場合は、<nonprofits@gitlab.com> 宛てに問い合わせるよう案内してください。チームメンバーから `#gitlab-for-nonprofits` チャンネルで申請状況を確認することも可能です
+* 既存顧客の解約・移行（チャーン）に関して質問や懸念がある場合は、`#gitlab-for-nonprofits` Slack チャンネルでご相談ください。Sustainability チームの担当者から連絡します
 
 ### フィランソロピーリクエスト {#philanthropic-requests}
 
-GitLab Inc. が登録非営利団体をどのように支援するかについての情報は、[Philanthropy Policy](/handbook/legal/philanthropy-policy/)で確認できます。
+GitLab Inc. による登録非営利団体への支援方針については、[Philanthropy Policy](/handbook/legal/philanthropy-policy/) で確認できます。
 
-なお、GitLab が協会、プログラム、団体にメンバーとして参加するリクエストを含むすべてのフィランソロピーリクエストについては、ポリシーの監督責任セクションで定義されているとおり、Sustainability チームと CLO による承認が必要です。
+なお、協会・プログラム・団体への GitLab の加盟申請を含め、すべてのフィランソロピーリクエストには、同ポリシーの監督責任セクションの定めに従い、Sustainability チームおよび CLO の承認が必要です。
 
-フィランソロピーリクエストを提出したい場合は、リクエストのタイプに基づいて手順に従ってください。
+フィランソロピーリクエストを申請する場合は、リクエストの種類に応じて以下の手順に従ってください。
 
-#### 金銭的な貢献 {#monetary-contributions}
+#### 金銭的支援（寄付） {#monetary-contributions}
 
-チームメンバーが金銭的なサポートのリクエストを提出する方法は 2 つあります:
+チームメンバーが金銭的支援を申請する方法は次の 2 通りです:
 
-1. 登録非営利団体を支援するために Sustainability チームに資金をリクエストする、または（現在応募は受け付けていません - 将来の検討のために非営利団体を提出する方法については以下の手順を参照してください）
+1. 登録非営利団体を支援するため、Sustainability チームに資金拠出を申請する（現在、新規受付は停止中です。将来の検討候補として非営利団体を登録する手順は以下を参照してください）、または
 
-2. 登録非営利団体を支援するために部門または TMRG の予算を活用するリクエストをする
+2. 部門予算または TMRG 予算を活用して登録非営利団体を支援する申請を行う
 
-登録非営利団体を支援するために Sustainability チームに資金をリクエストする場合、現時点では応募を受け付けていないことに注意してください。将来の支援の検討のために非営利団体を提出したい場合は、[フィランソロピーリクエストのエピック](https://gitlab.com/groups/gitlab-com/-/epics/2145)にアクセスし、[Monetary_Support Template](https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/new?issuable_template=monetary_support)を使って新しい Issue を開いてください。将来の機会があれば通知されます。
+Sustainability チームへの資金拠出申請については、現在受付を行っておりません。将来的な支援候補として非営利団体を提案したい場合は、[フィランソロピーリクエストのエピック](https://gitlab.com/groups/gitlab-com/-/epics/2145)にアクセスし、[Monetary_Support Template](https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/new?issuable_template=monetary_support) を使用して新規 Issue を作成してください。将来支援の機会が生じた際にご連絡します。
 
-登録非営利団体を支援するために活用したい部門または TMRG の予算がある場合は、[フィランソロピーリクエストのエピック](https://gitlab.com/groups/gitlab-com/-/epics/2145)にアクセスし、[Monetary_Support Template](https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/new?issuable_template=monetary_support)を使って新しい Issue を開いてください。部門を代表して提出する場合は、リクエストを承認するためにマネージャーをタグ付けしてください。TMRG または DIB を代表してリクエストを提出する場合は、DIB DRI をレビュアーとして追加してください。レビューには最低 10 営業日を見込んでください。
+部門予算または TMRG 予算を活用して登録非営利団体を支援したい場合も、[フィランソロピーリクエストのエピック](https://gitlab.com/groups/gitlab-com/-/epics/2145)から [Monetary_Support Template](https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/new?issuable_template=monetary_support) を使用して新規 Issue を作成してください。部門を代表して申請する場合は承認者としてマネージャーをメンションし、TMRG または DIB を代表して申請する場合はレビュアーとして DIB の DRI を追加してください。審査には最低 10 営業日を見込んでください。
 
-Issue を提出するチームメンバーは、適切な承認を得て、支払いを発行するために Accounts Payable と協力する責任を負います。Issue の approver セクションに該当する個人をタグ付けしてください。承認が完了したら、寄付をリクエストするチームメンバーは、銀行の支払い詳細を含む請求書を非営利団体から取得し、これを [AP@GitLab.com](mailto:AP@GitLab.com)に提出する必要があります。
+Issue を起票したチームメンバーが責任をもって必要な承認を取得し、Accounts Payable（買掛金担当）と連携して支払い手続きを進めます。Issue の承認者欄（approver セクション）で該当者をメンションしてください。承認完了後、申請者は振込先口座情報が記載された請求書を非営利団体から受領し、[AP@GitLab.com](mailto:AP@GitLab.com) へ提出してください。
 
-#### メンバーシップのリクエスト（非金銭的） {#membership-requests-non-monetary}
+#### 加盟・会員資格のリクエスト（非金銭的） {#membership-requests-non-monetary}
 
-協会、プログラム、団体への GitLab のメンバーシップに関連し、GitLab が実行しなければならない条件、規約、義務を含むリクエストについては、以下のプロセスに従ってください。[Membership Request Issue Template を使って Issue](https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/new?issuable_template=membership-request)を開いてください。必要な情報を記入して添付してください。注: TMRG または DIB を代表してリクエストを提出する場合は、DIB DRI をレビュアーとして追加してください。
+協会、プログラム、団体への GitLab の加盟に関するリクエストのうち、GitLab が締結・履行すべき規約・条件・義務を伴うものについては、以下の手順に従ってください。[Membership Request Issue Template を使用して Issue](https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/new?issuable_template=membership-request) を作成し、必要事項の記入と関連書類の添付を行います。注: TMRG または DIB を代表して申請する場合は、レビュアーとして DIB の DRI を追加してください。
 
-注意: 支払いを要するリクエストについては、適用される ESG & Procurement プロセスに必ず従ってください。
+注意: 支払いを伴うリクエストについては、該当する ESG および Procurement のプロセスにも必ず従ってください。
 
 #### マッチングギフトプログラム {#matching-gifts-program}
 

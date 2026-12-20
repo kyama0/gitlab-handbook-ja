@@ -3,7 +3,7 @@ title: "手動リリース投稿キックオフ"
 description: "リリース投稿を手動でキックオフするためのガイドライン"
 upstream_path: /handbook/marketing/blog/release-posts/manual-release-post-kickoff/
 upstream_sha: "02cf85a2ba59858c59b2a31a0356f2371a2a8979"
-translated_at: "2026-04-30T07:00:13Z"
+translated_at: "2026-04-29T00:00:00Z"
 translator: claude
 stale: false
 lastmod: "2026-03-24T10:31:17+11:00"
@@ -14,7 +14,7 @@ lastmod: "2026-03-24T10:31:17+11:00"
 自動化されたパイプラインが失敗した場合、以下の手動手順はローカルまたは GitLab Web IDE を使用して実行できます:
 
 1. `gitlab.com/gitlab-com/www-gitlab-com` で `master` から新しいブランチ `release-X-Y` を作成します。
-1. `release-X-Y` ブランチで、はじめにとブログ投稿のフロントマター情報を含むブログ投稿ファイルを作成します:
+1. `release-X-Y` ブランチで、導入文とフロントマター情報を含むブログ投稿ファイルを作成します:
    1. `sites/uncategorized/source/releases/posts/` ディレクトリに、[月次リリースブログテンプレート](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/doc/templates/blog/monthly_release_blog_template.html.md)をコピーして `YYYY-MM-22-gitlab-X-Y-released.html.md` という名前の新しいファイルを追加します。
    1. `sites/uncategorized/source/releases/posts/YYYY-MM-22-gitlab-X-Y-release.html.md` の 36 行目にリリース番号を追加し、バックティックを削除してください。
    1. `sites/uncategorized/source/releases/posts/YYYY-MM-22-gitlab-X-Y-release.html.md` の 3 行目と 4 行目に著者として自分の名前を追加します。
@@ -25,7 +25,7 @@ lastmod: "2026-03-24T10:31:17+11:00"
 
 ### リリース投稿 MR の作成
 
-前回の投稿がマージされた後、フィーチャーフリーズ日前に、チームからのコントリビューションを受け取れるようにする導入変更とともにマージリクエストを作成します:
+*前回の投稿がマージされた後、かつフィーチャーフリーズ日の前に*、チームからのコントリビューションを受け付けられる状態にする初期変更を含むマージリクエストを作成します:
 
 1. ソースブランチは `release-X-Y`、ターゲットブランチは `master` でなければなりません。
 1. タイトルを `Draft: Release post - GitLab X.Y` に設定します。タイトルの先頭に `Draft:` を付けてください。
@@ -34,7 +34,7 @@ lastmod: "2026-03-24T10:31:17+11:00"
 
    ![リリース投稿 MR テンプレート](/images/marketing/blog/release-posts/manual-release-post-kickoff/release-post-mr-template.png)
 
-リリース投稿 MR を作成したら、MR のチェックリストを参照して、取るべき各アクションとその期日を確認してください。使い勝手の改善、バグ、パフォーマンス改善の MR には独自のチェックリストがあり、リリース投稿マネージャーがこれらの MR を最終コンテンツアセンブリの前の 17 日までにマージするタスクが含まれていることに注意してください。
+リリース投稿 MR を作成したら、MR のチェックリストを参照して、実施すべき各アクションとその期日を確認してください。使い勝手の改善、バグ、パフォーマンス改善の MR にはそれぞれ専用のチェックリストがあり、最終コンテンツアセンブリ前の 17 日までに Release Post Manager がそれらの MR をマージするタスクが含まれている点に留意してください。
 
 ## レトロスペクティブ Issue の作成
 
@@ -42,13 +42,13 @@ lastmod: "2026-03-24T10:31:17+11:00"
 1. Issue に適切なマイルストーンを追加します。
 1. 自分を Issue に割り当てます。
 
-**注:** リリース投稿 MR とすべての関連ファイルを作成したら、MR のチェックリストを参照して取るべき各アクションとその期日を確認してください。使い勝手の改善、バグ、パフォーマンス改善の MR には独自のチェックリストがあり、リリース投稿マネージャーがこれらの MR を最終コンテンツアセンブリの前の 17 日までにマージするタスクが含まれていることに注意してください。
+**注:** リリース投稿 MR とすべての関連ファイルを作成したら、MR のチェックリストを参照して実施すべき各アクションとその期日を確認してください。使い勝手の改善、バグ、パフォーマンス改善の MR にはそれぞれ専用のチェックリストがあり、最終コンテンツアセンブリ前の 17 日までに Release Post Manager がそれらの MR をマージするタスクが含まれている点に留意してください。
 
 ### コンテンツアセンブリ: リリース投稿アイテム（コンテンツブロック）をブランチにマージする
 
 
 {{% alert title="重要" color="info" %}}
-この手順は 18 日の <time datetime="07:59">07:59 UTC（18 日の ET 02:59 / 17 日の PT 23:59）</time> まで適用されます。この時刻以降、今後のリリース投稿に変更を含めたい場合は、`release-X-Y` ブランチを対象にした別の MR でリリース投稿マネージャーと直接調整するか、リリース投稿マネージャーに割り当ててマージしてもらう必要があります。詳細については、[フィーチャーブランチでの開発](https://docs.gitlab.com/topics/git/add_files/)に関するドキュメントを参照してください。
+この手順は 18 日の <time datetime="07:59">07:59 UTC（18 日の ET 02:59 / 17 日の PT 23:59）</time> まで適用されます。この時刻以降に次回リリース投稿へ変更を含めたい場合は、リリース投稿ブランチ上での更新を Release Post Manager と直接調整するか、`release-X-Y` ブランチ向けの別 MR を作成して Release Post Manager にアサインしマージしてもらう必要があります。詳細については、[フィーチャーブランチでの開発](https://docs.gitlab.com/topics/git/add_files/)に関するドキュメントを参照してください。
 {{% /alert %}}
 
 
@@ -66,7 +66,7 @@ lastmod: "2026-03-24T10:31:17+11:00"
   git merge master
   bin/release-post-assemble
   git status
-  # コンテンツブロックと画像が `unreleased` から `X_Y` に移動されたことを確認
+  # confirm that content blocks and images have moved from `unreleased` to `X_Y`
   git add .
   git commit -m "Content assembly"
   git push origin release-x-y
@@ -87,13 +87,13 @@ lastmod: "2026-03-24T10:31:17+11:00"
 
 シンプルな正規表現を使用してコンテンツファイルと画像を見つけます。バリデーションは行いません。将来的には、維持するスクリプトの数を減らすためにリンターの機能と組み合わせることが簡単にできるでしょう。
 
-18 日のコンテンツアセンブリに備えて、リリース投稿マネージャーはローカル開発環境が最新であることを確認してください（例: 最新バージョンの Ruby を実行していること）。事前にローカル開発環境を準備するためのステップについては、[リリース投稿 MR チェックリスト](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/.gitlab/merge_request_templates/Release-Post.md)の「コンテンツアセンブリと初期レビュー」セクションに従ってください。
+18 日のコンテンツアセンブリに備えて、Release Post Manager はローカル開発環境が最新であることを確認してください（例: 最新バージョンの Ruby を実行していること）。事前にローカル開発環境を準備する手順については、[リリース投稿 MR チェックリスト](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/.gitlab/merge_request_templates/Release-Post.md)の「コンテンツアセンブリと初期レビュー」セクションに従ってください。
 
-#### スクリプトのエラーと是正措置の例
+#### スクリプトのエラーと対処法の例 {#possible-script-errors-with-corrective-actions}
 
-[development.md](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/doc/development.md) には、ローカル開発環境をセットアップする手順が含まれています。
+[development.md](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/doc/development.md) には、ローカル開発環境をセットアップする手順が記載されています。
 
-何をすべきかが明確でない場合に遭遇する可能性のある一般的なエラーをいくつか示します。
+対処法が分かりにくいよくあるエラーをいくつか紹介します。
 
 **必要な Ruby Gem がありません**
 
@@ -110,7 +110,7 @@ Traceback (most recent call last):
 /Users/chase/.asdf/installs/ruby/2.6.6/lib/ruby/2.6.0/rubygems/core_ext/kernel_require.rb:117:in `require': cannot load such file -- styled_yaml (LoadError)
 ```
 
-この場合、Ruby は `styled_yaml` という名前のファイルをロードしようとしています。これが gem（自己完結した Ruby ライブラリ）であることは明確ではありませんが、出力の `require` ステートメントが未解決の依存関係があることを示しています。**この場合に取るべきアクションは `bundle install` を実行することです。** `./bin/doctor` を実行することもでき、何をすべきかガイダンスを提供する*はず*です。ここに不安を感じる場合や困難に遭遇した場合は、アドバイスを求めて[リリース投稿 DRI](https://gitlab.com/fseifoddini) に連絡してください。
+この場合、Ruby は `styled_yaml` という名前のファイルをロードしようとしています。これが gem（自己完結した Ruby ライブラリ）であることは明確ではありませんが、出力の `require` ステートメントが未解決の依存関係があることを示しています。**この場合に取るべきアクションは `bundle install` を実行することです。** `./bin/doctor` を実行することもでき、何をすべきかガイダンスを提供する*はず*です。手順に不安がある場合やうまくいかない場合は、[リリース投稿 DRI](https://gitlab.com/fseifoddini) に相談してください。
 
 **Ruby のバージョンの不一致**
 
@@ -126,7 +126,7 @@ Ruby バージョンマネージャーがインストールされている場合
 - rbenv の場合: `brew upgrade rbenv ruby-build && rbenv install 3.0.0` を実行
 - rvm の場合: `rvm install 3.0.0` を実行
 
-ここに不安を感じる場合や困難に遭遇した場合は、アドバイスを求めて[リリース投稿 DRI](https://gitlab.com/fseifoddini) に連絡してください。
+手順に不安がある場合やうまくいかない場合は、[リリース投稿 DRI](https://gitlab.com/fseifoddini) に相談してください。
 
 ハンドブックは現在[`rvm` を推奨](/handbook/about/editing-handbook/#4-install-ruby-version-manager-rvm)していますが、エンジニアリングは `asdf` を採用しています。このドキュメントに `rbenv` への参照も見つかるかもしれません。どれでも問題ありませんが、それぞれ少し動作が異なり、**Ruby バージョンマネージャーは一つだけ必要です**。
 
@@ -142,7 +142,7 @@ Ruby gem パッケージマネージャーは bundler と呼ばれます。イ�
 BUNDLE_PATH: "that_other_directory"
 ```
 
-**この場合に取るべきアクションは、そのファイル `./bundle/config` と場合によっては `./bundle/config` を編集して BUNDLE_PATH 設定を削除し、`bundle install` を再実行することです。** 多くの場合 `vendor` である `that_other_directory` も削除したい場合があります。ここに不安を感じる場合や困難に遭遇した場合は、アドバイスを求めて[リリース投稿 DRI](https://gitlab.com/fseifoddini) に連絡してください。
+**この場合に取るべきアクションは、そのファイル `./bundle/config` と場合によっては `./bundle/config` を編集して BUNDLE_PATH 設定を削除し、`bundle install` を再実行することです。** 多くの場合 `vendor` である `that_other_directory` も削除したい場合があります。手順に不安がある場合やうまくいかない場合は、[リリース投稿 DRI](https://gitlab.com/fseifoddini) に相談してください。
 
 **ロックサポート**
 

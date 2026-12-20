@@ -1,5 +1,5 @@
 ---
-title: "プロフェッショナルサービスのポジショニング"
+title: "Professional Services のポジショニング"
 upstream_path: /handbook/customer-success/professional-services-engineering/positioning/
 upstream_sha: b4eeb07f0d5f46e2fc5f8572be1a2547261aed89
 translated_at: "2026-04-26T03:00:00Z"
@@ -8,19 +8,19 @@ stale: false
 lastmod: "2025-04-04T10:27:20-04:00"
 ---
 
-## 顧客ジャーニーで PS をどこにポジショニングするか
+## カスタマージャーニーのどの段階で PS を提案するか
 
-ほとんどのプロフェッショナルサービスエンゲージメントは、[顧客ジャーニー](/handbook/customer-success/customer-success-vision/) のオンボーディング、実装、採用フェーズで発生します。
+Professional Services（PS）の支援の多くは、[カスタマージャーニー](/handbook/customer-success/customer-success-vision/)のオンボーディング、導入（実装）、および定着（アダプション）フェーズで行われます。
 
 ![GitLab カスタマージャーニー](/images/customer-success/customer-success-vision/customer-journey.png "GitLab カスタマージャーニー")
 
-オポチュニティが Closed/Won に近づき、これらのフェーズの計画が行われている際は、顧客の GitLab 利用への移行を加速して、[より速くバリューを実現](/handbook/customer-success/customer-success-vision/#time-to-value-kpis) できるようにするために、プロフェッショナルサービスを巻き込むことを検討するとよいでしょう。
+商談（Opportunity）が Closed/Won に近づき、これらのフェーズの計画が進められている段階では、お客様の GitLab への移行を加速し、[より早期に価値を実感](/handbook/customer-success/customer-success-vision/#time-to-value-kpis)してもらえるよう、Professional Services の活用を検討することをお勧めします。
 
-このページは、ISR/SAE が、特定タイプの顧客が通常エンゲージするサービスや、サクセスプランを構築する際にこれらのサービスをどのようにポジショニングするかを理解するのに役立つことを目指しています。
+本ページでは、顧客タイプごとに活用されることが多いサービスと、サクセスプラン策定時にそれらのサービスをどのように位置づけて提案するかを ISR / SAE 向けに解説します。
 
-## GitLab プロフェッショナルサービスの価値
+## GitLab Professional Services の価値 {#value-of-gitlab-professional-services}
 
-![プロフェッショナルサービスの価値](/images/customer-success/professional-services-engineering/positioning/ps-value.png)
+![Professional Services の価値](/images/customer-success/professional-services-engineering/positioning/ps-value.png)
 
 <!-- ### Elevator Pitch
 
@@ -37,73 +37,73 @@ The customer has decided that GitLab is their tool of choice going forward, but 
 
 **Solution** -->
 
-### 一文で
+### 一文での要約
 
-PS エンゲージメントにより、顧客は GitLab のフル機能をより早く活用し始め、習熟度の向上、リスクの低減、競争優位性の向上を実現できます。
+PS の支援を活用することで、お客様はより早い段階から GitLab の機能を最大限に使いこなせるようになり、習熟度の向上、リスクの低減、競争優位性の強化を実現できます。
 
 ### ショートメッセージ
 
-「全体は部分の総和より大きい」 - これは現代のソフトウェア開発において特に当てはまります。GitLab は、ソフトウェアデリバリーをめぐるコラボレーションを可能な限り効率的にします。私たちは、GitLab への移行期間を最小化し、ピーク効率に素早く戻るのを支援するサービスを提供します。GitLab を使ったソフトウェア開発およびデリバリーのプラクティスについてユーザーを教育するための専門トレーニングを提供します。
+「全体は部分の総和に勝る」— これは現代のソフトウェア開発において特に当てはまります。GitLab はソフトウェアデリバリーにおけるコラボレーションを極限まで効率化します。私たちは GitLab への移行期間を最小限に抑え、いち早く最高水準の生産性を取り戻せるよう支援するサービスを提供しています。また、GitLab を活用したソフトウェア開発・デリバリーの実践手法をユーザーに定着させる専門トレーニングも提供しています。
 
 ### ロングメッセージ
 
-GitLab を採用すると、市場で唯一の単一プラットフォーム型 DevOps を手に入れることができます。GitLab プロフェッショナルサービスは、これに合わせて人とプロセスをアラインするのを支援します。
+GitLab を導入することで、市場で唯一の単一 DevOps プラットフォームを手にすることができます。GitLab Professional Services は、そのプラットフォームに合わせて組織の人材とプロセスを最適化するお手伝いをします。
 
-私たちのプロフェッショナルサービスチームは、GitLab のサブジェクトマターエキスパートだけでなく、大規模アプリケーションのデプロイとメンテナンス、SDLC 全体にわたるベストプラクティスの作成と教育の経験を持つ熟練した DevOps プロフェッショナルで構成されています。私たちのエキスパートは、DevOps トランスフォーメーションを主導し、お客様の戦略的なビジネスイニシアチブに直接サポートを提供します。他の Fortune 500 エンタープライズで培った経験により、貴社のエンタープライズのデジタルトランスフォーメーションをクラウドソーシングできます。
+私たちの Professional Services チームは、GitLab の専門知識を持つエキスパートであるだけでなく、大規模アプリケーションのデプロイや保守、さらには SDLC 全体にわたるベストプラクティスの策定・指導に豊富な経験を持つ熟練の DevOps プロフェッショナルで構成されています。DevOps トランスフォーメーションを主導し、お客様の戦略的なビジネス施策を直接支援します。数多くの Fortune 500 企業を支援してきた知見を活かし、他社の実践知を取り入れながら貴社のデジタルトランスフォーメーションを推進できます。
 
-GitLab のプロフェッショナルサービスチームは、貴社の GitLab インストールのフルバリューを実現できるようにするために存在します。私たちは、貴社の GitLab インストールが回復力があり安全であることを保証する直接の実装サポートを提供できます。また、操作をすぐに再開するためのクリーンなデータセットを提供することで、GitLab への移行を促進するマイグレーションサービスも提供します。私たちのエデュケーションおよび専門トレーニングは、CI/CD、バージョン管理、メトリクスなどのベストプラクティスのトレーニングを提供します。
+GitLab の Professional Services チームは、導入した GitLab 環境の価値を余すところなく引き出していただくために存在します。高いレジリエンス（耐障害性）とセキュリティを備えた GitLab 環境を構築できるよう、直接的な導入支援を提供します。また、クリーンなデータセットを移行して直ちに業務を再開できるようにすることで、GitLab へのスムーズな移行を支援するマイグレーションサービスも提供しています。エデュケーションおよび専門トレーニングでは、CI/CD、バージョン管理、メトリクス活用などのベストプラクティスを体系的に学べます。
 
-## 顧客アーキタイプ
+## 顧客の類型（アーキタイプ）
 
-### GitLab 以外の SCM から来るミッドマーケット〜エンタープライズ
+### GitLab 以外の SCM から移行する Mid-Market 〜 Enterprise 企業
 
-これらの顧客は通常、複数の理由で GitLab を採用しますが、SCM をエントリーポイントとして使用します。彼らは社内でソースコード管理を行っていますが、それは単一のプロセスやツールに標準化されていない可能性があります。これは、データとユーザーを（時には git および） GitLab に移行する必要があることを意味します。
+こうしたお客様は複数の目的を持って GitLab を導入するのが一般的ですが、まずは SCM（ソースコード管理）を入り口として採用するケースが多く見られます。社内でソースコード管理自体は行われているものの、単一のプロセスやツールに標準化されていない可能性があり、データとユーザーを（場合によっては Git への移行も含めて）GitLab へ移行する必要があります。
 
-会社が大きいほど、GitLab セルフマネージドを選択する可能性が高くなります。この場合、システムの高可用性、ディザスタリカバリー、パフォーマンスといった野心的な要件と共に GitLab をデプロイする必要があり、現在のスタッフに技術的な専門知識がない場合があります。
+企業規模が大きいほど、GitLab Self-Managed を選択する可能性が高まります。その場合、システムの高可用性（HA）、ディザスタリカバリー（DR）、パフォーマンスといった高い水準の要件を満たす形で GitLab をデプロイする必要がありますが、社内の現メンバーだけでは十分な技術的知見がない場合があります。
 
-彼らは現在のツールを最高レベルで管理するチームを持っており、しばしば SDLC ツールの独自の（より制限の少ない）インスタンスを設定するシャドー IT と競合しています。このチームはおそらく大規模なマイグレーションを管理したことがなく、ロールアウト計画の支援を必要とします。彼らのエンジニアリングチーム（GitLab のエンドユーザー）は、最新の git と GitLab のベストプラクティスに関する知識レベルにばらつきがあります。
+また、全社レベルで現行ツールを管理する専任チームが存在する一方、現場が独自に（制約の緩い）SDLC ツールのインスタンスを立ち上げるシャドー IT への対処に苦慮しているケースが多く見られます。こうした管理チームは大規模な移行プロジェクトを主導した経験がないことが多く、ロールアウト計画の策定で支援を必要としています。さらに、エンジニアリングチーム（GitLab のエンドユーザー）の間でも、最新の Git や GitLab のベストプラクティスに関する習熟度にはばらつきがあります。
 
-可能な限り早く [最初の価値](/handbook/customer-success/customer-success-vision/#time-to-value-kpis) に到達するには、次を検討すべきです:
+可能な限り早期に[最初の価値（First Value）](/handbook/customer-success/customer-success-vision/#time-to-value-kpis)に到達できるよう、以下のサービスを検討してください:
 
-- [実装](https://about.gitlab.com/services/implementation/)（インフラストラクチャデプロイメントおよび GitLab 設定）
-- [マイグレーション](https://about.gitlab.com/services/migration/)（SCM データおよびユーザーマイグレーション）
-- [エデュケーション](https://about.gitlab.com/services/education/)（ベーシック、CI/CD、Admin）
+- [実装（Implementation）](https://about.gitlab.com/services/implementation/)（インフラ構築および GitLab の設定）
+- [マイグレーション（Migration）](https://about.gitlab.com/services/migration/)（SCM データおよびユーザーの移行）
+- [エデュケーション（Education）](https://about.gitlab.com/services/education/)（基礎、CI/CD、管理者向け）
 
-### gitlab.com に移行する SMB〜ミッドマーケット
+### GitLab.com に移行する SMB 〜 Mid-Market 企業
 
-これらの顧客は通常、ツールチェーンタックスを削減するためのオールインワンの SDLC プラットフォームの利点のために GitLab に移行します。
+こうしたお客様は通常、ツールチェーンの維持管理コスト（ツールチェーンタックス）を削減できるオールインワンの SDLC プラットフォームに魅力を感じて GitLab へ移行します。
 
-彼らはおそらく、この移行を管理するトランスフォーメーション担当の小さなチームを持つでしょう。彼らがビジネスを大幅に減速させずにデータおよびユーザーマイグレーションを管理する専門知識または時間を持っている可能性は低いでしょう。彼らはまた、LDAP、Jira、Jenkins などの他のシステムと統合したい可能性が高いでしょう。最後に、彼らのユーザーは、gitlab から最大の価値を得られるよう、GitLab の基本的および高度な機能でアップスキリングが必要になるでしょう。
+移行を管理する少人数の変革推進チームが社内に置かれることが多いものの、通常業務のスピードを大きく落とさずにデータやユーザーの移行をやり切るだけの専門知識や時間的余裕がないケースがほとんどです。また、LDAP、Jira、Jenkins といった既存システムとの連携を希望される可能性も高いでしょう。さらに、GitLab から最大限の価値を引き出せるよう、基本機能から高度な機能までユーザーのスキルアップを図る必要もあります。
 
-可能な限り早く顧客に最大の[価値](/handbook/customer-success/customer-success-vision/#time-to-value-kpis) を提供するには、次を検討すべきです:
+可能な限り早期にお客様へ最大の[価値](/handbook/customer-success/customer-success-vision/#time-to-value-kpis)を届けるため、以下のサービスを検討してください:
 
-- [マイグレーション](https://about.gitlab.com/services/migration/)（エントリーポイントに基づいて SCM および／または CI/CD）
-- [インテグレーション](https://about.gitlab.com/services/implementation/integration/)（LDAP/SSO、Jira、Jenkins）
-- [エデュケーション](https://about.gitlab.com/services/education/)（ベーシックおよび／または CI/CD）
+- [マイグレーション（Migration）](https://about.gitlab.com/services/migration/)（導入の入り口に応じた SCM および／または CI/CD の移行）
+- [インテグレーション（Integration）](https://about.gitlab.com/services/implementation/integration/)（LDAP/SSO、Jira、Jenkins）
+- [エデュケーション（Education）](https://about.gitlab.com/services/education/)（基礎および／または CI/CD）
 
-### マイグレーションが不要な SMB またはミッドマーケット
+### マイグレーションが不要な SMB または Mid-Market 企業
 
-一部の顧客は、マイグレーションとセットアップを素早く管理できる git の達人チームを持っていますが、残りのエンジニアはそれほどスキルフルではないかもしれません。エデュケーションサービスを提案するのは常に良いアイデアです。なぜなら、顧客のエンドユーザーは、後期段階の採用を推進する可能性が高くなるからです。この種の草の根の動機は、コンバージョンオポチュニティを調査する際に大いに役立ちます。
+お客様によっては、移行や初期設定を手早くこなせる Git の熟練メンバーが揃っている場合もありますが、それ以外のエンジニア全員が同じように習熟しているとは限りません。エンドユーザーが使いこなせるようになるほど後続フェーズでの定着・活用を現場から後押ししてくれるようになるため、エデュケーションサービスの提案は常に有効です。こうしたボトムアップの推進力は、将来的なプランアップグレードや拡大商談（コンバージョン機会）を探るうえでも大きな力になります。
 
-これらの顧客には、私たちの [エデュケーションサービス](https://about.gitlab.com/services/education/) を検討してください
+こうしたお客様には、[エデュケーションサービス](https://about.gitlab.com/services/education/)の提案を検討してください。
 
-## セールス付帯資料
+## 営業支援資料（セールスコラテラル）
 
-### 内部の証言
+### 社内の成功事例・推薦コメント
 
-PS チームは、2019 年後半から 2020 年初頭にかけて、サービスの成熟度と再現性を構築してきました。最近のいくつかの勝利を内部の証言として、[こちらの highspot ページ](https://gitlab.highspot.com/items/65047cc5d2ccf775a19de0f6) に記録しています。
+PS チームでは、2019 年後半から 2020 年初頭にかけてサービスの成熟度と再現性の向上に取り組んできました。最近の成功事例を社内の推薦コメントとともに[こちらの Highspot ページ](https://gitlab.highspot.com/items/65047cc5d2ccf775a19de0f6)にまとめています。
 
 ### ピッチデッキ {#pitch-deck}
 
-サービスオファリングについて見込み客と話し合う際、プロフェッショナルサービスチームの役割を説明するためのいくつかのスライドがあると役立つことが多いです。SKU サービスのスライドが必要な場合は、下記のデッキから自由に引用してください。これがより大きなエンゲージメントだとお考えなら、[エンゲージメントマネージャー](https://docs.google.com/document/d/1bdVOf3jL6aJF79qRMFLQsmMxIgQh5ZQ-WiLuNgsWB08/edit?tab=t.0#heading=h.qzgxpwqxme5) にお問い合わせください
+見込み客とサービス内容について話し合う際、Professional Services チームの役割を紹介するスライドが数枚あると重宝します。標準 SKU サービスに関するスライドが必要な場合は、以下のデッキから自由に抜粋してご利用ください。より大規模な支援案件になりそうな場合は、[担当の Engagement Manager](https://docs.google.com/document/d/1bdVOf3jL6aJF79qRMFLQsmMxIgQh5ZQ-WiLuNgsWB08/edit?tab=t.0#heading=h.qzgxpwqxme5) までご相談ください。
 
-[プロフェッショナルサービス提案資料](https://docs.google.com/presentation/d/1M-7aA7f9S6dULvzuKuTJs4j3A4V1z2DtMsoN0T0SMZg/edit#slide=id.g277ce56021a_0_2036)
+[Professional Services 提案資料](https://docs.google.com/presentation/d/1M-7aA7f9S6dULvzuKuTJs4j3A4V1z2DtMsoN0T0SMZg/edit#slide=id.g277ce56021a_0_2036)
 
 ### データシート
 
-プロフェッショナルサービスデータシートは、マーケティングサイトのサブページとして利用可能です。[カタログページ](https://about.gitlab.com/professional-services/catalog/) にリンクが掲載されています。
+Professional Services のデータシートは、マーケティングサイトのサブページとして公開されています。[カタログページ](https://about.gitlab.com/professional-services/catalog/)にリンクが掲載されています。
 
-### その他の付帯資料
+### その他の関連資料
 
-- [プロフェッショナルサービスの売り方](/handbook/customer-success/professional-services-engineering/selling/)
-- [プロフェッショナルサービスとの協業](/handbook/customer-success/professional-services-engineering/working-with/) の一般ガイドライン
+- [Professional Services の提案・販売方法](/handbook/customer-success/professional-services-engineering/selling/)
+- [Professional Services との連携](/handbook/customer-success/professional-services-engineering/working-with/)に関する基本ガイドライン

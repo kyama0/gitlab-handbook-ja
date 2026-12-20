@@ -1,6 +1,6 @@
 ---
-title: "High Velocity Sales and First Orders（旧Global Digital SMB）"
-description: "High Velocity Sales and First Orders営業モデルの概要"
+title: "High Velocity Sales and First Orders（旧 Global Digital SMB）"
+description: "High Velocity Sales and First Orders 営業モデルの概要"
 upstream_path: /handbook/sales/commercial/high_velocity_sales_first_orders/
 upstream_sha: 1e195b58b9f249ff10bd0e705106c320fee86141
 translated_at: "2026-05-13T00:00:00Z"
@@ -11,81 +11,81 @@ lastmod: "2025-12-04T19:54:01+00:00"
 
 ## HVS-FO Sales チームの構造
 
-HVS-FO Sales チームは、次の 3 つのチーム群で構成されています。
+HVS-FO Sales チームは、以下の 3 つのチーム群で構成されています:
 
-- SMB Advocate Teams、グローバル SMB アカウントを担当
-- New Logo Team、Base prospect アカウントと Web Direct Mid-Market および Large のインバウンド First Orders を担当
-- SMB Renewals Teams、グローバル SMB リニューアルを担当
+- SMB Advocate Teams（グローバルの SMB アカウントを担当）
+- New Logo Team（Base 見込み客アカウント、および Web Direct の Mid-Market・Large インバウンド初回注文（First Order）を担当）
+- SMB Renewals Teams（グローバルの SMB 契約更新を担当）
 
-## SMB Sales Model
+## SMB セールスモデル
 
 - [FY26 Global Digital SMB Kick-Off deck](https://docs.google.com/presentation/d/1CWimjCJkcO7mIJJejv75JLCI1XNB6cReciRZab9U6q0/edit#slide=id.g2b17593787a_0_275)
 
 - [FY26 Global Digital SMB Segment Lines](https://docs.google.com/presentation/d/1CWimjCJkcO7mIJJejv75JLCI1XNB6cReciRZab9U6q0/edit#slide=id.g33f2d6040db_0_0)
 
 - 略語
-  - SMB: Small and Medium-sized Business
-  - cARR: Contracted Annual Recurring Revenue
+  - SMB: Small and Medium-sized Business（中堅・中小企業）
+  - cARR: Contracted Annual Recurring Revenue（契約年間経常収益）
 
-Sales、Support、Billing、Deal Desk の全メンバーは Global Digital SMB Model に慣れる必要があります。
-このモデルは、チームレベルでのアカウントアラインメントを活用し、SMB のお客様に SMB Advocates のチームによる支援を提供します。チーム内のすべての SMB Advocate は、営業窓口としていかなる SMB のお客様とも仕事ができるよう装備されています。
-Global Digital SMB Accounts の閾値は、cARR が$30k 未満、従業員数が 101 名未満で、日本を除きます。
+Sales、Support、Billing、Deal Desk の全メンバーは、Global Digital SMB モデルを把握しておく必要があります。
+このモデルではチーム単位でアカウントを担当するため、SMB のお客様を複数の SMB Advocate からなるチームで支援できます。チーム内のどの SMB Advocate も、営業窓口としてあらゆる SMB のお客様に対応できる体制を整えています。
+Global Digital SMB アカウントの対象基準は、cARR が $30k 未満かつ従業員数が 101 名未満の企業です（日本は対象外）。
 
-## アカウントと商談の所有
+## アカウントと商談のオーナーシップ
 
-ビジョン: SMB Accounts は個人によって所有されるのではなく、チーム全体によって所有されます。これは、SMB のお客様が適切なタイミングでスケーラブルに支援を受けられるようにすることを目的としています。各 SMB Advocate は、お客様中心の方法で協力する共有された責任を持ち、各 SMB のお客様に最高クラスの体験を提供します。
+ビジョン: SMB アカウントは個人ではなくチーム全体で所有します。これにより、SMB のお客様が必要なタイミングでスケーラブルにサポートを受けられる体制を実現します。各 SMB Advocate は顧客中心の姿勢で協力し合い、すべての SMB のお客様に最高水準の体験を提供する共同責任を担います。
 
 ### アカウント
 
-- AMER のすべての SMB Accounts は、AMER SMB Sales User が所有します。
-- APJ のすべての SMB Accounts は、APJ SMB Sales User が所有します。
-- EMEA のすべての SMB Accounts は、EMEA SMB Sales User が所有します。
-- SMB においては、EMEA と APJ は 1 つのテリトリーとみなされることに注意してください。
+- AMER のすべての SMB アカウントは、AMER SMB Sales User が所有します。
+- APJ のすべての SMB アカウントは、APJ SMB Sales User が所有します。
+- EMEA のすべての SMB アカウントは、EMEA SMB Sales User が所有します。
+- SMB セグメントに限り、EMEA と APJ は 1 つのテリトリーとして扱われる点に注意してください。
 
 ### 商談
 
-- AMER のすべての SMB Opportunities は、AMER SMB Sales User が所有します。
-- APJ のすべての SMB Opportunities は、APJ SMB Sales User が所有します。
-- EMEA のすべての SMB Opportunities は、EMEA SMB Sales User が所有します。
+- AMER のすべての SMB 商談（Opportunity）は、AMER SMB Sales User が所有します。
+- APJ のすべての SMB 商談は、APJ SMB Sales User が所有します。
+- EMEA のすべての SMB 商談は、EMEA SMB Sales User が所有します。
 
-**Advocate 所有の商談は、SMB Ops によって定期的に SMB Sales User に更新されます**
+**Advocate が所有している商談は、SMB Ops によって定期的に SMB Sales User 所有へ更新されます**
 
-### High Value Accounts
+### High Value Account
 
-一部の Global Digital SMB Accounts は High Value Accounts と見なされます。これらのアカウントは、SMB Sales User が所有しますが、Case を介して SMB Advocate とお客様の 1:1 関係で管理されます。
+一部の Global Digital SMB アカウントは High Value Account（高価値アカウント）と位置付けられます。これらのアカウントは所有上は SMB Sales User のままですが、ケース（Case）を通じて特定の SMB Advocate がお客様と 1 対 1 の関係を築いて管理します。
 
-SMB アカウントが High Value Account であるかどうかを判断するために、以下の基準を使用できます。
+SMB アカウントが High Value Account に該当するかどうかは、以下の基準を参考に判断できます。
 
-- ライセンス成長の可能性
-- 部門拡大の機会
-- Ultimate アップグレードの可能性
-- Advocate が Top 50 アカウントとして関係構築を希望
+- ライセンス数の拡大余地がある
+- 他部門への展開機会がある
+- Ultimate へのアップグレードが見込める
+- Advocate が Top 50 アカウントとして継続的な関係構築を希望している
 
-Salesforce で High Value Account を選択する方法の追加情報については、[Account Review Doc FY26](https://docs.google.com/document/d/18vBLcLAKSsSGrav_QUqjt_3zrgqZOvLDVBADPvewa5U/edit?tab=t.0#heading=h.3swk9suvcl1e)を参照してください。
+Salesforce で High Value Account を選定する方法の詳細については、[Account Review Doc FY26](https://docs.google.com/document/d/18vBLcLAKSsSGrav_QUqjt_3zrgqZOvLDVBADPvewa5U/edit?tab=t.0#heading=h.3swk9suvcl1e) を参照してください。
 
 ## Global Digital SMB アカウントとのエンゲージメント
 
-Global Digital & SMB アカウントはすべて汎用 SMB Sales Users が所有するため、SMB Advocates は特定のお客様イベント/シナリオがトリガーされたときにのみお客様と関わります。これらの定義されたシナリオの 1 つがトリガーされると、ケースが自動的に作成されます。その後、SMB Advocate がそれにアサインされ、完了するまで作業します。
+Global Digital & SMB アカウントはすべて共通の SMB Sales User が所有しているため、SMB Advocate は特定の顧客イベントやシナリオが発生したときにのみお客様と関わります。定義されたシナリオのいずれかが発生すると、自動的にケースが作成され、担当の SMB Advocate がアサインされて完了まで対応します。
 
-ケースルーティングシステムの仕組みの追加情報については、[SMB Traction User Guide](https://docs.google.com/document/d/1njy6nuwr-DddF6QzZnfpk5z_9ZCpA_ftk-fPYB_b8cQ/edit?usp=sharing)を参照してください。
+ケースルーティングシステムの仕組みの詳細については、[SMB Traction User Guide](https://docs.google.com/document/d/1njy6nuwr-DddF6QzZnfpk5z_9ZCpA_ftk-fPYB_b8cQ/edit?usp=sharing) を参照してください。
 
-### なぜ？
+### 目的（Why）
 
-- Advocates が営業支援を必要とする、または営業支援から恩恵を受ける SMB のお客様に集中できるようにします。
-- これらのお客様はケースをトリガーすることがめったにないため、可能性の低いお客様を視界から除きます。
+- 営業支援を必要としている、または営業支援が有効な SMB のお客様に Advocate が集中できるようにするため。
+- 見込みの低いお客様からはケースがほとんど発生しないため、対応対象から自然に除外できるため。
 
-### どうやって？
+### 仕組み（How）
 
-ケースは次の場合に自動的に作成されます:
+以下の場合にケースが自動作成されます:
 
-- お客様が取引するために営業支援を必要とする場合。
-- お客様がチャーン/コントラクトする可能性が高い場合。
-- お客様がアップグレードまたは追加製品の追加を検討している可能性が高い場合。
-- 上記のいずれにも該当せず、お客様が自動更新中である場合、ケースは通常作成されません。
+- お客様が取引を進めるうえで営業担当者の支援を必要としている場合。
+- お客様が解約（チャーン）または契約縮小（コントラクション）に至る可能性が高い場合。
+- お客様がアップグレードや追加製品の導入を検討している可能性が高い場合。
+- 上記のいずれにも該当せず、自動更新が設定されているお客様については、原則としてケースは作成されません。
 
 ## ケースタイプ
 
-各ケースタイプの作業手順とリソースは以下のコンテンツで確認できます。
+各ケースタイプの対応手順と関連リソースは以下の資料で確認できます:
 
 [FY26 HVS Case Workflow Guide](https://docs.google.com/spreadsheets/d/1s9SeHFlXZPBxo64A0gPENSza-kA_5FbmsQE-Y-11Ags/edit?gid=0#gid=0)
 
@@ -93,79 +93,79 @@ Global Digital & SMB アカウントはすべて汎用 SMB Sales Users が所有
 
 [FY26 SMB Case Triggers](https://docs.google.com/spreadsheets/d/1ihpt5WDpoJmDWa5gA0eXvBJOgFOJgL1J_QxsBuDDowc/edit?gid=1223186811#gid=1223186811)
 
-## Global Digital SMB アカウントチームとの協業
+## Global Digital SMB アカウントチームとの連携 {#working-with-the-global-digital-smb-account-team}
 
-GitLab のチームメンバーがお客様の Account に Advocate チームを巻き込む必要がある場合、ケースを作成する必要があります。（**AMER/APJ/EMEA Sales Users に送信された Chatter メッセージは監視されていません**）。
+GitLab のチームメンバーがお客様のアカウントに関して Advocate チームに連携したい場合は、必ずケースを作成してください（**AMER / APJ / EMEA Sales User 宛てに送信された Chatter メッセージは監視されていません**）。
 
 [Case Creation How-to Video](https://drive.google.com/file/d/1cExv6WlzM4RBkOBDJlSWG56o5BsRGnns/view?usp=drive_link)
 [FY26 SMB/SDR Handover Process](https://docs.google.com/spreadsheets/d/18tGE_dpbx7nLu2S6bzD3WkLrHM3IrDv72WWJMgDDi64/edit?gid=920984489#gid=920984489)
 
-- Salesforce でエンドユーザーの*Account*に移動します。
-- *Cases*にホバーし、*New Case*を選択します。
-- レコードタイプドロップダウンから*SMB Sales Case*を選択します。
-- *Contact*を Contact Name lookup フィールドに追加します。（Contact の代わりに Lead も追加できますが、このシナリオでは、Lead が一致するアカウントをケースに手動で追加する必要があります。一致するアカウントを見つけるには、*Traction Complete Leads: Account*フィールドを表示します）
-- *Opportunity*を Opportunity lookup フィールドに追加します（関連する場合）。
-- ケースの*Description*ボックスで AE への依頼内容を記述します。関連するリンクやリソースを含めてください。（ケースが作成されたら、ケースレコードの下部にある*Google Docs & Attachments*セクションでファイル（例: PO）をアップロードすることもできます）。
-- 依頼の起源に最も近い*Type*を選択します。（例: Support にいる場合は、*Inbound Request*を選択）
-- *Priority*を High に設定します。
-- 以下のオプションのいずれかを使用して*Subject*フィールドを完了します。
-  - *Support Ticket* (SE の場合)
-  - *Partner Opp* (パートナー組織に所属する場合)
-  - *Referral* (Sales にいる場合)
-  - *FO Opp (Startup)* Community relation チームに所属し、無料のお客様が有料への移行準備ができている場合。
-  - *AR Request* (AR/ Billing にいる場合)
-  - 注: ケースを作成する SDR の場合、*Case Subject*は*FO Opp*または*SDR Created*と等しい必要があります（以下の*Use Case Specifics*を参照）
-- **SDR は Subject: *FO Opp*でケースを作成する必要があります。 *注*: Lead 変換画面で Record Owner を AMER/EMEA/APJ Sales User に設定する前に、Account に Complete な Billing Address が含まれていることを確認してください。**
-- このケースは SMB Advocate にルーティングされ、作業されます。
-- ケースが規定の SLA に従ってアクション対応されていない場合は、エスカレーションのためケースで地域の[ASM](https://gitlab.my.salesforce.com/00OPL000000rpxF2AQ)に chatter してください。
+- Salesforce で対象エンドユーザーの *Account* を開きます。
+- *Cases* にカーソルを合わせ、*New Case* を選択します。
+- Record Type ドロップダウンから *SMB Sales Case* を選択します。
+- Contact Name ルックアップフィールドに *Contact* を追加します（Contact の代わりに Lead を追加することも可能ですが、その場合は Lead に一致する Account も手動でケースに追加する必要があります。一致するアカウントは *Traction Complete Leads: Account* フィールドで確認できます）。
+- 該当する場合は、Opportunity ルックアップフィールドに *Opportunity* を追加します。
+- ケースの *Description* 欄に AE への依頼内容を記入し、関連するリンクや資料があれば記載します（ケース作成後、ケースレコード下部の *Google Docs & Attachments* セクションから発注書（PO）などのファイルをアップロードすることもできます）。
+- 依頼元に最も近い *Type* を選択します（例: Support 所属の場合は *Inbound Request* を選択）。
+- *Priority* を High に設定します。
+- 以下の選択肢のいずれかを使用して *Subject* フィールドを入力します:
+  - *Support Ticket*（SE の場合）
+  - *Partner Opp*（パートナー部門に所属している場合）
+  - *Referral*（Sales に所属している場合）
+  - *FO Opp (Startup)*（Community Relations チームに所属しており、無料プランのお客様が有料プランへの移行準備を整えている場合）
+  - *AR Request*（AR / Billing に所属している場合）
+  - 注: SDR がケースを作成する場合、*Case Subject* は必ず *FO Opp* または *SDR Created* のいずれかに設定してください（後述の「ユースケース別の詳細」を参照）。
+- **SDR は Subject を *FO Opp* としてケースを作成する必要があります。*注*: Lead の変換画面で Record Owner を AMER / EMEA / APJ Sales User に設定する前に、Account に完全な請求先住所（Billing Address）が入力されていることを必ず確認してください。**
+- 作成されたケースは SMB Advocate にルーティングされ、対応が進められます。
+- 定められた SLA どおりにケースが対応されない場合は、ケース上の Chatter で該当地域の [ASM](https://gitlab.my.salesforce.com/00OPL000000rpxF2AQ) にメンションしてエスカレーションしてください。
 
 ## SMB Advocate メールエスカレーションプロセス
 
-お客様または見込み客がメールで連絡し、SMB Advocate からの支援が必要な場合、適切なケース作成とルーティングを確保するためにこのプロセスに従ってください。自動ルーティングは地域カバレッジ（AMER/EMEA/APJ）を考慮します
+お客様または見込み客からメールで連絡があり、SMB Advocate による支援が必要な場合は、以下の手順に従って適切にケースを作成・ルーティングしてください。自動ルーティングでは担当地域（AMER / EMEA / APJ）が考慮されます。
 
-プロセスステップ:
+手順:
 
-- メールを**smallbusiness@gitlab.com**に転送します
-- 自動ケース作成 *(Traction は、ケースをルーティングする前に関連するアカウントとコンタクトを添付しようとします)*
+- メールを **smallbusiness@gitlab.com** に転送します
+- ケースが自動作成されます *(Traction がルーティング前に関連するアカウントとコンタクトの自動紐付けを試みます)*
 
 重要事項
 
-- Advocates が完全なコンテキストを受け取れるよう、常にメールスレッド全体を転送してください
-- 転送する前にお客様に返信しないでください - システムがまずケースを作成し自動アサインするようにしてください
-- 手動介入は、ケースが自動アサインできない場合にのみ必要です（HVS Ops が介入してケースをアサインします）
+- Advocate が経緯をすべて把握できるよう、必ずメールスレッド全体を転送してください
+- 転送前にお客様へ返信しないでください。まずシステム側でケースの作成と自動アサインが行われるようにしてください
+- 手動対応が必要になるのは自動アサインができなかった場合のみです（その場合は HVS Ops が介入してケースをアサインします）
 
-潜在的なシナリオ
+想定されるケース
 
-**既存のケースに添付されたメール**: メールスレッドが現在 SFDC の既存ケースに添付されている場合 *(既存ケースの Chatter フィードで確認)*、smallbusiness エイリアスを添付しても新規ケースは作成されないことに注意してください。
+**既存のケースに紐付いているメール**: メールスレッドがすでに SFDC の既存ケースに紐付いている場合 *(既存ケースの Chatter フィードで確認可能)*、smallbusiness エイリアス宛てに転送しても新規ケースは作成されませんのでご注意ください。
 
-- これが発生した場合、上記の SFDC の Account/Opportunity/Contact レコードに移動し、SMB Sales Case を作成します
+- この場合は、該当する SFDC の Account / Opportunity / Contact レコードを開き、手動で SMB Sales Case を作成してください
 
-## 作成したケースの追跡
+## 作成したケースの進捗確認
 
-ケースを作成したら、以下のレポートをテンプレートとして使用することで、その進捗を簡単に表示できます。
+ケースを作成した後は、以下のレポートをテンプレートとして使うことで進捗状況を簡単に確認できます。
 
 [FY26 - Cases created by Department X](https://gitlab.my.salesforce.com/00OPL000000toc5)
 
-- レポートで*Customize*をクリックします。
-- *Created by*フィルターの隣にある*Edit*をクリックします。
-- フリーテキストボックスにご自身の名前を入力します。（ケースを作成する同僚の名前も追加できます。名前はカンマで区切る必要があります）。
-- *OK*をクリックします
-- *Save As*をクリックします
-- レポートに関連名を選び、チームのフォルダに保存します。
+- レポート画面で *Customize* をクリックします。
+- *Created* by フィルターの横にある *Edit* をクリックします。
+- 自由入力欄に自分の名前を入力します（同様にケースを作成する同僚の名前をカンマ区切りで複数追加することもできます）。
+- *OK* をクリックします
+- *Save As* をクリックします
+- わかりやすいレポート名を付け、自チームのフォルダに保存します。
 
-これでいつでもこのレポートに戻って次のことを確認できます:
+以降、いつでもこのレポートを開いて以下の項目を確認できます:
 
-- 現在のケース所有者。質問がある場合はケースで chatter できます。
-- ケースステータス（*Open*、*In Progress*、*Closed*のいずれかであるべき）
-- ネクストステップ（ケースがまだ*In Progress*に設定されている場合に便利）
+- 現在のケース担当者（質問がある場合はケース上で Chatter を送ることができます）。
+- ケースステータス（*Open*、*In Progress*、*Closed* のいずれかになります）
+- Next Steps（ケースが *In Progress* のままになっている場合の状況確認に便利です）
 
 ## SMB Advocate Playbook
 
-### SMB Cases 入門
+### SMB ケースの概要
 
-- 2025/02/01 時点で、すべてのケースは Traction Complete のラウンドロビン機能を使用して Advocates に自動アサインされます。
-- ケースに関連する情報は、**Context**、**CTA**、**Description**ボックスに表示されます。
-- いつでも、SMB Advocate は Salesforce の My Cases リストビューに移動することで自分のケースを表示できます。
+- 2025 年 2 月 1 日より、すべてのケースは Traction Complete のラウンドロビン機能によって Advocate に自動アサインされます。
+- ケースに関する情報は、**Context**、**CTA**、および **Description** 欄に表示されます。
+- SMB Advocate は、Salesforce の My Cases リストビューからいつでも自分の担当ケースを確認できます。
 
 #### ケースステータス
 
@@ -179,42 +179,42 @@ GitLab のチームメンバーがお客様の Account に Advocate チームを
 - Closed: Unresponsive
 - Closed: Resolved
 
-- ケースがクローズと見なされたら、ステータスを上記 3 つの Close オプションのいずれかに設定し、Resolution Action を更新する必要があります。これにより、Date/ Time Closed フィールドが自動的に更新されます。
-- **注**:  インバウンドのお客様依頼は、お客様のニーズに対処されてからのみ closed とマークする必要があります。
+- ケース対応が完了したら、ステータスを上記 3 つの Closed オプションのいずれかに設定し、あわせて Resolution Action を更新してください。これにより Date/ Time Closed フィールドが自動更新されます。
+- **注**: インバウンドの顧客リクエストについては、お客様の要望への対応が完了した時点でのみ Closed にしてください。
 
 ### ケースのワークフローと管理
 
-- ケースで作業するには、SMB Advocate はお客様に連絡し、すべての活動をコンタクト/アカウントで Groove を介してログする必要があります。ケースの Next Steps フィールドも、ケースのネクストステップ/日付を含めて更新する必要があります。
-  - その後 Advocate はステータスを In Progress に更新する必要があります（これによりケースが作業中であることが示されます）。
+- ケースに対応する際、SMB Advocate はお客様に連絡を取り、すべての活動履歴を Groove 経由でコンタクト／アカウントに記録します。また、ケースの Next Steps 関連フィールドに次のアクションと期日を記入して更新します。
+  - そのうえで、ステータスを In Progress に更新します（これにより対応中であることが明示されます）。
 
-**Next Steps フィールド衛生例**:
+**Next Steps フィールドの適切な記入例**:
 
-- 不正解: Contact
-- 正解: 2024-07-05 KK プロモーションについて議論するための最初のタッチメール
+- NG 例: Contact
+- OK 例: 2024-07-05 KK プロモーションについて案内する初回メールを送信
 
-- 不正解: Waiting on billing
-- 正解: 2024-07-05 KK 返金依頼の承認のため billing チームをフォローアップ
+- NG 例: Waiting on billing
+- OK 例: 2024-07-05 KK 返金リクエストの承認状況について Billing チームにフォローアップ済み
 
-- ケースで作業するとき、次の Groove ケイデンスに従う必要があります。
+- ケース対応時は、以下の Groove ケイデンスに従ってください。
   - 1 日目 - メール
   - 3 日目 - 電話
   - 5 日目 - メール
   - 7 日目 - メール
 
-- **注**: GitLab ステークホルダー（例: Support チーム）によって作成されたケースをアサインされた場合、Advocate はケースがアクション対応されたらすぐに**Next Steps**を更新することが重要です。
- これにより、ステークホルダーはケースの更新を表示でき、ケース所有者に chatter で更新を要求する必要がなくなります。chatter を介して*要求された*更新は、Advocate/ Case Owner が 1 営業日以内に応答する必要があります。
-- (Advocate が Expansion Opportunity ケースに取り組んでいる場合、見つけた Add On または Growth の商談は手動で作成し、当該ケースに Opportunity lookup フィールドを介してリンクする必要があります)。
-- 該当する場合、リンクされた商談もクローズする必要があります。
+- **注**: Support チームなどの社内ステークホルダーが作成したケースがアサインされた場合、対応に着手し次第ただちに **Next Steps** を更新することが極めて重要です。
+ これにより、依頼元のステークホルダーは自分で進捗を確認できるようになり、ケース担当者に Chatter で状況確認を求める手間が省けます。なお、Chatter で状況確認を*求められた*場合は、Advocate（ケース担当者）は 1 営業日以内に回答してください。
+- （Expansion Opportunity ケースの対応中に Add On または Growth の商談を発掘した場合は、手動で商談を作成し、Opportunity ルックアップフィールドから該当ケースに紐付けてください。）
+- 該当する場合は、紐付けた商談のクローズ処理も忘れずに行ってください。
 
-#### ケースステータスとアクション要求
+#### ケースステータスと必要なアクション
 
 [FY26 HVS Case Workflow Guide](https://docs.google.com/spreadsheets/d/1s9SeHFlXZPBxo64A0gPENSza-kA_5FbmsQE-Y-11Ags/edit?gid=386573487#gid=386573487)
 
-#### 一般的な SMB ケースと期待される成果
+#### 代表的な SMB ケースと期待される成果
 
 [FY26 HVS Case Workflow Guide](https://docs.google.com/spreadsheets/d/1s9SeHFlXZPBxo64A0gPENSza-kA_5FbmsQE-Y-11Ags/edit?gid=0#gid=0)
 
-#### GitLab Sales Rep プレエンゲージメントチェックリスト
+#### GitLab 営業担当者向け事前確認チェックリスト
 
 - [Account Verification](https://docs.google.com/document/d/1zdxgILnQb7uicxc0AefDUHQ18BRgOTGN7aaigeUw7Jw/edit?tab=t.0)
 - [Additional Large Account Verification](https://docs.google.com/document/d/1zdxgILnQb7uicxc0AefDUHQ18BRgOTGN7aaigeUw7Jw/edit?tab=t.0)
@@ -222,9 +222,9 @@ GitLab のチームメンバーがお客様の Account に Advocate チームを
 - [Account Ownership Considerations](https://docs.google.com/document/d/1zdxgILnQb7uicxc0AefDUHQ18BRgOTGN7aaigeUw7Jw/edit?tab=t.0)
 - [Request Support](https://docs.google.com/document/d/1zdxgILnQb7uicxc0AefDUHQ18BRgOTGN7aaigeUw7Jw/edit?tab=t.0)
 
-### クロスチームコラボレーション
+### 部門横断のコラボレーション
 
-クロスファンクショナルチームとのいつどのように関わるか:
+他部門チームと連携するタイミングと方法:
 [FY26 HVS Case Workflow Guide](https://docs.google.com/spreadsheets/d/1s9SeHFlXZPBxo64A0gPENSza-kA_5FbmsQE-Y-11Ags/edit?gid=496062544#gid=496062544)
 
 ### リソースとツール
@@ -233,213 +233,213 @@ GitLab のチームメンバーがお客様の Account に Advocate チームを
 - [FY26 HVS Dashboards](https://docs.google.com/spreadsheets/d/1WIO84I2842a0MO5R1UuoCfqDhmrHIIfAQI6kzJvfiDU/edit?gid=0#gid=0)
 - [HVS Sales Tech Stack](https://docs.google.com/spreadsheets/d/14YrGHDiMvLpeMAwi6p_G7uC7XpMsCqaJ1KhvUvUumbc/edit?gid=0#gid=0)
 
-### Advocate への期待
+### Advocate に求められる基準
 
-- Advocate はケースをオープンされてから 7 日以内に解決/クローズすることを目指すべきです。ケースを解決する最大時間は 15 日に制限されます (*下記のケース例外リスト*)。
+- Advocate は、ケース作成から 7 日以内の解決・クローズを目指してください。ケース解決までの上限期間は 15 日です（*以下の例外ケースを除く*）。
   - High Value Account
   - Renewal Will Fail
   - PO Required
   - First Order (FO)
-  - 後日連絡を取るというお客様の依頼
-- Advocate はまた Required 10 を遵守し、ケースを引き受け、取り組み、クローズアウトする際に、正しいケースフィールドと商談フィールドが更新されるよう確保する必要があります。
+  - 後日改めて連絡してほしいとお客様から要望があった場合
+- また Advocate は Required 10 を遵守し、ケースの引き受け時・対応中・クローズ時にケースおよび商談の各フィールドを正しく更新する必要があります。
 
 ## Renewals Team
 
-SMB Renewals Team は 2025 年 5 月 5 日にソフトローンチします。すべての SMB Renewal 商談には、Renewal Manager が付随し関与します。
+SMB Renewals Team は 2025 年 5 月 5 日にソフトローンチします。すべての SMB 更新商談に Renewal Manager がアサインされ、対応にあたります。
 
-- Renewals チームがフルキャパシティに達するにつれて、3k CARR 未満および 20 LAM 未満のアカウントのケースを引き継ぎ始めます
-- **ほとんどの Renewals ケースタイプは、Renewals チームがリニューアルエンゲージメントを引き継いだ後すぐに廃止されます。**
+- Renewals チームの体制が整うにつれ、cARR が 3k 未満かつ LAM が 20 未満のアカウントに関するケースから順次引き継ぎを開始します
+- **Renewals チームが更新対応を引き継ぎ次第、ほとんどの Renewals ケースタイプは廃止されます。**
   - **例外**:
     - Autorenewal Recently Turned Off
     - Overage with QSR Off
     - Autorenewal Will Fail
-- Renewal Managers は、彼らにアサインされたケースの Subject に#advocate を追加することで Advocates にケースをエスカレーションできます
-- これらのケースは、通常の SMB Advocate ルーティングルールに従ってアサインされます。Advocates は追加のコンテキストのために RM に連絡できます。
-- Renewals Managers は**HVA リニューアルに割り当てられます**。期待は、Advocates と RMs がチームとして協力してこれらの関係を構築することです
-- リマインダーとして、RM がエンゲージしたら、HVA アカウントの最近の Activities を確認してください。彼らの活動はそこにあります。彼らはまた、あなたの Account Plans へのアクセスとレビューを行います。
+- Renewal Manager は、自分にアサインされたケースの Subject に #advocate を追記することで、Advocate にケースをエスカレーションできます
+- これらのケースは通常の SMB Advocate ルーティングルールに従ってアサインされます。Advocate は必要に応じて RM に連絡し、詳しい背景を確認できます。
+- Renewal Manager は **HVA の契約更新にもアサインされます**。Advocate と RM が 1 つのチームとして協力し、お客様との関係を構築していくことが求められます
+- なお、RM が関与を開始した後は、担当 HVA アカウントの最近の Activities を確認するようにしてください（RM の活動履歴はそこに記録されます）。また RM は Advocate の Account Plan にもアクセスし、内容を確認します。
 
 ## New Logo Team Playbook
 
-**主要オーディエンス**: New Logo Account Executive、Area Sales Managers、Renewals Managers
+**主な対象読者**: New Logo Account Executive、Area Sales Manager、Renewals Manager
 
-### New Logo Team 入門
+### New Logo Team の概要
 
 **概要**
 
-The New Logo Team は、MM および ENT アカウントでファーストオーダーディールをクローズすることに焦点を当てた、GitLab の High Velocity Sales & New Logo 組織内の専門化された営業チームです。
+New Logo Team は、GitLab の High Velocity Sales & New Logo 組織内に設けられた専門営業チームで、MM および ENT アカウントにおける初回注文（First Order）商談の成約に特化しています。
 
-**チーム構造**
+**チーム構成**
 
-- **チームメンバー**: 4 New Logo AEs、4 BDRs、1 ASM
-- **ローンチ日**: 2025 年 5 月 1 日
+- **チームメンバー**: New Logo AE 4 名、BDR 4 名、ASM 1 名
+- **発足日**: 2025 年 5 月 1 日
 
-**チームミッション**
+**チームのミッション**
 
-- 私たちは GitLab の統一された DevSecOps ビジョンの絵描きで、見込み客をビジネス成果を加速し、お客様に届ける価値を加速する変革的なジャーニーへと導きます。
-- 私たちは GitLab の未来の成長の建築家で、今日種を植え、それが何十年にもわたって繁栄します。今日私たちが獲得するすべての新しいロゴは、明日の拡大機会とアドボカシーストーリーになります。
+- 私たちは GitLab の統合 DevSecOps ビジョンを描き出し、見込み客がビジネス成果と顧客への提供価値を加速できるよう、変革のジャーニーへと導きます。
+- 私たちは GitLab の将来の成長を築く設計者であり、今後何十年にもわたって実を結ぶ種を今日蒔いています。今日獲得する新規顧客（ニューロゴ）のすべてが、明日の拡大商談や成功事例へとつながります。
 
-**チームビジョン**
+**チームのビジョン**
 
-- ゴールドスタンダード。他のチームや企業が学び、再現しようとする新しいロゴのフライホイールを構築します
-- 才能エンジン。比類のない営業スキル、大量のロゴをデリバリーし、楽しみながらイノベーションを起こす、伝説の営業チームになります。
-- 価値アクセラレーター。私たちはお客様のために変革的な成果を生み出す信頼できるパートナーです。
-- カルチャーチャンピオン。私たちは GitLab のカルチャーのショーケースです。私たちとのやり取りは柔軟で、非同期対応、透明性があります。
+- ゴールドスタンダード: 他のチームや企業が手本にし、再現したくなるような新規顧客獲得の好循環（フライホイール）を構築します。
+- タレントエンジン: 卓越した営業スキルで圧倒的な数の新規顧客を獲得し、楽しみながらイノベーションを起こす伝説的な営業チームをつくります。
+- バリューアクセラレーター: お客様に変革をもたらす成果を創出する、信頼されるパートナーになります。
+- カルチャーチャンピオン: GitLab カルチャーの体現者になります。私たちとのやり取りは柔軟で、非同期に対応し、透明性に富んでいます。
 
-**チームバリュー**
+**チームのバリュー**
 
-- 容赦ない見込み客開拓。私たちはパイプラインビルダーです。銀のスプーンはありません。見込み客開拓は毎日行われ、電話を取ることも毎日。例外なし。
-- 一生懸命働き、賢く働く。私たちはツールを活用してより良くなります。私たちは AI 駆動です。データに基づいた意思決定をします。
-- 技を磨く。私たちは継続的な学習者で、毎日 1%良くなります。好奇心を持って。
-- 技術コマンド。私たちのプラットフォームへの深い理解を構築し、DevSecOps を流暢に話し、技術バイヤーに価値をもたらします。販売はしません。
-- ビルダーマインドセット。クォータチェイサーではなく、モーションアーキテクトです。私たちは他の人が従うプレイブックを構築しています。
-- 共により良く。私たちはオーバーシェアし、あなたのブレークスルーはチームに属します。孤立はイノベーションの敵です。1 つのチーム、1 つのパイプライン、1 つのミッション、1 つの集合的チーム知性。
+- 徹底したプロスペクティング: 私たちは自らパイプラインを築く開拓者であり、待っていれば商談が降ってくることはありません。プロスペクティングも架電も毎日欠かさず行います。例外はありません。
+- ハードに働き、スマートに働く: ツールを活用して自らを高めます。AI を駆使し、データに基づいた意思決定を行います。
+- スキルを磨く: 私たちは学び続ける姿勢を持ち、毎日 1% ずつ成長します。常に好奇心を持ち続けましょう。
+- 確かな技術理解: 自社プラットフォームへの深い理解を築き、DevSecOps を自在に語り、技術部門の購買担当者に価値を届けます。単なる「売り込み」はしません。
+- ビルダーマインドセット: 目先のノルマを追うのではなく、営業モーションの仕組みを設計します。後に続く人たちの指針となるプレイブックを築いています。
+- ともに高め合う: 惜しみなく情報を共有します。個人のブレークスルーはチーム全体の財産です。孤立はイノベーションの敵です。1 つのチーム、1 つのパイプライン、1 つのミッション、そしてチーム全体の集合知で挑みます。
 
 ### New Logo セールスプロセス
 
 #### アカウント戦略
 
-私たちは、努力を効率的に集中させるためのティアアプローチを使用します:
+リソースを効率的に集中させるため、ティア別のアプローチを採用しています:
 
-- **Tier 1**: BDRs と AEs から最も注目を集める優先度の高いアカウントで、コラボレーティブな見込み客開拓を含む
-- **Tier 2**: 購入意図シグナルに基づくスケールアウトリーチプログラムとターゲットキャンペーンを受けるアカウント
-- **Tier 3**: 専任の営業リソースではなく、主にデジタルマーケティングと PLG モーションを受けるアカウント
+- **Tier 1**: BDR と AE が最も注力する最優先アカウント（共同でのプロスペクティングを含む）
+- **Tier 2**: 購買インテントシグナルに基づき、スケール型のアウトリーチ施策やターゲットキャンペーンを実施するアカウント
+- **Tier 3**: 専任の営業リソースは割り当てず、主にデジタルマーケティングや PLG（Product-Led Growth）モーションでアプローチするアカウント
 
-#### New Logo AE 時間配分
+#### New Logo AE の時間配分
 
-推奨時間配分:
+推奨される時間配分:
 
-- **40% 見込み客開拓**: アカウント戦略と計画、ダイレクトアウトリーチ
-- **30% ディール進行**: 商談をパイプラインを通じて進める
-- **20% Admin/Operations**: CRM 更新、予測、内部ミーティング
-- **10% フィードバック/改善**: プロセスのイテレーションと学びの共有
+- **40% プロスペクティング**: アカウント戦略・計画立案および直接アプローチ
+- **30% 商談推進**: パイプライン内の商談の前進
+- **20% 管理・オペレーション**: CRM 更新、フォーキャスト、社内ミーティング
+- **10% フィードバック・改善**: プロセスの改善と学びの共有
 
-典型的な週はこのように見えるべきです:
+標準的な 1 週間のスケジュール例は以下のとおりです:
 
 **月曜日**: 戦略とアカウントプランニング
 
-- チームスタンドアップと週次プランニング (30 分)
-- アカウントプランニングとターゲティング戦略 (2 時間)
-- BDR コラボレーションセッション (2 時間)
-- 「Inbound Interest Feed」ダッシュボードレビュー (1.5 時間)
+- チームのスタンドアップおよび週次プランニング（30 分）
+- アカウントプランニングとターゲティング戦略（2 時間）
+- BDR とのコラボレーションセッション（2 時間）
+- 「Inbound Interest Feed」ダッシュボードの確認（1.5 時間）
 
-**火曜日・水曜日**: 見込み客開拓とディール進行
+**火曜日・水曜日**: プロスペクティングと商談推進
 
-- 専用見込み客開拓ブロック (2.5 時間)
-- ディスカバリーと認定コール (2 時間)
-- 商談進行 (1.5 時間)
+- プロスペクティング集中ブロック（2.5 時間）
+- ディスカバリーおよびクオリフィケーションコール（2 時間）
+- 商談推進（1.5 時間）
 
-**木曜日**: ディール進行とプロセス改善
+**木曜日**: 商談推進とプロセス改善
 
-- SA エンゲージメントと技術検証コール (2.5 時間)
-- ディール交渉と提案書作成 (1.5 時間)
-- チームフィードバックセッション (1 時間)
+- SA 連携および技術検証コール（2.5 時間）
+- 条件交渉と提案書作成（1.5 時間）
+- チームのフィードバックセッション（1 時間）
 
 **金曜日**: 管理業務とクロージング
 
-- 今週クロージングするディールへの最終プッシュ (1.5 時間)
-- CRM 更新と商談管理 (1 時間)
-- 内部ミーティングとイネーブルメント (1 時間)
-- マネージャーとの 1:1 (1 時間)
-- 週次メトリクスレビューと予測更新 (1 時間)
+- 今週クローズ予定の商談の最終プッシュ（1.5 時間）
+- CRM 更新と商談管理（1 時間）
+- 社内ミーティングおよびイネーブルメント（1 時間）
+- マネージャーとの 1:1（1 時間）
+- 週次メトリクスの振り返りとフォーキャスト更新（1 時間）
 
-#### 成功メトリクス
+#### 成功指標（メトリクス）
 
-**主要メトリクス (北極星)**
+**主要指標（ノーススター）**
 
-- FO Count
+- FO 件数（FO Count）
 
-**二次メトリクス**
+**補助指標**
 
-- コール/タッチ (LinkedIn とメールを含む)
-- マルチスレッドアカウント (複数の人と接触しているアカウント)
-- ミーティング
-- パイプライン生成
+- 架電数・タッチ数（LinkedIn やメールを含む）
+- マルチスレッド化されたアカウント数（複数の担当者と接点を持てているアカウント）
+- ミーティング数
+- パイプライン生成額
 - nARR
-- クローズ率
-- 平均ディールサイズとサイクル時間
+- 成約率（Close Rate）
+- 平均商談規模およびリードタイム（サイクル時間）
 
-#### フィードバックメカニズム
+#### フィードバックの仕組み
 
-私たちは複数のチャネルで積極的にフィードバックを求めて行動します:
+複数のチャネルを通じて積極的にフィードバックを収集し、改善につなげています:
 
-**フィードバックの捕捉方法**
+**フィードバックの収集方法**
 
-- **ミーティング/Slack で**: リアルタイムフィードバックのための週次ミーティングと Slack チャネル（「勝つために変える必要がある 1 つのこと」に焦点を当てる）
-- **受動的に**: 週次/月次レビューサイクルでの Gong レポーティング
-- **やや能動的に**: 特定の質問のあるフィードバックフライデーフォーム
-- **能動的に**: 営業サイクル中にフィードバックを収集するメカニズム
+- **ミーティング／Slack**: リアルタイムでフィードバックを共有する週次ミーティングと Slack チャンネル（「受注するために変えるべき 1 つのこと」に焦点を当てる）
+- **受動的収集**: 週次・月次のレビューサイクルにおける Gong レポートの分析
+- **準能動的収集**: 具体的な設問を設けた Feedback Friday フォーム
+- **能動的収集**: セールスサイクルの中で随時フィードバックを集める仕組み
 
 **フィードバックの優先順位付け**
 
-- **高優先度**: 即時の行動を必要とする重大な課題
-- **中優先度**: 潜在的な開発のために選定された項目（四半期ごとに 3 つ）
-- **低優先度**: 追加データを必要とするアイデア
+- **優先度・高**: 即時対応が必要な重大課題
+- **優先度・中**: 改善施策として着手候補に選んだ項目（四半期あたり 3 件）
+- **優先度・低**: 追加データの収集が必要なアイデア
 
-#### チームケイデンス
+#### チームの定例ケイデンス
 
 - **週次**: New Logo Team Meeting、マネージャーとの 1:1、BDR との 1:1
-- **月次**: HVS Team All Hands、フィードバック/チーム学習セッション
-- **必要に応じて**: 追加のコラボレーションセッション
+- **月次**: HVS Team All Hands、フィードバック／チーム学習セッション
+- **随時**: 追加のコラボレーションセッション
 
-### クロスチームコラボレーション
+### 部門横断のコラボレーション
 
-#### BDR コラボレーション
+#### BDR との連携
 
-各 New Logo AE は、インバウンドとアウトバウンドの両方のモーションを担当する BDR と 1:1 でペアを組みます。New Logo AE と BDR のペアは、アカウントとアカウント内のさまざまなペルソナをジョイントでターゲットします。
+各 New Logo AE は、インバウンドとアウトバウンドの両モーションを担当する BDR と 1 対 1 でペアを組みます。New Logo AE と BDR のペアは、対象アカウントおよびそのアカウント内のさまざまなペルソナに対して共同でアプローチします。
 
 **アカウント選定**
 
-- ターゲットアカウントを選定するための定期的なジョイントミーティング
-- Tier 1 アカウントに焦点
-- AE は BDR が「actively working account」リストに移動するアカウントを推薦できる
+- ターゲットアカウントを選定するための定例合同ミーティング
+- Tier 1 アカウントに注力
+- AE は、BDR の「アクティブ対応中アカウント（actively working account）」リストに追加するアカウントを推薦可能
 
-**役割の専門化**
+**役割分担**
 
-- BDRs は通常、低レベルのペルソナに焦点を当て、AEs は高レベルのコンタクトに焦点を当てます
-- BDRs は信頼性のためエグゼクティブのアウトリーチで AEs を cc に含めることがあります
-- BDRs は MQL が SAO になるまで処理します
-- BDRs は 1 日 4 つの新規アカウント（週 20）を、アカウントごとに 3 週間の見込み客開拓サイクルでターゲットします
+- 通常、BDR は現場・実務レベルのペルソナ、AE は上位・経営層の担当者に注力します
+- BDR がエグゼクティブ層へアプローチする際、信頼性を高めるために AE を CC に入れる場合があります
+- BDR はすべての MQL を SAO になるまで担当します
+- BDR は 1 アカウントあたり 3 週間のプロスペクティングサイクルで、1 日 4 件（週 20 件）の新規アカウントをターゲットにします
 
-**ミーティングコラボレーション**
+**ミーティングでの連携**
 
-- インバウンドリード: BDRs は認定し、AEs との 2 回目のディスカバリーコールに参加することがあります
-- アウトバウンド努力: BDRs と AEs は見込み客との最初のコールを「タグチーム」できます
+- インバウンドリード: BDR がクオリフィケーションを行い、AE との 2 回目のディスカバリーコールに同席する場合があります
+- アウトバウンド施策: 見込み客との初回コールに BDR と AE が「タッグを組んで」一緒に臨むことができます
 
-**BDR 成功メトリクス**
+**BDR の成功指標**
 
-- **主要**: 1 か月あたり 8 SAOs (完全ランプアップした BDR のターゲット)。ただし、BDRs には、アクセラレーターと共に月 10 SAOs を達成するというストレッチゴールがあります。
+- **主要指標**: 月 8 件の SAO（立ち上がり完了後の BDR の目標値）。さらに、アクセラレーター付きのストレッチ目標として月 10 件の SAO が設定されています。
 
-#### SA コラボレーション
+#### SA との連携
 
-このチームには、営業プロセス中に技術サポートを提供する First Order SME SA が整列されています。
+このチームには First Order SME SA が配置されており、営業プロセスにおける技術面のサポートを提供します。
 
-**SA をエンゲージするタイミング**
+**SA に連携するタイミング**
 
-- 見込み客がデモ可能なとき: GitLab の価値とそれがビジネスニーズをどのように解決するかを理解したいお客様向け
-- ステージ 3 中: [Command Plan](/handbook/sales/command-of-the-message/command-plan/)と[MEDDPPICC ドキュメンテーション](/handbook/sales/meddppicc/)が活用されている商談
-- 技術評価中: クローズ日の少なくとも 15 日前に SA を巻き込み、直接エンゲージメントが必要な場合は少なくとも 1 日（理想的にはそれ以上）
+- 見込み客へのデモ実施段階に入ったとき: GitLab の価値や自社のビジネス課題をどう解決できるかを詳しく知りたいお客様向け
+- ステージ 3 の段階: [Command Plan](/handbook/sales/command-of-the-message/command-plan/) と [MEDDPPICC ドキュメント](/handbook/sales/meddppicc/)が活用されている商談
+- 技術評価の段階: Close Date の遅くとも 15 日前まで、また直接の顧客対応が必要な場合は少なくとも 1 日前（理想的にはさらに余裕をもって）SA を巻き込むことを目指します
 
-**SA エンゲージメントプロセス**
+**SA 連携プロセス**
 
-- AE が Command Plan と MEDDPPICC ドキュメンテーションを完了
-- AE が必要な情報と共に SFDC 経由で SA リクエストを提出
-- リクエストは 1 営業日以内にレビューされ、アサインされる
-- SA と AE が戦略について整列
-- SA がカスタマイズされた材料を準備
-- SA が技術的側面をサポート
-- SA が結果とネクストステップを文書化
-- SA が継続的なサポートのために利用可能であり続ける
+- AE が Command Plan と MEDDPPICC ドキュメントを記入する
+- AE が必要事項を添えて SFDC 経由で SA リクエストを申請する
+- 1 営業日以内にリクエストが確認され、担当 SA がアサインされる
+- SA と AE で商談戦略をすり合わせる
+- SA がお客様向けにカスタマイズした資料を準備する
+- SA が技術面をサポートする
+- SA が結果と次のステップを記録する
+- SA が継続的なフォローアップにも対応できるよう体制を維持する
 
-#### パートナーコラボレーション
+#### パートナーとの連携
 
-私たちのチームは関連する GitLab パートナーと協業し、リーチを拡大し、お客様に追加のサービス能力を提供します。
+リーチを広げ、お客様により充実したサービスを提供するため、関連する GitLab パートナーと協業します。
 
 **パートナーモーション**
 
-- Rank 1 と Rank 2 のアカウントでは、特に SA キャパシティの制約がある場合、パートナーがサービスを提供し、技術サポートとして機能します。**例**:
-  - デモ、VP、POC
-  - AWS との Co-selling
-- Unranked アカウントでは、私たちのアカウントにもコンタクトを持つパートナーが、主要営業コンタクトとしてアカウントをリードします
+- Rank 1 および Rank 2 アカウントでは、特に SA のキャパシティに制約がある場合に、パートナーがサービス提供や技術サポートを担います。**例**:
+  - デモ、VP（価値実証）、POC（概念実証）
+  - AWS との共同営業（Co-selling）
+- Unranked アカウントでは、対象アカウントに接点を持つパートナーが主担当の営業窓口としてアカウントをリードします
 
 ### リソースとツール
 
@@ -449,156 +449,156 @@ The New Logo Team は、MM および ENT アカウントでファーストオー
 - [Free to Paid Cockpit](https://10az.online.tableau.com/#/site/gitlab/views/FreetoPaidCockpitSSAOfficial/SaaSTrials?:iid=1)
 - [New Logo Team Dashboard](https://gitlab.lightning.force.com/lightning/r/Dashboard/01ZPL000002Gs9l2AC/view?queryScope=userFolders)
 
-**重要ドキュメント**
+**主要ドキュメント**
 
 - [FY26 HVS New Logo Playbook](https://docs.google.com/spreadsheets/d/14pVjV5cDALJpWfb3w6fgI7pRvDdSR68hz3jHD3Ww_vY/edit?gid=0#gid=0)
 - [Base Account Selling Motion Strategy](https://docs.google.com/presentation/d/18hCYN3TQUsdUKC4y3rHBYh6_Ej0snBfBagXQ7zUMfP4/edit?slide=id.g33b3eeab09e_0_3234#slide=id.g33b3eeab09e_0_3234)
 - [BDR Collaboration](https://docs.google.com/document/d/1eyqQIl944ky3Uu-flc5zs-EVelVAMYPgUsT0hR907U0/edit?tab=t.0#heading=h.840uwru4zj5i)
 
-*このハンドブックページは生きたドキュメントであり、チームの進化に応じて更新されます。質問や提案については、New Logo Team ASM までご連絡ください。*
+*このハンドブックページは生きたドキュメントであり、チームの進化に合わせて随時更新されます。ご質問やご提案がある場合は、New Logo Team ASM までご連絡ください。*
 
 ## Required 10
 
-Required 10 は、ケースを引き受けて作業する際にすべての Advocates が従うべき to do リストとして機能します。
+Required 10 は、すべての Advocate がケースを引き受けて対応する際に遵守すべきチェックリスト（To-Do リスト）です。
 
 [FY26: SMB Required 10](https://docs.google.com/spreadsheets/d/1yhRsbS0K9s1Un9puBFF51nE0oT040558QQfad2yL_4c/edit#gid=0)
 
-### 引き受け時
+### ケース引き受け時
 
 Case: Status
 
-- In Progress に設定し、作業後は Closed - Resolved/ Duplicate/ Unresponsive に設定する必要があります。
-- 「Waiting」ステータスは、ビジネスパートナーチームへの依存を示すために使用できます。
+- 対応開始時に In Progress に設定し、対応完了後は Closed - Resolved / Duplicate / Unresponsive のいずれかに設定します。
+- ビジネスパートナー部門の対応待ちとなっている場合は、「Waiting」系のステータスを使って依存関係を示すことができます。
 
 Case: Owner
 
-- 常にケースで作業する Advocate に設定する必要があります。エンドユーザーが話したい言語を話さないが、別の Advocate が話せるなどのまれな状況では、ケースを移動できます。
+- 常に実際にそのケースを担当する Advocate を設定してください。エンドユーザーが希望する言語に自分が対応できず、他の Advocate が対応できる場合など、ごくまれなケースでは担当者を変更できます。
 
 Case: Contact
 
-- ケースで作業する際、Advocate はメインコンタクトを追加/更新します。ケースにリードが存在する場合は、ケースをクローズアウトする前にコンタクトに変換する必要があります。
-- ケースは、コンタクトがケースに添付されていない限り、Closed Resolved に設定できません。
+- ケース対応を進めながら、主担当の Contact を追加または更新します。ケースに Lead が紐付いている場合は、ケースをクローズする前に必ず Contact に変換してください。
+- ケースに Contact が紐付いていない限り、ステータスを Closed Resolved に設定することはできません。
 
-### 管理
+### 対応中（管理）
 
 Case: Next Steps & Date
 
-- Opp: Next Steps と同じように動作する必要があります。フィールドは必須です。
-- フォーマット: Date、Advocate Initials、What the Next Step is
-- - 2024-07-12 MS Send quote to customer
+- Opp: Next Steps と同様に運用します。入力必須フィールドです。
+- 記載形式: 日付、Advocate のイニシャル、次のアクション内容
+- - 2024-07-12 MS お客様に見積書を送付
 
 Account: GitLab Admin added
 
-- 商談に関連するケースのみ
-- 商談を closed won に移動するために追加する必要があります。
+- 商談に関連するケースのみ対象
+- 商談を Closed Won に進めるには、この項目の追加が必須です。
 
 Related Opportunity
 
-- ケースにオープン商談が関与する場合、このフィールドでケースにリンクする必要があります。
+- ケースにオープン中の商談が関わる場合は、このフィールドでケースに紐付けてください。
 
 Opp: Close Date
 
-- 商談に関連するケースのみ
-- 予測に役立つ。過去であってはいけません。
+- 商談に関連するケースのみ対象
+- フォーキャスト精度向上のため使用します。過去の日付にはしないでください。
 
 Opp: Renewal Risk Category
 
-- 商談に関連するケースのみ
-- 予測に役立つ
-- **商談が guaranteed churn とマークされている場合、ステージを Closed Lost に設定することを忘れないでください**
+- 商談に関連するケースのみ対象
+- フォーキャスト精度向上のため使用します
+- **商談が解約確定（guaranteed churn）となった場合は、ステージを忘れずに Closed Lost に設定してください**
 
 Contact/ Account: Activity
 
-- コンタクトの Groove 経由でログする必要があります
+- Contact レコード上で Groove 経由で活動を記録する必要があります
 
-### クロージング
+### クローズ時
 
 Case: Resolution Action
 
-- ケースをクローズアウトする際は必須。
+- ケースをクローズする際の必須項目です。
 
 Opp: Status
 
-- 商談に関連するケースのみ
+- 商談に関連するケースのみ対象
 
-- ケースを模倣する。つまり、ケースがクローズされた場合、商談は closed won または lost に設定する必要があります
+- ケースのステータスと連動させます（例: ケースをクローズする場合は、商談も Closed Won または Closed Lost に設定する必要があります）
 
 Case: Feedback
 
-- ケース自体またはお客様のユースケースに関するフィードバックを Advocate が共有できる場所。これは必須です。共有するフィードバックがない場合は、このフィールドに NA を入力する必要があります。ネクストステップと一般的なコメントはこのフィールドにリストすべきではありません - フィードバックのみ。
-- - 例: お客様フィードバック : 「とても迅速に問題を解決してくれてありがとう」
+- ケース自体やお客様のユースケースに関するフィードバックを Advocate が共有するための必須フィールドです。共有すべきフィードバックがない場合は NA と入力してください。Next Steps や一般的なメモはこの欄に記入せず、フィードバックのみを記載してください。
+- - 例: お客様からのフィードバック: 「とても迅速に問題を解決してくれてありがとう」
 
-## ケースクロージャ基準
+## ケースクローズ基準
 
 Closed - Resolved
 
-- Advocate がお客様の懸念事項に対処し、リニューアルを取引し、それ以上の行動が必要ない場合。Next Steps Date が将来にある、かつ/またはケースの Contact フィールドが空である場合、ケースを Closed - Resolved とマークすることはできません。
+- Advocate がお客様の懸念事項を解消した、または契約更新手続きを完了し、これ以上の対応が不要になった場合。なお、Next Steps Date が未来の日付になっている場合や、ケースの Contact フィールドが空欄の場合は、Closed - Resolved に設定できません。
 
 Closed - Duplicate
 
-- Advocate が類似のケースを通じてすでにお客様の懸念に対処している場合。
+- 類似の別ケースを通じて、すでにお客様の用件に対応済みである場合。
 
 Closed - Unresponsive
 
-- エンドユーザーに連絡を試みて 15 日後、応答が受信されない場合。
+- エンドユーザーへの連絡を試み始めてから 15 日が経過しても一切返信がない場合。
 
-## ユースケース固有
+## ユースケース別の詳細
 
 ### Email to Case
 
-SMB のお客様は、Advocate と話すために smallbusiness@にメールできます。
+SMB のお客様は、Advocate に相談したいときに smallbusiness@ 宛てにメールを送ることができます。
 
-そうすると、SMB Case が自動的に作成され、AMER/EMEA/APJ の Advocate にルーティングされます。
+メールが送信されると SMB Case が自動作成され、AMER / EMEA / APJ の Advocate にルーティングされます。
 
-メールの Subject は**Case Subject**フィールドに表示され、メール本文は**Case Description**フィールドに表示されます。
+メールの件名は **Case Subject** フィールドに、メール本文は **Case Description** フィールドに表示されます。
 
 **FAQ**
 
-Q. Advocate としてケースがアサインされたもの Subject がないコンタクト/アカウント/リードがケースに添付されていない場合、そのケースが自分の地域に該当するかどうかをどう判断するのか?
+Q. Advocate としてケースがアサインされたものの、ケースにコンタクト／アカウント／リードが紐付いていない場合、自分の担当地域に該当するかどうかをどう判断すればよいですか？
 
-A. お客様が smallbusiness@にメールし、Salesforce にコンタクトとして存在しない場合、ケースのコンタクトとアカウントフィールドは入力されません。これが発生すると、お客様がどの地域に居住しているかを知る方法がありません。
+A. smallbusiness@ にメールを送ってきたお客様が Salesforce 上に Contact として登録されていない場合、ケースの Contact フィールドと Account フィールドは空欄になります。この場合、お客様がどの地域に所在しているか判別できません。
 
-Traction は、Web Email フィールドで Contact または Lead に人物をマッチさせようとします。それが失敗すると、SMB Ops は、ケースがどこにルーティングされるべきかを決定するために通知されます。
+Traction は Web Email フィールドを使って Contact または Lead との照合を試みます。照合できなかった場合は SMB Ops に通知が届き、ルーティング先を判断します。
 
-Q. ケースが自分にルーティングされたが、お客様が smallbusiness@にメールし続ける場合、それをどう知るのか?
+Q. 自分にケースがルーティングされた後、お客様が引き続き smallbusiness@ 宛てにメールを送ってきた場合はどうすれば気づけますか？
 
-A. ケースがアサインされたら、同じスレッド内のお客様からの今後のメールは、ケース所有者に通知をトリガーします。スレッド内のすべてのメールもケースに添付されます。
+A. いったんケースがアサインされると、同じスレッドでお客様から届く以降のメールはすべてケース担当者への通知をトリガーします。また、スレッド内のすべてのメールが該当ケースに添付されます。
 
-Q. お客様が新しい依頼を持っているが、古いスレッド経由で smallbusiness@にメールを送る場合、新しいケースが作成されるか?
+Q. お客様が新しい用件について、過去のスレッドに返信する形で smallbusiness@ にメールを送った場合、新しいケースは作成されますか？
 
-A. いいえ。残念ながら、メールはおそらくクローズされている以前のケースに添付されます。このシナリオでは、以前のクローズされたケースの所有者（お客様のメールの通知を受け取る）は、お客様に新しい依頼を開始するよう求めるべきです（smallbusiness@に新しいメールを送ることによって）。これにより、新しいケースが作成され、新しいスレッドが開始されます。または、Advocate はお客様のために新しいケースを作成し、そのケースで作業できます。
+A. いいえ。残念ながらそのメールは（すでにクローズ済みである可能性が高い）過去のケースに紐付いてしまいます。この場合、お客様からのメール通知を受け取った過去ケースの担当者は、お客様に新規メールを smallbusiness@ 宛てに送って新しく依頼を起こしてもらうよう案内してください（これにより新規ケースと新しいスレッドが作成されます）。あるいは、Advocate がお客様に代わって新規ケースを作成し、そのまま対応することも可能です。
 
-### High Value Account Cases
+### High Value Account ケース
 
-アカウントは常に地域の SMB Sales User が所有しますが、アカウントに添付される High Value Account Cases は SMB Advocate が所有します。
+Account 自体の所有者は常に各地域の SMB Sales User ですが、アカウントに紐付く High Value Account ケースの所有者は担当の SMB Advocate となります。
 
-これらのケースは、お客様がリニューアルしても FY26 全体にわたってオープンのまま残ります。これは、HVA のお客様が FY26 中途でリニューアルする場合、彼らは同じ Advocate によってリニューアル前後の両方で支援されることを意味します。
+これらのケースは、途中で契約更新が完了した場合でも FY26 の期間中ずっとオープンのまま維持します。つまり、FY26 の期中に更新を迎える HVA のお客様は、更新の前後を通じて同じ Advocate から一貫して支援を受けることになります。
 
-これらのケースは、これらのお客様が継続的な注意を必要とし、財務年度を通じて戦略的に取り組まれるべきであることを思い出させるものとして機能します。
+これらのケースは、継続的なフォローが必要なお客様であり、会計年度を通じて戦略的に向き合うべきアカウントであることを示す目印の役割を果たします。
 
-Advocate は、これらのお客様との関係を構築し、彼らの GitLab とのジャーニーを理解し、アカウントを成長させる（Ultimate または Add On ライセンス）、あるいは採用を促進しチャーンを防止するために何ができるかを特定することが推奨されます。
+Advocate には、こうしたお客様との信頼関係を築き、GitLab 活用の歩みを理解したうえで、アカウントの拡大（Ultimate や Add On ライセンスの提案）や利活用促進・解約防止のために何ができるかを見極めることが推奨されます。
 
-Advocate は、年間を通じてアウトリーチを計画できるよう、継続的なタッチポイントをスケジュール、Next Steps/ Next Steps Date を更新、将来日付のリマインダータスクを作成することが推奨されます。
+年間を通じて計画的にアプローチできるよう、定期的なタッチポイントの設定、Next Steps および Next Steps Date の更新、将来日付のリマインダータスクの作成を行うことをお勧めします。
 
-これらのアカウントは、まだ他のケースタイプをトリガーすることに注意してください。これらは 15 日以内に作業しクローズアウトする必要があります。これらのケースから生じた商談（例: High Value Check In Case が Add On Opp になる場合）、商談は元のケースにリンクする必要があります。商談がクローズされたら、ケースもクローズする必要があります。リマインダー: High Value Account case は決してクローズすべきではありません。
+なお、これらのアカウントでも他のケースタイプは通常どおり発生するため、それらは 15 日以内に対応してクローズする必要があります。そうした個別ケースをきっかけに商談が生まれた場合（例: High Value Check In ケースから Add On 商談につながった場合）は、発生元のケースに商談を紐付け、商談クローズ時にそのケースもクローズしてください。注意: High Value Account ケース自体は絶対にクローズしないでください。
 
-注: お客様がリニューアル前に完全にチャーンすることを確実に表明した場合、High Value Account はクローズアウトできます。このシナリオでのみ、ケースをクローズアウトし、*Resolution Action*を*Request Not Possible*に設定する必要があります。*Resolution Action*を*Request Not Possible*に設定することで、アカウントで将来の High Value Cases は作成されません。
+注: 更新前にお客様から完全解約（フルチャーン）の確定連絡があった場合に限り、High Value Account ケースをクローズできます。この場合にのみケースをクローズし、*Resolution Action* を *Request Not Possible* に設定してください。*Resolution Action* を *Request Not Possible* に設定すると、以降そのアカウントでは High Value ケースが作成されなくなります。
 
-年間を通じて HVA ケースを管理する詳細については、この[FY26 SMB Account Planning スライド](https://docs.google.com/presentation/d/1zS6nkAUBMg_zpJjRM_dEfdc5uBTjt6RkdoQalndPZ-o/edit#slide=id.g341dcdaeb6b_1_0)を確認してください。
+年間を通じた HVA ケースの管理方法の詳細については、[FY26 SMB Account Planning スライド](https://docs.google.com/presentation/d/1zS6nkAUBMg_zpJjRM_dEfdc5uBTjt6RkdoQalndPZ-o/edit#slide=id.g341dcdaeb6b_1_0)を確認してください。
 
-### FO Opp (SDR が認定済みのネット新規リードと関わる)
+### FO Opp（SDR がクオリフィケーション済みの新規リードに対応する場合）
 
-ケースを引き受ける前に、Advocate はコンタクトレコードのアクティビティおよびネクストステップフィールドに表示されるミーティング (IQM)に参加できることを確認します。SDR は、IQM でアサインされた Advocate にケースがルーティングされたことを確認できます。
+ケースを引き受ける前に、Advocate は Contact レコードの Activity および Next Steps フィールドに記載されている初回面談（IQM）に出席できることを確認します。SDR 側からは、IQM でアサインされた Advocate にケースがルーティングされたことを確認できます。
 
-以下の SDR Handover Process のステップと、以下に詳述されている Handover Criteria は、SDR と Advocate の両方が従う必要があります。
+SDR と Advocate の双方が、後述の SDR Handover Process の手順および Handover Criteria（引き継ぎ基準）に従う必要があります。
 
-*注*: 見込み客が購入準備ができている場合 (IQM が不要)、Advocate サポートの対象にならず、Web 経由でライセンスを購入できない場合 (例: Multi-Year、Needs PO、Duo Pro など)、[Blocked Purchase Workflow](https://docs.google.com/spreadsheets/d/18tGE_dpbx7nLu2S6bzD3WkLrHM3IrDv72WWJMgDDi64/edit#gid=920984489)を進めてください。基準は[こちら](https://docs.google.com/spreadsheets/d/18tGE_dpbx7nLu2S6bzD3WkLrHM3IrDv72WWJMgDDi64/edit#gid=1849175247)。
+*注*: 見込み客の購入意思が固まっており（IQM が不要）、Advocate サポートの対象外であるにもかかわらず、Web 直販でライセンスを購入できない事情がある場合（例: 複数年契約、PO 必須、Duo Pro など）は、[Blocked Purchase Workflow](https://docs.google.com/spreadsheets/d/18tGE_dpbx7nLu2S6bzD3WkLrHM3IrDv72WWJMgDDi64/edit#gid=920984489) に従って進めてください。判断基準は[こちら](https://docs.google.com/spreadsheets/d/18tGE_dpbx7nLu2S6bzD3WkLrHM3IrDv72WWJMgDDi64/edit#gid=1849175247)を参照してください。
 
-### SDR Created (SDR がお客様アカウントに関連するリードと関わる)
+### SDR Created（SDR が既存顧客アカウントに関連するリードに対応する場合）
 
-ケースを作成する前に、SDR はお客様アカウントの下のコンタクトにリードを変換する必要があります。
-ケースを作成する際、この新しく作成されたコンタクトをケースに追加する必要があります。
-以下の SDR Handover Process のステップと、以下に詳述されている Handover Criteria は、SDR と Advocate の両方が従う必要があります。
+ケースを作成する前に、SDR はそのリードを既存顧客アカウント配下の Contact に変換する必要があります。
+ケース作成時には、新しく作成したこの Contact をケースに追加してください。
+あわせて、SDR と Advocate の双方が以下の SDR Handover Process の手順および Handover Criteria に従う必要があります。
 
 [FY26 SDR Handover Process](https://docs.google.com/spreadsheets/d/18tGE_dpbx7nLu2S6bzD3WkLrHM3IrDv72WWJMgDDi64/edit#gid=0)
 
@@ -606,39 +606,39 @@ Advocate は、年間を通じてアウトリーチを計画できるよう、�
 
 [SDR Created Case Example](https://gitlab.my.salesforce.com/500PL000005Qb2gYAC)
 
-上記の例は、SDR がケースを作成する際のテンプレートとして使用できます。
+SDR がケースを作成する際は、上記のサンプルをテンプレートとして活用できます。
 
-### Support Cases
+### Support ケース
 
-Advocate がサポートケースを引き受け、ケースに Zendesk チケットへのリンクが含まれている場合、Zendesk チケットでケースを引き受けたことと、お客様に連絡することをコメントする必要があります。
+Advocate がサポート関連ケースを引き受け、そのケースに Zendesk チケットへのリンクが含まれている場合は、ケースを引き受けた旨とこれからお客様へ連絡する旨を必ず Zendesk チケットにコメントしてください。
 
-### Customer MQL Cases
+### Customer MQL ケース
 
-ケースで作業している間、ケース上のリードは次のいずれかである必要があります;
+ケース対応中、ケースに紐付いているリードは以下のいずれかの方法で処理してください:
 
-- リンクされたアカウント/会社で働くことを確認した場合、AND nARR 商談がある場合、リンクされたアカウントの下でコンタクトに変換される。
-- リードがリンクされたアカウント/会社で働かない、OR nARR 商談がない場合、変換しない/失格にする。
+- 紐付け先のアカウント／企業に在籍していることが確認でき、かつ nARR 商談が見込める場合は、そのアカウント配下の Contact に変換する。
+- 紐付け先のアカウント／企業に在籍していない場合、または nARR 商談が見込めない場合は、変換せず対象外（Disqualified）とする。
 
-### 拡大商談
+### 拡大商談（Expansion Opportunities）
 
-Expansion Opportunity ケースで作業中に商談が見つかった場合、新しい Growth/ Add On 商談を作成し、Opportunity lookup フィールド経由でケースにリンクする必要があります。Add On 商談は、アカウントに存在する以前にクローズされた更新商談から作成する必要があります。
-お客様がリニューアル時に Ultimate にアップグレード/ユーザーを追加することを検討している場合、既存の Renewal 商談はケースにリンクする必要があります。リニューアル商談は、生成された新しい見積もりにも使用する必要があります。
+Expansion Opportunity ケースの対応中に商談が見込めることがわかった場合は、新規の Growth / Add On 商談を作成し、Opportunity ルックアップフィールドからケースに紐付けてください。なお、Add On 商談はアカウント上に存在する直近の Closed Won 更新商談から作成する必要があります。
+お客様が契約更新のタイミングで Ultimate へのアップグレードやユーザー追加を検討している場合は、既存の Renewal 商談をケースに紐付けてください。新しく見積書を作成する場合も、その Renewal 商談を使用します。
 
-## ケース衛生
+## ケースのデータ衛生管理（Case Hygiene）
 
 ### ケース SLA
 
-すべてのケースは、ルーティングおよびアサインされてから 24 時間以内に引き受けてレビューする必要があります。
+すべてのケースは、ルーティングおよびアサインから 24 時間以内に引き受けて内容を確認する必要があります。
 
-### オープンケースガイドライン
+### オープンケースのガイドライン
 
-すべてのケースは 15 日以内に作業し、クローズアウトする必要があります（High Value Account ケースを除く）。
+すべてのケースは 15 日以内に対応を完了し、クローズする必要があります（High Value Account ケースを除く）。
 
-上記やその他のデータポイントは、下のダッシュで追跡されます。定期的に、情報は Advocate に提示され、'自分の部屋を片付ける'ことができるようにします。
+上記の状況や各種データポイントは後述のダッシュボードで追跡されます。また、定期的に Advocate へ状況が共有されるため、滞留ケースの整理（「自分の部屋の片付け」）に役立てることができます。
 
-ケースボリュームが多いため、ケースが古くならないよう、Required 10 に従うことが不可欠です。
+ケース件数が非常に多いため、ケースを放置・陳腐化させないよう Required 10 を徹底することが不可欠です。
 
-### Case Resolution Action 辞書
+### Case Resolution Action 一覧
 
 - Answered Question
 - Recommended Resource
@@ -650,7 +650,7 @@ Expansion Opportunity ケースで作業中に商談が見つかった場合、�
 - No Action Required
 - Failed to Engage
 
-## ダッシュボード、レポート、イネーブルメントドキュメント
+## ダッシュボード、レポート、イネーブルメント資料
 
 - SMB Advocate Scorecard ([AMER](https://gitlab.lightning.force.com/lightning/r/Dashboard/01ZPL000001wGzt2AE/view?queryScope=userFolders)/ [EMEA](https://gitlab.lightning.force.com/lightning/r/Dashboard/01ZPL000001yMhp2AE/view?queryScope=userFolders))
 - [SMB Advocate - Run Your Day Dash](https://gitlab.lightning.force.com/lightning/r/Dashboard/01ZPL000000wGpB2AU/view?queryScope=userFolders)
@@ -664,59 +664,59 @@ Expansion Opportunity ケースで作業中に商談が見つかった場合、�
 
 ## FAQ
 
-- Q. ケースは毎日私にアサインされるか？
-- A. はい、新しいケースは毎日作成され、月合計約 400 件と予想されます。
-- Q. キュー内のケースを引き受けてもよいか？
-- A. いいえ、ケースは Traction を介してルーティングされるようになり、キューは使用されなくなりました。High Value Account と見なされるケースは、対応する Advocate にルーティングされます。
-- Q. 一度に何件のケースで作業すべきか？
-- A. Advocate は同時に 50 件の In Progress ケースのみ所有する必要があります。50 件に達すると、Advocate はキャパシティに達したと見なされます。
-- Q. このモデル/プロセスに関するフィードバックはどこで提供できるか？
-- A. すべてのフィードバックは*#hvs slack チャネル*経由で提出してください。特定のケースに関連するフィードバックを共有したい場合は、Case: Feedback フィールドにフィードバックを入力してください。
-- Q. 追加のイネーブルメント資料はあるか？
-- A. はい、このページの*Dashboards, Reports & Enablement Docs*セクションを参照してください。
-- Q. SMB チームのメンバーではない GitLab Team Member として、どのようにチームとエンゲージするか？
-- A. 上記の*Working with the Global Digital SMB Account Team*というタイトルのプロセスに従ってください。
-- Q.  エンドユーザーが私と異なる言語を話す場合、何が起こるか？
-- A. このケースを処理するのに最も適したチームのメンバーをマネージャーと議論し、Case Owner をその個人に切り替えます。また、ケースの Feedback フィールドに #languagebarrier タグを追加してください。これにより、SMB チームは言語が問題になる頻度を追跡できます。
-- Q. Advocate として FO Opp ケースをアサインされ、お客様が実際には MM アカウントであると発見した場合、どうするか？
-- A. 以下のステップに従ってください;
-  - FO Opp がまだステージ 0 にある場合、SDR に Chatter 経由で MM AE を巻き込むようアドバイスします。
+- Q. ケースは毎日アサインされますか？
+- A. はい、新規ケースは毎日作成され、月間合計で約 400 件になる見込みです。
+- Q. キューにある任意のケースを自分で引き受けてもよいですか？
+- A. いいえ、ケースは Traction 経由で自動ルーティングされるようになったため、キューは廃止されました。High Value Account に該当するケースは対応する担当 Advocate にルーティングされます。
+- Q. 同時に何件までのケースを抱えて対応すべきですか？
+- A. Advocate が同時に保有する In Progress ケースの上限は 50 件です。50 件に達した時点でキャパシティの上限に達したとみなされます。
+- Q. このモデルやプロセスに関するフィードバックはどこに送ればよいですか？
+- A. フィードバックはすべて *#hvs Slack チャンネル* からお寄せください。特定のケースに関するフィードバックを共有したい場合は、ケースの Case: Feedback フィールドに入力してください。
+- Q. 他にイネーブルメント資料はありますか？
+- A. はい、本ページの *ダッシュボード、レポート、イネーブルメント資料* セクションをご覧ください。
+- Q. SMB チーム以外の GitLab チームメンバーが SMB チームと連携したい場合はどうすればよいですか？
+- A. 前述の *Global Digital SMB アカウントチームとの連携* の手順に従ってください。
+- Q. エンドユーザーが自分の話せない言語を話す場合はどうなりますか？
+- A. チーム内で誰が対応するのが最適かをマネージャーと相談し、そのメンバーに Case Owner を変更してください。あわせて、ケースの Feedback フィールドに #languagebarrier タグを追加してください。これにより、言語の壁がどの程度の頻度で発生しているかを SMB チームで追跡できます。
+- Q. Advocate として FO Opp ケースをアサインされた後、実際には MM アカウントのお客様だと判明した場合はどうすればよいですか？
+- A. 以下の手順で対応してください:
+  - FO Opp がまだステージ 0 の場合は、Chatter で SDR に連絡し、MM AE を巻き込むよう伝えてください。
   - ケースを Closed - Duplicate としてマークします
-  - IQM が行われ、商談をステージ 1 に移動した場合、Chatter 経由で関連する MM AE を商談に巻き込みます。
+  - すでに IQM を実施して商談をステージ 1 に進めている場合は、商談上の Chatter で該当する MM AE を巻き込んでください。
   - ケースを Closed - Duplicate としてクローズします。
-- Q. ケースにリンクされた商談がないが、Growth/ Add On 商談を特定した場合、どうするか？
-- A. Growth 商談を発見した場合、手動で Growth/ Add On 商談を作成し、Opportunity フィールド経由でケースにリンクする必要があります。商談がすでにケースに添付されている場合（Renewal または QSR 商談）、この商談を可能な成長を反映するよう更新する必要があります。
-- Q. ケースで作業中、お客様が拡大を考えているが 6 か月先までしないと言った場合、ケースをクローズすべきか？
-- A. いいえ、お客様が 6 か月後の会話に開いていることを述べてネクストステップを更新します。また、Next Steps Date を今日から 6 か月先に変更し、ケースのステージを Open に更新します。*オープンケースをご自身の名前に残してください。*
-- Q. SMB 組織にいない AE で、元のお客様が私に連絡してきました。このお客様は現在 SMB Sales User が所有しています。このお客様を SMB Sales Team にどう引き渡すか？
-- A. この[プロセス](https://docs.google.com/document/d/1Bc9N0Cvc65NjWHSVoliUp6injZNlbkjEEEZ0dYQm_Ck/edit#heading=h.wmdr1tkj670j)に従ってください。
-- Q. SMB のお客様の商談を closed won したばかりで、$30k CARR 閾値を超えました。これを MM にどう引き渡すか？
-- A. この[ドキュメント](https://docs.google.com/document/d/1dIJwPRo3rQnE1e4LBG-lT4ZvJ3nXzMuKwP8mF54jACo/edit)を参照してください。アカウントは次の四半期の開始時に MM に移動されることに注意してください。
-- Q. ケースで作業中で、お客様が 6 か月後に話すことに興味がある場合、ケースをオープンに維持するか、クローズアウトするか？
-- A. このシナリオでは、ケースはオープンのまま、ご自身の名前のまま残す必要があります。これを行うには;
-  - お客様との会話に従って、ケースのネクストステップを更新します。
-  - Next Steps Date を今日から 6 か月先に設定します。
+- Q. ケースに商談が紐付いていない状態で Growth / Add On の商談機会を見つけた場合はどうすればよいですか？
+- A. Growth の商談機会を発掘した場合は、手動で Growth / Add On 商談を作成し、Opportunity フィールドからケースに紐付けてください。すでにケースに商談（Renewal または QSR 商談）が紐付いている場合は、見込まれる拡大内容を反映するようその既存商談を更新してください。
+- Q. ケース対応中、お客様から「拡大を検討しているが 6 ヶ月先になる」と言われた場合、ケースはクローズすべきですか？
+- A. いいえ。6 ヶ月後に改めて相談に応じてもらえる旨を Next Steps に記載して更新してください。あわせて Next Steps Date を本日から 6 ヶ月後の日付に変更し、ケースのステータスを Open に戻します。*オープンにしたケースの所有者は必ずご自身の名前のままにしておいてください。*
+- Q. SMB 部門以外の AE ですが、以前担当していたお客様から連絡がありました。現在そのお客様は SMB Sales User の所有になっています。どのように SMB Sales Team へ引き継げばよいですか？
+- A. こちらの[プロセス](https://docs.google.com/document/d/1Bc9N0Cvc65NjWHSVoliUp6injZNlbkjEEEZ0dYQm_Ck/edit#heading=h.wmdr1tkj670j)に従ってください。
+- Q. SMB のお客様の商談を Closed Won にした結果、cARR が $30k の基準を超えました。どのように MM へ引き継げばよいですか？
+- A. こちらの[ドキュメント](https://docs.google.com/document/d/1dIJwPRo3rQnE1e4LBG-lT4ZvJ3nXzMuKwP8mF54jACo/edit)を参照してください。なお、アカウントの MM への移管は翌四半期の開始時に行われます。
+- Q. ケース対応中にお客様が「6 ヶ月後に話したい」と希望された場合、ケースはオープンのままにすべきですか、それともクローズすべきですか？
+- A. この場合は、ケースをオープンのままご自身の名義で残してください。手順は以下のとおりです:
+  - お客様との会話内容に沿ってケースの Next Steps を更新します。
+  - Next Steps Date を本日から 6 ヶ月後の日付に設定します。
   - Case Status を Open に設定します
-- Q. 見込み客/お客様が私に直接メールで支援を要請した場合、どうするか？
-- A. まず、アカウントをチェックして、別の Advocate が所有する In Progress SMB Sales Case があるかどうかを確認します。ある場合、お客様の依頼の性質を Description フィールドに追加し、ケースの Advocate に chatter します。ケースがない場合、この問い合わせがナー ARR 商談を表す場合、上記のプロセス（*Working with the Global Digital SMB Account Team*）に従い、ケースを直接ご自身にアサインします。注: 一般的な問い合わせの場合、お客様を smallbusiness@gitlab.com に案内する必要があります
-- Q. Advocate として PTO に行く場合、ケースに何が起こるか？
-- A. PTO 中、*In Progress*ケースはご自身の名前に残ります。ただし、OOO メール署名で、不在中にあなたをカバーすることに同意した別の Advocate の連絡先を含める必要があります。理想的には、この Advocate は類似の言語スキルを持つ類似の地域に位置するべきです。お客様があなた（およびカバーを提供する Advocate）にメールを送ると、カバーを提供する Advocate はアクティブケースをご自身にアサインし、完了するまで作業する必要があります。また、[こちら](/handbook/people-group/time-off-and-absence/time-off-types/)に記載されている標準の PTO ガイドラインに従うことを必ずしてください。
+- Q. 見込み客やお客様から支援を求めて直接自分にメールが届いた場合はどうすればよいですか？
+- A. まず対象アカウントを確認し、他の Advocate が担当している In Progress の SMB Sales Case がないか確認してください。存在する場合は、お客様の依頼内容を Description フィールドに追記し、ケース上で担当 Advocate に Chatter で連絡します。ケースが存在せず、かつその問い合わせが nARR 商談につながる内容である場合は、前述の手順（*Global Digital SMB アカウントチームとの連携*）に従ってケースを作成し、直接自分自身にアサインしてください。注: 一般的な問い合わせの場合は、お客様に smallbusiness@gitlab.com を案内してください
+- Q. Advocate が有給休暇（PTO）を取得する際、担当ケースはどうなりますか？
+- A. 休暇中も *In Progress* のケースはご自身の名義のまま維持されます。ただし、不在時の自動返信（OOO）メールの署名に、休暇中のバックアップを引き受けてくれた同僚 Advocate の連絡先を記載してください。バックアップ担当者は、同じ地域で近い言語スキルを持つ Advocate であることが理想です。お客様からあなた（およびバックアップ担当の Advocate）にメールが届いた場合、バックアップ担当の Advocate が該当のアクティブケースを自分にアサインし、完了まで対応します。あわせて、[こちら](/handbook/people-group/time-off-and-absence/time-off-types/)に記載されている標準の PTO ガイドラインも必ず遵守してください。
 
 ## エスカレーションパス
 
 ### Solutions Architect
 
-Advocate は、SA サポートが必要かつ利用可能かを判断するためにマネージャーと話す必要があります。
+SA のサポートが必要かつ利用可能かどうかについては、マネージャーに相談して判断してください。
 
 ### Support
 
-お客様がサポートを必要とする場合、[こちら](https://about.gitlab.com/support/)からチケットを提出することで、Support チームに連絡できます。
+お客様が技術サポートを必要としている場合は、[こちら](https://about.gitlab.com/support/)からチケットを起票することで Support チームに問い合わせることができます。
 
-社内の GitLab Team Members は、GitLab Support チームとの協業方法について[こちら](/handbook/support/internal-support/#overview)で詳細な指示を見つけられます。
+社内の GitLab チームメンバーが GitLab Support チームと連携する際の詳しい手順については、[こちら](/handbook/support/internal-support/#overview)で確認できます。
 
-### Mid-Market / Enterprise へのアカウント移行
+### Mid-Market / Enterprise へのアカウント移管
 
-Chatter Sales Support に連絡し、当該アカウントが正しいチームに再ルーティングされる必要があるかもしれないことをアドバイスしてください。
+Sales Support に Chatter で連絡し、対象アカウントを適切な担当チームへ再ルーティングする必要がある旨を伝えてください。
 
 ## SMB Advocate オンボーディング + イネーブルメント
 
@@ -741,4 +741,4 @@ Chatter Sales Support に連絡し、当該アカウントが正しいチーム�
 
 #### Renewal and TRX Support
 
-- [Overview of Renewals at GitLab (内部ハンドブック、SSO 経由でログイン)](https://internal.gitlab.com/handbook/sales/go-to-market/renewals/)
+- [Overview of Renewals at GitLab（社内ハンドブック、SSO 経由でログイン）](https://internal.gitlab.com/handbook/sales/go-to-market/renewals/)

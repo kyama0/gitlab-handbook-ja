@@ -1,6 +1,6 @@
 ---
 title: "GitLab におけるコンバージョンのためのテスト"
-description: "インバウンドマーケティングチームは、about.gitlab.com 全体で訪問者体験とコンバージョン率を改善するためのテストを実施しています。"
+description: "Inbound Marketing チームは、about.gitlab.com 全体で訪問者体験とコンバージョン率を改善するためのテストを実施しています。"
 upstream_path: /handbook/marketing/growth-marketing/digital-agency/search-marketing/testing/
 upstream_sha: bc76a1a59f8b471f304263e712307581bdc7d128
 translated_at: "2026-09-04T20:50:33+09:00"
@@ -15,7 +15,7 @@ GitLab では、デザインやコピーの変更に対する仮説を検証す�
 
 **目標**
 
-1. 私たちの仮説を検証し、挑戦すること
+1. 思い込みや前提を検証し、問い直すこと
 1. ビジネスインサイトを得ること
 1. 顧客体験を改善すること
 
@@ -66,9 +66,9 @@ Hotjar テストは、テスト前後の調査用にページ上のインタラ�
 
 ## フィーチャーフラグによるテスト
 
-これは私たちがテストの大半を実施する予定の方法です。複数のテストを同時に走らせることができ、ページ全体・部分・コンポーネント・小さな変更に使えます。現在、フィーチャーフラグテストには Launch Darkly を使用しています。このツールは [@bradon_lyon](https://gitlab.com/brandon_lyon) が管理しており、ツールに関する質問は彼に連絡してください。テストのリクエストは [AB Test テンプレート](https://gitlab.com/gitlab-com/marketing/growth-marketing/growth/issues/new?issuable_template=ab-test) で行えます。
+私たちが実施するテストの大半はこの方式で行います。複数のテストを同時に走らせることができ、ページ全体・ページの一部・コンポーネント・細かな変更のいずれにも使えます。現在、フィーチャーフラグテストには LaunchDarkly を使用しています。このツールは [@bradon_lyon](https://gitlab.com/brandon_lyon) が管理しているため、ツールに関する質問があればメンションして相談してください。テストのリクエストは [AB Test テンプレート](https://gitlab.com/gitlab-com/marketing/growth-marketing/growth/issues/new?issuable_template=ab-test) で行えます。
 
-Launch Darkly はクリックデータでテストを計測するため、Cookie ベースのアナリティクスよりも正確にインタラクションを計測できます。このデータは、Google Analytics や Snowplow といった Cookie ベースのアナリティクスとは整合しないことに注意してください。
+LaunchDarkly はクリックデータでテストを計測するため、Cookie ベースのアナリティクスよりも正確にインタラクションを計測できます。このデータは、Google Analytics や Snowplow といった Cookie ベースのアナリティクスとは数値が一致しない点に注意してください。
 
 コントロールとテストのバリアントは、レビューアプリでも、`?experiment-review-control` や `?experiment-review-test` を使えば about.gitlab.com 上でも、それぞれ確認できます。
 
@@ -101,13 +101,13 @@ Launch Darkly はクリックデータでテストを計測するため、Cookie
 
 [このリンク](https://gitlab.com/gitlab-com/marketing/growth-marketing/growth/-/issues/new?issuable_template=hotjar-heatmap-request) から、`about.gitlab.com` のページに対するヒートマップテストや結果をリクエストしてください。
 
-新しいヒートマップは、ページが 2,000 ページビューに達するまでデータを記録し続けます。サーチマーケティングマネージャーが結果が完了したらお知らせします（所要時間はページの平均トラフィックに依存します。テストによっては 1 か月以上かかる場合もあります）。
+新しいヒートマップは、ページが 2,000 ページビューに達するまでデータを記録し続けます。計測が完了したら Search Marketing Manager から連絡します（所要期間はページの平均トラフィックによって異なり、テストによっては 1 か月以上かかる場合もあります）。
 
-**注:** 訪問者が見るすべてのページは、1 ページビューとしてカウントされます。
+**注:** 訪問者が閲覧した各ページは、それぞれ 1 ページビューとしてカウントされます。
 
 ### テストローンチチェックリスト
 
-テストをローンチするときには、インバウンドマーケティングチームが通知すべき GitLab チームメンバーが多数います。最大限カバーするため、`#whats-happening-at-gitlab` で 1 つのメッセージを投稿し、以下のチャンネルにクロスポストします。追加のチャンネルがあれば追加し、テストを追跡したい全員に通知できるよう、`#search-marketing-team` でサーチマーケティングチームに連絡してください。
+テストを開始する際は、Inbound Marketing チームから多くの GitLab チームメンバーへ周知する必要があります。漏れなく周知するため、`#whats-happening-at-gitlab` に 1 件メッセージを投稿したうえで、以下のチャンネルにクロスポストします。追加すべきチャンネルがあれば追記し、テストの動向を追いたい全員に通知が届くよう、`#search-marketing-team` で Search Marketing チームに声をかけてください。
 
 オリジナルの更新を共有するチャンネル:
 

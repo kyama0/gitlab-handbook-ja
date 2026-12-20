@@ -1,132 +1,132 @@
 ---
-title: Individual Growth Plan（IGP）の旅
-description: "キャリアを前進させる意味のある Individual Growth Plan を作成するためのステップバイステップのリソース"
+title: Individual Growth Plan（IGP）の歩み
+description: "キャリアを前進させる有意義な Individual Growth Plan を作成するためのステップバイステップガイド"
 upstream_path: /handbook/people-group/learning-and-development/career-development/igp-guide/
 upstream_sha: 1e195b58b9f249ff10bd0e705106c320fee86141
-translated_at: "2026-05-13T22:00:00Z"
+translated_at: "2026-05-14T00:00:00Z"
 translator: claude
 stale: false
 lastmod: "2026-04-30T16:58:50+00:00"
 ---
-## キャリアのドライバーとしてのあなたの役割
+## 自身のキャリアを主導する役割
 
-**あなたは自身のキャリア旅路の Directly Responsible Individual（DRI）です。** つまり、自分の成長に最も役立つ意思決定を行う力を持っているということです。このガイドは、厳格なルールではなく方向性を示すものです。Individual Growth Plan は、その核において、振り返り、目標を設定し、有意義な行動を起こすための個人的なツールです。
+**自身のキャリアの歩みにおいて、Directly Responsible Individual（DRI）はあなた自身です。** つまり、自分の成長に最も役立つ意思決定を自ら行えるということです。このガイドは厳格なルールではなく、方向性を示すものです。Individual Growth Plan の本質は、振り返りを行い、目標を立て、有意義な行動につなげるための個人用ツールである点にあります。
 
-IGP を完成させた後、本当のマジックは継続的な学びをコミットしたときに生まれます:
+IGP を作成した後、継続的な学びに取り組むことで初めて本当の効果が生まれます:
 
-- 📅 自分の成長のためにカレンダーで専念する時間をブロックする
-- 🌱 この時間をコース、認定、ストレッチアサインメント、読書、メンターシップに使う
-- 🔄 学習の旅をチームと共有する、特にあなたがマネージャーである場合
-- 🚀 自分の成長を優先することは、他の人にも同じことをするインスピレーションを与えると忘れずに
+- 📅 自己成長のための時間をあらかじめカレンダーで確保する
+- 🌱 確保した時間を講座の受講、資格取得、ストレッチアサインメント（背伸びした業務）、読書、またはメンターシップに充てる
+- 🔄 学びや成長の過程をチームに共有する（マネージャーの場合は特に重要）
+- 🚀 自身の成長を優先する姿勢が、周囲にも同じように取り組むきっかけを与えることを忘れない
 
-## セクション 1: 何があなたを inspire しますか？
+## セクション 1: 何に意欲をかき立てられるか？
 
-自己リフレクションは、キャリアの意思決定のためのコンパスを提供します。このセクションでは、次の 5 つの重要な質問を探究します:
+自己省察（振り返り）は、キャリアの意思決定における羅針盤となります。このセクションでは、次の 5 つの重要な問いを掘り下げます:
 
-1. 自分の役割のどの部分があなたを輝かせ、エンゲージさせ続けますか？
-1. どのような仕事が、ワクワクした気持ちと所属感を与えてくれますか？
-1. 仕事のどの領域があなたを疲れさせますか？
-1. あなたはどのように学ぶのが最も自然で、最もうまく学べますか？
-1. 2〜3 年先を見据えて、自分にとってどのような役割を描いていますか？それはなぜですか？
+1. 現在の業務のうち、やりがいを感じて夢中になれるのはどのような部分ですか？
+1. ワクワクする気持ちやチームへの一体感を得られるのは、どのような仕事ですか？
+1. 仕事のどの領域でエネルギーを消耗しますか？
+1. どのような学び方が最も自然で、一番身につきやすいですか？
+1. 2 〜 3 年先を見据えたとき、どのような役割に就いていたいですか？また、その理由は何ですか？
 
-**ここでは自分に対して柔軟であってください。** 次のようなツールを使って深く掘り下げることもできます:
+**ここでは形式にとらわれず、自分に合ったやり方で進めてください。** 次のようなツールを使って深く掘り下げることもできます:
 
 - [Myers Briggs アセスメント](https://www.16personalities.com/free-personality-test)
 - [Strengths Finder アセスメント](https://www.gallup.com/cliftonstrengths/en/home.aspx)
-- [学習スタイルの探索](https://edugage.com/what-is-my-learning-style/)
+- [学習スタイルの診断](https://edugage.com/what-is-my-learning-style/)
 
-あるいは、もっとシンプルなチェックインのアプローチを好むかもしれません。どちらも完全に有効です！
+あるいは、もっとシンプルに自分の状態を確認するアプローチでも構いません。どちらの方法も大いに有効です！
 
-**これらの質問で行き詰まったら？** 試してみてください: 1 週間、シンプルなエネルギー日記をつけてみましょう。仕事の中でエネルギーを感じる時、疲弊する時を記録し、パターンを探してリフレクションの手がかりにします。
+**質問への回答に迷ったら？** 次の方法を試してみてください。1 週間、シンプルな「エネルギー日記」をつけてみましょう。日々の業務の中で活力が湧いた瞬間や消耗した瞬間を書き留め、その傾向を探ることで振り返りのヒントが見えてきます。
 
-## セクション 2: フォーカスを見つける
+## セクション 2: 注力する方向を定める
 
-自分が望む成長の方向性を理解することは、有意義な目標を設定し、適切なリソースを見つけるのに役立ちます。このセクションでは、次の 3 つの質問に答えることで、役割の軌道を明確にします:
+自分が望む成長の方向性を把握することで、有意義な目標を立て、適切なリソースを見つけやすくなります。このセクションでは、次の 3 つの質問に答えて今後のキャリアの方向性を明確にします:
 
-1. 現在のチームで成長を続けたいですか、それとも新しいものを探究したいですか？
-1. いつかチームや部門をマネジメントすることに関心はありますか？
-1. 個人コントリビューターとして専門的な専門性を伸ばすことを好みますか？
+1. 現在のチームで成長を続けたいですか、それとも新しい領域に挑戦したいですか？
+1. 将来的にチームや部門のマネジメントを担うことに関心はありますか？
+1. インディビジュアルコントリビューター（IC）として専門性を深める道を選びたいですか？
 
-**ここでは大胆に夢を描いてください！** さまざまな道を考えてみてください:
+**ここでは大きく夢を描きましょう！** さまざまな選択肢を検討してみてください:
 
-- マネジメントに興味があるかもしれません
-- IC リーダーとして専門性を深めることに胸を躍らせるかもしれません
-- 新しいチームへのキャリア遷移の準備ができているかもしれません
+- マネジメントに関心があるかもしれません
+- IC リーダーとして専門性を極めることに魅力を感じるかもしれません
+- 新しいチームへ異動してキャリアを広げる準備ができているかもしれません
 
-GitLab では、キャリア成長は階段を登ることに限定されないことを覚えておいてください。私たちはあらゆる方向に成長します！
+GitLab でのキャリアの成長は、階段を一段ずつ上ることだけに限られません。あらゆる方向へ成長できることを忘れないでください！
 
 ![GitLab における非線形キャリアの例を示すインフォグラフィック](/images/people-group/learning-and-development/career-development/non-linear.png)
 
-## セクション 3: 意図を設定する
+## セクション 3: 目指す姿を定める
 
-可能性を探求した今、セクション 3 で具体的に踏み込む時です。将来を見据えて、中期目標を次のように明確化します:
+可能性を探ったところで、セクション 3 ではより具体的に掘り下げていきます。将来を見据え、次の問いに答える形で中期目標を言語化しましょう:
 
-1. キャリア目標に到達するために役立つ具体的な成果は何ですか？
-1. 成功したと認識できるのはどのような状態になったときですか？
+1. キャリア目標に近づくうえで役立つ具体的な実績・成果は何ですか？
+1. どのような状態になれば目標を達成できたと判断できますか？
 
-考えのきっかけとして、いくつかの例を紹介します:
+考えるきっかけとして、いくつか具体例を紹介します:
 
-| シナリオ | 成果 | 成功の測定 |
+| シナリオ | 目指す成果 | 成功の判断基準 |
 | ----- | ------------ | ------------ |
-| 横方向の異動を検討 | 「プロダクトマネジメントについてもっと学び、その分野で必要なスキルを開発したい。」 | 「6 か月後、プロダクトマネジメントが私のキャリアパスに合うかどうかを明確に説明できるようになる。」 |
-| マネジメントを目指す | 「機能領域をリードする旅路の一部として、効果的なピープルマネージャーになるために必要なスキルを開発することを目指す。」 | 「3 名のチームメンバーから成るチームを自信を持ってマネジメントできるようになったとき、成功したと言える。」 |
-| IC として成長 | 「データインテグレーションのテクニカルエキスパートとして認められたい。」 | 「成功とは、重要な顧客アカウントのデータインテグレーションプロジェクトをリードすることを意味する。」 |
+| 部門間・職種間の異動を検討する | 「プロダクトマネジメントについて理解を深め、その分野で求められるスキルを身につけたい。」 | 「6 ヶ月後に、プロダクトマネジメントが自分のキャリアパスに合っているかを明確に説明できるようになっている。」 |
+| マネジメントを目指す | 「将来的に機能領域を率いるステップとして、優れたピープルマネージャーになるために必要なスキルを習得したい。」 | 「3 名のチームメンバーから成るチームを自信を持ってマネジメントできるようになった時点で、目標達成と判断できる。」 |
+| IC として成長する | 「データ連携分野の技術エキスパートとして認められる存在になりたい。」 | 「主要顧客アカウントのデータ連携プロジェクトを主導できるようになることが成功の基準となる。」 |
 
-## 開発目標の作成
+## 能力開発目標の作成
 
-意図が定まったら、キャリア目標の達成に役立つ具体的な開発目標を作成する時です。レビュー期間ごとに 1〜3 の有意義な開発目標に集中してください。
+目指す姿が定まったら、キャリア目標の達成につながる具体的な能力開発目標を作成しましょう。評価期間ごとに、有意義な目標を 1 〜 3 個に絞って注力してください。
 
-次を考慮して目標を具体的にしてください:
+次の点を踏まえて目標を具体化します:
 
-1. 成功するためにはどのような具体的なリソースやサポートが役立ちますか？
-1. 各目標は、あなたのより広いキャリア願望とどのように結びついていますか？
-1. 各目標を達成するためにどのような実行可能なステップを踏みますか？
-1. サポートとフィードバックを得るために、ネットワークをどのように関与させますか？
-1. どのような課題に直面する可能性があり、それにどのように対処しますか？
+1. 目標達成には、どのような具体的なリソースやサポートが役立ちますか？
+1. 各目標は、ご自身のより大きなキャリアの展望とどのように結びついていますか？
+1. 各目標を達成するために、どのような具体的なアクションを取りますか？
+1. サポートやフィードバックを得るために、周囲の人脈・ネットワークとどのように連携しますか？
+1. どのような課題に直面する可能性があり、それにどう対処しますか？
 
-開発のための 70-20-10 ルールを使って、開発について創造的に考えてください:
+能力開発における「70-20-10 の法則」を参考に、柔軟な発想で成長方法を考えてみましょう:
 
-- 70% は挑戦的な経験とアサインメントから
-- 20% は人間関係、ネットワーク、フィードバックから
-- 10% は正式なトレーニングと教育から
+- 70%: 挑戦しがいのある実務経験やアサインメントから学ぶ
+- 20%: 人間関係、ネットワーク、周囲からのフィードバックから学ぶ
+- 10%: 体系的な研修や教育プログラムから学ぶ
 
 <div style="width: 100%;"><div style="position: relative; padding-bottom: 75.93%; padding-top: 0; height: 0;"><iframe frameborder="0" width="300" height="250" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" src="https://view.genially.com/62fd2aa9021efd0018b7c8eb" type="text/html" allowscriptaccess="always" allowfullscreen="true" scrolling="yes" allownetworking="all"></iframe> </div> </div>
 
-**プロのヒント:** 社内で必要なものが見つからない場合、Growth and Development Benefit は大学のプログラム、コーディングクラス、外部認定、コーチングなどをカバーできることを覚えておいてください！
+**ヒント:** 社内に必要な学習機会が見つからない場合は、Growth and Development Benefit（成長・能力開発補助制度）を利用して、大学のプログラム、プログラミング講座、社外資格の取得、コーチングなどの費用補助を受けられることもぜひ覚えておいてください！
 
-## 計画を実行に移す: 追跡、リフレクション、適応
+## 計画を実践に移す: 進捗管理・振り返り・見直し
 
-IGP はあなたと共に進化するように設計された生きたドキュメントです。Workday は、マネージャーからインプットを受け取った後、6 か月ごとに IGP をレビューしリフレッシュするようリマインドします。順調に進めるため、自分自身でカレンダーリマインダーを設定することを検討してください。
+IGP は、あなたの成長に合わせてアップデートしていく生きたドキュメントです。マネージャーからのコメント入力後、6 ヶ月ごとに IGP を見直して更新するよう Workday からリマインダーが届きます。計画を着実に進められるよう、ご自身でもカレンダーにリマインダーを設定しておくとよいでしょう。
 
-進捗を作ったら、Workday で [開発目標を更新する](https://docs.google.com/document/d/1qEqTHx_G1uIPQi8rIIbrHjJ6S0NYhKDoHeBOLXsjkNw/edit#heading=h.wje1pky1vhig) ことを忘れないでください。1 年を通じて IGP を活かす方法をいくつか紹介します:
+取り組みが進んだら、その都度 Workday 上で直接[能力開発目標を更新](https://docs.google.com/document/d/1qEqTHx_G1uIPQi8rIIbrHjJ6S0NYhKDoHeBOLXsjkNw/edit#heading=h.wje1pky1vhig)することを忘れないでください。1 年を通じて IGP を形骸化させず活用するコツをいくつか紹介します:
 
-1. 進捗を追跡するために、自分に合った形式を選びます。[これらの例](/handbook/people-group/learning-and-development/career-development/#tracking-your-progress) をご確認ください。
-1. 1:1 の中でマネージャーと四半期に少なくとも 1 回 [キャリア会話](/handbook/people-group/learning-and-development/career-development/#having-career-conversations) をスケジュールします。
-1. キャリア成長について情報に基づいたフィードバックを提供するため、[Engagement Survey](/handbook/people-group/engagement#cultureamp-engagement-survey-overview) を完了する前に IGP をレビューします。
-1. [360 フィードバックプログラム](/handbook/people-group/360-feedback/) に参加する前に、IGP をレビューし、自分の開発領域について具体的なフィードバックを求めます。
-1. [Talent Assessments](/handbook/people-group/talent-assessment) に、自分の成長旅路と学んだ教訓を含めます。
+1. 進捗を記録するために自分に合った形式を選びます。[こちらの具体例](/handbook/people-group/learning-and-development/career-development/#tracking-your-progress)を参考にしてください。
+1. 四半期に少なくとも 1 回は、1:1 の時間を使ってマネージャーとの[キャリア面談](/handbook/people-group/learning-and-development/career-development/#having-career-conversations)を設定します。
+1. 自身のキャリア成長について実態に即したフィードバックを提供できるよう、[Engagement Survey](/handbook/people-group/engagement#cultureamp-engagement-survey-overview) に回答する前に IGP を振り返ります。
+1. [360 度フィードバックプログラム](/handbook/people-group/360-feedback/)に参加する前に IGP を見直し、伸ばしたい領域について具体的なフィードバックを求めます。
+1. これまでの成長の歩みと得られた学びを [Talent Assessments](/handbook/people-group/talent-assessment) に盛り込みます。
 
-1 年を通じてモメンタムを維持するためのサンプルタイムラインを以下に示します:
+1 年を通じて勢いを保ちながら取り組むためのスケジュール例は以下のとおりです:
 
-| いつ | アクション | 役立つリソース |
+| 時期 | アクション | 役立つリソース |
 | ----- | ------------ | ------------ |
-| 2 月 | IGP のレビューとリフレッシュ | [Workday ガイド: Individual Growth Plan の起動](https://docs.google.com/document/d/1qEqTHx_G1uIPQi8rIIbrHjJ6S0NYhKDoHeBOLXsjkNw/edit#heading=h.4zqq3z25qo1i) |
-| 3 月 - 7 月 | 進捗に応じて目標を更新する | [Workday ガイド: 開発目標の更新](https://docs.google.com/document/d/1qEqTHx_G1uIPQi8rIIbrHjJ6S0NYhKDoHeBOLXsjkNw/edit#heading=h.wje1pky1vhig) |
-| 8 月 | 中間期 IGP レビューとリフレッシュ | [Workday ガイド: Individual Growth Plan の起動](https://docs.google.com/document/d/1qEqTHx_G1uIPQi8rIIbrHjJ6S0NYhKDoHeBOLXsjkNw/edit#heading=h.4zqq3z25qo1i) |
-| 9 月 - 1 月 | 進捗に応じて目標を更新し続ける | [Workday ガイド: 開発目標の更新](https://docs.google.com/document/d/1qEqTHx_G1uIPQi8rIIbrHjJ6S0NYhKDoHeBOLXsjkNw/edit#heading=h.wje1pky1vhig) |
+| 2 月 | IGP の見直しと更新 | [Workday ガイド: Individual Growth Plan の開始](https://docs.google.com/document/d/1qEqTHx_G1uIPQi8rIIbrHjJ6S0NYhKDoHeBOLXsjkNw/edit#heading=h.4zqq3z25qo1i) |
+| 3 月 〜 7 月 | 進捗に合わせて目標を更新する | [Workday ガイド: 能力開発目標の更新](https://docs.google.com/document/d/1qEqTHx_G1uIPQi8rIIbrHjJ6S0NYhKDoHeBOLXsjkNw/edit#heading=h.wje1pky1vhig) |
+| 8 月 | 期中の IGP 見直しと更新 | [Workday ガイド: Individual Growth Plan の開始](https://docs.google.com/document/d/1qEqTHx_G1uIPQi8rIIbrHjJ6S0NYhKDoHeBOLXsjkNw/edit#heading=h.4zqq3z25qo1i) |
+| 9 月 〜 1 月 | 進捗に合わせて引き続き目標を更新する | [Workday ガイド: 能力開発目標の更新](https://docs.google.com/document/d/1qEqTHx_G1uIPQi8rIIbrHjJ6S0NYhKDoHeBOLXsjkNw/edit#heading=h.wje1pky1vhig) |
 
-## 旅をサポートするリソース
+## キャリアの歩みを支えるリソース
 
 1. [Hone でのイネーブルメント](https://theloop.gitlab.com/site/2730fca4-4f91-431d-9564-b61ae1d58fbe/page/119795a6-7d80-491c-8750-f9e6278d8538)
 
 1. [Talent Assessment リソース](https://theloop.gitlab.com/site/2730fca4-4f91-431d-9564-b61ae1d58fbe/page/3e02528e-fa30-48b0-9b75-3cb3c33aa969)
 
-1. IGP を活用してキャリア遷移を成功裏にナビゲートした GitLab チームメンバーのインタビューを視聴:
+1. IGP を活用してキャリアチェンジを成功させた GitLab チームメンバーのインタビュー動画を視聴する:
 
 {{< youtube "0ih0lMoKxN0" >}}
 
-1. GitLab における非線形キャリアの経験をチームメンバーが共有するのを聴く:
+1. GitLab での非線形なキャリア形成についてチームメンバーが語る動画を視聴する:
 
 {{< youtube "ttQv6tCaDD0" >}}
 
-1. Engineering に在籍している場合は、[Engineering Career Framework](/handbook/engineering/careers/matrix/)、[Career Conversation Meeting Template](https://docs.google.com/document/d/1ugfwvhOcX6xPuxsn_oqZi7HV8364nQ5VnGO42IDlZkU/edit)、[Job Framework](https://docs.google.com/spreadsheets/d/1A46wqVK0ZdhmN7HT7G3QrBbExJw6vZJrSCFIiFd9T7U/edit?gid=0#gid=0) を組み合わせた [Engineering 専用 IGP テンプレート](https://docs.google.com/spreadsheets/d/1hYkaQrPYhnp8V_8woCrig4cqIiL0G7eEzlwBS-7wGPk/edit) をチェックしてください
+1. Engineering 部門に所属している方は、[Engineering Career Framework](/handbook/engineering/careers/matrix/)、[Career Conversation Meeting Template](https://docs.google.com/document/d/1ugfwvhOcX6xPuxsn_oqZi7HV8364nQ5VnGO42IDlZkU/edit)、および [Job Framework](https://docs.google.com/spreadsheets/d/1A46wqVK0ZdhmN7HT7G3QrBbExJw6vZJrSCFIiFd9T7U/edit?gid=0#gid=0) を組み合わせた [Engineering 専用 IGP テンプレート](https://docs.google.com/spreadsheets/d/1hYkaQrPYhnp8V_8woCrig4cqIiL0G7eEzlwBS-7wGPk/edit)をぜひ活用してください

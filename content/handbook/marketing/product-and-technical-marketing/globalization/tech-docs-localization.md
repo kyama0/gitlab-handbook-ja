@@ -1,6 +1,6 @@
 ---
 title: "GitLab プロダクトドキュメントのローカリゼーション"
-description: AI 駆動の翻訳と自動化されたワークフローを通じて、docs.gitlab.com を複数言語で提供することを可能にする、GitLab のドキュメントローカリゼーションインフラストラクチャの概要。
+description: AI を活用した翻訳と自動化ワークフローを通じて docs.gitlab.com の多言語提供を実現する、GitLab ドキュメントローカリゼーション基盤の概要。
 upstream_path: /handbook/marketing/product-and-technical-marketing/globalization/tech-docs-localization/
 upstream_sha: bc76a1a59f8b471f304263e712307581bdc7d128
 translated_at: "2026-09-04T21:00:56+09:00"
@@ -37,30 +37,30 @@ lastmod: "2026-08-27T23:30:57+02:00"
 
 ## 概要 {#overview}
 
-GitLab Globalization チームは、[docs.gitlab.com](http://docs.gitlab.com) を複数言語で提供できるようにする、エンタープライズグレードの AI 駆動ローカリゼーションインフラストラクチャを構築しました。日本語 (ja-JP) サポートでローンチし、すべてのプロダクトドキュメントコンテンツが翻訳され、トップナビゲーションバーの言語トグル、もしくは [docs.gitlab.com/ja-jp](http://docs.gitlab.com/ja-jp) のリンクからアクセスできるようになります。
+GitLab Globalization チームは、[docs.gitlab.com](http://docs.gitlab.com) の多言語公開を支える、エンタープライズグレードの AI 活用ローカリゼーション基盤を構築しました。まずは日本語（ja-JP）対応からローンチし、すべてのプロダクトドキュメントが翻訳され、上部ナビゲーションバーの言語切り替えトグルまたは [docs.gitlab.com/ja-jp](http://docs.gitlab.com/ja-jp) からアクセスできるようになります。
 
-このドキュメントは、GitLab の多言語ドキュメントサイトを動かす技術アーキテクチャ、ワークフロー、ツール、プロセスの包括的な概要を提供します。
+本ページでは、GitLab の多言語ドキュメントサイトを支える技術アーキテクチャ、ワークフロー、ツール、および運用プロセスの全体像を解説します。
 
-Globalization チームは、docs.gitlab.com を複数言語で提供できるようにするローカリゼーション・国際化インフラストラクチャを所有しています。これには以下が含まれます:
+Globalization チームは、docs.gitlab.com の多言語展開を実現するローカリゼーションおよび国際化（i18n）基盤を管轄しています。対象範囲には以下が含まれます:
 
-- 翻訳ワークフロー自動化
+- 翻訳ワークフローの自動化
 - AI 翻訳生成コード
-- ローカリゼーションツール (Argo, Phrase TMS)
-- 翻訳済みコンテンツに対する品質保証プロセス
-- 言語担当者およびレビュアーとの調整
+- ローカリゼーションツール（Argo、Phrase TMS）
+- 翻訳済みコンテンツの品質保証（QA）プロセス
+- リンギスト（言語担当者）およびレビュアーとの連携
 
 ### ローカライズ済みドキュメントの主要用語 {#key-terms-for-localized-documentation}
 
-ローカリゼーションインフラストラクチャを理解するために、以下の主要用語に親しんでください:
+ローカリゼーション基盤を理解するにあたり、以下の主要用語を確認しておいてください:
 
 | 用語 | 定義 |
 |------|------------|
-| ソース言語 | 翻訳の元となる言語。ドキュメントでは常に英語です。 |
-| ターゲット言語 | 翻訳が作成される対象の言語。 |
-| Translation MR | ローカリゼーションワークフローから GitLab プロジェクトへ翻訳ファイルのみを運ぶマージリクエスト。[詳細はこちら](#translation-mrs)。 |
-| 翻訳リクエスト | フォークされたドキュメントプロジェクトからファイルを取得し、AI および人手のレビュー翻訳プロセス用にパッケージ化する翻訳プロジェクト。 |
-| Target Update | 確立された翻訳ワークフローの外部で、英語のソースコンテンツの変更によってトリガーされずに翻訳ファイルに加えられた更新。 |
-| TMS | 翻訳管理システム (Translation Management System)（私たちのコンテキストでは Phrase TMS を指します） |
+| ソース言語 | 翻訳元となる言語。ドキュメントでは常に英語です。 |
+| ターゲット言語 | 翻訳先の対象言語。 |
+| Translation MR | ローカリゼーションワークフローから GitLab プロジェクトへ翻訳済みファイルのみを反映するマージリクエスト。[詳細はこちら](#translation-mrs)。 |
+| 翻訳リクエスト | フォークされたドキュメントプロジェクトからファイルを取得し、AI 翻訳および人間によるレビュー工程向けにパッケージ化する翻訳プロジェクト。 |
+| Target Update | 英語ソースコンテンツの変更を起点とせず、通常の翻訳ワークフロー外で翻訳済みファイルに直接加えられた更新。 |
+| TMS | 翻訳管理システム（Translation Management System。本ドキュメントでは Phrase TMS を指します） |
 
 ### 翻訳のスコープと除外 {#translation-scope-and-exclusions}
 
@@ -93,32 +93,32 @@ docs.gitlab.com で利用可能なすべてのコンテンツが翻訳されま�
 
 ## フォーク型ローカリゼーションアーキテクチャ {#forked-localization-architecture}
 
-本番に影響を与えたり大規模なグループに通知が送信されたりすることなく、ローカリゼーション作業のための安全なテスト環境を作成するために、フォーク型のリポジトリ構造を確立しました。
+本番環境に影響を与えたり大人数のグループへ通知を飛ばしたりすることなく、ローカリゼーション作業を安全に検証できる環境を整えるため、フォーク型のリポジトリ構成を採用しています。
 
-フォーク型アーキテクチャは [Prod](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) と [Test](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/test) の両方のフォークから成ります。テストフォークは、ローカリゼーションワークフローの初期テスト、新機能の試験、ツール変更の検証のために作成されました。Argo GitLab Clone integration によって監視されています。
+このフォーク型アーキテクチャは、[Prod](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) と [Test](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/test) の 2 種類のフォークで構成されています。Test フォークは、ローカリゼーションワークフローの初期検証や新機能の試行、ツール変更の検証用に作成されたもので、Argo GitLab Clone 連携によって監視されています。
 
-Prod フォークは Argo から直接 Translation MR を受け取り、実際の翻訳作業を行います。これは「Argo GitLab Production」 integration によって監視されています。
+Prod フォークは Argo から直接 Translation MR を受け取り、実際の翻訳作業を行う環境です。「Argo GitLab Production」連携によって監視されています。
 
 ### Argo-GitLab integration {#argo-gitlab-integration}
 
-**Argo** は私たちの集中型ローカリゼーションリクエスト管理システムです。GitLab リポジトリと翻訳ワークフローの間のオーケストレーション層として機能します。翻訳リクエストを作成・管理し、フォークされた本番リポジトリからソースファイルを取得し、ファイルを翻訳ワークフロー用にパッケージ化し、翻訳ライフサイクルを通じて各ファイルのステータスを追跡します。[Argo-GitLab integration プロジェクトリンク](https://gitlab.com/gitlab-com/localization/argo-gitlab-integration)。
+**Argo** は、ローカリゼーションリクエストを一元管理するシステムであり、GitLab リポジトリと翻訳ワークフローをつなぐオーケストレーション層として機能します。翻訳リクエストの作成・管理、本番用フォークリポジトリからのソースファイル取得、翻訳ワークフロー向けのファイルパッケージ化、そして翻訳ライフサイクル全体を通じた各ファイルのステータス追跡を担います。[Argo-GitLab integration プロジェクトへのリンク](https://gitlab.com/gitlab-com/localization/argo-gitlab-integration)。
 
-統合ポイント:
+主な連携ポイント:
 
-- [Argo-GitLab integration](https://gitlab.com/gitlab-com/localization/argo-gitlab-integration) はフォーク済みリポジトリを監視し、自動的に MR を作成します
-- [Argo-Phrase integration](https://gitlab.com/groups/gitlab-com/localization/-/epics/95) は Phrase にファイルを送信して翻訳し、翻訳済みファイルを取得します
-- [Argo Asset dashboard](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/173) は翻訳アセットとそのステータスの追跡を支援します。GitLab ドキュメントプロジェクトと Argo の更新日を比較することで、翻訳履歴の追跡や、翻訳対象として新規・更新された英語アセットの特定を可能にします。
+- [Argo-GitLab integration](https://gitlab.com/gitlab-com/localization/argo-gitlab-integration) はフォーク済みリポジトリを監視し、MR を自動作成します
+- [Argo-Phrase integration](https://gitlab.com/groups/gitlab-com/localization/-/epics/95) は翻訳対象ファイルを Phrase に送信し、翻訳完了後のファイルを取得します
+- [Argo Asset dashboard](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/173) は翻訳アセットとそのステータスの追跡を支援します。GitLab ドキュメントプロジェクトと Argo の更新日時を比較することで、翻訳履歴を追跡し、翻訳対象となる新規または更新された英語アセットを特定できます。
 
 #### Translation MR の Slack 通知
 
-[tech-docs-forked-projects/prod](https://gitlab.com/groups/gitlab-com/localization/tech-docs-forked-projects/prod) グループ内のすべてのプロジェクトで GitLab-Slack integration が有効化されており、チームの調整と翻訳作業のレスポンスタイムの改善に寄与しています。
+チーム内の連携と翻訳作業の対応スピードを高めるため、[tech-docs-forked-projects/prod](https://gitlab.com/groups/gitlab-com/localization/tech-docs-forked-projects/prod) グループ内の全プロジェクトで GitLab-Slack 連携を有効にしています。
 
 **設定の詳細:**
 
-- **Slack チャネル**: #localization-alerts
-- **通知をトリガーするイベント**: ~"gitlab-translation-service" ラベルが付いたマージリクエストが作成、マージ、クローズ、再オープンされた場合
-- **integration ステータス**: 6 つのローカリゼーションプロジェクト（GitLab Chart、GitLab Docs、GitLab Operator、GitLab、gitlab-runner、omnibus-gitlab）すべてでアクティブ
-- **目的**: 新しい Translation MR が作成されたときにチームに通知し、チームメンバーがフォーク上の Translation MR のレビュー・マージのために自身をアサインできるようにし、その後アップストリームのドキュメントプロジェクトにできるだけ早くプッシュできるようにすること。
+- **Slack チャンネル**: #localization-alerts
+- **通知をトリガーするイベント**: ~"gitlab-translation-service" ラベルが付いたマージリクエストの作成、マージ、クローズ、または再オープン
+- **連携ステータス**: 6 つのローカリゼーションプロジェクト（GitLab Chart、GitLab Docs、GitLab Operator、GitLab、gitlab-runner、omnibus-gitlab）すべてで有効
+- **目的**: 新しい Translation MR が作成された際にチームへ通知し、メンバーが速やかに担当となってフォーク上の Translation MR をレビュー・マージした上で、アップストリームのドキュメントプロジェクトへ迅速にプッシュできるようにすること。
 
 **現状の制限:**
 
@@ -186,15 +186,15 @@ Prod フォークは Argo から直接 Translation MR を受け取り、実際�
 
 main-translation ブランチへのマージ後、両 MR タイプは同じアップストリームマージプロセスに従います。
 
-#### AI 翻訳 MR と人手翻訳 MR の連続マージ順序
+#### AI 翻訳 MR と人間レビュー済み翻訳 MR の順次マージ
 
-翻訳リクエストが同じファイルに対して AI Translation MR と Human Translation MR の両方を生成した場合、これら 2 つの MR は特定の順序でマージされる必要があります: 先に AI、次に Human です。これは [Argo GitLab Integration](https://gitlab.com/gitlab-com/localization/argo-gitlab-integration)、特に [v0.8.0+ のこの機能強化](https://gitlab.com/gitlab-com/localization/argo-gitlab-integration/-/work_items/67) によって自動的に強制され、Human Translation MR をマージ済み AI Translation MR が作成したコミットにリベースします。
+1 つの翻訳リクエストから同一ファイルに対して AI Translation MR と Human Translation MR の両方が生成された場合、必ず「先に AI、次に Human」という順序でマージする必要があります。この順序は [Argo GitLab Integration](https://gitlab.com/gitlab-com/localization/argo-gitlab-integration)（具体的には [v0.8.0+ の機能強化](https://gitlab.com/gitlab-com/localization/argo-gitlab-integration/-/work_items/67)）によって自動的に制御されており、マージされた AI Translation MR のコミット上に Human Translation MR が自動リベースされます。
 
-この連続パターンは、Git が変更を検出する仕組みによります。Git はコンテンツをファイルそのものではなく変更として保存します。AI 翻訳が TMS で作成された後、人手のレビュアーが元の人手翻訳に戻すと、Human Translation MR にはそれらのセグメントの差分が含まれません（レビュアーの視点ではコンテンツは変わっていない）。一方、AI Translation MR には差分が含まれます。2 つの MR が独立してマージされると、Git は AI の変更を最新の更新として扱い、マージコンフリクトもなく人手翻訳を静かに上書きしてしまいます。
+この順次マージが必要なのは、Git の変更検出の仕組みに起因します。Git はファイル全体ではなく「変更差分」としてコンテンツを記録します。TMS 上で AI 翻訳が生成された後、人間のレビュアーが元の人間による訳文へ差し戻した場合、レビュアー視点では元の状態から変化がないため Human Translation MR にはそのセグメントの差分が含まれません。一方、AI Translation MR には差分が含まれています。もし 2 つの MR を別々にマージしてしまうと、Git は AI 側の変更を最新の更新とみなしてしまい、マージコンフリクトによる警告すら出ないまま、人間の訳文を気づかれないうちに AI 翻訳で上書きしてしまいます。
 
-AI のマージ後に Human Translation MR をリベースすることで、人手レビュアーが AI 翻訳を受け入れたか、修正したか、戻したかにかかわらず、すべての人手レビュー済みセグメントが AI のものを上書きすることが保証されます。
+AI 側のマージ後に Human Translation MR をリベースすることで、レビュアーが AI 翻訳をそのまま採用したか、修正したか、あるいは元の訳文に差し戻したかにかかわらず、人間がレビューしたすべてのセグメントで確実に AI 翻訳を上書きできるようになります。
 
-完全な技術的調査と解決策の詳細については、[Git の変更検出挙動により MR マージ中に AI 翻訳が人手翻訳を上書きする](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/370) を参照してください。
+技術的な調査と解決策の詳細は、[Git の変更検出挙動により MR マージ時に AI 翻訳が人手翻訳を上書きする問題](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/370)を参照してください。
 
 #### 定期的なアップストリームマージ
 
@@ -265,8 +265,8 @@ languages.ja-jp.disabled: false
 
 ## 翻訳ワークフロー {#translation-workflow}
 
-私たちは、速度と品質のバランスをとる 2 階層の翻訳ワークフローを確立しました。AI 支援翻訳は、言語的な人手レビューが完了する前にドキュメントサイトに公開され、ユーザーが最新情報により早くアクセスできるようにします。これらの翻訳は、その後プロフェッショナルかつ専門的な人手の翻訳者によってレビューされ、必要に応じて精度と品質のために更新されます。このアプローチにより、翻訳品質を反復的に改善している間も、ローカライズ版ドキュメントサイトは英語版にできるだけ近い状態を保ちます。
-以下に概要図を示します:
+スピードと品質を両立させるため、2 段階の翻訳ワークフローを採用しています。まず、人間による言語レビューが完了する前の段階で AI 支援翻訳をドキュメントサイトに先行公開し、ユーザーが最新情報へいち早くアクセスできるようにします。その後、専門知識を持つプロの翻訳者がレビューを行い、正確性と品質を高めるために必要な修正を反映します。このアプローチにより、翻訳品質を段階的に磨き上げながらも、ローカライズ版ドキュメントサイトを常に英語版に限りなく近い状態に保つことができます。
+全体の流れは以下の図のとおりです:
 
 ```mermaid
 graph TD
@@ -499,73 +499,73 @@ Hugo の多言語コンテンツサポートを実現するため、以下の機
 
 ## ローカリゼーション UX 機能 {#localization-ux-features}
 
-ドキュメントサイトには、英語と他のロケールを切り替えるための言語ドロップダウンが含まれます。現時点では ja-jp のみ利用可能です。ローカライズ済みドキュメントは最新バージョンのみが利用可能な状態でローンチされます。それ以前のバージョンは翻訳のスコープ外です。サイト全体のバナーは、不一致が発生した場合に英語ドキュメントが正本であることを示します。
+ドキュメントサイトには英語と他ロケールを切り替える言語ドロップダウンが設置されます（現時点で選択できるのは ja-jp のみです）。旧バージョンは翻訳対象外のため、ローカライズ版ドキュメントは最新バージョンのみでローンチされます。また、内容に差異がある場合は英語ドキュメントが正本である旨を示すサイト共通バナーが表示されます。
 
-選択した言語は、ユーザーのセッション全体を通じて、すべてのナビゲーションで永続化されます。リンクは、翻訳が存在する場合はローカライズ済みページにユーザーを誘導します。翻訳されていないページの場合、ユーザーは /ja-jp/ URL にルーティングされ、ナビゲーションなどの翻訳済みグローバル要素が表示される一方、メインコンテンツは一時的に英語のままとなります。ユーザーは未翻訳コンテンツに遭遇しても、日本語サイトのコンテキスト内に留まり、引き続き翻訳済みページにアクセスできます。
+選択した言語設定はユーザーのセッション中すべてのナビゲーションで維持されます。リンクをクリックすると、翻訳が存在するページではローカライズ版ページへ遷移します。未翻訳のページでは `/ja-jp/` URL へ遷移し、ナビゲーションなどの翻訳済み共通 UI を表示しつつ本文のみ一時的に英語で表示します。そのため、未翻訳のページに当たっても日本語サイトのコンテキストから外れることなく、そのまま他の翻訳済みページを閲覧し続けられます。
 
-**ローカライズ済みサイト上の英語コンテンツ**
+**ローカライズ版サイト上の英語コンテンツ**
 
-英語サイトとローカライズ版サイトのペースが異なるため、日本語翻訳が利用できない場合に英語コンテンツを提供するよう [Hugo を設定](https://gitlab.com/gitlab-org/technical-writing/docs-gitlab-com/-/merge_requests/833) しています。これにより、未翻訳ページでの 404 エラーを防げます。したがって、ローカライズ済みサイトでは部分的に翻訳されたページや、完全に英語のページに遭遇する可能性があります。
+英語サイトとローカライズ版サイトでは更新ペースが異なるため、日本語訳がまだ存在しない場合は英語コンテンツを表示するよう [Hugo を設定](https://gitlab.com/gitlab-org/technical-writing/docs-gitlab-com/-/merge_requests/833)しており、未翻訳ページでの 404 エラーを防いでいます。そのため、ローカライズ版サイト内でも一部のみ翻訳されたページや全文が英語のページが表示される場合があります。
 
-スコープ外およびローンチ時点でのスコープ内のコンテンツについては、必ず「[翻訳から除外されるコンテンツ](#content-excluded-from-translation)」セクションをお読みください。
+ローンチ時点で翻訳対象となるコンテンツと対象外のコンテンツについては、「[翻訳から除外されるコンテンツ](#content-excluded-from-translation)」セクションを必ず確認してください。
 
 **免責事項バナー**
 
-英語ドキュメントサイトは、最も最新かつ正確な情報の正本です。日本語ユーザーがこのことを認識できるよう、私たちは日本語サイトに以下を述べる固定バナーを実装しました（以下は原文では英語への逆翻訳として掲載されています）:
+最新かつ正確な情報の正本は英語ドキュメントサイトです。日本語ユーザーにこの点を明確に伝えるため、日本語サイトには以下の趣旨の固定バナーを表示しています（原文ハンドブックには日本語バナー文面の英語逆翻訳が掲載されています）:
 
-*「英語版が正本ドキュメントとして機能し、AI 支援翻訳を使用して作成されたこの日本語翻訳は参考用です。日本語翻訳のコンテンツの一部はまだ人手によるレビューを受けていません。バージョン間の不一致は翻訳の遅延により存在する可能性があります。最も最新かつ正確な情報については、[英語ドキュメント] を参照してください。」*
+*「英語版が公式の正本ドキュメントであり、AI 支援翻訳を用いて作成されたこの日本語訳は参考情報として提供されています。日本語訳の一部はまだ人間によるレビューを経ていません。また、翻訳のタイムラグにより英語版との間に差異が生じる場合があります。最新かつ最も正確な情報については、[英語ドキュメント] を参照してください。」*
 
-私たちの目標は、AI 支援翻訳ワークフローを通じて非英語ユーザーにタイムリーな情報を提供することです。ただし、人手による言語的レビューを受けるまで、翻訳には不正確さが含まれる可能性があります。詳細については、[Use of generative AI](https://docs.gitlab.com/legal/use_generative_ai/) を参照してください。
+私たちの目標は、AI 支援翻訳ワークフローを通じて英語圏以外のユーザーへタイムリーに情報を届けることです。ただし、人間による言語レビューが完了するまでの間は、翻訳に不正確な表現が含まれる可能性があります。詳細については [Use of generative AI](https://docs.gitlab.com/legal/use_generative_ai/) を参照してください。
 
 **多言語検索**
 
-現在、ローカライズ版ドキュメントサイトでの検索は英語のみで機能します。
+現時点では、ローカライズ版ドキュメントサイト内の検索機能は英語にのみ対応しています。
 
-Globalization チームは、多言語検索機能を有効化するために必要な作業を分析・スコープしました。ドキュメントサイトは Elasticsearch を使用して [docs.gitlab.com](http://docs.gitlab.com) の検索を動かしています。これを日本語ドキュメントに対応するよう拡張することには、重大な技術的課題があります。日本語は非ラテン文字であり、専門的なテキスト解析ツールを必要とするためです。
+Globalization チームでは、多言語検索の実現に必要な作業の分析とスコープ定義を行いました。現在 [docs.gitlab.com](http://docs.gitlab.com) の検索には Elasticsearch が使われていますが、ラテン文字以外の文字体系を持ち専用の形態素・テキスト解析ツールを要する日本語ドキュメントへ拡張するには、技術的に大きな課題があります。
 
-この作業のスコープのため、多言語検索は初回ローンチから除外されました。この機能はフォローアップの優先事項として対処する予定です。
+作業規模を踏まえ、初回ローンチでは多言語検索を対象外としましたが、ローンチ後の優先課題として取り組む予定です。
 
-[docs.gitlab.com](http://docs.gitlab.com) での多言語検索の有効化に関する作業の詳細については、[Docs multilingual search](https://gitlab.com/groups/gitlab-com/localization/-/epics/108) エピックを参照してください。
+[docs.gitlab.com](http://docs.gitlab.com) での多言語検索対応に関する詳細は、[Docs multilingual search](https://gitlab.com/groups/gitlab-com/localization/-/epics/108) エピックを参照してください。
 
 ### 翻訳済みドキュメントへの貢献 {#contributing-to-translated-documentation}
 
-すべての GitLab コードへの貢献およびエンジニアリングプロセスは、レビューや公開された貢献を含めて、英語で実施する必要があります。[詳細はこちら](https://docs.gitlab.com/development/documentation/#translated-documentation)。
+レビューや一般公開リポジトリへのコントリビューションを含め、GitLab のコードへのコントリビューションおよびエンジニアリングプロセスはすべて英語で行う必要があります（[詳細はこちら](https://docs.gitlab.com/development/documentation/#translated-documentation)）。
 
-翻訳済みドキュメントについては、現在、外部からの貢献の受け入れに制限があります。翻訳は非常に詳細なワークフローに従うため、外部からの貢献はこのプロセスに慎重に統合し、将来の翻訳イテレーションで上書きされないようにする必要があります。現時点では、私たちはまだ、スケーラブルで持続可能な方法で翻訳貢献を可能にするために取り組んでいます。MR を通じて翻訳を提出する場合、GitLab の Globalization チームによる評価の対象となり、受け入れられない可能性があることをご了承ください。
+特に翻訳済みドキュメントについては、現在、外部からのコントリビューションの受け入れを制限しています。翻訳は緻密なワークフローに沿って運用されており、外部からの修正を受け入れる場合、次回以降の翻訳イテレーションで上書きされてしまわないよう慎重にプロセスへ統合する必要があるためです。スケーラブルかつ持続可能な形で翻訳へのコントリビューションを受け入れられる仕組みづくりに現在も取り組んでいる段階ですので、MR で翻訳修正を提出いただいても GitLab Globalization チームによる審査の対象となり、採用できない場合があることをあらかじめご了承ください。
 
-英語のソースコンテンツの変更とは独立して翻訳が更新される場合（「target updates」と呼ばれる）、これらの変更は私たちの言語アセット内で同期する必要があります。この追跡を容易にするため、私たちは特定のラベリングシステムを確立しました。
+英語のソースコンテンツの変更とは無関係に翻訳ファイル側が更新された場合（「target updates」と呼びます）、その変更を言語アセット（翻訳メモリなど）側にも同期させる必要があります。この追跡を円滑に行うため、専用のラベル運用を設けています。
 
 - [target-update:: New](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/?label_name%5B%5D=L10n-target-update%3A%3A%20New)
 - [target-update:: Applied in TMS](https://gitlab.com/gitlab-org/gitlab/-/labels?subscribed=&archived=&sort=relevance&search=target-update#)
 
 ## 既知の制限と今後の作業 {#known-limitations-and-future-work}
 
-私たちは、ローカライズ版 Tech Docs サイトのローンチ後に取り組む作業をラベル付けするため、Docs Site Localization プロジェクトで「docs-post-launch」ラベルを使用しています。Issue の概要は [こちら](https://gitlab.com/groups/gitlab-com/localization/-/issues?sort=created_date&state=opened&label_name%5B%5D=docs-post-launch&first_page_size=20) で確認できます。
+ローカライズ版 Tech Docs サイトのローンチ後に取り組む課題には、Docs Site Localization プロジェクトで「docs-post-launch」ラベルを付与して管理しています。対象 Issue の一覧は[こちら](https://gitlab.com/groups/gitlab-com/localization/-/issues?sort=created_date&state=opened&label_name%5B%5D=docs-post-launch&first_page_size=20)で確認できます。
 
 ### サードパーティ UI コンテンツ、GitLab UI、太字要素
 
-太字に関する GitLab のスタイルガイドでは、その使用は UI ラベルとナビゲーションパスに限定すべきと説明されています。翻訳時には、私たちは 2 つのタイプを区別しています:
+太字（ボールド）に関する GitLab のスタイルガイドでは、太字の使用を UI ラベルおよびナビゲーションパスのみに限定しています。翻訳時には以下の 2 種類を区別して処理しています:
 
-**GitLab UI ラベル:** 英語テキストを locale/ja/gitlab.po（Crowdin から取得）の日本語の同等表現に置き換えて翻訳します。
+**GitLab UI ラベル:** 英語テキストを `locale/ja/gitlab.po`（Crowdin から取得）にある日本語の UI 訳語に置き換えて翻訳します。
 
 - 例: Select **Create group**. → **グループを作成**を選択します。
 
-**サードパーティ UI ラベル:** **English**（Japanese）の形式でフォーマットし、英語の太字を保ち括弧内に日本語を追加します。
+**サードパーティ UI ラベル:** 英語の太字表記を残したまま直後の括弧内に日本語訳を添える `**English**（Japanese）` 形式にします。
 
 - 例: Select **Subnets** from the left menu. → 左側のメニューから**Subnet**（サブネット）を選択します。
 
-実装中、英語コンテンツでスタイルガイドが一貫して守られていない箇所を発見しました。強調用に太字テキストが使われているケースなどです。これらの不整合により、翻訳の処理にバリエーションが生じています。これらの問題は、翻訳ワークフローの言語的人手レビュー段階で特定・解決する必要があります。
+実装を進める中で、強調目的で太字が使われているなど、英語の原文自体がスタイルガイドに厳密に従っていない箇所が見つかりました。こうした不統一により翻訳結果の表記にもばらつきが生じるため、翻訳ワークフローの人間による言語レビュー工程で見つけて修正する必要があります。
 
-UI ラベルが GitLab のドキュメント翻訳ワークフローにどのように追加されるかについて、[より詳細な概要](https://gitlab.com/gitlab-com/localization/tech-docs-ai-powered-translation/-/blob/main/doc/ui_labels.md) があります。
+GitLab のドキュメント翻訳ワークフローに UI ラベルを組み込む仕組みについては、[こちらの詳細な概要](https://gitlab.com/gitlab-com/localization/tech-docs-ai-powered-translation/-/blob/main/doc/ui_labels.md)を参照してください。
 
 ### CJK 言語の Markdown レンダリングにおけるエッジケース
 
-GitLab ドキュメントの日本語翻訳には、CJK（中国語、日本語、韓国語）言語に関する [CommonMark 仕様の制限](https://spec.commonmark.org/0.31.2/#emphasis-and-strong-emphasis) により、太字/斜体のフォーマットが破損している問題があります。この [Issue](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/597) で議論と発見の経緯を確認できます。
+GitLab ドキュメントの日本語訳では、CJK（中国語・日本語・韓国語）における [CommonMark 仕様上の制約](https://spec.commonmark.org/0.31.2/#emphasis-and-strong-emphasis)が原因で、太字や斜体のフォーマットが崩れる問題が発生します。議論と調査の経緯はこちらの [Issue](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/597) で確認できます。
 
-この問題は、GitLab のプロダクトインターフェースについては [MR !208734](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/208734) によって部分的に解決されました。これは [comrak](https://crates.io/crates/comrak/) Markdown レンダラーをバージョン 0.41.0+ にアップグレードし、CJK フレンドリーな emphasis 拡張を有効化しました。これにより、太字と斜体のフォーマットは GitLab 自体の中（Issue、マージリクエスト、コメントなど）では正しくレンダリングされるようになりました。ただし、GitLab ドキュメントサイトは依然として影響を受けています。これは静的サイトジェネレータとして Hugo を使用しており、Goldmark Markdown レンダラーに依存しているためです。Goldmark のメンテナーは、CJK サポートをライブラリに直接追加する [PR を却下しました](https://github.com/yuin/goldmark/pull/529)。[goldmark-cjk-friendly](https://github.com/tats-u/goldmark-cjk-friendly) という外部 Go パッケージが独立した拡張として作成されていますが、Hugo をフォークするか（チームは保守の負担からこれを除外しました）、拡張を Hugo の公式 Goldmark Extensions リポジトリに追加してもらうかしないと使用できません。後者を実現すれば、すべての Hugo ユーザーの設定オプションとして利用できるようになります。
+GitLab 製品の UI 上（Issue、マージリクエスト、コメントなど）については、[MR !208734](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/208734) で Markdown レンダラーの [comrak](https://crates.io/crates/comrak/) をバージョン 0.41.0+ へアップグレードし、CJK フレンドリーな強調（emphasis）拡張を有効化したことで解決済みです。しかし、GitLab ドキュメントサイトでは静的サイトジェネレーターの Hugo を採用しており、その内部で使われている Goldmark Markdown レンダラーに依存しているため、依然としてこの影響を受けています。Goldmark のメンテナーはライブラリ本体へ直接 CJK サポートを追加する [PR を却下しました](https://github.com/yuin/goldmark/pull/529)。独立した拡張として [goldmark-cjk-friendly](https://github.com/tats-u/goldmark-cjk-friendly) という外部 Go パッケージが開発されているものの、これを利用するには Hugo 自体をフォークするか（保守負担が大きいためチームでは不採用と判断）、Hugo 公式の Goldmark Extensions リポジトリへこの拡張を取り込んでもらう（実現すれば全 Hugo ユーザーが設定オプションとして利用可能になる）必要があります。
 
 ### オフラインヘルプページ
 
-GitLab アプリケーションには、/help でアクセスできるページがあります（例: [https://gitlab.com/help](https://gitlab.com/help)）。デフォルトの GitLab インストールでは、/help ページのリンクはユーザーを [GitLab Docs](https://docs.gitlab.com) にリダイレクトします。ただし、インストールは GitLab アプリケーション内で /help ページをレンダリングするように設定でき、オフラインで読めるようにできます。
+GitLab アプリケーションには `/help` でアクセスできるヘルプページがあります（例: [https://gitlab.com/help](https://gitlab.com/help)）。デフォルトの GitLab 環境では `/help` ページ内のリンクは [GitLab Docs](https://docs.gitlab.com) へリダイレクトされますが、オフライン環境で閲覧できるよう GitLab アプリケーション内で `/help` ページを直接レンダリングする設定も可能です。
 
-この初回ローカライズ版 Tech Docs サイトのローンチでは、[/help ページは変更されないままです](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/5) 。したがって、[コードや機能への変更はありません](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/5#note_2461165933)。/help にアクセスする非英語ユーザーは、部分的に翻訳されたインターフェースを目にしますが、ドキュメントコンテンツは英語で表示されます。ドキュメントリンクをクリックすると、ユーザーは [docs.gitlab.com](http://docs.gitlab.com) の英語ドキュメントにリダイレクトされます。
+今回のローカライズ版 Tech Docs サイトの初回ローンチでは、[/help ページは変更されないまま](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/5)となるため、[コードや機能への変更は行われません](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/5#note_2461165933)。英語以外の言語設定のユーザーが `/help` にアクセスした場合、UI の一部は翻訳されて表示されますが、ドキュメント本文は英語で表示され、ドキュメント内のリンクをクリックすると [docs.gitlab.com](http://docs.gitlab.com) の英語版ドキュメントへリダイレクトされます。

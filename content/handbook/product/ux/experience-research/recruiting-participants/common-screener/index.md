@@ -1,6 +1,6 @@
 ---
-title: "コモンスクリーナー: 複数のスタディで効率的にスクリーニングする方法"
-description: "GitLab でリサーチスタディの参加者を見つけるためのコモンスクリーナー利用アプローチの概要"
+title: "コモンスクリーナー: 複数の調査で効率的にスクリーニングする方法"
+description: "GitLab でリサーチ調査の参加者を募集するためのコモンスクリーナー活用アプローチの概要"
 upstream_path: /handbook/product/ux/experience-research/recruiting-participants/common-screener/
 upstream_sha: 1e195b58b9f249ff10bd0e705106c320fee86141
 translated_at: "2026-05-13T12:00:00Z"
@@ -9,123 +9,123 @@ stale: false
 lastmod: "2026-02-12T13:14:13+00:00"
 ---
 
-コモンスクリーナーは、複数のスタディにまたがる募集で同じ質問を使用するものです。これは、独自に募集を行うチームが、同じ種類の背景質問（共通タスク、業種、企業規模など）を使って参加者を特定する場合に実施できます。
+コモンスクリーナー（共通スクリーナー）とは、複数のリサーチ調査にまたがる参加者募集で共通の質問票を使用する手法です。本来なら個別に募集を行う複数のチームが、対象者の見極めに同じ種類の背景質問（普段の業務タスク、業種、企業規模など）を使う場合に活用できます。
 
-特定のスタディでコモンスクリーナーを使用する各チームメンバーは、各質問について独自の包含基準を選択します。たとえば、あるスタディでは従業員 100 名未満の企業のユーザーが必要かもしれませんし、別のスタディでは 1,000 名以上の企業のユーザーが必要かもしれません（図 1 を参照）。各スタディは、企業規模に関する同じ共通質問に対して異なる包含基準を設定します。
+特定の調査でコモンスクリーナーを利用する各チームメンバーは、質問ごとに自チームの調査に合った選定条件を設定します。たとえば、ある調査では従業員 100 名未満の企業のユーザーを対象とし、別の調査では 1,000 名以上の企業のユーザーを対象にするといった使い分けが可能です（図 1 を参照）。企業規模に関する同じ共通質問に対して、調査ごとに異なる選定条件を設定する仕組みです。
 
-![Common Screener Figure](/images/product/ux/ux-research/recruiting-participants/common-screener/CSfigure1.png)
+![コモンスクリーナーの概要図](/images/product/ux/ux-research/recruiting-participants/common-screener/CSfigure1.png)
 
-上の図は、コモンスクリーナーのアプローチを使用して、同じ質問でさまざまなスタディに参加者をマッチングできることを示しています。この例では、100 人以上の企業からの参加者は、スタディに対して単一のスクリーナーが使われている場合はそのスタディから除外されるかもしれませんが、コモンスクリーナーアプローチを使う場合は別のスタディにマッチする可能性があります。これは、各スタディが企業規模に関する同じ質問に対して異なる包含基準を設定するために可能になります。この例では、コモンスクリーナーアプローチによって、JTBD の質問でキーとなるタスクを選んでもらい、異なるペルソナに該当する参加者をマッチさせることもできます。
+上の図は、コモンスクリーナーのアプローチによって、同じ質問票から複数の調査へ参加者を振り分け・マッチングできる仕組みを示しています。この例では、単一の調査専用スクリーナーを使っていた場合、従業員 100 名以上の企業に属する回答者は条件外として除外されてしまいますが、コモンスクリーナーであれば別の調査の対象候補としてマッチングできます。各調査が企業規模という共通の質問に対してそれぞれ異なる選定条件を設定しているためです。またこの例では、主な業務タスクを選択してもらう JTBD ベースの質問によって、異なるペルソナに該当する回答者をそれぞれの調査へマッチングすることも可能です。
 
-コモンスクリーナーは Qualtrics の機能を活用して、スタディの包含基準と、共通質問への回答から得られる参加者プロファイルとの間でマッチングを行います。例にあるように、ハンドブックの JTBD タスクのリストを含む質問を入れて、各回答者のペルソナを特定するかもしれません。次に、その回答を使って、そのペルソナを探しているスタディとマッチングします。さらに、企業規模に関する質問と組み合わせて、異なる企業規模で同じペルソナを探しているスタディや、同じ企業規模で異なるペルソナを探しているスタディと回答者をマッチングできます。
+コモンスクリーナーでは Qualtrics の機能を活用し、共通質問への回答から得られる回答者プロファイルと、各調査の選定条件とを照合します。たとえば、ハンドブックに記載されている JTBD のタスクリストを選択肢にした質問を設けて回答者ごとのペルソナを特定し、そのペルソナを探している調査へとマッチングします。さらに企業規模の質問と組み合わせることで、「異なる企業規模で同じペルソナを探している複数の調査」や「同じ企業規模で異なるペルソナを探している複数の調査」へと回答者を効率よくマッチングできます。
 
-このようなスクリーナーは、早期に計画されており、企業規模など、参加者間で類似の質問が使われるスタディに最適です。
+この方式は、早い段階から計画されており、企業規模をはじめ参加者に対して共通の質問項目が多い複数の調査に特に適しています。
 
-### コモンスクリーナーを使うメリットは何ですか？
+### コモンスクリーナーを使うメリット
 
-コモンスクリーナーには次のような効果があります:
+コモンスクリーナーを活用することで、次の効果が得られます。
 
-- チームが募集に関するリソースをプールするのに役立つ
-- DRI が四半期ごとに作成またはサポートする必要のある募集 Issue、謝礼 Issue、リサーチスクリーナー、募集プッシュの数を削減する
-- あるスタディのすべての基準を満たさない参加者を、別のスタディに含めることを可能にする
-- 各スタディの募集中に必要なコンテキストスイッチの量（たとえば、募集データベースへのアクセス回数）を最小限に抑える
-- 参加者を見つけるために必要な労力を減らし（たとえば、同じソーシャルメディア投稿で複数のスタディをサポートできる）、見込み参加者への連絡数を減らす
+- 参加者募集に関わるリソースをチーム間で共同利用できる
+- 四半期ごとに DRI が作成・対応しなければならない募集 Issue、謝礼手続き Issue、リサーチスクリーナー、募集告知の件数を削減できる
+- ある調査の条件をすべて満たさなかった回答者を、条件が合う別の調査へ案内できる
+- 調査ごとの募集作業で発生するコンテキストスイッチ（参加者データベースを何度も検索し直す手間など）を最小限に抑えられる
+- 参加者集めに要する労力を減らし（たとえば 1 回の SNS 告知で複数の調査の募集を兼ねられる）、候補者へ送る案内連絡の回数も抑えられる
 
-### コモンスクリーナーがどのように使われたかの例はありますか？
+### コモンスクリーナーの活用事例
 
-Verify チームと Package チームは 2022 年初頭にコモンスクリーナーの最初の GitLab イテレーションに取り組みました。同じスクリーナーを使って 5 つの問題検証スタディで募集を行うことができました（詳しくは[こちら](https://gitlab.com/gitlab-org/ux-research/-/issues/1808)）。現在、同じスクリーナーで 2022 年後半に問題検証と解決策検証の両方のスタディで募集をサポートできるかを確認するためにこのプロセスを利用しています（詳しくは[こちら](https://gitlab.com/gitlab-org/ux-research/-/issues/1894)）。
+Verify チームと Package チームは、2022 年初頭に GitLab におけるコモンスクリーナーの最初のイテレーションに取り組み、1 つのスクリーナーを使って 5 件の問題検証（Problem Validation）調査の参加者を募集できました（詳細は[こちら](https://gitlab.com/gitlab-org/ux-research/-/issues/1808)）。続いて 2022 年後半には、同じスクリーナーを使って問題検証とソリューション検証（Solution Validation）の両方の参加者募集をカバーできるか検証を進めています（詳細は[こちら](https://gitlab.com/gitlab-org/ux-research/-/issues/1894)）。
 
-パイロットは Verify チームと Package チームの User Personas に焦点を当てています:
+このパイロット運用では、Verify チームおよび Package チームに関わる以下のユーザーペルソナを対象としています。
 
-- [Presley, Product Designer](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/roles-personas/user-personas/#presley-product-designer)
-- [Sasha, Software Developer](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/roles-personas/user-personas/#sasha-software-developer)
-- [Devon, DevOps Engineer](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/roles-personas/user-personas/#priyanka-platform-engineer)
-- [Sidney, Systems Administrator](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/roles-personas/user-personas/#sidney-systems-administrator)
-- [Sam, Security Analyst](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/roles-personas/user-personas/#amy-application-security-engineer)
-- [Rachel, Release Manager](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/roles-personas/user-personas/#rachel-release-manager)
-- [Alex, Security Operations Engineer](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/roles-personas/user-personas/#alex-security-operations-engineer)
+- [Presley, Product Designer](/handbook/product/personas/#presley-product-designer)
+- [Sasha, Software Developer](/handbook/product/personas/#sasha-software-developer)
+- [Devon, DevOps Engineer](/handbook/product/personas/#priyanka-platform-engineer)
+- [Sidney, Systems Administrator](/handbook/product/personas/#sidney-systems-administrator)
+- [Sam, Security Analyst](/handbook/product/personas/#amy-application-security-engineer)
+- [Rachel, Release Manager](/handbook/product/personas/#rachel-release-manager)
+- [Alex, Security Operations Engineer](/handbook/product/personas/#alex-security-operations-engineer)
 
-私たちのコモンスクリーナーでは、回答者をリサーチスタディとマッチングするために、次のようないくつかの重要領域に関する質問を使用しています:
+このコモンスクリーナーでは、回答者と各リサーチ調査をマッチングするために、以下のような重要項目に関する質問を設けています。
 
 - 企業規模
-- 回答者の勤務先企業で採用されているさまざまな機能（たとえば Merge Trains）や製品（たとえば GitLab Dependency Proxy、JFrog Artifactory、Sonatype Nexus）
-- 回答者が GitLab SaaS と Self-Managed のどちらを使用しているか、使用している GitLab 機能（たとえばマージリクエスト）
-- どのタイムゾーンにいるか
-- ターゲットのペルソナにマッピングするために使える共通のタスク
+- 勤務先企業で導入されている機能（例: Merge Trains）や製品（例: GitLab Dependency Proxy、JFrog Artifactory、Sonatype Nexus）
+- 利用している環境（GitLab SaaS か Self-Managed か）および利用中の GitLab 機能（例: マージリクエスト）
+- 居住地のタイムゾーン
+- 対象ペルソナへの分類に利用できる普段の主な業務タスク
 
-### コモンスクリーナーで使用される質問の例は何ですか？
+### コモンスクリーナーで使用する質問の例
 
-主要タスクに関する質問は、コモンスクリーナーで使用できるものの好例です。同じ質問への異なる回答が、回答者を異なるスタディにマッチングするのに役立つからです。
+主な業務タスクに関する質問は、回答内容の違いによって回答者を別々の調査へ的確に振り分けられるため、コモンスクリーナーに適した代表的な質問例です。
 
-複数のペルソナをカバーするリストから共通タスクを選んでもらうことで、リサーチスタディに含まれることを期待して、実際には実行していないタスクを選んでしまう回答者による回答バイアスを最小限に抑えることもできます。以下は、タスクベースの質問がどのように見えるかの例です:
+また、複数のペルソナにまたがる選択肢の中から普段の業務タスクを選んでもらう形式にすることで、「調査対象に選ばれたい」という心理から実際には担当していない業務まで選んでしまう回答バイアスを抑える効果もあります。タスクベースの質問の具体例は以下のとおりです。
 
-> 次のうち、あなたの主な職務責任の一部であるものはどれですか？該当するものすべてを選択してください。
+> あなたの主な担当業務に含まれるものをすべて選択してください。
 >
-> - 効果的で共感的かつ効率的なユーザーエクスペリエンスのデザインをリードする
-> - 製品デザインをアプリケーションコードに翻訳する
+> - 効果的でユーザーに寄り添った効率的なユーザー体験のデザインを主導する
+> - プロダクトデザインをアプリケーションコードに落とし込む
 > - コードのデプロイ、ビルド、リリースを行う
-> - 機能やバグ修正の実装のためにアプリケーションコードを書く
-> - インフラストラクチャと構成を維持・スケーリングする
-> - チームと協力してセキュリティ修正を実装する／セキュリティテストを実行する
-> - パイプラインビルドを実行・テストする
-> - リリースを調整・オーケストレーションする
-> - セキュリティを強化するためのツールを構築・実装する
+> - 機能実装やバグ修正のためのアプリケーションコードを書く
+> - インフラストラクチャと構成の保守・スケーリングを行う
+> - チームと連携してセキュリティ修正を実装する、またはセキュリティテストを実行する
+> - パイプラインビルドの実行とテストを行う
+> - リリースの調整とオーケストレーションを行う
+> - セキュリティを強化するためのツールを構築・導入する
 
-表 1。私たちのパイロットに含まれる各ユーザーペルソナに回答者をマッピングするのに役立つ、ハンドブックページからのタスクのリスト。
+表 1: パイロット対象のどのユーザーペルソナに回答者が該当するかを判別するために、ハンドブックから抽出した業務タスクの一覧。
 
-| ユーザーペルソナ | 差別化するタスク |
+| ユーザーペルソナ | 判別に用いる主な業務タスク |
 | ------ | ------ |
-| [Presley, Product Designer](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/roles-personas/user-personas/#presley-product-designer) | 効果的で共感的かつ効率的なユーザー体験のデザインをリードする |
-| [Sasha, Software Developer](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/roles-personas/user-personas/#sasha-software-developer) | プロダクトデザインをコードに変換する |
-| [Devon, DevOps Engineer](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/roles-personas/user-personas/#priyanka-platform-engineer) | コードのデプロイ・ビルド・リリースを行う；パイプライン定義と CI テンプレートを提供する；コードを使って機能やバグ修正を実装する |
-| [Sidney, Systems Administrator](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/roles-personas/user-personas/#sidney-systems-administrator) | インフラと構成を維持・スケールさせる；サーバーを構築してそこへデプロイする、もしくは開発者がそうするのを支援する |
-| [Sam, Security Analyst](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/roles-personas/user-personas/#amy-application-security-engineer) | チームと協力してセキュリティ修正を実装する；セキュリティテストを実行する、もしくは潜在的なセキュリティ問題を報告する |
-| [Rachel, Release Manager](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/roles-personas/user-personas/#rachel-release-manager) | パイプラインビルドを実行・テストする；パイプラインを自動化する；リリース横断でチームを調整する |
-|  [Alex, Security Operations Engineer](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/roles-personas/user-personas/#alex-security-operations-engineer) | セキュリティインシデントに対処する；セキュリティを強化するためのツールを構築・実装する |
+| [Presley, Product Designer](/handbook/product/personas/#presley-product-designer) | 効果的でユーザーに寄り添った効率的なユーザー体験のデザインを主導する |
+| [Sasha, Software Developer](/handbook/product/personas/#sasha-software-developer) | プロダクトデザインをコードに落とし込む |
+| [Devon, DevOps Engineer](/handbook/product/personas/#priyanka-platform-engineer) | コードのデプロイ・ビルド・リリースを行う、パイプライン定義と CI テンプレートを提供する、コードを書いて機能実装やバグ修正を行う |
+| [Sidney, Systems Administrator](/handbook/product/personas/#sidney-systems-administrator) | インフラと構成の保守・スケーリングを行う、サーバーを構築してデプロイするか開発者のデプロイ作業を支援する |
+| [Sam, Security Analyst](/handbook/product/personas/#amy-application-security-engineer) | チームと連携してセキュリティ修正を実装する、セキュリティテストを実行するか潜在的なセキュリティ上の問題を報告する |
+| [Rachel, Release Manager](/handbook/product/personas/#rachel-release-manager) | パイプラインビルドの実行とテストを行う、パイプラインを自動化する、リリース全体にわたってチーム間を調整する |
+| [Alex, Security Operations Engineer](/handbook/product/personas/#alex-security-operations-engineer) | セキュリティインシデントに対応する、セキュリティを強化するためのツールを構築・導入する |
 
-### コモンスクリーナーを使用するための要件はありますか？
+### コモンスクリーナーを利用する際の必須要件
 
-はい、コモンスクリーナーアプローチを使用するには次の要件があります:
+コモンスクリーナー方式を利用する際は、以下の 2 点を守る必要があります。
 
-1. コモンスクリーナー経由で参加者を募集するすべての人は、コーディネーション Issue に関連付けられた同じ謝礼スプレッドシートを使用する必要があります。これは、スタディ間で重複した参加者を使用していないことを確認するのに役立ちます。
-1. コモンスクリーナーを使用するすべての人は、コモンスクリーナーを使用したい各スタディに専用の募集リクエストを作成します。
+1. コモンスクリーナー経由で参加者を募集する担当者は全員、調整用（コーディネーション）Issue に紐づいた同一の謝礼管理スプレッドシートを使用する必要があります。これにより、複数の調査で同じ参加者に重複して依頼してしまうのを防ぎます。
+1. コモンスクリーナーを利用する調査ごとに、個別の参加者募集リクエスト Issue を作成する必要があります。
 
-### あなたのチームがコモンスクリーナーから恩恵を受けると考える場合、どのようなステップを踏むべきですか？
+### コモンスクリーナーを新しく立ち上げる場合の手順
 
-新しいコモンスクリーナーをセットアップしたい PM とデザイナーのためのステップは次のとおりです:
+新しいコモンスクリーナーをセットアップしたい PM やデザイナーは、以下の手順で進めてください。
 
-1. コモンスクリーナーのコーディネーション Issue テンプレートを使って、スクリーナーをコーディネートするための[Issue](https://gitlab.com/gitlab-org/ux-research/-/issues/new#)を作成します。
-1. 募集したいターゲットペルソナを特定します。
-1. 募集したいスタディの種類（たとえば、問題検証）と使用するフォーマット（たとえば、60 分の Zoom インタビュー）を特定します。
-1. コモンスクリーナーを活用する可能性のある GitLab 製品ステージチームを特定します。
-1. 出発点として使えるテンプレートのコモンスクリーナー（Qualtrics またはドキュメント形式）を UXR に依頼します。
+1. コモンスクリーナー調整用 Issue テンプレートを使って、運用調整用の [Issue](https://gitlab.com/gitlab-org/ux-research/-/issues/new#) を作成します。
+1. 募集対象としたいターゲットペルソナを特定します。
+1. 募集対象とする調査の種類（例: 問題検証）と実施形式（例: 60 分間の Zoom インタビュー）を明確にします。
+1. このコモンスクリーナーを一緒に活用できそうな GitLab のプロダクトステージチームを洗い出します。
+1. 担当の UXR に声をかけ、たたき台として使えるコモンスクリーナーのテンプレート（Qualtrics 形式またはドキュメント形式）を共有してもらいます。
 1. そのテンプレートのコピーを作成します。
-1. チームメンバーが調整を求められる（例: タスクのリストに追加される新しいタスクを提案する）よう、各コモンスクリーナー質問に対するフィードバック用の自由回答質問を追加します。
-1. 各チームメンバーに、Qualtrics 調査形式でドラフトに返信することでフィードバックを提供するよう依頼します。
-1. それらの変更を取り込みます。
-1. [インセンティブリクエスト](https://gitlab.com/gitlab-org/ux-research/-/blob/master/.gitlab/issue_templates/Incentives%20request.md)を作成し、コモンスクリーナーから募集されたすべての参加者に使用する謝礼スプレッドシートを依頼します。
-1. コーディネーション Issue で UXR や ReOps の担当者にタグ付けし、新しい共通参加者プールに募集を開始する準備ができていることを確認します。
+1. 参加メンバーが調整案（例: タスク選択肢への新しい業務タスクの追加など）を記入できるよう、コモンスクリーナーの各設問の下にフィードバック記入用の自由記述欄を追加します。
+1. 各チームメンバーに Qualtrics アンケート形式でドラフトに回答してもらい、フィードバックを集めます。
+1. 寄せられた変更点を反映します。
+1. [インセンティブリクエスト](https://gitlab.com/gitlab-org/ux-research/-/blob/master/.gitlab/issue_templates/Incentives%20request.md)を作成し、このコモンスクリーナーから募集する全参加者で共通利用する謝礼管理スプレッドシートの発行を依頼します。
+1. 調整用 Issue で担当の UXR または ReOps メンバーにメンションし、新しい共通参加者プールへの募集を開始する準備が整ったことを確認します。
 
-コモンスクリーナーが設定されたら、もう少しいくつかのステップに従います。
+コモンスクリーナーのセットアップが完了したら、続けて以下の手順で運用します。
 
-1. 各スタディのリサーチ Issue と募集 Issue をコモンスクリーナーのコーディネーション Issue にリンクします。
-1. スタディ固有の募集 Issue で ReOps にタグを付け、コンタクトを取得し、次の人のために新鮮な参加者がいるように別の募集プッシュを行うよう依頼します。あなたの UXR もこれを手伝うかもしれません。
-1. 参加者がスタディのために連絡されることになった場合、UXR または ReOps の担当者によって、コモンスクリーナーの Qualtrics データダッシュボードの「study be included in」セクションに記載されます。参加者がスタディのために連絡されたら、次のスタディの募集からはその人を除外します。参加状況は謝礼スプレッドシートで追跡します。
+1. 各調査のリサーチ Issue と参加者募集 Issue を、コモンスクリーナーの調整用 Issue にリンクします。
+1. 調査ごとの募集 Issue で ReOps にメンションし、対象候補者の抽出を依頼するとともに、次に利用するメンバーのために新しい候補者が集まるよう追加の募集告知を依頼します（担当の UXR がこれをサポートする場合もあります）。
+1. ある調査の案内対象として選ばれた参加者については、UXR または ReOps 担当者がコモンスクリーナー用 Qualtrics データダッシュボードの「study be included in」欄に記録します。一度いずれかの調査で連絡を取った参加者は、以降の調査の募集対象から除外します。参加実績は謝礼管理スプレッドシートで一元管理します。
 
-### 既存のコモンスクリーナーを使用したい場合、どのようなステップを踏むべきですか？
+### 既存のコモンスクリーナーを利用する場合の手順
 
-1. 適している既存のアクティブなコモンスクリーナーのコーディネーション Issue（下の表を参照）を見つけます。
+1. 現在運用中のコモンスクリーナー調整用 Issue（下表を参照）の中から、自分の調査に適したものを見つけます。
 
-   | Common Screener | Types of Studies |
+   | コモンスクリーナー | 対象となる調査の種類 |
    | ------ | ------ |
-   |   [Benchmark Loop Stages Common Screener](https://gitlab.com/gitlab-org/ux-research/-/issues/2246)     |   60, 90 or 120 min Zoom sessions  or moderated usability studies   |
-   |   [2023 CI/CD Solution Validation Studies](https://gitlab.com/gitlab-org/ux-research/-/issues/2284)   |   Surveys, 20 min online unmoderated studies, 30 or 60 min interviews or moderated usability sessions  |
-   |   [Problem Validation + Foundational Research 2023](https://gitlab.com/gitlab-org/ux-research/-/issues/1894)   |  30 or 60 min Zoom interviews, 60 min interviews, 30 or 60 min task based moderated usability studies   |
+   | [Benchmark Loop Stages Common Screener](https://gitlab.com/gitlab-org/ux-research/-/issues/2246) | 60 分・90 分・120 分の Zoom セッション、またはモデレーター付きユーザビリティ調査 |
+   | [2023 CI/CD Solution Validation Studies](https://gitlab.com/gitlab-org/ux-research/-/issues/2284) | アンケート、20 分のオンライン・モデレーターなし調査、30 分または 60 分のインタビューもしくはモデレーター付きユーザビリティセッション |
+   | [Problem Validation + Foundational Research 2023](https://gitlab.com/gitlab-org/ux-research/-/issues/1894) | 30 分または 60 分の Zoom インタビュー、60 分のインタビュー、30 分または 60 分のタスクベース・モデレーター付きユーザビリティ調査 |
 
-1. コモンスクリーナーのコーディネーション Issue のオーナー（上記リンク先）にタグ付けし、次のことを伝えます:
+1. 該当するコモンスクリーナー調整用 Issue（上のリンク先）のオーナーにメンションし、以下の情報を伝えます。
 
-   - どのスタディで募集したいか
-   - 探しているペルソナ
-   - 参加者の募集をいつ開始したいか、また探している参加者の数
+   - 参加者を募集したい調査の内容
+   - 募集対象のペルソナ
+   - 募集開始の希望時期と、集めたい参加者の人数
 
-1. コーディネーション Issue のオーナーは、あなたが理想の参加者であるかのようにコモンスクリーナーに記入するよう依頼し、ReOps チームが参加者の候補リストを作成する際に使用できるフィルターを作成します。
+1. 調整用 Issue のオーナーから「理想の参加者になりきってコモンスクリーナーに回答してほしい」と案内があり、その回答をもとに ReOps チームが候補者リストを絞り込むためのフィルターを作成します。

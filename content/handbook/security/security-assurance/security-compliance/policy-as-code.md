@@ -8,39 +8,39 @@ stale: false
 lastmod: "2026-10-30T14:17:26-04:00"
 ---
 
-## Policy-as-code とは何か？ {#what-is-policy-as-code}
+## Policy-as-code とは？ {#what-is-policy-as-code}
 
-Policy as code (PaC) とは、組織の運営のさまざまな側面、特にコンプライアンス、セキュリティ、リスク管理を統治するポリシー、ルール、規制をコード化する慣行を指します。これらのポリシーを、組織のシステムとインフラストラクチャ内で自動的に強制し継続的に監視できる機械可読なコードに翻訳することを含みます。
+Policy as Code（PaC）とは、組織運営のさまざまな側面（特にコンプライアンス、セキュリティ、リスク管理）を規定するポリシー、ルール、規制をコードとして定義・管理するプラクティスを指します。具体的には、これらのポリシーを機械可読なコードへと落とし込み、組織のシステムやインフラストラクチャ全体で自動的に適用し、継続的に監視できるようにします。
 
-## なぜ Policy-as-code を使用するのか / 利点は何か？ {#why-use-policy-as-code--what-are-the-benefits}
+## Policy-as-code を導入する理由とメリット {#why-use-policy-as-code--what-are-the-benefits}
 
-Policy as code (PaC) は、DevSecOps モデルを取り入れる組織にいくつかの主要な利点を提供します。第一に、PaC はポリシーを機械可読な形式で定義し、自動化を通じてそれを強制することにより、インフラストラクチャ全体の一貫性と標準化を保証します。この一貫性は、誤った構成のリスクを最小化し、デプロイされたすべてのリソースが組織の標準に準拠することを保証し、全体的なシステムの信頼性とセキュリティを強化します。
+Policy as Code（PaC）は、DevSecOps モデルを推進する組織にいくつかの大きなメリットをもたらします。第 1 に、ポリシーを機械可読な形式で定義し、自動化によって適用することで、インフラストラクチャ全体の一貫性と標準化を担保できます。この一貫性により設定ミスのリスクが最小限に抑えられ、デプロイされるすべてのリソースが組織の基準に確実に準拠するようになり、システム全体の信頼性とセキュリティが高まります。
 
-第二に、PaC はポリシー強制プロセスにおける自動化と効率性を可能にします。ポリシーをコードに翻訳し、Infrastructure as Code (IaC) ツールと統合することで、組織は事前定義されたポリシーに対するインフラストラクチャ構成の評価を自動化できます。この自動化は手動介入への依存を低減し、時間と労力を節約しながら正確性を改善します。さらに、自動化された強制メカニズムはポリシー違反をリアルタイムで検出でき、迅速な是正措置を可能にし、セキュリティ侵害やコンプライアンス問題の可能性を低減します。
+第 2 に、ポリシー適用プロセスの自動化と効率化を実現できます。ポリシーをコード化して Infrastructure as Code（IaC）ツールと連携させることで、事前定義されたポリシーに照らしたインフラ構成の評価を自動化できます。これにより手作業への依存が減り、時間と労力を節約しながら精度を高められます。さらに、自動適用メカニズムによってポリシー違反をリアルタイムで検知できるため、迅速な是正対応が可能になり、セキュリティ侵害やコンプライアンス違反が発生するリスクを抑えられます。
 
-第三に、PaC は組織内の監査、説明責任、スケーラビリティを強化します。ポリシーがコードとして定義されることで、組織はコンプライアンス姿勢への可視性を高め、変更、監査証跡、過去のコンプライアンスデータを簡単に追跡できます。この透明性は規制コンプライアンスを促進し、ポリシー強制活動の明確なドキュメントを提供することで説明責任を強化します。さらに、PaC はスケーラビリティと柔軟性を提供し、大幅な手作業なしにインフラストラクチャ要件が進化するにつれてポリシーを更新・適応できます。この俊敏性により、組織は変化するコンプライアンス義務とビジネスニーズに迅速に対応でき、ポリシーと運用慣行間の継続的な整合を保証します。
+第 3 に、組織内の監査対応、説明責任、スケーラビリティが向上します。ポリシーをコードとして定義することで、コンプライアンス状況の可視性が高まり、変更履歴や監査証跡、過去のコンプライアンスデータを容易に追跡できるようになります。この透明性により規制要件への準拠が進めやすくなり、ポリシー適用状況の明確な記録が残ることで説明責任も強化されます。また、PaC はスケーラビリティと柔軟性にも優れており、インフラ要件の変化に合わせて大きな手作業を伴わずにポリシーを更新・調整できます。この俊敏性によって、変化するコンプライアンス要件やビジネスニーズに素早く対応し、ポリシーと実運用を常に一致させることができます。
 
-## Security Compliance は GitLab で Policy-as-code をどのように、どこで実装するか？ {#how-and-where-does-security-compliance-implement-policy-as-code-at-gitlab}
+## GitLab において Security Compliance は Policy-as-code をどのように、どこに導入するか？ {#how-and-where-does-security-compliance-implement-policy-as-code-at-gitlab}
 
-Security Compliance は、[SAST](https://docs.gitlab.com/ee/user/application_security/sast/)や Checkov などのコード分析と Infrastructure-as-Code (IaC) ツールのスキャンを伴う既存ツールの活用を通じて、Policy as Code (PaC) を実装する計画です。
+Security Compliance チームでは、[SAST](https://docs.gitlab.com/ee/user/application_security/sast/) や Checkov といったコード解析ツールおよび Infrastructure-as-Code（IaC）スキャンツールなどの既存ツールを活用して、Policy as Code（PaC）を導入する計画です。
 
-このアプローチをさらに強固にするために、ドッグフーディングに焦点を当て、GitLab をツールとして活用することが必須となります。GitLab を最大限に活用することで、組織は PaC の実装を合理化し、コラボレーションを促進し、セキュリティ慣行への可視性を強化する、実証済みでスケーラブルなコンセプトを設計できます。
+このアプローチをさらに確かなものにするには、ドッグフーディングを重視し、GitLab 自体をツールとして徹底活用することが不可欠です。GitLab の機能を最大限に引き出すことで、PaC の導入を効率化し、コラボレーションを促進し、セキュリティプラクティスの可視性を高める、実績あるスケーラブルな仕組みを設計できます。
 
-このツールと慣行の包括的な統合は、Security Compliance の取り組みを強化するだけでなく、プロアクティブなリスク管理とセキュリティ姿勢の継続的な改善のための堅牢な基盤を確立します。
+このようにツールとプラクティスを包括的に統合することで、Security Compliance の取り組みが強化されるだけでなく、プロアクティブなリスク管理とセキュリティ体制の継続的改善に向けた強固な基盤が整います。
 
 ## ロードマップ {#roadmap}
 
-この機能をどのように展開しているかについては、機密エピック（社内のみ）を参照してください。
+この取り組みの展開状況については、機密エピック（社内限定）を参照してください。
 
-## <i class="fas fa-id-card" style="color:rgb(110,73,203)" aria-hidden="true"></i> チームへの連絡 {#contact-the-team}
+## <i class="fas fa-id-card" style="color:rgb(110,73,203)" aria-hidden="true"></i> チームへの連絡先 {#contact-the-team}
 
 - Slack
-  - Security Compliance チーム全体に届くように、`@dedicated_compliance` または `@sec-compliance-team` をタグ付けして自由にお問い合わせください
-  - 私たちのチームに関する質問には、`#security-help` または `#security-discuss` Slack チャンネルが最適です（上記のタグを追加してください）
-  - FedRAMP に関する質問は `# wg_fedramp` チャンネルに送ってください
-- GitLab でタグ付け
+  - Security Compliance チーム全体に連絡したい場合は、`@dedicated_compliance` または `@sec-compliance-team` をメンションしてお気軽にお問い合わせください
+  - 当チームに関する質問は、`#security-help` または `#security-discuss` Slack チャンネルにお寄せください（上記のメンションを添えてください）
+  - FedRAMP に関する質問は `# wg_fedramp` チャンネルにお寄せください
+- GitLab でのメンション
   - `@gitlab-com/gl-security/security-assurance/team-security-dedicated-compliance`
 - メール
   - `security-compliance@gitlab.com`
-- 私たちのチームの GitLab.com [サブグループとプロジェクト](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-compliance-commercial-and-dedicated/team-security-dedicated-compliance)はこちらです
-- 私たちのチームに参加することに興味がありますか？詳細は[こちら](/job-description-library/security/security-assurance-job-family)をチェック！
+- 当チームの GitLab.com 上の[サブグループとプロジェクト](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-compliance-commercial-and-dedicated/team-security-dedicated-compliance)はこちらです
+- 当チームへの参加に興味がありますか？詳しくは[こちら](/job-description-library/security/security-assurance-job-family)をご覧ください！

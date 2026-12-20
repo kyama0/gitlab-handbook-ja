@@ -20,11 +20,11 @@ lastmod: "2025-07-02T12:41:38-07:00"
 
 ### チャーター
 
-このワーキンググループは、GitLab の開発におけるフィーチャーフラグの使用を改善するための取り組みを調整・組織化します。フィーチャーフラグの内部使用に関して、組織内で多くの非同期的かつ現在進行中の議論が存在します。私たちはこれらの議論を収集・調整し、GitLab 内でのフィーチャーフラグ使用に関する統一的なポリシーとプロセスを作成することを目的としています。こうしたポリシーの統一性は、内部のステークホルダー、コミュニティメンバー、そして顧客が GitLab 機能の利用可能性についてより一貫した洞察を得るために不可欠です。
+このワーキンググループは、GitLab の開発におけるフィーチャーフラグの運用改善に向けた取り組みを取りまとめます。社内でのフィーチャーフラグの使い方については、非同期の議論が各所で現在も進行しています。こうした議論を集約・調整し、GitLab 全体で統一されたフィーチャーフラグのポリシーとプロセスを策定することが目標です。ポリシーを統一することで、社内のステークホルダー、コミュニティメンバー、そして顧客が、GitLab の各機能の利用可否を一貫して把握できるようになります。
 
 ### スコープと定義
 
-このグループは、エンジニアがフィーチャーフラグを使用する方法がすべてのステークホルダーのニーズを満たすように、できる限りリーンなプロセスとポリシーを作成します。フィーチャーフラグのステークホルダーは一般的に、GitLab.com および特定バージョンのセルフマネージド GitLab インスタンス上の機能の現状を気にする人々です。
+このグループでは、エンジニアによるフィーチャーフラグの運用がすべてのステークホルダーのニーズを満たすよう、できる限り無駄のないプロセスとポリシーを策定します。フィーチャーフラグのステークホルダーとは主に、GitLab.com や特定バージョンのセルフマネージド GitLab インスタンスで各機能が現在どの状態にあるかを把握したい人々を指します。
 
 #### 定義
 
@@ -36,7 +36,7 @@ lastmod: "2025-07-02T12:41:38-07:00"
 1. ✅ [GitLab.org](https://gitlab.com/groups/gitlab-org/-/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=WorkingGroup%3A%3AFeatureFlagUsage) および [GitLab.com](https://gitlab.com/groups/gitlab-com/-/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=WorkingGroup%3A%3AFeatureFlagUsage) 上のワーキンググループスコープラベルが付いたすべての Issue の完了
 1. ✅ GitLab エンジニア向けの[フィーチャーフラグトレーニング](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/80476d9861756b3a9c8a062267288f36ff6156ca/.gitlab/issue_templates/feature-flag-training.md)および[フィーチャーフラグ監視トレーニング](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/80476d9861756b3a9c8a062267288f36ff6156ca/.gitlab/issue_templates/monitoring-training.md)の改良と割り当て
 1. ✅ [GitLab 開発におけるフィーチャーフラグドキュメント](https://docs.gitlab.com/ee/development/feature_flags/)の監査・改良・周知
-1. ✅ GitLab の開発に置かれているフィーチャーフラグプロセスの状態に対して[各機能リードが満足している](https://gitlab.com/gitlab-org/gitlab/-/issues/336142)こと
+1. ✅ GitLab の開発で運用されているフィーチャーフラグプロセスの現状に[各ファンクショナルリードが満足している](https://gitlab.com/gitlab-org/gitlab/-/issues/336142)こと
 1. ✅ フィーチャーフラグのライフサイクルを監視し、適切なタイミングで対応できるよう、長期的なフィーチャーフラグ管理を支援するデータの提供
 
 ### 進行中の作業
@@ -45,13 +45,13 @@ lastmod: "2025-07-02T12:41:38-07:00"
 
 ## 役割と責任
 
-機能リードの責任：
+ファンクショナルリードの責任：
 
 - 各部門/サブ部門の個々のステークホルダーのニーズを代表すること
 - 各部門/サブ部門から特定の提案に対するフィードバックを収集・統合すること
 - ワーキンググループの成果（あれば）を伝達し、各部門/サブ部門からの質問に回答すること
 
-機能リードは理想的には、策定されるポリシーの影響を受ける可能性のある IC（個人貢献者）であることが望ましいですが、上記の方法で部門やサブ部門を代表できる人であれば誰でも歓迎します。
+ファンクショナルリードは、導入されるポリシーの影響を受けうる IC（個人コントリビューター）が担うのが理想ですが、上記のように部門やサブ部門を代表できる方であればどなたでも歓迎します。
 
 以下の表のステークホルダー部門は[アーキテクチャーブループリント](https://docs.gitlab.com/ee/architecture/blueprints/feature_flags_development/)で特定されたものであり、参考として記載しています：エンジニア、エンジニアリングマネージャー、エンジニアリングディレクター、プロダクトマネージャー、テクニカルライター、デリバリーエンジニア、SRE。
 
@@ -59,9 +59,9 @@ lastmod: "2025-07-02T12:41:38-07:00"
 |:---------------------------------------|:-------|:------|:------|
 | エグゼクティブスポンサー                      | Christopher Lefelhocz |  | VP of Development           |
 | ファシリテーター                            | Ricky Wiens | Engineering Manager | Backend Engineering Manager, Verify:Testing        |
-| 機能リード                        | Kamil Trzciński | Engineer | Distinguished Engineer, Ops and Enablement     |
-| 機能リード                        | Kenny Johnston | Product Manager | Senior Director of Product Management, Ops |
-| 機能リード                        | James Heimbuck | Product Manager | Senior Product Manager, Verify:Pipeline Execution          |
+| ファンクショナルリード                | Kamil Trzciński | Engineer | Distinguished Engineer, Ops and Enablement     |
+| ファンクショナルリード                | Kenny Johnston | Product Manager | Senior Director of Product Management, Ops |
+| ファンクショナルリード                | James Heimbuck | Product Manager | Senior Product Manager, Verify:Pipeline Execution          |
 | メンバー                                 | Grzegorz Bizon | Engineer | Staff Backend Engineer, Verify                  |
 | メンバー                                 | Craig Gomes | Engineering Manager | Backend Engineering Manager, Memory and Database   |
 | メンバー                                 | Michelle Gill | Engineering Manager | Engineering Manager, Create:Source Code          |

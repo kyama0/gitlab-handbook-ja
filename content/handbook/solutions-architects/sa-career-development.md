@@ -1,7 +1,7 @@
 ---
 title: SA キャリア開発
 description: >-
-  キャリア開発について、Solutions Architects は個人貢献者またはリーダーシップの
+  キャリア開発において、Solutions Architect はインディビジュアルコントリビューター（IC）またはリーダーシップの
   トラックから選択できます
 upstream_path: /handbook/solutions-architects/sa-career-development/
 upstream_sha: dae94b0752e749cce0ad81e818ba66cae5ba4a11
@@ -24,7 +24,7 @@ Solutions Architecture チームメンバーは、役割、責任、役立つキ
 
 <iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fboard%2FGbJpPTw3N06rIoDk93HQG9%2FSA-Career-Path%3Fnode-id%3D0-1%26t%3D3bKqHgWXxzLX3oSk-1" allowfullscreen></iframe>
 
-決定を成熟させたり、選択肢を評価したりするとき、以下のステップがプロセスを通じて役立ちます:
+意思決定を固めたり選択肢を比較検討したりする際は、以下のステップに沿って進めるとスムーズです:
 
 1. マネージャーと[キャリア開発の会話](/handbook/people-group/learning-and-development/career-development/#what-is-career-development)を行い、学習の機会について議論します。重要なのは:
 
@@ -43,16 +43,16 @@ Solutions Architecture チームメンバーは、役割、責任、役立つキ
 5. これらの会話の結果と決定についてマネージャーと議論します
 6. 応募の準備ができたら、その役割に応募してください。応募の成功を祈ります！
 
-#### 昇進プロセス
+#### 昇進プロセス {#promotion-process}
 
 Solutions Architecture の昇進プロセスは、[People Group の昇進プロセス](/handbook/people-group/promotions-transfers/)を以下のように補強します:
 
-1. キャリブレーションプロセスの計画段階[ここ](/handbook/people-group/promotions-transfers/)では、SA リーダーが昇進候補者を昇進サイクルの少なくとも 2 四半期前に予測していることを通常意味します。
+1. [こちら](/handbook/people-group/promotions-transfers/)に記載されているキャリブレーションプロセスの計画段階では、通常 SA リーダーが昇進サイクルの少なくとも 2 四半期前に昇進候補者を見込んでおくことを意味します。
 
 ##### Staff および Principal の昇進プロセス
 
-1. Staff および Principal レベルの昇進では、昇進の正当化文書は昇進日の 2 四半期前に完了し、レビューのため VP of SA に提出する必要があります。
-1. Staff および Principal レベルの昇進では、昇進候補者のマネージャーは通常、週次のチームミーティング中に SA リーダーシップチームに相談します。これは SA 組織内で人数の少ない Staff 以上のレベルの役割の継続的なキャリブレーションを保証するためです。これは予想される昇進四半期の 2 四半期前に発生する必要があります。例えば、Q4 の昇進では、キャリブレーションは Q2 に発生するべきです。
+1. Staff および Principal レベルの昇進では、昇進日の 2 四半期前までに昇進推薦書（justification document）を作成し、レビューのため VP of SA に提出する必要があります。
+1. Staff および Principal レベルの昇進では、候補者のマネージャーは通常、週次のチームミーティングで SA リーダーシップチームに相談します。これは、SA 組織内で人数の少ない Staff 以上のロールについて継続的に目線を合わせる（キャリブレーションする）ためです。この相談は、昇進予定四半期の 2 四半期前に行う必要があります。たとえば Q4 の昇進を目指す場合、Q2 のうちにキャリブレーションを行います。
 1. 昇進と予算の制約を考慮して、Staff および Principal レベルの昇進は四半期ごとにあらかじめ定められた数の候補者に制限されます。
 
 ##### Staff の推薦とプレゼンテーション
@@ -74,9 +74,9 @@ FY23 に、GitLab は Associate SA プログラムの初回を立ち上げ、現
 - GitLab の製品提供、ビジネスモデルに焦点を当て、顧客のニーズに整合したプリセールスエンジニアリングスキルセットを成長させる
 - 既存の SA に、初期キャリアの SA をメンタリング・コーチングすることでキャリアを成長させる機会を与える
 
-プログラムは、すべての SA がオンボーディングプロセスで使用するイネーブルメント資料を活用し、加えてキャリアの早期にいるチームメンバーに、オープンソース上に構築された単一の DevOps プラットフォームへの情熱を植え付けるコンテンツを提供します。
+このプログラムは、すべての SA がオンボーディングで使用するイネーブルメント資料を活用しつつ、キャリア初期のチームメンバーに向けて、オープンソースを基盤とした単一の DevOps プラットフォームへの情熱を育むコンテンツも提供します。
 
-プログラムは、技術的、信頼されるアドバイザリーの筋肉記憶を構築するのに役立ち、チームメンバーを SMB セグメントにサービスを提供する役割に配置し、目に見える結果に整合した優先事項に対する高い意識がある機能で配置します。
+また、技術力と信頼されるアドバイザーとしての実践力を体で覚えられるよう鍛えながら、目に見える成果に直結する優先事項への意識が高い組織の中で、SMB セグメントを担当するロールにメンバーを配置します。
 
 **Associate SA プログラムの選考対象となることを希望する場合**、Associate SA の求人について Job Board を確認してください。
 
@@ -91,7 +91,7 @@ Solutions Architects が販売プロセスと GitLab 自体にもたらす努力
 - #thanks Slack チャンネル (会社全体であらゆる感謝の表現に使われます。)
 - #team-member-updates Slack チャンネル (会社全体で昇進の称賛に使われます。)
 - #win-wire Slack チャンネル (主に Field Organization が販売取引に関する作業を称賛するために使用します。)
-- #wins-key-deals Slack チャンネル (SA が高プロファイルな勝利に関連付けられている場合、その SA はこのチャンネル内の勝利の詳細に自動的に追加されます。SA リーダーシップは Sales Ops と協力してこの通知にもっと注目を集めるよう取り組んでいます。)
+- #wins-key-deals Slack チャンネル (SA が注目度の高い大型受注に関わった場合、このチャンネル内の受注詳細に自動的に追加されます。SA リーダーシップは Sales Ops と連携し、この通知がより注目されるよう改善を進めています。)
 - さまざまなチームミーティング (ほとんどの SA 通話の開始時に、感謝と敬意を表現するための専用セクションがあります。)
 - [裁量ボーナス](/handbook/total-rewards/incentives/#discretionary-bonuses-for-individuals) (SA が並外れて GitLab の CREDIT 価値観を真に体現した場合、$1000 米ドルの裁量ボーナスが授与されることがあります。これらの推薦は会社の誰でもいつでも提出できます。)
 
