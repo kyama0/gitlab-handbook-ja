@@ -120,21 +120,32 @@ export async function measure(files: string[], run: Run): Promise<Run> {
   const threads = new Set([run.thread]);
   const cumulative = new Map<string, { sum: number; last: number }>();
   let finished = false;
-  let active = false;
   let aborted = false;
 
   async function readThread(file: string, id: string, role: string, path?: string) {
+    let activeTurn: string | undefined;
+    const childPrefix = (path ?? '/root') + '/';
     for await (const { type, payload } of events(file)) {
-      if (file === root) {
-        if (type === 'event_msg' && payload.turn_id === run.turn) {
-          if (payload.type === 'task_started') active = true;
-          if (payload.type === 'task_complete') { finished = true; active = false; }
-          if (payload.type === 'turn_aborted') { aborted = true; active = false; }
+      // Subagents have their own turn IDs and can receive instructions from
+      // ancestors. Only replies from descendants imply another rollout.
+      if (type === 'event_msg' && payload.type === 'task_started') {
+        activeTurn = (payload.root_turn_id ?? payload.turn_id) === run.turn ? payload.turn_id : undefined;
+      }
+      if (type === 'event_msg' && ['task_complete', 'turn_aborted'].includes(payload.type)) {
+        if (payload.turn_id === activeTurn) activeTurn = undefined;
+        if (file === root && payload.turn_id === run.turn) {
+          finished = payload.type === 'task_complete';
+          aborted = payload.type === 'turn_aborted';
         }
-        if (active && type === 'response_item' && payload.type === 'agent_message') expected.add(payload.author);
+      }
+      if (activeTurn && type === 'response_item' && payload.type === 'agent_message' &&
+          payload.author?.startsWith(childPrefix)) {
+        expected.add(payload.author);
       }
       // token_count is a cumulative event reflecting these same responses.
-      if (type !== 'token_usage_record' || payload.root_turn_id !== run.turn || payload.thread_id !== id) continue;
+      if (type !== 'token_usage_record' || payload.thread_id !== id) continue;
+      activeTurn = payload.root_turn_id === run.turn ? payload.turn_id : undefined;
+      if (payload.root_turn_id !== run.turn) continue;
       if (!payload.response_id || !payload.turn_id || !payload.model) throw new Error('使用量の識別情報がありません');
       if (responses.has(payload.response_id)) continue;
       responses.add(payload.response_id);

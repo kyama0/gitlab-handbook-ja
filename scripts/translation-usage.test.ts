@@ -36,9 +36,9 @@ function fixture(t: TestContext) {
     const file = join(folder, `rollout-${date}T00-30-00-${id}.jsonl`);
     for (const event of events) appendFileSync(file, JSON.stringify({ timestamp, ...event }) + '\n');
   };
-  const child = (id: string, role: string, parent = root) => write(id, {
+  const child = (id: string, role: string, parent = root, path = '/root/' + role) => write(id, {
     type: 'session_meta', payload: { id, source: { subagent: { thread_spawn: {
-      parent_thread_id: parent, agent_role: role, agent_path: '/root/' + role,
+      parent_thread_id: parent, agent_role: role, agent_path: path,
     } } } },
   }, usage(id, id));
   write(root, { type: 'session_meta', payload: { id: root } });
@@ -99,6 +99,23 @@ test('a historical baseline can share the same parent and is compared using tota
   assert.equal(data.after.perPage, 180);
   assert.equal(data.changePercent.perPage, -50);
   assert.equal(summarize(data.runs).perPage, 240);
+});
+
+test('a missing nested agent blocks finalization only for the associated root turn', t => {
+  const { write, child, cli, report } = fixture(t);
+  const path = '/root/translator/helper';
+  write(root, start(turn), usage(root, 'parent'), reply('/root/translator'));
+  child(translator, 'translator');
+  child(reviewer, 'translation-reviewer');
+  write(translator, reply('/root'), reply(path), end(translator),
+    start(old), reply('/root/translator/unrelated'), end(old));
+  cli(0, ...finish);
+  write(root, end(turn));
+  assert.equal(report().runs[0].state, 'partial');
+  assert.equal(report().after.runs, 0);
+  child('f'.repeat(36), 'helper', translator, path);
+  assert.equal(report().runs[0].state, 'final');
+  assert.equal(report().after.total, 480);
 });
 
 test('missing agent, missing response or lost rollout cannot become a successful zero', t => {
