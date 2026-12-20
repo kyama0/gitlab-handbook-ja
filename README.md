@@ -96,6 +96,10 @@ hugo --renderToMemory --quiet
 
 `plan` は対象を `.cache/translation-batch/` に保存します。`track` は訳文と追跡情報の候補を検査し、グループ全体の合格後に追跡情報と manifest を書き込みます。本文の更新と意味の確認は翻訳担当とレビュー担当が行います。`verify` はコミット前に実行してください。既存 PR の引き継ぎには [復旧手順](docs/translation-batch-recovery.md) を使います。
 
+### 日次翻訳のトークン使用量
+
+Codex の翻訳バッチは、親、翻訳担当、ローカルレビュー担当のトークン数を実行環境に保存します。`npm run --silent usage:translations -- report` で前回分を確定し、改善前後の 1 ページ当たりの合計、非キャッシュ入力、出力を比較できます。保存先や比較対象は [使用量の記録と比較](docs/translation-usage.md) を参照してください。
+
 ### 個別に同期・確認する場合
 
 ```bash

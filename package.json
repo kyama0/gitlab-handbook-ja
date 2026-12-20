@@ -8,6 +8,7 @@
     "typecheck": "tsc --noEmit",
     "sync:upstream": "tsx scripts/sync-upstream.ts",
     "batch": "tsx scripts/translation-batch.ts",
+    "usage:translations": "tsx scripts/translation-usage.ts",
     "upload:images": "tsx --env-file-if-exists=.env scripts/upload-images-r2.ts",
     "check:staleness": "tsx scripts/check-staleness.ts",
     "backfill:lastmod": "tsx scripts/backfill-upstream-lastmod.ts",

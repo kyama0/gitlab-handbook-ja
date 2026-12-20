@@ -12,6 +12,12 @@ description: GitLab Handbook (handbook.gitlab.com) の英語原文を日本語�
 - 全対象を記録 SHA の原文全文と照合し、親が指摘を検討して修正・再検証・再レビューする。新規バッチではコミット前に `verify` と Hugo ビルドを実施し、更新した upstream pointer を同じコミットに含める。既存 PR は記録された SHA と head ブランチを保つ。
 - PR の base は `main`。Codex / CodeRabbit の指摘に対応し、最新 head の CI 成功、Codex bot の 👍、未解決スレッドゼロ、CLEAN、MERGEABLE を確認してマージする。監視コマンドは自動マージしない。
 
+## 使用量の記録
+
+- 親だけが元の worktree で、開始時に `npm run --silent usage:translations -- start` を 1 回実行する。`node_modules` がなければ先に `npm ci`。前回までの確定値と改善前比が表示される。
+- 最終報告直前に `npm run --silent usage:translations -- finish --kind batch --pr <番号> --updated <更新数> --new <新規数>`。引き継ぎなら `--kind handoff` と今回の作業件数を使う。対象ゼロなら `finish --kind noop`。未完了のときは `--incomplete` を追加し、未作成の PR 番号は省く。
+- 本人向けの報告に今回の暫定トークン数、ページ当たりの値、前回までの改善前比があれば添える。計測失敗・欠測時はその旨を明示し、翻訳を止めない。利用量やログはコミット・PR・外部通知に含めない。[集計方法](../../../docs/translation-usage.md)
+
 ## Codex の担当
 
 - 実翻訳は `.codex/agents/translator.toml` の `translator`、ローカルレビューは `.codex/agents/translation-reviewer.toml` の読み取り専用 `translation-reviewer` に委譲する。どちらも effort は high。翻訳モデルは呼び出し元の指定を守り、指定モデルを起動できないときに無断で変更しない。Claude Code は呼び出さない。
