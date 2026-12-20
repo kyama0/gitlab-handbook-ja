@@ -82,6 +82,22 @@ hugo --minify
 
 ## 翻訳ワークフロー
 
+日次翻訳は [共通手順](docs/translation-batch.md) に従います。新規バッチは最新の `origin/main` からブランチを作り、作業ツリーと submodule を確認してから開始します。
+
+```bash
+npm run batch -- plan --pull             # 同期と対象選定。同期済みなら --pull を省略
+npm run --silent batch -- context 1      # 更新の前後 5 行付き原文差分、新規の原文全文
+# 1 番のグループを翻訳後、実際に使ったモデル名を指定
+npm run batch -- track 1 --translator codex --model "$model"
+# グループごとに翻訳・検証・全文レビューを繰り返し、最後に全件を検証
+npm run batch -- verify --translator codex --model "$model"
+hugo --renderToMemory --quiet
+```
+
+`plan` は対象を `.cache/translation-batch/` に保存します。`track` は訳文と追跡情報の候補を検査し、グループ全体の合格後に追跡情報と manifest を書き込みます。本文の更新と意味の確認は翻訳担当とレビュー担当が行います。`verify` はコミット前に実行してください。既存 PR の引き継ぎには [復旧手順](docs/translation-batch-recovery.md) を使います。
+
+### 個別に同期・確認する場合
+
 ```bash
 # 1. 本家の最新を pull
 npm run sync:upstream
@@ -108,7 +124,7 @@ npm run check:translations -- content/handbook/about/style-guide.md content/hand
 hugo --renderToMemory --quiet
 ```
 
-`check:translations` は各訳文の `upstream_sha` 時点の原文を読み、一時ディレクトリで両言語の Markdown を Hugo で変換します。サブモジュールや manifest は変更しません。要確認または未検証のページがあれば終了コード 1 を返します。
+`check:translations` は各訳文の `upstream_sha` 時点の原文を読み、一時ディレクトリで両言語の Markdown を Hugo で変換します。`--target <40 桁の SHA>` を指定すると、全件の記録 SHA が一致することも確認し、指定した版の英語ページからの見出しリンクを検査に加えます。サブモジュールや manifest は変更しません。要確認または未検証のページがあれば終了コード 1 を返します。
 
 - 見出し階層、リスト、引用、表、コードブロック、リンク先、画像パス、ショートコードの引数を比較します。読者向けのラベルは翻訳できます。既存の include 省略はパスで照合します。
 - 本文に直接書かれた URL の末尾に括弧などが続く場合は、原文の URL をそのまま使って訳文で `<https://example.org/guide/>` のように範囲を明示できます。自動リンクの判定が異なるときは、原文の一時コピーでも範囲を明示して Hugo で再照合します。リンク先と出現回数を確認し、明示されたリンクの URL から記号を削ることはありません。

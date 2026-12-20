@@ -13,6 +13,7 @@ hugo                                     # ビルド → public/
 hugo server --renderToMemory             # ローカル dev (http://localhost:1313)
 hugo --logLevel info                     # 詳細ログ付きビルド
 
+npm run batch -- plan --pull             # 新規バッチの同期・対象選定（同期済みなら --pull を省略）
 npm run sync:upstream                    # git submodule pull + manifest と比較して変更ファイルをリスト
 npm run upload:images                    # アップストリーム画像を R2 に同期; R2_* の環境変数が必要
 npm run check:staleness                  # アップストリームのハッシュがずれた翻訳をリスト
@@ -65,7 +66,7 @@ protocol-relative (`//foo`) や絶対 URL (`https://...`) はそのまま、相�
 
 upstream と同じファイル名・同じ相対パスです（旧 Astro 時代の `_index.md → index.md` リネーム規則は廃止）。フロントマターの `upstream_path` はファイルパスではなく `handbook.gitlab.com` 上の URL です。
 
-**スクリプトは未完了 TODO を含むスキャフォールドです** — `sync-upstream.ts` は変更ファイルを標準出力に出すだけで自動翻訳に流していません。`check-staleness.ts` は翻訳側フロントマターに `stale: true` を書き戻しません。実際の翻訳は Codex の `translate-batch` skill または Claude Code の `translator` サブエージェントを呼び出して行います。
+[バッチの共通手順](docs/translation-batch.md)に沿って `plan` で対象を選び、`context` で原文を取得し、翻訳後に `track` で追跡情報を記録します。全件の全文レビューと `verify` を実施します。`sync:upstream` は単独で同期・一覧表示する場合に使います。`check-staleness.ts` は翻訳側フロントマターに `stale: true` を書き戻しません。実際の翻訳は Codex の `translate-batch` skill または Claude Code の `translator` サブエージェントを呼び出して行います。
 
 **Phase 2 再翻訳キュー**: `translation-state/phase2-retranslate.txt` は、過去の `transform-shortcodes.ts` がデータ駆動ショートコードを HTML スタブに置換してしまったために原状復帰不能になったファイル群を追跡しています。このリストのファイルは upstream から再翻訳する必要があります。
 
