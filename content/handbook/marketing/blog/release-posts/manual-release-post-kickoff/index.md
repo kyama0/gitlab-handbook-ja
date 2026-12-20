@@ -3,7 +3,7 @@ title: "手動リリース投稿キックオフ"
 description: "リリース投稿を手動でキックオフするためのガイドライン"
 upstream_path: /handbook/marketing/blog/release-posts/manual-release-post-kickoff/
 upstream_sha: "02cf85a2ba59858c59b2a31a0356f2371a2a8979"
-translated_at: "2026-04-30T07:00:13Z"
+translated_at: "2026-04-29T00:00:00Z"
 translator: claude
 stale: false
 lastmod: "2026-03-24T10:31:17+11:00"
