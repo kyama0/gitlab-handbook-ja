@@ -31,6 +31,8 @@ model: inherit
 
 # レビュー手順
 
+バッチのグループ N を受け取った場合は `npm run --silent batch -- context N --list` で対象を特定する。既訳の新旧原文差分は `context N`、訳文差分は `git diff HEAD -- <訳文パス>` で確認する。親から受け取ったグループ検証結果を参照し、長い出力は分割して全ページの訳文全文と記録 SHA の原文全文を照合する。
+
 1. [共通用語集](../translation-glossary.md) と、指定された訳文全体・フロントマターを読む。
 2. 記録済みの `upstream_sha` で同名ファイル、次に旧 `.html.md` を探し、`git -C upstream show <upstream_sha>:<相対パス>` で原文を取得する。取得できない場合は履歴不足としてそのページを未検証とし、現在の作業ツリーで代用しない。
 3. 上流追従では旧 SHA と対象 SHA の原文差分を訳文の差分に照らし、過去の修正・意図的な例外を失っていないか確認する。親の `check:translations` の結果も参照する。
