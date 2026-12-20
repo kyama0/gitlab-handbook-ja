@@ -75,7 +75,7 @@ GitLab AI 統合ワーキンググループは、すべてのプロダクトエ�
 - 最初の AI 実験を GA にするロードマップ計画を持つ。
 - [優先順位付けフレームワーク](/handbook/product/product-processes/#prioritization) の一部として、AI 機能提案を処理するための文書化されたプロセス。
 - [SAFE](/handbook/legal/safe-framework/) コンテンツを、適切な場合かつ [SAFE](/handbook/legal/safe-framework/) であるときに、[内部ハンドブック](https://internal.gitlab.com/handbook/product/ai-strategy/ai-integration-effort/) からパブリックハンドブックに移行する。
-- 私たちが推奨するエンジニアリングソリューションについてより知的な意思決定を行うため、ユーザーエクスペリエンスの選択肢間の評価プロセスを開発する。
+- 推奨するエンジニアリングソリューションをより的確に判断できるよう、複数の選択肢の間でユーザー体験を比較・評価するプロセスを整備する。
 
 ### Q2 OKR
 
@@ -134,26 +134,26 @@ GitLab AI 統合ワーキンググループは、すべてのプロダクトエ�
 
 ### AI Model Validation グループ
 
-AI Model Validation グループは、すべてのプロダクトグループに対して、解決すべきユーザー課題と適切なモデルおよび AI/ML ベースの手法をマッチさせる手助けをします。それを、GitLab が使用する多くのモデルを評価、構築、トレーニング、チューニングすることや、AI のリソースと経験をプロアクティブに共有することで行います。今日、彼らはユーザー向けの AI 機能の一部を直接構築・維持しています。
+AI Model Validation グループは、すべてのプロダクトグループが解決すべきユーザー課題に対して適切なモデルや AI/ML 手法を選定できるよう支援します。具体的には、GitLab が利用する多数のモデルの評価・構築・トレーニング・チューニングを行うとともに、AI に関する知見やリソースを積極的に共有しています。現在は、ユーザー向けの AI 機能の一部も直接構築・運用しています。
 
-- [AI Model Validation グループ](/handbook/product/categories/#ai-powered-stage) は、GitLab のインフラストラクチャ内でネイティブに実行される自社開発の AI 機能を開発します。このグループは、能力、品質、カスタマイズ可能性、プライバシー、コストの要件を満たすためにこれらのモデルを開発します。これらのコンポーネントには、推論エンジン、アブストラクションレイヤー、モデルが含まれます。
-- カスタムビルドされたモデルは、顧客プロプライエタリデータ（その顧客のすべてのマージリクエストとコミットなど）でモデルをトレーニングする必要があるユースケースや、サードパーティモデルが私たちのニーズを満たさない場合に役立ちます。
-- 現在リリースされている機能は、現在カスタマーベータの [code suggestions](https://docs.gitlab.com/ee/user/project/repository/code_suggestions/) と GA の [suggested reviewer](https://docs.gitlab.com/ee/user/project/merge_requests/reviews/#suggested-reviewers) です。
-- このグループは、メトリクスと（しばしば大きな）ベンチマークデータセットに基づいて、機能的正確性と [モデルパープレキシティ](https://surge-ai.medium.com/evaluating-language-models-an-introduction-to-perplexity-in-nlp-f6019f7fb914) についてモデルを評価する手助けができます。これは手動テストよりも統計的な評価です。これにより、機能のユースケースに対する最も品質の高いモデルを特定するのに役立ちます。
-- 彼らは Ruby on Rails、Golang、Python（機械学習とデータサイエンス向け）、Typescript（VS Code Plugin 向け）を含む多くの言語で作業します。このグループは [ML Scientist](https://medium.com/cogitotech/what-is-the-difference-between-machine-learning-engineer-vs-machine-learning-scientist-cfcf4e48363f)、[MLOps Engineer](https://www.databricks.com/glossary/mlops)、[ML Infrastructure Engineer](https://www.reddit.com/r/MLQuestions/comments/zd55mv/what_exactly_is_a_machine_learning_infrastructure/)、[Fullstack Engineer](/job-description-library/engineering/development/fullstack/) で構成されます。
+- [AI Model Validation グループ](/handbook/product/categories/#ai-powered-stage) は、GitLab のインフラストラクチャ内でネイティブに動作する自社開発の AI 機能を開発しています。機能要件、品質、カスタマイズ性、プライバシー、コストの各要件を満たすようモデルを構築しており、推論エンジン、アブストラクションレイヤー、モデル本体といったコンポーネントを担っています。
+- カスタム構築モデルは、顧客固有のデータ（その顧客の全マージリクエストやコミットなど）でモデルをトレーニングする必要があるケースや、サードパーティ製モデルでは要件を満たせないケースに有効です。
+- 現在リリース済みの機能は、カスタマーベータ提供中の [code suggestions](https://docs.gitlab.com/ee/user/project/repository/code_suggestions/) と、一般提供（GA）済みの [suggested reviewer](https://docs.gitlab.com/ee/user/project/merge_requests/reviews/#suggested-reviewers) です。
+- このグループは、メトリクスや（多くの場合大規模な）ベンチマークデータセットに基づき、機能面の正確性や [モデルのパープレキシティ](https://surge-ai.medium.com/evaluating-language-models-an-introduction-to-perplexity-in-nlp-f6019f7fb914) を手動テストより統計的な手法で評価できるよう支援します。これにより、各機能のユースケースに最も適した高品質なモデルを見極められます。
+- 使用言語は Ruby on Rails、Golang、Python（機械学習・データサイエンス向け）、TypeScript（VS Code 拡張機能向け）など多岐にわたります。メンバーは [ML Scientist](https://medium.com/cogitotech/what-is-the-difference-between-machine-learning-engineer-vs-machine-learning-scientist-cfcf4e48363f)、[MLOps Engineer](https://www.databricks.com/glossary/mlops)、[ML Infrastructure Engineer](https://www.reddit.com/r/MLQuestions/comments/zd55mv/what_exactly_is_a_machine_learning_infrastructure/)、[Fullstack Engineer](/job-description-library/engineering/development/fullstack/) で構成されています。
 
-このグループへの連絡は Slack の [#g_ai_model_validation](https://gitlab.slack.com/archives/C023YB2FEUC) を通じて可能です。彼らの [Issue ボードはこちら](https://gitlab.com/groups/gitlab-org/modelops/applied-ml/-/boards/5588960?label_name[]=group%3A%3Aai%20assisted&group_by=epic) で確認できます。この取り組みに従事している人を確認するには、[こちら](/handbook/product/categories/#ai-model-validation-group) を参照してください。
+このグループへは Slack の [#g_ai_model_validation](https://gitlab.slack.com/archives/C023YB2FEUC) から連絡できます。[Issue ボードはこちら](https://gitlab.com/groups/gitlab-org/modelops/applied-ml/-/boards/5588960?label_name[]=group%3A%3Aai%20assisted&group_by=epic) で確認できます。参加メンバーの一覧は[こちら](/handbook/product/categories/#ai-model-validation-group)を参照してください。
 
 ### AI Framework
 
-AI Framework は、すべてのプロダクトグループに AI サービスとその基盤となるモデル（サードパーティまたは GitLab ネイティブモデル）を公開します。
+AI Framework グループは、サードパーティ製モデルや GitLab ネイティブモデルを含む基盤モデルと AI サービスを、すべてのプロダクトグループから利用できるようにします。
 
-- AI Framework グループは、[アブストラクションレイヤー](https://docs.gitlab.com/ee/development/ai_features/) を通じて、Development 部門の他のメンバーが AI 機能を構築できるようにします。
-- アブストラクションレイヤーは OpenAI をサポートしており、同等の Google AI 機能をサポートするように拡張されています。その他の商用、オープンソース、GitLab カスタムビルドモデルも検討されています。
-- このグループは、[Experimentation API](https://docs.gitlab.com/ee/development/ai_features/) を通じて、他のグループが *手動の人間によるテスト* でモデルを評価することを可能にします。
-- このグループは、`gitlab/gitlab-org` リポジトリを通じて GitLab プロダクトに AI 機能を追加しやすくしているため、Ruby on Rails で作業しています。
+- [アブストラクションレイヤー](https://docs.gitlab.com/ee/development/ai_features/) を通じて、Development 部門の他のチームが AI 機能を開発できるようにします。
+- アブストラクションレイヤーは現在 OpenAI に対応しており、同等の Google AI 機能にも対応すべく拡張を進めています。その他の商用モデル、オープンソースモデル、GitLab 独自モデルについても検討中です。
+- [Experimentation API](https://docs.gitlab.com/ee/development/ai_features/) を通じて、他のグループが *人手による手動テスト* でモデルを評価できるようにします。
+- `gitlab/gitlab-org` リポジトリ経由で GitLab プロダクトへ AI 機能を容易に組み込めるよう、主に Ruby on Rails で開発を行っています。
 
-このグループへの連絡は Slack の [#g_ai_framework](https://gitlab.slack.com/archives/C051K31F30R) を通じて可能です。彼らの [Issue ボードはこちら](https://gitlab.com/gitlab-org/gitlab/-/boards/5518200) で確認できます。
+このグループへは Slack の [#g_ai_framework](https://gitlab.slack.com/archives/C051K31F30R) から連絡できます。[Issue ボードはこちら](https://gitlab.com/gitlab-org/gitlab/-/boards/5518200) で確認できます。
 
 ### AI Engineering Allocation
 

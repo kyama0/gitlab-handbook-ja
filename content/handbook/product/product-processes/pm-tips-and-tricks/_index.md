@@ -10,118 +10,118 @@ lastmod: "2026-10-30T14:17:26-04:00"
 
 ## 概要 {#overview}
 
-ハンドブックのこのセクションは、プロダクトマネジメントの実践で活用できるプロダクトマネジメントプロセスのコレクションです。中には、Product Manager の日常業務で必須ではないベストプラクティスや提案もあれば、成功する結果につながる実証済みの経路として強く推奨されるワークフローもあります。これらは当社の Product Management Department から提供され、Director 以上の Product Management リーダーによって定期的にレビューされています。
+ハンドブックのこのセクションでは、プロダクトマネジメントの実務で活用できるプロセスをまとめています。Product Manager の日常業務において必須ではないベストプラクティスやヒントもあれば、成果につながることが実証されており強く推奨されるワークフローもあります。これらは Product Management 部門の知見をもとに作成され、Director 以上の Product Management リーダーによって定期的に見直されています。
 
 ## コツとテクニック {#tips-and-tricks}
 
-### 社内および社外への伝道 {#internal-and-external-evangelization}
+### 社内外への周知と魅力の発信 {#internal-and-external-evangelization}
 
-新機能や更新された機能を出荷する前に、社内および社外で機能を擁護することはあなたの責任です。何かがリリースされたとき、次のチームはそれを知る必要があります。彼らは皆、それに対して何かをする必要があるためです:
+新機能や機能改善をリリースする前に、社内外に向けてその価値を積極的に発信・推進することは PM の重要な責務です。何かがリリースされる際、以下の各チームはそれぞれ対応すべき業務があるため、事前に内容を把握しておく必要があります。
 
-- Marketing: 機能の重要性に応じて、さまざまなコミュニケーションチャンネルでこの機能を宣伝するために Marketing の助けが必要です。
-- Sales: セールスは、セールスプロセスで新規または既存の顧客を説得するためのより良い議論を持てるよう、製品で何が新しい／変更されたかを知る必要があります。
-- Support: ユーザーや顧客と継続的に接触しているため、サポートは当社の製品がどう動作するかを正確に知る必要があります。
+- Marketing: 機能の重要度に応じて、各種コミュニケーションチャネルで機能の魅力を発信してもらうために Marketing の協力が必要です。
+- Sales: 商談の中で新規顧客や既存顧客により説得力のある提案ができるよう、プロダクトの新機能や変更点を把握しておく必要があります。
+- Support: ユーザーや顧客と常にやり取りしているため、プロダクトの正確な動作仕様を把握しておく必要があります。
 
-作業を宣伝する方法はいくつかあります:
+取り組みを周知・アピールするには、いくつかの方法があります。
 
-- リリースされるものをドキュメント化し、このドキュメントを上記のチームと共有することから始める
-- 重要だと思う場合は、上記のチームとミーティングをスケジュールする
+- まずはリリース内容をドキュメントにまとめ、上記の各チームに共有することから始める
+- 重要度が高いと判断した場合は、上記のチームとのミーティングを設定する
 
-書面でのコミュニケーションで Issue を参照するとき、Issue 番号 `#123456` とリンクだけを使うのは [低コンテキストコミュニケーション](/handbook/communication/#low-context)ではありません。代わりに、Issue のタイトルとリンク、または Issue 番号とその Issue が解決する問題の説明を使ってください:
+テキストでのコミュニケーションで Issue を参照する際、Issue 番号 `#123456` とリンクだけを記載しても、[前提知識に頼らない丁寧なコミュニケーション（ローコンテキスト・コミュニケーション）](/handbook/communication/#low-context)にはなりません。代わりに、Issue のタイトル付きリンクにするか、Issue 番号にその Issue が解決する課題の説明を添えて記載してください。
 
-- 良い: `We will next be working on [Detect and display code coverage reports on MR](https://gitlab.com/gitlab-org/gitlab/-/issues/21549)`。または `We will next be working on [gitlab#21549](https://gitlab.com/gitlab-org/gitlab/-/issues/21549) which will help developers view code coverage reports directly in GitLab instead of losing context by looking in another tool while reviewing an MR`。
-- 避けるべき: `We will next be working on #21549.`。
+- 良い例: `We will next be working on [Detect and display code coverage reports on MR](https://gitlab.com/gitlab-org/gitlab/-/issues/21549)`、または `We will next be working on [gitlab#21549](https://gitlab.com/gitlab-org/gitlab/-/issues/21549) which will help developers view code coverage reports directly in GitLab instead of losing context by looking in another tool while reviewing an MR`。
+- 避けるべき例: `We will next be working on #21549.`。
 
-見つけやすさをサポートし、特に製品の方向性、カテゴリの変更、投資テーマの変化、エンジニアリングの優先順位に関して、考えを変えたときに明確に表現するために、Product Manager は、ユーザーや顧客が認識できるよう、これらの変更をマルチモーダルなコミュニケーションチャンネルで伝道する必要があります。
+特にプロダクトの方向性、カテゴリの変更、投資テーマの転換、エンジニアリングの優先順位などについて方針を変更した際は、情報を見つけやすくし変更の意図を明確に伝えるため、Product Manager は複数のコミュニケーション手段（マルチモーダルなチャネル）を通じて積極的に発信し、ユーザーや顧客に周知する必要があります。
 
-コミュニケーションのための **社内** 方法には次のものがあります:
+**社内向け**の主なコミュニケーション方法には次のものがあります。
 
-- `#product`、`#s_`、`#g_`、`#f_` などのさまざまな製品ベースの Slack チャンネルで更新を共有する
-- 方向性やカテゴリの変更を #customer-success にクロスポストし、[ユースケース](/handbook/marketing/use-cases/)に影響する場合は認知のために `@cs-leadership` をタグ付けする
-- 方向性の更新について議論する短い動画を録画し、Customer Success と共有する。効率的なコミュニケーションを促進するために必要に応じて同期ミーティングを使用する。
-- Field（Sales、Customer Success、Channel & Alliances）チームのためにより大規模な社内コミュニケーションプラン／アプローチが必要かどうかを判断するために [Field Communications チームとコラボレーションする](/handbook/sales/field-communications/#field-communications-playbook)。
-- 組織全体でセクションレベルで月次方向性ページ更新のハイライトを集約し、共有する
+- `#product`、`#s_`、`#g_`、`#f_` といったプロダクト関連の各種 Slack チャンネルで更新情報を共有する
+- 方向性やカテゴリの変更を #customer-success にクロスポストし、[ユースケース](/handbook/marketing/use-cases/)に影響する場合は周知のため `@cs-leadership` にメンションする
+- 方向性の更新内容を説明する短い動画を録画し、Customer Success に共有する。効率よく意思疎通を図るため、必要に応じて同期ミーティングも活用する
+- Field（Sales、Customer Success、Channel & Alliances）チーム向けに、より大がかりな社内コミュニケーション計画やアプローチが必要かどうかを判断するため、[Field Communications チームと連携する](/handbook/sales/field-communications/#field-communications-playbook)
+- 月次の方向性ページ更新のハイライトを Section 単位で集約し、組織全体に共有する
 
-方向性ページにリンクするために考慮する **社外** チャンネル:
+方向性ページへのリンクを発信するうえで検討すべき**社外向け**チャネルは次のとおりです。
 
-- Twitter、LinkedIn、その他のソーシャルアカウント
-- アカウントチームを介したアウトリーチメールの共有
-- Unfiltered でウォークスルーを録画し、ソーシャルアカウントで宣伝する
-- 重要または破壊的な場合は、変更についてブログを書く
+- Twitter、LinkedIn、その他の SNS アカウント
+- アカウントチームを通じた案内メールの共有
+- Unfiltered でウォークスルー動画を公開し、SNS アカウントで紹介する
+- 変更が大きい場合や影響範囲が広い場合は、変更内容についてのブログ記事を執筆する
 
-### アクションを促す書き方 {#writing-to-inspire-action}
+### アクションにつながる書き方 {#writing-to-inspire-action}
 
-PM として、アクションへのバイアス（および緊急性の感覚、提案する、退屈なソリューション、書き留める、待たない、後戻りできる決定をするなどの他の価値観のアクション）を覚えておくことが重要です。これは PM が非同期の議論をアクション指向に推進することを可能にします。コメントを書いたり Issue を作成したりするたびに自問してください: これは私たちがアクションを取り、前進することを可能にしますか？
+PM として、「行動重視（Bias towards action）」の姿勢（ならびにスピード感を持つ、まず提案する、退屈な解決策を選ぶ、書き留める、待たない、やり直しがきく「双方向のドア」の意思決定を行うといった行動指針）を常に意識することが重要です。これにより、非同期の議論を具体的なアクションへとつなげることができます。コメントを書いたり Issue を作成したりするたびに、「これで具体的なアクションを起こし、物事を前に進められるだろうか？」と自問してください。
 
 ### 機能について書く {#writing-about-features}
 
-PM として、私たちは出荷する機能とアップグレードについて、ブログ投稿で、何かを宣伝するために社内で、顧客に送るメールで、常に書く必要があります。機能について書くときに考慮すべきガイドラインがいくつかあります。最も重要なのは、ユーザーのために解決している問題を明確に伝えることです。
+PM は、ブログ記事、社内向けの周知、顧客への案内メールなど、リリースする新機能やアップグレードについて文章を書く機会が常にあります。機能について書く際に押さえておくべきガイドラインがいくつかありますが、何より重要なのは「ユーザーのどのような課題を解決するのか」を明確に伝えることです。
 
-機能について書くときは、明確な社内および社外メッセージングを生成するのに役立つ [これらのメッセージングガイドライン](https://docs.gitlab.com/development/documentation/release_notes/)をカバーするようにしてください。また、他者が認識しない可能性のある略語（例: Minimal Valuable Change を表す「MVC」）の使用を避けるべきです。さらなるガイダンスについては、[ライティングスタイルガイドライン](/handbook/communication/#writing-style-guidelines)を訪問してください。
+機能を紹介する際は、社内外に向けたわかりやすいメッセージを作るうえで役立つ[こちらのメッセージングガイドライン](https://docs.gitlab.com/development/documentation/release_notes/)を必ず踏まえてください。また、「MVC（Minimal Valuable Change）」のように、読み手になじみのない略語の使用は避けてください。詳しい指針については、[ライティングスタイルガイドライン](/handbook/communication/#writing-style-guidelines)を参照してください。
 
-上記のメッセージングガイドラインを具体的な例で強調しましょう。リポジトリでのシークレットの防止です。これは [8.12 で出荷](https://about.gitlab.com/releases/2016/09/22/gitlab-8-12-released/#preventing-secrets-in-your-repositories-ee)しました。
+上記のメッセージングガイドラインを、[8.12 でリリースした](https://about.gitlab.com/releases/2016/09/22/gitlab-8-12-released/#preventing-secrets-in-your-repositories-ee)「リポジトリへのシークレット混入防止」という具体例で見てみましょう。
 
-- コンテキストから始めます。機能なしの現在の状況を説明します。痛点を説明し、[Value Drivers](/handbook/sales/command-of-the-message/#customer-value-drivers)（この場合は `Reduce Security and Compliance Risk`）に結びつけます。
+- まず背景（コンテキスト）から始めます。その機能がない現状を説明し、ユーザーの課題（ペインポイント）を示したうえで、[Value Drivers](/handbook/sales/command-of-the-message/#customer-value-drivers)（この例では `Reduce Security and Compliance Risk`）に結びつけます。
 
-> シークレット（キーや証明書など）を
-> リポジトリにコミットするのは悪いアイデアです。それらはリポジトリにアクセスする誰のマシンにも
-> クローンされます。たった 1 台でも安全でない場合、情報は
-> 侵害されます。残念ながら、これは簡単に起こります。
-> `git commit -am 'quickfix' && git push` と書いて、突然
-> ローカルに留まるべきだったファイルをコミットしてしまいます！
+> シークレット（鍵や証明書など）をリポジトリにコミットするのは禁物です。
+> リポジトリへのアクセス権を持つすべての人のマシンにクローンされてしまうため、
+> そのうちたった 1 台でもセキュリティが不十分であれば、情報が漏洩してしまいます。
+> にもかかわらず、こうしたミスは驚くほど簡単に起きてしまいます。
+> `git commit -am 'quickfix' && git push` と実行した瞬間に、
+> 本来ローカルに留めておくべきだったファイルまでうっかりコミットしてしまうのです！
 
-- この問題を修正するために何を出荷したかを説明します。
+- 次に、この課題を解決するために何をリリースしたのかを説明します。
 
-> GitLab には、シークレットを含むコミットがリポジトリに入らないようにする新しいプッシュルールがあります。
+> GitLab に新しく追加されたプッシュルールにより、シークレットを含むコミットがリポジトリに混入するのを未然に防げるようになりました。
 
-- 機能の使用方法を簡単な用語で説明します。
+- 続いて、その機能の使い方を平易な言葉で説明します。
 
-> リポジトリ設定のプッシュルールの下のチェックボックスをチェックするだけで、
-> GitLab は .pem や .key などの一般的な安全でないファイルがコミットされるのを防ぎます。
+> リポジトリ設定の「プッシュルール」にあるチェックボックスをオンにするだけで、
+> .pem や .key といった危険性の高い一般的なファイルがコミットされるのを GitLab が自動的にブロックします。
 
-- ドキュメントとその他の関連リンク（以前の投稿など）を指し示します。
+- 最後に、ドキュメントやその他の関連リンク（過去の関連記事など）を案内します。
 
-インスピレーションのために、いくつかのよく書かれたリリースブログ投稿の追加例を以下に示します:
+参考として、わかりやすく書かれたリリースブログ記事の例をいくつか紹介します。
 
-- [Issue ボードの仕掛かり作業数の制限](https://about.gitlab.com/releases/2020/02/22/gitlab-12-8-released/#issue-board-work-in-progress-limits)
+- [Issue ボードの WIP（仕掛かり作業数）上限設定](https://about.gitlab.com/releases/2020/02/22/gitlab-12-8-released/#issue-board-work-in-progress-limits)
 - [親子パイプライン](https://about.gitlab.com/releases/2020/01/22/gitlab-12-7-released/#parent-child-pipelines)
-- [ドラッグ&ドロップのデザインバッジ](https://about.gitlab.com/releases/2020/02/22/gitlab-12-8-released/#drag-and-drop-design-badges)
-- [Grafana URL を使って GitLab の Issue にグラフを表示](https://about.gitlab.com/releases/2019/11/22/gitlab-12-5-released/)
+- [ドラッグ＆ドロップ対応のデザインバッジ](https://about.gitlab.com/releases/2020/02/22/gitlab-12-8-released/#drag-and-drop-design-badges)
+- [Grafana URL を使った GitLab Issue 内でのグラフ描画](https://about.gitlab.com/releases/2019/11/22/gitlab-12-5-released/)
 
-### 機能をショーケースする動画の録画 {#recording-videos-to-showcase-features}
+### 機能を紹介する動画の録画 {#recording-videos-to-showcase-features}
 
-書面媒体に加えて、動画はあなたが達成しようとしているさまざまな目標やオーディエンスの学習スタイルに対応する重要な媒体です。
-録画する動画のタイプに応じて、考慮すべきガイドラインがいくつかあります。
+テキスト媒体に加え、動画も目的に応じた伝え方や受け手の多様な学習スタイルに応えられる重要なメディアです。
+録画する動画の種類に応じて、意識しておきたいガイドラインがいくつかあります。
 
-当社のドキュメントガイドラインは、動画コンテンツのリンクを [積極的に推奨](https://docs.gitlab.com/development/documentation/styleguide/#videos)しているため、[ドキュメントスタイルガイドの言語セクション](https://docs.gitlab.com/development/documentation/styleguide/#language)に従い、テクニカルライティングチームと協力して、製品ドキュメントの関連場所にスピードラン、ウォークスルー、デモへのリンクを含めることを検討してください。
+当社のドキュメントガイドラインでは動画コンテンツへのリンクを[積極的に推奨](https://docs.gitlab.com/development/documentation/styleguide/#videos)しているため、[ドキュメントスタイルガイドの言語表現セクション](https://docs.gitlab.com/development/documentation/styleguide/#language)に沿ったうえで、Technical Writing チームと連携し、プロダクトドキュメント内の関連箇所にスピードラン、ウォークスルー、デモ動画へのリンクを掲載することを検討してください。
 
-#### GIF を使う {#using-gifs}
+#### GIF の活用 {#using-gifs}
 
-アニメーション GIF は、画像だけでは足りない機能をマーケティング目的で見せたり、機能をより詳細に説明したりするのに素晴らしい手段です。[GIF の作成](/handbook/product/product-processes/making-gifs/)のガイドをご覧ください！
+アニメーション GIF は、静止画だけでは伝わりにくい機能の動きをマーケティング用途で見せたり、機能の使い方をより詳しく説明したりするのに最適な手段です。ぜひ [GIF の作成方法](/handbook/product/product-processes/making-gifs/)のガイドもチェックしてみてください！
 
 #### スピードラン {#speed-run}
 
-スピードランは、単一のワークフローとそのワークフローを実行するための体験に焦点を当てた非公式な動画です。多くの計画は必要なく、通常短時間です（5 分未満）。この動画タイプは、情報を提供することを目的とし、必ずしもバイヤーに影響を与えることを目的としていません。
+スピードランは、1 つのワークフローとそれを実行する一連の操作体験に焦点を当てたカジュアルな動画です。大がかりな事前準備は不要で、通常は 5 分未満の短い動画にまとめます。購入意思決定者への訴求というよりは、機能や動きを手軽に共有・伝達することを目的としています。
 
 例:
 
-- [GitLab Unfiltered のスピードランプレイリスト](https://www.youtube.com/playlist?list=PL05JrBw4t0KqSF4RAEzwC0qCBrM85OP7r)
-- [CI/CD を介した docker イメージ削除のスピードラン](https://youtu.be/jDlFCrH9H7g)
+- [GitLab Unfiltered のスピードラン再生リスト](https://www.youtube.com/playlist?list=PL05JrBw4t0KqSF4RAEzwC0qCBrM85OP7r)
+- [CI/CD を使った Docker イメージ削除のスピードラン](https://youtu.be/jDlFCrH9H7g)
 
 #### デモ {#demo}
 
-デモは、バイヤーに影響を与えることを目的としたスクリプト化された録画です。一般的により高い制作価値を持ち、通常はスライドスタイルのプレゼンテーションおよび／またはライブの画面共有の両方が含まれます。期間はカバーするトピックによって異なります。
+デモは、購入意思決定者への訴求を目的として台本（スクリプト）を用意して収録する動画です。一般にしっかりと作り込まれた品質で制作され、スライド形式のプレゼンテーションやライブ画面共有（またはその両方）を交えて構成されます。動画の長さは扱うテーマによって異なります。
 
 例:
 
-- [エンタープライズ向け GitLab のデモ](https://youtu.be/aIYLxMXQiLI)
+- [エンタープライズ向け GitLab デモ](https://youtu.be/aIYLxMXQiLI)
 
 #### ウォークスルー {#walk-through}
 
-製品ウォークスルーは、主に社内オーディエンス向けの非公式な動画で、製品批評の録画された視覚的形式です。ウォークスルーは通常、Product Manager の [製品スコープ](/handbook/product/categories/)内のカテゴリやワークフロー間のユーザーエクスペリエンスに焦点を当てます。[製品階層](/handbook/product/categories/#hierarchy)の境界を越える（マルチカテゴリ、マルチステージ、マルチセクション）ウォークスルーには特別な利点があり、シングルアプリケーション全体の不連続な体験を浮き彫りにするのに役立ちます。
+プロダクトウォークスルーは、プロダクトクリティーク（改善点の洗い出し）を映像として記録した、主に社内向けのカジュアルな動画です。通常は Product Manager の[担当プロダクト領域](/handbook/product/categories/)に含まれるカテゴリやワークフロー全体のユーザー体験に焦点を当てます。特に、[プロダクト階層](/handbook/product/categories/#hierarchy)の境界をまたぐ（複数カテゴリ、複数ステージ、複数セクションにわたる）ウォークスルーには大きな価値があり、単一アプリケーション全体の中で体験が分断されている箇所を浮き彫りにするのに役立ちます。
 
-ウォークスルーは、より広い範囲をカバーし、しばしば「ライブ」のトラブルシューティングを含み、計画なしで実行するのが最適なため、通常長めです。ウォークスルーを作成するときは [製品ウォークスルーの Issue テンプレート](https://gitlab.com/gitlab-com/Product/issues/new?issuable_template=Product-Walk-Through)を使用してください。
+ウォークスルーは幅広い範囲を扱い、その場での「ライブ」のトラブルシューティングを含むことも多いため、事前準備をあえて行わずに実施するのが最も効果的であり、動画時間も長めになります。ウォークスルーを実施する際は、[プロダクトウォークスルー用 Issue テンプレート](https://gitlab.com/gitlab-com/Product/issues/new?issuable_template=Product-Walk-Through)を使用してください。
 
 例:
 
-- [Auto DevOps のセットアップと使用方法のウォークスルー](https://youtu.be/V4NX2j2HQAs)
+- [Auto DevOps のセットアップと使い方のウォークスルー](https://youtu.be/V4NX2j2HQAs)

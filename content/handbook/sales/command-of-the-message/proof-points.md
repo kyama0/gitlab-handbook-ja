@@ -1,6 +1,6 @@
 ---
 title: "Proof Points"
-description: "GitLab の proof points (顧客リファレンス、ケーススタディ、業界アワード、アナリストレポートおよびスタディ、GitLab レポートおよびスタディ、ピアレビューを含む)"
+description: "GitLab の proof points（顧客リファレンス、ケーススタディ、業界アワード、アナリストレポートおよび調査、GitLab 独自のレポートおよび調査、ピアレビューを含む）"
 twitter_image: '/images/tweets/research-panel.png'
 upstream_path: /handbook/sales/command-of-the-message/proof-points/
 upstream_sha: 35c2295ab7e9139fbe16bd8b69e1712d0ef14206
@@ -12,11 +12,11 @@ lastmod: "2026-08-27T23:30:57+02:00"
 
 ## 概要
 
-_[オリジナルかつ GitLab 内部の proof points Google Doc はこちらでオンラインです](https://docs.google.com/document/d/1Tuhg6LO0e6R-KP7Vfwb8cggHDiBzkC26pBl0lyLS7UY/edit)。このハンドブックページの一部は公開承認中です。*
+_[GitLab 社内向けの元の proof points Google Doc はこちらで閲覧できます](https://docs.google.com/document/d/1Tuhg6LO0e6R-KP7Vfwb8cggHDiBzkC26pBl0lyLS7UY/edit)（このハンドブックページの一部は現在公開承認の手続き中です）。*
 
-サードパーティ検証付きの proof points は重要なリソースであり、それが [顧客](#customer-references-and-case-studies)、[アナリスト](/handbook/sales/command-of-the-message/proof-points/#analyst-reports-and-studies)、[業界アワード](/handbook/sales/command-of-the-message/proof-points/#industry-awards)、または [ピアレビュー](/handbook/sales/command-of-the-message/proof-points/#peer-reviews) のいずれからのものであれ、ここでは [GitLab 自身の業界リサーチ](/handbook/sales/command-of-the-message/proof-points/#gitlab-reports-and-studies) で補強されています。
+第三者による裏付けがある proof points（実証事例・根拠）は、[顧客事例](#customer-references-and-case-studies)、[アナリスト評価](/handbook/sales/command-of-the-message/proof-points/#analyst-reports-and-studies)、[業界アワード](/handbook/sales/command-of-the-message/proof-points/#industry-awards)、[ピアレビュー](/handbook/sales/command-of-the-message/proof-points/#peer-reviews) のいずれであっても営業活動における重要なリソースです。このページでは、それらに加えて [GitLab 独自の業界調査](/handbook/sales/command-of-the-message/proof-points/#gitlab-reports-and-studies) もあわせて掲載しています。
 
-価値を表現することは、[Command of the Message](/handbook/sales/command-of-the-message/) を達成する上でクリティカルな営業スキルです。
+提供価値を明確に言語化して伝えることは、[Command of the Message](/handbook/sales/command-of-the-message/) を実践するうえで欠かせない営業スキルです。
 
 ## GitLab Proof Points
 
@@ -27,7 +27,7 @@ _[オリジナルかつ GitLab 内部の proof points Google Doc はこちらで
 <big>[Goldman Sachs](https://about.gitlab.com/customers/goldman-sachs/)</big><br>
 **問題:** 開発者の効率性とソフトウェア品質を向上させる必要があった<br>
 **ソリューション:** GitLab Premium (CI/CD、VC&C)<br>
-**結果:** 2 週間に 1 ビルドから 1 日 1000 以上、または開発者ごとに 1 日 6 回のリリースに改善。ブランチからマージまでの平均サイクルタイムは現在 30 分。ワークフローと管理が簡素化<br>
+**結果:** 2 週間に 1 回だったビルドが 1 日 1,000 回以上（開発者 1 人あたり 1 日 6 回のリリース）に改善。ブランチ作成からマージまでの平均サイクルタイムを 30 分に短縮し、ワークフローと運用管理を簡素化<br>
 **バリュードライバー:** 効率、スピード<br>
 **差別化要因:** 単一アプリ<br>
 **ユースケース:** CI、CD、VC&C、DevOps の簡素化<br>
@@ -36,9 +36,9 @@ _[オリジナルかつ GitLab 内部の proof points Google Doc はこちらで
 ---
 
 <big>[Sopra Steria](https://about.gitlab.com/customers/sopra_steria/)</big><br>
-**問題:** 開発者を強化しソフトウェア効率を加速するソリューションが必要だった<br>
+**問題:** 開発者の生産性を高め、ソフトウェア開発の効率を引き上げるソリューションが必要だった<br>
 **ソリューション:** GitLab Premium (CI/CD、SCM)<br>
-**結果:** 10,000 ユーザー以上に対する 1 つのソリューション、ソフトウェアビルド 6 分、CI/CD への開発者時間ゼロ<br>
+**結果:** 10,000 人以上のユーザーを単一ソリューションに統合、ソフトウェアビルドを 6 分に短縮、開発者が CI/CD の保守に費やす時間をゼロに削減<br>
 **バリュードライバー:** 効率、スピード<br>
 **差別化要因:** 単一アプリ、SCM、CI & CD<br>
 **ユースケース:** CI、CD、SCM、DevOps の簡素化<br>
@@ -47,9 +47,9 @@ _[オリジナルかつ GitLab 内部の proof points Google Doc はこちらで
 ---
 
 <big>[NVIDIA](https://about.gitlab.com/customers/nvidia/)</big><br>
-**問題:** 分散した開発グループが時間管理とセキュリティのミラーリング問題に直面していた<br>
+**問題:** 各地に分散した開発グループが、時間管理とセキュリティの両面でミラーリングに関する課題を抱えていた<br>
 **ソリューション:** GitLab Premium (CI/CD、SCM)<br>
-**結果:** ダウンタイムゼロ、1 年で 51% のユーザー成長、99% のアップタイムによる効率向上<br>
+**結果:** ダウンタイムゼロ、1 年間でユーザー数 51% 増加、稼働率 99% を達成し開発効率を向上<br>
 **バリュードライバー:** 効率、スピード<br>
 **差別化要因:** 単一アプリ、CI & CD<br>
 **ユースケース:** CI、CD、SCM、DevOps の簡素化<br>
@@ -60,7 +60,7 @@ _[オリジナルかつ GitLab 内部の proof points Google Doc はこちらで
 <big>[Cook County Assessor's Office](https://about.gitlab.com/customers/cook-county/)</big><br>
 **問題:** Cook County は安全で正確な不動産評価のためのデータ管理プラットフォームが必要だった<br>
 **ソリューション:** GitLab Premium<br>
-**結果:** 推定市場価値 $2,700 億ドルの 180 万件以上の不動産が評価された。1,400 以上のコミットを持つ 31 のリポジトリがある<br>
+**結果:** 推定市場価値 2,700 億ドル規模にのぼる 180 万件以上の不動産を評価。31 のリポジトリで 1,400 件以上のコミットを管理<br>
 **バリュードライバー:** 効率<br>
 **差別化要因:** 単一アプリ、SCM<br>
 **ユースケース:** SCM <br>
@@ -80,9 +80,9 @@ _[オリジナルかつ GitLab 内部の proof points Google Doc はこちらで
 ---
 
 <big>[Jaguar Land Rover](https://about.gitlab.com/blog/2018/07/23/chris-hill-devops-enterprise-summit-talk/)</big><br>
-**問題:** 提供とリリースサイクルが遅く、4〜6 週間かかり、開発者へのフィードバックが頻繁でなかった<br>
+**問題:** デリバリーとリリースのサイクルに 4〜6 週間かかり、開発者へのフィードバックが滞っていた<br>
 **ソリューション:** GitLab Premium (CI)<br>
-**結果:** 提供スピードを 3〜6 週間から 30 分に向上、チームへのフィードバックが速くなった<br>
+**結果:** デリバリー時間を 3〜6 週間から 30 分へと大幅に短縮し、チームへの迅速なフィードバックを実現<br>
 **バリュードライバー:** 効率<br>
 **ユースケース:** CI<br>
 **業界:** 自動車<br>
@@ -100,9 +100,9 @@ _[オリジナルかつ GitLab 内部の proof points Google Doc はこちらで
 ---
 
 <big>[European Space Agency](https://about.gitlab.com/customers/european-space-agency/)</big><br>
-**問題:** 地理的分散により、以前は数週間かかっていたソフトウェアデプロイ<br>
+**問題:** 拠点が地理的に分散していたため、ソフトウェアのデプロイに数週間かかっていた<br>
 **ソリューション:** GitLab Free (VC&C、CI)<br>
-**結果:** ツールチェーンを簡素化、コラボレーション文化が花開く。以前は数週間かかっていたコードが数分でデプロイされる<br>
+**結果:** ツールチェーンを簡素化し、活発なコラボレーション文化が定着。以前は数週間かかっていたコードのデプロイを数分に短縮<br>
 **バリュードライバー:** 効率、スピード<br>
 **ユースケース:** CI、CD、VC&C<br>
 **業界:** テクノロジー<br>
@@ -142,8 +142,8 @@ _[オリジナルかつ GitLab 内部の proof points Google Doc はこちらで
 <big>[Ask Media Group](https://web.archive.org/web/20230129170441/https://www.askmediagroup.com/microservices-in-practice/)</big><br>
 **問題:** マイクロサービスの構築とデプロイのプロセスを管理する<br>
 **ソリューション:** GitLab Premium (CI)<br>
-**結果:** 開発者はすぐに新しいサービスへの貢献を開始でき、開始するとすぐに AWS にデプロイできる<br>
-**差別化要因:** ソフトウェアをどこにでも<br>
+**結果:** 開発者が参画直後から新しいサービスの開発に着手し、すぐさま AWS へデプロイできるようになった<br>
+**差別化要因:** 場所を選ばないソフトウェア展開 (SW Anywhere)<br>
 ***動画:** [Ask Media Group が GitLab Runners、Kubernetes などを活用したアーキテクチャでクラウドネイティブ変革を達成した方法を GitLab と共有](https://www.youtube.com/watch?time_continue=4&v=3ED5NrVoVzk)*<br>
 **ユースケース:** CI、Cloud Native<br>
 **業界:** IT サービス<br>
@@ -151,9 +151,9 @@ _[オリジナルかつ GitLab 内部の proof points Google Doc はこちらで
 ---
 
 <big>[Fanatics](https://about.gitlab.com/customers/fanatics/)</big><br>
-**問題:** CI パイプラインが帯域幅を大量に消費し、新しいツールと機能を提供する能力に影響を与えた。CI メンテナンスに膨大な時間を費やしていた<br>
+**問題:** CI パイプラインの対応に多くの工数を奪われ、新しいツールや機能の提供に支障が出ていた。CI の保守に膨大な時間を費やしていた<br>
 **ソリューション:** GitLab Premium (CI)<br>
-**結果:** GitLab は Fanatics が探していた安定した CI を提供し、クラウドチームが消火活動ではなくイノベーションに集中できるようにした<br>
+**結果:** Fanatics が求めていた安定した CI 環境を実現し、クラウドチームが日々のトラブル対応（火消し）ではなくイノベーションに集中できるようになった<br>
 **バリュードライバー:** 効率<br>
 **差別化要因:** コラボレーティブ<br>
 **ユースケース:** CI<br>
@@ -185,9 +185,9 @@ _[オリジナルかつ GitLab 内部の proof points Google Doc はこちらで
 ---
 
 <big>[KnowBe4](https://about.gitlab.com/customers/knowbe4/)</big><br>
-**問題:** KnowBe4 はコードを社内に保ち、複数のツールのケイパビリティを 1 つで提供するツールを探していた<br>
+**問題:** コードを社内で管理しつつ、複数ツールの機能を 1 つに集約できるプラットフォームを探していた<br>
 **ソリューション:** GitLab Ultimate (CI、CD、Security、SCM) と AWS<br>
-**結果:** 1 日 5 倍以上のプロダクションデプロイと、任意のアプリケーションに対する 1 日 20 倍以上の開発環境デプロイ<br>
+**結果:** 1 日あたりの本番環境デプロイ回数が 5 倍以上に増加し、各アプリケーションの開発環境へのデプロイ回数も 1 日あたり 20 倍以上に増加<br>
 **バリュードライバー:** 効率、スピード、セキュリティ<br>
 **差別化要因:** 単一アプリ、SCM & CI、AWS、セキュリティ<br>
 **ユースケース:** CI、CD、SCM、DevSecOps<br>
@@ -200,7 +200,7 @@ _[オリジナルかつ GitLab 内部の proof points Google Doc はこちらで
 **ソリューション:** GitLab Ultimate (CI、CD)<br>
 **結果:** リリースプロセスを 6 分に削減、組み込みセキュリティと Amazon Elastic Container Service (ECS) への完全なデプロイメントパイプラインで 1 日 8 リリース<br>
 **バリュードライバー:** 効率、リスク<br>
-**差別化要因:** セキュリティ、ソフトウェアをどこにでも、Kubernetes<br>
+**差別化要因:** セキュリティ、場所を選ばないソフトウェア展開 (SW Anywhere)、Kubernetes<br>
 **ユースケース:** CI、CD、GitOps<br>
 **業界:** アプリケーション開発<br>
 
@@ -239,7 +239,7 @@ _[オリジナルかつ GitLab 内部の proof points Google Doc はこちらで
 <big>[Extra Hop Networks](https://about.gitlab.com/customers/extra-hop-networks/)</big><br>
 **問題:** レガシーな開発者ツールがコラボレーションとより速い提供を妨げていた<br>
 **ソリューション:** GitLab<br>
-**結果:** 開発者を共通のプラットフォームに統一、総ツール数を削減、CI/CD への移行を緩和<br>
+**結果:** 開発者を共通プラットフォームに統合してツール総数を削減し、CI/CD へのスムーズな移行を実現<br>
 **ユースケース:** CI、CD、VC&C<br>
 **業界:** IT 管理<br>
 
@@ -279,7 +279,7 @@ _[オリジナルかつ GitLab 内部の proof points Google Doc はこちらで
 <big>[Chorus](https://about.gitlab.com/customers/chorus/)</big><br>
 **問題:** Chorus.ai が設立される中で、効率的なビルドプロセスを作りたかった<br>
 **ソリューション:** GitLab Ultimate (SCM、CI、DevSecOps)<br>
-**結果:** 6 週間のプロダクションサイクルが 1 週間に短縮、1 日 100 以上のビルド。最近の SOC2 コンプライアンス監査中、監査人は Chorus が見た中で最も速い監査プロセスだと述べ、そのほとんどが GitLab のケイパビリティによるものだとした<br>
+**結果:** 6 週間かかっていた本番リリースサイクルを 1 週間に短縮し、1 日 100 回以上のビルドを実行。最近の SOC2 コンプライアンス監査では、監査人から「これまで見てきた中で最も迅速な監査プロセスだ」と評価され、その大部分は GitLab の機能によるものとされた<br>
 **バリュードライバー:** 効率、スピード、セキュリティ<br>
 **ユースケース:** SCM、CI、CD、セキュリティ<br>
 **業界:** テクノロジー<br>
@@ -287,7 +287,7 @@ _[オリジナルかつ GitLab 内部の proof points Google Doc はこちらで
 ---
 
 <big>[Jasper Solutions](https://about.gitlab.com/customers/jasper-solutions/)</big><br>
-**問題:** Jasper Solutions は、動的な戦術的エッジ「DevSecOps in a box」を作成するために、セキュリティ、コード管理、一貫したパイプラインを提供するプラットフォームが必要だった<br>
+**問題:** 動的なタクティカルエッジ環境向けの「DevSecOps in a box」を構築するため、セキュリティ、コード管理、一貫したパイプラインを備えたプラットフォームが必要だった<br>
 **ソリューション:** GitLab Ultimate (SCM、CI、CD)<br>
 **結果:** サイクルタイムを 30% 削減、デプロイ頻度を 25% 増加、プロジェクトの 90〜95% が予定通り予算内<br>
 **バリュードライバー:** 効率、スピード、セキュリティ<br>
@@ -339,8 +339,8 @@ _[オリジナルかつ GitLab 内部の proof points Google Doc はこちらで
 <big>[Trek10](https://about.gitlab.com/customers/trek10/)</big><br>
 **問題:** クラウドプロジェクトでサイロを横断して顧客とコラボレーションするのが難しい<br>
 **ソリューション:** GitLab Free (CI)<br>
-**結果:** GitLab とその統合された CI は、多くの AWS アカウントを横断したデプロイをシームレスかつ安全に管理するのに役立つ<br>
-**差別化要因:** ソフトウェアをどこにでも<br>
+**結果:** GitLab と統合 CI 機能により、多数の AWS アカウントをまたぐデプロイをシームレスかつ安全に管理できるようになった<br>
+**差別化要因:** 場所を選ばないソフトウェア展開 (SW Anywhere)<br>
 **ユースケース:** CI<br>
 **業界:** IT サービス<br>
 
@@ -358,7 +358,7 @@ _[オリジナルかつ GitLab 内部の proof points Google Doc はこちらで
 
 ### 業界アワード {#industry-awards}
 
-_[オリジナルかつ GitLab 内部の proof points Google Doc はこちらでオンラインです](https://docs.google.com/document/d/1Tuhg6LO0e6R-KP7Vfwb8cggHDiBzkC26pBl0lyLS7UY/edit)。このハンドブックページの一部は公開承認中です。*
+_[GitLab 社内向けの元の proof points Google Doc はこちらで閲覧できます](https://docs.google.com/document/d/1Tuhg6LO0e6R-KP7Vfwb8cggHDiBzkC26pBl0lyLS7UY/edit)（このハンドブックページの一部は現在公開承認の手続き中です）。*
 
 #### 2020
 
@@ -424,7 +424,7 @@ _[オリジナルかつ GitLab 内部の proof points Google Doc はこちらで
 
 ### アナリストレポートおよびスタディ {#analyst-reports-and-studies}
 
-_[オリジナルかつ GitLab 内部の proof points Google Doc はこちらでオンラインです](https://docs.google.com/document/d/1Tuhg6LO0e6R-KP7Vfwb8cggHDiBzkC26pBl0lyLS7UY/edit)。このハンドブックページの一部は公開承認中です。*
+_[GitLab 社内向けの元の proof points Google Doc はこちらで閲覧できます](https://docs.google.com/document/d/1Tuhg6LO0e6R-KP7Vfwb8cggHDiBzkC26pBl0lyLS7UY/edit)（このハンドブックページの一部は現在公開承認の手続き中です）。*
 
 #### 2020
 
@@ -437,7 +437,7 @@ _[オリジナルかつ GitLab 内部の proof points Google Doc はこちらで
 ---
 
 <big>[The Forrester Wave™: Continuous Delivery And Release Automation, Q2 2020, June 2020](https://about.gitlab.com/blog/2020/07/08/forrester-cdra2020/)</big><br>
-*Forrester は GitLab を CDRA の Wave で Strong Performer として引用*<br>
+*Forrester が CDRA 分野の Wave レポートで GitLab を Strong Performer と評価*<br>
 **バリュードライバー:** 効率、スピード<br>
 **ユースケース** SCM、CI、CD、DevOps の簡素化
 
@@ -452,7 +452,7 @@ _[オリジナルかつ GitLab 内部の proof points Google Doc はこちらで
 ---
 
 <big>[Gartner Magic Quadrant for Enterprise Agile Planning Tools, April 2020](https://about.gitlab.com/blog/2020/08/03/gitlab-named-visionary-in-gartner-agile-planning-magic-quadrant/)</big><br>
-*Gartner は EAPT の MQ で GitLab を Visionary として引用*<br>
+*Gartner が EAPT 分野の Magic Quadrant で GitLab を Visionary と評価*<br>
 **バリュードライバー:** 効率、スピード<br>
 **差別化要因:** 可視性<br>
 **ユースケース** SCM、CI、CD、DevOps の簡素化、Agile
@@ -460,7 +460,7 @@ _[オリジナルかつ GitLab 内部の proof points Google Doc はこちらで
 ---
 
 <big>[Gartner Magic Quadrant for Application Security Testing, April 2020](https://page.gitlab.com/resources-report-gartner-magic-quadrant-ast.html)</big><br>
-*Gartner は AST の MQ で GitLab を Niche Player として引用*<br>
+*Gartner が AST 分野の Magic Quadrant で GitLab を Niche Player と評価*<br>
 **バリュードライバー:** リスク<br>
 **ユースケース** DevSecOps
 
@@ -474,7 +474,7 @@ _[オリジナルかつ GitLab 内部の proof points Google Doc はこちらで
 #### 2019
 
 <big>[Forrester: Manage Your Toolchain Before it Manages You](https://about.gitlab.com/resources/whitepaper-forrester-manage-your-toolchain/)</big><br>
-*複数のツールとツールチェーンは、開発と運用チームに可視性、セキュリティ、生産性の課題を生み出す。「箱から出してすぐに使える」ツールチェーンソリューションは、セキュリティ、収益、品質を向上させるソリューションとして見られている。*<br>
+*複数ツールの併用や複雑なツールチェーンは、開発・運用チームに可視性・セキュリティ・生産性の課題をもたらす。「すぐに使える（Out-of-the-box）」統合ツールチェーンは、セキュリティ、収益、品質を高める有効な解決策として注目されている。*<br>
 **バリュードライバー:** 効率、スピード、リスク<br>
 **差別化要因:** 可視性<br>
 **ユースケース** VC&C、CI、CD、DevOps の簡素化
@@ -515,7 +515,7 @@ _[オリジナルかつ GitLab 内部の proof points Google Doc はこちらで
 
 ### 2017 ピアレビュー {#peer-reviews}
 
-_[オリジナルかつ GitLab 内部の proof points Google Doc はこちらでオンラインです](https://docs.google.com/document/d/1Tuhg6LO0e6R-KP7Vfwb8cggHDiBzkC26pBl0lyLS7UY/edit)。このハンドブックページの一部は公開承認中です。*
+_[GitLab 社内向けの元の proof points Google Doc はこちらで閲覧できます](https://docs.google.com/document/d/1Tuhg6LO0e6R-KP7Vfwb8cggHDiBzkC26pBl0lyLS7UY/edit)（このハンドブックページの一部は現在公開承認の手続き中です）。*
 
 「[ソフトウェア開発プロジェクトを管理するための強力なチームコラボレーションツール](https://www.g2.com/products/gitlab/reviews/gitlab-review-1976773)」 — Information Technologist, Enterprise, [G2 Crowd Leader]<br>
 **バリュードライバー:** 効率<br>
@@ -542,8 +542,8 @@ _[オリジナルかつ GitLab 内部の proof points Google Doc はこちらで
 ### GitLab レポートおよびスタディ {#gitlab-reports-and-studies}
 
 <big>[2020 Global Developer Report: DevSecOps](https://about.gitlab.com/developer-survey/)</big><br>
-**含まれる発見:** 開発者回答者の大多数 66% が、自社の組織は彼らがハッキングを避けることを可能にすると述べた。
-DevSecOps = 役割の変化: セキュリティは部門横断チームに見られ、開発者と緊密にコラボレーションして働いており、両方とも過去からの大きな変化を表している。
+**調査結果:** 回答した開発者の過半数（66%）が、所属組織の体制によってハッキング被害を防げていると回答。
+DevSecOps による役割の変化: セキュリティ担当者が部門横断チームに加わり、開発者と緊密に連携して業務を進めるようになっており、いずれも従来からの大きな変化を示している。
 <br>
 **顧客価値:** DevOps パイプラインにセキュリティを組み込むことで全体的なセキュリティが向上する。<br>
 **バリュードライバー:** リスク<br>
@@ -552,25 +552,25 @@ DevSecOps = 役割の変化: セキュリティは部門横断チームに見ら
 ---
 
 <big>[2020 Global Developer Report: DevSecOps](https://about.gitlab.com/developer-survey/)</big><br>
-**含まれる発見:** DevOps = より速いリリース: あなたが開発者なら、DevOps は機能する。彼らの約 83% がコードをより迅速にリリースしていると報告。
-約 35% がコードが 2 倍速くリリースされていると報告、ほぼ 25% が今や 10 倍速くリリースされていると述べた。
+**調査結果:** DevOps = より速いリリース: 開発者にとって DevOps は確かな効果を発揮しており、約 83% が以前より素早くコードをリリースできていると回答。
+約 35% がリリース速度が 2 倍になったと回答し、約 25% が 10 倍速くなったと回答している。
 <br>
-**顧客価値:** CI パイプラインでの自動テストは、欠陥を早期に発見し提供を加速する。<br>
+**顧客価値:** CI パイプラインでの自動テストにより欠陥を早期に発見し、デリバリーを加速する。<br>
 **バリュードライバー:** スピード<br>
 **ユースケース** DevSecOps
 
 ---
 
 <big>[2020 Global Developer Report: DevSecOps](https://about.gitlab.com/developer-survey/)</big><br>
-**含まれる発見:** CD は現実: ほぼ 60% が 1 日に複数回、1 日に 1 回、または数日ごとにデプロイ。これは昨年の 45% から上昇。組織の 74% がテストをシフトレフトしたと報告。つまり開発プロセスの早期にテストを移動させた。<br>
-**顧客価値:** 将来の作業への可視性と透明性は、より効率的な計画と実行につながる。<br>
+**調査結果:** CD の定着: 約 60% が「1 日に複数回」「1 日 1 回」「数日に 1 回」のいずれかの頻度でデプロイしており、前年の 45% から上昇。また 74% の組織がテストをシフトレフト（開発プロセスのより早い段階へ前倒し）したと回答。<br>
+**顧客価値:** 今後の作業に対する可視性と透明性が高まることで、より効率的な計画立案と実行につながる。<br>
 **バリュードライバー:** 効率<br>
 **ユースケース** Continuous Integration、Continuous Delivery**
 
 #### 古い GitLab レポートおよびスタディ (2019 およびそれ以前)
 
 <big>[2019 Global Developer Report: DevSecOps](https://about.gitlab.com/developer-survey/previous/2019/)</big><br>
-**含まれる発見:** 開発者の 50% が、セキュリティ脆弱性は主にコードがマージされテスト環境に入った後にセキュリティチームによって発見されることに同意。<br>
+**調査結果:** 開発者の 50% が、セキュリティの脆弱性は主にコードがマージされてテスト環境に入った後にセキュリティチームによって発見されていると回答。<br>
 **顧客価値:** DevOps パイプラインにセキュリティを組み込むことで全体的なセキュリティが向上する。<br>
 **バリュードライバー:** リスク<br>
 **ユースケース** DevSecOps
@@ -578,8 +578,8 @@ DevSecOps = 役割の変化: セキュリティは部門横断チームに見ら
 ---
 
 <big>[2019 Global Developer Report: DevSecOps](https://about.gitlab.com/developer-survey/previous/2019/)</big><br>
-**含まれる発見:** 回答者の 49% が、開発ライフサイクルのテスト段階で最も遅延に遭遇している。<br>
-**顧客価値:** CI パイプラインでの自動テストは、欠陥を早期に発見し提供を加速する。<br>
+**調査結果:** 回答者の 49% が、開発ライフサイクルのテスト工程で最も多くの遅延が発生していると回答。<br>
+**顧客価値:** CI パイプラインでの自動テストにより欠陥を早期に発見し、デリバリーを加速する。<br>
 **バリュードライバー:** スピード<br>
 **ユースケース** CI、CD、SCM、DevOps の簡素化
 
@@ -587,7 +587,7 @@ DevSecOps = 役割の変化: セキュリティは部門横断チームに見ら
 
 ### 2019 ピアレビュー
 
-_[オリジナルかつ GitLab 内部の proof points Google Doc はこちらでオンラインです](https://docs.google.com/document/d/1Tuhg6LO0e6R-KP7Vfwb8cggHDiBzkC26pBl0lyLS7UY/edit)。このハンドブックページの一部は公開承認中です。*
+_[GitLab 社内向けの元の proof points Google Doc はこちらで閲覧できます](https://docs.google.com/document/d/1Tuhg6LO0e6R-KP7Vfwb8cggHDiBzkC26pBl0lyLS7UY/edit)（このハンドブックページの一部は現在公開承認の手続き中です）。*
 
 「[ソフトウェア開発プロジェクトを管理するための強力なチームコラボレーションツール](https://www.g2.com/products/gitlab/reviews/gitlab-review-1976773)」 — Information Technologist, Enterprise, [G2 Crowd Leader]<br>
 **バリュードライバー:** 効率<br>
@@ -598,11 +598,11 @@ _[オリジナルかつ GitLab 内部の proof points Google Doc はこちらで
 ---
 
 <big>[2019 Global Developer Report: DevSecOps](https://about.gitlab.com/developer-survey/previous/2019/)</big><br>
-**含まれる発見:** Ops チームは、DevOps プラクティスが非常に良いとき、開発者側をサポートするための十分な通知を得ていると信じる可能性が 1.8 倍高い。<br>
-**顧客価値:** 将来の作業への可視性と透明性は、より効率的な計画と実行につながる。<br>
+**調査結果:** 優れた DevOps プラクティスを実践している組織では、開発側をサポートするのに十分な事前共有を受けていると感じる Ops チームの割合が 1.8 倍高い。<br>
+**顧客価値:** 今後の作業に対する可視性と透明性が高まることで、より効率的な計画立案と実行につながる。<br>
 **バリュードライバー:** 効率<br>
 **ユースケース:** DevOps、Cloud Native <br>
-**差別化要因:** 単一アプリケーション、迅速なイノベーション、K8s、ソフトウェアをどこにでも <br>
+**差別化要因:** 単一アプリケーション、迅速なイノベーション、K8s、場所を選ばないソフトウェア展開 (Software Anywhere) <br>
 **業界:** テクノロジー
 
 ---
@@ -610,7 +610,7 @@ _[オリジナルかつ GitLab 内部の proof points Google Doc はこちらで
 「[優れた self-managed のオープンソースのソースコントロールシステム](https://www.g2.com/products/gitlab/reviews/gitlab-review-436746)」 — Administrator, Mid-Market, [G2 Crowd Leader]<br>
 **バリュードライバー:** 効率<br>
 **ユースケース:** SCM <br>
-**差別化要因:** ソフトウェアをどこにでも、SCM&CI <br>
+**差別化要因:** 場所を選ばないソフトウェア展開 (Software Anywhere)、SCM&CI <br>
 **業界:** 教育 <br>
 <!-- vale handbook.Repetition = YES -->
 ---
@@ -639,7 +639,7 @@ _[オリジナルかつ GitLab 内部の proof points Google Doc はこちらで
 
 ---
 
-「[UI がより良く、CI/CD がはるかに堅牢。GitLab は素晴らしい働き方文化 (「リモートは仕事の未来」確実に!) と非常に強いブランド、そして様々なプラットフォーム上での良いコミュニケーションとプレゼンスを持っている。](https://www.g2.com/products/gitlab/reviews/gitlab-review-4194470#survey-response-4194470) - Marton Nagy, SMB, [G2 Crowd Leader]<br>
+「[UI がより洗練されており、CI/CD もはるかに堅牢。さらに GitLab は素晴らしい働き方の文化（「リモートこそ働き方の未来」というのは間違いありません！）と非常に強いブランド力を備えており、さまざまなプラットフォームで優れた発信と存在感を示している。](https://www.g2.com/products/gitlab/reviews/gitlab-review-4194470#survey-response-4194470) - Marton Nagy, SMB, [G2 Crowd Leader]<br>
 **バリュードライバー:** 効率 <br>
 **ユースケース:** SCM、CI、CD <br>
 **差別化要因:** SCM&CI、エンドツーエンドのインサイト <br>

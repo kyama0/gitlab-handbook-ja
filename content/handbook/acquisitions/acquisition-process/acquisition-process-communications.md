@@ -101,30 +101,30 @@ lastmod: "2024-11-01T18:42:22+00:00"
         1. レビュアーと承認者
             1. Analyst Relations
             1. Communications
-3. アナウンス当日のランオブショーとプロセスチェックリスト
-    1. すべての資料においてコードネームから実際の会社名に変更する（各資料の DRI）
-    1. ブログ投稿を公開する（コンテンツチーム）
-    1. 今後のプレスリリースを Nasdaq に通知する（コミュニケーションチーム）
-    1. GlobeNewswire にリリースを提出し、ブログ投稿がリンクされた状態でプレスリリースを配信する（コミュニケーションチーム）
-    1. GitLab の IR サイトにプレスリリースを掲載する（コミュニケーションチーム）
-    1. GitLab のニュースルームにプレスリリースを掲載する（コミュニケーションチーム）
-    1. #company-fyi Slack チャンネルに内部 Slack メッセージを投稿する（コーポレートデベロップメント / People Team）
-    1. GitLab および買収対象企業のアカウントからソーシャル投稿を公開する（ソーシャルチーム + 買収対象企業のリーダーシップ）
-    1. フィールドコミュニケーションを Slack でチームに発行し HighSpot にアップロードする（フィールドコミュニケーションチーム）
-    1. アウトバウンドメディアリレーションズが予定されている場合はメディアにピッチする（コミュニケーションチーム）
-    1. 買収対象企業のウェブサイトにバナーを公開する（DEX と買収対象企業のパートナーシップ）
-    1. GitLab e-group のソーシャルメディアコメントをフラグ/投稿する（ソーシャルチーム + e-group メンバー）
-    1. EMEA および US East Coast チームメンバー向けの AMA を開催する（People Team とコーポレートデベロップメント・プロダクトのパートナーシップ）
-    1. APJ タイムゾーン向けの 2 回目の AMA を開催する（People Team とコーポレートデベロップメント・プロダクトのパートナーシップ）
-    1. 買収ワーキンググループや e-group チャンネルを含むステークホルダーとメディア報道のまとめを共有する（コミュニケーションチーム）
-    1. 適切であれば、関連するアナリストに連絡する（アナリストリレーションズ）
-    1. フォロワー数に応じて、買収対象企業のソーシャルチャンネルを GitLab に移行するか、無効化する（ソーシャルチーム）
-    1. アナウンスとプロセスのレトロスペクティブ（コーポレートデベロップメントチーム）
+3. アナウンス当日の進行表（ランオブショー）とプロセスチェックリスト
+    1. すべての資料でコードネームを実際の会社名に変更する（各資料の DRI）
+    1. ブログ投稿を公開する（Content Team）
+    1. 今後のプレスリリースについて Nasdaq に通知する（Communications Team）
+    1. GlobeNewswire にリリースを入稿し、ブログ投稿へのリンクを含めた状態でプレスリリースを配信する（Communications Team）
+    1. GitLab の IR サイトにプレスリリースを掲載する（Communications Team）
+    1. GitLab のニュースルームにプレスリリースを掲載する（Communications Team）
+    1. #company-fyi Slack チャンネルに社内向け Slack メッセージを投稿する（Corporate Development / People Team）
+    1. GitLab および被買収企業のアカウントからソーシャル投稿を公開する（Social Team + 被買収企業の経営陣）
+    1. フィールド向けアナウンスを Slack でチームに配信し、HighSpot にアップロードする（Field Communications Team）
+    1. アウトバウンドの広報活動が予定されている場合はメディアへピッチを行う（Communications Team）
+    1. 被買収企業のウェブサイトにバナーを公開する（DEX と被買収企業の連携）
+    1. GitLab e-group のソーシャルメディア投稿を準備・発信する（Social Team + e-group メンバー）
+    1. EMEA および米国東海岸のチームメンバー向けに AMA を開催する（People Team、Corporate Development、Product の連携）
+    1. APJ タイムゾーン向けに 2 回目の AMA を開催する（People Team、Corporate Development、Product の連携）
+    1. 買収ワーキンググループや e-group チャンネルなど、ステークホルダーにメディア報道のまとめを共有する（Communications Team）
+    1. 必要に応じて関連アナリストへ連絡する（Analyst Relations）
+    1. フォロワー数に応じて、被買収企業のソーシャルアカウントを GitLab に統合するか閉鎖する（Social Team）
+    1. アナウンスと一連のプロセスのレトロスペクティブを実施する（Corporate Development チーム）
 
 4. 買収のリークと噂
     1. 潜在的な買収のニュースがリークした場合、GitLab Communications チームが対応を指揮・管理します。
         1. リークした買収または噂に関して GitLab チームメンバーがコンタクトを受けた場合、GitLab Communications は[メディア言及、受信メディアリクエストおよびインタビュープロセス](/handbook/marketing/corporate-communications/#media-mentions-incoming-media-requests-and-interviews-including-podcasts)のハンドブックの指示に従うよう誘導します。
         1. Corporate Development Deal Process Manager は、GitLab Communications の対応とプロセスを買収対象企業の代表者に通知します。
-    1. Communications Team は対応を管理し、クロージングまでの時間、リーク元、リークの報道範囲などの要素に基づいて、対応するかどうかの判断を確立します。
+    1. Communications Team が対応の責任を持ち、クロージングまでの期間、リーク元、報道範囲などの要素を踏まえて、どう対応するか（または対応しないか）を判断します。
         1. これは内部コミュニケーションと外部コミュニケーションの両方に適用されます。
         1. リークに対してコメントまたは確認する決定がなされた場合、GitLab Legal、Finance、および Accounting が関与し、規制報告基準への準拠を確保します。

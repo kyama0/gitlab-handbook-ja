@@ -16,25 +16,25 @@ lastmod: "2026-10-30T14:17:26-04:00"
 
 ### 1. GitLab Sales へようこそ {#1-welcome-to-gitlab-sales}
 
-- **アクティビティ: お互いを知りましょう！(課題、5 分、1 ポイント - 事前作業)**
-  - この簡単な [Google フォーム](https://docs.google.com/forms/d/e/1FAIpQLScXH3QSAcqUP4mRJsqUWbn7BUJS_SYJVjFg2oXqOoOwzBMzLA/viewform)に記入して自己紹介してください。
-- **GitLab とは？(資料 - ビデオ、31 分)**
-  - GitLab は DevOps ライフサイクル全体に対応する単一のアプリケーションです。[ビデオを見る](https://youtu.be/-_CDU6NFw7U)。
-  - GitLab の顧客は、3 つの主な理由で GitLab を購入します: 1) オペレーショナル効率の向上、2) より良い製品をより速く提供、3) セキュリティとコンプライアンスのリスクを軽減。[GitLab 顧客向け資料](https://docs.google.com/presentation/d/1SHSmrEs0vE08iqse9ZhEfOQF1UWiAfpWodIE6_fFFLg/edit?usp=sharing)を確認し、[ビデオ](https://www.youtube.com/watch?v=MqL6BMOySIQ)を見てください。
-- **会社のインフォマーシャル (資料 - ビデオ、5 分)**
-  - 私たちの[会社のインフォマーシャル](https://youtu.be/gzYTZhJlHoI)を見てください！
-- **GitLab カルチャー (資料 - ビデオ、3 分)**
-  - 毎年、私たちのリモート労働力全体が GitLab Summit のために 1 か所に集まります。この時間を使って絆を深め、コミュニティを構築し、少し仕事をします。これは GitLab 体験の不可欠な部分です — ビデオを見て私たちのカルチャーや、グローバルに分散したチームの一員であることがどのようなものかについて詳しく学んでください。
-  - [ビデオを見る](https://www.youtube.com/watch?v=Mkw1-Uc7V1k)
+- **アクティビティ: お互いを知りましょう！(課題、5 分、1 ポイント - 事前課題)**
+  - こちらの簡単な [Google フォーム](https://docs.google.com/forms/d/e/1FAIpQLScXH3QSAcqUP4mRJsqUWbn7BUJS_SYJVjFg2oXqOoOwzBMzLA/viewform)に記入して自己紹介をしてください。
+- **GitLab とは？(資料 - 動画、31 分)**
+  - GitLab は DevOps ライフサイクル全体をカバーする単一のアプリケーションです。[動画を視聴する](https://youtu.be/-_CDU6NFw7U)。
+  - お客様が GitLab を導入する主な理由は次の 3 つです: 1) 運用効率の向上、2) より優れた製品をより迅速に提供、3) セキュリティとコンプライアンスリスクの低減。[GitLab 顧客向けデッキ](https://docs.google.com/presentation/d/1SHSmrEs0vE08iqse9ZhEfOQF1UWiAfpWodIE6_fFFLg/edit?usp=sharing)を確認し、[動画を視聴](https://www.youtube.com/watch?v=MqL6BMOySIQ)してください。
+- **会社紹介インフォマーシャル (資料 - 動画、5 分)**
+  - [会社紹介インフォマーシャル](https://youtu.be/gzYTZhJlHoI)をご覧ください！
+- **GitLab のカルチャー (資料 - 動画、3 分)**
+  - 毎年、リモートで働く全メンバーが GitLab Summit のために一堂に会します。この時間を通じて絆を深め、コミュニティを築き、少し仕事も進めます。これは GitLab での体験に欠かせない大切な機会です。動画を視聴して、私たちのカルチャーやグローバルに分散したチームの一員として働く魅力について理解を深めてください。
+  - [動画を視聴する](https://www.youtube.com/watch?v=Mkw1-Uc7V1k)
   - [ハンドブック](/handbook/company/culture/gitlab-101/)を読む
-- **誰もがコントリビュートできる (資料 - ビデオ、3 分)**
-  - 私たちの「コントリビュート」価値をどのように生きているかについてさらに学びましょう！[ビデオを見る](https://www.youtube.com/watch?v=V2Z1h_2gLNU)。
-- **Short Toes (資料 - ハンドブック - 15 分)**
-  - GitLab のコラボレーション価値をどのように生きているかについて学びます。
+- **Everyone Can Contribute (資料 - 動画、3 分)**
+  - 私たちが「コントリビュート」のバリューをどのように体現しているか学びましょう！[動画を視聴する](https://www.youtube.com/watch?v=V2Z1h_2gLNU)。
+- **Short Toes（遠慮なく協力する文化）(資料 - ハンドブック - 15 分)**
+  - GitLab で「コラボレーション」のバリューをどのように体現しているかを学びます。
   - ハンドブックを読む
 - **組織図 (資料 - ハンドブック - 10 分)**
-  - チームメンバーや誰が誰にレポートしているかについての詳細情報は、チームページで確認できます。コース全体を通して、同僚といくつかの簡単なミーティングを設定するように依頼されます。誰かのカレンダーにミーティングを入れることは常に問題ないこと、そして彼らが参加できず辞退しても問題ないことを覚えておいてください。素晴らしい同僚たちと知り合いになれることを願っています！
-  - [組織図](https://comp-calculator.gitlab.net/org_chart)と[チームページ](/handbook/company/team/)をチェック
+  - チームページでは、各チームメンバーの情報やレポートラインを確認できます。本コースを通じて、同僚と短いミーティングをいくつか設定する課題があります。誰かのカレンダーにミーティングの招待を入れることはいつでも歓迎されますし、先方の都合がつかず辞退されたとしてもまったく問題ありません。ぜひ素敵な同僚たちとの交流を楽しんでください！
+  - [組織図](https://comp-calculator.gitlab.net/org_chart)と[チームページ](/handbook/company/team/)を確認する
 
 </details>
 
@@ -46,15 +46,15 @@ lastmod: "2026-10-30T14:17:26-04:00"
 - **DevOps テクノロジーランドスケープ**
   - 以下のリンクをクリックして、コースモジュールを進めてください。
   - [DevOps テクノロジーランドスケープ](https://gitlabfieldenablement.s3.us-east-2.amazonaws.com/DevOps+Technology+Landscape+-+Storyline+output/story.html)
-- **GitLab SDLC クイズ (クイズ - 9 ポイント - 事前作業)**
-  - [SDLC のハンドブックページ](https://about.gitlab.com/stages-devops-lifecycle/)をご覧になり、この短い[クイズ](https://forms.gle/Ed9JjNmKsXPhJ4Fr7)を受けてください。
-- **オペレーショナル効率の向上 (資料 - ビデオ - 5 分)**
-  - 従来の DevOps デイジーチェーンの異種ツールと、Complete DevOps のための統合ソリューションを比較します。GitLab は、開発者と運用者がリアルタイムで協力し、アイデアをより速く本番環境に移行できる、シームレスに統合されたプラットフォームを提供します。
+- **GitLab SDLC クイズ (クイズ - 9 ポイント - 事前課題)**
+  - [SDLC に関するハンドブックページ](https://about.gitlab.com/stages-devops-lifecycle/)を確認し、こちらの短い[クイズ](https://forms.gle/Ed9JjNmKsXPhJ4Fr7)に回答してください。
+- **運用効率の向上 (資料 - 動画 - 5 分)**
+  - 個別ツールをつなぎ合わせた従来の「DevOps デイジーチェーン」と、Complete DevOps を実現する統合ソリューションを比較します。GitLab はシームレスに統合されたプラットフォームを提供し、開発担当者と運用担当者がリアルタイムで協働してアイデアをより迅速に本番環境へ届けられるようにします。
   - [YouTube - 従来の DevOps デイジーチェーン](https://www.youtube.com/watch?v=YHznYB275Mg)
-  - ツールチェーンを管理しよう、それがあなたを管理する前に！ホワイトペーパー ([登録が必要なリンク](https://about.gitlab.com/resources/whitepaper-forrester-manage-your-toolchain/)) ([内部リンク](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/source/resources/downloads/201906-gitlab-forrester-toolchain.pdf))
-  - [YouTube - こんな風に生きてるの？](https://www.youtube.com/watch?v=w6X4Ha1oC6I)
-- **クイズ: オペレーショナル効率の向上 (課題 - 25 分 - 6 ポイント - 事前作業)**
-  - GitLab は DevOps ライフサイクル全体に対応する単一のアプリケーションです！Forrester の「ツールチェーンに管理される前に管理する」ホワイトペーパー（上記リンク参照）を読んで、[Google Form クイズ](https://forms.gle/namX7dcg1dbo5KQQ7)の質問に回答してください。
+  - 「ツールチェーンに振り回される前にツールチェーンを管理せよ！」ホワイトペーパー（[フォーム登録付きリンク](https://about.gitlab.com/resources/whitepaper-forrester-manage-your-toolchain/)）（[社内用リンク](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/source/resources/downloads/201906-gitlab-forrester-toolchain.pdf)）
+  - [YouTube - こんな環境で働いていませんか？](https://www.youtube.com/watch?v=w6X4Ha1oC6I)
+- **クイズ: 運用効率の向上 (課題 - 25 分 - 6 ポイント - 事前課題)**
+  - GitLab は DevOps ライフサイクル全体をカバーする単一のアプリケーションです！Forrester のホワイトペーパー「Manage Your Tool Chain Before it Manages You」（上記リンク参照）を読み、[Google フォームのクイズ](https://forms.gle/namX7dcg1dbo5KQQ7)に回答してください。
 
 </details>
 
@@ -66,14 +66,14 @@ lastmod: "2026-10-30T14:17:26-04:00"
 - **私たちの顧客**
   - 以下のリンクをクリックして、コースモジュールを進めてください。
   - [私たちの顧客](https://gitlabfieldenablement.s3.us-east-2.amazonaws.com/Our+Customers+-+Storyline+output/story.html)
-- **クイズ: バイヤーペルソナ (課題 - 5 ポイント - 事前作業)**
-  - [ハンドブック](/handbook/marketing/product-and-technical-marketing/product-and-solution-marketing/roles-personas/buyer-persona/)の情報に基づいて、この短い[クイズ](https://docs.google.com/forms/d/e/1FAIpQLSeIDnYn4kWcBZSeRJ98AjUZK7pfj0DqOsnVIcbZjE-atYFExg/viewform)を完了してください。
-- **質問: ペルソナとペインポイント (課題 - 1 ポイント - 事前作業)**
-  - 以下の質問について考えを共有してください。これは教室のディスカッションボードです。クラウドソーシングで知識を集めましょう！営業担当者として、さまざまなバイヤーペルソナを理解することが重要なのはなぜでしょうか？
+- **クイズ: バイヤーペルソナ (課題 - 5 ポイント - 事前課題)**
+  - この短い[クイズ](https://docs.google.com/forms/d/e/1FAIpQLSeIDnYn4kWcBZSeRJ98AjUZK7pfj0DqOsnVIcbZjE-atYFExg/viewform)に、[ハンドブック](/handbook/marketing/product-and-technical-marketing/product-and-solution-marketing/roles-personas/buyer-persona/)の情報をもとに回答してください。
+- **質問: ペルソナとペインポイント (課題 - 1 ポイント - 事前課題)**
+  - 以下の問いについてあなたの考えを共有してください。ここはクラス全員のディスカッションボードです。みんなの知見を集めましょう！営業担当者にとって、さまざまなバイヤーペルソナを理解することが重要なのはなぜでしょうか？
 - **顧客成功事例とプルーフポイント (資料 - ハンドブック - 10 分)**
-  - リファレンスはセールスプロの古くからの信条です！見込みクライアントは、私たちの顧客のポジティブなビジネス成果に確実に感銘を受けるでしょう。私たちの[カスタマーケーススタディ](https://about.gitlab.com/customers/)と GitLab の価値に関する[プルーフポイント](/handbook/sales/command-of-the-message/proof-points/)を確認してください。
+  - 導入事例（リファレンス）の活用は営業プロフェッショナルの鉄則です！見込み客は、既存のお客様が達成したビジネス成果（Positive Business Outcomes）にきっと強い関心を持つはずです。[顧客導入事例（ケーススタディ）](https://about.gitlab.com/customers/)と GitLab の価値を示す[プルーフポイント](/handbook/sales/command-of-the-message/proof-points/)を確認してください。
 - **マーケティング資料リポジトリ (資料 - GitLab.com - 10 分)**
-  - GitLab の[マーケティング資料リポジトリ](https://docs.google.com/spreadsheets/d/1NK_0Lr0gA0kstkzHwtWx8m4n-UwOWWpK3Dbn4SjLu8I/edit?usp=sharing)をチェックして、私たちの最良かつ最も関連性の高いセールス資料をすべてご覧ください。これらのファイルを表示またはダウンロードするだけにし、コピーをクライアントに送って GitLab の価値を理解してもらえるよう自由に活用してください。これらの資産の 1 つをソーシャルメディアで共有したい場合は、コンテンツへの登録が必要なリンクのみを使用してください。
+  - GitLab の[マーケティング資料リポジトリ](https://docs.google.com/spreadsheets/d/1NK_0Lr0gA0kstkzHwtWx8m4n-UwOWWpK3Dbn4SjLu8I/edit?usp=sharing)で、最も効果的で実践的な営業資料一式を確認してください。元ファイルを編集せず閲覧またはダウンロードのみ行うよう注意したうえで、お客様に GitLab の価値を伝えるためにコピーを自由にお送りください。なお、これらの資料をソーシャルメディアで共有する場合は、必ずフォーム登録付きのリンク（gated link）のみを使用してください。
 
 </details>
 
@@ -84,36 +84,36 @@ lastmod: "2026-10-30T14:17:26-04:00"
 
 - **私たちのポートフォリオ**
   - 以下のリンクをクリックして、コースモジュールを進めてください。
-  - 私たちのポートフォリオ（利用不可になりました）
-- **質問: Pitch Deck ビデオ (資料 - ビデオ - 15 分)**
-  - GitLab Pitch Deck ビデオを見て学んだことや興味深いと思ったことを 1 つ書いてください。
-- **GitLab の機能と機能性**
-  - GitLab は、単一のアプリケーションとして提供される完全な DevOps プラットフォームであり、開発、セキュリティ、運用チームが協力する方法を根本的に変えます。GitLab はチームがソフトウェア配信を数週間から数分に加速し、開発コストを削減し、開発者の生産性を向上させながらアプリケーションの脆弱性のリスクを軽減するのに役立ちます。GitLab の各ステージに含まれているものについて詳しく学ぶには、この[リファレンスガイド](https://about.gitlab.com/stages-devops-lifecycle/)をご覧ください。
-- **製品ティアクイズ (課題 - 25 分 - 10 ポイント - 事前作業)**
-  - この短いナレッジチェック[クイズ](https://docs.google.com/forms/d/e/1FAIpQLScahosIQoghrijLvRacseegt65O3SBycTIubvzJsaFn5wp2RQ/viewform)を完了してください。
-- **GitLab セキュリティソリューション (資料 - スライドとビデオ - 30 分)**
-  - セキュリティは Ultimate の最大の差別化要素の 1 つです。このコースでは、クリックスルーデモを通じて GitLab のセキュリティ機能に関する詳細情報を学びます。
-  - [ソフトウェアセキュリティのための GitLab の使用ビデオ](https://youtu.be/SP0VSH-NqJs)
+  - 私たちのポートフォリオ（公開終了）
+- **質問: Pitch Deck 動画 (資料 - 動画 - 15 分)**
+  - GitLab Pitch Deck の動画を視聴して学んだこと、または興味深いと感じたことを 1 つ記入してください。
+- **GitLab の機能と特徴**
+  - GitLab は単一のアプリケーションとして提供される包括的な DevOps プラットフォームであり、開発・セキュリティ・運用の各チームの協働のあり方を根本から変革します。ソフトウェアデリバリーにかかる期間を数週間から数分へと短縮し、開発コストを抑え、開発者の生産性を高めながらアプリケーションの脆弱性リスクを低減します。GitLab の各ステージに含まれる機能の詳細については、[リファレンスガイド](https://about.gitlab.com/stages-devops-lifecycle/)をご覧ください。
+- **製品ティアクイズ (課題 - 25 分 - 10 ポイント - 事前課題)**
+  - 理解度を確認するこちらの短い[クイズ](https://docs.google.com/forms/d/e/1FAIpQLScahosIQoghrijLvRacseegt65O3SBycTIubvzJsaFn5wp2RQ/viewform)に回答してください。
+- **GitLab セキュリティソリューション (資料 - スライドと動画 - 30 分)**
+  - セキュリティ機能は Ultimate の最大の差別化要素の 1 つです。このコースでは、クリックスルーデモを通じて GitLab のセキュリティ機能を詳しく学びます。
+  - [ソフトウェアセキュリティにおける GitLab 活用の動画](https://youtu.be/SP0VSH-NqJs)
   - [GitLab Secure ドキュメント](https://docs.gitlab.com/ee/user/application_security/index.html)
-  - [GitLab セキュリティとコンプライアンス機能デック](https://docs.google.com/presentation/d/1WHTyUDOMuSVK9uK7hhSIQ_JbeUbo7k5AW3D6WwBReOg/edit)
-- **Professional Services の販売 (資料 - ビデオ - 30 分)**
-  - 私たちの [Professional Services](/handbook/customer-experience/professional-services-engineering/selling/) チームは、GitLab の主題専門家だけでなく、大規模なアプリケーションのデプロイと保守、および SDLC 全体のベストプラクティスの作成と教育の経験を持つ、経験豊富な DevOps プロフェッショナルで構成されています。私たちの専門家は、同時並行の DevOps 変革をリードし、顧客の戦略的ビジネスイニシアチブに直接サポートを提供します。GitLab の Professional Services チームは、クライアントが GitLab インストールの完全な価値を実現できるように存在しています。GitLab インストールが堅牢でセキュアであることを保証するために、直接的な実装サポートを提供できます。また、移行サービスを提供して、クリーンなデータセットを提供することで GitLab への移行を促進し、すぐに業務を再開できるようにします。私たちの教育と専門的なトレーニングは、CI/CD、バージョン管理、メトリクスなどのベストプラクティスにおけるトレーニングを提供します。
-  - サービスの販売方法に関する[セールスイネーブルメントセッション](/handbook/customer-experience/professional-services-engineering/sales-enablement/)も視聴できます。
-- **GitLab の方向性と最新リリース**
-  - 私たちのビジョンは、異種の DevOps ツールチェーンを、DevOps ライフサイクル全体にわたってデフォルトで動作するように事前構成された単一のアプリケーションに置き換えることです。私たちは、コントリビューターのグループがユーザーに価値を提供することをより速く、より簡単にすることを目指しており、以下を可能にすることでこれを達成します:
-  - サイクルタイムの高速化、イノベーションまでの時間の改善
-  - より簡単なワークフロー、コラボレーションと生産性の向上
-  - 私たちのソリューションは他のものとうまく連携し、あらゆる規模と構成のチーム、あらゆる種類のプロジェクトで動作し、継続的な改善のための継続的な実用可能なフィードバックを提供します。私たちの優先順位付けプロセスを導く原則について詳しくは、製品ハンドブックをお読みください。
-  - 必ず最新リリースの情報をレビューしてください！
-    - [GitLab の方向性](https://about.gitlab.com/direction/#single-application)
-    - [GitLab リリース](https://about.gitlab.com/releases/categories/releases/)
+  - [GitLab セキュリティ & コンプライアンス機能デッキ](https://docs.google.com/presentation/d/1WHTyUDOMuSVK9uK7hhSIQ_JbeUbo7k5AW3D6WwBReOg/edit)
+- **Professional Services の提案・販売 (資料 - 動画 - 30 分)**
+  - 私たちの [Professional Services](/handbook/customer-experience/professional-services-engineering/selling/) チームは、GitLab の専門知識を持つエキスパートであるだけでなく、大規模アプリケーションのデプロイや保守、さらには SDLC 全体にわたるベストプラクティスの策定・指導に豊富な経験を持つ熟練の DevOps プロフェッショナルで構成されています。コンカレント DevOps トランスフォーメーションを主導し、お客様の戦略的なビジネス施策を直接支援します。GitLab の Professional Services チームは、お客様が導入した GitLab 環境の価値を余すところなく引き出せるようにするために存在します。高いレジリエンスとセキュリティを備えた GitLab 環境を構築できるよう直接的な導入支援を提供するほか、クリーンなデータセットを移行して直ちに業務を再開できるようにするマイグレーションサービスも提供しています。エデュケーションおよび専門トレーニングでは、CI/CD、バージョン管理、メトリクス活用などのベストプラクティスを学べます。
+  - サービスの提案・販売方法に関する[セールスイネーブルメントセッション](/handbook/customer-experience/professional-services-engineering/sales-enablement/)も視聴できます。
+- **GitLab の方向性（Direction）と最新リリース**
+  - 私たちのビジョンは、分断された DevOps ツールチェーンを、DevOps ライフサイクル全体にわたって標準設定ですぐに機能する単一のアプリケーションに置き換えることです。コントリビューターのチームがより速く簡単にユーザーへ価値を届けられるようにすることを目指し、以下を実現しています:
+  - サイクルタイムの短縮によるイノベーション創出までのスピード向上
+  - シンプルなワークフローによるコラボレーションと生産性の向上
+  - GitLab は外部ツールとも柔軟に連携でき、あらゆる規模・構成のチームやあらゆる種類のプロジェクトに対応し、継続的改善につながる実践的なフィードバックを絶えず提供します。優先順位付けの指針となっている原則の詳細については、プロダクトハンドブックをご覧ください。
+  - 最新リリースの情報も必ず確認してください！
+    - [GitLab の方向性（Direction）](https://about.gitlab.com/direction/#single-application)
+    - [GitLab リリース情報](https://about.gitlab.com/releases/categories/releases/)
 - **製品の成熟度**
-  - GitLab は広範なスコープとビジョンを持っており、既存および新機能を継続的にイテレーションしています。一部のステージや機能は他のものよりも成熟しています。
+  - GitLab は幅広いスコープとビジョンを掲げており、既存機能および新機能のイテレーションを絶えず重ねています。そのため、ステージや機能によって成熟度には違いがあります。
 - **追加リソース**
-  - 以下は、後で確認したりブックマークしたいリソースです。
+  - 以下は、後で参照できるよう確認・ブックマークしておくと便利なリソースです。
     - [GitLab 利用規約](https://about.gitlab.com/terms/)
-    - [GitLab マーケティング資料リポジトリ](https://gitlab.com/gitlab-com/www-gitlab-com/tree/master/source/resources/downloads): GitLab.com マーケティング資料リポジトリをチェックして、私たちの最良かつ最も関連性の高いセールス資料をすべてご覧ください。これらのファイルを表示またはダウンロードするだけにし、ダウンロードしたコピーをクライアントに送って GitLab の価値を理解してもらえるよう自由に活用してください。
-    - [GitLab の価格](https://about.gitlab.com/pricing/): 価格モデルを理解するために価格ページを確認してください。
+    - [GitLab マーケティング資料リポジトリ](https://gitlab.com/gitlab-com/www-gitlab-com/tree/master/source/resources/downloads): GitLab.com のマーケティング資料リポジトリで、最も効果的で実践的な営業資料一式を確認できます。元ファイルを編集せず閲覧またはダウンロードのみ行うよう注意したうえで、ダウンロードしたコピーをお客様に送って GitLab の価値を伝えるのにご活用ください。
+    - [GitLab の料金体系](https://about.gitlab.com/pricing/): 料金ページを確認し、価格モデルを理解しておきましょう。
 
 </details>
 
@@ -122,29 +122,29 @@ lastmod: "2026-10-30T14:17:26-04:00"
 
 ### 5. フィールドの役割と期待値 {#5-field-roles--expectations}
 
-- **セールスの役割 (資料、- ハンドブック - 30 分)**
-  - 担当する顧客セグメントに基づいてセールスの役割をレビューします。
+- **セールスの役割 (資料 - ハンドブック - 30 分)**
+  - 自身が担当する顧客セグメントに応じて、セールス各職種の役割を確認します。
   - [ハンドブック](/handbook/sales/)を読む
-  - [Strategic Account Executive (Enterprise) の役割説明](/job-description-library/sales/enterprise-account-executive/)を読む
-  - [Account Executive (Mid-Market) の役割説明](/job-description-library/sales/account-executive/)を読む
-  - [Customer Advocate (SMB) の役割説明](/job-description-library/sales/smb-account-executive/)を読む
-  - [Sales Development Representative の役割説明](/job-description-library/marketing/sales-development-representative/)を読む
+  - [Strategic Account Executive (Enterprise) の職務内容](/job-description-library/sales/enterprise-account-executive/)を読む
+  - [Account Executive (Mid-Market) の職務内容](/job-description-library/sales/account-executive/)を読む
+  - [Customer Advocate (SMB) の職務内容](/job-description-library/sales/smb-account-executive/)を読む
+  - [Sales Development Representative の職務内容](/job-description-library/marketing/sales-development-representative/)を読む
 - **Solutions Architect (資料 - ハンドブック - 15 分)**
-  - GitLab の Solutions Architect (SA) は、プリセールスモーション中の GitLab の見込み顧客と顧客の信頼できるアドバイザーとして、GitLab アプリケーションと GitLab Professional Services が一般的および固有のビジネス要件にどのように対応するかを実証します。
-  - [Solutions Architect の役割説明](/job-description-library/sales/solutions-architect/)を読む
-  - [Proof of Value の成果物](/handbook/solutions-architects/playbooks/pov)について読む
-- **Customer Success Manager (資料、- ハンドブック - 15 分)**
-  - GitLab の Customer Success Manager は、GitLab の顧客の信頼できるアドバイザーとしての役割を果たします。このセクションでは CSM の役割と、その主要な成果物（Health Checks、Success Plans、Executive Business Reviews）を概説します。
+  - GitLab の Solutions Architect (SA) は、プリセールス活動において見込み客やお客様から信頼されるアドバイザーを務め、GitLab アプリケーションと GitLab Professional Services が共通および固有のビジネス要件にどう応えられるかを具体的に示します。
+  - [Solutions Architect の職務内容](/job-description-library/sales/solutions-architect/)を読む
+  - [Proof of Value（価値実証）の成果物](/handbook/solutions-architects/playbooks/pov)について読む
+- **Customer Success Manager (資料 - ハンドブック - 15 分)**
+  - GitLab の Customer Success Manager (CSM) は、既存のお客様にとっての信頼されるアドバイザーを務めます。このセクションでは、CSM の役割と主要な成果物（ヘルスチェック、サクセスプラン、エグゼクティブビジネスレビュー）の概要を学びます。
   - [CSM ハンドブック](/handbook/customer-experience/csm/#what-is-a-customer-success-manager-csm-at-gitlab)を読む
-  - ハンドブックの[顧客健全性スコア](/handbook/customer-experience/csm/health-score-triage/)について読む
+  - ハンドブックの[顧客ヘルススコア](/handbook/customer-experience/csm/health-score-triage/)について読む
   - ハンドブックの[サクセスプラン](/handbook/customer-experience/csm/success-plans/)について読む
-  - ハンドブックの[エグゼクティブビジネスレビュー](/handbook/customer-experience/csm/ebr/)について読む
+  - ハンドブックの[エグゼクティブビジネスレビュー（EBR）](/handbook/customer-experience/csm/ebr/)について読む
 - **Professional Services Engineer (資料 - ハンドブック - 10 分)**
-   -Professional Services Engineer (PSE) は、GitLab テクノロジーとソリューションのオンサイトまたはリモートでのデプロイに関するプロフェッショナルサービス、およびトレーニングを提供します。PSE は、ベストプラクティスを展開することで、顧客の人員とプロジェクトチームとの直接的なやり取りを主導する技術的な代表者として機能します。
-  - [PSE の職務記述書](/job-description-library/sales/professional-services-engineer/)を読む
+   -Professional Services Engineer (PSE) は、オンサイトまたはリモートでの GitLab テクノロジー・ソリューションの導入支援およびトレーニングを提供します。ベストプラクティスを展開しながら、お客様の担当者やプロジェクトチームとの技術面のやり取りを直接リードします。
+  - [PSE の職務内容](/job-description-library/sales/professional-services-engineer/)を読む
   - [ハンドブック](/handbook/customer-experience/professional-services-engineering/)を読む
 - **Customer Success ハンドブック (資料 - ハンドブック - 10 分)**
-  - [ハンドブック](/handbook/customer-experience/)をざっと読みブックマークしてください
+  - [ハンドブック](/handbook/customer-experience/)にひととおり目を通し、ブックマークしておきましょう
 
 </details>
 
@@ -153,23 +153,23 @@ lastmod: "2026-10-30T14:17:26-04:00"
 
 ### 6. セールスプロセス {#6-sales-process}
 
-- **Command of the Message 入門コース (課題 - 2 時間 - 10 ポイント - 事前作業)**
-  - Command of the Message 学習パスを完了してください。
-  - 完了までの時間は約 1.5 時間
-- **MEDDPPICC フル e ラーニングコース (課題 - 2 時間 - 10 ポイント - 事前作業)**
-  - [MEDDPPICC ハンドブックページ](/handbook/sales/meddppicc/)をレビューしてください。フル e ラーニングはオプションです。
-  - 完了までの時間は約 1.5 時間
-- **GitLab バリューフレームワーク (資料 - セールス資料 - 35 分)**
-  - GitLab の[バリューフレームワーク](https://internal.gitlab.com/handbook/sales/command-of-the-message/#resources-core-content) (内部のみ)は、営業担当者が利用できる最も役立つツールの 1 つです。私たちのバリュードライバ、顧客のニーズを発見する方法、価値と差別化を明確に表現する方法を理解するためにご覧ください。クイック参照のための[フレームワーク要約](https://internal.gitlab.com/handbook/sales/command-of-the-message/#resources-core-content) (内部のみ)も利用できます。
-- **Seller Deficit Disorder (資料 - セールス資料 - 15 分 - 事前作業)**
-  - Sales Quick Start での Command of the Message トレーニングの準備として、Force Management のこの[短いドキュメント](https://drive.google.com/file/d/1heCPCI9bT1sc05Xj0hrp8BJrlzMc8VEc/view?usp=sharing)を読んでください。
-- **パートナーとの共同販売 (コース - 30 分 - 事前作業)**
-- **ソーシャルセリング入門 (資料 - ビデオ - 20 分)**
-  - ソーシャルセリングとは、顧客と見込み顧客を見つけ、つながり、育成するためにソーシャルネットワークを使用する技術です。[ビデオ](https://www.youtube.com/watch?v=w-C4jts-zUw)を見て、この[ガイド](https://drive.google.com/open?id=1UCRF6PC6al8XxT8E_4rDKkQjkW6WGPA6gybWeuRIg7A&authuser=0)を使って、見込み顧客に響くプロフィールの作り方を学んでください。
-- **質問: ビジネス開発 (課題 - 15 分 - 10 ポイント - 事前作業)**
-  - ビジネス開発は難しいです... なぜなら、誰もがマーケティング適格リードを得たり、大きな紹介ネットワークを持っているわけではないからです。XDR パートナーとそのプロセスについてさらに理解するために、[Sales Development](/handbook/sales/sales-development/) ハンドブックページをご覧ください。経験から得た戦略やベストプラクティスについて 1 〜 2 つの洞察を共有してください。リードでパイプラインを一貫して満たし続けるにはどうすればよいですか？ベストプラクティスをクラウドソーシングしましょう！
-- **質問: アカウント開発 (課題 - 15 分 - 10 ポイント - 事前作業)**
-  - 営業担当者の仕事の最も重要な部分の 1 つはアカウント開発です。あなたのクライアントは一度あなたから購入しており、再び購入する可能性が非常に高いです！経験から得た戦略やベストプラクティスについて 1 〜 2 つの洞察を共有してください。クライアントにより多く購入させ、紹介を送り続けてもらうにはどうすればよいですか？経験をクラウドソーシングしましょう！
+- **Command of the Message 入門コース (課題 - 2 時間 - 10 ポイント - 事前課題)**
+  - Command of the Message の学習パスを完了してください。
+  - 所要時間の目安は約 1.5 時間です
+- **MEDDPPICC フル e ラーニングコース (課題 - 2 時間 - 10 ポイント - 事前課題)**
+  - [MEDDPPICC ハンドブックページ](/handbook/sales/meddppicc/)を確認してください。フル e ラーニングの受講は任意です。
+  - 所要時間の目安は約 1.5 時間です
+- **GitLab バリューフレームワーク (資料 - 営業資料 - 35 分)**
+  - GitLab の[バリューフレームワーク](https://internal.gitlab.com/handbook/sales/command-of-the-message/#resources-core-content)（社内限定）は、営業担当者にとって最も実用的なツールの 1 つです。バリュードライバー、顧客ニーズの引き出し方、価値と差別化ポイントの伝え方をしっかり理解しておきましょう。手早く参照できる[フレームワーク概要](https://internal.gitlab.com/handbook/sales/command-of-the-message/#resources-core-content)（社内限定）も用意されています。
+- **Seller Deficit Disorder（売り手の価値訴求不全）(資料 - 営業資料 - 15 分 - 事前課題)**
+  - Sales Quick Start での Command of the Message トレーニングの予習として、Force Management によるこちらの[短い資料](https://drive.google.com/file/d/1heCPCI9bT1sc05Xj0hrp8BJrlzMc8VEc/view?usp=sharing)をお読みください。
+- **パートナーとの共同営業（Co-Selling）(コース - 30 分 - 事前課題)**
+- **ソーシャルセリング入門 (資料 - 動画 - 20 分)**
+  - ソーシャルセリングとは、ソーシャルネットワークを活用してお客様や見込み客を見つけ、つながりを築き、関係を育む手法です。[動画](https://www.youtube.com/watch?v=w-C4jts-zUw)を視聴し、こちらの[ガイド](https://drive.google.com/open?id=1UCRF6PC6al8XxT8E_4rDKkQjkW6WGPA6gybWeuRIg7A&authuser=0)を参考に見込み客の共感を呼ぶプロフィールの作り方を学んでください。
+- **質問: 新規ビジネス開拓 (課題 - 15 分 - 10 ポイント - 事前課題)**
+  - 誰もが潤沢な MQL（マーケティング適格リード）や幅広い紹介ネットワークを持っているわけではないため、新規ビジネス開拓は簡単ではありません。[Sales Development](/handbook/sales/sales-development/) ハンドブックページを確認し、XDR パートナーとそのプロセスについて理解を深めてください。そのうえで、これまでの経験から得た戦略やベストプラクティスに関する知見を 1 〜 2 つ共有してください。常にパイプラインをリードで満たし続けるにはどうすればよいでしょうか？みんなでベストプラクティスを持ち寄りましょう！
+- **質問: 既存アカウントの拡大 (課題 - 15 分 - 10 ポイント - 事前課題)**
+  - 営業担当者の業務で最も重要な領域の 1 つがアカウントの深耕・拡大です。一度購入してくださったお客様は、追加購入につながる可能性が非常に高い存在です！これまでの経験から得た戦略やベストプラクティスを 1 〜 2 つ共有してください。お客様に継続的に拡大利用してもらい、さらに他社を紹介してもらうにはどうすればよいでしょうか？実践知を持ち寄りましょう！
 
 </details>
 
@@ -178,71 +178,71 @@ lastmod: "2026-10-30T14:17:26-04:00"
 
 ### 7. 私たちの競合 {#7-our-competition}
 
-- **GitLab が競争する業界 (資料 - ビデオ - 11 分)**
-  - GitLab の共同創設者である Sid Sijbrandij が、GitLab が競争する全体的な業界について議論します。
-  - [YouTube - GitLab が競争する業界](https://www.youtube.com/watch?v=qQ0CL3J08lI)
-- **アクティビティ: レビュー & サブスクライブ: 業界の洞察 (課題 - 1 ポイント - 事前作業)**
-  - 最新の業界の洞察を得るために、Sid が推奨する以下のブログをレビューおよびサブスクライブしてください。
+- **GitLab が戦う業界環境 (資料 - 動画 - 11 分)**
+  - GitLab 共同創業者の Sid Sijbrandij が、GitLab を取り巻く業界構造と競合環境全体について語ります。
+  - [YouTube - GitLab が戦う業界環境](https://www.youtube.com/watch?v=qQ0CL3J08lI)
+- **アクティビティ: 業界インサイトの確認と購読登録 (課題 - 1 ポイント - 事前課題)**
+  - 最新の業界動向をキャッチアップするため、Sid が推奨する以下のブログを確認し、購読登録してください。
   - [https://news.ycombinator.com/](https://news.ycombinator.com/)
   - [https://thenewstack.io/](https://thenewstack.io/)
   - [https://martinfowler.com/](https://martinfowler.com/)
   - [https://about.gitlab.com/blog/](https://about.gitlab.com/blog/)
 - **競合の概要 (資料 - ハンドブック - 30 分)**
-  - 多くの [DevOps ツール](https://about.gitlab.com/why-gitlab/)が世の中にあります。DevOps ライフサイクル全体に対応する単一のアプリケーションとして、GitLab は成功する DevOps ツールチェーンに必要な多数のツールを選択、統合、学習、保守する手間を取り除くことができます。ただし、GitLab はここに記載されているすべてのツールのすべての機能を含んでいると主張するわけではありません。DevOps ツールをクリックして GitLab と比較してください。最後に忘れずに、私たちの最新の競争上の優位性をすべて表示するために、競合インテリジェンスプラットフォームの [Crayon](https://app.crayon.co/intel/gitlab/battlecards/)にログインしてください。
-- **GitLab vs. GitHub (資料 - ビデオ - 3 分)**
-  - いいえ... 私たちは同じ会社ではありません！[GitLab vs. GitHub](https://www.youtube.com/watch?v=s8DCpG1PeaU)のこの短い YouTube ビデオでは、いくつかの基本的な違いをカバーしています。
-  - [GitLab vs. GitHub](https://web.archive.org/web/20240331181506/https://about.gitlab.com/competition/github/)をチェック
+  - 世の中には数多くの [DevOps ツール](https://about.gitlab.com/why-gitlab/)が存在します。DevOps ライフサイクル全体をカバーする単一のアプリケーションである GitLab は、DevOps ツールチェーンの構築に必要な多数のツールを選定・連携・習得・保守する負担を解消できます。ただし、ここに記載されているあらゆるツールの全機能を網羅していると主張しているわけではありません。各 DevOps ツールをクリックして GitLab との比較を確認してください。また、競合インテリジェンスプラットフォームの [Crayon](https://app.crayon.co/intel/gitlab/battlecards/) にも忘れずにログインし、最新の競合優位性情報を確認しておきましょう。
+- **GitLab vs. GitHub (資料 - 動画 - 3 分)**
+  - いいえ、私たちは同じ会社ではありません！[GitLab vs. GitHub](https://www.youtube.com/watch?v=s8DCpG1PeaU) の短い YouTube 動画で基本的な違いを押さえましょう。
+  - [GitLab vs. GitHub](https://web.archive.org/web/20240331181506/https://about.gitlab.com/competition/github/) を確認する
 - **Azure DevOps**
-  - [GitLab vs. Azure DevOps](https://about.gitlab.com/why-gitlab/)をチェック
-- **アクティビティ: 友達に電話: 競合 (課題 - 45 分 - 10 ポイント - 事前作業)**
-  - GitLab の経験豊富なセールスプロフェッショナル（個人の貢献者またはピープルマネージャー）3 人と話し、競合に成功裏に勝つためのヒントとコツを尋ねてください。電話からメモを取り、各会話から学んだ 1 〜 2 つのことを [Google フォーム](https://docs.google.com/forms/d/e/1FAIpQLSdCwvGRS_-fV9J57KGYIjkXNEUHDigKoPXss-kf9r3Zjozo9w/viewform?usp=sf_link)に簡潔にまとめて課題を提出してください。
-- **クイズ: 競合 (課題 - 5 ポイント - 事前作業)**
-この短い[クイズ](https://docs.google.com/forms/d/e/1FAIpQLSc6-LgwwSBBnsXDn1spi68FCseBY8OjP0rur_DKqa9RmEwQIg/viewform)の質問に回答してください。このクイズの情報は、[競合インテリジェンス](/handbook/marketing/product-and-technical-marketing/product-and-solution-marketing/competitive-intelligence/)と [DevOps ツールの全体像](https://about.gitlab.com/why-gitlab/)のハンドブックページでカバーされています。
+  - [GitLab vs. Azure DevOps](https://about.gitlab.com/why-gitlab/) を確認する
+- **アクティビティ: 同僚に聞いてみよう（Phone-A-Friend）: 競合対策 (課題 - 45 分 - 10 ポイント - 事前課題)**
+  - GitLab で経験を積んだ営業メンバー（個人コントリビューターまたはピープルマネージャー）3 名と話し、競合に競り勝つための実践的なコツや秘訣を聞いてみてください。会話のメモを取り、それぞれの対話から学んだことを 1 〜 2 点ずつ簡潔にまとめて [Google フォーム](https://docs.google.com/forms/d/e/1FAIpQLSdCwvGRS_-fV9J57KGYIjkXNEUHDigKoPXss-kf9r3Zjozo9w/viewform?usp=sf_link)から提出してください。
+- **クイズ: 競合 (課題 - 5 ポイント - 事前課題)**
+こちらの短い[クイズ](https://docs.google.com/forms/d/e/1FAIpQLSc6-LgwwSBBnsXDn1spi68FCseBY8OjP0rur_DKqa9RmEwQIg/viewform)に回答してください。出題範囲の内容は、[競合インテリジェンス](/handbook/marketing/product-and-technical-marketing/product-and-solution-marketing/competitive-intelligence/)および [DevOps ツールの全体像](https://about.gitlab.com/why-gitlab/)のページで解説されています。
 
 </details>
 
 <details>
-<summary markdown="span">8. 仕事を遂行するためのツール</summary>
+<summary markdown="span">8. 業務を遂行するためのツール</summary>
 
-### 8. 仕事を遂行するためのツール {#8-tools-to-get-your-job-done}
+### 8. 業務を遂行するためのツール {#8-tools-to-get-your-job-done}
 
-- **GitLab の使用: 基本 (資料 - ハンドブック - 45 分)**
-   -このモジュールには、GitLab を学ぶのに役立つ情報が含まれており、Projects、Issues、Merge Requests、Pipelines、Settings、User & Admin Area を順を追って説明します。Professional Services が顧客に通常提供する Git Basics Training と、GitLab の使用にもっと慣れるのに役立つドキュメントが含まれています。
-   -[Git の基礎で GitLab を学ぶ](https://gitlab-training.gitlab.io/basics/deck/both.html#/1)
+- **GitLab の使い方: 基礎編 (資料 - ハンドブック - 45 分)**
+   -このモジュールには GitLab の習得に役立つ情報がまとまっており、Project、Issue、Merge Request、Pipeline、Settings、User & Admin Area を順を追って学べます。Professional Services がお客様向けに実施している Git 基礎トレーニングや、GitLab の操作に慣れるためのドキュメントが含まれています。
+   -[Git の基礎とともに学ぶ GitLab](https://gitlab-training.gitlab.io/basics/deck/both.html#/1)
    -[GitLab 基礎ガイド](https://docs.gitlab.com/ee/tutorials/)
-   -[GitLab ワークフローの紹介](https://about.gitlab.com/blog/2023/07/27/gitlab-flow-duo/)
-   -[説明テンプレート](https://gitlab.com/help/user/project/description_templates)
+   -[GitLab ワークフロー入門](https://about.gitlab.com/blog/2023/07/27/gitlab-flow-duo/)
+   -[説明テンプレート（Description Templates）](https://gitlab.com/help/user/project/description_templates)
 - **GitLab Tech Stack の詳細 (資料 - ハンドブック - 10 分)**
-  - 事業をスムーズに運営するために [GitLab が使用するすべてのツール](/handbook/business-technology/tech-stack/)を理解するために、ご覧ください。
-- **アクティビティ: あなたには Issue があります！(課題 - 20 分 - 10 ポイント - 事前作業)**
-  - [Sales Enablement Sandbox](https://gitlab.com/gitlab-com/sales-team/sales-enablement-sandbox) プロジェクトを見つけて、ハンドブックページ[「Issue で困らない」](/handbook/marketing/product-and-technical-marketing/product-and-solution-marketing/getting-started/101/)を読んでください。ラベル、期日、ウェイトを含む Issue を作成し、自分自身に割り当ててください。Issue へのリンクを提出して課題を完了してください。Markdown を使用したコーディング方法について詳しく学ぶために、[Markdown シンタックスガイド](https://www.markdownguide.org/basic-syntax/)もご覧ください。Issue やマージリクエストを作成する際にこれは非常に役立ちます。
-- **アクティビティ: Issue 検索とラベルフィルタリングの練習 (課題 - 10 分 - 10 ポイント)**
-  - [ラベルを使用した Issue の検索とフィルタリング](https://gitlab.com/gitlab-org/gitlab-foss/-/labels)を練習してください
-- **LinkedIn プロフィールを更新！(課題 - 30 分 - 10 ポイント - 事前作業)**
-  - 見込み顧客やクライアントに良く見える素晴らしいプロフィールを作成するための[スライドデック](https://drive.google.com/open?id=1UCRF6PC6al8XxT8E_4rDKkQjkW6WGPA6gybWeuRIg7A&authuser=0)をチェックしてください！
-- **Salesforce - 受注登録 (資料 - ハンドブック - 10 分)**
-  - Salesforce で Account、Contact、Opportunity、[Quote](/handbook/sales/field-operations/sales-operations/deal-desk/#zuora-quote-configuration-guide---standard-quotes)を[作成する方法を学ぶ](/handbook/sales/field-operations/order-processing/)。
-- **Reference Edge (資料 - ビデオ - 10 分)**
-  - Reference Edge ソフトウェアは、担当者が現在の機会に最適な利用可能なリファレンスを簡単に見られるように支援します。この新しいツールに関する[ビデオ](/handbook/sales/training/#functional-and-technical-skills--processes)と [PowerPoint](https://docs.google.com/presentation/d/18odHX0PTzifRJaeAr-yxa9jdg1_nw4RYDiBqAkYFAyM/edit?usp=sharing)をチェックしてください。
+  - 円滑な事業運営のために [GitLab が利用している各種ツール](/handbook/business-technology/tech-stack/)を確認しておきましょう。
+- **アクティビティ: Issue を作ってみよう！（You've Got Issues!）(課題 - 20 分 - 10 ポイント - 事前課題)**
+  - [Sales Enablement Sandbox](https://gitlab.com/gitlab-com/sales-team/sales-enablement-sandbox) プロジェクトを開き、ハンドブックページ[「Issue で困らないために（No Tissues with Issues）」](/handbook/marketing/product-and-technical-marketing/product-and-solution-marketing/getting-started/101/)を読んでください。ラベル、期日、ウェイトを設定した Issue を作成し、自分自身を担当者にアサインします。作成した Issue のリンクを提出して課題を完了してください。あわせて [Markdown 記法ガイド](https://www.markdownguide.org/basic-syntax/)にも目を通し、Markdown の書き方を学んでおくと、今後 Issue やマージリクエストを作成する際に大いに役立ちます。
+- **アクティビティ: Issue 検索とラベル絞り込みの練習 (課題 - 10 分 - 10 ポイント)**
+  - [ラベルを使った Issue の検索と絞り込み](https://gitlab.com/gitlab-org/gitlab-foss/-/labels)を練習してください
+- **LinkedIn プロフィールの更新！(課題 - 30 分 - 10 ポイント - 事前課題)**
+  - 見込み客やお客様に好印象を与える魅力的なプロフィールを作成するための[スライドデッキ](https://drive.google.com/open?id=1UCRF6PC6al8XxT8E_4rDKkQjkW6WGPA6gybWeuRIg7A&authuser=0)を確認してください！
+- **Salesforce - 受注処理 (資料 - ハンドブック - 10 分)**
+  - Salesforce での[各種レコードの作成方法](/handbook/sales/field-operations/order-processing/)（Account、Contact、Opportunity、および [Quote](/handbook/sales/field-operations/sales-operations/deal-desk/#zuora-quote-configuration-guide---standard-quotes)）を学びます。
+- **Reference Edge (資料 - 動画 - 10 分)**
+  - Reference Edge は、担当中の商談に最適な導入事例・リファレンス顧客を営業担当者が簡単に見つけられるようにするソフトウェアです。このツールの使い方について、[動画](/handbook/sales/training/#functional-and-technical-skills--processes)と [PowerPoint 資料](https://docs.google.com/presentation/d/18odHX0PTzifRJaeAr-yxa9jdg1_nw4RYDiBqAkYFAyM/edit?usp=sharing)を確認してください。
 
 </details>
 
 <details>
-<summary markdown="span">9. セールスとカスタマーサクセスのサポート</summary>
+<summary markdown="span">9. セールスとカスタマーサクセスのサポート体制</summary>
 
-### 9. セールスとカスタマーサクセスのサポート {#9-sales-and-customer-success-support}
+### 9. セールスとカスタマーサクセスのサポート体制 {#9-sales-and-customer-success-support}
 
-- **製品チーム (資料 - ハンドブック - 60 分)**
-   -[特定の製品](/handbook/product/categories/)について質問があるか、支援が必要な場合に誰に連絡すべきかを確認するために、Product Stages ハンドブックページをレビューしてください。
+- **プロダクトチーム (資料 - ハンドブック - 60 分)**
+   -[特定の製品領域](/handbook/product/categories/)について質問や支援が必要な場合に誰へ連絡すればよいか把握できるよう、Product Stages ハンドブックページを確認してください。
 - **GitLab Legal チーム (資料 - ハンドブック - 10 分)**
-  - Legal/Contract のサポートのために契約リクエストを送信することに慣れてください。[プレゼンテーション](https://docs.google.com/presentation/d/1lesWNvPAFd1B3RuCgKsqQlE85ZEwLuE01QpVAKPhQKw/edit#slide=id.g5d6196cc9d_2_0)、[ビデオ](https://www.youtube.com/watch?v=CIWdsqRX7E0&amp=&feature=youtu.be)、[ハンドブックページ](/handbook/sales/field-operations/order-processing/#process-for-agreement-terms-negotiations-when-applicable-and-contacting-legal)
-  - #legal Slack チャットチャンネルで [Legal Team](/handbook/legal/)に連絡できます。legal Slack チャットチャンネルは、日常的な法的質問のために予約されています。何らかの成果物を必要とするリクエストをする場合、legal Slack チャットチャンネルを使用しないでください。Slack は即時的、非公式なコミュニケーションのために予約されています。また、会社全体で見ることを意図していない機密情報を Slack で共有しないでください、また法的アドバイスを求めるためにそれを使用しないでください。legal@gitlab.com で legal チームにメールを送信できます。
+  - 法務・契約面のサポートを受けるための契約リクエスト申請手順を把握しておきましょう。[プレゼンテーション](https://docs.google.com/presentation/d/1lesWNvPAFd1B3RuCgKsqQlE85ZEwLuE01QpVAKPhQKw/edit#slide=id.g5d6196cc9d_2_0)、[動画](https://www.youtube.com/watch?v=CIWdsqRX7E0&amp=&feature=youtu.be)、および[ハンドブックページ](/handbook/sales/field-operations/order-processing/#process-for-agreement-terms-negotiations-when-applicable-and-contacting-legal)
+  - Slack の #legal チャンネルで [Legal チーム](/handbook/legal/)に連絡できます。#legal チャンネルは日常的なちょっとした法務関連の質問専用です。何らかの成果物の作成を伴う依頼には #legal チャンネルを使用しないでください。Slack は迅速かつカジュアルな連絡の場であるため、全社公開に適さない機密情報を投稿したり、正式な法的助言を求めたりする用途には使わないでください。Legal チームへは legal@gitlab.com 宛てにメールで連絡することもできます。
 - **GitLab Alliances (資料 - ハンドブック - 10 分)**
-  - [ビデオ](https://www.youtube.com/watch?v=Mi3dtKxypkA&feature=youtu.be)を見て、[ハンドブック](/handbook/alliances/)ページと[スライド](https://docs.google.com/presentation/d/1iSW8-h6nVaqIdHm5jJZqRrHMB-GCiOe-9ODFo0oke4E/edit?usp=sharing)をチェックして、私たちが他の会社と協力して、すべてのチームが行っている素晴らしい仕事を外の世界とつなげることで、GitLab の軌道を加速させる方法を理解してください。
+  - [動画](https://www.youtube.com/watch?v=Mi3dtKxypkA&feature=youtu.be)を視聴し、[ハンドブック](/handbook/alliances/)ページと[スライド](https://docs.google.com/presentation/d/1iSW8-h6nVaqIdHm5jJZqRrHMB-GCiOe-9ODFo0oke4E/edit?usp=sharing)を確認して、社内の各チームが生み出している素晴らしい成果を外の世界と結びつけ、パートナー企業との協業によって GitLab の成長をどう加速させているかを理解してください。
 - **GitLab 利用規約 (資料 - ハンドブック - 10 分)**
-  - 以下の[利用規約](https://about.gitlab.com/terms/)は、GitLab.com Web サイト、またはこれらの利用規約を組み込んだ GitLab が所有および運用する他の Web サイト（"ウェブサイト"）のすべての使用に適用されます。これには、ウェブサイト経由で提供されるすべてのコンテンツ、サービス、サポートパッケージが含まれます。ウェブサイトは、ここに含まれるすべての利用規約と、随時 GitLab によってこのウェブサイトで公開される手順を含むがこれに限定されない、すべての他の運用ルール、ポリシー（総称して "契約"）を変更なしで受け入れることを条件として提供されます。
-- **スポンサードマーケティングイベントを見つける場所 (資料 - ハンドブック - 10 分)**
-  - マーケティングイベントをいつどこでホストするかを確認するために、[マーケティング Issue ボード](https://gitlab.com/groups/gitlab-com/marketing/-/boards/933457?&label_name[]=West)をご覧ください。
+  - こちらの[利用規約](https://about.gitlab.com/terms/)は、GitLab.com Web サイト、および本利用規約が組み込まれた GitLab が所有・運営するその他の Web サイト（以下「本 Web サイト」）のすべての利用（本 Web サイトを通じて提供されるあらゆるコンテンツ、サービス、サポートパッケージを含む）に適用されます。本 Web サイトは、本利用規約のすべての条項、ならびに GitLab が本 Web サイト上で随時公開する手順を含むその他のすべての運用ルールおよびポリシー（以下総称して「本契約」）に変更を加えることなく同意することを条件として提供されます。
+- **主催・協賛マーケティングイベントの確認場所 (資料 - ハンドブック - 10 分)**
+  - マーケティングイベントがいつどこで開催されるか確認するには、[マーケティング Issue ボード](https://gitlab.com/groups/gitlab-com/marketing/-/boards/933457?&label_name[]=West)をご覧ください。
 
 </details>
 
@@ -251,17 +251,17 @@ lastmod: "2026-10-30T14:17:26-04:00"
 
 ### 10. GitLab のカスタマーサポートチーム {#10-gitlabs-customer-support-team}
 
-- **GitLab Customer Support ドキュメントのレビュー (資料 - ハンドブック - 5 分)**
-  - GitLab Support Team は、GitLab.com および Self-Managed GitLab 顧客に技術サポートを提供します。Support Team のハンドブックは、私たちの作業プロセスとそれらの背後にある理由を説明する中央リポジトリです。詳細については、[ハンドブック](/handbook/support/)をチェックしてください。
-- **GitLab Customer Support ドキュメントの以下のワークフローのレビュー (資料 - ハンドブック - 15 分)**
-  - サポートの関与を必要とする一般的なリクエストについて私たちと連絡を取る方法の詳細を提供する [GitLab Support との連携](/handbook/support/internal-support/)ページを読んでください。
-    - [サポートチケットと顧客情報](/handbook/support/internal-support/#support-tickets--customer-information)と[よくあるリクエスト](/handbook/support/internal-support/#common-requests)セクションには、頻繁に遭遇する可能性のあるワークフローのリストがあります。
-    - 顧客のためにチケットをエスカレートする必要がある場合に、それを取り巻く期待値を理解するためにこの [Slack ワークフロー](/handbook/support/internal-support/#i-want-to-escalate-a-ticket)をチェックしてください。
-      - サポート体験を評価しようとする見込み顧客に対して従うべき[トライアルと見込み顧客へのサポート](/handbook/support/internal-support/#trials-and-prospect-support)ワークフローを読んでください。
-    - サポートの [internal-requests](https://gitlab.com/gitlab-com/support/internal-requests) プロジェクトに留意してください — 上記のページにリストされている一部のワークフローについては、これに Issue を提出することになります。
-- **Zendesk へのサインアップ (課題 - 5 分 - 10 ポイント - 事前作業)**
-  - すべての GitLab スタッフは、Zendesk で顧客チケットを表示し、サポートチームのためのメモを残せるように、'Light Agent' アカウントをリクエストできます。
-    - これを行うには、[ハンドブック](/handbook/support/internal-support/#requesting-a-zendesk-light-agent-account)で概説されているプロセスに従ってください。アカウントが作成されたら、Okta で割り当てられるまで 24 時間待つ必要があります。Zendesk が割り当てられたら、https://gitlab.zendesk.com/agent で Zendesk にログインできるはずです。
+- **GitLab Customer Support ドキュメントの確認 (資料 - ハンドブック - 5 分)**
+  - GitLab Support Team は、GitLab.com および Self-Managed GitLab のお客様に技術サポートを提供しています。Support Team ハンドブックは、業務プロセスとその背景にある考え方をまとめた一元的な情報源です。詳しくは[ハンドブック](/handbook/support/)をご覧ください。
+- **GitLab Customer Support ドキュメントの主要ワークフローの確認 (資料 - ハンドブック - 15 分)**
+  - Support の関与が必要なよくある依頼での連携方法を詳しくまとめた [GitLab Support との連携](/handbook/support/internal-support/)ページを読んでください。
+    - [サポートチケットと顧客情報](/handbook/support/internal-support/#support-tickets--customer-information)および[よくあるリクエスト](/handbook/support/internal-support/#common-requests)のセクションには、頻繁に遭遇するワークフローが一覧化されています。
+    - お客様のためにチケットをエスカレーションする必要が生じた際の期待値や手順を把握するため、こちらの [Slack ワークフロー](/handbook/support/internal-support/#i-want-to-escalate-a-ticket)を確認しておいてください。
+      - サポート体験の評価を希望する見込み客に対応する際の手順については、[トライアルおよび見込み客へのサポート](/handbook/support/internal-support/#trials-and-prospect-support)ワークフローをお読みください。
+    - Support の [internal-requests](https://gitlab.com/gitlab-com/support/internal-requests) プロジェクトも控えておいてください。上記ページに記載されている一部のワークフローでは、このプロジェクトに Issue を起票して依頼します。
+- **Zendesk へのサインアップ (課題 - 5 分 - 10 ポイント - 事前課題)**
+  - GitLab の全スタッフは、Zendesk 上でお客様のチケットを閲覧し Support チーム向けにメモを残せる「Light Agent」アカウントを申請できます。
+    - 申請にあたっては、[ハンドブック](/handbook/support/internal-support/#requesting-a-zendesk-light-agent-account)に記載されている手順に従ってください。アカウント作成後、Okta で割り当てが反映されるまで 24 時間ほど待つ必要があります。Zendesk が割り当てられると、Zendesk に https://gitlab.zendesk.com/agent からログインできるようになります。
 
 </details>
 
@@ -270,16 +270,16 @@ lastmod: "2026-10-30T14:17:26-04:00"
 
 ### クラス内課題 {#in-class-assignments}
 
-- **エッセンシャル質問エクササイズ (課題 - 30 分 - 10 ポイント - クラス内)**
-  - 小グループで作業して、[添付ドキュメント](https://docs.google.com/document/d/1XvFKnDdueKeUhdk-x9vp9_ASS1rHIPmFhN63z0wlZcs/edit?usp=sharing)の質問に回答してください。
-- **バリューカードエクササイズ - グループアクティビティ (課題 - 30 分 - 10 ポイント - クラス内)**
-  - 小グループで作業して、[添付ドキュメント](https://docs.google.com/document/d/1XvFKnDdueKeUhdk-x9vp9_ASS1rHIPmFhN63z0wlZcs/edit?usp=sharing)を使用して、割り当てられた差別化要素のバリューカードを作成してください。
-- **ディスカバリ質問エクササイズ (課題 - 30 分 - 10 ポイント - クラス内)**
-  - 小グループで作業して、[添付ドキュメント](https://docs.google.com/document/d/1bKe4AGwg1gGhvUqovuQdm3b7y5bQb6EOvu5BxC4ZUSw/edit?usp=sharing)を記入してください。あなたまたはグループの誰かが現在取り組んでいる実際の機会を考え、いくつかの良いディスカバリ質問と予想される回答を書いてください。
-- **防御可能な差別化要素エクササイズ (課題 - 30 分 - 10 ポイント - クラス内)**
-  - 小グループで作業して、防御可能な差別化要素に関する[添付課題](https://docs.google.com/document/d/1V2yMIaHvp_s1RzSlsAR2_AsExSloyLKbVuSlqVkbufg/edit?usp=sharing)を記入してください。
-- **プロのように GitLab を検索 (課題 - 10 分 - 10 ポイント - クラス内)**
-  - GitLab では、ハンドブック、ウェブサイト、GitLab ドキュメントで私たちが行うことを文書化するのが盛んです。これは特定のコンテンツを見つけるのを難しくする可能性があります。Google はすでに私たちのすべての公開向けページをインデックスしており、Google が提供する検索修飾子があり、それが役立ちます。プロのように[検索エンジンをセットアップする方法](/handbook/tools-and-tips/searching/)に関するハンドブックページをご覧ください！
+- **重要質問（Essential Questions）演習 (課題 - 30 分 - 10 ポイント - クラス内)**
+  - 少人数のグループに分かれ、[こちらのドキュメント](https://docs.google.com/document/d/1XvFKnDdueKeUhdk-x9vp9_ASS1rHIPmFhN63z0wlZcs/edit?usp=sharing)の質問に回答してください。
+- **バリューカード演習 - グループワーク (課題 - 30 分 - 10 ポイント - クラス内)**
+  - 少人数のグループに分かれ、[こちらのドキュメント](https://docs.google.com/document/d/1XvFKnDdueKeUhdk-x9vp9_ASS1rHIPmFhN63z0wlZcs/edit?usp=sharing)を使って担当の差別化要素に関するバリューカードを作成してください。
+- **ディスカバリー質問演習 (課題 - 30 分 - 10 ポイント - クラス内)**
+  - 少人数のグループに分かれ、[こちらのドキュメント](https://docs.google.com/document/d/1bKe4AGwg1gGhvUqovuQdm3b7y5bQb6EOvu5BxC4ZUSw/edit?usp=sharing)に記入してください。自分またはグループメンバーが現在担当している実際の商談を題材に、効果的なディスカバリー質問と想定される回答を作成します。
+- **優位性を守れる差別化要素（Defensible Differentiator）演習 (課題 - 30 分 - 10 ポイント - クラス内)**
+  - 少人数のグループに分かれ、他社が追随できない差別化要素に関する[こちらの課題シート](https://docs.google.com/document/d/1V2yMIaHvp_s1RzSlsAR2_AsExSloyLKbVuSlqVkbufg/edit?usp=sharing)に記入してください。
+- **プロ並みに GitLab を検索する (課題 - 10 分 - 10 ポイント - クラス内)**
+  - GitLab では、ハンドブック、Web サイト、GitLab ドキュメントにあらゆる情報を徹底して文書化しているため、目的のコンテンツを探し出すのが難しいことがあります。Google は公開ページをすべてインデックスしており、Google の検索演算子を活用すると効率よく探せます。[プロ並みに検索エンジンを設定する方法](/handbook/tools-and-tips/searching/)をまとめたハンドブックページをぜひご覧ください！
 
 </details>
 
@@ -288,68 +288,68 @@ lastmod: "2026-10-30T14:17:26-04:00"
 
 ### コース評価とフィードバック {#course-evaluation--feedback}
 
-- すべての参加者には、この[簡単なサーベイ](https://docs.google.com/forms/d/e/1FAIpQLSch3PLSzmoPUCSyhHUVwUfFSSPwiVGl2lAhRIc_bCmqZ6us6g/viewform?usp=sf_link)を受けて、私たちがどのように改善できるかを知らせていただくようお願いしています。
+- 今後の改善に活かすため、受講者の皆さん全員に[こちらの簡単なアンケート](https://docs.google.com/forms/d/e/1FAIpQLSch3PLSzmoPUCSyhHUVwUfFSSPwiVGl2lAhRIc_bCmqZ6us6g/viewform?usp=sf_link)へのご協力をお願いしています。
 
 </details>
 
-## カスタマーサクセス Quick Start - 役割ベースのカリキュラム {#customer-success-quick-start---role-based-curriculum}
+## カスタマーサクセス Quick Start - ロール別カリキュラム {#customer-success-quick-start---role-based-curriculum}
 
 <details>
 <summary markdown="span">テクニカルディープダイブ (SA、CSM、PSE のみ</summary>
 
 ### 12. テクニカルディープダイブ (SA、CSM、PSE のみ) {#12-technical-deep-dive-sa-csm-and-pse-only}
 
-- **GitLab Ultimate デモ (資料 - ビデオ - 60 分)**
-   -[GitLab Ultimate デモ](https://chorus.ai/meeting/1837148?tab=summary&call=5E63AE4EDCAD4960A59BEBBEF4CEE1BF)をレビューしてください
+- **GitLab Ultimate デモ (資料 - 動画 - 60 分)**
+   -[GitLab Ultimate デモ](https://chorus.ai/meeting/1837148?tab=summary&call=5E63AE4EDCAD4960A59BEBBEF4CEE1BF)を視聴してください
 - **Auto DevOps (資料 - GitLab Docs - 15 分)**
-   -Auto DevOps は、アプリケーションを自動的に検出、ビルド、テスト、デプロイ、監視できる、事前定義された CI/CD 構成を提供します。CI/CD のベストプラクティスとツールを活用し、Auto DevOps は、成熟したモダンなソフトウェア開発ライフサイクルのセットアップと実行を簡素化することを目指します。
-   -[Auto DevOps の GitLab ドキュメント](https://docs.gitlab.com/ee/topics/autodevops/)をレビューしてください
+   -Auto DevOps は、アプリケーションの検出、ビルド、テスト、デプロイ、モニタリングを自動化する定義済みの CI/CD 設定を提供します。CI/CD のベストプラクティスとツールを活用し、成熟したモダンなソフトウェア開発ライフサイクルの構築と運用を簡素化します。
+   -[Auto DevOps の GitLab ドキュメント](https://docs.gitlab.com/ee/topics/autodevops/)を確認してください
 - **GitLab API (資料 - GitLab Doc - 15 分)**
-   -シンプルで強力な API を介して GitLab を自動化します。
-   -[API の GitLab ドキュメント](https://docs.gitlab.com/ee/api/)をレビューしてください
-- **アジャイル開発のための GitLab (資料 - 30 分)**
-   -アジャイル開発は、プロジェクトの提供を合理化および加速するための反復的、増分的、リーンなアプローチです。GitLab がアジャイル方法論をサポートするかどうか疑問に思ったことはありますか？GitLab の使用を検討している場合、その機能がアジャイルアーティファクトとどのように対応するかが明白でないかもしれませんので、ブログと GitLab Agile Planning ページで詳しく説明しています。
-   -[会社ウェブサイトのアジャイルデリバリーページ](https://about.gitlab.com/solutions/agile-delivery/)をレビューしてください
-   -[アジャイルに関するブログ](https://about.gitlab.com/blog/2018/03/05/gitlab-for-agile-software-development/)をレビューしてください
-- **GitLab Runner (資料 - GitLab Docs、スライド、ビデオ - 60 分)**
-   -GitLab Runner は、ジョブを実行し、結果を GitLab に送り返すために使用されるオープンソースプロジェクトです。GitLab に含まれるオープンソースの継続的インテグレーションサービスである GitLab CI と組み合わせて使用され、ジョブを調整します。以下は、スライド、ビデオプレゼンテーション、および GitLab Runner に関する追加情報です。
+   -シンプルかつ強力な API を使って GitLab を自動化します。
+   -[API の GitLab ドキュメント](https://docs.gitlab.com/ee/api/)を確認してください
+- **アジャイル開発における GitLab 活用 (資料 - 30 分)**
+   -アジャイル開発は、反復的・漸進的かつリーンなアプローチによってプロジェクトのデリバリーを効率化し加速する手法です。GitLab がアジャイル開発手法に対応しているか気になったことはありませんか？GitLab の導入を検討している方にとって、各機能がアジャイルのどの要素に対応するのか一見わかりにくい場合があるため、ブログ記事と GitLab Agile Planning ページでわかりやすく解説しています。
+   -[公式サイトのアジャイルデリバリーページ](https://about.gitlab.com/solutions/agile-delivery/)を確認してください
+   -[アジャイル開発に関するブログ記事](https://about.gitlab.com/blog/2018/03/05/gitlab-for-agile-software-development/)を確認してください
+- **GitLab Runner (資料 - GitLab Docs、スライド、動画 - 60 分)**
+   -GitLab Runner は、ジョブを実行して結果を GitLab に返すオープンソースプロジェクトです。GitLab に内蔵されたオープンソースの継続的インテグレーションサービスである GitLab CI と連携してジョブを制御します。以下にスライド、解説動画、および GitLab Runner に関する関連資料をまとめています。
    -[GitLab Runner ドキュメント](https://docs.gitlab.com/runner/)
    -[GitLab Runner 詳細解説スライド](https://docs.google.com/presentation/d/1OhQllwfVNSbWymjf5MCxgWG86FnxjvqLUjL-8sQgZTg/edit#slide=id.g2823c3f9ca_0_9)
    -[GitLab Runner 詳細解説の録画](https://drive.google.com/file/d/1QdgNLxepxiNwUwykhOX6DBmUMp067ooQ/view)
-- **GitLab リファレンスアーキテクチャと GitLab GEO (資料 - 20 分)**
-   -GitLab リファレンスアーキテクチャと Geo レプリケーションの概要を確認し、Solution Architect Manager の Brian Wald による詳しい説明を聞いてください。
+- **GitLab リファレンスアーキテクチャと GitLab Geo (資料 - 20 分)**
+   -GitLab リファレンスアーキテクチャと Geo レプリケーションの概要を確認したうえで、Solution Architect Manager の Brian Wald によるわかりやすい解説を視聴してください。
    -[GitLab リファレンスアーキテクチャ](https://docs.gitlab.com/ee/administration/reference_architectures/)
-   -[GitLab 高可用性と Geo のオプションに関するビデオ](https://youtu.be/fji7nvmOHNQ)
-- **アクティビティ: GitLab をインストールしましょう！(資料 - ハンドブック - 60 分)**
-   -以下のリンクで言及されているインストールオプションの 1 つを選択してください。インストールしたら、いくつかのテストデータを入力してください。必ず以下を含めてください: いくつかのテストデータの入力: ユーザーアカウント、プロジェクト、Issue。
-   -[GitLab のインストールに関するページ](https://about.gitlab.com/install/)をレビューしてください
-- **アクティビティ: GitLab Runner をインストールしましょう！(資料 - ハンドブック - 60 分)**
-   -以下のリンクで言及されているインストールオプションの 1 つを選択してください。executor とそれらが解決するさまざまなユースケースに慣れてください。
-   -[GitLab Runner に関するページ](https://docs.gitlab.com/runner/install/)をレビューしてください
+   -[GitLab 高可用性（HA）および Geo オプションの解説動画](https://youtu.be/fji7nvmOHNQ)
+- **アクティビティ: GitLab をインストールしてみよう！(資料 - ハンドブック - 60 分)**
+   -以下のリンク先に記載されているインストール方法の中から 1 つを選んでインストールしてください。インストールが完了したら、ユーザーアカウント、プロジェクト、Issue などのテストデータをひととおり投入してみてください。
+   -[GitLab インストールページ](https://about.gitlab.com/install/)を確認してください
+- **アクティビティ: GitLab Runner をインストールしてみよう！(資料 - ハンドブック - 60 分)**
+   -以下のリンク先に記載されているインストール方法の中から 1 つを選んでインストールしてください。各種 Executor の仕組みと、それぞれがどのようなユースケースに適しているかを把握しましょう。
+   -[GitLab Runner インストールページ](https://docs.gitlab.com/runner/install/)を確認してください
 - **Kubernetes 101 (資料 - 13 時間)**
-   -Kubernetes (k8s) の基礎を理解することが不可欠です。既存の Kubernetes 経験に基づいて、最初のコース「Kubernetes for the Absolute Beginner」(6 時間) または「Learn DevOps: the Complete Kubernetes Course」(13 時間) のいずれかを受講してください。
-- **リソース (オプション資料)
-   -これらの [AWS と CI のリファレンス](https://docs.google.com/document/d/1bB7vlefsD_jwVgRxwaGuc8-AmR5sMyGSssS_alkNxuc/edit)をブックマーク
-   -これらの[マーケティングデモ](/handbook/marketing/product-and-technical-marketing/product-and-solution-marketing/demo/)をブックマーク
+   -Kubernetes (k8s) の基礎を理解しておくことは不可欠です。これまでの Kubernetes の経験に応じて、「Kubernetes for the Absolute Beginner」（6 時間）または「Learn DevOps: the Complete Kubernetes Course」（13 時間）のいずれかを受講してください。
+- **リソース (任意資料)
+   -[AWS と CI に関するリファレンス資料](https://docs.google.com/document/d/1bB7vlefsD_jwVgRxwaGuc8-AmR5sMyGSssS_alkNxuc/edit)をブックマーク
+   -[マーケティングデモ集](/handbook/marketing/product-and-technical-marketing/product-and-solution-marketing/demo/)をブックマーク
 
 </details>
 
 <details>
-<summary markdown="span">統合 (SA、CSM、PSE のみ)</summary>
+<summary markdown="span">インテグレーション (SA、CSM、PSE のみ)</summary>
 
-### 13. 統合 (SA、CSM、PSE のみ) {#13-integrations-sa-csm-and-pse-only}
+### 13. インテグレーション (SA、CSM、PSE のみ) {#13-integrations-sa-csm-and-pse-only}
 
 - **カテゴリの概要**
-  - GitLab のビジョンは、DevOps ツールチェーンのすべての部分に対する最良の単一アプリケーションになることです。ただし、一部の顧客は私たちの組み込み機能以外のツールを使用しており、私たちはそれらの決定を尊重します。Integrations カテゴリは、特にそれらの顧客により良いサービスを提供するために作成されました。現在、GitLab はさまざまな外部システムと統合する [30 以上のプロジェクトサービス](https://docs.gitlab.com/ee/user/project/integrations/)を提供しています。Integrations は GitLab にとって優先度が高く、Integrations カテゴリは、主要なサードパーティのシステムやサービスとの統合を開発し、保守するために設立されました。
+  - GitLab のビジョンは、DevOps ツールチェーンのあらゆる領域を担う最良の単一アプリケーションになることです。一方で、標準機能以外の外部ツールを併用しているお客様もいらっしゃり、私たちはその選択を尊重しています。Integrations カテゴリは、そうしたお客様をより手厚く支援するために設けられました。現在 GitLab は、多様な外部システムと連携できる [30 種類以上のプロジェクト連携機能](https://docs.gitlab.com/ee/user/project/integrations/)を提供しています。外部連携は GitLab にとって優先度の高い領域であり、主要なサードパーティシステム・サービスとの連携機能を開発・保守するために Integrations カテゴリが確立されています。
 - **Jira**
-  - GitLab Issues は、アイデアを議論し、作業を計画し、追跡するための強力なツールです。ただし、多くの組織がこれらの目的で Jira を使用しており、Jira に組み込まれた広範なデータとビジネスプロセスを持っています。コンテンツとプロセスを Jira から GitLab Issues に常に移行できますが、Jira の使用を続けることもでき、私たちの[統合](https://docs.gitlab.com/ee/integration/jira/)を介して GitLab と一緒に使用できます。Jira との統合のビデオデモンストレーションについては、[Jira の Issue と連携した GitLab ワークフロー](https://youtu.be/fWvwkx5_00E)をご覧ください
+  - GitLab Issue はアイデアの議論や作業の計画・追跡に威力を発揮するツールですが、多くの組織では長年 Jira を利用しており、膨大なデータや業務プロセスが Jira 上に構築されています。もちろん Jira から GitLab Issue へコンテンツやプロセスを移行することも可能ですが、[Jira 連携機能](https://docs.gitlab.com/ee/integration/jira/)を活用して Jira を使い続けながら GitLab と併用することもできます。Jira 連携のデモ動画については、[Jira の課題と連携した GitLab ワークフロー](https://youtu.be/fWvwkx5_00E)をご覧ください。
 - **Jenkins**
-  - GitLab の [Jenkins 統合](https://docs.gitlab.com/ee/integration/jenkins.html)を使用すると、リポジトリにコードをプッシュしたとき、またはマージリクエストが作成されたときに Jenkins ビルドをトリガーできます。さらに、マージリクエストウィジェットおよびプロジェクトのホームページにパイプラインステータスを表示します。[Jira の Issue と Jenkins パイプラインと連携した GitLab ワークフロー](https://youtu.be/Jn-_fyra7xQ)と [Jenkins から GitLab への移行](https://youtu.be/RlEVGOpYF5Y)のビデオも利用できます。
+  - GitLab の [Jenkins 連携](https://docs.gitlab.com/ee/integration/jenkins.html)を使うと、リポジトリへのコードプッシュ時やマージリクエスト作成時に Jenkins のビルドをトリガーできます。さらに、マージリクエストのウィジェットやプロジェクトのホームページ上にパイプラインのステータスを表示できます。[Jira の課題および Jenkins パイプラインと連携した GitLab ワークフロー](https://youtu.be/Jn-_fyra7xQ)や [Jenkins から GitLab への移行](https://youtu.be/RlEVGOpYF5Y)に関する動画も公開されています。
 - **GitHub**
-  - GitLab は GitHub のパイプラインステータスを更新するための統合を提供します。これは、CI/CD のみに GitLab を使用している場合に特に役立ちます。このプロジェクト統合は、[インスタンス全体の GitHub 統合](https://docs.gitlab.com/ee/user/project/import/github.html#mirroring-and-pipeline-status-sharing)とは別であり、[GitHub インポート](https://docs.gitlab.com/ee/integration/github.html)で自動的に構成されます。
+  - GitLab には、GitHub 上にパイプラインのステータスを反映する連携機能があり、CI/CD のみに GitLab を利用する場合に特に便利です。このプロジェクト単位の連携は[インスタンス全体の GitHub 連携](https://docs.gitlab.com/ee/user/project/import/github.html#mirroring-and-pipeline-status-sharing)とは別のもので、[GitHub インポート](https://docs.gitlab.com/ee/integration/github.html)の実行時に自動設定されます。
 - **OAuth 2 認証サービスプロバイダーとしての GitLab (資料 - GitLab Docs - 60 分)**
-   -OAuth は、リソースオーナーに代わってサーバーリソースへの「セキュアな委任アクセス」をクライアントアプリケーションに提供します。実際、OAuth により、認証サーバーがリソースオーナーまたはエンドユーザーの承認を得て、サードパーティクライアントにアクセストークンを発行できます。
-   -[GitLab を OAuth 認証サービスプロバイダーとして使用する方法](https://docs.gitlab.com/ee/integration/oauth_provider.html)を学ぶには、このページをレビューしてください
+   -OAuth は、リソースオーナーに代わってサーバーリソースへの「セキュアな委任アクセス」をクライアントアプリケーションに提供する仕組みです。リソースオーナー（またはエンドユーザー）の承認のもと、認可サーバーからサードパーティのクライアントへアクセストークンを発行できます。
+   -[GitLab を OAuth 認証サービスプロバイダーとして利用する方法](https://docs.gitlab.com/ee/integration/oauth_provider.html)について、こちらのドキュメントを確認してください
 
 </details>
 
@@ -358,66 +358,66 @@ lastmod: "2026-10-30T14:17:26-04:00"
 
 ### 14. SA のみ: デモ環境のセットアップ {#14-sas-only-set-up-your-demo-environment}
 
-- **アクティビティ: GitLab.com のすべての機能を有効にするための Gold レベルアクセスの取得 (課題 - 15 分 - 10 ポイント)**
-   -[リクエストの例](https://gitlab.com/gitlab-com/support/internal-requests/issues/310)
-- **アクティビティ: gitlabdemo.com にデモアカウントを作成 (課題 - 10 ポイント)**
-  - Okta を使用して GitLab 認証情報でログインします。ログイン後、GitLab グループが自動的に作成され、[Cloud Sandbox](https://gitlabsandbox.cloud)でアクセス可能になります。そこから、このグループは将来のデモプロジェクトのための基盤として機能します。デモシステムの概要については、[Demo Systems ハンドブックページ](/handbook/customer-experience/demo-systems/)をレビューしてください。Cloud Sandbox の概要については、[Sandbox Cloud Realm ハンドブックページ](/handbook/company/infrastructure-standards/realms/sandbox/)をレビューしてください。
-- **アクティビティ: スタンバイデモプロジェクトのセットアップ (課題 - 1 日 - 10 ポイント)**
-  - 一日のいつでも、簡単なデモを行うために呼ばれる可能性があり、ポケットに一般的にリクエストされるワークフローを持つスタンバイプロジェクトを持っていると役立ちます。
-  - スタンバイプロジェクトの作成について、チームのメンバーとペアになってください。ボーナス - スタンバイプロジェクトを作成するときに、ストーリーテリングのアイデアでコラボレーションしてください。
-  - 馴染みのあるフレームワークと言語でプロジェクトを作成します。プロジェクトに以下の機能を追加します:
-    - アプリケーションをコンテナ化し、コンテナレジストリにプッシュ
-    - GitLab Kubernetes 統合を有効にし、[デモクラスターに接続](/handbook/customer-experience/demo-systems/tutorials/getting-started/configuring-group-cluster/)
-    - プロジェクトにユニットテストを追加し、[ユニットテストレポート](https://docs.gitlab.com/ee/ci/testing/unit_test_reports.html)を含める
-    - コードベースの脆弱性を特定するための[静的解析](https://docs.gitlab.com/ee/user/application_security/sast/)を追加
-    - プロジェクトの依存関係の脆弱性を特定するための[依存関係スキャン](https://docs.gitlab.com/ee/user/application_security/dependency_scanning/)を追加
-    - [複数の承認ルール](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/rules.html)とレビューゲーティングメカニズムを追加
-    - [保護ブランチ](https://docs.gitlab.com/ee/user/project/repository/branches/protected.html)を有効化
-    - [ワークフロー付きの Issue ボード](https://docs.gitlab.com/ee/user/project/issue_board.html)を作成
-- **アクティビティ: デモを提供 (課題 - 60 分 - 10 ポイント)**
-   -以下の SA Bootcamp のデモシナリオで、選択したショートデモを提供してください。Jenkins と Jira、および関連する GitLab.com プロジェクトへのアクセスは、[1Password 内の SA Vault](https://docs.google.com/document/d/1tIaZUU5YYyQtvQwZ2EOpeCoIK2TGDHbVfJv7jbAI0kk/edit)で利用できます
-   -マネージャーとオンボーディングバディを必ず招待してください。
-   -以下の録画されたシナリオを以下の [Google Drive フォルダー](https://drive.google.com/drive/folders/1EIN5iZnTWVUvWOsdCNkINIWOBfPGe4Bz)にアップロードしてください
-- **オプション: Sandbox Cloud 環境にサインアップ**
-  - [Sandbox Cloud](/handbook/company/infrastructure-standards/realms/sandbox/)は、AWS または GCP 環境のための自動プロビジョニングプラットフォームです。これらの環境は、デモ / サンドボックス / テスト目的に役立ち、GitLab によって支払われます。
+- **アクティビティ: GitLab.com の全機能を利用するための Gold レベルアクセス権の取得 (課題 - 15 分 - 10 ポイント)**
+   -[申請例](https://gitlab.com/gitlab-com/support/internal-requests/issues/310)
+- **アクティビティ: gitlabdemo.com でデモアカウントを作成 (課題 - 10 ポイント)**
+  - Okta 経由で GitLab の認証情報を使ってログインします。ログインすると自動的に GitLab グループが作成され、[Cloud Sandbox](https://gitlabsandbox.cloud) からアクセスできるようになります。以降、このグループをデモプロジェクト用のベースとして活用できます。デモシステム全体の概要は [Demo Systems ハンドブックページ](/handbook/customer-experience/demo-systems/)を、Cloud Sandbox の概要は [Sandbox Cloud Realm ハンドブックページ](/handbook/company/infrastructure-standards/realms/sandbox/)を確認してください。
+- **アクティビティ: 常備用（スタンバイ）デモプロジェクトの構築 (課題 - 1 日 - 10 ポイント)**
+  - 日々の業務では急遽デモを依頼される場面もあるため、よく要望されるワークフローを組み込んだスタンバイ用のデモプロジェクトをいつでも使えるよう手元に用意しておくと重宝します。
+  - チームメンバーとペアを組んでスタンバイプロジェクトを作成しましょう。ボーナス: 作成しながら、効果的なストーリーテリングの構成も一緒に練ってみてください。
+  - 使い慣れたフレームワークと言語でプロジェクトを作成し、以下の機能を追加します:
+    - アプリケーションをコンテナ化し、Container Registry にプッシュする
+    - GitLab Kubernetes 連携を有効にし、[デモ用クラスターに接続](/handbook/customer-experience/demo-systems/tutorials/getting-started/configuring-group-cluster/)する
+    - プロジェクトにユニットテストを追加し、[ユニットテストレポート](https://docs.gitlab.com/ee/ci/testing/unit_test_reports.html)を組み込む
+    - コードベースの脆弱性を検出する[静的解析（SAST）](https://docs.gitlab.com/ee/user/application_security/sast/)を追加する
+    - プロジェクトの依存関係の脆弱性を検出する[依存関係スキャン](https://docs.gitlab.com/ee/user/application_security/dependency_scanning/)を追加する
+    - [複数の承認ルール](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/rules.html)とレビューのゲート制御を設定する
+    - [保護ブランチ](https://docs.gitlab.com/ee/user/project/repository/branches/protected.html)を有効にする
+    - [ワークフロー付きの Issue ボード](https://docs.gitlab.com/ee/user/project/issue_board.html)を作成する
+- **アクティビティ: デモの実演 (課題 - 60 分 - 10 ポイント)**
+   -SA Bootcamp のデモシナリオの中から好きなテーマを選び、短いデモを実演してください。Jenkins、Jira、および関連する GitLab.com プロジェクトへのアクセス情報は [1Password 内の SA Vault](https://docs.google.com/document/d/1tIaZUU5YYyQtvQwZ2EOpeCoIK2TGDHbVfJv7jbAI0kk/edit) に格納されています
+   -必ずマネージャーとオンボーディングバディを招待してください。
+   -録画したデモをこちらの [Google Drive フォルダ](https://drive.google.com/drive/folders/1EIN5iZnTWVUvWOsdCNkINIWOBfPGe4Bz)にアップロードしてください
+- **任意: Sandbox Cloud 環境へのサインアップ**
+  - [Sandbox Cloud](/handbook/company/infrastructure-standards/realms/sandbox/) は、AWS または GCP 環境を自動プロビジョニングできるプラットフォームです。デモ、サンドボックス、検証用途に便利で、費用は GitLab が負担します。
 
 </details>
 
 <details>
-<summary markdown="span">CSM のみ: 完了する認定とライフサイクルプロセス</summary>
+<summary markdown="span">CSM のみ: 取得すべき認定資格とライフサイクルプロセス</summary>
 
-### 15. CSM のみ: 完了する認定とライフサイクルプロセス {#15-csms-only-certifications-to-complete-and-lifecycle-processes}
+### 15. CSM のみ: 取得すべき認定資格とライフサイクルプロセス {#15-csms-only-certifications-to-complete-and-lifecycle-processes}
 
-#### 認定 {#certifications}
+#### 認定資格 {#certifications}
 
 1. サクセスプラン
-1. エグゼクティブビジネスレビュー
+1. エグゼクティブビジネスレビュー（EBR）
 
 #### 顧客オンボーディング {#customer-onboarding}
 
-- **顧客オンボーディング (資料 - ハンドブックとビデオ - 60 分)**
-  - 顧客のオンボーディングは 45 日間です。Customer Success Manager と Professional Services Engineer は、適切な場合 Solutions Architect と Strategic Account Leader/Account Manager のサポートを受けながら、オンボーディングプロセス全体を通じて密に協力する必要があります。顧客キックオフは顧客のジャーニーで重要な瞬間です。以下は、顧客とやり取りを始める準備をする際に慣れておくべきリソースです。
+- **顧客オンボーディング (資料 - ハンドブックと動画 - 60 分)**
+  - 顧客オンボーディングの期間は 45 日間です。Customer Success Manager と Professional Services Engineer は、必要に応じて Solutions Architect や Strategic Account Leader / Account Manager の協力を得ながら、オンボーディング期間を通じて緊密に連携する必要があります。顧客キックオフはカスタマージャーニーの中でも特に重要な節目です。お客様とのやり取りを始める準備として、以下のリソースを熟読しておきましょう。
   - [顧客オンボーディング](/handbook/customer-experience/csm/onboarding/)
-  - [Customer Success での Gainsight の使用](/handbook/customer-experience/csm/gainsight/)
+  - [Customer Success における Gainsight の活用](/handbook/customer-experience/csm/gainsight/)
   - [顧客オンボーディングダッシュボード](https://gitlab--jbcxm.na129.visual.force.com/apex/GainsightNXT?sfdc.tabName=01r4M000000wqZv#home%2358502af5-e7c2-4cbd-8645-d612b74424ff)
-- **アクティビティ: 顧客キックオフコールの録画 (課題 - 60 分 - 10 ポイント)**
-   -Zoom を使用して、短いモック顧客キックオフコールを録画してください。マネージャーとオンボーディングバディを必ず招待してください。
-   -[コールのルーブリック](https://docs.google.com/forms/d/e/1FAIpQLSeZgqf6cU0rR0wvoOneGGh0jNaC0PXCzN5TEf_IBbBn80VxfQ/viewform)
+- **アクティビティ: 模擬顧客キックオフコールの録画 (課題 - 60 分 - 10 ポイント)**
+   -Zoom を使って短い模擬顧客キックオフコールを実施し、録画してください。必ずマネージャーとオンボーディングバディを招待してください。
+   -[コールの評価ルーブリック](https://docs.google.com/forms/d/e/1FAIpQLSeZgqf6cU0rR0wvoOneGGh0jNaC0PXCzN5TEf_IBbBn80VxfQ/viewform)
 
 </details>
 
 <details>
-<summary markdown="span">PSE のみ: 作業範囲記述書</summary>
+<summary markdown="span">PSE のみ: 作業範囲記述書（SOW）</summary>
 
-### 16. PSE のみ: 作業範囲記述書 {#16-pses-only-statement-of-work}
+### 16. PSE のみ: 作業範囲記述書（SOW） {#16-pses-only-statement-of-work}
 
 - **作業範囲記述書 (SOW) プロセス (資料 - ハンドブック - 20 分)**
-  - SOW 作成プロセスをレビューし、Professional Services SOW の作成の詳細について以下のリファレンスデックをレビューしてください。
+  - SOW の作成プロセスを確認し、以下のリファレンスデッキで Professional Services の SOW 作成手順の詳細を確認してください。
   - [SOW のワークフロー](/handbook/customer-experience/professional-services-engineering/selling/)
   - [SOW 作成手順](https://docs.google.com/presentation/d/1ro9wlLHsoOMC-iYJpxy_RTCD4PfjDFZEdbuMyDD6WOk/edit#slide=id.g2823c3f9ca_0_9)
-- **アクティビティ: モック SOW の作成 (課題 - 60 分 - 10 ポイント)**
-   -以下の計算機とそのページの自動 SOW 作成機能を使用してモック SOW を作成してください。これは 1000 ユーザー向けです。見込み顧客は AWS 上の HA デプロイメント、20 人向けの管理者トレーニング、60 人向けの CI/CD トレーニング、既存の SVN システムからの既存データの移行（これに $15K かかると想定）を望んでいます。完了したら、作成した Google ドキュメントのリンクをマネージャーに送信してください。
-   -[GitLab サービス計算ツール](https://services-calculator.gitlab.io/)注: 計算機がまだ WIP のため、SOW にエラーがある場合があります
-  - 多くの SOW の例は [Google Drive フォルダー](https://drive.google.com/drive/folders/1J1HqK6lh36UYLnyRcpe3u-Hpl5xSy0Vp)にあります
+- **アクティビティ: 模擬 SOW の作成 (課題 - 60 分 - 10 ポイント)**
+   -以下の計算ツールと同ページ内の自動 SOW 生成機能を使って模擬 SOW を作成してください。想定条件は 1,000 ユーザー規模の見込み客で、AWS 上での HA 構成デプロイ、20 名向けの管理者トレーニング、60 名向けの CI/CD トレーニング、および既存 SVN システムからのデータ移行（費用は $15K と仮定）を希望しています。完成したら、作成した Google ドキュメントのリンクをマネージャーに送付してください。
+   -[GitLab Services Calculator](https://services-calculator.gitlab.io/)（注: 計算ツールはまだ開発途上（WIP）のため、生成される SOW に一部誤りが含まれる場合があります）
+  - 実際の SOW のサンプルは [Google Drive フォルダ](https://drive.google.com/drive/folders/1J1HqK6lh36UYLnyRcpe3u-Hpl5xSy0Vp)に多数格納されています
 
 </details>

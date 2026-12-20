@@ -1,5 +1,5 @@
 ---
-title: "ソーシャルメディアでのデベロッパーアドボカシー"
+title: "ソーシャルメディアにおける Developer Advocacy"
 upstream_path: /handbook/marketing/developer-relations/developer-advocacy/social-media/
 upstream_sha: "4246c71d16beefada2a847b698b152ff280860c5"
 translated_at: "2026-09-11T21:16:35+00:00"
@@ -10,7 +10,7 @@ lastmod: "2026-09-11T11:28:52-04:00"
 
 ## はじめに {#introduction}
 
-デベロッパーアドボカシーは、ソーシャルメディアとコミュニティエンゲージメントを通じてソートリーダーシップを構築します。ここで共有するヒントと戦略は、チームメンバーやより広いコミュニティが、GitLab のエバンジェリスト・アドボケイトとして自分自身のプロフィールを構築するために使用できます。
+Developer Advocacy は、ソーシャルメディアとコミュニティエンゲージメントを通じてソートリーダーシップを構築します。ここで共有するヒントと戦略は、チームメンバーやより広いコミュニティが、GitLab のエバンジェリスト・アドボケイトとして自分自身のプロフィールを構築するために活用できます。
 
 トピック:
 
@@ -22,13 +22,13 @@ lastmod: "2026-09-11T11:28:52-04:00"
 
 ### UTM トラッキング {#utm-tracking}
 
-GitLab のデベロッパーアドボケイトは、[URL のタグ付けと追跡のための UTM](/handbook/marketing/developer-relations/developer-advocacy/#utms-for-url-tagging-and-tracking) を追加して、コンテンツ共有のパフォーマンスに関する分析と知見を提供することが推奨されます。この方法は、[KPI メトリクス](/handbook/marketing/developer-relations/content-effectiveness/)の検証に役立ちます。
+GitLab の Developer Advocate には、共有したコンテンツの成果に関する分析と知見を得るため、[URL のタグ付けと追跡のための UTM](/handbook/marketing/developer-relations/developer-advocacy/#utms-for-url-tagging-and-tracking) を追加することが推奨されます。この方法は、[KPI メトリクス](/handbook/marketing/developer-relations/content-effectiveness/)の検証に役立ちます。
 
 ## ターゲットプラットフォーム {#target-platforms}
 
 LinkedIn は、コンテンツ配信、リリースエバンジェリズム、顧客エンゲージメントの主要なターゲットプラットフォームです。
 
-> 注: 2024 年の Twitter/X のプラットフォーム変更と、それに伴うコンテンツエンゲージメントの欠如により、私たちは FY25Q4 でデベロッパーアドボケイト向けのプラットフォームとしての Twitter/X を非優先化しました。
+> 注: 2024 年の Twitter/X のプラットフォーム変更と、それに伴うエンゲージメントの低下を受け、FY25Q4 に Developer Advocate 向けプラットフォームとしての Twitter/X の優先度を下げました。
 
 ソーシャルプラットフォームの評価:
 
@@ -42,11 +42,11 @@ LinkedIn は、コンテンツ配信、リリースエバンジェリズム、�
 #### メッセージのヒント {#message-tips}
 
 - メッセージは短く魅力的に保ちます。複数の文がある場合は、リストに分割します。
-  - 💡 リストマーカーとして絵文字を使います。これは何かを学ぶことを表します。
-  - 🏗 これは、共有して一緒に構築したいもの（例: CI/CD）をユーザーが学ぶことを表します。
-  - 🔥 適切な絵文字を選びます。これは例えば素早い成功を表します。
-  - 🛡️ この絵文字はセキュリティ関連にできます。
-  - 🌱 新しいことを始める、または最初の MR がコントリビューションとしてマージされたことは、この絵文字で表現できます。
+  - 💡 リストマーカーとして絵文字を使います。この絵文字は「学びや気づき」を表します。
+  - 🏗 何を共有し、何を一緒に構築したいのか（例: CI/CD）がユーザーに一目で伝わります。
+  - 🔥 適切な絵文字を選びます。たとえばこの絵文字は素早い成果を表します。
+  - 🛡️ セキュリティ関連の話題に適した絵文字です。
+  - 🌱 新しい取り組みの開始や、初めての MR コントリビューションのマージなどを表現できます。
 - ハッシュタグは最大 3〜4 個まで、メッセージの末尾に使います。LinkedIn はハッシュタグを検索できますが、Instagram や Threads のように多くのハッシュタグを付けたコンテンツを増幅することはありません。
   - `#development` や `#DevSecOps` はよい例です。ただし毎回含める必要はありません。
 - 絵文字が多すぎると、重要なメッセージが隠れてしまいます。
@@ -83,7 +83,7 @@ LinkedIn は、コンテンツ配信、リリースエバンジェリズム、�
 ##### アクセシビリティ {#accessibility}
 
 - 添付するメディアファイル（画像、GIF、動画）には常に ALT タグを追加します。
-- 太字/斜体に見えるよう書式設定されたテキストを使わないでください。ジェネレーターツールは特殊な Unicode 文字を使用し、これがスクリーンリーダーとアクセシビリティを壊します。代わりに絵文字や書式設定のテクニックを使用してください。
+- 太字や斜体に見せかけた装飾テキストは使わないでください。変換ツールは特殊な Unicode 文字を使用するため、スクリーンリーダーでの読み上げやアクセシビリティが損なわれます。代わりに絵文字や通常の書式設定を活用してください。
 
 #### ソーシャルカードバリデーター {#social-card-validators}
 
@@ -139,12 +139,12 @@ LinkedIn は、複数のメリットをもたらすプロフィール向けの [
 - ユーザーはデフォルトのアクションとしてあなたをフォローできます。
   - つながりは、3 点リーダーメニュー内の追加ステップになります。これは、レビューするつながりリクエストを減らすのにも役立ちます。
   - フォロワーはフィードであなたのコンテンツを見て、関わることができます。
-  - つながりリクエストは、リクエストを拒否した場合でも自動的にあなたをフォローします。
+  - つながりリクエストを送った相手は、リクエストを承認しなかった場合でも自動的にフォロワーになります。
 - フォロワー数がプロフィールに表示されます。あなたのプロフィールが、インフルエンサープロフィールやフォロー提案として他者に表示される場合があります。
 - そこへのトラフィックを促進するため、[プロフィール紹介に URL を追加](https://www.linkedin.com/help/linkedin/answer/a727760)できる可能性があります。
 - [クリエイター分析](https://www.linkedin.com/help/linkedin/answer/a701208)
   - インプレッション、エンゲージメント、プロフィールビューのメトリクスが LinkedIn プロフィールに表示されます。
-  - デベロッパーアドボカシーのソートリーダーシップ戦略メトリクスに必要です。
+  - Developer Advocacy のソートリーダーシップ戦略メトリクスに必要です。
 
 クリエイターモードを有効にした [Michael Friedrich](https://www.linkedin.com/in/dnsmichi/) のプロフィール例:
 
@@ -249,7 +249,7 @@ _不足している機能、2024-11-11:_
 
 #### Bluesky スターターパック {#bluesky-starter-packs}
 
-スターターパックは、フォローするユーザーのリストを提供し、フィードでフォローして読む可能性のあるユーザーをすばやく始めるのに役立ちます。
+スターターパックはおすすめユーザーのリストであり、フォローしてフィードで読みたいアカウントを素早く見つけて使い始めるのに役立ちます。
 
 ユーザーは、特定のトピック、コミュニティグループ、イベントなどのスターターパックをプロフィールに作成し、より広いコミュニティと共有できます。
 
@@ -386,21 +386,21 @@ _2023-07-01:_ Twitter/X はプラットフォーム上のすべてのユーザ�
 
 ### リリースエバンジェリズム {#release-evangelism}
 
-[GitLab のリリース](https://about.gitlab.com/releases/)は、毎月多くの価値を追加します。開発者として、あなたはそれらが具体的に解決するユースケースやワークフローの強化を知っています。この知識を使って、なぜこの新機能があなたを助けるのか **「なぜ」** を説明してください。
+[GitLab のリリース](https://about.gitlab.com/releases/)は、毎月多くの価値を届けます。開発者であれば、そのリリースがどんなユースケースを解決し、ワークフローをどう改善するか具体的に分かるはずです。その知見を活かして、新機能が **なぜ** 役立つのかを具体的に語ってください。
 
-[製品キックオフ](https://about.gitlab.com/direction/kickoff/)は、計画された機能の知見を提供します。私たちは野心的に計画しているため、すべてが計画通りにリリースされる保証はありません。したがって、リリースエバンジェリズムキャンペーンは [リリース日](/handbook/engineering/releases/)前後の直前に行う必要があります。
+[製品キックオフ](https://about.gitlab.com/direction/kickoff/)では、計画中の機能に関する知見が得られます。ただし、高い目標を掲げて計画を立てているため、すべてが予定どおりにリリースされるとは限りません。そのため、リリースエバンジェリズムのキャンペーンは [リリース日](/handbook/engineering/releases/)前後の直前のタイミングで実施する必要があります。
 
 > **ヒント**: GitLab チームメンバーは [#release-post](https://gitlab.slack.com/archives/C3TRESYPJ) Slack チャンネルにアクセスして、月次リリースブログ記事のアップデートを確認できます。
-> より広いコミュニティメンバーは、`gitlab-com/www-gitlab-com repository` で [リリース記事 MR](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests?label_name%5B%5D=release+post) を確認するか、[DE-Release-Evangelism](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/issues?sort=updated_desc&state=opened&label_name[]=DE-Type::Evangelist) ラベルの付いたデベロッパーアドボケイトの Issue をフォローできます。
+> より広いコミュニティメンバーは、`gitlab-com/www-gitlab-com repository` で [リリース記事 MR](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests?label_name%5B%5D=release+post) を確認するか、[DE-Release-Evangelism](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/issues?sort=updated_desc&state=opened&label_name[]=DE-Type::Evangelist) ラベルの付いた Developer Advocate の Issue をフォローできます。
 
 ワークフロー:
 
 - [ワークフローハンドブック](/handbook/marketing/developer-relations/developer-advocacy/workflow/)からリンクされている、リリースエバンジェリズムの会計年度エピックを開きます。
-- デベロッパーアドボケイトはリリースブログ記事のドラフトをレビューします。
+- Developer Advocate はリリースブログ記事のドラフトをレビューします。
   - レビューアプリを使用します。
   - リリース日前にマージリクエストにフィードバックと提案を追加します。
   - ソーシャルテキストの例とともに興味深い項目をリリースエバンジェリズムエピックに追加します。
-- デベロッパーアドボケイトは、リリース日にお気に入りの機能を共有および/またはスケジュールします。
+- Developer Advocate は、リリース日にお気に入りの機能を共有および/またはスケジュールします。
   - キャンペーンマネージャーの短縮 URL を使って、リリースエバンジェリズムのインプレッションを追跡します。
   - リリースブログ記事の既存のメディア（画像、動画）を使うか、新しいスクリーンショット/動画を作成します。
   - ドキュメント、またはすでにリリースされている場合はリリース記事のアンカーにリンクします。**レビューアプリには絶対にリンクしないでください。**
@@ -420,11 +420,11 @@ KPI:
 
 #### リリース記事の共有 {#release-post-share}
 
-[ソーシャルカードバリデーター](/handbook/marketing/developer-relations/developer-advocacy/social-media/#social-card-validators)を使って、リリースブログ記事のソーシャルプレビューを検証します。プレビューが正しくレンダリングされない、またはその他の理由で読者の注意をより引く必要がある状況があるかもしれません。地味な解決策として、ブラウザのサイズを変更し、機能を一覧表示するサブタイトルを含むヘッダーから [スクリーンショットを撮影](/handbook/tools-and-tips/mac/#taking-screenshots-and-videos)し、その画像をソーシャル共有に添付します。15.1 の例: [Twitter](https://twitter.com/dnsmichi/status/1539646159500853248)、[LinkedIn](https://www.linkedin.com/posts/dnsmichi_it-is-the-22nd-of-the-month-gitlab-activity-6945411563717574656-ZZdr?utm_source=linkedin_share&utm_medium=member_desktop_web)
+[ソーシャルカードバリデーター](/handbook/marketing/developer-relations/developer-advocacy/social-media/#social-card-validators)を使って、リリースブログ記事のソーシャルプレビューを確認します。プレビューが正しく表示されない場合や、読者の目をさらに引きたい場合は、シンプルで確実な解決策（Boring Solution）としてブラウザのサイズを調整し、機能一覧のサブタイトルを含むヘッダー部分の [スクリーンショットを撮影](/handbook/tools-and-tips/mac/#taking-screenshots-and-videos)してソーシャル投稿に添付してください。15.1 の例: [Twitter](https://twitter.com/dnsmichi/status/1539646159500853248)、[LinkedIn](https://www.linkedin.com/posts/dnsmichi_it-is-the-22nd-of-the-month-gitlab-activity-6945411563717574656-ZZdr?utm_source=linkedin_share&utm_medium=member_desktop_web)
 
 #### リリースエバンジェリズム Notable Contributor {#release-evangelism-notable-contributor}
 
-月次リリース記事は、コミュニティコントリビューターに [Notable Contributor](https://contributors.gitlab.com/notable-contributors) を授与します。デベロッパーアドボケイトからの個人的な称賛は、コミュニティエンゲージメントに役立ち、可視性を高めて誰もがコントリビュートしたくなるようにするのに役立ちます。
+月次リリース記事は、コミュニティコントリビューターに [Notable Contributor](https://contributors.gitlab.com/notable-contributors) を授与します。Developer Advocate からの個人的な称賛は、コミュニティエンゲージメントを高め、可視性を広げて「自分もコントリビュートしたい」と思ってもらうきっかけになります。
 
 ワークフロー:
 
@@ -447,61 +447,61 @@ KPI:
 
 GitLab 14 のハイパフォーマンスな共有例:
 
-- 14.9: Notable Contributor on [LinkedIn](https://www.linkedin.com/posts/dnsmichi_terraform-everyonecancontribute-activity-6912476005810999296-ig8Q)（3,000+ ビュー、60+ リアクション）
-- 14.8: Notable Contributor on [Twitter](https://twitter.com/dnsmichi/status/1496140144067465227)（8,000 インプレッション、150 エンゲージメント）[LinkedIn](https://www.linkedin.com/posts/dnsmichi_everyonecancontribute-devops-activity-6901905241671835648-X4Vk)（2,500 ビュー、32 リアクション）
-- 14.7: Notable Contributor on [Twitter](https://twitter.com/dnsmichi/status/1484898545849315333)（18,000 インプレッション、600 エンゲージメント）[LinkedIn](https://www.linkedin.com/posts/dnsmichi_everyonecancontribute-community-devops-activity-6890664006277754880-OCJ5)（7,500 ビュー、150 リアクション）
-- 14.6: Render markdown titles of issues on [LinkedIn](https://www.linkedin.com/posts/dnsmichi_yesssss-gitlab-146-allows-to-render-markdown-activity-6879493371191156736-RHCu)（3,000 ビュー、62 リアクション）
-- 14.6: Notable Contributor on [LinkedIn](https://www.linkedin.com/posts/dnsmichi_everyonecancontribute-activity-6879464875018465280-skt5)（1,500 ビュー、30 リアクション）
-- 14.5: IaC Security scanning on [LinkedIn](https://www.linkedin.com/posts/dnsmichi_security-infrastructureascode-kics-activity-6870082879037173761-kyaQ)（2,300 ビュー、28 リアクション）
-- 14.5: Conditional includes with exists in CI/CD on [Twitter](https://twitter.com/dnsmichi/status/1464279272214958095)（12,000 インプレッション、600 エンゲージメント）
-- 14.3: Conditional includes in CI/CD on [Twitter](https://twitter.com/dnsmichi/status/1440690461673340933)（21,000 インプレッション、1,800 エンゲージメント）
-- 14.2: Stageless CI/CD Pipelines on [Twitter](https://twitter.com/dnsmichi/status/1429475480030351364)（55,000 インプレッション、1,900 エンゲージメント）と [LinkedIn](https://www.linkedin.com/posts/dnsmichi_async-cicd-pipelines-with-needs-as-job-activity-6835241415748939776-I6kI)（9,000 ビュー、127 リアクション）
-- 14.2: Open MR in Gitpod Notable Contributor on [Twitter](https://twitter.com/dnsmichi/status/1429469773058936841)（43,000 インプレッション、300 エンゲージメント）[RT-引用ツイート](https://twitter.com/ludmann/status/1429735681513951235)
-- 14.2: Live Markdown Preview on [Twitter](https://twitter.com/dnsmichi/status/1429463680182276100)（7,000 インプレッション、300 エンゲージメント）[LinkedIn](https://www.linkedin.com/posts/dnsmichi_wohooooooo-live-markdown-preview-while-typing-activity-6835229767072014336-sDCg)（5,000 ビュー、62 リアクション）
-- 14.2: Parametrize CI/CD include statements on [Twitter](https://twitter.com/dnsmichi/status/1429473222098100233)（8,000 インプレッション、400 エンゲージメント）[LinkedIn](https://www.linkedin.com/posts/dnsmichi_you-can-parametrize-cicd-include-statements-activity-6835239058843688960-Xc6v)（800 ビュー、13 リアクション）
-- 14.2 Creating branches directly in @gitlab from a @Jira issue?!  Yes please on [Twitter](https://twitter.com/olearycrew/status/1429899257700618249)（15,000 インプレッション、900 エンゲージメント）
-- 14.2 Oh hey check it out. Pronouns AND name pronunciation is now in GitLab profiles on [Twitter](https://twitter.com/olearycrew/status/1429459101294157829)（5,000 インプレッション、150 エンゲージメント）
-- 14.1: External API for status checks in MRs on [Twitter](https://twitter.com/dnsmichi/status/1418271636722274307)（8,000 インプレッション、500 エンゲージメント）
-- 14.1: Helm Charts repository on [LinkedIn](https://www.linkedin.com/posts/dnsmichi_cloudnative-helm-activity-6823949221377388544-9spE)（1,100 ビュー、17 リアクション）
-- 14.1: Kubernetes cluster image scanning on [LinkedIn](https://www.linkedin.com/posts/dnsmichi_kubernetes-activity-6823916460750974976-FJEc)（2,500 ビュー、27 リアクション）
-- 14.0: Pipeline Editor on [Twitter](https://twitter.com/dnsmichi/status/1407359717282828298)（38,000 インプレッション、1,400 エンゲージメント）
-- 14.0: Container Scanning in GitLab to use Trivy from @AquaSecTeam on [Twitter](https://twitter.com/olearycrew/status/1407358974601707520)（7,000 インプレッション、100 エンゲージメント）
-- 14.0: Introduction of Terraform Module Registry on [Twitter](https://twitter.com/sarki247/status/1407995667121901568)（4,200 インプレッション、55 エンゲージメント）
-- 14.0: Cluster management project template using Helm 3 on [Twitter](https://twitter.com/sarki247/status/1408056830551601159)（2,000 インプレッション、64 エンゲージメント）
+- 14.9: Notable Contributor の紹介：[LinkedIn](https://www.linkedin.com/posts/dnsmichi_terraform-everyonecancontribute-activity-6912476005810999296-ig8Q)（3,000+ ビュー、60+ リアクション）
+- 14.8: Notable Contributor の紹介：[Twitter](https://twitter.com/dnsmichi/status/1496140144067465227)（8,000 インプレッション、150 エンゲージメント）[LinkedIn](https://www.linkedin.com/posts/dnsmichi_everyonecancontribute-devops-activity-6901905241671835648-X4Vk)（2,500 ビュー、32 リアクション）
+- 14.7: Notable Contributor の紹介：[Twitter](https://twitter.com/dnsmichi/status/1484898545849315333)（18,000 インプレッション、600 エンゲージメント）[LinkedIn](https://www.linkedin.com/posts/dnsmichi_everyonecancontribute-community-devops-activity-6890664006277754880-OCJ5)（7,500 ビュー、150 リアクション）
+- 14.6: Issue タイトルの Markdown レンダリング：[LinkedIn](https://www.linkedin.com/posts/dnsmichi_yesssss-gitlab-146-allows-to-render-markdown-activity-6879493371191156736-RHCu)（3,000 ビュー、62 リアクション）
+- 14.6: Notable Contributor の紹介：[LinkedIn](https://www.linkedin.com/posts/dnsmichi_everyonecancontribute-activity-6879464875018465280-skt5)（1,500 ビュー、30 リアクション）
+- 14.5: IaC のセキュリティスキャン：[LinkedIn](https://www.linkedin.com/posts/dnsmichi_security-infrastructureascode-kics-activity-6870082879037173761-kyaQ)（2,300 ビュー、28 リアクション）
+- 14.5: CI/CD における exists を使った条件付きインクルード：[Twitter](https://twitter.com/dnsmichi/status/1464279272214958095)（12,000 インプレッション、600 エンゲージメント）
+- 14.3: CI/CD における条件付きインクルード：[Twitter](https://twitter.com/dnsmichi/status/1440690461673340933)（21,000 インプレッション、1,800 エンゲージメント）
+- 14.2: ステージのない CI/CD パイプライン：[Twitter](https://twitter.com/dnsmichi/status/1429475480030351364)（55,000 インプレッション、1,900 エンゲージメント）と [LinkedIn](https://www.linkedin.com/posts/dnsmichi_async-cicd-pipelines-with-needs-as-job-activity-6835241415748939776-I6kI)（9,000 ビュー、127 リアクション）
+- 14.2: Gitpod で MR を開く機能の Notable Contributor の紹介：[Twitter](https://twitter.com/dnsmichi/status/1429469773058936841)（43,000 インプレッション、300 エンゲージメント）[RT-引用ツイート](https://twitter.com/ludmann/status/1429735681513951235)
+- 14.2: Markdown のライブプレビュー：[Twitter](https://twitter.com/dnsmichi/status/1429463680182276100)（7,000 インプレッション、300 エンゲージメント）[LinkedIn](https://www.linkedin.com/posts/dnsmichi_wohooooooo-live-markdown-preview-while-typing-activity-6835229767072014336-sDCg)（5,000 ビュー、62 リアクション）
+- 14.2: CI/CD の include 文のパラメーター化：[Twitter](https://twitter.com/dnsmichi/status/1429473222098100233)（8,000 インプレッション、400 エンゲージメント）[LinkedIn](https://www.linkedin.com/posts/dnsmichi_you-can-parametrize-cicd-include-statements-activity-6835239058843688960-Xc6v)（800 ビュー、13 リアクション）
+- 14.2 @Jira の Issue から @gitlab で直接ブランチを作成？！ぜひ使いたい機能です：[Twitter](https://twitter.com/olearycrew/status/1429899257700618249)（15,000 インプレッション、900 エンゲージメント）
+- 14.2 ご覧ください。GitLab プロフィールに代名詞と名前の発音の両方が追加されました：[Twitter](https://twitter.com/olearycrew/status/1429459101294157829)（5,000 インプレッション、150 エンゲージメント）
+- 14.1: MR のステータスチェック用の外部 API：[Twitter](https://twitter.com/dnsmichi/status/1418271636722274307)（8,000 インプレッション、500 エンゲージメント）
+- 14.1: Helm Charts リポジトリ：[LinkedIn](https://www.linkedin.com/posts/dnsmichi_cloudnative-helm-activity-6823949221377388544-9spE)（1,100 ビュー、17 リアクション）
+- 14.1: Kubernetes クラスターのイメージスキャン：[LinkedIn](https://www.linkedin.com/posts/dnsmichi_kubernetes-activity-6823916460750974976-FJEc)（2,500 ビュー、27 リアクション）
+- 14.0: パイプラインエディター：[Twitter](https://twitter.com/dnsmichi/status/1407359717282828298)（38,000 インプレッション、1,400 エンゲージメント）
+- 14.0: GitLab のコンテナスキャンで @AquaSecTeam の Trivy を使用：[Twitter](https://twitter.com/olearycrew/status/1407358974601707520)（7,000 インプレッション、100 エンゲージメント）
+- 14.0: Terraform モジュールレジストリの導入：[Twitter](https://twitter.com/sarki247/status/1407995667121901568)（4,200 インプレッション、55 エンゲージメント）
+- 14.0: Helm 3 を使うクラスター管理プロジェクトテンプレート：[Twitter](https://twitter.com/sarki247/status/1408056830551601159)（2,000 インプレッション、64 エンゲージメント）
 
 過去の例:
 
-- [13.12: Dynamic CI/CD variables based on conditions on Twitter](https://twitter.com/dnsmichi/status/1396129739622998022)（23,000 インプレッション、2,300 エンゲージメント）
-- [13.11: Tweetstorm to highlight 13.11 and tease 13.12](https://twitter.com/dnsmichi/status/1395686623132758017)（32,000 インプレッション）
-- [13.10: Nested CI/CD variables on Twitter](https://twitter.com/dnsmichi/status/1383014333500813322)（18,000 インプレッション、1,100 エンゲージメント）[LinkedIn](https://www.linkedin.com/posts/dnsmichi_gitlab-1310-allows-to-nest-cicd-variables-activity-6787693633425424384-WelD)（2,300 ビュー、35 リアクション）
-- [13.10: Parallel CI/CD job execution in child pipeline triggers on Twitter](https://twitter.com/dnsmichi/status/1382351735960797184)（13,000 インプレッション、700 エンゲージメント）[LinkedIn](https://www.linkedin.com/posts/dnsmichi_parallel-cicd-job-execution-in-gitlab-improves-activity-6788117887266652160-hNIV)（1,100 ビュー、25 リアクション）
-- [13.9: Expanded CI/CD configuration on Twitter](https://twitter.com/dnsmichi/status/1363879804785803268)（5,000 インプレッション、400 エンゲージメント）
-- [13.9: SAST with .NET 5.0](https://www.linkedin.com/posts/dnsmichi_gitlab-dotnet-activity-6772576735876714496-noR_)（1,600 ビュー、43 リアクション）
-- [13.8: CI pipeline editor on LinkedIn](https://www.linkedin.com/posts/dnsmichi_best-release-ever-gitlab-inc138-is-here-activity-6758427487870451712-TttR)（5,000 ビュー、10 コメント、316 リアクション、15 再共有）
-- [13.8: Download CI/CD job artifacts in the MR widget on LinkedIn](https://www.linkedin.com/posts/dnsmichi_gitlab-activity-6758714643964805120-9Yyd)（800 ビュー、14 リアクション）
-- [13.7: Merge Request Reviewers on LinkedIn](https://www.linkedin.com/posts/dnsmichi_gitlab-devops-productivity-activity-6756907989321433088-TRW9)（500 ビュー、16 リアクション）
-- [13.7: Rendered URLs in CI/CD job logs on LinkedIn](https://www.linkedin.com/posts/dnsmichi_everyonecancontribute-activity-6723982784492273664-cwg0)（4,800 ビュー、350 リアクション、12 コメント）
-- [13.6: VS Code GitLab workflow on Twitter](https://twitter.com/dnsmichi/status/1336362663107063808)（16,000 インプレッション、700 エンゲージメント）
-- [13.5: Group wikis on Twitter](https://twitter.com/dnsmichi/status/1319656105249820672)（18,000 インプレッション、600 エンゲージメント）
-- [13.4: Pipeline Efficiency docs on LinkedIn](https://www.linkedin.com/posts/dnsmichi_on-a-personal-note-my-first-larger-contribution-activity-6714235003447853056-Kkv4)（2,100 ビュー、49 リアクション）
-- [13.3: KubeCon Kubernetes teaser](https://twitter.com/dnsmichi/status/1296051268448915456)（18,000 インプレッション、500 エンゲージメント）
-- [13.3: Matrix builds of parallel CI/CD job execution on LinkedIn](https://www.linkedin.com/posts/dnsmichi_gitlab-development-cicd-activity-6702933595721351168-c-nV)（2,400 ビュー、49 リアクション）
-- [13.1: Individual CI/CD job artifcat reports on LinkedIn](https://www.linkedin.com/posts/dnsmichi_gitlab-cicd-development-activity-6683033972479451136-VNVL)（700 ビュー、16 リアクション）
+- [13.12: 条件に基づく動的な CI/CD 変数（Twitter）](https://twitter.com/dnsmichi/status/1396129739622998022)（23,000 インプレッション、2,300 エンゲージメント）
+- [13.11: 13.11 を紹介し、13.12 を予告する連続ツイート](https://twitter.com/dnsmichi/status/1395686623132758017)（32,000 インプレッション）
+- [13.10: CI/CD 変数のネスト（Twitter）](https://twitter.com/dnsmichi/status/1383014333500813322)（18,000 インプレッション、1,100 エンゲージメント）[LinkedIn](https://www.linkedin.com/posts/dnsmichi_gitlab-1310-allows-to-nest-cicd-variables-activity-6787693633425424384-WelD)（2,300 ビュー、35 リアクション）
+- [13.10: 子パイプラインのトリガーでの CI/CD ジョブの並列実行（Twitter）](https://twitter.com/dnsmichi/status/1382351735960797184)（13,000 インプレッション、700 エンゲージメント）[LinkedIn](https://www.linkedin.com/posts/dnsmichi_parallel-cicd-job-execution-in-gitlab-improves-activity-6788117887266652160-hNIV)（1,100 ビュー、25 リアクション）
+- [13.9: 展開された CI/CD 設定（Twitter）](https://twitter.com/dnsmichi/status/1363879804785803268)（5,000 インプレッション、400 エンゲージメント）
+- [13.9: .NET 5.0 での SAST](https://www.linkedin.com/posts/dnsmichi_gitlab-dotnet-activity-6772576735876714496-noR_)（1,600 ビュー、43 リアクション）
+- [13.8: CI パイプラインエディター（LinkedIn）](https://www.linkedin.com/posts/dnsmichi_best-release-ever-gitlab-inc138-is-here-activity-6758427487870451712-TttR)（5,000 ビュー、10 コメント、316 リアクション、15 再共有）
+- [13.8: MR ウィジェットでの CI/CD ジョブアーティファクトのダウンロード（LinkedIn）](https://www.linkedin.com/posts/dnsmichi_gitlab-activity-6758714643964805120-9Yyd)（800 ビュー、14 リアクション）
+- [13.7: マージリクエストのレビュアー（LinkedIn）](https://www.linkedin.com/posts/dnsmichi_gitlab-devops-productivity-activity-6756907989321433088-TRW9)（500 ビュー、16 リアクション）
+- [13.7: CI/CD ジョブログ内でレンダリングされる URL（LinkedIn）](https://www.linkedin.com/posts/dnsmichi_everyonecancontribute-activity-6723982784492273664-cwg0)（4,800 ビュー、350 リアクション、12 コメント）
+- [13.6: VS Code の GitLab ワークフロー（Twitter）](https://twitter.com/dnsmichi/status/1336362663107063808)（16,000 インプレッション、700 エンゲージメント）
+- [13.5: グループ Wiki（Twitter）](https://twitter.com/dnsmichi/status/1319656105249820672)（18,000 インプレッション、600 エンゲージメント）
+- [13.4: パイプライン効率化のドキュメント（LinkedIn）](https://www.linkedin.com/posts/dnsmichi_on-a-personal-note-my-first-larger-contribution-activity-6714235003447853056-Kkv4)（2,100 ビュー、49 リアクション）
+- [13.3: KubeCon の Kubernetes 関連の予告](https://twitter.com/dnsmichi/status/1296051268448915456)（18,000 インプレッション、500 エンゲージメント）
+- [13.3: CI/CD ジョブの並列実行によるマトリックスビルド（LinkedIn）](https://www.linkedin.com/posts/dnsmichi_gitlab-development-cicd-activity-6702933595721351168-c-nV)（2,400 ビュー、49 リアクション）
+- [13.1: 個別の CI/CD ジョブアーティファクトレポート（LinkedIn）](https://www.linkedin.com/posts/dnsmichi_gitlab-cicd-development-activity-6683033972479451136-VNVL)（700 ビュー、16 リアクション）
 
 #### より広いコミュニティの参加が推奨されます {#wider-community-involvement-is-encouraged}
 
-- [Discord](https://discord.gg/gitlab) の GitLab ヒーローに、お気に入りの今後の機能をソーシャルで共有するよう依頼します。
+- [Discord](https://discord.gg/gitlab) の GitLab Heroes に、お気に入りの今後の機能をソーシャルで共有するよう依頼します。
 - ヒントとベストプラクティスのためにこのハンドブック URL を含め、レビューアプリ付きのリリース MR を共有します。
 
 ### リリース記事の機能をレビューする {#review-features-for-release-posts}
 
-デベロッパーアドボケイトは、毎月 18 日前後のリリース前に、エンドユーザーの視点に立ってリリースブログ記事の項目をレビューする手助けをします。レビューには以下が含まれます:
+Developer Advocate は、毎月 18 日前後のリリース前に、エンドユーザーの視点に立ってリリースブログ記事の項目をレビューする手助けをします。レビューには以下が含まれます:
 
 - 機能の説明と、解決される問題/ユースケースの明確化。
-- 機能を primary に昇格させることを提案。
+- 機能を主要機能として取り上げることを提案。
 - 大きな影響を与える、または欠けている追加項目を Changelog から追加。
 
-最初のパイロット実験は、[2021 年 8 月の GitLab 14.2](https://gitlab.com/gitlab-org/verify-stage/-/issues/97#note_664350725) のために、私たちの [Verify 製品グループ](/handbook/product/categories/#verify-stage) で確立されました。DRI は @jreporter（Group Manager, Product）と @dnsmichi（DE stable counterpart）でした。
+最初のパイロット実験は、[2021 年 8 月の GitLab 14.2](https://gitlab.com/gitlab-org/verify-stage/-/issues/97#note_664350725) のために、私たちの [Verify 製品グループ](/handbook/product/categories/#verify-stage) で実施されました。DRI は @jreporter（Group Manager, Product）と @dnsmichi（DE stable counterpart）でした。
 
 ### 製品フィードバック {#product-feedback}
 
@@ -531,7 +531,7 @@ KPI:
 
 良いフィードバックでも、回答に追加の専門家が必要な場合でも、ソーシャル共有を製品チャンネルに移動します。GitLab チームメンバーをタグ付けし、会話から恩恵を受けられる場合は、ソーシャルメディアで応答/議論するよう促します。白熱した議論については、ソーシャルメディア DRI の小さなグループ内に留めます。
 
-質問が来た場合や、より多くの専門家を巻き込む場合、デベロッパーアドボケイトは Slack の [#developer-advocacy](https://gitlab.slack.com/archives/CMELFQS4B) で手助けできます。
+質問が来た場合や、より多くの専門家を巻き込む場合、Developer Advocate は Slack の [#developer-advocacy](https://gitlab.slack.com/archives/CMELFQS4B) で手助けできます。
 
 #### リリース管理 {#release-management}
 
@@ -547,7 +547,7 @@ KPI:
 
 [レジストリのオープンソース化](https://about.gitlab.com/blog/2020/03/30/new-features-to-core/) のツイート例:
 
-- ユーザーが彼らのユースケースを解決するよう促す、かっこいいタイトルを選びます: `Unstable npm mirrors no more: @gitlab got you covered - the NPM registry will be open sourced.`
+- ユーザーが自分のユースケースを解決したくなるような魅力的なタイトルを選びます: `Unstable npm mirrors no more: @gitlab got you covered - the NPM registry will be open sourced.`
 - デモ環境に移動し、ガイドステップを含む 1〜4 枚のスクリーンショットを作成します（ミニチュートリアルにします）
 - リリースブログ記事への URL を含めるべきです
 - ユーザー名の前に @ を付けて @gitlab をメンションします

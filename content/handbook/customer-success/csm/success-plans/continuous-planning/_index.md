@@ -47,11 +47,11 @@ __継続的プランニング__ は、GitLab グループやプロジェクト�
 
 ## 現在取り組んでいること
 
-詳細については[イシューボード](https://gitlab.com/groups/gitlab-sales-continuous-planning/-/boards)で現在進行中のすべての内容を確認できます。
+詳細については[Issue ボード](https://gitlab.com/groups/gitlab-sales-continuous-planning/-/boards)で現在進行中のすべての内容を確認できます。
 
 - 継続的プランニングに関連する更新（[SP Viewer](https://success-plan-viewer-c27524.gitlab.io/group) や [Blueprint](https://gitlab.com/gitlab-com/account-management/emea/continuous-planning-and-success-plan-blueprint) を含む）を文書化するための[リリースノートの自動化](https://gitlab.com/gitlab-sales-continuous-planning/gitlab-profile/-/issues/21)を検討中です。
 
-- 更新されたサクセスプランの例を含む良い状態のドキュメントを作成中です。ベストプラクティス、FAQ、およびサクセスプランの理由に関する顧客向け資料を含みます。
+- 刷新したサクセスプランのサンプルを交え、理想的なサクセスプランのあり方を示すドキュメントを作成中です。ベストプラクティス、FAQ、およびサクセスプランを作成する意義を説明する顧客向け資料を含みます。
 
 - GLQL を使用して、CSM がコラボレーションプロジェクトのウィキで顧客機能リクエストを追跡する方法の標準化。
 
@@ -63,4 +63,4 @@ __継続的プランニング__ は、GitLab グループやプロジェクト�
 
 ## 将来の構想
 
-- 継続的プランニングの使用を CSM 以外の GitLab ビジネスユニットや顧客にも拡大したいと考えています。たとえば、プロダクトマネージャーは継続的プランニングを使用してグループ方向性ページの「最近完了したこと」や「現在取り組んでいること」セクションを更新できます。PS チームは顧客への更新をハイライトするために使用できます。
+- 継続的プランニングの活用範囲を CSM 以外の GitLab ビジネスユニットや顧客にも広げたいと考えています。たとえば、Product Manager は継続的プランニングを使ってグループ方向性ページの「最近完了したこと」や「現在取り組んでいること」セクションを更新できます。PS チームも顧客向けの進捗報告をわかりやすくまとめるために活用できます。

@@ -106,9 +106,9 @@ GitLab は **[リモートで優れた成果を上げるための包括的なガ
 
 リモートは、本来[もっと早く・より良く](https://nohq.co/blog/sid-sijbrandij-people-dont-want-to-commute-they-ju/)実行すべきことを強制します。[スケールアップにおいて](scaling/)文化と効率性を持続させる規律を強制します。特に、小規模なコロケーション企業では優先度が下がりがちな領域において特にそうです。
 
-チームメンバーが優れたリモートワーク実践を理解していると思い込まないことが重要です。GitLab のマネージャーは[期待されます](/handbook/company/structure/#management-group)：メンバーが[非同期コミュニケーション](/handbook/company/culture/all-remote/)を活用し、[ハンドブックファースト](/handbook/about/handbook-usage/#why-handbook-first)であり、[最適なワークスペース](workspace/)を設計し、[自学自習](/handbook/company/culture/all-remote/)の重要性を理解するようにコーチすることを。
+チームメンバー全員が優れたリモートワークの実践方法を最初から理解していると思い込まないことが大切です。GitLab のマネージャーには、メンバーが[非同期コミュニケーション](/handbook/company/culture/all-remote/)を活用し、[ハンドブックファースト](/handbook/about/handbook-usage/#why-handbook-first)を実践し、[最適なワークスペース](workspace/)を整え、[自律的な学習・セルフサービス](/handbook/company/culture/all-remote/)の重要性を理解できるようコーチすることが[求められます](/handbook/company/structure/#management-group)。
 
-リーダーは新しいリモート採用者が[始め方ガイド](getting-started/)を読み、その人の会社での旅の中で質問に答えられるよう準備を整えるべきです。
+リーダーは、新しく入社したリモートメンバーが必ず[始め方ガイド](getting-started/)を読めるように案内し、入社後もいつでも質問に答えられる体制を整えておくべきです。
 
 ## 既存の価値観が静的なままでいられると思い込まないこと {#do-not-assume-your-existing-values-can-remain-static}
 
