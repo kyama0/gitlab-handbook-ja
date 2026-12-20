@@ -2,11 +2,11 @@
 title: Support チームメンバーの休暇
 description: Support チームメンバーに休暇がどのように適用され、どのような対応が必要かのガイドライン。Support Global Change Management の Issue 抜きでこのページを移動しないでください。
 upstream_path: /handbook/support/support-time-off/
-upstream_sha: d717b9da633f2989a0b1854384a69a0c31bae680
-translated_at: "2026-11-07T00:45:41.837665+00:00"
+upstream_sha: dbaf3e99a5cb5b1aa7bc08008557dfa33b9eaace
+translated_at: "2026-12-20T00:53:25+00:00"
 translator: claude
 stale: false
-lastmod: "2026-11-05T16:06:56-05:00"
+lastmod: "2026-12-18T19:05:24-05:00"
 ---
 
 ## Support チームメンバーの休暇 {#support-team-member-time-off}
@@ -33,7 +33,8 @@ Support チームは [GitLab の有給休暇ポリシー](/handbook/people-group
    1. 「Connect your Calendar」をクリックして、Time Off by Deel にカレンダーを同期するアクションを完了します
       - 「Success! Your calendar has been connected.」というメッセージが表示され、
         Slack 上の Time Off by Deel の「Your synced calendar」にあなたのカレンダーが表示されます
-      - ***注意: これは Calendly での予約可能時間をブロックする役割も果たし、[地域別キャパシティカレンダー](https://gitlab.com/gitlab-com/support/toolbox/support-calendar)に OOO が含まれることを保証します***
+
+      - ***注意：カレンダーを連携すると、休暇中は Reclaim.ai でも予約を受け付けなくなり、[地域別キャパシティカレンダー](https://gitlab.com/gitlab-com/support/toolbox/support-calendar)にも不在予定が反映されます***
    1. 個人カレンダーがリンクされたら、「Additional calendars to include?」の下の「Add calendar」をクリックします。「Support - Time Off」のカレンダー ID は
    `gitlab.com_as6a088eo3mrvbo57n5kddmgdg@group.calendar.google.com` です
 1. 以下のカレンダーがあなたと共有されていることを確認してください。これらは Support Team Google Group と共有されています:
@@ -114,7 +115,7 @@ PTO によりタイムリーな更新ができない場合は、お客様に対�
 
 1. 不在に先立ってワークフローを変更します:
    1. 1 週間前: チケットを引き継ぐ必要があるか考え始め、他の人と一緒にペアリングして引き継ぎ準備を行います。
-   1. 1 日前: 自分の地域を優先地域とする新しいチケットの自分への割り当てを停止します。代わりに、最初の応答を行ってから（最初の返信後に）他の地域に再アサイン（reHome）できる FRT ステージのチケットを優先します。
+   1. 1 日前: 自分の地域を優先地域とする新しいチケットの自分への割り当てを停止します。代わりに、他の地域の FRT ステージのチケットのうち、初回応答後に再アサイン（reHome）できるものを優先します。
    1. 担当チケットをできる限り解決してクローズするように努めます。
    1. 自分のチケットを新規に取らない代わりに、ファーストレスポンスや他の人のチケットへの貢献（内部コメント、ペアリングセッション）を増やします。
 1. [OOO Ticket Management](/handbook/support/workflows/ooo-ticket-management)

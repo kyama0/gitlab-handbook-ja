@@ -3,11 +3,11 @@ title: クラウドサービスのコスト最適化
 category: Infrastructure for troubleshooting
 description: "クラウドサービスをコスト効率よく利用するためのガイドライン"
 upstream_path: /handbook/support/workflows/cost-optimizations-with-cloud-instances/
-upstream_sha: 0353e616a41b1d1664a95cc83c80b01f990a912f
-translated_at: "2026-05-08T20:30:00Z"
+upstream_sha: dbaf3e99a5cb5b1aa7bc08008557dfa33b9eaace
+translated_at: "2026-12-20T00:53:25+00:00"
 translator: claude
 stale: false
-lastmod: "2025-01-04T01:51:25+00:00"
+lastmod: "2026-12-18T22:00:47-05:00"
 ---
 
 クラウドサービスはサポート業務における貴重なリソースであり、GitLab や GitLab 関連のデプロイをさまざまな構成でホストできるようにしてくれます。私たちは恒久的なインスタンスを日常的なリソースとして使用したり、エフェメラルなデプロイを使ってテスト、検証、再現、新しいアイデアの探索を、CPU、メモリ、バッテリー寿命などのローカルリソースを消費せずに迅速に行えます。
@@ -39,6 +39,8 @@ Cloud Native GitLab Helm Chart を最小スペックでデプロイするには:
 
 - [クラスタブートストラップスクリプト](https://docs.gitlab.com/charts/installation/cloud/gke.html#scripted-cluster-creation)を実行する際に、環境変数 `NUM_NODES=1` を設定します
 - デプロイで [最小スペックの値](https://gitlab.com/gitlab-org/charts/gitlab/-/blob/master/examples/values-gke-minimum.yaml) を使用するように設定します。これにより、デプロイが単一のノードに収まるようになります。サポートでは task-runner がしばしば必要になるため、デプロイ前に最小スペック値で task-runner を有効にしておきましょう。
+
+[Sandbox Cloud](/handbook/company/infrastructure-standards/realms/sandbox/)を使えば、これらの環境を低コストで立ち上げられます。[Sandbox Cloud アカウントで GCP の月額費用を確認](https://gitlabsandbox.cloud/cloud)できるようになりました。
 
 ### Minikube
 

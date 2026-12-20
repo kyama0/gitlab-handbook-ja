@@ -3,11 +3,11 @@ title: GitLab Dedicated 向けの Hosted Runner
 category: GitLab Dedicated
 description: "GitLab Dedicated サポート - Hosted Runner"
 upstream_path: /handbook/support/workflows/dedicated_runners/
-upstream_sha: d8fb317567e8e271f91f602d97d453ad1a69a00a
-translated_at: "2026-08-13T23:52:41+09:00"
+upstream_sha: dbaf3e99a5cb5b1aa7bc08008557dfa33b9eaace
+translated_at: "2026-12-20T00:53:25+00:00"
 translator: claude
 stale: false
-lastmod: "2026-08-13T17:55:10+08:00"
+lastmod: "2026-12-18T19:07:45-05:00"
 ---
 ## Hosted Runner
 
@@ -24,7 +24,7 @@ FY25 Q4 のベータテストとして最初に提供された製品で、FY26 Q
 
 ## ログの表示 {#viewing-logs}
 
-`gitlab-runner` および `systemd` のログは、[GitLab Dedicated アプリケーションログ](dedicated_logs.html) と並んで OpenSearch で利用できます。
+`gitlab-runner` および `systemd` のログは、[GitLab Dedicated アプリケーションログ](dedicated_logs.md)と並んで OpenSearch で利用できます。
 
 CI ジョブログは OpenSearch に**取り込まれません**。ジョブログについては、顧客に直接お問い合わせください。
 
@@ -40,7 +40,7 @@ Dedicated Hosted Runner チームによる追加のトラブルシューティ�
 
 ## モニタリング
 
-Hosted Runner のモニタリングは Grafana で行います。Grafana へのアクセス方法の詳細は [GitLab Dedicated Observability and Monitoring (Grafana)](dedicated_instance_health) を参照してください。
+Hosted Runner のモニタリングは Grafana で行います。Grafana へのアクセス方法の詳細は [GitLab Dedicated Observability and Monitoring (Grafana)](dedicated_instance_health.md)を参照してください。
 
 Grafana に入ったら、**Dashboards** に移動し **Hosted Runner(s) Overview** ダッシュボードを検索します。このダッシュボードには、さまざまな Runner メトリクスのプロットがあります。
 ダッシュボードはすべてのテナントで利用できますが、顧客が Hosted Runner を使用している場合のみデータが入力されます。

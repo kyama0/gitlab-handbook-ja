@@ -3,11 +3,11 @@ title: コンピュート分とストレージの取り扱い
 description: コンピュート分とストレージの調整
 category: GitLab.com subscriptions & purchases
 upstream_path: /handbook/support/license-and-renewals/workflows/saas/compute_minutes_and_storage/
-upstream_sha: d717b9da633f2989a0b1854384a69a0c31bae680
-translated_at: "2026-11-07T00:51:06.044752+00:00"
+upstream_sha: dbaf3e99a5cb5b1aa7bc08008557dfa33b9eaace
+translated_at: "2026-12-20T09:51:20+09:00"
 translator: claude
 stale: false
-lastmod: "2026-11-05T15:41:37-05:00"
+lastmod: "2026-12-18T22:13:30-05:00"
 ---
 
 ## 追加コンピュート分の追加 {#adding-additional-compute-minutes}
@@ -235,18 +235,6 @@ flowchart TD
 #### CustomersDot Support Admin Tools の使用 {#using-customersdot-support-admin-tools}
 
 [CustomersDot Support Admin Tools によるパイプライン実行時のクレジットカード検証の回避](/handbook/support/license-and-renewals/workflows/customersdot/support_tools#bypassing-credit-card-validation-for-pipeline-execution)を使用します。
-
-#### customerDot Console の使用 {#using-customerdot-console}
-
-customerDot Console から次の関数を実行します：
-
-##### セールス支援トライアル向け {#for-sales-assisted-trials}
-
-```ruby
-irb(main) enable_ci_minutes_trial('namespace')
-
-=> "{\"status\":\"success\",\"message\":\"namespace members are now enabled to run compute minutes\"}"
-```
 
 ### クレジットカード検証の失敗の対応 {#handling-failed-credit-card-verifications}
 

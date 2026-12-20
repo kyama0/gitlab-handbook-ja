@@ -1,9 +1,9 @@
 ---
 title: ハンドブック エスカレーション
 upstream_path: /handbook/about/escalation/
-upstream_sha: "fa96dbec1adcd6457e8819e6bd3d28fddfdddf4f"
-lastmod: "2026-09-17T22:07:50+02:00"
-translated_at: "2026-09-20T03:28:53+00:00"
+upstream_sha: "dbaf3e99a5cb5b1aa7bc08008557dfa33b9eaace"
+lastmod: "2026-12-18T13:57:31+01:00"
+translated_at: "2026-12-20T10:00:10+09:00"
 translator: claude
 stale: false
 ---
@@ -37,7 +37,7 @@ DRI が対応できない場合、[「main をグリーンに保つ」グルー�
 
 また、GitLab のすべてのチームメンバーは [#handbook-escalation](https://gitlab.slack.com/archives/CVDP3HG5V) チャンネルに参加し、サポートするボランティアになることができます。
 
-グループに参加したい場合は、グループのメンバーに追加を依頼してください。同様に、チームメンバーはいつでも GitLab グループを離れることでグループから脱退できます。
+グループに参加したい場合は、[ハンドブックのメンテナーとして参加する](contributing.md#join-handbook-maintainers)を参照してください。チームメンバーは、GitLab グループを抜ければいつでも脱退できます。
 
 ### グループへの期待事項 {#expectations-for-the-group}
 

@@ -1,9 +1,10 @@
 ---
-title: "コンテンツウェブサイト"
+title: "コンテンツウェブサイトと DRI"
+description: "公開ハンドブックと社内ハンドブックを含む GitLab のコンテンツウェブサイトのチーム構成、DRI、担当範囲。"
 upstream_path: "/handbook/about/maintenance/"
-upstream_sha: d717b9da633f2989a0b1854384a69a0c31bae680
-lastmod: "2026-11-06T16:03:29-05:00"
-translated_at: "2026-11-07T10:40:17Z"
+upstream_sha: "dbaf3e99a5cb5b1aa7bc08008557dfa33b9eaace"
+lastmod: "2026-12-18T13:57:31+01:00"
+translated_at: "2026-12-20T10:00:10+09:00"
 translator: claude
 stale: false
 ---
@@ -20,27 +21,27 @@ stale: false
 
 ## チーム構成 {#team-structure}
 
-このページのメンテナー（サイドバーに表示）は、GitLab の「コンテンツウェブサイト」の [DRI](/handbook/people-group/directly-responsible-individuals/)と見なされます。現在、役割と責任は以下のとおりです：
+GitLab の「コンテンツウェブサイト」の [DRI](/handbook/people-group/directly-responsible-individuals/)は、[`@gitlab-com/content-sites`](https://gitlab.com/groups/gitlab-com/content-sites/-/group_members?with_inherited_permissions=exclude)グループに直接所属するメンバーです。現在の役割と責任は以下のとおりです。
 
-| 役割 | オーナー | 現在の担当者 | 責任 |
-| ------ | ------ | ------ | ------ |
-| Handbook DRI | Learning & Development | Tre Ely、Jamie Allen | トリアージ、戦略と計画立案、主要な変更の調整 |
-| Handbook Technical DRI | Enterprise Applications | Marc Di Sabatino、Nitin Garg | 技術的な意思決定、保守 |
-| パイプラインのグリーン維持 | ボランティアグループ | [`@gitlab-com/content-sites/keep-main-green`](https://gitlab.com/groups/gitlab-com/content-sites/keep-main-green/-/group_members?with_inherited_permissions=exclude) | ジョブが失敗した場合のパイプライン修正支援（必要に応じて） |
-| Code Reviewers | ボランティアグループ | DRI、および [`@gitlab-com/content-sites/handbook-tools`](https://gitlab.com/groups/gitlab-com/content-sites/handbook-tools/-/group_members?with_inherited_permissions=exclude) | コードレビュー、「パイプラインのグリーン維持」グループのエスカレーション窓口、および時間の許す範囲での開発作業 |
+| 役割 | オーナー | 現在の担当者 | 責任 | 相談できること |
+| ------ | ------ | ------ | ------ | ------ |
+| Handbook DRI | [People Group](/handbook/people-group/) | [Devin Rogozinski](https://gitlab.com/drogozinski) | コンテンツ戦略、主要な変更の調整、[方向性](/handbook/about/direction/)の策定 | コンテンツや構成に関する質問、コンテンツの大きな変更 |
+| Handbook Technical DRI | [ETA](/handbook/eta/)、[Developer Advocacy](/handbook/marketing/product-and-technical-marketing/developer-advocacy/) | [Nitin Garg](https://gitlab.com/nitin-garg)、[Michael Friedrich](https://gitlab.com/dnsmichi) | 技術的な意思決定とアーキテクチャ、[ハンドブックの開発](https://handbook.gitlab.com/docs/development/)、Issue のトリアージ、編集ガイドライン、保守、依存関係の更新とセキュリティアップグレード、[ハンドブックのロードマップ](/handbook/about/direction/#roadmap) | コードオーナーによるレビュー、CODEOWNERS やグループのアクセス権の変更、エスカレーション |
+| 保守 | ボランティアグループ | [`@gitlab-com/content-sites/handbook-tools`](https://gitlab.com/groups/gitlab-com/content-sites/handbook-tools/-/group_members?with_inherited_permissions=exclude) | CI/CD、Hugo レイアウト、スクリプト、リンターのコードレビュー、時間の許す範囲での[ハンドブックの開発](https://handbook.gitlab.com/docs/development/)、「パイプラインのグリーン維持」グループからのエスカレーション対応 | [リダイレクトのレビュー](https://handbook.gitlab.com/docs/development/#redirects)、ローカルでの編集やビルドに関する問題 |
+| パイプラインのグリーン維持 | ボランティアグループ | [`@gitlab-com/content-sites/keep-main-green`](https://gitlab.com/groups/gitlab-com/content-sites/keep-main-green/-/group_members?with_inherited_permissions=exclude) | `main` のパイプラインを監視し、失敗したジョブを必要に応じて修正するか、元に戻す | `main` で失敗したパイプライン |
 
 注意：両ボランティアグループとも、エスカレーションを解決するために `content-sites` グループでオーナーロールを持っています。
 
+コンテンツウェブサイトの保守に協力したい場合は、[ハンドブックのメンテナーとして参加する](/handbook/about/contributing/#join-handbook-maintainers)を参照してください。
+
 ## コンテンツウェブサイトとは {#what-are-the-content-websites}
 
-1. 公開されている [`handbook.gitlab.com`](/) ウェブサイト：
-   1. しばしば「ハンドブック」と呼ばれますが、このウェブサイトは[職務記述書ライブラリ](/job-description-library/)など、多様なその他のコンテンツも提供しています。
-   1. `handbook.gitlab.com` は主に [`gitlab-com/content-sites/handbook`](https://gitlab.com/gitlab-com/content-sites/handbook/) プロジェクトとリポジトリによって支えられています。
-   1. データ（YML）ファイルは現在 [`gitlab-com/www-gitlab-com`](https://gitlab.com/gitlab-com/www-gitlab-com) リポジトリに置かれています。
-1. [`internal.gitlab.com` の「内部ハンドブック」](https://internal.gitlab.com/)：
-   1. このウェブサイトには[非公開](/handbook/communication/confidentiality-levels/#not-public)カテゴリに該当するコンテンツが含まれています。詳細は[内部ハンドブック使用ページ](/handbook/about/handbook-usage/#the-internal-handbook)をご覧ください。
-   1. 内部ハンドブックは [`gitlab-com/content-sites/internal-handbook`](https://gitlab.com/gitlab-com/content-sites/internal-handbook) プロジェクトとリポジトリによって支えられています。
-1. ハンドブックサイトのテーマは [`gitlab-com/content-sites/docsy-gitlab`](https://gitlab.com/gitlab-com/content-sites/docsy-gitlab) プロジェクトにあります。
+| 名称 | プロジェクト | 用途 | 依存関係 | 備考 |
+| ---- | ------- | ------- | ------------ | ----- |
+| [公開ハンドブック](/) | [`handbook`](https://gitlab.com/gitlab-com/content-sites/handbook/) | 公開ハンドブックの内容のほか、[職務記述書ライブラリ](/job-description-library/)などを掲載 | Docsy GitLab テーマ、データファイル | 通常「ハンドブック」と呼ばれます。 |
+| [社内ハンドブック](https://internal.gitlab.com/) | [`internal-handbook`](https://gitlab.com/gitlab-com/content-sites/internal-handbook) | [非公開](/handbook/communication/confidentiality-levels/#not-public)に分類されるコンテンツを掲載 | Docsy GitLab テーマ、データファイル | [社内ハンドブックの使い方](/handbook/about/handbook-usage/#the-internal-handbook)を参照してください。 |
+| Docsy GitLab テーマ | [`docsy-gitlab`](https://gitlab.com/gitlab-com/content-sites/docsy-gitlab) | 両ハンドブックサイトの共通テーマと[ハンドブックの開発ドキュメント](https://handbook.gitlab.com/docs/development/)を提供 | 上流の Docsy テーマ | 新しいテーマは社内ハンドブックに適用してから公開ハンドブックに適用します。 |
+| データファイル（YML） | [`www-gitlab-com`](https://gitlab.com/gitlab-com/www-gitlab-com) | [グループ別の機能](/handbook/product/categories/features/)ページなどが利用する `team.yml`、`stages.yml`、`features.yml` などのデータを提供 | [`www-gitlab-com` の README](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/README.md)を参照 | `scripts/sync-data.sh` が両ハンドブックサイトにデータを同期します。 |
 
 ### コンテンツウェブサイトに該当しないもの {#what-are-not-content-websites}
 
@@ -106,4 +107,4 @@ Issue の深刻度を決定したら、なぜその深刻度を選択したか�
 
 ### トリアージボット {#triage-bot}
 
-実装情報については、関連するプロジェクトの README をご覧ください。
+実装情報については、[トリアージボットの開発ドキュメント](https://handbook.gitlab.com/docs/development/#triage-bot)をご覧ください。

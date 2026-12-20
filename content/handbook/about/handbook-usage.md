@@ -2,11 +2,11 @@
 title: "GitLab でのハンドブックの使い方"
 description: "GitLab でハンドブックをどのように活用しているかを紹介します。"
 upstream_path: "/handbook/about/handbook-usage/"
-upstream_sha: "52419353ea755a1ac823553385f8636ff2fcde17"
-translated_at: "2026-11-01T15:22:18+00:00"
+upstream_sha: "dbaf3e99a5cb5b1aa7bc08008557dfa33b9eaace"
+translated_at: "2026-12-20T10:00:10+09:00"
 translator: "codex"
 stale: false
-lastmod: "2026-10-30T14:17:27-04:00"
+lastmod: "2026-12-18T13:57:31+01:00"
 ---
 
 ## 運用の流れ {#flow-structure}
@@ -211,6 +211,8 @@ GitLab ハンドブックの各ページには、上部に検索欄がありま�
 公開ハンドブックと社内ハンドブックの両方を最新の状態に保つ責任は、各部門とチームメンバー一人ひとりにあります。ハンドブックには正確な情報を記載し、[ガイドライン](/handbook/about/handbook-usage/#handbook-guidelines)に示した形式にそろえてください。マージリクエストを誰に提出すればよいかわからないときや、ハンドブックのことで困ったときは、Slack の [`#handbook`](https://gitlab.enterprise.slack.com/archives/C81PT2ALD)チャンネルで相談してください。
 
 ハンドブックに変更を直接コミットする権限が必要な場合は、[New Access Request](https://gitlab.com/gitlab-com/team-member-epics/access-requests)の Issue を作成し、アクセスの承認を受ける手順に従ってください。該当するハンドブックの「Maintainer」ロールを申請します。
+
+レビュー、トリアージ、ハンドブックの開発などの保守作業に協力したい場合は、[ハンドブックのメンテナーとして参加する](/handbook/about/contributing/#join-handbook-maintainers)を参照してください。
 
 ## マージ権限に関するガイドライン {#merge-rights-guidelines}
 

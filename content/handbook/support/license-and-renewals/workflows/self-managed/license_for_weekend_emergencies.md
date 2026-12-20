@@ -3,11 +3,11 @@ title: 週末の緊急事態 - セルフマネージドライセンスリクエ�
 description: "セルフマネージドの週末ライセンス緊急事態に対するサポートプロセス"
 category: GitLab Self-Managed licenses
 upstream_path: /handbook/support/license-and-renewals/workflows/self-managed/license_for_weekend_emergencies/
-upstream_sha: "60c7f7007a58d8b0eb5fd007c3d067ff879f02f8"
-translated_at: "2026-12-04T22:08:33+09:00"
+upstream_sha: dbaf3e99a5cb5b1aa7bc08008557dfa33b9eaace
+translated_at: "2026-12-20T09:51:20+09:00"
 translator: claude
 stale: false
-lastmod: "2026-12-03T09:25:03-04:00"
+lastmod: "2026-12-18T15:12:06-05:00"
 ---
 
 ## 概要
@@ -16,7 +16,7 @@ lastmod: "2026-12-03T09:25:03-04:00"
 
 このワークフローは、CustomersDot のアクセス有無にかかわらず Support の誰でも従えるステップを記述しており、**週末の**緊急事態をデエスカレーションするための短期間の Ultimate トライアルライセンスを生成できます。
 
-**注意:** このワークフローは、顧客が以前に [Sales が生成した一時的な延長](/handbook/support/license-and-renewals/workflows/self-managed/trials/#how-to-extend-an-expired-or-soon-to-expire-license)を受け取っている場合でも適用できます。
+**注意:** このワークフローは、顧客が以前に [Sales が生成した一時的な延長](/handbook/support/license-and-renewals/workflows/self-managed/trials/#sfdc-generated-trial-license-extensions)を受け取っている場合でも適用できます。
 
 このワークフローは SaaS サブスクリプションの緊急事態を対象としません。詳細は [Customer Emergencies Workflow - SaaS License Emergencies](/handbook/support/workflows/customer_emergencies_workflows#saas-subscription-emergencies)を参照してください。
 
@@ -41,7 +41,7 @@ lastmod: "2026-12-03T09:25:03-04:00"
     - Admin Area -> Subscription のサブスクリプションページ（古いバージョンでは License と表示される場合があります）
 1. スクリーンショットをチケットに追加します。
 
-### Step 2: トライアルライセンスを生成する
+### Step 2: トライアルライセンスを生成する {#step-2-generate-the-trial-license}
 
 CustomersDot Admin Support Tool のワークフロー [Legacy license trials](../customersdot/support_tools.md#legacy-license-trials)を使用してください。
 

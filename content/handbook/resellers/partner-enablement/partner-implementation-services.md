@@ -1,11 +1,11 @@
 ---
 title: "チャネルパートナー実装サービス"
 upstream_path: /handbook/resellers/partner-enablement/partner-implementation-services/
-upstream_sha: "ab93800e4c241789ac67785899fa20ffa1eb0854"
-translated_at: "2026-11-05T13:17:36.457407+00:00"
+upstream_sha: "dbaf3e99a5cb5b1aa7bc08008557dfa33b9eaace"
+translated_at: "2026-12-20T09:55:11+09:00"
 translator: claude
 stale: false
-lastmod: "2026-11-04T20:19:30+01:00"
+lastmod: "2026-12-18T12:35:38Z"
 ---
 
 ## GitLab インスタンスの実装 {#implementing-a-gitlab-instance}
@@ -88,4 +88,4 @@ EE をインストールする利点:
 
 ### 間違って違うエディションをインストールしてしまった {#ive-made-a-mistake-and-installed-the-wrong-edition}
 
-ご安心ください。代わりに[これらのガイド](https://docs.gitlab.com/update/#upgrading-between-editions)の 1 つに従ってください。
+ご安心ください。[Enterprise Edition への切り替えと Enterprise Edition からの切り替えに関するガイド](https://docs.gitlab.com/update/convert_to_ee/#convert-to-enterprise-edition)から、該当する手順を選んでください。

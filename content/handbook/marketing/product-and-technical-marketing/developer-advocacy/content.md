@@ -3,9 +3,9 @@ linkTitle: "Content"
 title: "Developer Advocates のコンテンツライブラリとワークフロー"
 description: "Developer Advocacy チームのコンテンツライブラリ、コンテンツ作成と配信のワークフローについて学びます。"
 upstream_path: "/handbook/marketing/product-and-technical-marketing/developer-advocacy/content/"
-upstream_sha: a5274f2fd457e285bb03a47184a31de9b0ce1497
-lastmod: "2026-12-17T13:09:37-05:00"
-translated_at: "2026-12-18T06:08:32+09:00"
+upstream_sha: dbaf3e99a5cb5b1aa7bc08008557dfa33b9eaace
+lastmod: "2026-12-18T14:11:12+01:00"
+translated_at: "2026-12-20T09:57:15+09:00"
 translator: codex
 stale: false
 ---
@@ -636,8 +636,8 @@ Developer Advocacy チームは、[Marketing の UTM 戦略](/handbook/marketing
 Social short UTM URLs:
 
 1. LinkedIn:
-2. Twitter:
-3. Mastodon:
+2. X:
+3. Bluesky:
 
 Content epic: <URL>
 
@@ -652,8 +652,8 @@ Thanks/cc @teammembers
 Social short UTM URLs:
 
 1. LinkedIn:
-2. Twitter:
-3. Mastodon:
+2. X:
+3. Bluesky:
 
 Content epic: <URL>
 

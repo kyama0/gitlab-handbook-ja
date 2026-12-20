@@ -3,11 +3,11 @@ title: チケットへの対応
 category: Handling tickets
 description: サポートチケットの探し方、選び方、着手方法
 upstream_path: "/handbook/support/workflows/working-on-tickets/"
-upstream_sha: "e645aac6dc6fbb0b759b92ed32f016aaed5ef4b8"
-translated_at: "2026-11-20T21:29:23Z"
+upstream_sha: "dbaf3e99a5cb5b1aa7bc08008557dfa33b9eaace"
+translated_at: "2026-12-20T00:53:25+00:00"
 translator: codex
 stale: false
-lastmod: "2026-11-20T09:09:14+01:00"
+lastmod: "2026-12-18T21:47:22-05:00"
 ---
 
 ## はじめに
@@ -38,7 +38,7 @@ lastmod: "2026-11-20T09:09:14+01:00"
   他のリージョンを希望リージョンとするチケットについては、品質の高い 初回応答を出して対応します。
   その後、[希望リージョンへのチケット移管のガイドライン](/handbook/support/workflows/ticket-transfers/#ticket-rehome-transfer-to-the-preferred-region)に従って、顧客が指定した希望リージョンへチケットを移管してください。（注: APAC は希望リージョンが AMER の低優先度チケットについてもアサインを保持してかまいません。）
 - このビューでは、アサインのない FRT および NRT のチケットがどちらも表示されます。
-  ステータスが `open` または `pending` で、自分のリージョンを希望リージョンとするチケットのアサインを受けることを検討してください。
+  ステータスが `Open` または `Pending` で、自分のリージョンを希望リージョンとするチケットのアサインを受けることを検討してください。
   これらは、他のリージョンから移管された当日に希望リージョン内でオーナーが必要となるチケットです。これらのチケットへの対応指針については、本ページの [希望リージョンへ移管されたチケットの受け取り](/handbook/support/workflows/ticket-transfers/#receiving-a-ticket-rehome) セクションを参照してください。
 - ハンドオーバーチケットについては、open のチケットをまず優先し、その後 pending のチケットに対応します。
 - 他のリージョンから移管されたチケットは、その日のうちにアサインされるようにします。
@@ -46,27 +46,33 @@ lastmod: "2026-11-20T09:09:14+01:00"
 - 受信したチケットは、リージョン指定にかかわらず、その時間帯の担当チームメンバーが受け取り、自分自身にアサインしてください。初回応答は、自分のカバレッジ時間内で 100% FRT SLA 達成を目標とし、ストレッチ目標として 70% を超えるチケットに FRT SLA の半分の時間内に応答することを目指します。
 - 顧客の連絡先リージョンは、アサインされたエンジニアの 1 日の終わりにのみ考慮し、その時点でアサイン担当者が顧客のインプットに基づき、ハンドオーバーするか保持するかを判断します。
 
-## チケットのアサイン
+## チケットのアサイン {#assigning-tickets}
 
 - 「Take It」ボタンでチケットを自分にアサインし、ステータスを `Open` または `Pending` に更新します。
-- ユーザーへの公開応答を送信するまで SLA タイマーは動き続けることに注意してください。
-- チケットをアサインするとすぐに、ステータスは New `n` から Open `o` に変わります。FRT ステージにあることが見た目では分かりにくくなる点に注意してください。
+- ユーザーへの公開応答を送信するまで、[SLA タイマーは動き続けます](/handbook/support/workflows/zendesk-ticket-basics/#make-sure-to-reply-to-the-user)。
+- チケットをアサインするとすぐに、ステータスは New（`n`）から Open（`o`）に変わります。`n` と `o` は Zendesk のビューに表示されるステータスの略記です。この表示からは、チケットがまだ FRT ステージにあることが分かりにくいので注意してください。
 - チケットの CC に自分自身を手動で追加しておくと、再アサインされた場合でも追跡できます。
 - 各リージョンの業務開始から 2 時間以内に、他のリージョンへチケットをハンドオーバーします。
 
 ## チケット負荷の管理
 
-- [My Assigned Tickets](https://gitlab.zendesk.com/agent/filters/360062369834) の `open`、`pending`、`on-hold` チケットを定期的に確認し、バランスの取れた業務量を維持します。
+- [My Assigned Tickets](https://gitlab.zendesk.com/agent/filters/360062369834)の `Open`、`Pending`、`On-Hold` チケットを定期的に確認し、バランスの取れた業務量を維持します。
 - 日々の需要や個人のキャパシティに応じて調整しつつ、管理可能な数のチケット件数を目指します。
-- サポートチケットの SLA/SLO の遵守を目指します。
-  - Urgent FRT 30 分、NRT 4 時間
-  - High FRT 4 時間、NRT 4 時間
-  - Normal FRT 8 時間、NRT 24 時間
-  - Low FRT 24 時間、NRT 24 時間
+
+### SLA について {#understanding-slas}
+
+[GitLab Support のサービスレベル](https://support.gitlab.com/hc/en-us/articles/11626483177756-GitLab-Support#gitlab-support-service-levels)で定められたサポートチケットの SLA/SLO を満たすことを目指します。
+
+| 優先度 | 影響度 | FRT | NRT | 対応時間 |
+|----------|--------|-----|-----|----------|
+| Urgent | 緊急事態 | 30 分 | 4 時間 | 週 7 日、24 時間 |
+| High | 著しい機能低下 | 4 時間 | 4 時間 | 週 5 日、24 時間 |
+| Normal | 中程度の影響 | 8 時間 | 24 時間 | 週 5 日、24 時間 |
+| Low | 軽微な影響 | 24 時間 | 24 時間 | 週 5 日、24 時間 |
 
 ## Zendesk 添付ファイルの管理
 
-Zendesk チケットを扱う際、添付ファイルをノート PC にダウンロードする必要が生じる場合があります。[ノート PC はフルディスク暗号化されています](/handbook/eta/corporate-it/end-user-services/laptop-management/laptop-security/encryption)が、ダウンロードした添付ファイルは [RED データ（顧客データ）](/handbook/security/policies_and_standards/data-classification-standard/#red))を含む可能性があるため、慎重に扱う必要があります。
+Zendesk チケットを扱う際、添付ファイルをノート PC にダウンロードする必要が生じる場合があります。[ノート PC はフルディスク暗号化されています](/handbook/eta/corporate-it/end-user-services/laptop-management/laptop-security/encryption)が、ダウンロードした添付ファイルは [RED データ（顧客データ）](/handbook/security/policies_and_standards/data-classification-standard/#red)を含む可能性があるため、慎重に扱う必要があります。
 
 1. 管理しやすいよう、ダウンロードを専用フォルダに保存します。例: [Zendesk Download Router](https://gitlab.com/gitlab-com/support/toolbox/zd-dl-router) を使用
 1. チケットを解決した後はできるだけ早く、ダウンロードした添付ファイルの削除を自動化します
@@ -95,40 +101,38 @@ Zendesk Download Router を使用している場合は、`crontab` を使用し�
 チケットへの対応を開始する際は、顧客のニーズに効果的に対処し、解決プロセスを円滑に進めるため、以下の手順を優先してください。
 
 1. **すぐに対応を開始する:** チケットを引き受けたらすぐに、トラブルシューティングや確認の応答を開始します。
-2. **理解を確認する:** 初回応答では、まず顧客の状況、ニーズ、解決すべき問題や質問への自分の理解を確認します。
+1. **理解を確認する:** 初回応答では、まず顧客の状況、ニーズ、解決すべき問題や質問への自分の理解を確認します。
    不明な点があれば、明確化を依頼するか、詳細を議論する短いミーティングを提案します。
-3. **過去のやり取りを確認する:** 関連する問題や有用な背景情報がないか、顧客の最近のチケットを確認します。
+1. **過去のやり取りを確認する:** 関連する問題や有用な背景情報がないか、顧客の最近のチケットを確認します。
    関連する環境の詳細を顧客と確認し、特定のアクションやコミュニケーション手段を指示している可能性のある Zendesk 上の組織ノートを確認します。
-4. **優先度を調整する:** チケットの優先度が[サポートインパクトの定義](https://about.gitlab.com/support/#gitlab-support-service-levels)と一致しない場合、`General::Changed priority` マクロを使って顧客と相談し、優先度を調整します。
-5. **緊急事態への備え:** チケットが緊急事態にエスカレートする可能性がある場合、オンコールのエンジニアにアラートを出します。
-6. **時間を有効に管理する:** 詳細な応答が必要な場合や SLA 違反が間近な場合は、まず簡潔な初動応答を送信します。これから取る対応と、顧客が次の更新を期待できる時期を概要として伝えます。顧客のフィードバックに応じてタイムラインを必要に応じて調整します。
-7. **ツールを活用する:** チケットを Open に設定し、'Due Date' および 'Reminder' アプリで進捗を管理します。
+1. **優先度を調整する:** チケットの優先度が[サポートインパクトの定義](https://support.gitlab.com/hc/en-us/articles/11626416629660-Definitions#definitions-of-support-impact)と一致しない場合、`General::Changed priority` マクロを使って顧客と相談し、優先度を調整します。
+1. **緊急事態への備え:** チケットが緊急事態にエスカレートする可能性がある場合、[オンコールのエンジニア](/handbook/support/workflows/customer_emergencies_workflows/)に知らせます。
+1. **時間を有効に管理する:** 詳しい回答が必要な場合や、SLA の応答期限が迫っている場合は、まず短く返信します。これから取る対応と、次に状況を報告する時期を伝えます。顧客のフィードバックを踏まえ、必要に応じて予定を調整します。
+1. **ツールを活用する:** チケットを Open に設定し、'Due Date' および 'Reminder' アプリで進捗を管理します。
 
 これらの手順に従うことで、チケット対応への構造化されたアプローチが確保され、時間の節約と顧客満足度の向上につながります。
 
 ## レスポンシブ性
 
 - チケットが違反間近の場合は、迅速に顧客に連絡します。
-- 他部署からの更新を待っている場合、少なくとも週 1 回は顧客に状況を伝えます。
+- 他部署からの連絡を待っている場合も、少なくとも 4 日に 1 回は顧客に状況を伝えます。
 - 更新の頻度は顧客と合意します。
 - 通話は例外ではなく、トラブルシューティングやデータ収集だけでなく、明確化、ガイダンス、安心感の提供にも使用されます。
 
 ## チケットの引き上げ（エレベート）
 
-合意された基準に基づき、チケットを引き上げます（Peer/Senior/Pod/開発チームへ Request for Help でアシストを求める）。
+合意された基準に基づき、チケットを引き上げます（[支援を依頼する手順](/handbook/support/workflows/how-to-get-help/)に沿って、同僚、シニアエンジニア、Pod、開発チームに協力を求めます）。
 
 - 時間的制約
 - スキルレベルの要件
 - 顧客の期待への対応
-
-これらの手順に従うことで、チケット対応への構造化されたアプローチが確保され、時間の節約と顧客満足度の向上につながります。
 
 ## 内部リクエストへの対応
 
 GitLab チームメンバーが起票したサポートチケットは、Zendesk 上で GitLab 組織配下、ブランド「GitLab - Internal」として表示されます。
 これらのチケットは他のチケットと同様に扱ってください。公開応答を提供します。
 
-**重要:** 公開応答を提供しない場合、SLA タイマーは動き続け、違反する可能性があります。
+他のチケットと同様に、公開応答を送信するまで、[SLA タイマーは動き続けます](/handbook/support/workflows/zendesk-ticket-basics/#make-sure-to-reply-to-the-user)。
 
 ### Zendesk 警告への対応
 
@@ -145,7 +149,7 @@ GitLab チームメンバーが起票したサポートチケットは、Zendesk
 - チケットをクローズする前に、顧客の同意を得るよう努めます。
 - チケット解決のために行った手順を記載した **クロージャーサマリー** を提供します。
 - チケットを解決する際は適切なクロージャーコードを適用します。
-- [Product Category](/handbook/support/workflows/product_category_field.md) フィールドを設定します
+- [Product Category](/handbook/support/workflows/product_category_field/) フィールドを設定します
 - 解決に役立ったナレッジ記事やドキュメントへのリンクをチケットに添付します。
 - `GitLab Issues` テキストフィールドに関連する Issue の URL を追加して、RFH Issue、バグ Issue、機能要望にチケットをリンクします。
 - 必要に応じて、チケットの解決に基づいたナレッジ記事を作成または更新します。
@@ -153,19 +157,19 @@ GitLab チームメンバーが起票したサポートチケットは、Zendesk
 
 ## カスタマーサクセスやアカウントチームへの連絡
 
-サポートは、アーキテクチャ、プロフェッショナルサービス、サポート連携の議論などの理由でカスタマーサクセスおよび／またはアカウントチームと連携できます。エスカレーションが必要な場合は、指定のワークフローに従ってください。CSM が利用できない場合は、Zendesk で `Account Owner` として識別される AM に連絡します。FY26Q1（2025 年 2 月〜4 月）では、APAC は専任 CSM が割り当てられていない `TAM Scale` 顧客に対して CSE（カスタマーサクセスエンジニア）に連絡するパイロットに参加しています。APAC の場合は以下を参照してください。CSM または AM を関与させるには、以下の方法を使用します。
+サポートは、アーキテクチャ、プロフェッショナルサービス、サポート連携の議論などの理由でカスタマーサクセスおよび／またはアカウントチームと連携できます。エスカレーションが必要な場合は、指定のワークフローに従ってください。CSM が利用できない場合は、Zendesk で `Account Owner` として識別される AM に連絡します。CSM または AM を関与させるには、以下の方法を使用します。
 
 1. Zendesk: CSM/AM をチケットの CC に追加し、顧客に伝え、コンテキストを内部ノートとして追加します。
-2. Slack: 以下のいずれかで CSM/AM に通知します。
+1. Slack: 以下のいずれかで CSM/AM に通知します。
    - 既存のチケット議論で言及する。
-   - 顧客のチャンネル（#a_customerName-internal）で新規スレッドを開始する。
+   - 顧客のチャンネル（`#a_customerName-internal`）で新規スレッドを開始する。
    - 関連するサポートチャンネル（`#support_leadership`、`#support_gitlab-com`、`#support-self_managed`）にメッセージを投稿する。
 
-### Assigned Support Engineer がいるチケットへの支援
+## Assigned Support Engineer がいるチケットへの支援
 
 一部の顧客には Assigned Support Engineer（ASE）がいて、その顧客のチケットを所有します。これはチケットの組織ノートから明らかとなります。これらの顧客については、[ASE ワークフロー](../enhanced-support-offerings/offering-assigned-support-engineer/working-with-ases/global-support-and-ases.md)を参照してください。
 
-### シフトエンジニアの週末のフォーカス {#weekend-focus-for-shift-engineers}
+## シフトエンジニアの週末のフォーカス {#weekend-focus-for-shift-engineers}
 
 GitLab の [Success Signature](https://gitlab.zendesk.com/agent/search/1?copy&type=organization&q=sub_ss_enterprise%3Atrue) および [Success Advanced](https://gitlab.zendesk.com/agent/search/1?copy&type=organization&q=sub_ss_growth%3Atrue) 顧客の高優先度チケットに対するオンコールの責任を理解しておきましょう。
 
@@ -200,7 +204,7 @@ GitLab の [Success Signature](https://gitlab.zendesk.com/agent/search/1?copy&ty
 - Median TTR – SaaS Account: 目標 25 時間
 - Median TTR – L&R: 目標 7 時間
 
-これらの期待値は、全体のチケットボリューム、チームサイズ、平均 PTO 率 15% に基づいています。これらのガイドラインが正確かつ適切であり続けることを確実にするため、私たちはチケットボリューム、人員レベル、パフォーマンス指標を継続的に監視しています。これらのベースラインがパフォーマンス指標とダッシュボードでどのように使用されているかを含む詳細については、Support Engineer Performance Indicators FY26 の作業アイテム、[Support Engineer Performance Indicators FY26 Issue](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6635#note_2498022715)、および [Median TTR ダッシュボード](https://gitlab.zendesk.com/explore/studio#/dashboards/5CB98A840DDD3FFF1A274944BCC070229D377C1D23901AF90988FBD0CA79C706)を確認してください。
+これらの期待値は、全体のチケットボリューム、チームサイズ、平均 PTO 率 15% に基づいています。これらのガイドラインが正確かつ適切であり続けることを確実にするため、私たちはチケットボリューム、人員レベル、パフォーマンス指標を継続的に監視しています。これらのベースラインがパフォーマンス指標とダッシュボードでどのように使用されているかを含む詳細については、[Support Engineer Performance Indicators FY26 Issue](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6635#note_2498022715)、および [Median TTR ダッシュボード](https://gitlab.zendesk.com/explore/studio#/dashboards/5CB98A840DDD3FFF1A274944BCC070229D377C1D23901AF90988FBD0CA79C706)を確認してください。
 
 **ご注意:** EMEA のサポートエンジニアは、チケットを選択する際に [Shift Chair](/handbook/support/workflows/team/shift_chair/) ワークフローに従ってください。
 
@@ -221,11 +225,11 @@ GitLab の [Success Signature](https://gitlab.zendesk.com/agent/search/1?copy&ty
 このシナリオでは:
 
 1. 顧客のリクエストを了承し、自分の計画を伝えます。
-1. チケットのステータスを `on-hold` に設定します。
+1. チケットのステータスを `On-Hold` に設定します。
 1. チケットタイプを **Task** に変更します。
 1. 顧客の復帰予定日の 1〜2 日後に確認するためのリマインダーを設定します。
 
-[`On-Hold` チケットの動作](/handbook/support/workflows/zendesk-ticket-basics/#behavior-of-on-hold-tickets)により、顧客が復帰するまでチケットは `on-hold` 状態のまま保たれます。
+[`On-Hold` チケットの動作](/handbook/support/workflows/zendesk-ticket-basics/#behavior-of-on-hold-tickets)により、顧客が復帰するまでチケットは `On-Hold` 状態のまま保たれます。
 これは顧客が 1〜2 週間応答できない場合に有用です。顧客がより長期間応答できない場合は、顧客の同僚にチケットを引き継ぐか、復帰時に新規チケットを起票するよう、顧客に依頼することを検討してください。
 
 ### 別の人にチケットを再アサインしてもよいですか？
@@ -265,15 +269,15 @@ GitLab の [Success Signature](https://gitlab.zendesk.com/agent/search/1?copy&ty
    - 解決策が提供された場合は、解決策を提供したエンジニアにアサインします
    - 直接の提案によって問題が解決されたわけではない場合は、ライフサイクルを通じてチケットに大きく貢献したエンジニアにアサインします
    - 私たちが応答する前に顧客が解決した場合は、自分自身にチケットをアサインします。結局のところ、顧客の更新を確認し、チケットを解決する作業をしているのですから！
-1. チケットを `solved` としてマークします
+1. チケットを `Solved` としてマークします
 
 ### 1 つのサポートチケットでいくつの問題またはインシデントを扱うべきですか？
 
-[Support General Policies](https://about.gitlab.com/support/general-policies/#we-handle-each-incident-within-a-single-support-ticket) に詳述されているとおり、個々の問題またはインシデントは単一のサポートチケット内で扱うことが GitLab のポリシーです。
+[Support General Policies](https://support.gitlab.com/hc/en-us/articles/11626437632156-General-Policies#we-handle-each-incident-within-a-single-support-ticket)に詳述されているとおり、個々の問題またはインシデントは単一のサポートチケット内で扱うことが GitLab のポリシーです。
 
-### 顧客に代わって新規チケットを起票するにはどうしますか？
+### 顧客に代わって新規チケットを起票するにはどうしますか？ {#how-can-i-open-a-new-ticket-on-behalf-of-a-customer}
 
-[Support General Policies](https://about.gitlab.com/support/general-policies/#we-handle-each-incident-within-a-single-support-ticket) に詳述されているとおり、各個別のインシデント、問題、または Issue は単一のサポートチケット内で扱うことが GitLab のポリシーです。顧客に代わって新規チケットを起票する必要がある状況が発生した場合、適切なルーティングと SLA アサインを確保するため、Zendesk Super App 内の [Create new ticket plugin](/handbook/eta/css/zendesk/apps/global#zendesk-super-app) を **必ず** 使用する必要があります:
+[Support General Policies](https://support.gitlab.com/hc/en-us/articles/11626437632156-General-Policies#we-handle-each-incident-within-a-single-support-ticket)にあるとおり、個々のインシデントや問題はそれぞれ 1 件のサポートチケットで扱います。顧客に代わって新規チケットを起票する際は、チケットが適切な担当先に振り分けられ、正しい SLA が適用されるよう、Zendesk Super App の [Create new ticket プラグイン](/handbook/eta/css/zendesk/apps/global#zendesk-super-app)を **必ず** 使用してください。
 
 1. チケット内で Zendesk Super App に移動し、Create new ticket プラグインを選択します。
 1. 適切なフォームタイプを選択します。これはおそらく起点となるチケットのリクエストタイプと一致します。
@@ -284,7 +288,7 @@ GitLab の [Success Signature](https://gitlab.zendesk.com/agent/search/1?copy&ty
 
 すぐにチケットの作業を開始する予定の場合は、自分自身にチケットをアサインしてください。
 
-### LLM の出力をチケット返信に使えますか？
+### LLM の出力をチケット返信に使えますか？ {#can-i-use-output-from-an-llm-in-ticket-replies}
 
 GitLab Duo のようなツールは、調査時や顧客への返信文を作成する際に使用できますが、いくつかの重要な点を念頭に置く必要があります:
 
