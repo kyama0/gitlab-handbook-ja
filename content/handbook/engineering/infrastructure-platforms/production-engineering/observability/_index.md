@@ -2,16 +2,16 @@
 title: "Observability チーム"
 description: "Observability は、メトリクス、ロギング、トレーシングを担う技術要素と、それらを活用するツールおよびプロセス全体を包含します。"
 upstream_path: "/handbook/engineering/infrastructure-platforms/production-engineering/observability/"
-upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
-translated_at: "2026-12-05T09:38:22+00:00"
+upstream_sha: 8a9d4b95295bbc1807c85556f97328f631899dd0
+translated_at: "2026-12-21T21:08:38.645Z"
 translator: claude
 stale: false
-lastmod: "2026-12-04T12:53:36-08:00"
+lastmod: "2026-12-21T15:40:54+13:00"
 ---
 
 Observability は、メトリクス、ロギング、トレーシングを担う技術要素と、それらを活用するツールおよびプロセス全体を包含します。
 
-このチームは、GitLab が GitLab.com、Dedicated、Cells の運用に使用する社内の可観測性プラットフォームを担当します。プロダクトとしての GitLab Observability は別の取り組みです。
+このチームは、GitLab が GitLab.com（すべての Cell）と Dedicated の運用に使用する社内の可観測性プラットフォームを担当します。プロダクトとしての GitLab Observability は別の取り組みです。
 
 ## ミッション {#mission}
 

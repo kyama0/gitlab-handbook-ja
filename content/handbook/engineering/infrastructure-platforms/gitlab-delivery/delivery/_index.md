@@ -2,9 +2,9 @@
 title: "Release & Deploy グループ"
 description: "Release & Deploy グループは、GitLab Engineering が GitLab.com、GitLab Dedicated、GitLab Self-Managed のお客様に、規模の拡大にも対応できる方法で、安全かつ効率的に機能を届けられるよう支援します。"
 upstream_path: "/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/"
-upstream_sha: 268c06e14ae370d36a0ee4cc36d9feec84b6b906
-lastmod: "2026-12-11T16:36:10-07:00"
-translated_at: "2026-12-12T09:40:50+09:00"
+upstream_sha: 8a9d4b95295bbc1807c85556f97328f631899dd0
+lastmod: "2026-12-21T15:40:54+13:00"
+translated_at: "2026-12-21T21:08:38.645Z"
 translator: "codex"
 stale: false
 ---
@@ -166,7 +166,7 @@ Release Manager は Release & Deploy グループのメンバーですが、リ�
 ### Deployments の主な利用者 {#the-primary-customers-of-deployments-work-are}
 
 - デプロイツールを利用する Release Manager
-- 各自のインフラストラクチャに更新済みのコードがデプロイされることを期待する GitLab SaaS（GitLab.com、Dedicated、Cells）のお客様
+- GitLab.com（すべての Cell）または Dedicated を利用し、それぞれのインフラストラクチャに更新済みのコードがデプロイされることを期待する GitLab SaaS のお客様
 
 1. すべてのデプロイで、予定された変更ロックと臨時の変更ロックの両方を守るようにします。PCL、S1/S2 のインシデント、その他の Change Request などに伴うロックが該当します。
 1. スケジュールに従って環境をロックできるようにします。計画メンテナンスや環境の状態悪化で必要になったときは、臨時のロックもできるようにします。変更を計画どおりに展開できるようにすることも Deployments の責任です。

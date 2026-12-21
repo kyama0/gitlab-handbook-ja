@@ -10,9 +10,9 @@ owning-stage: ""
 participating-stages: []
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/theseus_platform_vision/
-upstream_sha: "c376e869c4e8737e946fb52ff739963c44730e6d"
-lastmod: "2026-11-24T10:24:34-06:00"
-translated_at: "2026-11-26T08:13:28+09:00"
+upstream_sha: "8a9d4b95295bbc1807c85556f97328f631899dd0"
+lastmod: "2026-12-21T15:40:54+13:00"
+translated_at: "2026-12-21T21:06:10.004Z"
 translator: codex
 stale: false
 ---
@@ -57,7 +57,7 @@ stale: false
 
 Theseus は GitLab の内部開発者プラットフォームです。
 これは開発から本番環境まで、次を含むあらゆる GitLab デプロイモデルにまたがる単一のシステムです：
-開発者ワークステーション、CI、GitLab.com と Cells、GitLab Dedicated、GitLab Dedicated for Government、Self-Managed。
+開発者ワークステーション、CI、GitLab.com（すべての Cell）、GitLab Dedicated、GitLab Dedicated for Government、Self-Managed。
 
 Theseus の一部のコンポーネントは独立して開発され、以前から存在している場合があります：
 Metrics Catalog は 2018 年から、common-ci-tasks CI Components は 2022 年から存在しています。
@@ -119,7 +119,7 @@ GitLab Metrics Operator などの一部のコンポーネントはまだ提案�
 ### 状態（2026 年 5 月） {#status-may-2026}
 
 LabKit、`common-template-copier`、`common-ci-tasks`、Component Ownership Model、
-Runway（GitLab.com、Cells、Dedicated 向け）は本番稼働中です。
+Runway（GitLab.com と Dedicated 向け）は本番稼働中です。
 Caproni、LabKit v2、[Release Framework](https://internal.gitlab.com/handbook/engineering/architecture/design-documents/release-platform/)、Fairway は活発に開発中です。
 [GitLab Metrics Operator](https://docs.google.com/document/d/1vXBnoqOPREk5j_2YYF9zTwnFgUQKGfhrxC471QgOs8M)は提案中です。
 
@@ -205,7 +205,7 @@ Platform Engineering チームは「*どのように*」を定義します：
 
 「*何を*」は、契約として安定し、明確に定義され、文書化されたインターフェースによって定義されます。
 「*どのように*」は実装の詳細であり、契約では定義されません。
-たとえば GitLab.com と Cells など、異なる GitLab Platform では「*どのように*」の実装が異なる場合があり、
+たとえばレガシー Cell とその他の Cell のように、GitLab Platform によって「*どのように*」の実装が異なる場合があり、
 インターフェースで定義された契約が満たされる限り、
 いつでも変更できます。
 
@@ -789,7 +789,7 @@ SAAS コンポーネントに Theseus を使用しないことを選択した開
 
 ## 4 — 1 つのプラットフォーム、複数の Binding {#4--one-platform-many-bindings}
 
-Theseus は、アプリケーションサービスが GitLab.com、Cells、Dedicated、Dedicated for Government、
+Theseus は、アプリケーションサービスが GitLab.com（すべての Cell）、Dedicated、Dedicated for Government、
 Self-Managed へ到達するための単一プラットフォームを提供する必要があります。
 
 これらの多様な技術を対象とする単一のバックエンドを構築するのではなく、
@@ -1479,7 +1479,7 @@ Breakglass のフロントエンドは統一されますが、バックエンド
 コンポーネントチームはサービスが緊急状態にあるとき、高速なセルフサービスアクセスを利用でき、
 その代わりにプラットフォームは、誰が、いつ、なぜ本番環境へアクセスしたかという永続的な記録を保持します。
 
-GitLab.com、Cells、Dedicated 全体でこの Breakglass ソリューションを提供する作業は、
+GitLab.com（すべての Cell）と Dedicated 全体でこの Breakglass ソリューションを提供する作業は、
 [一時的な Breakglass アクセスによってプロダクトチームメンバーの本番アクセス権限を狭める](https://gitlab.com/gitlab-com/engineering-division/engineering/-/work_items/91)で追跡しています。
 
 ---
@@ -1495,7 +1495,7 @@ GitLab.com、Cells、Dedicated 全体でこの Breakglass ソリューション�
 非常に異なる 2 種類の GitLab Deployment Operator が Theseus を使用します：
 
 - **SAAS SRE**：
-  お客様に代わって GitLab.com、Cells、Dedicated、Dedicated for Government、
+  お客様に代わって GitLab.com、Dedicated、Dedicated for Government、
   Enterprise Binding を運用する GitLab Inc の Reliability、Platform Engineering、Environment Automation の各チームです。
 - **Self-Managed GitLab Deployment Operator**：
   お客様側で Self-Managed インストールを運用する Ops チームです。
@@ -1723,7 +1723,7 @@ Kubernetes に慣れた GitLab Deployment Operator は、
 Bridge は別のコントロールプレーンではなく、より利用しやすい入口です。
 
 Bridge は **SAAS デプロイのスコープ外**です。
-GitLab.com、Cells、Dedicated は GitLab Inc が Switchboard、Tissue、
+GitLab.com と Dedicated は GitLab Inc が Switchboard、Tissue、
 既存の Cells／Dedicated コントロールプレーンを通じて運用します。
 Bridge は、独自のインストールを制御する Self-Managed Advanced クラスターの GitLab Deployment Operator 向けです。
 

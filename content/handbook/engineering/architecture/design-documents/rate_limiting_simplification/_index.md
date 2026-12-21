@@ -9,11 +9,11 @@ owning-stage: "~devops::platforms"
 participating-stages: []
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/rate_limiting_simplification/
-upstream_sha: 18de125bd3131a62f0a7026bc69c7de124fc6c8a
-translated_at: "2026-06-20T13:23:21Z"
+upstream_sha: 8a9d4b95295bbc1807c85556f97328f631899dd0
+translated_at: "2026-12-21T21:05:04.909Z"
 translator: claude
 stale: false
-lastmod: 2026-06-09T14:27:27+02:00
+lastmod: "2026-12-21T15:40:54+13:00"
 ---
 
 <!-- Design Documents often contain forward-looking statements -->
@@ -275,7 +275,7 @@ flowchart LR
 
 ### フェーズ 3: レート制限インターフェースの実装 {#phase-3-implement-a-rate-limit-interface}
 
-GitLab.com および Cells の全領域にわたってレート制限を設定するためのレート制限インターフェースを構築します。このインターフェース自体は制限の実行（スロットリング）を担いませんが（スロットリングは引き続き Cloudflare やアプリケーション側で行われます）、制限の統合カタログとして機能するとともに、ネームスペース単位で制限値をオーバーライドする仕組みを提供します。信頼できる唯一の情報源（SSoT）として機能させるため、新しく追加されるスロットルはすべてデフォルト値とともにこのカタログへ登録する必要があります。これらのデフォルト制限がアプリケーション内に実装される場合、カタログ上の値がそのまま Self-Managed 向けパッケージの初期設定値として出荷されます。
+GitLab.com（すべての Cell）の全領域でレート制限を設定するためのインターフェースを構築します。このインターフェース自体は制限の実行（スロットリング）を担いませんが（スロットリングは引き続き Cloudflare やアプリケーション側で行われます）、制限の統合カタログとして機能するとともに、ネームスペース単位で制限値をオーバーライドする仕組みを提供します。信頼できる唯一の情報源（SSoT）として機能させるため、新しく追加されるスロットルはすべてデフォルト値とともにこのカタログへ登録する必要があります。これらのデフォルト制限がアプリケーション内に実装される場合、カタログ上の値がそのまま Self-Managed 向けパッケージの初期設定値として出荷されます。
 
 レート制限の SSoT では、下位システムへルールを反映する具体的な仕組みに依存しない、抽象化された形式でレート制限ルールとしきい値を定義することに主眼を置きます。たとえば、エンドポイントや HTTPS といったトランスポート層の表現を直接記述するのではなく、GitLab のドメイン観点（お客様、Organization、Cell、機能など）からレート制限を定義する明確なスキーマ付きの YAML ファイルなどが考えられます。そして CI ワークフローと補助スクリプトを用いて、この定義を Cloudflare や GitLab アプリケーション（さらには将来採用される新技術）向けの設定へと変換します。
 
@@ -404,7 +404,7 @@ Cells アーキテクチャは Dedicated のツール群を基盤としており
 
 ### HAProxy と Cloudflare の比較
 
-GitLab.com、Dedicated、Cells のすべてで共通して使用されているのは Cloudflare です。したがって、既存の設定を HAProxy から Cloudflare へ集約することに注力すれば、現行の構成を即座に改善できます。
+GitLab.com（すべての Cell）と Dedicated は、どちらも Cloudflare を使用しています。したがって、既存の設定を HAProxy から Cloudflare へ集約することに注力すれば、現行の構成を即座に改善できます。
 
 注: Pages や Registry など一部のサービスは Cloudflare を経由していないため、引き続き HAProxy に依存しています。
 

@@ -9,11 +9,11 @@ owning-stage: "~devops::platforms"
 participating-stages: ["~devops::gitlab delivery"]
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/multi_platform_gateway/
-upstream_sha: 7970b7fb241c268e1af118c106ab79642da33ed0
-translated_at: "2026-04-27T13:58:39Z"
+upstream_sha: 8a9d4b95295bbc1807c85556f97328f631899dd0
+translated_at: "2026-12-21T21:05:04.909Z"
 translator: claude
 stale: false
-lastmod: "2026-04-22T12:38:25+10:00"
+lastmod: "2026-12-21T15:40:54+13:00"
 ---
 
 <!-- This renders the design document header on the detail page, so don't remove it-->
@@ -24,7 +24,7 @@ lastmod: "2026-04-22T12:38:25+10:00"
 
 ## サマリー
 
-Dedicated、Cells、[クラウドネイティブのセルフマネージドインストール](../selfmanaged_segmentation/) に向けたアーキテクチャの方向性に沿った、GitLab.com の標準化されたゲートウェイ層を確立します。
+Dedicated と[クラウドネイティブのセルフマネージドインストール](../selfmanaged_segmentation/)のアーキテクチャ方針に沿って、GitLab.com（すべての Cell）のゲートウェイ層を標準化します。
 
 このイニシアチブは、2026年3月の [NGINX Ingress 廃止](#nginx-retirement) に対応するソリューションとして `Delivery::Operate` が提案した [パッケージ化された Envoy Gateway ソリューション](https://gitlab.com/gitlab-org/charts/gitlab/-/blob/master/doc/architecture/decisions.md?ref_type=heads#bundling-envoy-gateway) の本番規模のドッグフーディングを提供し、すべての GitLab デプロイメントモデルにわたるプラットフォームの標準化を実現します。
 
@@ -36,16 +36,16 @@ Dedicated、Cells、[クラウドネイティブのセルフマネージドイ�
 
 ## ビジネス目標
 
-1. **アーキテクチャの整合**: GitLab.com、Dedicated、Cells、クラウドネイティブのセルフマネージドで単一のゲートウェイパターンに収束し、メンテナンスの負担と知識のサイロを削減して、複数プラットフォームにわたるイノベーションを促進します。
+1. **アーキテクチャの整合**: GitLab.com（すべての Cell）、Dedicated、クラウドネイティブのセルフマネージドで単一のゲートウェイパターンに収束し、メンテナンスの負担と知識のサイロを削減して、複数プラットフォームにわたるイノベーションを促進します。
 1. **本番環境での検証**: GitLab.com 規模で `Delivery::Operate` チームのゲートウェイソリューションをドッグフードし、お客様がこのソリューションを採用する前に、pre-production、ステージング、本番環境での問題を特定します。
-1. **Cells への準備**: GitLab.com、Dedicated、Cells にわたって統一されたルーティングインフラを確立し、Cells への移行中のプラットフォームの乖離を削減します。
+1. **Cells への準備**: GitLab.com（すべての Cell）と Dedicated に共通のルーティングインフラを確立し、Cells への移行中のプラットフォームの乖離を削減します。
 1. **オペレーショナルエクセレンス**: すべてのデプロイメントタイプにわたって一貫したゲートウェイ動作を持つことで、インシデント対応とメンテナンスの複雑さを軽減し、より迅速なトラブルシューティングとインシデント対応のための優れた可観測性（メトリクス、ロギング、トレーシング）を提供します。
 
 ## 動機
 
 ### 機能の高速デリバリーとプラットフォームの標準化
 
-標準化されたゲートウェイは、GitLab.com、Dedicated、Cells、セルフマネージドを支える単一の ingress 設定をサポートすることで、プラットフォームオファリングを簡素化します。これにより組織全体での重複作業が削減され、すべてのデプロイメントモデルにわたって一貫したインフラパターンが実現します。これはクロスプラットフォームのイノベーションのための集中化されたメカニズムを提供します。
+標準化されたゲートウェイは、GitLab.com（すべての Cell）、Dedicated、セルフマネージドを支える単一の ingress 設定をサポートすることで、プラットフォームオファリングを簡素化します。これにより組織全体での重複作業が削減され、すべてのデプロイメントモデルにわたって一貫したインフラパターンが実現します。これはクロスプラットフォームのイノベーションのための集中化されたメカニズムを提供します。
 
 HAProxy の複雑な設定モデルを Envoy Gateway の宣言的な Kubernetes ネイティブアプローチに置き換えることで、インフラ以外のチームがルーティングの変更や新機能を事前定義されたインターフェイスを使用して貢献するための障壁も低くなります。これにより、ゲートウェイレベルの変更を実装するために必要な運用の複雑さと専門知識が削減され、お客様への機能デリバリーが高速化されます。
 
@@ -61,7 +61,7 @@ ingress の単一ゲートウェイパターンに統合することで、HAProx
 
 執筆時点で、すべてのプラットフォームに Envoy Gateway をデプロイすることに関心を持つ GitLab のグループが 3 つあります:
 
-- **Production Engineering / Dedicated** - 本番環境のネットワーキングを担当し、GitLab.com、Dedicated テナント、Cells アーキテクチャにわたる GitLab のネットワークアーキテクチャの簡素化に関心があります。
+- **Production Engineering / Dedicated** - 本番環境のネットワーキングを担当し、GitLab.com（すべての Cell）と Dedicated テナントにわたる GitLab のネットワークアーキテクチャの簡素化に関心があります。
 - **Auth グループ** - 認証コンポーネントを担当します。Envoy Proxy は NewAuth スタック（GATE）の必須コンポーネントであり、このゲートウェイイニシアチブとは別にデプロイされます。
 - **Operate** - GitLab Helm チャートを担当します。すぐに使える保守された本番対応のゲートウェイソリューションをお客様に提供することに関心があります。
 
@@ -409,13 +409,13 @@ graph TB
 
 ### ゴール状態
 
-- **統一されたプラットフォームの基盤**: GitLab.com、Cells、Dedicated、セルフマネージドにわたって Envoy Gateway を活用することで、一貫したクラウドネイティブの ingress 層が実現し、運用が簡素化されてクロスプラットフォームのイノベーションが促進されます。
+- **統一されたプラットフォームの基盤**: GitLab.com（すべての Cell）、Dedicated、セルフマネージドにわたって Envoy Gateway を活用することで、一貫したクラウドネイティブの ingress 層が実現し、運用が簡素化されてクロスプラットフォームのイノベーションが促進されます。
 - **オペレーショナルエクセレンス**: レガシーインフラ（Chef を通じて VM にデプロイされた HAProxy）を排除し、設定の複雑さを削減し、オートスケーリングを可能にし、より迅速なインシデント対応とトラブルシューティングのための優れた可観測性を提供します。
 - **機能の高速デリバリー**: ゲートウェイレベルの機能を一度実装して全環境にデプロイすることで、Auth アーキテクチャなどの戦略的イニシアチブをアンブロックし、セキュリティとパフォーマンスの改善を迅速にイテレーションできます。
 
 #### ターゲット
 
-- **プラットフォームの収束** - GitLab.com、Cells、Dedicated プラットフォームで同一のゲートウェイ設定を達成します。
+- **プラットフォームの収束** - GitLab.com（すべての Cell）と Dedicated でゲートウェイの設定を統一します。
 - **手動スケーリングの排除** - Envoy Gateway ポッドの 100% オートスケーリングカバレッジを達成します。
 - **Auth アーキテクチャとの統合** - 新 Auth フローの 100% が Envoy Gateway 経由でルーティングされます。
 - **設定ロールアウト時間の短縮** - 現在の HAProxy の 2〜6 時間から 30 分未満に短縮します。
@@ -497,7 +497,7 @@ graph TB
 
 ## 依存プロジェクト
 
-- **レート制限の機会**: GitLab.com、Dedicated、Cells のゲートウェイ層での [レート制限設定](../rate_limiting_simplification/) を検討します。ゲートウェイレベルのレート制限はアプリケーションレベルの制御（すべてのデプロイメントモデルで機能する必要がある）の代替にはなりませんが、統一されたゲートウェイにより認証済みと未認証のトラフィックを区別するプラットフォーム固有の戦略を実装し、既存のアプリケーションレート制限を補完する機会があります。
+- **レート制限の機会**: GitLab.com（すべての Cell）と Dedicated のゲートウェイ層での[レート制限設定](../rate_limiting_simplification/)を検討します。ゲートウェイレベルのレート制限はアプリケーションレベルの制御（すべてのデプロイメントモデルで機能する必要がある）の代替にはなりませんが、統一されたゲートウェイにより認証済みと未認証のトラフィックを区別するプラットフォーム固有の戦略を実装し、既存のアプリケーションレート制限を補完する機会があります。
 - **独自のプラットフォームアプローチ**: 新しいコンポーネントのロールアウトを容易で一貫したものにし、運用負担を軽減し機能デリバリーを加速する独自のプラットフォームアプローチを確立します。
 - **高度な機能**: 高度なゲートウェイ機能（例: 高度なルーティング機能、リクエストとレスポンスのフィルタリング、改善されたカナリアデプロイのための重み付きルーティングなど）を検討・実装します。
 
@@ -549,7 +549,7 @@ Dedicated は GitLab Helm チャートの NGINX Ingress 廃止に合わせて、
 
 この決定と根拠の詳細については [gitlab-org#588561](https://gitlab.com/gitlab-org/gitlab/-/work_items/588561) を参照してください。
 
-### NGINX の廃止
+### NGINX の廃止 {#nginx-retirement}
 
 [NGINX Ingress は 2026年3月に廃止されます](https://kubernetes.io/blog/2025/11/11/ingress-nginx-retirement/) が、現在は GitLab のすべてのプラットフォーム（GitLab.com、Cells、Dedicated）で何らかの形で使用されています。`Delivery::Operate` チームは GitLab Helm チャートで [Envoy Gateway を代替として出荷することにコミット](https://gitlab.com/gitlab-org/charts/gitlab/-/merge_requests/4666) しており、[Dedicated](https://gitlab.com/gitlab-com/gl-infra/software-delivery/operate/team-tasks/-/work_items/15) にとってこれが何を意味するかについて継続的に議論されています。このイニシアチブは、GitLab.com で NGINX Ingress を Envoy Gateway に置き換えるための本番検証へのパスを確保することで、それらの廃止作業に沿い支援します。
 
@@ -576,7 +576,7 @@ Envoy Gateway の採用は、[このアーキテクチャ上の問題に対処](
 - **インテリジェントなロードバランシング**: シンプルなラウンドロビンではなく、空きスレッド/ワーカーにトラフィックを向ける
 - **Cilium の改善**: アップストリームのパッチが接続終了の問題を解決するかどうかを検証する
 
-### Gateway API とセルフマネージドに関する考慮事項
+### Gateway API とセルフマネージドに関する考慮事項 {#gateway-api-and-self-managed-considerations}
 
 Envoy Gateway をバンドルすることは、インフラプロバイダー（アプリケーションではない）がコントローラーをインストールし、クラスターオペレーターがアプリケーションデプロイメントとは別にゲートウェイをプロビジョニングする [Gateway API](https://gateway-api.sigs.k8s.io/) の意図するペルソナ分離から意図的に逸脱します。
 
@@ -596,7 +596,7 @@ GitLab.com には現在 [包括的な IPv6 サポート](https://gitlab.com/grou
 
 ### ゾーンクラスターにまたがるルーティングのサポート
 
-GitLab.com（レガシー Cell）は 4 つの GKE クラスターで構成されています: リージョナルクラスター 1 つとゾーナルクラスター 3 つ。[Network Endpoint Groups](https://docs.cloud.google.com/load-balancing/docs/negs/zonal-neg-concepts)（NEG）を使用して、各クラスターに Envoy Gateway ポッドを公開できます。GCP ロードバランサーはそれらの NEG を参照し、ルーティングロジックとヘルスチェックに基づいて適切なクラスターにトラフィックをルーティングし、正常な Envoy Gateway デプロイメントにのみトラフィックがルーティングされることを保証できます。
+レガシー Cell は、リージョナルクラスター 1 つとゾーナルクラスター 3 つの計 4 つの GKE クラスターで構成されています。[Network Endpoint Groups](https://docs.cloud.google.com/load-balancing/docs/negs/zonal-neg-concepts)（NEG）を使用して、各クラスターに Envoy Gateway ポッドを公開できます。GCP ロードバランサーはそれらの NEG を参照し、ルーティングロジックとヘルスチェックに基づいて適切なクラスターにトラフィックをルーティングし、正常な Envoy Gateway デプロイメントにのみトラフィックがルーティングされることを保証できます。
 
 現在、ゾーナルルーティングは Kubernetes クラスターの外部の VM にデプロイされた HAProxy によって処理されており、HAProxy の廃止フェーズに達した際は、既存のクラスターにまたがったルーティングを継続できる選択肢があります。
 

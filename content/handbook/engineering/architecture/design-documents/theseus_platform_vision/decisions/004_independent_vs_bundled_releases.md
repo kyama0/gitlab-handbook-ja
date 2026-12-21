@@ -4,9 +4,9 @@ owning-stage: ""
 description: "GitLab.com SAAS は Release Framework を介してコンポーネントごとの独立デプロイへ段階的に移行し、Self-Managed は設計上、月次のバンドルメタパッケージを維持する決定。"
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/theseus_platform_vision/decisions/004_independent_vs_bundled_releases/
-upstream_sha: "01f835f06db20910292a19bbc4a918173612b28d"
-lastmod: "2026-12-11T10:45:22-06:00"
-translated_at: "2026-12-15T06:08:50+09:00"
+upstream_sha: "8a9d4b95295bbc1807c85556f97328f631899dd0"
+lastmod: "2026-12-21T15:40:54+13:00"
+translated_at: "2026-12-21T21:07:13.865Z"
 translator: codex
 stale: false
 ---
@@ -52,7 +52,7 @@ Artifact Registry から始め、Rails モノリスを最後に、
 モノリスのオンボーディングが完了するまで、
 GitLab.com はその他すべてのフォールバックとしてトレイン形式のリリース頻度を維持します。
 
-**GitLab Cells** は GitLab.com SAAS と同じリリースモデルに従い、
+**レガシー Cell 以外の Cell** は、レガシー Cell と同じリリースモデルに従い、
 Release Framework を介してコンポーネントごとに独立してデプロイしますが、
 デプロイメカニズムには Instrumentor を使用します。
 

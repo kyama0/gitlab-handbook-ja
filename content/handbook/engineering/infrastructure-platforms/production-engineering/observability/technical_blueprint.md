@@ -1,16 +1,16 @@
 ---
 title: "技術ブループリント"
 upstream_path: "/handbook/engineering/infrastructure-platforms/production-engineering/observability/technical_blueprint/"
-upstream_sha: 2acb6a36f5913874b3efaee9e3cfab167323ea96
-translated_at: "2026-12-05T09:38:22+00:00"
+upstream_sha: 8a9d4b95295bbc1807c85556f97328f631899dd0
+translated_at: "2026-12-21T21:08:38.645Z"
 translator: claude
 stale: false
-lastmod: "2026-12-04T12:53:36-08:00"
+lastmod: "2026-12-21T15:40:54+13:00"
 ---
 
 この文書では、Observability チームの目標とガイドラインを説明します。私たちの原則と今後 5 年間の目標を中心に取り上げます。
 
-この設計方針が対象とするのは、GitLab が自社の SaaS プラットフォーム（GitLab.com、Dedicated、Cells）の運用に使用する社内の可観測性プラットフォームです。プロダクトとしての GitLab Observability は別の取り組みです。
+この設計方針が対象とするのは、GitLab が自社の SaaS プラットフォームである GitLab.com（すべての Cell）と Dedicated の運用に使用する社内の可観測性プラットフォームです。プロダクトとしての GitLab Observability は別の取り組みです。
 
 ## チームの原則
 
