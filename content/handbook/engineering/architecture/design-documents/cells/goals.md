@@ -4,9 +4,9 @@ group: Tenant Scale
 title: 'Cells: ゴール'
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/cells/goals/
-upstream_sha: "8fce82673398dbfad74c667e7b35eb75d101d55d"
-lastmod: "2026-11-10T12:30:12+13:00"
-translated_at: "2026-11-14T08:53:32.358803+00:00"
+upstream_sha: "8a9d4b95295bbc1807c85556f97328f631899dd0"
+lastmod: "2026-12-21T13:19:17+13:00"
+translated_at: "2026-12-21T21:03:55.163Z"
 translator: claude
 stale: false
 ---
@@ -251,9 +251,8 @@ Cells アーキテクチャのロールアウトは、GitLab.com の運用方法
 
 ### 既存の GitLab.com データベースのスケーリング {#scale-existing-gitlabcom-database}
 
-既存の GitLab.com データベースは Cells をデプロイしながらも成長し続けます。
-Cells アーキテクチャは、できるだけ早く Cell 1（既存の GitLab.com）の
-容量を増やす方法を提供する必要があります。
+Cells のデプロイを進める間も、レガシー Cell のデータベースは増大し続けます。
+Cells アーキテクチャでは、レガシー Cell の容量をできるだけ早く増やせるようにする必要があります。
 
 ### Cells の再バランシング {#re-balancing-of-cells}
 
@@ -334,7 +333,8 @@ Regions には他の手順も必要になります。
 | 用語 | 説明 | 非推奨用語 |
 | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------ |
 | [Cell](#cell) | Cell とは、異なる Organizations に属する複数のトップレベルグループを含むインフラストラクチャコンポーネントのセットです。 | GitLab インスタンス、クラスター、シャード、Pod |
-| [レガシー Cell](#legacy-cell) | 既存の GitLab.com インフラストラクチャ | プライマリ Cell |
+| [GitLab.com](#gitlabcom) | レガシー Cell を含むすべての Cell の集合です。 | |
+| [レガシー Cell](#legacy-cell) | Cells の導入前に GitLab.com を支えていたインフラストラクチャです。Cell ID `1` が予約されています。 | プライマリ Cell、GitLab.com |
 | [クラスター](#cluster) | クラスターとは Cells の集合体です。 | Whale、GitLab Dedicated インスタンス、インスタンス |
 | [Organizations](#organizations) | Organization とは 1 つまたは複数のトップレベルグループのための包括的な傘となるエンティティです。 | 課金エンティティ、顧客 |
 | [トップレベルグループ](#top-level-group) | トップレベルグループとは、他のすべてのグループの最上位グループの名称です。グループとプロジェクトはトップレベルグループの配下に入れ子になっています。 | ルートレベル名前空間 |
@@ -359,12 +359,19 @@ Cell とは、異なる Organizations に属する複数のトップレベルグ
 
 非推奨の同義語: GitLab インスタンス、クラスター、シャード、Pod
 
+### GitLab.com {#gitlabcom}
+
+GitLab.com は、レガシー Cell を含むすべての Cell の集合です。
+[Cells ADR 030: GitLab.com はすべての Cell の集合](decisions/030_gitlab_com_is_cells.md)を参照してください。
+
 ### レガシー Cell {#legacy-cell}
 
-既存の GitLab.com インフラストラクチャはアプリケーションの観点から Cell として動作します。
+Cells の導入前に GitLab.com を支えていたインフラストラクチャは、アプリケーションから見ると 1 つの Cell として動作します。
 これをレガシーと呼ぶのは、既存の顧客が存在し、
 古いプロビジョニングツール（GitLab Dedicated ツールではない）を使用しているためです。
-最終的には、レガシー Cell からプロビジョニングする Cells に顧客を移行したいと考えています。
+最終的には、顧客をレガシー Cell から、私たちがプロビジョニングする Cell へ移行したいと考えています。
+
+非推奨の同義語: プライマリ Cell、GitLab.com
 
 ### クラスター {#cluster}
 

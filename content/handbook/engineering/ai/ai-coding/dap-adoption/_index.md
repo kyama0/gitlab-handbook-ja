@@ -2,9 +2,9 @@
 title: "AI Coding：DAP Adoption"
 description: "AI Coding 内の DAP Adoption ファンクショナルチームは、GitLab Duo Agent Platform と Software Factory のプロダクト主導の成長を担当します。"
 upstream_path: /handbook/engineering/ai/ai-coding/dap-adoption/
-upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
-lastmod: "2026-12-11T07:25:05-06:00"
-translated_at: "2026-12-12T08:22:27+09:00"
+upstream_sha: 8a9d4b95295bbc1807c85556f97328f631899dd0
+lastmod: "2026-12-21T08:02:25-06:00"
+translated_at: "2026-12-21T21:03:55.163Z"
 translator: codex
 stale: false
 ---
@@ -42,12 +42,10 @@ DAP や Software Factory を有効にしても、顧客への定着はそこで�
 |---|---|
 | **Product Manager** | Kaushik Kislay |
 | **Engineering Manager** | Matt Nohr |
-| **Slack チャンネル** | `#g_dap-repository-flows` |
+| **Slack チャンネル** | `#g_dap-adoption` |
 | **ステージラベル** | `devops::ai coding` |
-| **グループラベル** | `group::dap repository flows` |
-| **カテゴリーラベル** | `Category:DAP Repository Flows` |
-
-Slack チャンネルとラベルには現在も旧チーム名を使用しています。今後の変更で名称を更新します。
+| **グループラベル** | `group::dap adoption` |
+| **カテゴリーラベル** | `Category:dap adoption` |
 
 ## ドキュメント {#documentation}
 

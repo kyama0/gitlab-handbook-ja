@@ -3,11 +3,11 @@ owning-stage: "~devops::data stores" # because Tenant Scale is under this
 title: 'Cells ADR 005: 柔軟なリファレンスアーキテクチャ'
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/cells/decisions/005_flexible_reference_architectures/
-upstream_sha: b4eeb07f0d5f46e2fc5f8572be1a2547261aed89
-translated_at: "2026-04-26T03:00:00Z"
+upstream_sha: 8a9d4b95295bbc1807c85556f97328f631899dd0
+translated_at: "2026-12-21T21:03:55.163Z"
 translator: claude
 stale: false
-lastmod: "2024-08-23T13:02:20+00:00"
+lastmod: "2026-12-21T15:40:54+13:00"
 ---
 
 ## 用語集
@@ -16,7 +16,7 @@ lastmod: "2024-08-23T13:02:20+00:00"
 1. **Cell Architecture**: イテレーティブにバージョン管理されるアーキテクチャ定義であり、すべての cell に共通です。
 1. **Cell Sub-Archetype**: Cell フリート全体にデプロイされる、限られたアーキテクチャ差分のセット。Tenant Model と provisioner である Instrumentor で Overlays として実装されています。
 1. **Overlays**: リファレンスアーキテクチャを一貫した決定的な方法で調整するための仕組み。たとえば、ディスクパフォーマンスを向上させたり、Postgres の容量を増やしたりするために、いくつかの Overlays が存在します。
-1. **Tamland**: GitLab.com、GitLab Dedicated、Cells を含む GitLab SaaS インスタンス全体にデプロイされるキャパシティ予測ツール。
+1. **Tamland**: GitLab.com のすべての Cell と GitLab Dedicated を含む GitLab SaaS インスタンス全体にデプロイされるキャパシティ予測ツール。
 
 ## 背景
 

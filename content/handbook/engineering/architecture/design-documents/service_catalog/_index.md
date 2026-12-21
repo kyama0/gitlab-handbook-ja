@@ -9,11 +9,11 @@ owning-stage: "~devops::platforms"
 participating-stages: ["~devops::platforms"]
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/service_catalog/
-upstream_sha: 86cfa2bd7d73df5a673fe5ebd33b028d0f540434
-translated_at: "2026-04-27T08:00:00Z"
+upstream_sha: 8a9d4b95295bbc1807c85556f97328f631899dd0
+translated_at: "2026-12-21T21:05:04.909Z"
 translator: claude
 stale: false
-lastmod: "2025-05-16T16:49:11-07:00"
+lastmod: "2026-12-21T15:40:54+13:00"
 ---
 
 
@@ -54,7 +54,7 @@ lastmod: "2025-05-16T16:49:11-07:00"
 
 さらに、メトリクスカタログが Jsonnet で書かれているため、誰でも貢献するのが難しいです。SLI を追加・変更できるよう、言語と私たちの DSL に慣れ親しむ必要があります。
 
-両方の定義を静的 YAML フロントエンドに統合することで、まず GitLab 全員がよりアクセスしやすくなります。GitLab.com、GitLab.com の Cells、GitLab-Dedicated テナント、多くのセルフマネージドデプロイは、バックエンドが消費して監視リソースを生成するための異なるサービスカタログを持てます。
+両方の定義を静的 YAML フロントエンドに統合することで、まず GitLab 全員がよりアクセスしやすくなります。レガシー Cell、GitLab.com のその他の Cell、GitLab-Dedicated テナント、多数のセルフマネージド環境では、それぞれ異なるサービスカタログを使用できます。バックエンドはそれらのカタログを使って監視リソースを生成します。
 
 将来的にはサービスカタログを使用してさらなる専用バックエンドを追加できます。
 

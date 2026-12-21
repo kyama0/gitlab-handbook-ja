@@ -10,9 +10,9 @@ owning-stage: "~devops::platforms"
 participating-stages: []
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/unified_rate_limiting/
-upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
-lastmod: "2026-12-08T16:22:57+05:30"
-translated_at: "2026-12-12T08:04:49+09:00"
+upstream_sha: 8a9d4b95295bbc1807c85556f97328f631899dd0
+lastmod: "2026-12-21T15:40:54+13:00"
+translated_at: "2026-12-21T21:07:13.865Z"
 translator: codex
 stale: false
 ---
@@ -1229,7 +1229,7 @@ Labkit::RateLimit.publisher.publish_all!
 
 | デプロイ形態 | 契約 | 上書き |
 |---|---|---|
-| GitLab.com と Cells | イメージ内の契約ファイル | Production Engineering が chatops を通じて変更する上書きテーブル。同じ変更がすべての Cell に届きます |
+| GitLab.com（すべての Cell） | イメージ内の契約ファイル | Production Engineering が chatops を通じて変更する上書きテーブル。同じ変更がすべての Cell に届きます |
 | Dedicated | イメージ内の契約ファイル | Dedicated 運用者が管理 API またはコンソールを通じて変更する上書きテーブル |
 | Self-Managed | アプリケーションに同梱する契約ファイル | 管理者が管理 API またはコンソールを通じて変更する上書きテーブル |
 | Runway 上の Theseus サービスなど、copier テンプレートから構築したサービス | サービスリポジトリ内の契約ファイル | サービスとともに配置し、CODEOWNERS を通じてレビューし、デプロイで適用する `rate_limits.yaml` |
