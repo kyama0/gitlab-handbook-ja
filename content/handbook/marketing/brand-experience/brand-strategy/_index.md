@@ -2,11 +2,11 @@
 title: "GitLab Brand Strategy チーム"
 twitter_image: '/images/tweets/handbook-marketing.png'
 upstream_path: /handbook/marketing/brand-experience/brand-strategy/
-upstream_sha: bc76a1a59f8b471f304263e712307581bdc7d128
-translated_at: "2026-09-04T20:43:04+09:00"
+upstream_sha: da181d02f81621b3b3fd20147a7c15cb42b7902a
+translated_at: "2026-12-22T21:09:08.733Z"
 translator: claude
 stale: false
-lastmod: "2026-08-27T23:30:57+02:00"
+lastmod: "2026-12-21T14:11:43-08:00"
 ---
 
 Brand Strategy チームは、GitLab ブランドへの認知、信頼、共感を生み出すことで、GitLab の市場参入の加速を担っています。
@@ -43,7 +43,7 @@ FY24 の私たちの目標は、突出した認知度向上とソートリーダ
 
 ### クリエイティブリクエスト
 
-Brand チームへのクリエイティブリクエストですか？[Issue を作成](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/issues/new?issuable_template=request-design-general) してください。
+Brand チームにクリエイティブ制作を依頼するには、[リクエストの提出方法](/handbook/marketing/brand-experience/brand-creative/#how-to-submit-a-request)をご覧ください。
 
 ### スワッグリクエスト
 

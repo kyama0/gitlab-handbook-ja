@@ -2,11 +2,11 @@
 title: GitLab India Private Limited の情報と福利厚生
 description: インド在住チームメンバー向けの GitLab India Private Limited の福利厚生と情報
 upstream_path: "/handbook/entity/india-pvt-ltd/"
-upstream_sha: 000b58dcbc2a482a76ad9c605d66f7a602ebfd63
-translated_at: "2026-11-16T21:08:18+00:00"
+upstream_sha: da181d02f81621b3b3fd20147a7c15cb42b7902a
+translated_at: "2026-12-22T21:06:27.405Z"
 translator: claude
 stale: false
-lastmod: "2026-11-16T12:37:38-08:00"
+lastmod: "2026-12-21T18:45:13-08:00"
 ---
 
 {{% panel header="**これはセキュアなドキュメントです**" header-bg="orange" %}}
@@ -84,7 +84,7 @@ Plum プラットフォームにログインすると、扶養家族の登録と
 <summary>連絡先情報</summary>
 
 - 登録に関する質問：Total Rewards [Compass](https://app.serval.com/new-request)
-- 保険金請求とプラン固有の質問：Plum、care@plumhq.com
+- 保険金請求とプラン固有の質問：Plum、<care@plumhq.com>
 - 緊急時：Plum の 24 時間 365 日対応の Claims Buddy、1800 30 911 911
 
 </details>
@@ -139,7 +139,7 @@ GitLab は、すべての GitLab India チームメンバーとその扶養家�
 <details markdown="1">
 <summary>連絡先情報</summary>
 
-- 質問とサポート：Plum、care@plumhq.com
+- 質問とサポート：Plum、<care@plumhq.com>
 - 緊急時：Plum の 24 時間 365 日対応の Claims Buddy、1800 30 911 911
 
 </details>
@@ -159,7 +159,7 @@ GitLab は、Axis Max Life Insurance を通じて会社負担の団体定期生�
 - INR 3,000,000 までの補償は、医的査定なしで利用できます（無診査限度額）
 - 補償額が無診査限度額を超える場合は、Plum が手順、期限、提出方法を直接連絡します
 - 詳細と保険金請求手続きについては、[India Benefits Guide](https://drive.google.com/file/d/17K153BSQZdg3sf5a8JHEp_6HgLGqLpfC/view)を参照してください
-- ご質問は Plum（care@plumhq.com）に連絡してください
+- ご質問は Plum（<care@plumhq.com>）に連絡してください
 - チームメンバーは Plum ポータルで受取人を直接更新／指定できます。手順は、[GitLab Plum 管理ガイド](https://drive.google.com/file/d/17eDXfmbP6zkxyV4rmXDpAFHXCXy_bu_c/view)のスライド 6 を参照してください。
 
 </details>
@@ -178,7 +178,7 @@ Bajaj を通じて、チームメンバーは CTC の 3 倍までの団体個人
 - やけどと骨折
 - 救急車による陸上搬送の補償
 - 詳細と保険金請求手続きについては、[India Benefits Guide](https://drive.google.com/file/d/17K153BSQZdg3sf5a8JHEp_6HgLGqLpfC/view)を参照してください
-- 保険金請求とプラン固有の質問：Plum、care@plumhq.com
+- 保険金請求とプラン固有の質問：Plum、<care@plumhq.com>
 
 </details>
 
@@ -267,9 +267,22 @@ PRAN をお持ちでないですか？ [KFintech CRA を通じて Corporate NPS 
 
 </details>
 
-### 退職給付金 {#gratuity-bonus}
+### 退職給付金と勤続報奨金 {#gratuity-bonus-and-loyalty-bonus}
 
-退職給付金の詳細については、まもなく共有されます。
+GitLab India では、退職時に対象のチームメンバーに給付を行う主な制度が 2 つあります。法定の退職給付金と、GitLab の裁量で支給する勤続報奨金です。
+
+**各制度の支給条件**
+
+- 法定退職給付金：インドの法律に基づき、GitLab India Pvt Ltd（2025 年 11 月 1 日に事業開始）は、同法人で継続して勤務した人に退職給付金を支払う義務があります。同法人での勤続期間がおおむね 4.6 年以上であることが条件で、生涯通算で 200 万ルピーまで非課税です。
+- GitLab 勤続報奨金：2025 年 11 月 1 日より前に、当時の雇用代行事業者（EOR）を通じて勤務した期間を評価し、GitLab の裁量で支給する追加給付です。2025 年 11 月 1 日より前にインドで GitLab に入社し、退職時点でインドのチームメンバーとしての勤続期間がおおむね 4.6 年以上の人に限ります。
+
+**支給額の計算方法**
+
+- 計算式：支給額は「（最後に受け取った月額賃金 × 15 × 端数処理後の勤続年数）÷ 26」という標準の計算式で求めます。
+- 勤続年数の端数処理：1 年未満の端数が 6 か月以上なら 1 年に切り上げ、6 か月未満なら切り捨てます。
+- 賃金の算定基準：社会保障法典の規定に従います。賃金の算定から除外する項目の合計が報酬総額の 50% を超える場合、計算には CTC の 50% を月額賃金として用います。
+- EOR 支給分の控除：以前の EOR がすでに支給した退職給付金は、勤続報奨金の最終支給額から差し引きます。
+- 計算方法の詳細は、[GitLab 退職給付金・勤続報奨金ガイド](https://docs.google.com/document/d/1RG_rY5JmkTMF5fAMjFL_Ba9mdlKUxqihgyCAJ-ZR50E/edit?tab=t.0#heading=h.r7t5077133yk)を参照してください。
 
 ### 雇用契約 {#employment-contracts}
 

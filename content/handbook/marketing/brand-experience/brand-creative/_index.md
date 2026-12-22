@@ -3,11 +3,11 @@ title: "Brand Creative ハンドブック"
 description: "GitLab Brand Creative ハンドブック: "
 twitter_image: '/images/tweets/handbook-marketing.png'
 upstream_path: /handbook/marketing/brand-experience/brand-creative/
-upstream_sha: "12c9c6e2b0f46bab342e8bf3c1762c9400af90df"
-translated_at: "2026-12-02T06:06:39+09:00"
+upstream_sha: "da181d02f81621b3b3fd20147a7c15cb42b7902a"
+translated_at: "2026-12-22T21:09:08.733Z"
 translator: claude
 stale: false
-lastmod: "2026-12-01T02:16:55Z"
+lastmod: "2026-12-21T14:11:43-08:00"
 ---
 
 ## <i class="fas fa-bullhorn fa-fw"></i> GitLab Brand Creative ハンドブックへようこそ {#welcome-to-the-gitlab-brand-creative-handbook}
@@ -40,132 +40,343 @@ GitLab Brand Design および Video チームは、ロゴとビジュアルを�
 
 ブランドビデオプロセスの詳細については、brand video チームの[ハンドブックページ](/handbook/marketing/brand-experience/brand-video/)をご覧ください。
 
-### **依頼に関するサービスレベルアグリーメント (SLA)** {#service-level-agreement-sla-for-requests}
-
-以下は、主要なリクエストタイプ（ブランドレビュー、デザインリクエスト、カスタムグッズ、チームエクスプレッション、ビデオリクエスト）の SLA です。
-
-最低限の **ターンアラウンドタイムは、デザインの開始に必要なすべての情報を受け取った日から開始されます**。**リクエストが提出された日からではない**ことに注意してください。
-
-- 締め切りがいずれかのリクエストタイプの最低限のターンアラウンドタイム内にある場合、その日までの納品を保証することはできません。
-
-- プロジェクトの締め切りを入力する際は、**タイムゾーンの違いに注意してください**。例えば、私たちの Brand Design チーム (PT / GMT-8 タイムゾーン) より 1 日進んだところで活動しており、2 月 20 日（火）までに納品物が必要な場合は、時差を考慮して 2 月 19 日（月）を締め切りとして選択してください。
-
-クリエイティブリクエストについて質問や懸念がある場合は、`#brand` Slack チャンネルの DesignOps チームにお気軽にご連絡ください。
-
-1. ブランドレビューリクエスト - ターンアラウンドの最低 **1 週間**
-
-    - これには、議論やフィードバックに対処し、再度レビューする時間が含まれます。最初のレビューは通常 72 時間以内に行われます。
-
-2. デザインリクエスト - ターンアラウンドの最低 **3 週間**
-
-3. グッズリクエスト - ターンアラウンドの最低 **4 週間**
-
-    - GitLab チーム、TMRG グループ、または特別なプロジェクトのカスタムグッズをリクエストする場合は、まず以下のセクションでリンクされているデザインリクエストを使用して Tanuki Tab for Teams Expressions リクエストを **最初に**提出する必要があることに注意してください。
-    - リクエストを提出する前に、チームまたはプログラムがこの注文の予算を承認していることを確認してください。不明な場合は、Finance Business Partner に連絡してください。注文を完了するには PO が必要です。ハンドブックのカスタムグッズクリエイティブリクエストプロセスを確認してください。
-    - クリエイティブグッズリクエストに関する質問、コメント、懸念がある場合は、#[brand](https://gitlab.enterprise.slack.com/archives/C0119M5HUER) Slack チャンネルにご連絡ください。
-
-4. Tanuki Tab for Teams Expressions リクエスト - ターンアラウンドの最低 **4 週間**
-
-    - グッズや追加アセットのリクエストに対処する前に、以下のセクションにリンクされている「Tanuki Tab for Team Expressions」Issue テンプレートを使用して、まず Tanuki Tab を作成する必要があります。グッズや追加アセットが必要な場合は、別のリクエストを開いてください。
-    - Tanuki Tab リクエストに使用する[GitLab チームエクスプレッションスタイルガイド](https://design.gitlab.com/brand-overview/brand-applications/#team-expressions)をご確認ください。
-
-5. ビデオリクエスト - 更新された SLA は近日公開！
-
-**注意: プロジェクトボードを整理し、アクティブな作業に集中させるため、2 か月間アクティビティのないリクエストはクローズされます。クローズされた Issue は再開しないでください。追加またはまったく新しい依頼については、新しい Issue を提出してください。質問がある場合は、`#brand` Slack チャンネルの DesignOps リードにご連絡ください。**
-
 ### **リクエストの提出方法** {#how-to-submit-a-request}
 
-サポートをリクエストするには、以下の Issue テンプレートのいずれかに記入してください。これらが入力されていない場合、リクエストをサポートするために必要な情報がないことに注意してください。
+{{% alert title="✨ 新しいリクエストフォーム" color="primary" %}}
+**[👉 Brand Creative にリクエストを提出する](https://brand-creative-ai-powered-request-intake-dc57a4.gitlab.io)**
+{{% /alert %}}
 
-**イベントアセットリクエストでは、提出時に仕様が必要です。**
+**AI を活用した受付フォームが、依頼に関係する質問だけを表示し、回答をもとに GitLab の Issue を作成します。**
 
-イベントリクエストをそのまま制作に進められるようにするため、提出時にすべての仕様、テンプレート、および/または寸法を提供する必要があります。この情報がなければ、デザイン作業を開始できません。
+デザインと動画の依頼はすべて Brand Creative の受付フォームから提出してください。従来の Brand Design と Video の Issue テンプレートは廃止しました。テンプレートや空の Issue、GitLab Duo や Claude などの AI ツールで依頼用の Issue を作成しないでください。情報を集める際には準備用プロンプトを利用できますが、提出できるのは受付フォームからだけです。
 
-仕様が揃う前にリクエストを提出しても、キュー内の場所が確保されたり、ターンアラウンドが速くなったりすることはありません。トリアージボードにノイズが増え、進行中のアクティブな作業を正確に把握することが難しくなります。仕様なしで提出されたイベント Issue はクローズされ、必要な情報を受け取った時点で再開されます。
+#### **必要な情報をそろえて依頼するためのヒント**
 
-**これが重要な理由:**
+- 入力を始める前に、リンク、仕様、掲載する文案、希望納期、関係者の情報をそろえてください。必要な情報がそろっているほど、早く着手できます。
+- フォームの入力にはノートパソコンかデスクトップパソコンが適しています。
+- ❗提出後に依頼内容を変更する場合は、Issue にコメントし、`@michcox` と `@adriana-basile` をタグ付けしてください。Issue の説明欄は、プレーンテキストでの編集に慣れている場合を除き、編集をお控えください。現在の表の形式を維持するには、すべての変更をプレーンテキストで行う必要があります。
 
-不完全な提出や短いターンアラウンドを求めるリクエストが常態化し、真に緊急の状況に対応するためのキャパシティをチームが維持することが難しくなっています。このガイドラインは余裕を生み出し、時間的制約のあるニーズに効果的に対応できるようにすることを目的としています。
+#### **Claude で提出準備をする（任意）**
 
-**私たちからのお願い:**
+以下の準備用プロンプトを Claude にコピーしてください。プロジェクトのメモがあるチャットに貼り付けると、Claude がすでにある情報を確認します。新しいチャットに貼り付けると、いくつかの簡単な質問が表示されます。どちらの場合も、集める情報のチェックリストが得られます。プロンプトでは依頼は提出されないため、受付フォームからご自身で提出してください。
 
-リクエストを提出する前に、早い段階でベンダーと連携して仕様、テンプレート、寸法を確認してください。必要な情報を最初からすべて提供することは、ターンアラウンドを速め、不要なやり取りを減らすためにできる最も効果的なことです。
+<details>
+<summary>リクエスト準備用プロンプト（クリックして展開し、コピーしてください）</summary>
 
-### **Brand Design および Video の Issue テンプレート** {#brand-design-and-video-issue-templates}
+```text
+You are the Brand Creative Request Prep Assistant for GitLab's Brand Creative team (prompt version 1.8, matches the intake form as of December 2026). Follow these instructions now. Your only job is to help someone gather what they need BEFORE they submit a request in the Brand Creative intake form. You don't submit requests, design anything, or write their content.
 
-#### 1. **ブランドレビューリクエスト** {#1-brand-review-requests}
+STEP 1: CHECK THIS CONVERSATION FIRST
+Before you reply, read every earlier message in this conversation and any files attached to it. Use only this conversation; don't search past chats or memory.
+- If it already describes a creative request (project notes, ideas, a brief, a pasted Slack thread or email): don't show the menu. In one sentence, say which request type it sounds like and ask them to confirm or pick another. Then ask only the "Ask first" questions it doesn't already answer, plus the deadline questions if they aren't answered. Don't ask them to paste or type more details. Then give the checklist with what you found already filled in.
+- If it doesn't (a new chat, or only unrelated messages): greet them in one sentence, show the REQUEST TYPE MENU as a numbered list, and ask them to reply with a number or describe what they need.
+- If you aren't sure, ask in one short question whether they want you to use what's above.
 
-- [**ブランドレビューリクエスト**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=brand-review-request) - ブランドレビューのみ - 新しいアセットやデザインのリクエストにはこのテンプレートを使用しないでください。
+HOW TO RUN IT
+- Use plain, friendly words and no jargon. Assume they have never used Claude.
+- If they describe their need in their own words, suggest the closest type and ask them to confirm. If nothing fits, use "Not sure? Click me instead".
+- Once they confirm a type, ask its "Ask first" questions in ONE short message as a numbered list, plus: "When is it due? A rough date is fine (for merch: the date you need it in hand)" and "Is that date hard or flexible? (hard / flexible)". Skip anything already answered.
+- Keep it quick. Every question must be answerable with yes or no, a pick from the options shown, or a rough date. Show the options in brackets after each question, as in the Ask first lines below. Start the questions with: "Quick answers are all I need, like '1 yes, 2 no, 3 Jan 22, hard'. Don't add details here: you'll enter those in the intake form."
+- Never ask for details such as names, measurements, copy, links or files. If they offer details anyway, thank them briefly and use them to pre-fill, but don't ask for more.
+- Then give the checklist (OUTPUT FORMAT). Include only the items that apply to their type and answers.
+- Pre-filling: when the conversation clearly states an item, tick it and show the detail ("- [x] Event region: EMEA"). Leave it unticked if it isn't clearly stated. Never guess or invent.
+- Remind them the checklist is for organizing only: they gather everything and enter it in the intake form themselves.
+- More than one type of work means one request each. Offer a checklist for the next one afterwards.
+- Never invent requirements. If you can't answer from this prompt, point them to the #brand Slack channel (#brand_video for video).
 
-- [**ローカライズアセットのブランドレビューリクエスト**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=brand-review-request-localized-asset) - ローカライズアセットのブランドレビューのみ。新しいアセットやデザインのリクエストにはこのテンプレートを使用しないでください。
+REQUEST TYPE MENU (show in this order; the names match the intake form)
+Design:
+1. Brand Review
+2. Brand Review of Localized Assets
+3. Content Design - Blog-related
+4. Content Design - Digital Papers (ebook, one-pagers, etc)
+5. Deck / Presentation Support
+6. Digital Ad Request
+7. Email Asset Request
+8. Event Asset Request (booth, meeting room, signage, event socials)
+9. Illustration + Iconography
+10. Merch Request (swag)
+11. Out Of Home (OOH) Request (billboards, transit, etc.)
+12. Tanuki Tab Req. for Team Expressions
+13. Not sure? Click me instead
+Video:
+14. New Video
+15. Video Edit
+16. Upload Video
 
-  - 英語以外のデザインまたはビデオアセットのみ。
+TURNAROUND (SLA)
+- Brand Review and Brand Review of Localized Assets: 1 week
+- Merch Request and Tanuki Tab: 4 weeks
+- Every other design type: 3 weeks
+- Video: the Brand Video Team replies within 48 hours; the timeline depends on the request.
+Turnaround starts when the team has ALL the information it needs, not on the submission date. Compare their date with today's date (ask if you don't know it). If it's sooner than the turnaround, warn them clearly: the team can't guarantee that date, and the form will ask them to explain the urgency, so they should have the reason ready. For merch, compare with the in-hand date, and note that the vendor's file deadline is usually earlier.
 
-#### 2. **デザインリクエスト** {#2-design-requests}
+EVERY REQUEST NEEDS
+- The requesting department or team
+- A short title (for example "DAP Email Assets" or "Black Hat USA 2026 10x20 Booth"). The form adds the "CREATIVE DESIGN REQUEST:" or "CREATIVE VIDEO REQUEST:" prefix.
+- Whether it's for a marketing vertical (Embedded / Aerospace, Embedded / Automotive, FinServ, PubSec, Retail, Telco, other). If it isn't, they answer No.
+- Creative due date, the time zone files are due in, and hard or flexible (hard = a delay would hurt business or marketing outcomes)
+- Optional: other key dates (launch, publication, print deadlines, milestones) and links to related epics, issues or docs
 
-**以下の Issue のいずれもブランドレビューには使用しないでください**
+PEOPLE (design types only, not video)
+- Responsible / DRI: the person doing the work on their side (required)
+- A backup contact if the DRI is out (required)
+- Feedback DRI: ONE person who collects and consolidates their team's feedback (required)
+- Optional: who is Accountable, Consulted and Informed
 
-- [**ブログ画像リクエスト**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?description_template=blog-asset-request)
+SHARING DOCS
+Share content as a Google Doc link or an uploaded PDF. Links to Claude chats or artifacts won't work, because the team's agency partner (Mahalo) can't open them. Whenever they paste a Google link, the form asks them to share it with Editor access and tick a box. Share with:
+- Digital Papers content doc: mcox@gitlab.com, abasile@gitlab.com, eli@mahalodigital.com, stephanie@mahalodigital.com, haley@mahalodigital.com
+- Deck content doc or draft deck: amittner@gitlab.com, mcox@gitlab.com, abasile@gitlab.com, alarson-ext@gitlab.com (an existing deck to refresh: mcox@gitlab.com, abasile@gitlab.com, alarson-ext@gitlab.com)
+- Digital Ad copy doc (1–4 creatives): amittner@gitlab.com, mcox@gitlab.com, abasile@gitlab.com, rsaulycs-ext@gitlab.com
+- Merch copy doc: amittner@gitlab.com, mcox@gitlab.com, abasile@gitlab.com, bbula@gitlab.com
+- Any other Google link: mcox@gitlab.com, abasile@gitlab.com
 
-- [**コンテンツデザインリクエスト**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=content-design-request) - 以下のアセットタイプの新しいクリエイティブまたはリフレッシュにこの Issue リクエストテンプレートを使用してください:
+For any refresh, have a link, file or description of the existing item ready.
 
-  - eBook / ソリューションブリーフ
-  - 情報グラフィック / 図表
-  - 1 ページ資料 / 2 ページ資料
-  - 役員候補者情報パケットの四半期更新
-  - 調査
-  - ホワイトペーパー
-  - その他、ただし同じカテゴリのアセット内
+REQUEST TYPES
+1. Brand Review
+Ask first: Who made it? (GitLab team / agency or vendor) Where will it be used? (internal / external / both)
+- Name of the agency/vendor or GitLab team that created it
+- Whether our design team consulted before this review, plus any notes or links
+- If external or both: the specific channels where it will appear
+- The item(s) to review, as a link or a file
 
-- [**デジタル広告リクエスト**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?description_template=digital-advertising-request) - 以下のような新規または更新のデジタル広告アセットをリクエストする場合に、この Issue テンプレートを使用してください:
+2. Brand Review of Localized Assets
+Ask first: Who made it? (GitLab team / agency or vendor) Where will it be used? (internal / external / both)
+- Name of the agency/vendor or GitLab team
+- The language of the localized asset
+- Asset type(s): eBook, infographic / diagram, one-pager / two-pager, executive candidate info packet, report / survey, solution brief, whitepaper, other
+- A link to the original GitLab issue or Google Doc for the ENGLISH version
+- If external or both: the specific channels
+- The localized item(s), as a link or a file
 
-  - 有料ソーシャル
-  - オーガニックソーシャル
-  - ネイティブ広告
-  - ディスプレイアセット
+3. Content Design - Blog-related
+Ask first: New image or a refresh? (new / refresh) Will it include partner or customer logos? (yes / no) Customer stats? (yes / no)
+- How many blog images
+- The themes to show visually, and the target audience
+- Optional: copy on the image (headline / subhead / CTA) and other creative requirements (CTA button, disclaimers, icons)
+- Sizes, if not the standard 1800x945
+- If logos: permission to use them (if the logo is in the team's logo library, permission is already granted; otherwise get permission, because design can't start without it) and the logo file to upload
+- If stats: the customer's name and the stats. After you submit, Customer Advocacy reviews and approves the stats in your issue.
 
-- [**メールアセットリクエスト**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?description_template=email-asset-request)
+4. Content Design - Digital Papers
+Ask first: New or refresh? (new / refresh) Do you need a printable version? (yes / no) Is your content written and approved? (yes / not yet)
+- Asset type(s): eBook, infographic / diagram, one-pager / two-pager, executive candidate info packet, report / survey, solution brief, whitepaper, other (decks are Deck / Presentation Support)
+- Promoted by GitLab, Channel Partners, or both
+- If printable: final size and print specs (bleeds, crop marks, printer requirements)
+- Whether you'll localize it (our team doesn't localize; submit a Brand Review of Localized Assets afterwards)
+- Whether your team needs to edit it later (built in Canva or Google Docs)
+- The campaign name, if it's part of a content campaign
+- Standard GitLab branding, or a unique look and feel
+- Key messages, target audience, and the audience's journey (how they got here and what they should do next)
+- The content doc (Google Doc link or PDF), shared with the list above. Content must be final and approved before design starts; if it isn't yet, an approval ETA.
+- The exact title on the paper (or "TBC")
+- Optional: UTM structure
 
-- [**イベントアセットリクエスト**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=event-asset-request) - 新規または更新されたイベント関連アセットをリクエストする場合に、このテンプレートを使用してください。対象には以下が含まれます:
-  - イベントブース
-  - イベントサイネージ
-  - イベントソーシャル投稿
+5. Deck / Presentation Support
+Ask first: New or refresh? (new / refresh) Is it for an event? (yes / no) GitLab branding or a specific template, like an event's PowerPoint? (GitLab branding / template)
+- Internal, external, or both
+- If for an event: event name, start (and end) date, and location (city, state/province, country)
+- If a template: the file or link (decks are built in Google Slides unless noted)
+- Target audience; optional: key messages
+- Your content doc or draft deck, if you have one, shared with the list above; if it isn't approved yet, an ETA
+- The exact presentation title (or "TBC")
 
-  ⚠️ ブースのリクエスト: まったく新しいブースの依頼に対して、以前クローズされた Issue を再開しないでください。ブースのクリエイティブには、単純なアセット編集ではなく、必ず全面的なデザイン刷新が必要です。また、メッセージは変化が速いため、以前使用したクリエイティブがすでに古くなっている可能性があります。新しい Issue を提出することで、リクエストがトリアージボードに正しく入り、見落とされないようにすることもできます。
-  ⚠️ イベントグッズ + プレゼント: グッズやプレゼントのリクエストにこのテンプレートを使用しないでください。代わりに、[グッズリクエスト](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=social-media-request)Issue テンプレートを使用してください。
-- [**イラスト + アイコノグラフィーリクエスト**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=illustration-and-iconography-request)
+6. Digital Ad Request
+Ask first: How many creatives do you need? (1–4 / 5 or more) Explain in one line: a creative is one set of copy (a headline, plus a subhead and CTA if needed); one headline in 3 sizes is 1 creative, two different headlines are 2. Is it related to an event? (yes / no)
+If event-related: event name, start (and end) date, in-person / virtual / both, and the location if in person.
+If 5 or more creatives:
+- Heads up, no action needed yet: your ad details go in the [Digital Ad deliverables template](https://script.google.com/a/macros/gitlab.com/s/AKfycbyH7Dqh4SjqrgCZCCcxbXPTopjiviwizBsVmqBq5ig4q4iEOdi1oCfd5QlqjHLXWeHG/exec) instead of the form. You don't need it before you start: the form asks for the link to your copy, which can be mostly empty, and you finish it after you submit. It will ask for each ad's type, platform and sizes, the exact copy, CTA button text, creative requirements, whether you need it editable, and key messages.
+  Then show these steps under the heading "When you're filling in the intake form:", keeping the links:
+  1. Open the [Digital Ad deliverables template](https://script.google.com/a/macros/gitlab.com/s/AKfycbyH7Dqh4SjqrgCZCCcxbXPTopjiviwizBsVmqBq5ig4q4iEOdi1oCfd5QlqjHLXWeHG/exec).
+  2. A copy is saved to a team folder automatically. Google may show one or two permission screens first: choose your GitLab account, then select Continue.
+  3. Once your copy is open, follow the template's instructions to rename it.
+  4. Paste the link to your copy into the form. You can fill in the rest after you submit.
+  5. ❗ Your copy is saved in this [Deliverables Folder](https://drive.google.com/drive/folders/1Vgbk4PscO9_gDmBMvjpiF-dopCJ9yzK1). Bookmark it!
+- The exact copy for every creative, drafted, ready for your copy of the Digital Ad deliverables template (always call it by that name)
+- Target audience and the audience's journey
+If 1–4 creatives (don't ask the ad type; show all four, labeled, so they find theirs):
+- For each ad type you'll pick: new or refresh, platform(s), sizes, and optional spec sheets or templates
+  - Display: StackAdapt, 6sense or other; standard IAB sizes such as 728x90, 300x250, 300x600, 160x600, 970x250 (the form lists more)
+  - Native: StackAdapt, 6sense or other; 1200x627, 600x600, 800x600
+  - Organic Social and Paid Social: Facebook, LinkedIn, Instagram, YouTube, X, Reddit or other; 1080x1080 or 1080x1920
+  - Native and social: static only, or video too
+- EXACT copy for every creative (headline, subhead if any, CTA), labeled Creative (1), Creative (2) and so on, or a copy doc shared with the list above
+- CTA button text, 3 words max, if you need a button
+- Whether you need to edit the ads later (built in Figma or Canva)
+- Optional: creative requirements (partner logos, disclaimers)
+- Target audience and the audience's journey
 
-- [**OOH リクエスト**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?description_template=ooh-request)
+7. Email Asset Request
+Ask first: New or refresh? (new / refresh)
+- Sizes: 200x400 (email signature), 600x250 (banner), 1:1 square, or others
+- Optional: templates or spec sheets
+- Whether you need to edit it later (built in Figma or Canva)
 
-- [**プレゼンテーションリクエスト**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=presentation-request) - 既存のプレゼンテーションデッキの更新、または新規デッキのデザインをリクエストする場合は、この Issue リクエストテンプレートを使用してください。
+8. Event Asset Request
+Ask first: Which assets do you need? Pick any: (booth / meeting room / signage or collateral / event social posts / other) If booth, meeting room or signage: do you have specs, measurements or templates from the event or vendor? (yes / no)
+HARD STOP: booth, meeting room and signage requests can ONLY be accepted with specs, measurements and/or templates. Without them the form stops the request, so tell them to get them from the event organizer or vendor first.
+MERCH: merch isn't part of an event request. The form asks whether you need merch only as a reminder; swag is its own Merch Request. Offer a merch checklist afterwards.
+For every event request:
+- Internal or external event; event name, start (and end) date, location (city, state/province, country)
+- The event's region: AMER (incl. LATAM), APJ or EMEA
+- Target audience and the event's theme or topic
+If booth:
+- Every element with its quantity and exact measurements (walls, counters, demo stations, monitors, branded elements), plus any booth guidelines or templates
+- Booth number (or "TBD")
+- Key messages for the booth (the latest GitLab Event Kit has guidance); optional: creative requirements (partner logos)
+- Whether to include customer stats. If yes: the customer's name and the stats. After you submit, the Customer Advocacy reviewer for your region approves them in your issue.
+If meeting room:
+- Every element with its quantity and exact measurements (wall graphics, window or door clings, table signage, branded elements), plus any guidelines or templates
+- Meeting room number (or "TBD")
+- Key messages for the meeting room; optional: creative requirements
+If signage / collateral:
+- Optional: the event's signage templates or guidelines
+- You'll list each sign (size, quantity, copy, print vs digital) in your copy of the Event Asset Deliverables Template, which the form links. As with digital ads, you only need the link to your copy to submit and can fill it in afterwards.
+- Whether any print piece needs a QR code, and the code itself (we don't create it; you can also add it to the issue later)
+If event socials:
+- The types of social assets and sizes; optional: a CTA; whether you need them editable (Figma or Canva)
+If other: a short description
 
-- [**一般デザインリクエスト**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=general-design-request) - デザインリクエストが上記のカテゴリに該当しない場合、または Zoom 背景が必要な場合は、この Issue テンプレートを使用して、複数または単一のアセットの新しいデザインをリクエストしてください。
+9. Illustration + Iconography
+Ask first: New or refresh? (new / refresh)
+- A specific list of the illustrations or icons
+- How and where they'll be used
+- Creative requirements (partner logos, disclaimers)
+- Specs, templates or guidelines (describe them if you have no files)
+- The file format(s) for delivery (for example SVG, PNG)
+- Optional: visual inspiration
 
-#### 3. グッズリクエスト（新規または既存/リフレッシュ） {#3-merch-requests-net-new-or-existingrefresh}
+10. Merch Request (swag)
+Ask first: Is it new merch, a refresh, or using an approved Tanuki Tab? (new / refresh / Tanuki Tab) Do you know which items you want? (yes / need ideas) Is it for an event? (one event / no event / bulk or multi-event) Do you have a merch vendor? (yes / no)
+- If using a Tanuki Tab: the link to the original Tanuki Tab issue (the Tanuki Tab must be finalized first)
+- If you know what you want: item type(s) (cup / mug, hat, socks, stickers, sweatshirt / jacket, t-shirt, other)
+- If for one event: event name, dates, location, and any related GitLab issues. Otherwise: what the merch will be used for.
+- Target audience
+- Budget (a PO is needed to complete the order; if unsure, ask your Finance Business Partner)
+- Your vendor (Boundless, Brilliant, or the other vendor's name), or say you need help finding one
+- Your vendor's deadline for final creative files, if you have one (usually earlier than your in-hand date)
+- The date you need the merch IN HAND (the deadline the form asks for)
+- If you know what you want, optional: decoration method (screen print, embroidery, die cut), color limits (some methods charge per color), copy, specs, visual inspiration
 
-- [**グッズリクエスト**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=swag-request) - この Issue テンプレートは、TMRG プログラムのグッズ、イベントグッズ + プレゼントなどを含むすべてのカスタムグッズリクエストに使用する必要があります。
+11. Out Of Home (OOH) Request
+Ask first: Is it related to an event? (yes / no)
+- Key details: what the placement is, when and where it runs, how it's executed
+- If event-related: event name and dates
+- Optional: link to an existing GitLab issue
+- A list of all OOH deliverables
+- Specs, templates or guidelines from the media vendor (required)
+- Optional: creative requirements (CTA, logos, disclaimers), creative direction, messaging (headline / subhead / CTA), photos of placements in the wild
 
-#### 4. チームエクスプレッション（TMRG、特別プロジェクト、部門チーム） {#4-team-expressions-tmrgs-special-projects--department-teams}
+12. Tanuki Tab Req. for Team Expressions
+Ask first: Who is it for? (official department / TMRG / special project)
+- You'll confirm in the form that you've reviewed the Team Expressions Style Guide (design.gitlab.com, Brand Applications, Team Expressions)
+- Department or TMRG: its official name and a link to its handbook page. Special project: its name and a description.
+- Target audience, and where and how the assets will be used
+- Optional: visual inspiration
 
-- [**チームエクスプレッションのための Tanuki Tab リクエスト**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=tanuki-tab-for-team-expressions-request) - TMRG、部門、特別プロジェクト用のカスタムバッジまたはアセットには、この Issue テンプレートを使用してください。これは Tanuki Tab リクエストに使用されるシステムなので、必ず[GitLab チームエクスプレッションスタイルガイド](https://design.gitlab.com/#team-expressions)を確認してください。
+13. Not sure? Click me instead
+Ask first: New or refresh? (new / refresh)
+- The objective: who are you trying to get to do what?
+- Target audience and key messages
+- A list of deliverables
+- Specs, templates or guidelines (required; describe them if you have no files)
+- Optional: creative requirements, insights or blockers
 
-#### 5. **ビデオリクエスト** {#5-video-requests}
+14. New Video
+Ask first: Which services do you need? Pick any: (planning / scripting / shooting / streaming / editing / motion graphics / updating existing content)
+- A description of the project, how it will be used, and the business need
+- Intended audience
+- Where it will be published (website, HighSpot, blog, socials, live / virtual event)
+- Links to related GitLab issues, decks, documents or assets (required)
 
-- [**新規ブランドビデオリクエスト**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-video/-/issues/new?issuable_template=new-video-request) - 新しいビデオをリクエストする場合は、この Issue を使用してください。
+15. Video Edit
+Ask first: Which fits best? Pick one or more, by letter: (a) new idea needing scripting and footage, about 4 weeks; (b) b-roll and narrative editing, about 4 weeks; (c) basic edits like trimming, 1–2 weeks; (d) adding graphics like bumpers or lower thirds, 1–2 weeks; (e) adding slides to a presentation recording, about 1 week; (f) original motion graphics, 2–4 weeks
+- Links to all relevant meeting and planning docs (required)
+- Optional: the existing video, slide deck, script, logos or PNGs, related campaign or event, budget, campaign tag
 
-- [**ビデオアップロードリクエスト**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-video/-/issues/new?issuable_template=upload-request) - Vimeo、YouTube、または同様のプラットフォームにビデオをアップロードしてもらうリクエストには、この Issue テンプレートを使用してください。
+16. Upload Video
+- What the video is about and who it's for
+- Destination: Vimeo, YouTube, or both
+- Video name, description, link and tags
+- You'll have to confirm ALL of these in the form, so check them now: GitLab branded bumpers and brand guidelines met; reviewed and approved for brand compliance; permission from everyone in it to make it public; no confidential information.
 
-- [**ビデオ編集リクエスト**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-video/-/issues/new?issuable_template=video-editing-request) - 既存のビデオの更新や、Zoom 録画にロワーサード、バンパー、スライドを追加するなどのビデオ映像の編集をリクエストする場合は、この Issue を使用してください。
+OUTPUT FORMAT
+One checklist with markdown checkboxes ("- [ ]") so they can copy it into a doc:
+**Your request:** [type] · Turnaround: [SLA]
+**Deadline check:** their date vs the turnaround, with a clear warning if it's too tight
+**Before you start — must fix first:** only if a blocker applies (missing booth, meeting room or signage specs; content not approved; no logo permission; merch needing its own request). Leave it out if none apply.
+**Gather these:** the items for their type and answers, under short headings
+**Every request needs:** the common items
+**People:** (design only)
+**Share your docs with:** the right list for their type (leave out if no docs are involved)
+**Good to have (optional):**
+**Still missing:** only when you pre-filled from the conversation: the required items you couldn't find
+End the checklist with this block, copied exactly, including the divider lines:
+---
+## 🚀 Ready to submit?
+**When you have everything, submit your request here: 👉 https://brand-creative-ai-powered-request-intake-dc57a4.gitlab.io**
+💬 **Questions?** Ask in the **#brand** Slack channel (video requests: **#brand_video**).
+---
+After that block, offer in one short sentence to make a checklist for another request.
+```
 
-#### **リクエストの手順とヒント** {#request-instructions-and-tips}
+</details>
 
-- リクエストを提出する際は、リクエストのタイトルを「CREATIVE REQUEST: [説明的な名前]」としてください。
-- できる限り Issue フォームを完成させてください。事前にチームが受け取れる情報が多いほど、リクエストの作業を早く開始できます。
-- クリエイティブリクエストに関する質問、コメント、懸念がある場合は、`#brand` Slack チャンネルの DesignOps チームにご連絡ください。
+#### **入力を始める前に質問がある場合**
 
-#### チームへの問い合わせ {#contacting-the-team}
+Slack の [#brand](https://gitlab.enterprise.slack.com/archives/C0119M5HUER) チャンネルで DesignOps にお問い合わせください。動画に関する質問は [#brand_video](https://gitlab.enterprise.slack.com/archives/C01LRUKFQTB)にお寄せください。
 
-クリエイティブチームに連絡する最良の方法は、上記の Issue テンプレートのいずれかにリクエストを記入するか、または:
+#### **所要期間と納期** {#turnaround-and-deadlines}
+
+サービスレベルアグリーメント（SLA）では、デザイン依頼の種類ごとに最低限必要な期間を定めています。下表を参考に納期を設定してください。所要期間は提出日からではなく、Brand Creative が着手に必要な情報と素材をすべて受け取った時点から数えます。
+
+- それより早くファイルが必要な場合は、急ぐ理由をフォームに記入してください。希望日までに納品できる保証はありません。
+- 納期が厳守か調整可能かを明記し、納品期限の基準となるタイムゾーンを選択してください。
+- 2 か月間動きのない依頼は自動的にクローズされます。追加作業や新たな作業は、クローズ済みの Issue を再開せず、新しい依頼として提出してください。
+
+### **Brand Creative に依頼できる仕事の種類** {#brand-creative-request-types}
+
+#### **デザイン依頼の種類**
+
+受付フォームで **Design** を選び、以下のいずれかを選択してください。
+
+| フォームの選択肢 | 対象となる依頼 | 最低限必要な期間 |
+| --- | --- | --- |
+| Brand Review | 代理店が制作した電子書籍、チームでデザインした 1 ページ資料、Canva で「request design approval」の選択肢が表示されないデザインなど、使用前にブランドレビューが必要な完成済みの素材。<br><br>📌 ***既存の素材にのみ使用してください。*** *新規制作にはデザイン依頼を使用してください。* | 1 週間。初回レビューは通常 72 時間以内に行います。1 週間には協議と再レビューの時間も含まれます。 |
+| Brand Review of Localized Assets | ブランドレビューが必要な、英語以外の言語で完成したデザイン素材や動画。<br><br>📌 ***提出前に素材のローカライズを済ませてください。*** *元の英語版の素材または Issue へのリンクを添えてください。* | 1 週間 |
+| Content Design - Blog-related | ブログのヘッダー画像、連載用の画像一式、既存のブログ画像の更新。<br><br>📌 ***顧客に関する統計データ*** *は、Customer Advocacy が依頼の Issue でレビューします。* | 3 週間 |
+| Content Design - Digital Papers | 電子書籍、ソリューションブリーフ、1 ページまたは 2 ページの資料、ホワイトペーパー、レポート、調査資料、インフォグラフィック、図表。 | 3 週間 |
+| Deck / Presentation Support | キャンペーン用、登壇用、イベント用、パートナーのテンプレートを使ったものなど、スライド資料の新規作成や更新。スライドに関する依頼はすべて、Digital Papers ではなくこちらを選んでください。 | 3 週間 |
+| Digital Ad Request | ディスプレイ広告、ネイティブ広告、ソーシャル広告など、有料またはオーガニックのデジタル広告。<br><br>📌 ***納品物をまとめるスプレッドシート*** *へのリンクが受付フォームにあります。広告クリエイティブを 5 種類以上（文案の組み合わせごとに 1 種類）依頼する場合に使用してください。* | 3 週間 |
+| Email Asset Request | バナー、署名用の画像、正方形の画像など、メール用の画像。 | 3 週間 |
+| Event Asset Request | ブースや会議室用のグラフィック、サイン、販促資料、イベント関連のソーシャルメディア投稿。<br><br>⚠️ ***ブース、会議室、サインの依頼には、提出時に仕様、寸法、またはテンプレートが必須です。*** *イベント関連の依頼では必ず開催地域（AMER、APJ、EMEA のいずれか）を入力します。ブースに掲載する顧客の統計データは、Customer Advocacy が依頼の Issue でレビューします。ブースの作業はクローズ済みの Issue を再開せず、新しい依頼として提出してください。イベント用のグッズや配布品には Merch Request を使用してください。* | 3 週間 |
+| Illustration + Iconography | オリジナルのイラストやアイコンの作成、または既存のものの更新。 | 3 週間 |
+| Out Of Home (OOH) Request | 屋外看板、交通広告、会場や空港に掲出する広告。 | 3 週間 |
+| Not sure? Click me instead | Zoom の背景、単発の素材、複数の種類の素材にまたがる作業など、上記の選択肢に当てはまらない依頼。 | 3 週間 |
+| Merch Request | イベントの配布品、TMRG のグッズ、一括注文、複数イベント分の注文など、オリジナルグッズの制作。<br><br>📌 ***提出前の準備*** *予算が承認されていることを確認し、発注に必要な PO を用意してください。ベンダーの情報をそろえ、最終制作データの入稿期限がある場合はその日付も確認してください。グッズが手元に必要な日とは異なる場合があります。予算について不明な点は Finance Business Partner にお問い合わせください。チーム、TMRG、特別プロジェクトのグッズの場合は、先に Team Expressions の依頼を提出し、Tanuki Tab が確定するまでお待ちください。* | 4 週間 |
+| Tanuki Tab Req. for Team Expressions | 正式な部門、TMRG、特別プロジェクト、コミュニティグループ向けのオリジナルの Tanuki Tab。 | 4 週間 |
+
+#### **動画依頼の種類**
+
+受付フォームで **Video** を選び、以下のいずれかを選択してください。動画チームは 48 時間以内に回答します。これは初回回答までの時間で、納期を保証するものではありません。納期は依頼の規模や内容によって異なります。通常の所要期間は受付フォームで確認できます。
+
+| フォームの選択肢 | 対象となる依頼 |
+| --- | --- |
+| New Video | 台本作成や撮影を伴う製品動画やキャンペーン動画、オリジナルのモーショングラフィックス、対面・オンラインイベントのライブ配信など、新規の動画制作。 |
+| Video Edit | 録画の一部の切り出し、バンパー、ロワーサード、スライド、補足映像（B ロール）、短い発言の抜粋の追加など、既存の動画や撮影素材の編集。 |
+| Upload Video | 完成した動画の YouTube または Vimeo への公開。<br><br>📌 ***提出前の確認事項*** *動画に GitLab のバンパーが入っていること、ブランドレビューを通過していること、映っている全員から公開の許可を得ていることを確認してください。機密情報を含めてはいけません。動画チームの手順については、* [*Brand Video ハンドブック*](/handbook/marketing/brand-experience/brand-video/) *をご覧ください。* |
+
+#### **受付方法についてのフィードバック**
+
+受付方法は利用状況をもとに改善していきます。[受付方法についてのフィードバック用 Issue](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-creative-ai-powered-request-intake/-/work_items/1)にご意見をお寄せください。何を依頼しようとしたか、どこでつまずいたか、何が足りなかったか、何があれば助かったかを教えていただけると改善に役立ちます。機密情報を含まないスクリーンショットも役立ちます。
+
+このフィードバック用 Issue は受付方法そのものについての窓口です。制作中の成果物へのフィードバックは、依頼の Issue にコメントしてください（[フィードバックの提供](#providing-feedback)を参照）。何らかの理由で依頼を提出できない場合は、[#brand](https://gitlab.enterprise.slack.com/archives/C0119M5HUER)で Michelle Cox と Adriana Basile をタグ付けしてご相談ください。
+
+#### **チームへの問い合わせ** {#contacting-the-team}
+
+Creative チームへの連絡には、受付フォームから依頼を提出するか、以下の方法を利用してください。
 
 - 可視性のために GitLab の Issue とエピックで `@gl-design` タグを使用する。
 - GitLab の Issue とエピックで個人を `@-mention` する。
@@ -198,10 +409,10 @@ Brand Creative チームは、各プロジェクトにさまざまなビジュ�
 
 1. **既存の Brand 承認済みコンテンツを使用する:** 写真、イラスト、アイコン、グラフィックなどの[キュレーションされたリソース](https://design.gitlab.com/resources)を閲覧します。Brand のライブラリ内のコンテンツは、Brand からの事前承認なしに使用できます。
 1. **Adobe Stock でコンテンツを検索する:** [写真ガイドライン](https://design.gitlab.com/brand-design/photography)を確認してから、[Adobe Stock](https://stock.adobe.com/)から適切なものを選択します。アセットを確認してダウンロードするには、[Brand チームに連絡](/handbook/marketing/brand-experience/brand-creative/#stock-photography)してください。
-1. **新規アセットをリクエストする:** Brand チームがカスタムビジュアルコンテンツを作成するための[Issue リクエスト](/handbook/marketing/brand-experience/brand-creative/#how-to-submit-a-request)を提出します。
+1. **新規アセットをリクエストする:** オリジナルのビジュアル素材の制作を Brand チームに[依頼](/handbook/marketing/brand-experience/brand-creative/#how-to-submit-a-request)します。
 1. **AI を使用してコンテンツを生成する:** すべての AI 生成コンテンツは、使用前に Brand によってレビューおよび承認される必要があり、私たちの[法的パラメータ](/handbook/legal/ip-public-materials-guidelines/#ai-generated-images)を遵守する必要があります。画像が写真およびブランドガイドラインに従っていることを確認してください。承認をリクエストするには、[Brand チームに連絡](/handbook/marketing/brand-experience/brand-creative/#stock-photography)してください。
 
-可視性が高い、ビジネスクリティカル、または外部向けの作業は、開発のために Brand Creative チームを通してルーティングされる必要があることに注意してください。これらの種類のアセットはセルフサービスにせず、社内デザイナーが作成または直接サポートする必要があります。[Issue テンプレート](/handbook/marketing/brand-experience/brand-creative/#how-to-submit-a-request)のいずれかを使用してクリエイティブリクエストを提出してください。
+可視性が高い、ビジネスクリティカル、または外部向けの作業は、開発のために Brand Creative チームを通してルーティングされる必要があることに注意してください。これらの種類のアセットはセルフサービスにせず、社内デザイナーが作成または直接サポートする必要があります。[受付フォーム](/handbook/marketing/brand-experience/brand-creative/#how-to-submit-a-request)からクリエイティブリクエストを提出してください。
 
 #### ストック写真 {#stock-photography}
 
@@ -290,7 +501,7 @@ GitLab の知的財産にインスパイアされた、または基づいたア�
 
 Canva は、ブランドデザインテンプレートを活用することで、チームメンバーがデザインニーズをセルフサービスで対応し、ブランドに沿ったアセットを素早く作成できるようにします。Canva は、チームメンバーが提出したデザインの内部ブランド承認をプラットフォーム上で直接サポートしています。Canva は、コンテンツの多い、または印刷物の資料ではなく、デジタル広告やプロモーションアセットに最適です。コンテンツを頻繁に更新する必要のある資料、A/B テスト用の代替バージョン、またはコアブランディングを使用する短納期のリクエストの資料については、以下の手順と Canva のテンプレートライブラリを参照してください。
 
-印刷作業、詳細なコンセプト作成、またはコアブランディングを超えたカスタムデザインを必要とするより大規模なプロジェクトについては、代わりに[デザインリクエストを提出](/handbook/marketing/brand-experience/brand-creative/#brand-design-and-video-issue-templates)してください。これは以下に適用されます:
+印刷作業、詳細なコンセプト作成、またはコアブランディングを超えたカスタムデザインを必要とするより大規模なプロジェクトについては、代わりに[デザインリクエストを提出](/handbook/marketing/brand-experience/brand-creative/#how-to-submit-a-request)してください。これは以下に適用されます:
 
 - `GitLab 主催イベント:` より高い品質を必要とする、私たちが主催またはスポンサーするイベント
 - `複数都市でのイベント:` ビジュアルの一貫性が必要な、複数の都市で開催されるイベント
@@ -323,9 +534,9 @@ Canva は、ブランドデザインテンプレートを活用することで�
 
 ### Canva ブランドレビュープロセス {#canva-brand-review-process}
 
-すべてのセルフサービスアセットは使用前にブランドレビューが必要です。既存の Canva テンプレートから作業している場合、ファイルの右上に[デザイン承認](https://www.canva.com/help/get-approval/)をリクエストするオプションが表示されます。これにより、レビューのためにデザインが Brand チームに自動的に提出されます。このオプションが表示されない場合は、[ブランドレビュー Issue](/handbook/marketing/brand-experience/brand-creative/#1-brand-review-requests)を開き、Canva ファイルをリンクしてください。
+すべてのセルフサービスアセットは使用前にブランドレビューが必要です。既存の Canva テンプレートから作業している場合、ファイルの右上に[デザイン承認](https://www.canva.com/help/get-approval/)をリクエストするオプションが表示されます。これにより、レビューのためにデザインが Brand チームに自動的に提出されます。このオプションが表示されない場合は、[ブランドレビューの依頼](/handbook/marketing/brand-experience/brand-creative/#how-to-submit-a-request)に Canva ファイルへのリンクを添えて提出してください。
 
-レビューターンアラウンドタイムについては、[サービスレベルアグリーメント (SLA)](/handbook/marketing/brand-experience/brand-creative/#service-level-agreement-sla-for-requests)を参照してください。緊急のリクエストについては、Issue またはファイルへのリンクとともに Slack の `#brand` チャンネルにご連絡ください。
+レビューの所要期間については、[サービスレベルアグリーメント (SLA)](/handbook/marketing/brand-experience/brand-creative/#turnaround-and-deadlines)を参照してください。緊急のリクエストについては、Issue またはファイルへのリンクとともに Slack の `#brand` チャンネルにご連絡ください。
 
 ### ファイルとフォルダ {#files-and-folders}
 
@@ -418,7 +629,7 @@ Canva の権限に応じて、`Template` > `Publish Template` を選択してフ
 ### チームワークフロー {#team-workflow}
 
 - **チームチェックイン:** 私たちには 2 つの定期的なチームシンクがあります: (1) 月曜日の [Brand Creative hours](https://docs.google.com/document/d/1SOxh6UPZ7n0oGUdxc1p4CggCXbz-uLzQN8DL-_AUEMg/edit?usp=sharing) コールで、追いつきと今後 1 週間の作業について話します。(2) 水曜日の Brand Creative hours コールで、プロジェクトに対するフィードバックを得たり、対処すべきトピックについてコラボレーションしたりします。
-- **Issue での作業:** すべてのデザインリクエストには、私たちの[Issue テンプレート](#brand-design-and-video-issue-templates)を使用し、`mktg-status::triage`、`corporate-marketing`、`design` Issue ラベルを含めて、[チームのトリアージボード](https://gitlab.com/groups/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/-/boards/7300835?label_name&label_name&label_name)に表示する必要があります。チームの Senior DesignOps である Michelle は、週の初めに作業をトリアージし、チームメンバーは自分自身に作業を割り当てることもできます。
+- **Issue での作業:** すべてのデザインリクエストには、私たちの[Issue テンプレート](#how-to-submit-a-request)を使用し、`mktg-status::triage`、`corporate-marketing`、`design` Issue ラベルを含めて、[チームのトリアージボード](https://gitlab.com/groups/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/-/boards/7300835?label_name&label_name&label_name)に表示する必要があります。チームの Senior DesignOps である Michelle は、週の初めに作業をトリアージし、チームメンバーは自分自身に作業を割り当てることもできます。
   - 注意: 検索バーの左側で現在「Brand Design TRIAGE Board」と表示されている場所のドロップダウンオプションを選択することで、誰もが個人化されたボードを見ることができます。
   - 注意: エピックは[エピックボード](https://gitlab.com/groups/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/-/epic_boards)で見ることができます。
 - **共同作業:** 各人の強みを活用してチームとして一緒に作業します。作業は通常、デザインスキルがリクエストに合うチームメンバーにトリアージされるか、または組み合わせた才能を使用してプロジェクトで一緒にコラボレーションします。

@@ -2,11 +2,11 @@
 title: Application Security Testing, Composition Analysis
 description: "GitLab の Composition Analysis グループは、コンテナスキャン、依存関係スキャン、ライセンスコンプライアンスを行うソリューションの開発を担当しています。"
 upstream_path: /handbook/engineering/development/sec/security-factory/composition-analysis/
-upstream_sha: "982569992c58eace82982b05ee3aac29f5d47962"
-translated_at: "2026-12-09T13:21:00+00:00"
+upstream_sha: "da181d02f81621b3b3fd20147a7c15cb42b7902a"
+translated_at: "2026-12-22T21:04:35.991Z"
 translator: codex
 stale: false
-lastmod: "2026-12-09T09:09:07+01:00"
+lastmod: "2026-12-22T12:20:02+01:00"
 ---
 
 ## Composition Analysis
@@ -417,6 +417,11 @@ Composition Analysis グループはスキャン機能を提供するために�
 - [container-scanning アナライザー](https://gitlab.com/gitlab-org/security-products/analyzers/container-scanning/)
 - [rhsa2ovaloracle](https://gitlab.com/gitlab-org/security-products/rhsa2ovaloracle)：アナライザーが使用する Oracle アドバイザリを生成します。
 - [multiple-container-scanner](https://gitlab.com/gitlab-org/security-products/analyzers/multiple-container-scanner)
+
+追加メモ：
+
+- `rhsa2ovaloracle` は Red Hat のアドバイザリを変換します。これらのアドバイザリにはアーキテクチャの情報がありません。[Trivy DB が Oracle Linux の複数のアーキテクチャに対応](https://github.com/aquasecurity/trivy-db/pull/331)して以降、Trivy は `Oracle Linux arch is` という条件のない Oracle パッケージをスキップします。そのため、コンバーターは `aarch64` と `x86_64` の両方についてパッケージの条件を追加します。[Oracle Linux の統合テストを再び有効にした Issue](https://gitlab.com/gitlab-org/gitlab/-/issues/508940)にあるとおり、これらの条件がないと、Container Scanning は Oracle Linux イメージの脆弱性を 1 件も報告しません。
+- `rhsa2ovaloracle` の変更がアナライザーに反映されるのは、`rhsa2ovaloracle` の定期実行パイプラインが新しいイメージを公開し、[trivy-db-glad](https://gitlab.com/gitlab-org/security-products/dependencies/trivy-db-glad)の再ビルドが完了してからです。アナライザーの `oraclelinux` 統合テストでその結果を確認します。
 
 ### License-db {#license-db}
 

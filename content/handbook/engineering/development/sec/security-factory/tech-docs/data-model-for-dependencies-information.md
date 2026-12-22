@@ -2,11 +2,11 @@
 title: "依存関係情報のデータモデル"
 description: "このドキュメントでは、依存関係スキャンとライセンススキャンの新機能を実現するためのセキュリティレポートとデータベーススキーマへの追加について検討します。"
 upstream_path: /handbook/engineering/development/sec/security-factory/tech-docs/data-model-for-dependencies-information/
-upstream_sha: c649549e971e74175edf1d5bc1190fcc86e359e6
-translated_at: "2026-08-14T07:35:00+09:00"
+upstream_sha: da181d02f81621b3b3fd20147a7c15cb42b7902a
+translated_at: "2026-12-22T21:06:27.405Z"
 translator: codex
 stale: false
-lastmod: "2026-08-13T15:10:33+03:00"
+lastmod: "2026-12-22T12:01:28Z"
 ---
 
 ## 概要

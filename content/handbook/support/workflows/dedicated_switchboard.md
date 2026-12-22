@@ -3,11 +3,11 @@ title: GitLab Dedicated Switchboard のトラブルシューティング
 category: GitLab Dedicated
 description: "GitLab Dedicated サポート - Switchboard"
 upstream_path: "/handbook/support/workflows/dedicated_switchboard/"
-upstream_sha: "28ae6b00c1474f6f7a903a7cf3c8a36a1963edb6"
-translated_at: "2026-12-07T06:04:44+09:00"
+upstream_sha: "da181d02f81621b3b3fd20147a7c15cb42b7902a"
+translated_at: "2026-12-22T21:12:17.194Z"
 translator: codex
 stale: false
-lastmod: "2026-12-01T10:50:53Z"
+lastmod: "2026-12-22T10:23:28Z"
 ---
 
 ## 概要 {#overview}
@@ -146,7 +146,7 @@ Switchboard では [Communications Lead](/handbook/engineering/infrastructure-pl
 
 GitLab Dedicated のメンテナンスライフサイクル全体に対応する自動通知です（[&1021](https://gitlab.com/groups/gitlab-com/gl-infra/gitlab-dedicated/-/work_items/1021)）。これらは、上記の手動で送信する Customer Notifications とは別の、完全に自動化されたシステムです。件名が似ていても異なることに注意してください（たとえば、上記の "Emergency maintenance completed" に対して、下記は "Emergency maintenance is complete..." です）。
 
-- **"Maintenance is scheduled for your GitLab Dedicated instance on [date]"** - このテナントのメンテナンスウィンドウ（毎週またはカスタム）が計画されました。
+- **"Maintenance is scheduled for your GitLab Dedicated instance on [date]"** - このテナントの週次またはカスタムのメンテナンスウィンドウで実施する作業が承認されました。Switchboard は計画を作成した時点では通知せず、メンテナンスが承認された時点で 1 回だけ通知します。未承認のメンテナンスについては通知しません。また、通常の週次ウィンドウがフリート全体の本番変更ロック（PCL）期間と重なる場合も通知しません。UAT とカスタムのウィンドウは、PCL 期間との重複チェックの対象外です。
 - **"Maintenance has started on your GitLab Dedicated instance"** - 計画されたウィンドウが開始し、作業が進行中です。
 - **"Maintenance is complete on your GitLab Dedicated instance"** - ウィンドウが終了し、バージョンが適用されました。ウィンドウに設定変更も含まれていた場合、この通知は送信されません。代わりに設定変更メールで結果を報告するため、テナントが受け取る「完了」メッセージは 2 通ではなく 1 通になります（下記の緊急メンテナンスのフローにも同じ送信抑制が適用されます）。
 - **"Your GitLab Dedicated maintenance window has moved" / "...target version has changed"** - すでに通知した計画に重要な変更が加えられました（ウィンドウが 30 分を超えて移動した、または対象の GitLab マイナーバージョンが変更された場合）。パッチバージョンのみの変更では、テナント側で対応できることがないため、何も送信されません。

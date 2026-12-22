@@ -2,16 +2,18 @@
 title: プロダクト開発フロー
 description: クロスファンクショナルなプロダクト開発のワークフロープロセスとラベル付け。
 upstream_path: /handbook/product-development/how-we-work/product-development-flow/
-upstream_sha: 12c9c6e2b0f46bab342e8bf3c1762c9400af90df
-translated_at: "2026-12-02T06:03:40+09:00"
+upstream_sha: da181d02f81621b3b3fd20147a7c15cb42b7902a
+translated_at: "2026-12-22T21:11:16.349Z"
 translator: codex
 stale: false
-lastmod: "2026-12-01T02:16:55Z"
+lastmod: "2026-12-22T09:31:00-08:00"
 ---
 
 ## 概要と哲学 {#overview--philosophy}
 
 GitLab のプロダクトミッションは、ユーザーが愛し、価値を見出す製品と体験を一貫して生み出すことです。このミッションを果たすには、アイデアを顧客価値を提供するものに変えるための、明確に定義され、再現可能なフローを持つことが重要です。なお、より広い GitLab コミュニティからのオープンソースのコントリビューションを、プロセスのどの時点でも許可することも重要です。これらは必ずしもこのプロセスに従うわけではありません。
+
+PM は、実際に動くプロトタイプとプロダクト要件文書（PRD）を使って、どのようなプロダクトを作るのかを伝えます。これにより、誰もが中心となるユーザー体験を理解できます。チームはその体験について合意してから、Engineering と協力して仕様をまとめます。その後はすべての部門が、同じ仕様を継続して使います。マイルストーンの日程調整を含め、開発成果を届けるための計画と進行管理は Engineering Manager が担います。
 
 このページは、私たちがクロスファンクショナルな開発チームにどのように働いてほしいと期待しているかについての進化し続ける記述であり、現在活用されているワークフローを反映しています。このページのすべての必須アクションまたは成果は、以下のように示されます。
 
@@ -140,7 +142,7 @@ GitLab は、プロダクト開発フローの進捗を追跡するために、�
 
 ## 検証トラック {#validation-track}
 
-[顧客の問題がよく理解されていない場合](/handbook/upstream-studios/experience-research/when-to-conduct-ux-research/#design-the-right-thingproblem-validation)のために、Product Manager (PM) と User Experience Department (UXer) は、構築トラックに移行する前に、協力して新しい機会を検証すべきです。**検証** トラックは、常に動き続ける **構築** トラックから独立したトラックです。PM と UXer は、構築トラックが常に十分に検証されたプロダクトの機会を着手できる状態にしておけるよう、協力して少なくとも 2 か月先行すべきです。マイルストーンの作業は、一部のマイルストーンが他のものよりも多くの検証努力を含むかもしれないという理解のもとで[優先順位付け](/handbook/product/product-processes/)すべきです。バグ修正、よく理解されたイテレーティブな改善、小さなデザイン修正、技術的負債のようなものには、検証サイクルは不要かもしれません。
+[顧客の問題がよく理解されていない場合](/handbook/upstream-studios/experience-research/when-to-conduct-ux-research/#design-the-right-thingproblem-validation)のために、Product Manager (PM) と User Experience Department (UXer) は、構築トラックに移行する前に、協力して新しい機会を検証すべきです。**検証** トラックは、常に動き続ける **構築** トラックから独立したトラックです。Product、Design、Research、Engineering はプロジェクトの開始時から協力します。検証は構築トラックに先行して進め、構築トラックでは常に、十分に検証したプロダクトの機会に着手できるようにします。マイルストーンの作業は、一部のマイルストーンが他のものよりも多くの検証努力を含むかもしれないという理解のもとで[優先順位付け](/handbook/product/product-processes/)すべきです。バグ修正、よく理解されたイテレーティブな改善、小さなデザイン修正、技術的負債のようなものには、検証サイクルは不要かもしれません。
 
 ### 検証の範囲 {#validation-spectrum}
 
@@ -211,7 +213,7 @@ MVC や成功がどのようなものかに確信が持てない場合は、構�
 
 #### 説明 {#description-2}
 
-問題の検証を完了した後、デザイン作業が必要な Issue は「Ready for Design」状態に移すべきです。この状態はデザインチームのキューとして機能し、問題が適切に検証され文書化された後にのみデザイン作業が始まることを確実にします。このフェーズは、プロダクトマネジメントとデザインチームの間のハンドオフを調整するのに役立ち、デザイナーがソリューションのアイデア出しを始める前に、必要なすべての文脈と検証された問題ステートメントを持てるようにします。
+問題の検証が終わったら、デザイン作業が必要な Issue は「Ready for Design」に移し、次の作業がデザインであることを示します。デザイナーはプロジェクトの開始時から PM と協力し、PM が作成した動くプロトタイプをもとに、チームが合意するユーザー体験を形にしていきます。そのため、このフェーズを始める時点で、すでに背景を理解し、検証を終えた問題ステートメントを把握しています。
 
 Ready for Design フェーズを開始するには、Issue ステータスを `Ready for design` に設定します。
 
@@ -220,7 +222,7 @@ Ready for Design フェーズを開始するには、Issue ステータスを `R
 | 成果 | 活動 |
 |----------|------------|
 |<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **デザインの準備が整った明確な問題ステートメント**: Issue には、デザイン作業を始めるのに十分な文脈を提供する、よく文書化され検証された問題ステートメントが含まれています。 | - Issue の説明に問題の検証フェーズからの明確な問題ステートメントが含まれていることを確認する。<br/>- ユーザー調査の発見とインサイトが文書化され、アクセス可能であることを検証する。<br/>- 関連するユーザーペルソナ、達成すべきジョブ、またはユーザージャーニーの情報が利用可能であることを確認する。<br/>- ビジネス目標と成功指標が明確に定義されていることをレビューする。 |
-|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **デザインチームの認識とキャパシティ**: デザインチームは今後の作業を認識しており、デザインフェーズを始めるキャパシティがあります。 | - 割り当てられた Product Designer に今後のデザイン作業について伝える。<br/>- デザイナーが問題の文脈を理解し、関連するすべての調査にアクセスできることを確認する。<br/>- デザインチームのキャパシティと、デザイン作業の予想されるタイムラインを確認する。<br/>- 必要なハンドオフミーティングやデザインキックオフをスケジュールする。 |
+|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **デザイナーが着手できる状態**: Product Designer はプロジェクトの開始時から PM と協力しており、デザインフェーズに入るために必要な背景を理解しています。 | - デザイナーが関連する調査結果をすべて参照でき、最新版の動くプロトタイプを使えることを確認する。<br/>- デザイン作業の日程の見通しについてデザイナーと合意する。 |
 |<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **技術的制約を文書化する**: デザインの決定に影響する可能性のある既知の技術的制約や考慮事項が文書化され、伝達されています。 | - デザインの決定に情報を提供すべき技術的制限や制約を文書化する。<br/>- 該当する場合、実現可能性に関するエンジニアリングチームのインプットが捉えられていることを確認する。<br/>- デザインアプローチに影響する可能性のあるプラットフォーム固有の考慮事項（Web、モバイル、API など）を記録する。 |
 
 ### 検証フェーズ 4: Design {#validation-phase-4-design}
@@ -274,7 +276,7 @@ DRI は、[Legal Risk Checklist](https://internal.gitlab.com/handbook/legal-and-
 
 **いつ:** [プロダクト開発タイムライン](/handbook/engineering/workflow/#product-development-timeline)に従って MVC を構築するとき
 
-**誰が:** Product Manager、Product Designer、Development チーム
+**誰が:** Product Manager、Product Designer、Engineering Manager、Development チーム
 
 **何を:**
 
@@ -301,17 +303,17 @@ DRI は、[Legal Risk Checklist](https://internal.gitlab.com/handbook/legal-and-
 
 | ラベル | 使い方 |
 |--------|-------|
-|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> `Deliverable` | 現在のマイルストーンに受け入れられたことを示すために、DRI が Issue に適用します。 |
+|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> `Deliverable` | 現在のマイルストーンに受け入れられたことを示すために、Engineering Manager が Issue に適用します。 |
 
 #### 説明 {#description-5}
 
-このフェーズは、エンジニアリングが構築できるよう機能を準備します。機能ではないバグ、技術的負債、その他同様の変更は、このフェーズでプロセスに入ることがあります（または、作業を行うコストが完全な問題の検証を必要とし、作業を行うことが理にかなっているかを確認するために、より早いフェーズで入ることで恩恵を受ける場合があります）。検証フェーズ 4 に続いて、機能はすでにユーザーの成果を改善するための可能な限り迅速な変更に分割され、エンジニアリングによるより詳細なレビューの準備が整っているべきです。このフェーズ中、DRI はステータスを `Planning breakdown` に設定することで、マイルストーンで優先する意図のある Issue を浮上させます。この時点で、適切な DRI がエンジニアを割り当て、その作業をさらに分割してウェイトを適用します。トレードオフの決定が下され、機能の Issue は検証ソリューションから、単一のマイルストーンで提供できる明確な MVC へと進化します。すべての決定を必ず Issue に文書化してください。
+このフェーズは、エンジニアリングが構築できるよう機能を準備します。機能ではないバグ、技術的負債、その他同様の変更は、このフェーズでプロセスに入ることがあります（または、作業を行うコストが完全な問題の検証を必要とし、作業を行うことが理にかなっているかを確認するために、より早いフェーズで入ることで恩恵を受ける場合があります）。検証フェーズ 4 に続いて、機能はすでにユーザーの成果を改善するための可能な限り迅速な変更に分割され、エンジニアリングによるより詳細なレビューの準備が整っているべきです。このフェーズ中、DRI はステータスを `Planning breakdown` に設定することで、マイルストーンで優先する意図のある Issue を浮上させます。この時点で、Engineering Manager は、作業をさらに細分化してウェイトを付ける担当エンジニアを決めます。トレードオフの決定が下され、機能の Issue は検証ソリューションから、単一のマイルストーンで提供できる明確な MVC へと進化します。すべての決定を必ず Issue に文書化してください。
 
 このフェーズ中、DRI は [Legal Risk Checklist](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/legal-and-compliance/legal-risk-checklist/)（チームメンバーのみアクセス可能）を再訪し、検証フェーズ 3: Design 中の以前の判断のいずれも改訂が必要ないことを確認しなければなりません。
 
-構築トラックの初めに作業をレビューしウェイトを付けることで、DRI はより良い優先順位付けのトレードオフを行うことができ、エンジニアリングチームはマイルストーンに対して適切な量の作業をスコープ設定したことを確実にできます。Issue が `Planning breakdown` 状態に入っても、必ずしも次のマイルストーンで優先順位付けされることを意味するわけではありません。DRI はキャパシティと緊急性に応じてトレードオフの決定を下すかもしれません。
+構築トラックの初めに作業内容を確認してウェイトを付けると、Product Manager はプロダクトの優先順位を決める際に何を優先し、何を見送るかを判断しやすくなります。Engineering Manager は、チームがそのマイルストーンで取り組む作業量が適切かを確認できます。Issue が `Planning breakdown` の状態になっても、次のマイルストーンで優先されるとは限りません。Engineering Manager はチームの余力と緊急性に応じて、Product Manager と相談し、どの作業を優先するかを決めることがあります。
 
-作業が `Planning breakdown` ステップを通過すると、`Ready for development` ステータス、`type::` ラベル、そして今後のマイルストーンが Issue に適用されます。Issue が分割されているが、まだマイルストーンに引き込む準備ができていない場合は、オプションでステータスを `Scheduling` に設定できます。ただし、この状態では、マイルストーンなしで `Ready for development` ステータスを持つ Issue は、暗黙のうちに「スケジュール待ち」のステータスを持ちます。DRI は、マイルストーンを持ち `Ready for development` に設定された Issue に `Deliverable` ラベルを適用し、そのマイルストーンへの Issue の受け入れを示します。このプロセスは[マイルストーン計画の初め](/handbook/engineering/workflow/#product-development-timeline)に発生します。
+作業が `Planning breakdown` ステップを通過すると、`Ready for development` ステータス、`type::` ラベル、そして今後のマイルストーンが Issue に適用されます。Issue が分割されているが、まだマイルストーンに引き込む準備ができていない場合は、オプションでステータスを `Scheduling` に設定できます。ただし、この状態では、マイルストーンなしで `Ready for development` ステータスを持つ Issue は、暗黙のうちに「スケジュール待ち」のステータスを持ちます。Engineering Manager は、マイルストーンを持ち `Ready for development` に設定された Issue に `Deliverable` ラベルを適用し、そのマイルストーンへの Issue の受け入れを示します。このプロセスは[マイルストーン計画の初め](/handbook/engineering/workflow/#product-development-timeline)に発生します。
 
 このフェーズ中、Application Security Engineer に計画スケジュールへの可視性を持たせるため、彼らに情報を提供し続けることが重要です。これにより、動的テストの計画のための十分な時間が彼らに与えられ、時間/リソースの要件について Product Manager と開発チームに情報を提供し続けられます。
 
@@ -320,7 +322,7 @@ DRI は、[Legal Risk Checklist](https://internal.gitlab.com/handbook/legal-and-
 | 成果  | 活動                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 |-         |---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **よくスコープ設定された MLP Issue** - Issue はすべての機能開発の SSOT です。 | - Issue を単一のマイルストーン内で提供できるものに洗練する<br>- 優先順位を下げた作業を追跡するためにフォローオン Issue を開く<br>- 既存の Issue をエピックに昇格させ、今後のマイルストーンの実装 Issue を開く<br>- コントリビューターと機能の Issue をレビューする<br>- POC やエンジニアリング調査の Issue のスケジュールを検討する<br>- [適切なサイズの MLP](/handbook/product/product-principles/#the-minimal-lovable-product-mlp)に到達するためにスコープのトレードオフを行う<br>- コミュニケーションが明確であることを確認し、ソリューションを実行するための[正しいイテレーション計画](/handbook/product/product-processes/#iteration-strategies)を提案したことを確認するために、Issue レビューをリクエストする。 |
-|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **優先順位付けされたマイルストーン** - チームは、次のマイルストーン中にどの Issue を提供すべきかを理解すべきです  | - DRI が `Ready for development` ステータス、`type::` ラベル、マイルストーンを設定し、優先する意図を示す<br> - DRI が `Deliverable` ラベルを適用し、次のマイルストーンへの Issue の受け入れを示す - DRI が計画 Issue を作成する                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **優先順位付けされたマイルストーン** - チームは、次のマイルストーン中にどの Issue を提供すべきかを理解すべきです  | - Engineering Manager が `Ready for development` ステータス、`type::` ラベル、マイルストーンを設定し、優先する意図を示す<br> - Engineering Manager が `Deliverable` ラベルを適用し、次のマイルストーンへの Issue の受け入れを示す - Engineering Manager が計画 Issue を作成する                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 |<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **定義された計画** - DRI は、エンジニアリングが本格的に始まる前に、自分自身のキャパシティを理解し効果的に計画できることを確実にします。| 協調的な計画                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 |**実装 Issue の洗練** - 一部のチームは、Issue の洗練を計画の細分化とは別のイテレーティブなタスクとして扱うことが有用だと気づきました。この分離により、最初に提供される元の機能の側面にバックログの洗練を集中させることができます。| - ステータスを `Refinement` にさらに設定することで、`Planning breakdown` ステップで特定された実装 Issue をさらに洗練する。                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 
@@ -338,9 +340,9 @@ DRI は、[Legal Risk Checklist](https://internal.gitlab.com/handbook/legal-and-
 
 #### 説明 {#description-6}
 
-開発とテストのフェーズは、ソリューションをローンチする前に、機能を構築し、バグや技術的負債に対処し、ソリューションをテストする場所です。DRI は、バグやメンテナンス作業を含むマイルストーンの[全体的な優先順位付け](/handbook/product/product-processes/)に直接責任を持ちます。ただし、Engineering チームは[エンジニアリングワークフロー](/handbook/engineering/workflow/#basics)を使った実装に責任を持ちます。Engineering は[完了の定義](https://docs.gitlab.com/ee/development/contributing/merge_request_workflow.html#definition-of-done)を所有し、それらの要件が満たされるまで Issue は次のフェーズに移されません。多くのチームメンバーが単一の Issue にコントリビュートする可能性が高く、コラボレーションが鍵であることを覚えておいてください。
+開発とテストのフェーズは、ソリューションをローンチする前に、機能を構築し、バグや技術的負債に対処し、ソリューションをテストする場所です。Product Manager はプロダクトの優先順位を決めます。Engineering Manager はマイルストーンの計画と進行管理を担い、プロダクト開発、バグ修正、メンテナンスの[全体の優先順位](/handbook/product/product-processes/)に沿って計画を立てます。Engineering チームは[エンジニアリングワークフロー](/handbook/engineering/workflow/#basics)に沿って実装を担当します。Engineering は[完了の定義](https://docs.gitlab.com/ee/development/contributing/merge_request_workflow.html#definition-of-done)を所有し、それらの要件が満たされるまで Issue は次のフェーズに移されません。多くのチームメンバーが単一の Issue にコントリビュートする可能性が高く、コラボレーションが鍵であることを覚えておいてください。
 
-このフェーズは、フェーズ 1 で作業が分割され[優先順位付け](/handbook/product/product-processes/)された後に始まります。作業は、マイルストーンの初めに設定された優先順位順に完了されます。DRI は、機能の構築やバグまたはメンテナンス Issue への対処に責任を持つエンジニアに Issue を割り当てます。エンジニアは、チームのボードの `Ready for development` キューから次の優先順位順の Issue をセルフサービスで取り上げることもできます。そのエンジニアは、[開発プロセス](/handbook/engineering/workflow/#basics)におけるその位置を示すために Issue ステータスを更新します。
+このフェーズは、フェーズ 1 で作業が分割され[優先順位付け](/handbook/product/product-processes/)された後に始まります。作業は、マイルストーンの初めに設定された優先順位順に完了されます。Engineering Manager は、機能の構築やバグまたはメンテナンス Issue への対処に責任を持つエンジニアに Issue を割り当てます。エンジニアは、チームのボードの `Ready for development` キューから次の優先順位順の Issue をセルフサービスで取り上げることもできます。担当エンジニアは Issue のステータスを更新し、作業が[開発プロセス](/handbook/engineering/workflow/#basics)のどの段階にあるかを示します。
 
 Issue が `In review` 状態にあるとき、Application Security Engineer はノンブロッキングの[アプリケーションセキュリティレビュープロセス](/handbook/security/product-security/security-platforms-architecture/application-security/appsec-reviews/)を通じてリスク軽減の検証を支援します。
 
@@ -491,6 +493,7 @@ Issue ステータス: `Closed`
 上記の公開基準に加えて、GA 機能は:
 
 1. すべての GitLab プラットフォーム（GitLab.com、GitLab Self-Managed、GitLab Dedicated、GitLab Dedicated for Government）で利用可能でなければなりません。
+1. 主要プロジェクトには、その機能を実際に使い、価値を実感し、具体的な効果を示すカスタマーゼロが GitLab 社内に必要です。また、一般提供（GA）開始時に対価を払ってもよいと思えるだけの価値を実感している社外のデザインパートナーも必要です。
 
 ### より早期のアクセスを提供する {#provide-earlier-access}
 
@@ -514,6 +517,8 @@ GitLab の Product Manager は、実験的機能とベータ機能にどの終�
 - **フィードバック**: オンボーディングされインタビューされた顧客の最小数を定義します。
   - フェーズを離れる終了基準としてユーザーフィードバックを使う場合は、時間制限も設定することを検討します。
     一定の期間が経過しても十分なユーザーからフィードバックを募れない場合は、一般提供より前の状態を維持するよりも、その時点で持っているものを出荷し、一般提供としてイテレートするほうがよいです。
+  - 主要プロジェクトでは、一般提供に向けた[カスタマーゼロとデザインパートナーの要件](#generally-available)を終了基準に含めます。
+    無料の試験導入からは有用なフィードバックを得られます。顧客にとって価値のあるものを作れたかどうかは、実際の利用、成果の改善、対価を払う意思で判断できます。
 - **限定的な機能の完成**: 一般提供に移る前に完成させるべき機能があるかどうかを判断します。
   - 「あともう 1 つ」機能を含めることに注意してください。イテレーションは、より多くのユーザーからのより多くのフィードバックがあるほうが簡単で効果的なので、一般提供に到達することが望ましいです。
 - **システムパフォーマンス指標**: プラットフォームが一般提供の準備ができる前に示した基準を判断します。

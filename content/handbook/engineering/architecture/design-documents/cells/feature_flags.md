@@ -6,11 +6,11 @@ authors: [ "@skarbek" ]
 coach: "@rymai"
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/cells/feature_flags/
-upstream_sha: dae94b0752e749cce0ad81e818ba66cae5ba4a11
-translated_at: "2026-10-19T10:12:40Z"
+upstream_sha: da181d02f81621b3b3fd20147a7c15cb42b7902a
+translated_at: "2026-12-22T21:04:35.991Z"
 translator: codex
 stale: false
-lastmod: "2026-10-15T14:01:05Z"
+lastmod: "2026-12-22T09:03:09+11:00"
 ---
 
 
@@ -27,7 +27,7 @@ lastmod: "2026-10-15T14:01:05Z"
 
 :warning: GitLab アプリケーションの機能セットである [フィーチャーフラグ](https://docs.gitlab.com/ee/operations/feature_flags.html)と混同しないようにしてください。
 
-:information_source: 現在の実装方針（Cell ローカルのコントロールプレーンサービスである Membrane とグローバルフィーチャーフラグサービス）については、[Cells ADR 028: Membrane とグローバルフィーチャーフラグサービスの方針](decisions/028_membrane_and_global_feature_flag_service_direction.md)を参照してください。
+:information_source: 現在の実装方針（Cell ローカルのコントロールプレーンサービスである Membrane とグローバルフィーチャーフラグサービス）については、[Cells ADR 029: Membrane とグローバルフィーチャーフラグサービスの方針](decisions/029_membrane_and_global_feature_flag_service_direction.md)を参照してください。
 
 ### 現在の使用状況
 

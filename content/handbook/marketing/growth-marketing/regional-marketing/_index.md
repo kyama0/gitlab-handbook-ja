@@ -2,9 +2,9 @@
 title: "Regional Marketing"
 description: "GitLab における Regional Marketing の役割は、対面およびバーチャルのインタラクションを通じて、地域レベルでのマーケティングメッセージとパイプライン構築を支援するために、セールスと密接に連携することです。"
 upstream_path: "/handbook/marketing/growth-marketing/regional-marketing/"
-upstream_sha: 52419353ea755a1ac823553385f8636ff2fcde17
-lastmod: "2026-10-30T14:17:26-04:00"
-translated_at: "2026-11-01T17:39:21+00:00"
+upstream_sha: da181d02f81621b3b3fd20147a7c15cb42b7902a
+lastmod: "2026-12-21T14:11:43-08:00"
+translated_at: "2026-12-22T21:09:54.821Z"
 translator: codex
 stale: false
 ---
@@ -571,7 +571,7 @@ Regional Marketing 以外のイベントのスワッグやイベントアセッ�
 
 #### SLA {#slas-1}
 
-Brand Design チームの [SLA 詳細はこちら](/handbook/marketing/brand-experience/brand-creative/#service-level-agreement-sla-for-requests)を確認してください。
+Brand Design チームの [SLA 詳細はこちら](/handbook/marketing/brand-experience/brand-creative/#turnaround-and-deadlines)を確認してください。
 
 すべてのスワッグアイテムは、生産前に Brand/Design チームのレビューと承認が必要です。デザイン要件に応じて、2 つのレビュープロセスがあります。
 
@@ -581,11 +581,11 @@ GitLab ロゴを追加するだけのスワッグアイテムの場合は、[FY2
 
 #### カスタムスワッグリクエスト {#custom-swag-requests}
 
-より複雑なカスタムスワッグのデザインリクエスト（Lego Tanuki、新しいソックスのデザイン、カスタムスワッグのボックスデザインなど）には、Brand Design ハンドブックページ[こちら](/handbook/marketing/brand-experience/brand-creative/#3-merch-requests-net-new-or-existingrefresh)に記載された Issue テンプレートを使用した Swag Request が必要です。GitLab と Boundless 間のすべてのデザイン作業、修正、モックアップ、校正は、それらの個別の Issue で行われます。
+より複雑なカスタムスワッグのデザインリクエスト（Lego Tanuki、新しいソックスのデザイン、カスタムスワッグのボックスデザインなど）には、Brand Design ハンドブックページ[こちら](/handbook/marketing/brand-experience/brand-creative/#how-to-submit-a-request)に記載された Issue テンプレートを使用した Swag Request が必要です。GitLab と Boundless 間のすべてのデザイン作業、修正、モックアップ、校正は、それらの個別の Issue で行われます。
 
 #### 追加のブランドデザインサポート {#additional-brand-design-support}
 
-Brand Design サポートの詳細については、[Brand Design ハンドブックページ](/handbook/marketing/brand-experience/brand-creative/)をご覧ください。デザイン／ブランドサポートを依頼するためのテンプレートは[こちら](/handbook/marketing/brand-experience/brand-creative/#brand-design-and-video-issue-templates)にあります。また、以前および現在のブランドデザインのブランドテンプレートとリポジトリについて、[このビデオ](https://www.youtube.com/watch?v=bBzasucNkh0)を視聴することもできます（GitLab Unfiltered にログインしている必要があります）。
+Brand Design サポートの詳細については、[Brand Design ハンドブックページ](/handbook/marketing/brand-experience/brand-creative/)をご覧ください。デザイン／ブランドサポートを依頼するためのテンプレートは[こちら](/handbook/marketing/brand-experience/brand-creative/#how-to-submit-a-request)にあります。また、以前および現在のブランドデザインのブランドテンプレートとリポジトリについて、[このビデオ](https://www.youtube.com/watch?v=bBzasucNkh0)を視聴することもできます（GitLab Unfiltered にログインしている必要があります）。
 
 #### ステッカー {#stickers}
 
