@@ -11,10 +11,14 @@ export function splitPage(text: string, options: { upstream?: boolean } = {}) {
   const match = /^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/.exec(text);
   if (!match) throw new Error('YAML frontmatter がありません');
   // Some upstream descriptions wrap a quoted string at column one. Hugo accepts
-  // them, but the YAML parser requires indentation on the continuation line.
+  // them, but the YAML parser requires indentation on all continuation lines.
+  // Don't consume a possible YAML key between the opening and closing lines.
   // Only adjust the input to the parser, never the blob used for hashing.
   const yaml = options.upstream
-    ? match[1].replace(/^(description:[ \t]*"[^"\r\n]*\r?\n)(?=[^\s":][^"\r\n]*"[ \t]*\r?$)/gm, '$1  ')
+    ? match[1].replace(
+      /^description:[ \t]*"[^"\r\n]*(?:\r?\n[^\s":][^":\r\n]*)*\r?\n[^\s":][^"\r\n]*"[ \t]*\r?$/gm,
+      description => description.replaceAll('\n', '\n  '),
+    )
     : match[1];
   return { fm: parse(yaml) as Record<string, unknown>, body: text.slice(match[0].length) };
 }

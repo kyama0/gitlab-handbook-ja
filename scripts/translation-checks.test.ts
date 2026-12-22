@@ -18,6 +18,19 @@ test('allow a wrapped upstream description without relaxing translation or metad
   assert.throws(() => splitPage(source.replace('description:', 'aliases:'), { upstream: true }));
 });
 
+test('indent every continuation of a three-line upstream description only for parsing', () => {
+  const source = [
+    '---', 'title: Test', 'description: "Plan: first phase,',
+    'second phase,', 'and final phase."', 'weight: 2', '---', 'Body',
+  ].join('\r\n');
+  const { fm, body } = splitPage(source, { upstream: true });
+  assert.deepEqual(fm, { title: 'Test', description: 'Plan: first phase, second phase, and final phase.', weight: 2 });
+  assert.equal(body, 'Body');
+  assert.throws(() => splitPage(source));
+  assert.throws(() => splitPage(source.replace('second phase,', 'weight: 3'), { upstream: true }));
+  assert.throws(() => splitPage(source.replace('phase."', 'phase.'), { upstream: true }));
+});
+
 test('line endings alone do not change the contents of a code block', () => {
   assert.equal(check('~~~json\r\n{}\r\n~~~', '~~~json\n{}\n~~~'), '');
   assert.match(check('~~~json\r\n{}\r\n~~~', '~~~json\n[]\n~~~'), /コードブロック/);
