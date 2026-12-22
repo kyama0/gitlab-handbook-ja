@@ -2,11 +2,11 @@
 title: "GitLab BV (オランダ) 福利厚生"
 description: "オランダ在住のチームメンバー向けの GitLab BV (オランダ) 福利厚生。"
 upstream_path: /handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands/
-upstream_sha: 6236b6b556b62f5a236bd17cf28b3b604d551c92
-translated_at: "2026-09-15T06:06:55+09:00"
+upstream_sha: da181d02f81621b3b3fd20147a7c15cb42b7902a
+translated_at: "2026-12-22T21:12:17.194Z"
 translator: claude
 stale: false
-lastmod: "2026-09-13T04:09:59-04:00"
+lastmod: "2026-12-21T18:39:52-08:00"
 ---
 
 ## あなたをしっかりカバーします
@@ -260,7 +260,9 @@ Geldfit は次の点を支援します。
 
 <summary>重要な詳細</summary>
 
-* ポリシー条項を確認（[英語版](https://drive.google.com/file/d/10zMEoicyznarbiT_sJbwdKoQOdJb2rNK/view?usp=sharing)または[オランダ語版](https://drive.google.com/file/d/11dIBfZoIEIavIBYg-gWu7iZUbSxrnPJd/view?usp=sharing)）  
+* [保険約款を確認する（オランダ語）](https://drive.google.com/file/d/11dIBfZoIEIavIBYg-gWu7iZUbSxrnPJd/view?usp=sharing)
+* [保険契約明細書（オランダ語）](https://drive.google.com/file/d/1i_gYC1VHS8pxd1r0OgyDSi9UBy7rpbJW/view?usp=sharing) - 取引条件の詳細は非公開
+* [一般契約条件](https://drive.google.com/file/d/1BjRpYUegoEV3DWTsdbRrNkePg1o91aqQ/view?usp=sharing)
 * この福利厚生について配偶者に通知してください
 
 </details>

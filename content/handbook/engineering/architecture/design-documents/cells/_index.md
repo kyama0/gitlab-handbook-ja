@@ -10,9 +10,9 @@ participating-stages: []
 toc_hide: true
 no_list: true
 upstream_path: "/handbook/engineering/architecture/design-documents/cells/"
-upstream_sha: 8a9d4b95295bbc1807c85556f97328f631899dd0
-lastmod: "2026-12-21T13:19:17+13:00"
-translated_at: "2026-12-21T21:03:55.163Z"
+upstream_sha: da181d02f81621b3b3fd20147a7c15cb42b7902a
+lastmod: "2026-12-22T09:03:09+11:00"
+translated_at: "2026-12-22T21:04:35.991Z"
 translator: codex
 stale: false
 ---
@@ -448,6 +448,7 @@ Tenant Scale チームは、Cells のデプロイメントの基盤として Git
 - [ADR 026: HTTP Router のパスベースルーティングに Hono を使用](decisions/026_hono_for_http_router.md)
 - [ADR 027: クラウド間の依存関係の許可リスト](decisions/027_cross_cloud_dependency_allow_list.md)
 - [ADR 028: オブザーバビリティのフェデレーション](decisions/028_observability_federation.md)
+- [ADR 029: Membrane とグローバルフィーチャーフラグサービスの方針](decisions/029_membrane_and_global_feature_flag_service_direction.md)
 - [ADR 030: GitLab.com はすべての Cell の集合](decisions/030_gitlab_com_is_cells.md)
 
 ## リンク {#links}

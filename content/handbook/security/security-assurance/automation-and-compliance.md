@@ -1,11 +1,11 @@
 ---
 title: "自動化とコンプライアンス"
 upstream_path: /handbook/security/security-assurance/automation-and-compliance/
-upstream_sha: 1e195b58b9f249ff10bd0e705106c320fee86141
-translated_at: "2026-05-09T17:00:00Z"
+upstream_sha: da181d02f81621b3b3fd20147a7c15cb42b7902a
+translated_at: "2026-12-22T21:11:16.349Z"
 translator: claude
 stale: false
-lastmod: "2026-04-30T16:57:54+00:00"
+lastmod: "2026-12-21T16:49:00-05:00"
 ---
 
 ## 目的
@@ -51,7 +51,7 @@ lastmod: "2026-04-30T16:57:54+00:00"
 
 ### チームへの連絡
 
-コンプライアンス自動化に関する質問は、#sec-assurance Slack チャンネルにお問い合わせください。コンプライアンス自動化の Issue は、[セキュリティアシュアランス自動化ハンドブックページ](/handbook/security/security-assurance/governance/security-assurance-automation/#how-does-security-assurance-automation-operate)で概説されているように、[セキュリティアシュアランス自動化 Issue ランディングプロジェクト](https://gitlab.com/gitlab-com/gl-security/security-assurance/governance-and-field-security/governance/security-assurance-automation-subgroup/issue-landing)で作成してください。
+コンプライアンス自動化に関する質問は、#sec-assurance Slack チャンネルにお問い合わせください。コンプライアンス自動化の Issue は、[Security Assurance Automation のハンドブックページ](/handbook/security/security-assurance/governance/security-assurance-automation/#how-does-security-assurance-automation-team-operate)で概説されているように、[Security Assurance Automation Issue Landing プロジェクト](https://gitlab.com/gitlab-com/gl-security/security-assurance/governance-and-field-security/governance/security-assurance-automation-subgroup/issue-landing)で作成してください。
 
 ## <i class="fas fa-id-card" style="color:rgb(110,73,203)" aria-hidden="true"></i> 質問があります
 

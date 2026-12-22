@@ -1,11 +1,11 @@
 ---
 title: "フィッシングプログラム"
 upstream_path: /handbook/security/security-assurance/governance/phishing/
-upstream_sha: 1e195b58b9f249ff10bd0e705106c320fee86141
-translated_at: "2026-05-09T12:00:00Z"
+upstream_sha: da181d02f81621b3b3fd20147a7c15cb42b7902a
+translated_at: "2026-12-22T21:11:16.349Z"
 translator: claude
 stale: false
-lastmod: "2025-07-25T12:23:48+00:00"
+lastmod: "2026-12-21T16:49:00-05:00"
 ---
 
 {{% alert color="danger" title="Alert" %}}
@@ -213,7 +213,7 @@ GitLabのCEOから潜在的なフィッシングメールやテキスト[\(smish
 
 1. テキストやメールが正当かどうか不明な場合は、[セキュリティ](/handbook/security/security-assurance/governance/./)に連絡してレビューし、#ceo Slackチャンネルで確認してください。
 1. メールが偽物であると判定された場合は、以下の[フィッシング攻撃](/handbook/security/security-assurance/governance/phishing/#what-to-do-if-you-suspect-an-email-is-a-phishing-attack)の手順に従ってください。
-1. WhatsAppやSignalなどのアプリで受信したものを含むテキストが偽物であると判定された場合: 番号をブロックし、[セキュリティ](/handbook/security/#-contacting-the-team)に通知し、テキストを削除してください。
+1. WhatsApp や Signal などのアプリで受信したものを含むテキストが偽物であると判定された場合: 番号をブロックし、[Security](/handbook/security/#contacting-the-team)に通知し、テキストを削除してください。
 
 - iOSを使用している場合、[メッセージをスパムまたはジャンクとして報告](https://support.apple.com/guide/iphone/block-filter-and-report-messages-iph203ab0be4/ios)
 

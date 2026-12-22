@@ -2,11 +2,11 @@
 title: "ブランドビデオ"
 description: "GitLab ブランドクリエイティブ - ブランドビデオ ハンドブック"
 upstream_path: /handbook/marketing/brand-experience/brand-video/
-upstream_sha: b559d288e5c91c61e45871e6c59356f8cd555a59
-translated_at: "2026-07-31T06:39:44+09:00"
+upstream_sha: da181d02f81621b3b3fd20147a7c15cb42b7902a
+translated_at: "2026-12-22T21:09:08.733Z"
 translator: codex
 stale: false
-lastmod: "2026-08-27T23:30:57+02:00"
+lastmod: "2026-12-21T14:11:43-08:00"
 ---
 
 ### 私たちが行うこと
@@ -20,20 +20,27 @@ lastmod: "2026-08-27T23:30:57+02:00"
 
 ### 私たちの働き方
 
-動画が必要な場合、既存のアセットの編集、録画のサポート（ロケまたはリモート）、コンセプトから完成までの新しい動画制作など、以下のいずれかの Issue テンプレートを使用してください。各テンプレートには、ビジョンを効率的に実現するために必要なすべての情報を概説するためのガイドプロンプトが含まれています。
+既存の動画の編集、収録のサポート（現地またはリモート）、企画から完成までの新規動画制作など、動画に関する依頼は [Brand Creative の受付フォーム](/handbook/marketing/brand-experience/brand-creative/#how-to-submit-a-request)から提出してください。フォームの質問に沿って要点を記入すると、制作チームが構想を効率よく形にするために必要な情報がそろいます。
 
-提出後、ブランドビデオチームがリクエストを確認し、プロデューサーを割り当て、プロジェクトを前進させるための明確なアクションプランを作成します。
+提出後、DesignOps が依頼を確認し、Brand Video チームが 48 時間以内に回答します。Brand Video チームが担当の Producer を決め、プロジェクトを進めるための具体的な計画を立てます。
 
 ## サポートのリクエスト
 
-### これらのテンプレートのいずれかを使用して動画リクエストを提出してください
+### Brand Creative の受付フォームから動画を依頼する
 
-- [新規動画リクエスト](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-video/-/issues/new?issuable_template=new-video-request) – 完全な動画制作プロジェクト向け。
-- [動画編集リクエスト](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-video/-/issues/new?issuable_template=video-editing-request#) – 既存の動画の変更または編集専用のサポート向け。
-- [アップロードリクエスト](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-video/-/issues/new?issuable_template=upload-request#) – YouTube または Vimeo への動画追加向け。
-すべてのブランドクリエイティブチームのリクエストテンプレートはこちらで確認できます。リクエストに合うテンプレートが見つからない場合は、ブランドビデオ内の空白の Issue を使用して Joanna Cyprys に割り当ててください。
+動画の依頼はすべて [Brand Creative の受付フォーム](/handbook/marketing/brand-experience/brand-creative/#how-to-submit-a-request)で受け付けます。フォームで **Video** を選び、依頼内容に合う項目を選択してください。
+
+- **New Video** – 動画制作を一通り依頼する場合。
+- **Video Edit** – 既存の動画の変更や編集のみを依頼する場合。
+- **Upload Video** – YouTube または Vimeo に動画を追加する場合。
+
+フォームには依頼内容に応じた質問だけが表示され、回答をもとに GitLab の Issue が作成されます。動画用の Issue テンプレートは廃止したため、テンプレートや空の Issue を使って依頼を作成しないでください。
+
+Brand Creative に依頼できる仕事の一覧は [Brand Creative ハンドブック](/handbook/marketing/brand-experience/brand-creative/#brand-creative-request-types)で確認できます。どの項目を選べばよいか迷ったら、Slack の `#brand_video` チャンネルにお問い合わせください。
 
 ### プロジェクトのタイムライン目安
+
+Brand Video チームは、すべての依頼に 48 時間以内に回答します。これは初回回答までの時間で、納期を保証するものではありません。納期は依頼の規模や内容によって異なります。通常の所要期間は以下のとおりです。
 
 - **新規動画制作:** 約 8 〜 12 週間（計画から最終成果物まで）。`注:` 優先度に応じてより短いタイムラインも対応可能
 - **編集リクエスト:** 1 〜 4 週間

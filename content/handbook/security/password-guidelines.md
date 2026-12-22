@@ -1,11 +1,11 @@
 ---
 title: GitLab パスワードガイドライン
 upstream_path: /handbook/security/password-guidelines/
-upstream_sha: 5934211cb62d0c36181bc3a4be1381e5e07aef42
-translated_at: "2026-07-29T06:25:33+09:00"
+upstream_sha: da181d02f81621b3b3fd20147a7c15cb42b7902a
+translated_at: "2026-12-22T21:11:16.349Z"
 translator: claude
 stale: false
-lastmod: "2026-07-28T15:04:15+01:00"
+lastmod: "2026-12-21T16:49:00-05:00"
 ---
 <!-- markdownlint-disable MD051 -->
 ## GitLab におけるパスワード {#passwords-at-gitlab}
@@ -82,7 +82,7 @@ Okta のパスワードと、Okta に保存しないその他のパスワード�
 検討してください。
 1. 退職手続きの際に、GitLab チームアカウントの **Employee** 保管庫を含め、
 自分の 1Password アカウントが削除されます。私用のパスワードを残したい場合は、**Primary** 保管庫にコピーするか移動してください。
-GitLab チームアカウントに参加する前に[個人アカウント](#1password-for-your-private-passwords)に登録していれば、
+GitLab チームアカウントに参加する前に[個人アカウント](#1password-private-use)に登録していれば、
 この保管庫があります。
 1. **非推奨** ハンドブックに共有認証情報の保存場所を記載する際は、「VAULT_NAME にある NAME_OF_SITE の認証情報」の形式で項目を示してください。
    たとえば「アクセスするには、Luddite 保管庫にある AOL の認証情報を参照してください」と記載します。
@@ -320,7 +320,7 @@ TOTP の動作について詳しくは [1Password ブログ](https://blog.1passw
 
 TOTP に Google Authenticator を使用している場合は、新しいモバイルデバイスを入手したら[こちらのガイドライン](https://gizmodo.com/how-to-easily-switch-your-two-factor-security-to-a-new-1821808681)に従ってください。
 
-GitLab 以外のアカウントで TOTP を使用する場合もあります。質問があり、Security チームへの相談が必要な場合は、[Security](_index.md#-contacting-the-team)に連絡できます。
+GitLab 以外のアカウントで TOTP を使用する場合もあります。質問があり、Security チームへの相談が必要な場合は、[Security](/handbook/security/#contacting-the-team)に連絡できます。
 
 ### パスキー {#passkeys}
 

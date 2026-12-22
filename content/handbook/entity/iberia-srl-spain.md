@@ -2,9 +2,9 @@
 title: "GitLab Iberia s.r.l.（スペイン）の情報と福利厚生"
 description: "GitLab Iberia s.r.l. スペインのチームメンバー向けエンティティ情報"
 upstream_path: "/handbook/entity/iberia-srl-spain/"
-upstream_sha: "d1c0795b9f10d417ebf64a2e51eeda386a252623"
-lastmod: "2026-12-10T14:34:02-08:00"
-translated_at: "2026-12-11T22:17:12+09:00"
+upstream_sha: "da181d02f81621b3b3fd20147a7c15cb42b7902a"
+lastmod: "2026-12-21T15:05:24-08:00"
+translated_at: "2026-12-22T21:06:27.405Z"
 translator: claude
 stale: false
 ---
@@ -171,7 +171,7 @@ GitLab は AXA VIP（ネットワーク \+ 払い戻し）を通じて包括的�
 
 <summary>連絡先情報</summary>
 
-* 加入に関する質問: [Compass](https://app.serval.com/new-request)  
+* 加入に関する質問は WTW（[Fernanda.Dallagnese@wtwco.com](mailto:Fernanda.Dallagnese@wtwco.com)）にお問い合わせください。
 * プランに関する質問: Willis Towers Watson（[Soportehb@wtwco.com](mailto:Soportehb@wtwco.com)）
 * 退職後のカバレッジ継続: WTW（[Soportehb@wtwco.com](mailto:Soportehb@wtwco.com)）に連絡し、[Fernanda.Dallagnese@wtwco.com](mailto:Fernanda.Dallagnese@wtwco.com) を cc に入れる
 
@@ -453,11 +453,11 @@ GitLab Iberia s.r.l. のすべてのチームメンバー。
 * 子どもが 9 ヶ月になるまで利用可能  
 * 2 つのオプション:  
   * **オプション 1** - 日次の不在: 
-    * 単胎出産: 子どもが 9 ヶ月になるまで 1 日 1 時間
-    * 多胎出産: 子どもが 9 ヶ月になるまで 1 日 2 時間
+  * 単胎出産: 子どもが 9 ヶ月になるまで 1 日 1 時間
+  * 多胎出産: 子どもが 9 ヶ月になるまで 1 日 2 時間
   * **オプション 2** - 連続日数の累積:
-    * 出産休暇終了後、約 15 日間連続
-    * 計算: 予定された復帰日から子どもが 9 ヶ月に達する日までの勤務日数を 8 時間で割る
+  * 出産休暇終了後、約 15 日間連続
+  * 計算: 予定された復帰日から子どもが 9 ヶ月に達する日までの勤務日数を 8 時間で割る
 * GitLab による 100% 有給
 
 </details>

@@ -9,11 +9,11 @@ owning-stage: "~devops::platforms"
 group: Software Delivery::Deploy
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/cells/infrastructure/feature_flags/
-upstream_sha: b559d288e5c91c61e45871e6c59356f8cd555a59
-translated_at: "2026-09-04T08:02:21+09:00"
+upstream_sha: da181d02f81621b3b3fd20147a7c15cb42b7902a
+translated_at: "2026-12-22T21:04:35.991Z"
 translator: claude
 stale: false
-lastmod: "2026-09-01T12:49:01+05:30"
+lastmod: "2026-12-22T09:03:09+11:00"
 ---
 
 <!-- Design Documents often contain forward-looking statements -->
@@ -37,7 +37,7 @@ lastmod: "2026-09-01T12:49:01+05:30"
 [Cells: Feature Flags](../feature_flags.md/)
 
 Membrane とグローバルフィーチャーフラグサービスを含む現在の実装方針については、
-[Cells ADR 028: Membrane とグローバルフィーチャーフラグサービスの方針](../decisions/028_membrane_and_global_feature_flag_service_direction.md)を参照してください。
+[Cells ADR 029: Membrane とグローバルフィーチャーフラグサービスの方針](../decisions/029_membrane_and_global_feature_flag_service_direction.md)を参照してください。
 
 ## 動機
 
@@ -103,7 +103,7 @@ ChatOps は Tissue と連携してフィーチャーフラグを Cell に設定�
 Cells のフィーチャーフラグは、現在本番環境でサポートされているアクター（プロジェクト、グループ、ユーザー、current_request、:instance）と同じものをサポートします。
 特定のアクターに対してフィーチャーフラグを設定する必要がある場合は、すべてのリングでそのアクターに設定する必要があります。これにより、アクターがどの Cell に存在しても、フィーチャーフラグが期待どおりに動作することが保証されます。
 
-さらに、Organization モデルもフィーチャーフラグアクターとして有効化される予定です（https://gitlab.com/gitlab-org/gitlab/-/issues/498238）。
+さらに、Organization モデルもフィーチャーフラグアクターとして有効化される予定です（<https://gitlab.com/gitlab-org/gitlab/-/issues/498238>）。
 
 ### 短期
 
