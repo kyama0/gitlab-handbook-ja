@@ -2,11 +2,11 @@
 title: "Qualified"
 description: "Qualified は、GitLab マーケティングサイトを訪れたユーザーと即座に営業の会話を始められるツールです"
 upstream_path: /handbook/marketing/marketing-operations/qualified/
-upstream_sha: 945c1a5211612e55d2a9e0b08b59ebb80548de60
-translated_at: "2026-09-21T23:30:42+00:00"
+upstream_sha: 2219092cf29fece0753ade1685befea4e4adba75
+translated_at: "2026-12-23T21:11:52.629Z"
 translator: claude
 stale: false
-lastmod: "2026-09-21T08:44:54Z"
+lastmod: "2026-12-23T12:04:18+08:00"
 ---
 
 

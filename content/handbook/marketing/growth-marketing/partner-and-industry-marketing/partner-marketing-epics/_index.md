@@ -2,11 +2,11 @@
 title: "Partner Marketing のエピック"
 description: "Partner Marketing のすべてのエピックコードを網羅したリストです。"
 upstream_path: /handbook/marketing/growth-marketing/partner-and-industry-marketing/partner-marketing-epics/
-upstream_sha: bc76a1a59f8b471f304263e712307581bdc7d128
-translated_at: "2026-09-04T20:51:48+09:00"
+upstream_sha: 2219092cf29fece0753ade1685befea4e4adba75
+translated_at: "2026-12-23T21:11:52.629Z"
 translator: claude
 stale: false
-lastmod: "2026-08-27T23:30:57+02:00"
+lastmod: "2026-12-23T14:40:03Z"
 ---
 
 ## Partner Marketing のエピック
@@ -92,10 +92,10 @@ Please provide high level joint messaging concepts that you will be using with t
 
 ## :busts_in_silhouette: Staffing
 
-Please read through the [Event Handbook page](https://about.gitlab.com/handbook/marketing/events/#employee-booth-guidelines) for best practices at events. Once you commit to an event, please make sure to plan to attend.
+Please read through the [Event Handbook page](/handbook/marketing/events/#employee-booth-guidelines) for best practices at events. Once you commit to an event, please make sure to plan to attend.
 
 * [ ] ESM
-* [ ] SA Request: If you need an SA to attend, [please follow their triage process](https://about.gitlab.com/handbook/marketing/events/#requesting-technical-staffing).
+* [ ] SA Request: If you need an SA to attend, [please follow their triage process](/handbook/marketing/events/#requesting-technical-staffing).
 * [ ] Speaker: If you need a customer speaker, [please follow the Customer Reference Process](/handbook/marketing/growth-marketing/growth-community-programs/).
 * [ ] GitLab AE
 * [ ] Other:
@@ -116,7 +116,7 @@ Please read through the [Event Handbook page](https://about.gitlab.com/handbook/
 
 <summary> Expand </summary>
 
-For all details regarding swag, [please see here](https://about.gitlab.com/handbook/marketing/growth-marketing/partner-and-industry-marketing/#requesting-swag-for-channel-events-and-awards).
+For all details regarding swag, [please see here](/handbook/marketing/growth-marketing/partner-and-industry-marketing/#requesting-swag-for-channel-events-and-awards).
 
 ### Shipping Details
 

@@ -402,7 +402,7 @@ FMC は:
 - イベントスタッフリストは、**Field** イベントは 2 週間、**Corporate** イベントは 3 週間前にクローズします
 - スポンサーシップの一部としてイベントに公式に関わっていない場合でも、イベント周りのアクティビティに含めることができるよう、参加することをお知らせください。マネージャーから承認を得た後、イベント専用 Slack チャンネルでコメントを投稿し、Field または Corporate Marketing チームに参加予定を通知してください。イベントエピックにもコメントを追加してください
 
-### 技術スタッフのリクエスト
+### 技術スタッフのリクエスト {#requesting-technical-staffing}
 
 一部のイベントには技術スタッフ (Solutions Architects および/または Customer Success チームの他のメンバー) が必要です。技術スタッフをリクエストするには、[このプロセス](/handbook/solutions-architects/processes/#requesting-an-sa-to-support-events) に従ってください。
 

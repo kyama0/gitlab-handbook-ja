@@ -4,11 +4,11 @@ owning-stage: "~devops::secure"
 description: 'SAST IDE統合 ADR 001: APIベースのセキュリティスキャンを提供する'
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/sast_ide_integration/decisions/001_provide_api-based_security_scans/
-upstream_sha: 86cfa2bd7d73df5a673fe5ebd33b028d0f540434
-translated_at: "2026-04-27T18:56:37Z"
+upstream_sha: 2219092cf29fece0753ade1685befea4e4adba75
+translated_at: "2026-12-23T21:10:39.188Z"
 translator: claude
 stale: false
-lastmod: "2026-02-24T12:53:30-05:00"
+lastmod: "2026-12-23T14:40:03Z"
 ---
 
 ## 概要

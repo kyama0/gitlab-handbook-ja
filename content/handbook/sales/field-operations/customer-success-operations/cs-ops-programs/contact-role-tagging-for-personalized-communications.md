@@ -2,11 +2,11 @@
 title: "パーソナライズされたコミュニケーションのための顧客コンタクトの役割タグ付け"
 description: "より効果的なデジタルエンゲージメントのために顧客コンタクトをタグ付けする戦略的アプローチを学びましょう。"
 upstream_path: /handbook/sales/field-operations/customer-success-operations/cs-ops-programs/contact-role-tagging-for-personalized-communications/
-upstream_sha: "7a2e264cb798305fd5c92b586ef9fe633a730244"
-translated_at: "2026-09-26T23:49:49.632104+00:00"
+upstream_sha: "2219092cf29fece0753ade1685befea4e4adba75"
+translated_at: "2026-12-23T21:11:52.629Z"
 translator: claude
 stale: false
-lastmod: "2026-09-24T21:34:11+02:00"
+lastmod: "2026-12-23T14:40:03Z"
 ---
 
 ## なぜ重要か
@@ -107,7 +107,7 @@ Gainsight のコンタクト管理レポートを活用して、割り当てら�
 
 - [カスタマーペルソナ定義](/handbook/marketing/product-and-technical-marketing/product-and-solution-marketing/roles-personas/user-personas/)
 - [デジタルプログラムコンテンツカレンダー](https://docs.google.com/spreadsheets/d/14udgDUoEhzMjkQMYBVmYInPUBHgpfSKm8vVDRTR3NyY/edit?usp=sharing)
-- [Gainsight トレーニングリソース](https://about.gitlab.com/handbook/customer-experience/csm/gainsight/)
+- [Gainsight トレーニングリソース](/handbook/customer-experience/csm/gainsight/)
 - [Contact-to-Persona Mapping Project Overview](https://gitlab.com/gitlab-com/customer-success/csmerm/okrs/-/issues/692)
 
 追加の質問については、Slack @ digital-success から Digital Success チームにご連絡ください。

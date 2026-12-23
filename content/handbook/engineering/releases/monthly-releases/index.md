@@ -1,11 +1,11 @@
 ---
 title: "マンスリーリリース"
 upstream_path: /handbook/engineering/releases/monthly-releases/
-upstream_sha: "2acb6a36f5913874b3efaee9e3cfab167323ea96"
-translated_at: "2026-12-05T08:23:24+00:00"
+upstream_sha: "2219092cf29fece0753ade1685befea4e4adba75"
+translated_at: "2026-12-23T21:10:39.188Z"
 translator: "claude"
 stale: false
-lastmod: "2026-12-03T19:36:58Z"
+lastmod: "2026-12-23T14:40:03Z"
 ---
 
 ## マンスリーリリースポリシー
@@ -128,8 +128,8 @@ lastmod: "2026-12-03T19:36:58Z"
 
 マージリクエストウィジェットは、デプロイプロセスのどこにあるかを参照するためにも使用できます。
 
-* `gstg-cny` は GitLab SaaS ステージング環境の [カナリアステージ](https://about.gitlab.com/handbook/engineering/infrastructure-platforms/environments/canary-stage/)です
-* `gprd-cny` は GitLab SaaS 本番環境の [カナリアステージ](https://about.gitlab.com/handbook/engineering/infrastructure-platforms/environments/canary-stage/)です
+* `gstg-cny` は GitLab SaaS ステージング環境の [カナリアステージ](/handbook/engineering/infrastructure-platforms/environments/canary-stage/)です
+* `gprd-cny` は GitLab SaaS 本番環境の [カナリアステージ](/handbook/engineering/infrastructure-platforms/environments/canary-stage/)です
 * `gstg` は GitLab SaaS のステージング環境です - [staging.gitlab.com](https://staging.gitlab.com/)
 * `gprd` は GitLab SaaS の本番環境です - [GitLab.com](https://gitlab.com/)
 * `db/gstg` はマージリクエストに含まれるポストマイグレーションがステージング環境で実行されたことを示します。

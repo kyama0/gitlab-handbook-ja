@@ -2,11 +2,11 @@
 title: "マーケティングテクノロジーティアリングシステム"
 description: "マーケティングテクノロジーティアリングシステムの目的は、Marketing 組織が部門全体で利用されているテクノロジーを特定し、理解することを支援することです。"
 upstream_path: /handbook/marketing/marketing-operations/marketing-technology-tiering-system/
-upstream_sha: "ab93800e4c241789ac67785899fa20ffa1eb0854"
-translated_at: "2026-11-05T13:47:37.564337+00:00"
+upstream_sha: "2219092cf29fece0753ade1685befea4e4adba75"
+translated_at: "2026-12-23T21:11:52.629Z"
 translator: claude
 stale: false
-lastmod: "2026-11-04T20:19:30+01:00"
+lastmod: "2026-12-23T14:59:01+01:00"
 ---
 
 ## 目的 {#purpose}
@@ -47,7 +47,7 @@ lastmod: "2026-11-04T20:19:30+01:00"
 
 ## ティア別ツール一覧 {#list-of-tools-by-tier}
 
-マーケティングテクノロジースタック内のツール一覧は[こちら](/handbook/marketing/marketing-operations/#-marketing-technology-stack)から確認できます。
+ツールの一覧は[マーケティングテクノロジースタック](/handbook/marketing/marketing-operations/#marketing-technology-stack)を参照してください。
 
 ## ロールと責務 {#roles-and-responsibilities}
 

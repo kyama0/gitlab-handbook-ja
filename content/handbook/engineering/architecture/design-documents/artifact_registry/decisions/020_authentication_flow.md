@@ -4,9 +4,9 @@ owning-stage: "~devops::package"
 description: "Artifact Registry の認証設計"
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/artifact_registry/decisions/020_authentication_flow/
-upstream_sha: "c376e869c4e8737e946fb52ff739963c44730e6d"
-lastmod: "2026-11-25T10:26:17+01:00"
-translated_at: "2026-11-25T23:19:01+00:00"
+upstream_sha: "2219092cf29fece0753ade1685befea4e4adba75"
+lastmod: "2026-12-23T10:23:02+01:00"
+translated_at: "2026-12-23T21:07:42.062Z"
 translator: codex
 stale: false
 ---
@@ -37,7 +37,6 @@ Auth Platform チームとの契約は、6 つの要件（R1〜R6）を定める
 
 最初のイテレーションは、1 つのインスタンスが 1 つの信頼アンカーを持つ、同一境界のトポロジー（`.com ↔ .com`、`SM ↔ SM`）を対象とします。
 Rails は Cloud Connector v1 キーでトークンに署名し、すべてのトークンはプリンシパルの起点として組織を指定し、ペイロードから `gitlab_instance_uid` を省略します。
-多数の Self-Managed インスタンスが 1 つの SaaS Artifact Registry を共有するクロス境界のトポロジーは、後続のイテレーションで扱います。
 
 ### 常に満たすべき条件 {#what-must-always-hold}
 
@@ -78,7 +77,6 @@ Artifact Registry には **非本番開発モード** もあり、ローカル�
 
 [インターフェイス合意](/handbook/engineering/architecture/design-documents/artifact_registry/agreements/auth/#no-callbacks-during-request-processing)に定める **リクエスト処理中のコールバック禁止** が、この決定の根拠です。
 リクエストトークンの検証に必要なものはすべて、トークンに含まれるか、すでにローカルにキャッシュされていなければならず、ローカルでステートレスな検証は最適化ではなく、厳格な要件です。
-これは、SaaS Artifact Registry から Self-Managed インスタンスに到達できない可能性がある、境界をまたぐ場合に特に重要です。
 制約が対象とするのは GitLab インスタンスであり、Artifact Registry とともにデプロイする依存関係ではありません。定期的な鍵の同期（[トークン検証](#token-validation-r2)を参照）は、リクエスト処理の外で行います。
 
 ## 認証フロー {#authentication-flow}
@@ -250,16 +248,12 @@ ID トークンは、CI ジョブが要求できる認証情報の中で、GitLa
 
 これらの認証に関する問いは未解決であり、最初のイテレーションのスコープ外です。
 
-1. **クロス境界の発行者の鍵と `gitlab_instance_uid`。** クロス境界のフォローアップでは、多数の Self-Managed インスタンスが 1 つの信頼アンカーの背後にあるため、トークンで発行インスタンスを識別する必要があります。
-   `gitlab_instance_uid` または同等のものの再導入と、それに伴う検証モデルの変更は未解決です。
-   SaaS Artifact Registry に接続するリモート Runner のためにジョブトークンを自動交換することも、このフォローアップに含まれます。
 1. **ターゲット状態のサービス認証情報。** サービストークンは暫定的な仕組みです。
    方向性は、共有シークレットを相互 TLS とワークロードアイデンティティに置き換え、SPIFFE 形式の呼び出し元識別子を使用し、GitLab Unified Request Token（[URT](https://gitlab.com/gitlab-org/architecture/auth-architecture/design-doc/-/blob/main/glossary.md)）で呼び出し元のアイデンティティを伝えることです。
    どちらの方向性も決定されておらず、URT はまだ存在しません。
    相互 TLS を再検討する条件を含む、クラスター内のトランスポートセキュリティについては、[ADR-024](024_infrastructure_delivery.md#transport-security)に記載します。
 1. **クラスター内サービスの呼び出し元の組織スコープ。** [同じクラスター内で受け入れられた](#services-in-the-same-cluster-kubernetes-service-account-tokens)サービスアカウントは、それを許可するルートが到達するすべての組織で動作します。
    設定や署名付きクレームによって、呼び出し元をそのサービス提供先の組織に結び付ける方法は未解決です。
-
 1. **複合アイデンティティ。** 現在、エージェントはユーザー自身のトークンで動作し、複合トークンが Artifact Registry に届くことはないため、エージェントフローが独自のアイデンティティでユーザーのために動作する必要が生じたときに、制約 11 を再検討します。
 
 ## 参考文献 {#references}
