@@ -1,11 +1,11 @@
 ---
 title: Finance
 upstream_path: "/handbook/finance/"
-upstream_sha: "ab93800e4c241789ac67785899fa20ffa1eb0854"
-translated_at: "2026-11-05T14:20:54.720006+00:00"
+upstream_sha: "2219092cf29fece0753ade1685befea4e4adba75"
+translated_at: "2026-12-23T21:11:52.629Z"
 translator: claude
 stale: false
-lastmod: "2026-11-04T20:19:30+01:00"
+lastmod: "2026-12-23T11:16:06+08:00"
 ---
 
 GitLab Finance ハンドブックへようこそ
@@ -24,7 +24,6 @@ GitLab Finance Department には複数のチームが含まれます：Accountin
 - [Procurement](procurement/)
 - [営業報酬プラン](sales-comp-plan/)
 - [署名権限マトリックス](authorization-matrix/)
-- [権限マトリックスポリシー](authorization-matrix/#authorization-matrix-policy)
 - [ストックオプション](/handbook/total-rewards/stock-options/)
 
 ## フォーム {#forms}

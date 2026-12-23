@@ -5,9 +5,9 @@ owning-stage: "~devops::package"
 description: "Theseus のために Artifact Registry と Auth を最小限の実行可能なプラットフォームとして提供する"
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/artifact_registry/decisions/024_infrastructure_delivery/
-upstream_sha: 3494601596baea9f2d760c9889c6bc09922c66b8
-lastmod: "2026-12-09T17:03:03+01:00"
-translated_at: "2026-12-09T21:04:00+00:00"
+upstream_sha: 2219092cf29fece0753ade1685befea4e4adba75
+lastmod: "2026-12-23T10:23:02+01:00"
+translated_at: "2026-12-23T21:10:39.188Z"
 translator: codex
 stale: false
 ---
@@ -29,7 +29,7 @@ stale: false
 
 ## 決定 {#decision}
 
-**Artifact Registry と、その依存先である Auth コンポーネントを、GitLab の内部開発者プラットフォームである [Theseus](/handbook/engineering/architecture/design-documents/theseus_platform_vision/) の、最小限の実行可能なプラットフォームとして提供します。Runway for GKE v2 上の単一のグローバルなマルチテナントデプロイとし、すべてのバックエンドストアを Runway がプロビジョニングするか、プロダクトエンジニアリングのモジュールとして所有します。後に、すでに Cells を運用する自動化である Instrumentor を通じて Cells 内へ移行します。**
+**Artifact Registry と、その依存先である Auth コンポーネントを、GitLab の内部開発者プラットフォームである [Theseus](/handbook/engineering/architecture/design-documents/theseus_platform_vision/)に必要な最小限のプラットフォームとして提供します。まず、Runway for GKE v2 上の単一のマルチテナントデプロイで、レガシー Cell だけにサービスを提供します。各バックエンドストアは、Runway がプロビジョニングするか、プロダクトエンジニアリングチームがモジュールとして所有します。その後、すでに Cells の運用を自動化している Instrumentor を使い、すべての Cell にそれぞれレジストリをデプロイします。**
 
 レジストリは、本番環境に向かう最初のステートフルな GitLab Module であるため、プロビジョニング、サービスバインディング、可観測性、ビルド、デリバリーといった、後続の Modular Components が再利用するプラットフォームの部分を実際に使います。
 プラットフォームチームは、Cellular な目標の全体ではなく、各フェーズに必要な最小限のプラットフォームを提供するため、プロダクトとプラットフォームを並行して構築します。
@@ -47,8 +47,9 @@ stale: false
 | 7 | **エッジは、平文のリクエストをリダイレクトせずに拒否します。** | はい：公開エンドポイントへの平文のリクエストは拒否します |
 | 8 | **クラスター内ホップでの TLS 提供は、各サービスの任意の能力であり、デプロイの前提ではありません。** 運用者が強制するまでは検証も任意とし、認証局を有効にしても、動作しているホップが壊れないようにします。 | はい：各ホップは、再ビルドせずに設定だけで TLS の無効と有効を切り替えて動作します |
 | 9 | **内部サービス間のトラフィックは直接通信します。** レジストリは、内部ゲートウェイやロードバランサーを挟まず、Pod 間で IAM データアクセスサービスにアクセスします。 | はい：レジストリ自身がサービスを解決して接続し、経路にゲートウェイを置きません |
-| 10 | **スラッグの一意性を管理するシステムは、常に 1 つです。** 単一のインスタンスがすべての利用者にサービスを提供する間はレジストリのデータベースが管理し、2 つ目の Cell がネームスペースを作成できるようになった時点で Topology Service が管理を引き継ぎます。引き継ぎ前に作成したすべてのスラッグを、先に Topology Service に登録します。 | いいえ：引き継ぎは 1 回限りの運用手順です |
-| 11 | **顧客の移行は、使い捨ての作業ではなく、リバランスの能力です。** グローバルインスタンスから顧客を移動する際には、その後も Cells のリバランスに使うツールを使用し、そのツールが実現できる最小限の顧客に見える中断を目指します。 | いいえ |
+| 10 | **スラッグの一意性を管理するシステムは、常に 1 つです。** レガシー Cell だけにレジストリがある間はレジストリのデータベースが管理し、別の Cell がネームスペースを作成できるようになった時点で Topology Service が管理を引き継ぎます。引き継ぎ前に作成したすべてのスラッグを、先に Topology Service に登録します。 | いいえ：引き継ぎは 1 回限りの運用手順です |
+| 11 | **組織の移行に合わせて、そのレジストリデータも移します。** 組織が別の Cell に移る際は、組織の他のデータの移行に使うツールでレジストリデータも移します。そのツールで可能な限り、顧客が経験するサービスの中断を短くします。 | いいえ |
+| 12 | **1 つのレジストリがサービスを提供する対象は 1 つの Cell です。** 最初のデプロイの対象はレガシー Cell のみです。他の各 Cell には、その Cell の組織がレジストリを使い始める前に専用のレジストリを用意します。複数の Cell でレジストリを共有することはありません。モノリスは自分の Cell のレジストリを呼び出します。レガシー Cell だけにレジストリがある間は共有ドメインを使い、別の Cell にもレジストリができた時点で、自分の Cell 専用のアドレスを使います（[ADR-009](009_api_design.md#gitlab-api)）。 | いいえ：配置は運用上の判断です |
 
 ### 誰が何を提供するか {#who-provides-what}
 
@@ -63,13 +64,14 @@ Dedicated 上の Runway など、プラットフォームがバケットをプ�
 
 ### 導入手順 {#adoption-path}
 
-**Phase 1：単一のグローバルデプロイ。** レジストリは、Enterprise の非 Cellular な Runway インスタンスである Runway for GKE v2 上の、単一のグローバルデプロイとして稼働します。
+**Phase 1：レガシー Cell 向けの単一デプロイ。** レジストリは、Enterprise の非 Cellular な Runway インスタンスである Runway for GKE v2 上の単一デプロイとして稼働し、レガシー Cell だけにサービスを提供します。
 マルチテナントであり、テナントはネームスペースによるパーティション分割で分離します。データベースをネームスペースでパーティション分割し（[ADR-007](007_database_schema.md)）、オブジェクトストレージのパスと重複排除は、ネームスペースごとのスコープにします（[ADR-008](008_content_addressable_storage.md)）。
 Cell ごとのデプロイ、HTTP Router を経由するルーティング、移行ツールはありません。
 レジストリ、IAM データアクセスサービス、認可サイドカー、[ブランドリスト検証ツール](https://internal.gitlab.com/handbook/engineering/architecture/design-documents/artifact_registry/decisions/015_slug_policy/)（社内向け）の 4 つのコンポーネントをビルドし、デプロイします。
 
 **Phase 2：Cells。** Cells と Dedicated 向けの Theseus Platform Binding ができたら、並行する Cell 基盤ではなく、Instrumentor を通じて Cell インフラの一部としてレジストリをデプロイします。
-顧客をグローバルインスタンスから Cell に移行します。デフォルトでは、顧客の GitLab Cell と同じ分離境界内の Cell を選びますが、これは目安であり、厳格なルールではありません。
+他の各 Cell には専用のレジストリを用意し、その Cell の組織が利用を始める前に、レジストリと連携する同じ Cell 内のサービスと一緒にデプロイしてテストします。
+組織が別の Cell に移る際は、その組織への書き込みを一時停止し、レジストリデータも一緒に移します。
 この時点で、制約 10 に従って、スラッグの一意性の管理を Topology Service に移します。
 
 ## アーキテクチャ {#architecture}
@@ -83,7 +85,7 @@ flowchart TB
     iamzone["IAM Data Access zone (Runway-provisioned)"]
   end
 
-  subgraph gke["Runway for GKE v2 - single global deployment"]
+  subgraph gke["Runway for GKE v2 - single deployment for the legacy cell"]
     iam["IAM Data Access (Go service)"]
     blv["Brand List Validator (Go service, no backing-store dependencies)"]
     subgraph arpod["Artifact Registry pod"]
@@ -144,13 +146,13 @@ GitLab.com では無効にして稼働し、他の運用者と同様に採用す
 1. **実際の本番ワークロードに合わせてプラットフォームを構築します**。各能力は、それを必要とするプロダクトの直前に、次の Modular Component が再利用する形で提供します。
 1. **バックエンドストアは、所有者を明確にした 1 つのプロビジョニングモデルに従います**。手動で用意するものや、所有者のないものはありません。
 1. **Cellular な段階でも実績ある自動化を再利用します**。レジストリと後続の Modules に、競合する 2 つの経路ではなく、1 つのデプロイ・運用経路を提供します。
-1. **移行に無駄はありません**。グローバルインスタンスから顧客を移動する能力は、Cellular アーキテクチャがいずれ必要とする、同じリバランスの能力です。
+1. **移行に無駄はありません**。組織のレジストリデータは、その組織の他のデータと同じツールで移行します。
 
 ### 欠点 {#negative}
 
-1. **Phase 1 は Cellular ではありません**。Cell ごとのデプロイ、リクエストのルーティング、移行ツールはありません。Cells は、グローバルインスタンスを通じてレジストリにアクセスし、これは一時的な状態です。Cellular インフラへの移行には、信頼する発行者の公開キーがすべての Cell に届くこと（[ADR-020](020_authentication_flow.md#authentication-flow)）と、各 Cell が relationships API を呼び出せることも必要です。
+1. **Phase 1 は Cellular ではありません**。Cell ごとのデプロイ、リクエストのルーティング、移行ツールはありません。他の Cell に専用のレジストリができるまで、レジストリを使えるのはレガシー Cell だけです。Cellular インフラへの移行には、信頼する発行者の公開キーがすべての Cell に届くこと（[ADR-020](020_authentication_flow.md#authentication-flow)）と、各 Cell が relationships API を呼び出せることも必要です。
 1. **テナントの分離は、1 つの共有データプレーン内のネームスペースによるパーティション分割に依存します**。Cellular モデルのより強い分離と回復力が得られるのは、Phase 2 からです。
-1. **後からの移行は避けられず、遅れるほどリスクが増します。** グローバルインスタンスの垂直スケーリングは、一時的な対策であるため、成長が続くほど、最終的な移行が大きくなります。グローバルインスタンスは Google Cloud 上、Cells は AWS 上で稼働するため、移行には、顧客の利用と遅延の両方に比例する、プロバイダーをまたぐエグレスコストがかかります。移行ツールは、すべての Cellular Module に共通するインフラとして一度だけ構築するのが最善ですが、時間がかかります。最初の移行の緊急度によっては、成熟する前に使う場合があり、顧客に見える中断を数秒に抑えて移行できるようになるまでは、数分から数時間の中断が生じる場合があります。
+1. **組織が別の Cell に移るたびに、レジストリデータも移します**。全 Cell でレジストリを共有していれば、このコストはかかりません。レガシー Cell は Google Cloud 上で、他の Cell は AWS 上で稼働します。そのため、レガシー Cell から移行すると、組織のレジストリデータ量に応じてプロバイダー間のデータ転送料がかかります。移行ツールは、すべての Cellular Module に共通するインフラとして一度だけ構築するのが最善ですが、時間がかかります。最初の移行の緊急度によっては、成熟する前に使う場合があり、顧客に見える中断を数秒に抑えて移行できるようになるまでは、数分から数時間の中断が生じる場合があります。
 
 ## 検討した代替案 {#alternatives-considered}
 
@@ -164,3 +166,8 @@ HTTP Router との統合、Cells と Dedicated 向けの Theseus Platform Bindin
 Instrumentor での既存の Cells と Dedicated への投資とは独立して、レジストリ専用の Cell アーキテクチャを立ち上げます。
 却下理由：プラットフォームの最も複雑で高コストな部分を重複させ、デプロイと運用を分断し、Modules を Single-Tenant、Dedicated、Dedicated for Government、Self-Managed にデプロイすることを、容易にするどころか難しくします。
 最も難しいコンポーネントだけを独自に Cellular にしても、フリート全体の利点を得られないまま、そのコストを払うことになります。
+
+### すべての Cell で 1 つのグローバルレジストリを共有する {#one-global-registry-for-every-cell}
+
+最初のデプロイを維持し、すべての Cell がそのレジストリを使うようにすれば、組織が別の Cell に移ってもレジストリデータを元の場所に残せます。
+却下理由：この構成では、ライフサイクル自動化など各 Cell 内のサービスが Cell をまたいでレジストリを呼び出すことになりますが、レジストリがクラスター内サービスとして認証するのは、同じクラスター内のサービスだけです（[ADR-020](020_authentication_flow.md#services-in-the-same-cluster-kubernetes-service-account-tokens)）。

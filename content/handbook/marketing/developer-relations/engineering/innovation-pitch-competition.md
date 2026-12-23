@@ -2,11 +2,11 @@
 title: イノベーションピッチコンペティション
 description: イノベーションピッチコンペティションに関する情報とガイドライン
 upstream_path: /handbook/marketing/developer-relations/engineering/innovation-pitch-competition/
-upstream_sha: 12455b65f7f70cf1c18488a44bbab3cff0097c8a
-translated_at: "2026-05-01T00:00:00Z"
+upstream_sha: 2219092cf29fece0753ade1685befea4e4adba75
+translated_at: "2026-12-23T21:11:52.629Z"
 translator: claude
 stale: false
-lastmod: "2026-03-19T19:48:12+00:00"
+lastmod: "2026-12-23T12:04:18+08:00"
 ---
 
 ---

@@ -9,11 +9,11 @@ owning-stage: ""
 participating-stages: []
 toc_hide: true
 upstream_path: "/handbook/engineering/architecture/design-documents/gitlab_translation_service/"
-upstream_sha: 18de125bd3131a62f0a7026bc69c7de124fc6c8a
-translated_at: "2026-06-20T12:49:33Z"
+upstream_sha: 2219092cf29fece0753ade1685befea4e4adba75
+translated_at: "2026-12-23T21:10:39.188Z"
 translator: claude
 stale: false
-lastmod: 2026-06-16T08:26:37-04:00
+lastmod: "2026-12-23T14:40:03Z"
 ---
 
 

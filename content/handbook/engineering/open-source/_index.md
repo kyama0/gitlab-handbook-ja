@@ -1,11 +1,11 @@
 ---
 title: "GitLab におけるオープンソース"
 upstream_path: /handbook/engineering/open-source/
-upstream_sha: 0e6f01390a34aeb6706ace17d8d3c50e74e82d0d
-translated_at: "2026-04-29T05:26:36Z"
+upstream_sha: 2219092cf29fece0753ade1685befea4e4adba75
+translated_at: "2026-12-23T21:10:39.188Z"
 translator: claude
 stale: false
-lastmod: "2026-03-02T07:33:04-05:00"
+lastmod: "2026-12-23T11:16:06+08:00"
 ---
 
 ## 私たちはオープンソースを信じています
@@ -37,7 +37,7 @@ lastmod: "2026-03-02T07:33:04-05:00"
 
 GitLab の代表としてオープンソースプロジェクトに貢献する場合、CLA を締結する必要があることがあります。
 
-- [承認マトリックスポリシー](/handbook/finance/authorization-matrix/#authorization-matrix-policy)に従い、GitLab の代表として CLA を締結するには法務の承認が必要です。
+- [承認マトリックスポリシー](/handbook/finance/authorization-matrix/)に従い、GitLab の代表として CLA を締結するには法務の承認が必要です。
 - このプロセスの詳細については、[法務・会社業務プロダクトハンドブック](/handbook/legal/product/#contributor-license-agreements)をご覧ください。
 
 ### GitHub 上のプロジェクトへの貢献

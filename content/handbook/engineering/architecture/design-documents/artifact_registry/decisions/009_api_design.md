@@ -4,11 +4,11 @@ owning-stage: "~devops::package"
 description: "レジストリの API エンドポイント構成に関する決定"
 toc_hide: true
 upstream_path: /handbook/engineering/architecture/design-documents/artifact_registry/decisions/009_api_design/
-upstream_sha: "c376e869c4e8737e946fb52ff739963c44730e6d"
-translated_at: "2026-11-25T23:19:01+00:00"
+upstream_sha: "2219092cf29fece0753ade1685befea4e4adba75"
+translated_at: "2026-12-23T21:07:42.062Z"
 translator: codex
 stale: false
-lastmod: "2026-11-25T10:26:17+01:00"
+lastmod: "2026-12-23T10:23:02+01:00"
 ---
 
 
@@ -170,9 +170,9 @@ API は、`/api/v1` の全期間でこのパラメーターを維持します。
 
 ### GitLab API {#gitlab-api}
 
-GitLab API は、最初は Rails モノリスである、プラットフォームの呼び出し元にサービスを提供します。リクエストは呼び出すサービスを認証し、エンドユーザーを認証することはありません。ユーザーのチェックは呼び出しを起動するプラットフォームのフローが担い、ユーザー向けトラフィックは管理 API とクライアント API を使用します（[ADR-014](014_frontend_to_artifact_registry.md)、[ADR-021](021_authorization.md)）。「GitLab」は呼び出し元を表します。つまり GitLab プラットフォームのデプロイメントであり、ハイブリッドデプロイメントモデルではお客様がホストするモノリスです。そのため、この API 領域はインターネットに面しますが、お客様に直接提供するものではありません。
+GitLab API はプラットフォームからの呼び出しを受け付けます。最初の呼び出し元は Rails モノリスです。リクエストは呼び出すサービスを認証し、エンドユーザーを認証することはありません。ユーザーのチェックは呼び出しを起動するプラットフォームのフローが担い、ユーザー向けトラフィックは管理 API とクライアント API を使用します（[ADR-014](014_frontend_to_artifact_registry.md)、[ADR-021](021_authorization.md)）。「GitLab」は、この API を呼び出す GitLab プラットフォームのデプロイメントを指します。この API をお客様に直接提供することはありません。
 
-Self-Managed または Dedicated のモノリスが SaaS レジストリを呼び出すハイブリッドデプロイメントモデルも含め、この API 領域に対して呼び出し元を認証する方法は、[ADR-020](020_authentication_flow.md)と [ADR-021](021_authorization.md)で扱います。
+この API 領域に対して呼び出し元を認証する方法は、[ADR-020](020_authentication_flow.md)と [ADR-021](021_authorization.md)で扱います。
 
 #### ネームスペースのライフサイクル {#namespace-lifecycle}
 
@@ -180,9 +180,8 @@ Self-Managed または Dedicated のモノリスが SaaS レジストリを呼�
 
 プラットフォームは所有者アンカーに対してネームスペースをプロビジョニングし、返されたネームスペース UUID を永続化します。プロビジョニングは、アンカーに対して冪等です。プラットフォームは、UUID によってネームスペースを所有者アンカー、スラッグ、ステータスに解決し、スラッグとステータスをキャッシュします（[ADR-022](022_namespace_decoupling.md)、[ADR-014](014_frontend_to_artifact_registry.md)）。[ADR-022](022_namespace_decoupling.md#namespace-lifecycle)の可逆的なサービス条件は、アクションごとに 1 つのエンドポイントを通じて適用、解除します。
 
-スラッグが不要なルートは、[Cells](/handbook/engineering/architecture/design-documents/cells/) ルーティングを弱めません。ネームスペースの作成は、まだルーティング対象が存在しないため、キーでルーティングできません。Cell 内のモノリスは、その Cell のローカルレジストリを直接呼び出し、ネームスペースはその Cell に配置されます。ハイブリッドの呼び出し元には Cell がないため、その呼び出しはエッジに入り、エッジが対象の Cell を決定します。どちらの経路もネームスペース UUID をルーティングキーとして登録し、スラッグを取得した時点で、それが第 2 のキーになります。それ以外のすべての GitLab API エンドポイントは、その UUID をキーとし、呼び出し元の場所に関係なく、スラッグをプレフィックスに持つリクエストと同じトポロジー機構を通じてルーティングします。UUID をキーとするルーティングが不十分だと判明した場合は、GitLab API リクエストに所有者アンカーをルーティングヒントとして埋め込むこともできます。
-唯一の例外は、Self-Managed または Dedicated インスタンスのすべてのネームスペースをまたいで読み取るルートです。
-ルーティングに使えるキーがないため、GitLab.com ではこのルートを提供しません。
+スラッグが不要なルートでも、[Cells](/handbook/engineering/architecture/design-documents/cells/)のルーティングは有効です。各 Cell は独自のレジストリを運用し、プラットフォームからは同じ Cell のレジストリを呼び出します。レガシー Cell だけがレジストリを持つ間は共有ドメインを使い、ほかの Cell もレジストリを持つようになったら、各 Cell 固有のアドレスを使います（[ADR-024](024_infrastructure_delivery.md)）。ネームスペースは所属組織と同じ Cell にあり、組織とともに移動します。プラットフォームからの呼び出しは、どれも適切なレジストリに届くため、これらのルートにルーティングキーは不要です。取得するキーは、クライアントからのトラフィックに使うスラッグだけです。
+Self-Managed または Dedicated インスタンスのすべてのネームスペースを横断して読み取るルートは、GitLab.com では提供しません。GitLab.com の各 Cell には多数の組織があり、このルートでは組織をまたいで読み取れてしまうためです。
 
 #### リソース検証 {#resource-verifications}
 
@@ -190,7 +189,7 @@ Self-Managed または Dedicated のモノリスが SaaS レジストリを呼�
 
 レジストリは組織のデータを返しません。呼び出し元はネームスペースのスコープを渡し、その所有者をすでに把握しています。将来の各割り当て可能なリソース種別も、同じパターンである `POST /api/gitlab/v1/namespaces/:uuid/<resource_type>/verifications` に従います。
 
-GitLab API は、提供先のプラットフォームバージョン間で後方互換性を保たなければなりません。ハイブリッドデプロイメントモデルでは、Self-Managed のモノリスは SaaS レジストリより遅れる場合があります（[ADR-022](022_namespace_decoupling.md)）。
+GitLab API は、提供先のプラットフォームバージョン間で後方互換性を保たなければなりません。
 
 ## 帰結 {#consequences}
 

@@ -2,11 +2,11 @@
 title: "Monte Carlo ガイド"
 description: "Monte Carlo (MC) は私たちのデータ可観測性ツールであり、より良い結果をより効率的に提供するのに役立ちます。"
 upstream_path: /handbook/enterprise-data/platform/monte-carlo/
-upstream_sha: f656f02435661ffa63fe51e9b75469265e9ed794
-translated_at: "2026-11-05T21:10:02.011484+00:00"
+upstream_sha: 2219092cf29fece0753ade1685befea4e4adba75
+translated_at: "2026-12-23T21:10:39.188Z"
 translator: claude
 stale: false
-lastmod: "2026-11-05T09:49:51+01:00"
+lastmod: "2026-12-23T07:34:51+01:00"
 ---
 
 
@@ -14,7 +14,7 @@ lastmod: "2026-11-05T09:49:51+01:00"
 
 [Monte Carlo](https://www.montecarlodata.com/) (MC) は私たちの[データ可観測性 (Data Observability)](https://www.montecarlodata.com/blog-what-is-data-observability/)ツールであり、**より良い結果をより効率的に提供する**のに役立ちます。
 
-Data Team ではデータのステータスを観察するための既定として Monte Carlo を使用します。テスト（MonteCarlo ではモニターと呼ばれます）の作成はすべて Monte Carlo の UI から行い、[通知戦略](/handbook/enterprise-data/platform/monte-carlo/#notification-strategy)に従って通知が行われます。近い将来のイテレーションでは [Monitors as Code](https://docs.getmontecarlo.com/docs/monitors-as-code)を実装し、これらのテストもバージョン管理対象にする計画です。現状、既存のテストには引き続き dbt を使用しており、これらを Monte Carlo へ移行するロードマップは現時点ではありません。
+Data Team では通常、データの状態を監視するために Monte Carlo を使います。テスト（Monte Carlo ではモニターと呼びます）の作成と管理には [Monitors as Code（MaC）](https://docs.getmontecarlo.com/docs/monitors-as-code)を使います。モニターの定義は analytics リポジトリでバージョン管理し、すべての変更はマージリクエストを通じて行います。アラートは[通知戦略](/handbook/enterprise-data/platform/monte-carlo/#notification-strategy)に従って通知します。既存のテストには引き続き dbt を使用しており、Monte Carlo への移行計画はありません。
 
 ## Monte Carlo の運用方法 {#how-we-operate-monte-carlo}
 
@@ -77,9 +77,7 @@ Okta（SSO + SCIM）と Lumos の設定の技術的な詳細は、[corp#5548](ht
 
 ログインすると、監視されているオブジェクトの詳細と、すでに設定済みの複数のカスタムモニターを含む Monte Carlo モニターのダッシュボードが表示されます。
 
-![画像](/images/content/handbook/enterprise-data/platform/monte-carlo/screenshot-2.png)
-
-新しいモニターを作成したり、既存のモニターの詳細（定義やスケジュール、関連する異常など）を確認したりできます。
+YAML ファイルを編集して新しいモニターを作成したり、既存のモニターの詳細（定義やスケジュール、関連する異常など）を確認したりできます。
 あるいは、上部メニューバーの Incidents メニュー項目をクリックしてすべてのインシデントを一覧表示することも、Catalog ビューで特定のモデルを検索することも、Pipelines でデータがソースから本番モデルへどう流れるかの詳細なリネージュ情報を確認することもできます。
 
 ユーザーに割り当てられたロール（Lumos で申請したロール）によっては、Settings を表示して既存のユーザーや統合（Slack 統合、Snowflake 統合、dbt 統合など）を確認できる場合があります。
@@ -88,23 +86,129 @@ Okta（SSO + SCIM）と Lumos の設定の技術的な詳細は、[corp#5548](ht
 
 UI のナビゲートに関する詳しい情報は、[Monte Carlo 公式ドキュメント](https://docs.getmontecarlo.com/docs/how-to-navigate-the-monte-carlo-ui)を参照してください。
 
-## 新規モニターの追加 {#adding-a-new-monitor}
+## Monitors as Code（MaC） {#monitors-as-code-mac}
 
-Monte Carlo はアクセスできるすべてのオブジェクトに対して、デフォルトでボリューム、フレッシュネス、スキーマ変更のモニターを実行します。
-ただし、これらのチェックはツールがデータから学習した更新パターンに基づいているため、特定のスケジュールで実行する独自カスタムチェックが必要な場合は、そのためのカスタムモニターを追加することをお勧めします。
+### Monitors as Code とは {#what-is-monitors-as-code}
 
-モニターに関する Monte Carlo 公式ドキュメントは [モニターの概要ガイド](https://docs.getmontecarlo.com/docs/monitors-overview)にあります。
+Monte Carlo のモニターはコードで管理しています。
+モニターの定義は、analytics リポジトリの [`monitors-as-code`](https://gitlab.com/gitlab-data/analytics/-/tree/master/monitors-as-code?ref_type=heads) フォルダーに YAML ファイルとして保存し、すべての変更はマージリクエスト（MR）を通じて行います。
+モニターを追加または変更するには、analytics リポジトリに MR を作成してください。
 
-私たちは Monte Carlo Snowflake 統合を 1 つ用意しており、これには 2 つの異なる Snowflake 接続があります。
-1 つ目の接続は `snowflake` という名前で、`XS` Snowflake ウェアハウスである `DATA_OBS_WH_1` 上で動作します。
-2 つ目の接続は `snowflake large` という名前で、`L` Snowflake ウェアハウスである `DATA_OBS_WH_L` 上で動作します。
+詳しくは [Monitors as Code の公式ドキュメント](https://docs.getmontecarlo.com/docs/monitors-as-code)を参照してください。
 
-新しいカスタムモニターを追加するときは、最も適した接続を慎重に選んでください。
-カスタム SQL クエリが妥当な時間で実行され、タイムアウトしないようにするために本当に必要な場合のみ、Large ウェアハウス上での実行を選択してください。
+### Monitors as Code を使う理由 {#why-we-use-monitors-as-code}
 
-## 既存モニターのファインチューニング {#fine-tuning-an-existing-monitor}
+モニターをコードで管理すると、次の利点があります。
 
-既存のモニターを変更したい場合、モニターの種類に応じて、スケジュール、考慮するタイムスタンプフィールド、アラート条件などのさまざまな部分を変更できます。
+- **バージョン管理と監査**：モニターを変更するたびに、誰が何のために変更し、どのようなレビューを受けたかを Git で追跡できます。
+- **相互レビュー**：適用前にしきい値、スケジュール、通知先をレビューするため、不要なアラートや設定ミスによるアラートを減らせます。
+- **一貫性**：命名、ドメイン、通知グループ（Audience）について共通の規約に従うため、モニターを見つけやすく、担当を引き受けて保守しやすくなります。
+- **再現性**：リポジトリを唯一の正とするため、モニターを確実に再作成したり、以前の状態に戻したりできます。
+- **事業への効果**：精度の高いアラートが適切な相手に届くと、データの問題を早く検知して解決できます。レポートの基になるデータへの信頼が高まり、Data Team のメンバーが誤検知の切り分けに費やす時間も減ります。
+
+### 仕組み {#how-it-works}
+
+- モニターの定義は [`monitors-as-code`](https://gitlab.com/gitlab-data/analytics/-/tree/master/monitors-as-code?ref_type=heads) フォルダーにある YAML ファイルに記述します。
+- MR を `master` ブランチにマージすると、GitLab CI パイプラインが `montecarlo monitors apply` を実行し、モニターを Monte Carlo にデプロイします。
+- コードで管理するモニターについては、有効・無効の切り替えを除き、UI での編集がロックされます。それ以外の変更を UI や API から行おうとすると、変更がブロックされるか、次回の適用時に上書きされます。
+- `monitors-as-code` フォルダー内の YAML が正となります。そこに定義されていないモニターは削除されます。
+- すべてのモニターはデフォルトで `monitors-data-quality` ネームスペースを使います。モニターを作成する際に別のネームスペースを設定する必要はありません。
+- ドメインごとに YAML ファイルが 1 つあり、そのドメインのすべてのモニターを定義します。ドメインごとにまとめているので、誰でも同じファイルを編集できます。
+- 2026 年 12 月に、既存のすべてのモニターを Monitors as Code に移行しました。
+
+### データプロダクトごとのドメインとモニター {#data-product-centric-domains-and-monitors}
+
+データプロダクトを単位として、次の手順でドメインとモニターを作成します。
+
+1. **Monte Carlo の UI で**、まず[データプロダクト](https://docs.getmontecarlo.com/docs/using-data-product-dashboards)を作成し、その主要なアセット（テーブル、ビュー、ダッシュボード）を含めます。
+1. **Monte Carlo の UI で**、データプロダクトと同名のドメインを作成します。作成時にはデータプロダクトのタグを使います。
+1. **Monitors as Code（MaC）で**、[モニターの追加手順](#add-a-monitor)に従い、そのドメインのモニターを YAML ファイルに定義します。
+
+データプロダクトと対応するドメインがすでにある場合は、手順 3 から始めてください。
+
+こうすると各データプロダクトに対応するドメインがあり、どのモニターもいずれかのドメインに属するため、管理責任が明確になります。
+
+### モニターを追加する {#add-a-monitor}
+
+1. analytics リポジトリにブランチを作成します。
+1. `monitors-as-code` フォルダーで、対象ドメインの YAML ファイルを探します。
+   - **ドメインの YAML ファイルがすでにある場合**は、同じ種類の既存のモニターをコピーし、そのファイルに新しいブロックとしてモニターを追加します。
+   - **ドメインの YAML ファイルがまだない場合**は、ドメインと同名の `.yml` ファイルを作成します。別のドメインのファイルから同じ種類のモニターをコピーし、ドメインを変更します。
+   - 各モニターには `name` と `description` が必要です。
+   - データソースまたは SQL に加え、`schedule` と `alert_conditions` も必要です。
+   - 具体的なフィールドはモニターの種類（テーブル、メトリクス、検証、カスタム SQL など）によって異なります。種類ごとのフィールドは [Monitors as Code](https://docs.getmontecarlo.com/docs/monitors-as-code)を参照してください。
+   - YAML で `is_paused:` を使ってモニターのステータスを設定しないでください。新しいモニターは有効な状態で作成されます。柔軟に運用できるよう、一時停止と再開は UI で行います。UI で許可されている変更はこれだけです。YAML に `is_paused:` を直接記述すると、次回の適用時に UI でのステータス変更が上書きされます。
+1. 通知が必要な場合は、`audiences:` に通知グループを追加します。`Analytics Engineers` など、[通知戦略](#notification-strategy)にあるグループ名を 1 つ以上指定してください。`audiences:` を指定しないモニターは誰にも通知しません。以下の[モニターの例](#example-monitor)を参照してください。
+1. `montecarlo monitors apply --dry-run` を実行して、変更内容をプレビューします。実行場所、CLI と認証情報の設定方法、対象のネームスペースは、[monitors-as-code の README](https://gitlab.com/gitlab-data/analytics/-/blob/master/monitors-as-code/README.md)を参照してください。[プレビューとデプロイ](https://docs.getmontecarlo.com/docs/setting-up-monitors-as-code#preview-and-deploy)も参照してください。
+1. MR を作成します。レビュアーがしきい値、スケジュール、通知先を確認します。
+1. マージします。パイプラインが変更を適用します。
+
+#### モニターの例 {#example-monitor}
+
+以下は、名前、ドメイン、通知グループ、スケジュール、アラート条件を設定した `custom_sql` モニターの例です。データが正常な場合、クエリは行を返しません。1 行でも返すと、モニターがアラートを発します。
+
+```yaml
+montecarlo:
+  custom_sql:
+    - name: net_arr__mart_crm_opportunity__duplicate_opportunity_id
+      description: Net ARR - Check for duplicate opportunity IDs in mart_crm_opportunity
+      priority: P2
+      audiences:
+        - Analytics Engineers
+      domains:
+        - Net ARR
+      schedule:
+        type: fixed
+        interval_minutes: 1440
+        start_time: '2026-12-01T06:00:00+00:00'
+      sql: |
+        -- Returns a row for each opportunity ID that appears more than once
+        select dim_crm_opportunity_id, count(*) as row_count
+        from prod.restricted_safe_common_mart_sales.mart_crm_opportunity
+        group by 1
+        having count(*) > 1
+      alert_conditions:
+        - type: threshold
+          operator: GT
+          threshold_value: 0.0
+          is_percentage_threshold: false
+```
+
+その他のモニターの種類やフィールドについては、[monitors-as-code の README](https://gitlab.com/gitlab-data/analytics/-/blob/master/monitors-as-code/README.md)と `monitors-as-code/monitors/` フォルダー内の既存ファイルを参照してください。
+
+### モニターを編集または削除する {#edit-or-delete-a-monitor}
+
+- **編集**：YAML を変更し、MR を通じてマージします。
+- **削除**：YAML から対象のモニターのブロックを削除してマージします。次回の適用時にモニターが削除されます。UI からは削除できません。
+- **名前の変更**：名前を変更すると、新しいモニターが作成され、元のモニターが削除されるため、インシデントやアラートの履歴は引き継がれません。マージする前に `--dry-run` で確認してください。
+
+### モニターの命名 {#naming-monitors}
+
+`name` はネームスペース内でモニターを識別するための値です。2024 年 1 月 29 日より後に作成したモニターでは必須です。
+それ以前に作成した名前のないモニターは引き続き動作します。
+
+- 新しいモニターには、ランダムな ID を使わず、内容がわかる名前を必ず明示してください。`<domain>__<table>__<check>` の命名規則に従い、すべて小文字のスネークケースで記述します。テーブル名自体にアンダースコアが含まれるため、3 つの部分の区切りにはアンダースコアを 2 つ使います。例は `ae__mart_crm_opportunity__is_sao_distribution` です。
+- 名前はネームスペース内で一意でなければなりません。
+- 安易に名前を変更しないでください。モニターが再作成され、履歴がリセットされます。
+- 既存の `rule_xxxx` という名前はそのままにし、新しいモニターにはわかりやすい名前を付けます。
+- 名前を設定しなかった場合、Monte Carlo が `rule_YzgajRfV` のような名前を生成します。移行済みのモニターには、この方法で名前が付きました。
+
+### 運用上のルールと注意点 {#rules-and-gotchas}
+
+- **パイプラインの失敗**：パイプラインが失敗した場合はジョブログを確認します。よくある原因は、YAML の構文エラー、不明なテーブル、ドメインの欠落、誤った認証情報です。
+- **ドメインのルール**：モニターのドメインには、そのモニターが読み取るすべてのテーブルが含まれていなければなりません。また、そのうち少なくとも 1 つは、そのドメインが所有している必要があります。条件を満たさないと適用に失敗します。
+- **変更はすべて一括で適用**：`apply` はすべての変更をまとめて適用します。そのため、YAML のブロックが 1 つでも壊れていると、全員の変更が適用できなくなります。
+- **サポート対象外の種類**：`field_health` モニターは作成できなくなったため、代わりに `metric` を使います。アラート条件に `NUMERIC_QUANTILES` は指定できません。
+
+### 参考資料 {#references}
+
+- [Monitors as Code](https://docs.getmontecarlo.com/docs/monitors-as-code)
+- [Monitors as Code の設定（プレビューとデプロイ）](https://docs.getmontecarlo.com/docs/setting-up-monitors-as-code#preview-and-deploy)
+- [CLI リファレンス](https://docs.getmontecarlo.com/docs/cli-v1)
+- [ウェアハウスのコストとパフォーマンス](https://docs.getmontecarlo.com/docs/cost-agent)
+- [認可グループの管理](https://docs.getmontecarlo.com/docs/managing-authorization-groups)
+- [データプロダクト](https://docs.getmontecarlo.com/docs/using-data-product-dashboards)
+- [監視計画](https://docs.getmontecarlo.com/docs/monitoring-plan)
 
 ## Slack アラートへの対応 {#responding-to-a-slack-alert}
 
@@ -209,11 +313,13 @@ Monte Carlo は監視する各データベース（`raw`、`prep`、`prod`）に
 
 ## ドメイン {#domains}
 
-Monte Carlo 環境では [ドメイン](https://vimeo.com/646676972)を使用できます。現在、ドメインは個別のチームメンバーごとに別環境を作成するために使用でき、ドメインはプロジェクトとデータセットでモニターとインシデントを自動的にフィルタリングします。利用可能なドメイン数には限りがあります。
+Monte Carlo では、ドメインを使ってモニターとインシデントをデータプロダクトごとにまとめます。各ドメインでは、そこに含まれるテーブルとデータセットに応じて、モニターとインシデントが自動的に絞り込まれます。
 
-| ドメイン | 説明 | データスコープ |
-| ------ | ----------- | ---------- |
-| Data Platform Team | Data Platform Team 用のドメイン - スコープは Snowflake の raw データレイヤー | Snowflake `raw` レイヤー |
+データプロダクトごとに 1 つのドメインを用意します。Monte Carlo の UI で、データプロダクトと同じ名前のドメインを作成します。手順は[データプロダクトごとのドメインとモニター](#data-product-centric-domains-and-monitors)を参照してください。
+
+コードで管理するモニターはすべて、いずれかのドメインに属します。ドメインはモニターの YAML 内の `domains:` で設定します。指定しなかった場合は、[monitors-as-code フォルダー](https://gitlab.com/gitlab-data/analytics/-/blob/master/monitors-as-code/README.md)にある `montecarlo.yml` の `default_domain` が使われます。
+
+現在のドメインを確認するには、Monte Carlo の UI でドメインのドロップダウンを開きます（[ドメインの使用](#use-domains)を参照）。
 
 ### ドメインの使用 {#use-domains}
 

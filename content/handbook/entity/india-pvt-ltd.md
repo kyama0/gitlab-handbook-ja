@@ -2,11 +2,11 @@
 title: GitLab India Private Limited の情報と福利厚生
 description: インド在住チームメンバー向けの GitLab India Private Limited の福利厚生と情報
 upstream_path: "/handbook/entity/india-pvt-ltd/"
-upstream_sha: da181d02f81621b3b3fd20147a7c15cb42b7902a
-translated_at: "2026-12-22T21:06:27.405Z"
+upstream_sha: 2219092cf29fece0753ade1685befea4e4adba75
+translated_at: "2026-12-23T21:10:39.188Z"
 translator: claude
 stale: false
-lastmod: "2026-12-21T18:45:13-08:00"
+lastmod: "2026-12-22T15:43:19-08:00"
 ---
 
 {{% panel header="**これはセキュアなドキュメントです**" header-bg="orange" %}}
@@ -284,30 +284,30 @@ GitLab India では、退職時に対象のチームメンバーに給付を行�
 - EOR 支給分の控除：以前の EOR がすでに支給した退職給付金は、勤続報奨金の最終支給額から差し引きます。
 - 計算方法の詳細は、[GitLab 退職給付金・勤続報奨金ガイド](https://docs.google.com/document/d/1RG_rY5JmkTMF5fAMjFL_Ba9mdlKUxqihgyCAJ-ZR50E/edit?tab=t.0#heading=h.r7t5077133yk)を参照してください。
 
-### 雇用契約 {#employment-contracts}
+## 雇用契約 {#employment-contracts}
 
 GitLab の雇用契約テンプレートは [こちら](http://internal.gitlab.com/handbook/people-group/people-operations/people-operations/employment_contracts/)（社内参照専用）に掲載されており、GitLab の誰もが閲覧できます。インドのテンプレートはまもなく追加されます。
 
-### People および雇用ポリシー {#people-and-employment-policies}
+## People および雇用ポリシー {#people-and-employment-policies}
 
 ハンドブックの [People Policies](/handbook/people-policies/)ページは、関連するポリシーのディレクトリとして機能し、該当する場合はエンティティ固有の雇用ポリシーも掲載しています。インド固有のポリシーは[こちら](/handbook/people-policies/#india)にあります。
 
-### Legal ポリシー {#legal-policies}
+## Legal ポリシー {#legal-policies}
 
 ハンドブックの [Legal Policies](/handbook/legal/#gitlab-policies)ページは、関連するポリシーのディレクトリとして機能します。
 
-### Payroll の詳細 {#payroll-details}
+## Payroll の詳細 {#payroll-details}
 
-#### 給与支払日 {#paydates}
+### 給与支払日 {#paydates}
 
 給与支払日の情報については、[内部ハンドブックの Payroll ページ](https://internal.gitlab.com/handbook/finance/payroll/#pay-dates)を参照してください。
 
-#### 給与明細へのアクセス {#payslip-access}
+### 給与明細へのアクセス {#payslip-access}
 
 - チームメンバーは OKTA を通じて給与明細にアクセスできます。
 - 退職者は、90 日間、個人のメールアドレスを通じて給与明細にアクセスできます。
 
-#### 報酬構造の詳細 {#compensation-structure-details}
+### 報酬構造の詳細 {#compensation-structure-details}
 
 あなたの報酬構造は、Basic Salary、Leave Travel Allowance、House Rent Allowance、Conveyance Allowance で構成されます。旧税制の対象者については、LTA、HRA、通勤手当の各項目の利用方法について、[Tax-Savings Details Document](https://docs.google.com/document/d/1Vg2vT4cMZze0nLa-asyoQxb1AYHM2aZcPBoGrbTH-gY/edit?tab=t.0)を参照してください。
 
@@ -315,13 +315,13 @@ GitLab の雇用契約テンプレートは [こちら](http://internal.gitlab.c
 
 通常の勤務時間はフルタイムを基本とし、勤務時間は会社の要件に基づいて柔軟に調整できます。
 
-### インド固有の休暇 {#india-specific-leave}
+## インド固有の休暇 {#india-specific-leave}
 
 以下は、インドの法定休暇ポリシーに関連する情報です。チームメンバーは GitLab の会社休暇ポリシーの資格も得られることがあり、法律で認められる場合は法定ポリシーと同時に適用されます。
 
 *チームメンバーは、給与の遅延や不一致を防ぐため、予定されているすべての休暇を開始日の少なくとも 30 日前に入力する必要があります。予定外の休暇は、できる限り早く入力する必要があります。*
 
-#### 法定休暇の付与 {#statutory-leave-entitlement}
+### 法定休暇の付与 {#statutory-leave-entitlement}
 
 **年次休暇**： チームメンバーには、年間 18 日の Earned Leave が付与されます。チームメンバーは月あたり 1.5 日（または 12 時間）を累積します。
 
@@ -390,11 +390,11 @@ GitLab の雇用契約テンプレートは [こちら](http://internal.gitlab.c
 
 </details>
 
-### GitLab グローバル福利厚生 {#gitlab-global-benefits}
+## GitLab グローバル福利厚生 {#gitlab-global-benefits}
 
 上記の国別の福利厚生に加えて、すべての GitLab チームメンバーは追加の福利厚生を享受でき、これは [ハンドブックに記載](/handbook/total-rewards/benefits/general-and-entity-benefits/)されています。
 
-### 健康と安全 {#health--safety}
+## 健康と安全 {#health--safety}
 
 旅行の安全とセキュリティについては、この [ハンドブックのセクション](/handbook/finance/travel/#when-to-use-international-sos)を参照してください。
 

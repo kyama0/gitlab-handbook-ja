@@ -3,11 +3,11 @@ title: "Derek Isla の README"
 description: "Derek Isla の README ページ"
 job: "Manager, IT Compliance - Enterprise Application's Team"
 upstream_path: "/handbook/business-technology/readmes/derek.isla/"
-upstream_sha: "b4eeb07f0d5f46e2fc5f8572be1a2547261aed89"
-translated_at: "2026-04-25T00:00:00Z"
+upstream_sha: "2219092cf29fece0753ade1685befea4e4adba75"
+translated_at: "2026-12-23T21:04:28.862Z"
 translator: "claude"
 stale: false
-lastmod: "2026-03-04T12:15:15-08:00"
+lastmod: "2026-12-23T14:40:03Z"
 ---
 
 ### 私について

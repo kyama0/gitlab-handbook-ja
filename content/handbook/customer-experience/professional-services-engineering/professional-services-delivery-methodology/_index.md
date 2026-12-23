@@ -2,11 +2,11 @@
 title: "Professional Services デリバリーメソドロジー"
 description: "GitLab Professional Services がカスタマーサクセスを実現するために使用しているプロセスとメソドロジーを学びます。"
 upstream_path: /handbook/customer-experience/professional-services-engineering/professional-services-delivery-methodology/
-upstream_sha: 4684d72f27f3401d3ae72a26d72ae46eaeaab929
-translated_at: "2026-10-17T08:53:47+00:00"
+upstream_sha: 2219092cf29fece0753ade1685befea4e4adba75
+translated_at: "2026-12-23T21:04:28.862Z"
 translator: claude
 stale: false
-lastmod: "2026-10-14T13:22:17-04:00"
+lastmod: "2026-12-23T14:40:03Z"
 ---
 
 - [Professional Services デリバリーメソドロジー (PSDM) とは](#what-is-the-professional-services-delivery-methodology-psdm)
@@ -110,7 +110,7 @@ PM はセレモニーの準備、ステータス報告、Issue 管理を担当�
 
 ### プロジェクトバーンダウン {#project-burndown}
 
-Kantata は財務管理の Single Source of Truth ですが、プロジェクトの進捗に対する追加の監査と進行状況のために、PM は時間と財務のバーンを別途追跡することを推奨します。テンプレートは [こちら](https://drive.google.com/drive/folders/1SKUu-nVP8c1rt0VKv8-7U5Yfk_6CWBYe) にあります。週次ステータスレポート内で時間/財務の進捗を追跡することは必須です。
+Kantata は財務管理の Single Source of Truth ですが、追加の監査やプロジェクトの進捗確認に備えて、PM には工数と費用の消化状況を別途記録することを推奨します。[テンプレートはこちら](https://drive.google.com/drive/folders/1SKUu-nVP8c1rt0VKv8-7U5Yfk_6CWBYe)にあります。週次ステータスレポートには、工数と費用の消化状況を必ず記録してください。
 
 ## RAID ボードによるリスクの軽減 {#mitigating-risk-via-raid-board}
 

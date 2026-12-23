@@ -2,16 +2,16 @@
 title: "ブログコントリビューター向け Git ガイド"
 description: "Git、ターミナル、www-gitlab-com リポジトリを使用するためのガイド"
 upstream_path: /handbook/marketing/blog/git-guide/
-upstream_sha: 6eef8dbb6a0d15167aa5378f476b04cd38b78675
-translated_at: "2026-07-10T07:06:29+09:00"
+upstream_sha: 2219092cf29fece0753ade1685befea4e4adba75
+translated_at: "2026-12-23T21:11:52.629Z"
 translator: claude
 stale: false
-lastmod: "2026-06-29T08:59:00-04:00"
+lastmod: "2026-12-23T14:59:01+01:00"
 ---
 
 ## 一般的なヒント
 
-このガイドは GitLab の使用方法とローカルマシンでの Git の使用方法についての知識がある程度あることを前提としています。何かの意味がわからない場合は、ローカルで Web サイトを編集するためのコンピューターのセットアップ方法を説明している[ハンドブックの編集](/handbook/about/editing-handbook/#editing-the-handbook)を確認する必要があるかもしれません。
+このガイドは GitLab の使用方法とローカルマシンでの Git の使用方法についての知識がある程度あることを前提としています。何かの意味がわからない場合は、ローカルで Web サイトを編集するためのコンピューターのセットアップ方法を説明している[ハンドブックの編集](/handbook/about/editing-handbook/#editing-the-handbook-locally)を確認する必要があるかもしれません。
 
 ### ターミナルを最新の状態に保つ
 
