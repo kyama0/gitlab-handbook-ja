@@ -1,11 +1,11 @@
 ---
 title: "GitLab インフラストラクチャのキャパシティプランニング"
 upstream_path: /handbook/engineering/infrastructure-platforms/capacity-planning/
-upstream_sha: 6a459a3ca969603754a3b5133342edb804d3012c
-translated_at: "2026-04-28T15:53:35Z"
+upstream_sha: 3648f36ca0cbccf725678428a8d1e6a5fb123053
+translated_at: "2026-12-24T21:04:30.979Z"
 translator: claude
 stale: false
-lastmod: "2026-01-13T08:29:53+02:00"
+lastmod: "2026-12-24T09:40:10-03:00"
 ---
 
 ## はじめに
@@ -43,7 +43,7 @@ graph TD
 1. **GitLab CI** - 毎日の予測プロセスの実行。
 1. **[Facebook Prophet](https://facebook.github.io/prophet/)** - 予測。
 1. **[GitLab Pages Tamland レポートサイト](https://gitlab-com.gitlab.io/gl-infra/capacity-planning-trackers/gitlab-com/)** - 生成された予測の静的サイトホスティング。
-1. **[GitLab キャパシティプランニング Issue トラッカー](https://gitlab.com/gitlab-com/gl-infra/capacity-planning/-/issues)** - キャパシティプランニング予測警告を追跡するための GitLab プロジェクト。Issue は Tamland によって直接作成されます。
+1. **[GitLab キャパシティプランニング Issue トラッカー](https://gitlab.com/gitlab-com/gl-infra/capacity-planning-trackers/gitlab-com/-/issues)** - キャパシティプランニング予測警告を追跡するための GitLab プロジェクト。Issue は Tamland によって直接作成されます。
 1. **GitLab Slack インテグレーション** - キャパシティプランニングプロジェクトの新規 Issue の Slack 通知（[#infra_capacity-planning](https://gitlab.slack.com/archives/C01AHAD2H8W) チャンネルへ）。
 
 ### ソースデータ
@@ -79,28 +79,37 @@ Tamland は幅広い予測範囲を提示しようとします。飽和につい
 
 ### ワークフロー
 
-#### ステークホルダー: Scalability チームとサービスオーナー
+#### ステークホルダー：Observability チーム、サービスオーナー、Triage Buddy
 
 キャパシティプランニングは共同作業であり、多くのステークホルダーからのインプットに依存します。
 
-1. [Observability チーム](/handbook/engineering/infrastructure-platforms/production-engineering/observability/)はキャパシティプランニングプロセス全体のオーナーです。チームはプロセス全体を監督し、予測能力を向上させるための技術的改善を実施し、関連するキャパシティ警告に対してチームが行動できるよう導きます。
-2. モニタリングする各サービスは**サービスオーナー**と関連付けられており、キャパシティ警告に対応し、ドメイン知識の観点からインプットを提供する [DRI](/handbook/people-group/directly-responsible-individuals/) として特定されています。
+1. [Observability チーム](/handbook/engineering/infrastructure-platforms/production-engineering/observability/)はキャパシティプランニングのプロセス全体を担当します。Tamland と Triage Buddy を管理し、予測能力を高めるための技術的な改善に取り組み、各チームがキャパシティ警告に対応できるよう支援します。
+2. 監視対象の各サービスには**サービスオーナー**がいます。サービスオーナーはキャパシティ警告に対応する [DRI](/handbook/people-group/directly-responsible-individuals/)であり、警告に関する最初の連絡先です。
+3. [Capacity Planning Triage Buddy](https://gitlab.com/gitlab-com/gl-infra/capacity-planning-trackers/gitlab-com/-/blob/main/docs/triage-buddy.md)は毎週キャパシティ警告をトリアージし、各警告が該当するサービスオーナーに届き、対応が進むようにします。
+
+#### Triage Buddy
+
+1. Tamland は毎日メトリクスを分析し、予測期間内にリソースが SLO を超えると予測した場合、[キャパシティプランニング](https://gitlab.com/gitlab-com/gl-infra/capacity-planning-trackers/gitlab-com/-/boards/2816983)トラッカーにキャパシティ警告の Issue を作成します。
+1. Triage Buddy は毎週、トリアージ中の Issue と、期日を迎えたもの、期日を過ぎたもの、期日が未設定のものをすべて確認します。Issue ごとに DRI を特定し、次のワークフローステータスと期日を決め、コメントを残します。
+1. 対応が必要な場合は DRI にメンションし、Issue の担当者が未設定であれば DRI を割り当てます。返信がなければ 7 日後にリマインダーを送り、14 日後には DRI、その Engineering Manager、Observability チームにエスカレーションします。人が返信すると、その時点から日数を数え直します。
+1. Triage Buddy は実行のたびに[引き継ぎ用の Issue](https://gitlab.com/gitlab-com/gl-infra/capacity-planning-trackers/gitlab-com/-/issues/?label_name%5B%5D=capacity-planning-triage-buddy)を作成し、重大な懸念事項、対応中の重要事項、DRI がいない Issue、人が確認したほうがよい項目をまとめます。
+
+データベースの増加状況を示すレポート（`~growth-report`）は、現時点では Triage Buddy の対象外です。Observability チームがトリアージします。
 
 #### Observability
 
-1. Tamland は毎日メトリクスデータを分析し、リソースが予測期間内に SLO を超えると予測された場合にキャパシティ警告 Issue を作成します。
+Observability チームのエンジニアは毎週、[トリアージの手順](https://gitlab-com.gitlab.io/gl-infra/observability/docs-hub/capacity-planning/triage-duties/)に従って最新の引き継ぎ用 Issue を確認します。
 
-1. 週次で、チームのエンジニアが [Observability チームページに記載されたプロセス](/handbook/engineering/infrastructure-platforms/production-engineering/observability/)に従い、[キャパシティプランニング](https://gitlab.com/gitlab-com/gl-infra/capacity-planning/-/issues)トラッカーのすべてのオープン Issue をレビューします。
-   1. 正当な予測を該当するサービスオーナーに割り当てて、レビューと対応を依頼する（以下参照）。
-   2. [GitLab SaaS 可用性](/handbook/engineering/#saas-availability-weekly-standup)ミーティングで報告するための最も重要な飽和点を、完全に飽和した場合の影響とその対処の難しさに基づいて選択する。このような Issue を示すために、週次トリアージ時に `~"SaaS Weekly"` ラベルを適用する。
-   3. モデルのフィットが不正確または予測が不明瞭な予測をレビューし、品質改善に取り組む。これらの Issue には `~capacity-planning::tune model` ラベルを付け、サービスオーナーに直接割り当てない。モデルの調整はドメインの洞察から大きな恩恵を受けるため、Scalability エンジニアはサービスオーナーを巻き込んで詳細情報を収集する。
-   4. 品質評価のためのフィードバックコメントを残す。詳細は以下の[品質評価とユーザーフィードバック](#quality-assessment-and-user-feedback)を参照。
+1. 重大な懸念事項を Observability Engineering Manager（[@kkori](https://gitlab.com/kkori)）に報告します。マネージャーは必要に応じて上位の管理職にエスカレーションします。重大な懸念事項とは、水平スケーリングができない重要なリソースがまもなく飽和するおそれがある場合や、上位の管理職に特に注意を払ってもらう必要がある警告を指します。
+1. DRI がいないキャパシティ警告について、適切な担当者を特定します。
+1. 人が確認したほうがよい項目に対応します。たとえば、モデルがデータにうまく適合していない予測を確認して精度を改善したり（`~capacity-planning::tune model`）、すでに対策を講じた警告をクローズしたりします。サービス固有の知識がモデルの調整に大いに役立つため、Observability チームのエンジニアはサービスオーナーにも協力を求め、詳しい情報を集めます。
+1. Tamland と Triage Buddy が稼働していることを確認します。
 
 #### サービスオーナー
 
-サービスオーナーとは、個々のサービスのキャパシティプランニングの DRI として特定された個人です。この情報は [サービスカタログ](https://gitlab.com/gitlab-com/runbooks/-/blob/master/services/service-catalog.yml)に記載されています。
+サービスオーナーは、個々のサービスのキャパシティプランニングを担当する DRI です。キャパシティ警告の Issue に担当者がいれば、その人がサービスオーナーです。担当者がいなければ、[`services/teams.yml`](https://gitlab.com/gitlab-com/runbooks/-/blob/master/services/teams.yml)に記載されたサービスの所有チームの Engineering Manager が担当します。所有チームがないサービスは Observability チームが担当します。
 
-サービスオーナーは理想的に、そのサービス、最近の変更とイベント、および可用性とパフォーマンス特性全体に関して最も深い洞察を持っています。キャパシティプランニングは、リソース使用のトレンドと予測されるリソース飽和イベントについてサービスオーナーに情報を提供し、早期に行動して優先順位付けプロセスに情報を提供するのに役立てることを目的としています。
+サービスオーナーは、担当サービスの可用性と性能全般に責任を負います。担当サービスや最近の変更、そこで起きたことを誰よりもよく把握していることが望まれます。キャパシティプランニングは、リソース使用のトレンドと予測されるリソース飽和イベントについてサービスオーナーに情報を提供し、早期に行動して優先順位付けプロセスに情報を提供するのに役立てることを目的としています。
 
 キャパシティプランニングにおけるサービスオーナーの責任は以下のとおりです。
 
@@ -108,9 +117,11 @@ Tamland は幅広い予測範囲を提示しようとします。飽和につい
 2. キャパシティ警告の定期的なステータス更新を提供し、進行中の関連作業をリンクする、
 3. 外部のドメイン知識を予測モデルにフィードバックする: 予測品質は特別なイベント、私たちが行った変更、その他のサービス固有の情報について知ることに依存しています。
 
+サービスオーナーの対応が必要な場合は、Triage Buddy がキャパシティ警告の Issue でサービスオーナーにメンションします。返信がなければ 7 日後にリマインダーを送り、14 日後にはサービスオーナー本人、その Engineering Manager、Observability チームにエスカレーションします。Issue に返信すると、その時点から日数を数え直します。
+
 多くの予測は明確で信頼性の高い見通しを提供しますが、すべての予測が正確とは限りません。たとえば、リソース飽和メトリクスの急激な上昇トレンドは、一時的なものとして知られている要因によって引き起こされる場合があります（たとえば、長期実行の移行など）。サービスオーナーはこれらの外部要因について最もよく知る立場にあり、手元のすべての情報に基づいて予測が正確かどうか、Issue に調査が必要かどうかを評価します。
 
-サービスオーナーは Issue に調査結果を記録し、飽和イベントを緩和・防止するための適切なアクションを開始します。サービスオーナーはキャパシティ警告の DRI ですが、[Infradev プロセス](/handbook/engineering/workflow/#infradev)と [SaaS 可用性週次スタンドアップ](/handbook/engineering/#saas-availability-weekly-standup)がこれらのキャパシティアラートの優先順位付けを支援します。
+サービスオーナーは Issue に調査結果を記録し、飽和イベントを緩和・防止するための適切なアクションを開始します。サービスオーナーはキャパシティ警告の DRI ですが、[Infradev プロセス](/handbook/engineering/workflow/#infradev)がこれらのキャパシティアラートの優先順位付けを支援します。
 
 サービスオーナーは、キャパシティ警告の生成に使用されるサービスレベル目標、メトリクス定義、またはその他の予測パラメーターを変更することもできます。詳細については関連する[ドキュメント](https://gitlab.com/gitlab-com/runbooks/-/blob/master/libsonnet/saturation-monitoring/README.md)を参照してください。[Observability チーム](/handbook/engineering/infrastructure-platforms/production-engineering/observability/)は支援できますが、作業は [DRI](/handbook/people-group/directly-responsible-individuals/) とそのチームが所有すべきです。
 
@@ -120,14 +131,15 @@ Observability チームはいつでも相談に応じており、予測に関す
 
 #### 期日
 
-次のアクションがいつ期限を迎えるかを追跡するために `due date` フィールドを使用しています。たとえば、Issue がレポートから外れると予想される日付や、予測を再確認する必要がある日付などです。[キャパシティプランニング Issue ボード](https://gitlab.com/gitlab-com/gl-infra/capacity-planning/-/boards)を唯一の情報源として使用したいためです。期日はこのボードに表示され、どの Issue に注意が必要かを簡単に確認できます。
+次のアクションがいつ期限を迎えるかを追跡するために `due date` フィールドを使用しています。たとえば、Issue がレポートから外れると予想される日付や、予測を再確認する必要がある日付などです。[キャパシティプランニング Issue ボード](https://gitlab.com/gitlab-com/gl-infra/capacity-planning-trackers/gitlab-com/-/boards)を唯一の情報源として使用したいためです。期日はこのボードに表示され、どの Issue に注意が必要かを簡単に確認できます。
 
-Issue の DRI は期日の維持と、期日を調整するたびにステータス情報を追加する責任があります。
+Triage Buddy が Issue のワークフローステータスに基づいて次の期日を設定します。Issue の DRI は期日を変更できます。変更するたびに、現在の対応状況を記載します。
 
 #### ワークフローステータスラベル
 
 キャパシティプランニング Issue は状態なしで作成されます。初期評価後、以下のいずれかのラベルを適用します。
 
+1. `capacity-planning::triage` - このアラートは Triage Buddy によるトリアージを待っています
 1. `capacity-planning::investigate` - このアラートは、行動方針を決定する前にさらなる積極的な評価が必要です
 1. `capacity-planning::monitor` - この Issue についてどのように進めるかの判断を下すために、さらなるデータを収集する時間が必要です
 1. `capacity-planning::tune model` - この時点では Issue は関係ないと判断し、引き続き監視しながら予測モデルを調整する予定です
@@ -150,7 +162,7 @@ Issue の DRI は期日の維持と、期日を調整するたびにステータ
 
 #### 優先順位付けフレームワーク
 
-Scalability:Frameworks チームはキャパシティプランニング Issue を優先順位付けの指標として使用しています。飽和データを計画プロセスへのインプットとして取り込むことで、Frameworks チームは積極的・反応的な作業ストリームのバランスをとる潜在的なプロジェクトを特定できます。
+Observability:Frameworks チームはキャパシティプランニング Issue を優先順位付けの指標として使用しています。飽和データを計画プロセスへのインプットとして取り込むことで、Frameworks チームは積極的・反応的な作業ストリームのバランスをとる潜在的なプロジェクトを特定できます。
 
 優先順位付けフレームワークは、*緊急性* と *重要性* に基づく 2x2 マトリックスである[アイゼンハワーマトリックス](https://todoist.com/productivity-methods/eisenhower-matrix)を使用します。
 
@@ -161,9 +173,9 @@ Scalability:Frameworks チームはキャパシティプランニング Issue �
 
 **緊急性** は予測しきい値（たとえば `100% 飽和` 対 `ハード SLO 違反`）に基づき、**重要性** はスケーラブルなリソース（たとえば `非水平` 対 `水平`）に基づきます。優先順位付けに使用できるリソースは以下のとおりです。
 
-* [象限ボード](https://gitlab.com/gitlab-com/gl-infra/capacity-planning/-/boards/5273449)
-* [優先度順の Issue](https://gitlab.com/gitlab-com/gl-infra/capacity-planning/-/issues/?sort=label_priority&state=opened)
-* [スコープ付き優先度ラベル](https://gitlab.com/gitlab-com/gl-infra/capacity-planning/-/labels?subscribed=&search=capacity-planning%3A%3Apriority)
+* [象限ボード](https://gitlab.com/gitlab-com/gl-infra/capacity-planning-trackers/gitlab-com/-/boards/5273449)
+* [優先度順の Issue](https://gitlab.com/gitlab-com/gl-infra/capacity-planning-trackers/gitlab-com/-/issues/?sort=label_priority&state=opened)
+* [スコープ付き優先度ラベル](https://gitlab.com/gitlab-com/gl-infra/capacity-planning-trackers/gitlab-com/-/labels?subscribed=&search=capacity-planning%3A%3Apriority)
 
 #### 品質評価とユーザーフィードバック {#quality-assessment-and-user-feedback}
 
@@ -171,7 +183,7 @@ Scalability:Frameworks チームはキャパシティプランニング Issue �
 
 このデータは予測品質全体の改善に役立ち、さらに改善が必要なコンポーネントや、そもそも予測に適していないコンポーネントを特定することもできます。以下では、どのようなフィードバックを求めているか、またその提供方法について説明します。
 
-対象者はキャパシティ警告を扱うすべての人です。サービスオーナーとトリアージを行う Scalability グループが含まれており、何らかの形でキャパシティ警告を使用するすべての人にフィードバックをお願いしています。
+対象者はキャパシティ警告を扱うすべての人です。サービスオーナーと Observability チームが含まれており、何らかの形でキャパシティ警告を使用するすべての人にフィードバックをお願いしています。
 
 キャパシティ警告を提示された際に答えるべき重要な質問は: これは私および/または私のより広いコンテキストにとって有用ですか？
 
@@ -186,8 +198,6 @@ Scalability:Frameworks チームはキャパシティプランニング Issue �
 3. コメントには、キャパシティ警告がチームメンバーにとって有用だったかどうかを示すために `~tamland-feedback:useful` または `~tamland-feedback:not-useful` ラベルのいずれかを含めます。
    1. 必須: `~tamland-feedback:not-useful` ラベルを使用する場合は、あなた自身にとって有用でなかった理由の簡単な説明も含めることをお願いします（同じコメント内）。
    1. 任意: 有用だったキャパシティ警告に対する追加フィードバックも自由に残してください。
-
-トリアージを実施するチームメンバーは、オープンなすべての新規作成キャパシティ警告に対してフィードバックを残すことが求められます。
 
 たとえば、以下のような場合に予測は `有用` とみなせます。
 
@@ -262,7 +272,7 @@ Dedicated キャパシティプランニングは初期段階にあり、この�
 
 ### redis-cache / redis_primary_cpu の潜在的な飽和
 
-[gitlab-com/gl-infra/capacity-planning#364](https://gitlab.com/gitlab-com/gl-infra/capacity-planning/-/issues/364)
+[gitlab-com/gl-infra/capacity-planning-trackers/gitlab-com#364](https://gitlab.com/gitlab-com/gl-infra/capacity-planning-trackers/gitlab-com/-/issues/364)
 
 redis-cache の CPU 利用率を削減するために、一部の操作を redis-cache から新しい redis-repository-cache インスタンスに分割しました。キャパシティプランニングの警告により数週間前から計画しており、redis-cache の CPU 飽和に関する本番ページが発生した翌日にロールアウトできました。
 
@@ -270,7 +280,7 @@ redis-cache の CPU 利用率を削減するために、一部の操作を redis
 
 #### タイムライン
 
-1. 2022-09-21: キャパシティプランニングプロセスが [redis-cache / redis_primary_cpu potential saturation](https://gitlab.com/gitlab-com/gl-infra/capacity-planning/-/issues/364) を作成して将来の潜在的な飽和について警告。この時点ではリスクがあるが、3か月以内に飽和することは保証されていないと記録。
+1. 2022-09-21: キャパシティプランニングプロセスが [redis-cache / redis_primary_cpu potential saturation](https://gitlab.com/gitlab-com/gl-infra/capacity-planning-trackers/gitlab-com/-/issues/364) を作成して将来の潜在的な飽和について警告。この時点ではリスクがあるが、3か月以内に飽和することは保証されていないと記録。
 1. 2022-10-20: [Introduce Redis Cluster for redis-ratelimiting](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/823)（[Horizontally Scale redis-cache using Redis Cluster](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/878) につながる）を作成し、長期的なソリューションを示す。
 1. 2022-12-05: [Redis Cache のワークロードを分析した](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/857#note_1197165845)後、[Functional Partitioning for Repository Cache to mitigate Redis saturation forecasts](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/857) に取り組むことを決定。[Introduce Redis Cluster for redis-ratelimiting](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/823) は提供に時間がかかり、予測飽和日までに間に合わない可能性があるため。
 1. 2022-12-06: データを一つの Redis インスタンスから別のインスタンスに移動する中核的な作業を記録するために [Migrate repository cache from redis-cache to new shard on VMs](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/860) を作成。
@@ -279,11 +289,11 @@ redis-cache の CPU 利用率を削減するために、一部の操作を redis
 1. 2023-01-27: [gitlab-com/gl-infra/scalability#2050](https://gitlab.com/gitlab-com/gl-infra/scalability/-/issues/2050) と [gitlab-com/gl-infra/scalability#2052](https://gitlab.com/gitlab-com/gl-infra/scalability/-/issues/2052) で新しい redis-repository-cache を `pre` および `gstg` 環境にロールアウト。
 1. 2023-01-31: [gitlab-com/gl-infra/production#8335](https://gitlab.com/gitlab-com/gl-infra/production/-/issues/8335) で差し迫った redis-cache CPU 飽和を警告する本番インシデント発生。
 1. 2023-01-31: その結果、[gitlab-com/gl-infra/production#8309](https://gitlab.com/gitlab-com/gl-infra/production/-/issues/8309) から `gprd` へのロールアウト作業を前倒しする。これは[スタッフの稼働状況のため](https://gitlab.com/gitlab-com/gl-infra/production/-/issues/8309#note_1258218604)翌週に予定されていた。
-1. 2023-02-10: CPU 利用率が 90% 以上から 70% 未満に低下し、データがこのパーティショニングで更新されるとキャパシティプランニング Issue（[redis-cache / redis_primary_cpu potential saturation](https://gitlab.com/gitlab-com/gl-infra/capacity-planning/-/issues/364)）は自動的にクローズされる。
+1. 2023-02-10: CPU 利用率が 90% を超える水準から 70% 未満に低下し、データがこのパーティショニングで更新されるとキャパシティプランニング Issue（[redis-cache / redis_primary_cpu potential saturation](https://gitlab.com/gitlab-com/gl-infra/capacity-planning-trackers/gitlab-com/-/issues/364)）は自動的にクローズされる。
 
 ### monitoring / go_memory の潜在的な飽和
 
-[gitlab-com/gl-infra/capacity-planning#42](https://gitlab.com/gitlab-com/gl-infra/capacity-planning/-/issues/42)
+[gitlab-com/gl-infra/capacity-planning-trackers/gitlab-com#42](https://gitlab.com/gitlab-com/gl-infra/capacity-planning-trackers/gitlab-com/-/issues/42)
 
 * Tamland レポートで、このコンポーネントが次の 30 日以内に飽和する可能性が高いことが示された。
 * Issue をレビューしたエンジニアがトレンドラインが問題を示していることを確認した。
@@ -294,7 +304,7 @@ redis-cache の CPU 利用率を削減するために、一部の操作を redis
 
 ### redis-cache / redis_memory の潜在的な飽和
 
-[gitlab-com/gl-infra/capacity-planning#45](https://gitlab.com/gitlab-com/gl-infra/capacity-planning/-/issues/45)
+[gitlab-com/gl-infra/capacity-planning-trackers/gitlab-com#45](https://gitlab.com/gitlab-com/gl-infra/capacity-planning-trackers/gitlab-com/-/issues/45)
 
 * Tamland レポートで、このコンポーネントが数か月以内に飽和する可能性があることが示された。
 * Issue をレビューしたエンジニアが、この飽和点は人工的な制限であると判断した。このコンポーネントはその最大値付近で推移することが想定されており、問題を引き起こさない。
@@ -303,7 +313,7 @@ redis-cache の CPU 利用率を削減するために、一部の操作を redis
 
 ### redis-cache / node_schedstat_waiting の潜在的な飽和
 
-[gitlab-com/gl-infra/capacity-planning#144](https://gitlab.com/gitlab-com/gl-infra/capacity-planning/-/issues/144)
+[gitlab-com/gl-infra/capacity-planning-trackers/gitlab-com#144](https://gitlab.com/gitlab-com/gl-infra/capacity-planning-trackers/gitlab-com/-/issues/144)
 
 * Tamland レポートで潜在的な飽和が示された。
 * この問題をレビューしたエンジニアが、データの外れ値（インシデントによる）が予測に影響していることを確認した。
@@ -311,12 +321,12 @@ redis-cache の CPU 利用率を削減するために、一部の操作を redis
 
 ### git / kube_pool_max_nodes の潜在的な飽和
 
-[gitlab-com/gl-infra/capacity-planning#31](https://gitlab.com/gitlab-com/gl-infra/capacity-planning/-/issues/31) と [gitlab-com/gl-infra/capacity-planning#108](https://gitlab.com/gitlab-com/gl-infra/capacity-planning/-/issues/108)
+[gitlab-com/gl-infra/capacity-planning-trackers/gitlab-com#31](https://gitlab.com/gitlab-com/gl-infra/capacity-planning-trackers/gitlab-com/-/issues/31) と [gitlab-com/gl-infra/capacity-planning-trackers/gitlab-com#108](https://gitlab.com/gitlab-com/gl-infra/capacity-planning-trackers/gitlab-com/-/issues/108)
 
 * Tamland レポートで潜在的な飽和が示された。
 * 担当チームに連絡し、問題に対処するための変更を行った。
 * 飽和を防ぐのに十分だと判断して Issue をクローズした。
-* Tamland が次のレポートを生成したとき、[アイテムはまだ含まれていた](https://gitlab.com/gitlab-com/gl-infra/capacity-planning/-/issues/108)。
+* Tamland が次のレポートを生成したとき、[アイテムはまだ含まれていた](https://gitlab.com/gitlab-com/gl-infra/capacity-planning-trackers/gitlab-com/-/issues/108)。
 * 担当チームが Issue を再開し、前の変更でこの問題を報告していたメトリクスが壊れていることを発見した。
 * チームが飽和問題が確実に修正されたことを確認し、変更を反映するようメトリクスを修正した。
 * この例は、メトリクスが解決を示すまで Tamland がキャパシティ Issue について通知し続けることを示しています。
