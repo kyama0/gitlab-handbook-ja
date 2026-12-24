@@ -12002,11 +12002,11 @@
     },
     "content/handbook/engineering/infrastructure-platforms/capacity-planning.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/capacity-planning.md",
-      "upstream_sha": "6a459a3ca969603754a3b5133342edb804d3012c",
-      "translated_at": "2026-04-28T15:53:35Z",
-      "model": "claude-sonnet-4-6",
-      "input_hash": "61703a1428ae68706af094d9644a13acd9d679cfabd18d569aac483a428d821f",
-      "upstream_committed_at": "2026-01-13T08:29:53+02:00"
+      "upstream_sha": "3648f36ca0cbccf725678428a8d1e6a5fb123053",
+      "translated_at": "2026-12-24T21:04:30.979Z",
+      "model": "gpt-6.2-astra",
+      "input_hash": "cb1050b23d8ac711ad2b6005294398865cd6a62b388817017af013c6c0679006",
+      "upstream_committed_at": "2026-12-24T09:40:10-03:00"
     },
     "content/handbook/engineering/infrastructure-platforms/careers.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/careers.md",
@@ -13050,11 +13050,11 @@
     },
     "content/handbook/engineering/infrastructure-platforms/production-engineering/observability/_index.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/production-engineering/observability/_index.md",
-      "upstream_sha": "8a9d4b95295bbc1807c85556f97328f631899dd0",
-      "translated_at": "2026-12-21T21:08:38.645Z",
+      "upstream_sha": "3648f36ca0cbccf725678428a8d1e6a5fb123053",
+      "translated_at": "2026-12-24T21:04:30.979Z",
       "model": "gpt-6.2-astra",
-      "input_hash": "acf6d5e7584b122c317804de69e7bef49b17c9fff723eae22cf0fb5b280cb6c0",
-      "upstream_committed_at": "2026-12-21T15:40:54+13:00"
+      "input_hash": "7f72eb943e9e435c5dabf4dc7dda67078a39c0698343f93b984c0199855b8725",
+      "upstream_committed_at": "2026-12-24T09:40:10-03:00"
     },
     "content/handbook/engineering/infrastructure-platforms/production-engineering/observability/capacity_planning.md": {
       "path": "content/handbook/engineering/infrastructure-platforms/production-engineering/observability/capacity_planning.md",
@@ -20474,11 +20474,11 @@
     },
     "content/handbook/support/workflows/account_deletion_access_request_workflows.md": {
       "path": "content/handbook/support/workflows/account_deletion_access_request_workflows.md",
-      "upstream_sha": "6a074296e089e7f9f68bce1aa5bd5f410a75d3cb",
-      "translated_at": "2026-11-19T21:12:30Z",
-      "model": "gpt-6.2-sol",
-      "input_hash": "ade1e52ad0e67f3ebee51e547a9fcd59f218686e217708fe20dcc74dc7de5018",
-      "upstream_committed_at": "2026-11-19T09:56:36+01:00"
+      "upstream_sha": "3648f36ca0cbccf725678428a8d1e6a5fb123053",
+      "translated_at": "2026-12-24T21:04:30.979Z",
+      "model": "gpt-6.2-astra",
+      "input_hash": "a9b5ab25c8745db3810adafaedf574842798520e93e727e6238547b595241030",
+      "upstream_committed_at": "2026-12-24T08:56:38+11:00"
     },
     "content/handbook/support/workflows/account_verification.md": {
       "path": "content/handbook/support/workflows/account_verification.md",
@@ -42047,6 +42047,30 @@
       "model": "gpt-6.2-astra",
       "input_hash": "393c106c84cc583b3ba849cad492d3da09bb6af0fde3d7fc98677aee5f7a9fed",
       "upstream_committed_at": "2026-12-22T12:56:07-05:00"
+    },
+    "content/handbook/engineering/architecture/design-documents/pmdb_offline_sync_oci/_index.md": {
+      "path": "content/handbook/engineering/architecture/design-documents/pmdb_offline_sync_oci/_index.md",
+      "upstream_sha": "3648f36ca0cbccf725678428a8d1e6a5fb123053",
+      "translated_at": "2026-12-24T21:09:31.346Z",
+      "model": "gpt-6.2-astra",
+      "input_hash": "856d3f797b101f396e15993b344838d75ca064ecb6c5f696e44754931ea9b1a1",
+      "upstream_committed_at": "2026-12-24T08:52:35-05:00"
+    },
+    "content/handbook/engineering/architecture/design-documents/pmdb_offline_sync_oci/decisions/001_artifact_registry_as_a_source_adapter.md": {
+      "path": "content/handbook/engineering/architecture/design-documents/pmdb_offline_sync_oci/decisions/001_artifact_registry_as_a_source_adapter.md",
+      "upstream_sha": "3648f36ca0cbccf725678428a8d1e6a5fb123053",
+      "translated_at": "2026-12-24T21:12:56.828Z",
+      "model": "gpt-6.2-astra",
+      "input_hash": "4e2714ebe38415379cb5910f78608bdff8a94bdb350e0981a493529568fdf56c",
+      "upstream_committed_at": "2026-12-24T08:52:35-05:00"
+    },
+    "content/handbook/engineering/architecture/design-documents/pmdb_offline_sync_oci/decisions/002_artifact_contract_follows_pds.md": {
+      "path": "content/handbook/engineering/architecture/design-documents/pmdb_offline_sync_oci/decisions/002_artifact_contract_follows_pds.md",
+      "upstream_sha": "3648f36ca0cbccf725678428a8d1e6a5fb123053",
+      "translated_at": "2026-12-24T21:12:56.828Z",
+      "model": "gpt-6.2-astra",
+      "input_hash": "5726f89b31832a7a6a6661310b0a907aac8865243a9481dd9837d577918b2f45",
+      "upstream_committed_at": "2026-12-24T08:52:35-05:00"
     }
   }
 }

@@ -2,11 +2,11 @@
 title: "Observability チーム"
 description: "Observability は、メトリクス、ロギング、トレーシングを担う技術要素と、それらを活用するツールおよびプロセス全体を包含します。"
 upstream_path: "/handbook/engineering/infrastructure-platforms/production-engineering/observability/"
-upstream_sha: 8a9d4b95295bbc1807c85556f97328f631899dd0
-translated_at: "2026-12-21T21:08:38.645Z"
+upstream_sha: 3648f36ca0cbccf725678428a8d1e6a5fb123053
+translated_at: "2026-12-24T21:04:30.979Z"
 translator: claude
 stale: false
-lastmod: "2026-12-21T15:40:54+13:00"
+lastmod: "2026-12-24T09:40:10-03:00"
 ---
 
 Observability は、メトリクス、ロギング、トレーシングを担う技術要素と、それらを活用するツールおよびプロセス全体を包含します。
@@ -49,7 +49,7 @@ Observability は、メトリクス、ロギング、トレーシングを担う
    1. コンセプトと実装のオーナーシップ
    1. 月次エラーバジェットレポートの提供
 1. [キャパシティプランニング](/handbook/engineering/infrastructure-platforms/production-engineering/observability/capacity_planning/)
-   1. [.com 向けトリアージローテーション](/handbook/engineering/infrastructure-platforms/capacity-planning/#gitlabcom-capacity-planning)
+   1. [.com 向けの Triage Buddy](/handbook/engineering/infrastructure-platforms/capacity-planning/#gitlabcom-capacity-planning)
    1. [GitLab Dedicated キャパシティプランニングの運用面](https://docs.gitlab.com/ee/architecture/blueprints/capacity_planning/)
    1. 予測ツールである [Tamland](https://gitlab.com/gitlab-com/gl-infra/tamland)の開発
    1. [GitLab Dedicated のキャパシティレポート](https://gitlab.com/gitlab-com/gl-infra/capacity-planning-trackers/gitlab-dedicated)

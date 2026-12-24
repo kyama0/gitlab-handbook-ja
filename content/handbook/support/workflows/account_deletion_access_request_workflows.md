@@ -5,11 +5,11 @@ subcategory: Legal
 description: "アカウント削除およびデータアクセスのリクエスト処理を行う方法"
 controlled_document: true
 upstream_path: "/handbook/support/workflows/account_deletion_access_request_workflows/"
-upstream_sha: 6a074296e089e7f9f68bce1aa5bd5f410a75d3cb
-translated_at: "2026-11-19T21:12:30Z"
+upstream_sha: 3648f36ca0cbccf725678428a8d1e6a5fb123053
+translated_at: "2026-12-24T21:04:30.979Z"
 translator: codex
 stale: false
-lastmod: "2026-11-19T09:56:36+01:00"
+lastmod: "2026-12-24T08:56:38+11:00"
 ---
 
 {{< label name="Visibility: Audit" color="#E24329" >}}
@@ -94,7 +94,7 @@ lastmod: "2026-11-19T09:56:36+01:00"
 - メールアドレス（存在する必要があります）
 - ユーザー名（存在する必要があります）
 - ユーザー名とメールアドレスが同一アカウントで一致する必要があります
-- アカウントが Enterprise User（[バッジ付き](https://docs.gitlab.com/user/enterprise_user/)でも[サポート定義の Enterprise User](https://gitlab.com/gitlab-com/content-sites/handbook/blob/main/content/handbook/support/workflows/gitlab-com_overview.md#enterprise-users)でもないこと）。
+- アカウントが Enterprise User ではないこと（[バッジ付き](https://docs.gitlab.com/user/enterprise_user/)でも[サポート定義の Enterprise User](https://gitlab.com/gitlab-com/content-sites/handbook/blob/main/content/handbook/support/workflows/gitlab-com_overview.md#enterprise-users)でもないこと）。
 - アカウントに[有効なサブスクリプションがない](#step-3-check-non-enterprise-user-paid-subscription-status)こと
 
 送信後、GitLab アカウントが見つかった場合、自動チェックはリスクレーティングを返します。リスクレーティングは、ユーザーアカウントを削除するために追加の検証が必要かどうかを判断するために使用されます。Support Engineers は、リスクレーティングが計算される方法を [サポートワークフローページ](https://internal.gitlab.com/handbook/support/workflows/data-subject-requests/) *（社内限定）* で確認できます。自動チェックでユーザーアカウントが見つからない場合、システムが生成するメールメッセージでユーザーに通知されます。
@@ -162,23 +162,23 @@ Incoming Request ビューに移動し、コア識別子を使って検索する
 
 ###### **Step 4:** 削除を実行する {#step-4-proceed-with-deletion}
 
-Step 4.1 の条件に該当しない限り、4.2 のステップを実行して GitLab アカウントを削除します。
+GitLab.com アカウントが見つかった場合は Step 4.1 を実行します。アカウントが見つかったかどうかにかかわらず、Step 4.2 に従って GitLab Data Platform のデータを削除します。
 
-4.1 - **アカウントがすでに削除されている**
-
-ユーザーがリクエストを送信した後に GitLab アカウントを削除している可能性があります。その場合、それ以上のアカウント検証やリクエストの進行はできません。`Account Already Deleted` メッセージをデータ主体に送信し、`Support Engineer (GitLab Deletion)` タスクを completed としてマークします。
-
-4.2 - **GitLab アカウントの削除**
+4.1 - **GitLab アカウントの削除**
 
 - 削除を妨げているグループ（ユーザーが唯一のオーナーであるグループなど）を削除します。GitLab.com では[グループ削除](https://docs.gitlab.com/user/gitlab_com/#delayed-group-deletion)に 30 日の遅延があるため、グループを削除した後は Advanced Settings に移動し、`Delete group immediately` を選択して削除を完了します。
 - `Delete user and contributions` でユーザー削除を開始します。これは、ユーザーが参加していてユーザーが唯一のオーナーではないプロジェクトは削除しない点に注意してください。ただし、ユーザーが作成した個人プロジェクトはすべて削除されます。
 - 削除は遅延する場合があるため、ユーザーが完全に削除されたことを確認します。
+
+4.2 - **GitLab Data Platform でのデータ削除**
+
 - [runbook](https://gitlab.com/gitlab-data/runbooks/-/blob/main/gdpr_deletions/gdpr_deletions.md?ref_type=heads#deleting-data)の [Deleting Data](https://gitlab.com/gitlab-data/runbooks/-/blob/main/gdpr_deletions/gdpr_deletions.md?ref_type=heads#deleting-data)セクションのみに従って、GitLab Data Platform で削除を実行するための .csv を追加または既存のものを編集します。
 - 最新バージョンの .csv を GDPR フォルダにアップロードします。
 
 4.3 - `Support Engineer (GitLab Deletion)` タスクでの対応：
 
-- ユーザーアカウント削除のすべてのステップが完了したら `Complete` としてマークします。
+- アカウントが見つかり、該当する削除手順をすべて完了したら、タスクを `Complete` にします。
+- アカウントが見つからない場合は、タスクを `Not Found` にし、`No GitLab.com account found` というメモを追加します。
 - ユーザーが追加の検証質問に失敗した場合は `Exception` としてマークし、例外としてマークした理由を示すメモをタスクに追加します。
 
 ###### **Step 5:** Zendesk と Customers Portal でアカウントを確認する {#step-5-check-zendesk-and-customers-portal-for-account}
@@ -217,19 +217,23 @@ Enterprise ユーザーは、ドメイン検証済みの [Enterprise User](https
 
 ###### **Step 2:** 削除を実行する {#step-2-proceed-with-deletion}
 
-Step 2.1 の条件に該当しない限り、2.2 のステップを実行して Gitlab アカウントを削除します。
+GitLab.com アカウントが見つかった場合は Step 2.1 を実行します。アカウントが見つかったかどうかにかかわらず、Step 2.2 に従って GitLab Data Platform のデータを削除します。
 
-2.1 - **アカウントがすでに削除されている**
-
-ユーザーがリクエストを送信した後にアカウントを削除している、またはエンタープライズ管理者がそれを削除できた可能性があります。その場合、それ以上のアカウント検証はできません。`Account Already Deleted` メッセージを送信し、`Support Engineer (GitLab Deletion)` タスクを complete としてマークします。
-
-2.2 - **GitLab アカウントの削除**
+2.1 - **GitLab アカウントの削除**
 
 - 削除を妨げているグループ（ユーザーが唯一のオーナーであるグループなど）を削除します。GitLab.com では[グループ削除](https://docs.gitlab.com/user/gitlab_com/#delayed-group-deletion)に 30 日の遅延があるため、グループを削除した後は Advanced Settings に移動し、`Delete group immediately` を選択して削除を完了します。
 - `Delete user and contributions` でユーザー削除を開始します。これは、ユーザーが参加していてユーザーが唯一のオーナーではないプロジェクトは削除しない点に注意してください。ただし、ユーザーが作成した個人プロジェクトはすべて削除されます。
 - 削除は遅延する場合があるため、ユーザーが完全に削除されたことを確認します。
+
+2.2 - **GitLab Data Platform でのデータ削除**
+
 - [runbook](https://gitlab.com/gitlab-data/runbooks/-/blob/main/gdpr_deletions/gdpr_deletions.md?ref_type=heads#deleting-data)の [Deleting Data](https://gitlab.com/gitlab-data/runbooks/-/blob/main/gdpr_deletions/gdpr_deletions.md?ref_type=heads#deleting-data)セクションのみに従って、GitLab Data Platform で削除を実行するための .csv を追加または既存のものを編集します。
 - 最新バージョンの .csv を GDPR フォルダにアップロードします。
+
+2.3 - `Support Engineer (GitLab Deletion)` タスクでの対応：
+
+- アカウントが見つかり、該当する削除手順をすべて完了したら、タスクを `Complete` にします。
+- アカウントが見つからない場合は、タスクを `Not Found` にし、`No GitLab.com account found` というメモを追加します。
 
 ###### **Step 3:** Zendesk と Customers Portal でアカウントを確認する {#step-3-check-zendesk-and-customers-portal-for-account}
 
