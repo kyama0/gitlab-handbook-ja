@@ -2,11 +2,11 @@
 title: GitLab サポートとの連携
 description: GitLab チームメンバーが GitLab サポートと連携する方法とサポートに連絡する最善の方法。
 upstream_path: /handbook/support/internal-support/
-upstream_sha: "dbaf3e99a5cb5b1aa7bc08008557dfa33b9eaace"
-translated_at: "2026-12-20T09:55:11+09:00"
+upstream_sha: "663bdc3b9ede31b6ce4f6ef68fe7e0f1570c7435"
+translated_at: "2026-12-31T21:04:32.583Z"
 translator: claude
 stale: false
-lastmod: "2026-12-18T15:34:24-05:00"
+lastmod: "2026-12-31T14:37:02-05:00"
 ---
 
 ## 概要 {#overview}
@@ -331,6 +331,8 @@ GitLab.com のグループでトライアルが開始されていることを確
 顧客がライセンスを所有しており、（ほぼ）期限切れの場合に使用してください。実際のライセンスを延長することはできないことに注意してください。代わりに、顧客にトライアルライセンスを作成し、それを延長に使用します。次の動画 [期限切れ間近のサブスクリプションの延長期間をさらに延長する方法（Self-Managed）](https://www.youtube.com/watch?v=g8k8PAUY2pM)は `Extend an (almost) expired subscription` リクエストを正しく送信する方法を示しています。
 
 **申請する前に**、まず [SFDC からの一時延長](/handbook/product/groups/fulfillment/#creating-an-extension-from-sfdc)を試してください。このリクエストを使うのは、今期すでにツールを使った、利用期間（終了日の 15 日前から 13 日後まで）の範囲外である、エラーが返る、ツールを実行する更新商談がないなど、ツールで対応できない場合に限ります。Deal Desk のケースへのリンクを添え、ツールを使えない理由を記載してください。
+
+**承認の証明：** 承認欄に、承認済みの Late Renewal Extension ケースへのリンクを貼り付けてください（更新商談から Request Support > Deal Desk > Opportunity Help > Late Renewal Extension の順に選択します）。承認内容を Chatter に再投稿する必要はありません。2026 年 7 月 15 日より前に承認を受けた場合は、Chatter の承認投稿へのリンクも引き続き有効です。例外の申請方法は「[更新の遅延](/handbook/sales/field-operations/order-processing/#late-renewals)」を参照してください。
 
 ### 既存ライセンスをライセンス上のメールに再送する {#resend-existing-license-to-the-email-on-the-license}
 

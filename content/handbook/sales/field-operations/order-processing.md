@@ -2,11 +2,11 @@
 title: "販売注文の処理"
 description: "このページは、アカウントとオポチュニティの作成から、クォート構成、承認、ブッキング要件、最終的な取引のクロージャまでの、見積もりから入金までのプロセスを概説します。"
 upstream_path: /handbook/sales/field-operations/order-processing/
-upstream_sha: ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f
-translated_at: "2026-12-12T07:53:35+09:00"
+upstream_sha: 663bdc3b9ede31b6ce4f6ef68fe7e0f1570c7435
+translated_at: "2026-12-31T21:03:36.605Z"
 translator: claude
 stale: false
-lastmod: "2026-12-11T14:01:52-08:00"
+lastmod: "2026-12-31T14:39:18-05:00"
 ---
 
 **販売注文の処理ページへようこそ！**
@@ -1396,7 +1396,7 @@ graph LR;
 
 - 申請は VP, Global Renewals に送られます。承認されると、商談は通常の自動クローズの対象から外れ、Late Renewal Exception Expiration Date と Close Date がサブスクリプション更新日の 14 日後に変更されます。再申請の場合は、現在の例外期限日の 14 日後です。
 
-- 例外が承認されても、顧客のライセンスは延長されません。猶予期間後もアクセスが必要な場合は、商談オーナーが別途 [L&R 社内リクエスト](/handbook/support/internal-support/#internal-requests)を提出する必要があります。
+- 例外が承認されても、顧客のライセンスは延長されません。猶予期間後もアクセスが必要な場合は、商談オーナーが別途 [L&R 社内リクエスト](/handbook/support/internal-support/#internal-requests)を提出する必要があります。リクエストの Salesforce Chatter リンク欄に、承認済みの Late Renewal Extension ケースへのリンクを貼り付けてください。承認内容を Chatter に再投稿する必要はありません。
 
 - 更新商談の Close Date は、サブスクリプション更新日より後には設定できません。例外が承認された場合は、Late Renewal Exception Expiration Date が上限です。さらに先の日付に変更するには、Late Renewal Extension を申請してください。
 

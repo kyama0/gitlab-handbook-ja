@@ -21810,11 +21810,11 @@
     },
     "content/handbook/support/internal-support/_index.md": {
       "path": "content/handbook/support/internal-support/_index.md",
-      "upstream_sha": "dbaf3e99a5cb5b1aa7bc08008557dfa33b9eaace",
-      "translated_at": "2026-12-20T09:55:11+09:00",
+      "upstream_sha": "663bdc3b9ede31b6ce4f6ef68fe7e0f1570c7435",
+      "translated_at": "2026-12-31T21:04:32.583Z",
       "model": "gpt-6.2-astra",
-      "input_hash": "4e3d56b45e2d716b0b46a8cd563fac17a3e5d64834dc66048e2d632805a37200",
-      "upstream_committed_at": "2026-12-18T15:34:24-05:00"
+      "input_hash": "ac6510f1b1c765365716c939d41d1ceb0cea5492f42c4ed932b7873a61a96c87",
+      "upstream_committed_at": "2026-12-31T14:37:02-05:00"
     },
     "content/handbook/support/internal-support/support-ticket-attention-requests.md": {
       "path": "content/handbook/support/internal-support/support-ticket-attention-requests.md",
@@ -27898,11 +27898,11 @@
     },
     "content/handbook/sales/field-operations/order-processing.md": {
       "path": "content/handbook/sales/field-operations/order-processing.md",
-      "upstream_sha": "ef8400a0dd2a35aa03ea2ae2a6834b289a9a5a3f",
-      "upstream_committed_at": "2026-12-11T14:01:52-08:00",
-      "translated_at": "2026-12-12T07:53:35+09:00",
+      "upstream_sha": "663bdc3b9ede31b6ce4f6ef68fe7e0f1570c7435",
+      "translated_at": "2026-12-31T21:03:36.605Z",
       "model": "gpt-6.2-astra",
-      "input_hash": "4b21cfecbdfd07af0b5554cfeefa1b3fbabf0a6b38254ab078ce0d2655dc1017"
+      "input_hash": "4db7512080db436231fbe000f360a0178bdc518e4000673ada2dfa1ef7b3c564",
+      "upstream_committed_at": "2026-12-31T14:39:18-05:00"
     },
     "content/handbook/sales/field-operations/release-schedule.md": {
       "path": "content/handbook/sales/field-operations/release-schedule.md",
